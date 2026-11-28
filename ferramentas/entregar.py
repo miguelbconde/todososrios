@@ -168,6 +168,13 @@ def main(caminho):
 
     print(f"Entrega de {dia}: {log['novas']} novas, {log['corrigidas']} corrigidas, {log['removidas']} removidas, "
           f"{len(log['recusadas'])} recusadas, {log.get('vetadas', 0)} automáticas vetadas.")
+    # link da Secretaria só em último caso (decisão editorial de 28/11/2026): avisa, não recusa
+    smc = [f for f in ent.get("fichas", []) if "cultura.prefeitura.rio" in str(f.get("link") or "")]
+    if smc:
+        print(f"  AVISO: {len(smc)} ficha(s) com o link da página da Secretaria, que só leva ao PDF. Procure a página "
+              "do evento (ferramentas/redacao/links.py ajuda) ou a do espaço; se não houver, diga na nota_redacao:")
+        for f in smc:
+            print("    -", f.get("titulo") or f.get("id"))
     for r in log["recusadas"]:
         print("  RECUSADA:", r["titulo"], "—", "; ".join(r["motivos"]))
     for a in ignorados:
