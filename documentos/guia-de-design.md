@@ -376,3 +376,14 @@ Motivo: a coordenação editorial achou o site funcional, mas pouco contemporân
 **Prévias e programa.** `ferramentas/estudo_j.py` gera `docs/estudo-j1` (Gabarito + Inter), `j2` (Gabarito + Source Sans 3, descartada) e `j3` (a escolhida) a partir do site publicado. Ficam como registro.
 
 **Efeito sobre a seção 5.** Ficam resolvidas "Qual fonte usar" (abertas: Gabarito, Inter e Source Serif 4) e "Serifa ou grotesca nos títulos" (sem serifa).
+
+## 9. Lista legível (28/11/2026)
+
+Motivo: com a programação maior (cem atividades num sábado), a lista virou um texto contínuo, sem divisões e sem noção de quanto faltava. A coordenação editorial pediu separação visual entre os eventos, seção mais clara e o que já passou recolhido. Substitui a regra "Lista sem fios entre os eventos" da seção 7.
+
+- **Fio entre os eventos.** Linha fina (cor `--linha`) entre um evento e outro dentro da mesma hora.
+- **Hora em faixa.** Cada hora abre um bloco: a hora em Gabarito, sublinhada por um fio grosso azul (`--acento`), e ao lado, em corpo menor, quantas atividades começam nela ("17h · 15"). O último evento antes de uma hora não leva fio, para não dobrar a linha.
+- **Retranca da seção.** A seção vem no alto de cada cartão, em versal pequena e azul, como o chapéu do jornal ("TEATRO", "MÚSICA · NA RUA"). Sai a etiqueta da seção do pé do cartão; no pé fica só o preço. Uma cor só, sem paleta por seção (seção 3: nada de paleta tropical).
+- **"Já começaram" recolhido.** Hoje, o que começou há mais de uma hora sai da lista e vira uma linha no alto ("24 atividades já começaram · Ver ▾"). Aberta, mostra esses eventos apagados e, em seguida, a faixa laranja "A partir de agora". A contagem diz "73 atividades a seguir · 97 no dia".
+- **Marcador de leitura.** No celular, quando a faixa de dias fica presa no topo, ganha uma linha embaixo com a hora em que a pessoa está, quantas atividades já passaram pela tela ("21h · 72 de 73") e uma barrinha que enche. No computador, uma linha azul fina no alto da janela faz o mesmo papel.
+- **Fim da lista.** Um fio grosso fecha o dia: "Fim da programação de hoje · 97 atividades" e o botão "Ver amanhã →".
