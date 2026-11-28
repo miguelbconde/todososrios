@@ -345,6 +345,32 @@ body{font-family:var(--sans)}
 .hora,.quando,.tag,.rotulo,.chip,.btn,.idiomas button,.radar h4,details.filtros>summary{font-family:var(--serif)}
 .hora{font-weight:700}
 .porque,.epigrafe p{font-family:var(--voz);font-style:italic;font-weight:400;font-size:16px}
+/* ---------- Lista legível (28/11/2026): fios entre eventos, horas em faixa, retranca da seção,
+   "já começaram" recolhido, marcador de leitura na faixa presa e fim da lista. Ver guia de design, seção 9. ---------- */
+body.sem-linhas #lista .ev{border-bottom:1px solid var(--linha);padding:14px 0 16px}
+body.sem-linhas #lista .ev:has(+ .hora),body.sem-linhas #lista .ev:has(+ .fimlista),body.sem-linhas #lista .ev:last-child{border-bottom:none}
+body.sem-linhas #lista .hora{margin:30px 0 2px;padding:0 0 7px;border-bottom:2px solid var(--acento);font-size:15px;letter-spacing:.06em;display:flex;align-items:baseline;gap:8px}
+body.sem-linhas #lista .hora small{font:500 12.5px var(--sans);letter-spacing:0;color:var(--tinta2)}
+body.sem-linhas #lista > .hora:first-child,body.sem-linhas #lista .passados + .hora{margin-top:8px}
+.ret{font:700 11.5px/1.25 var(--serif);letter-spacing:.09em;text-transform:uppercase;color:var(--acento);margin:0 0 5px}
+.ret .rua{color:var(--tinta2)}
+.passados{list-style:none;margin:4px 0 6px}
+.passados button{all:unset;box-sizing:border-box;width:100%;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border:1px dashed var(--linha);border-radius:var(--raio,10px);color:var(--tinta2);font:600 14px/1.3 var(--serif);cursor:pointer}
+.passados button:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+.passados button b{color:var(--tinta);font-weight:700}
+.passados button .seta-p{font-size:13px;color:var(--acento);white-space:nowrap}
+.agora{list-style:none;margin:18px 0 0;font:700 12px var(--serif);letter-spacing:.12em;text-transform:uppercase;color:var(--sol);display:flex;align-items:center;gap:10px}
+.agora::after{content:"";flex:1;height:2px;background:var(--sol)}
+.fimlista{list-style:none;margin:30px 0 6px;padding:16px 0 0;border-top:2px solid var(--tinta);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;font:700 15px var(--serif);color:var(--tinta)}
+.fimlista small{display:block;font:500 13px var(--sans);color:var(--tinta2)}
+.progresso{flex:1 0 100%;display:flex;align-items:center;gap:10px;margin:0 0 6px;font:600 12.5px/1 var(--serif);color:var(--tinta2);font-variant-numeric:tabular-nums}
+.progresso[hidden]{display:none}
+.progresso b{color:var(--acento);font-weight:700}
+.progresso i{flex:1;height:3px;border-radius:2px;background:var(--linha);position:relative;overflow:hidden}
+.progresso i s{position:absolute;inset:0 auto 0 0;width:0;background:var(--acento);text-decoration:none}
+@media (prefers-reduced-motion: no-preference){.progresso i s{transition:width .15s linear}}
+@media (min-width:1080px){.progresso-lado{position:fixed;left:0;right:0;top:0;height:3px;z-index:30;background:transparent}.progresso-lado s{display:block;height:3px;width:0;background:var(--acento)}}
+@media (max-width:1079px){.progresso-lado{display:none}}
 </style>
 </head>
 <body class="sem-linhas">
@@ -383,7 +409,9 @@ body{font-family:var(--sans)}
   <nav class="trilho" id="dias" aria-label="Dias"></nav>
   <button class="seta" id="setaDir" type="button" aria-label="Próximos dias">›</button>
   <p class="filtrando" id="filtrando" hidden></p>
+  <p class="progresso" id="progresso" hidden aria-hidden="true"><span id="progTxt"></span><i><s id="progBar"></s></i></p>
 </div>
+<div class="progresso-lado" aria-hidden="true"><s id="progLado"></s></div>
 
 <section id="boa">
   <h2 class="qb">A boa de hoje</h2>
@@ -492,9 +520,15 @@ const T = {
    teste:"Vista previa: aún con pocas fuentes. Descripciones en portugués.",
    dias:["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],fontes:"Fuentes: ",naoinf:"Precio no informado"}
 };
-Object.assign(T.pt,{secaoBtn:"Seção",filtrando:"Filtrando:",lemaTopo:"A cidade inteira, de hoje a dois meses à frente. Aberta, gratuita, sem cadastro.",escData:"Escolher data",precoFonte:"Preço: consulte a fonte oficial.",navPreco:"Preço e lugar",navSecoes:"Seções",limpa:"Limpar filtros",legBoas:"dias com uma das boas do mês",mesAnt:"Mês anterior",mesProx:"Próximo mês",sem:["D","S","T","Q","Q","S","S"]});
-Object.assign(T.en,{secaoBtn:"Section",filtrando:"Filtered:",lemaTopo:"The whole city, from today to two months ahead. Open, free, no sign-up.",escData:"Pick a date",precoFonte:"Price: check the official source.",navPreco:"Price & place",navSecoes:"Sections",limpa:"Clear filters",legBoas:"days with a book-ahead pick",mesAnt:"Previous month",mesProx:"Next month",sem:["S","M","T","W","T","F","S"]});
-Object.assign(T.es,{secaoBtn:"Sección",filtrando:"Filtrando:",lemaTopo:"Toda la ciudad, de hoy a dos meses. Abierta, gratuita, sin registro.",escData:"Elegir fecha",precoFonte:"Precio: consulta la fuente oficial.",navPreco:"Precio y lugar",navSecoes:"Secciones",limpa:"Borrar filtros",legBoas:"días con algo de «Lo bueno del mes»",mesAnt:"Mes anterior",mesProx:"Mes siguiente",sem:["D","L","M","X","J","V","S"]});
+Object.assign(T.pt,{jaComecaram:(n)=>n===1?"1 atividade já começou":`${n} atividades já começaram`,verP:"Ver ▾",esconderP:"Esconder ▴",agoraP:"A partir de agora",
+  fimDia:(d)=>`Fim da programação ${d}`,aSeguir:(n,t)=>`${n===1?"1 atividade":n+" atividades"} a seguir · ${t} no dia`,fimDe:"de hoje",verDia:(d)=>`Ver ${d} →`,prog:(a,b)=>`${a} de ${b}`,
+  secaoBtn:"Seção",filtrando:"Filtrando:",lemaTopo:"A cidade inteira, de hoje a dois meses à frente. Aberta, gratuita, sem cadastro.",escData:"Escolher data",precoFonte:"Preço: consulte a fonte oficial.",navPreco:"Preço e lugar",navSecoes:"Seções",limpa:"Limpar filtros",legBoas:"dias com uma das boas do mês",mesAnt:"Mês anterior",mesProx:"Próximo mês",sem:["D","S","T","Q","Q","S","S"]});
+Object.assign(T.en,{jaComecaram:(n)=>n===1?"1 event has already started":`${n} events have already started`,verP:"Show ▾",esconderP:"Hide ▴",agoraP:"From now on",
+  fimDia:(d)=>`End of the listings ${d}`,aSeguir:(n,t)=>`${n===1?"1 event":n+" events"} still to come · ${t} today`,fimDe:"for today",verDia:(d)=>`See ${d} →`,prog:(a,b)=>`${a} of ${b}`,
+  secaoBtn:"Section",filtrando:"Filtered:",lemaTopo:"The whole city, from today to two months ahead. Open, free, no sign-up.",escData:"Pick a date",precoFonte:"Price: check the official source.",navPreco:"Price & place",navSecoes:"Sections",limpa:"Clear filters",legBoas:"days with a book-ahead pick",mesAnt:"Previous month",mesProx:"Next month",sem:["S","M","T","W","T","F","S"]});
+Object.assign(T.es,{jaComecaram:(n)=>n===1?"1 actividad ya empezó":`${n} actividades ya empezaron`,verP:"Ver ▾",esconderP:"Ocultar ▴",agoraP:"A partir de ahora",
+  fimDia:(d)=>`Fin de la programación ${d}`,aSeguir:(n,t)=>`${n===1?"1 actividad":n+" actividades"} por delante · ${t} en el día`,fimDe:"de hoy",verDia:(d)=>`Ver ${d} →`,prog:(a,b)=>`${a} de ${b}`,
+  secaoBtn:"Sección",filtrando:"Filtrando:",lemaTopo:"Toda la ciudad, de hoy a dos meses. Abierta, gratuita, sin registro.",escData:"Elegir fecha",precoFonte:"Precio: consulta la fuente oficial.",navPreco:"Precio y lugar",navSecoes:"Secciones",limpa:"Borrar filtros",legBoas:"días con algo de «Lo bueno del mes»",mesAnt:"Mes anterior",mesProx:"Mes siguiente",sem:["D","L","M","X","J","V","S"]});
 const AREA_T = {en:{"Música":"Music","Teatro":"Theatre & dance","Artes Visuais":"Visual arts","Cinema":"Film","Livros & Debates":"Books & talks","Festas & Feiras":"Festivals & fairs","Infantil":"Kids"},
                es:{"Música":"Música","Teatro":"Teatro y danza","Artes Visuais":"Artes visuales","Cinema":"Cine","Livros & Debates":"Libros y debates","Festas & Feiras":"Fiestas y ferias","Infantil":"Infantil"}};
 const REG_T = {en:{"Centro":"Downtown","Zona Sul":"South Zone","Zona Sudoeste":"Southwest Zone","Zona Norte":"North Zone","Zona Oeste":"West Zone"}};
@@ -563,14 +597,17 @@ function cardGrupo(it,k,porque){
   const mapa = "https://www.openstreetmap.org/search?query="+encodeURIComponent(`${e.endereco}, ${e.bairro}, Rio de Janeiro`);
   const pref = new RegExp("^"+g.titulo.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s*[:–-]\\s*");
   return `<li class="ev grupo${aberto?" aberto":""}" data-id="${id}">
-   <button class="abre" aria-expanded="${aberto}"><h3>${esc(g.titulo)}</h3>${porque?`<p class="porque">${esc(porque)}</p>`:""}
+   <button class="abre" aria-expanded="${aberto}">${retranca(e)}<h3>${esc(g.titulo)}</h3>${porque?`<p class="porque">${esc(porque)}</p>`:""}
    <div class="onde"><strong>${esc(e.local)}</strong> · ${esc(e.bairro||"—")}<br>${n.length>1?`${dm(n[0].data)} ${t("a")} ${dm(ult.data)} · ${t("nNoites")(n.length)}`:dm(n[0].data)}</div>
-   <div class="tags">${e.areas.slice(0,1).map(a=>`<span class="tag">${esc(tA(a))}</span>`).join("")}</div></button>
+   </button>
    <div class="mais"><ul class="noites">${n.map(x=>`<li><span class="nd">${tituloDiaCurto(dDia(x.data))}${x.hora?`, ${hh(x.hora)}`:""}</span> ${esc(x.e.titulo.replace(pref,""))}${x.e.preco_texto?`<br><small>${esc(x.e.preco_texto)}</small>`:""}
      <div class="acoes"><button class="btn cheio" data-ics="${x.e.id}|${x.hora}|${x.data}">${t("agenda")}</button>${x.e.link?`<a class="btn" href="${esc(x.e.link)}" target="_blank" rel="noopener">${t("fonte")}</a>`:""}<button class="btn" data-dia="${x.data}">${t("verNoDia")}</button></div></li>`).join("")}</ul>
     <p style="font-size:13px;color:var(--tinta2)">${esc(e.endereco)} – ${esc(e.bairro)} · ${esc(e.regiao)}</p>
     <div class="acoes"><a class="btn" href="${mapa}" target="_blank" rel="noopener">${t("chegar")}</a></div></div></li>`;
 }
+// retranca: a seção do evento no alto do cartão, como no jornal (e "Na rua", quando for o caso)
+function retranca(e){ const a=e.areas[0]; if(!a&&!e.na_rua) return "";
+  return `<div class="ret">${a?esc(tA(a)):""}${e.na_rua?`<span class="rua">${a?" · ":""}${t("ruaTag")}</span>`:""}</div>`; }
 function card(it,k,porque,horaVisivel){
   if(it.grupo) return cardGrupo(it,k,porque);
   const e=it.e, id=(porque?"d":"")+e.id+"-"+k, aberto=S.aberto===id;
@@ -579,9 +616,9 @@ function card(it,k,porque,horaVisivel){
   // "Mais informações": busca na web com o título entre aspas, o lugar e a cidade (só um link; nada do buscador é carregado no site)
   const busca = "https://www.google.com/search?q="+encodeURIComponent(`"${e.titulo}" ${e.local} Rio de Janeiro`);
   return `<li class="ev${aberto?" aberto":""}${passou((it.data&&it.data!=="~")?it.data:S.dia,it.hora)?" passou":""}" data-id="${id}">
-   <button class="abre" aria-expanded="${aberto}">${(porque||horaVisivel)&&it.hora?`<div class="quando">${hh(it.hora)}</div>`:""}<h3>${esc(e.titulo)}</h3>${porque?`<p class="porque">${esc(porque)}</p>`:""}
+   <button class="abre" aria-expanded="${aberto}">${(porque||horaVisivel)&&it.hora?`<div class="quando">${hh(it.hora)}</div>`:""}${retranca(e)}<h3>${esc(e.titulo)}</h3>${porque?`<p class="porque">${esc(porque)}</p>`:""}
    <div class="onde"><strong>${esc(e.local)}</strong> · ${esc(e.bairro||"—")}${quando?`<br>${quando}`:""}</div>${e.aviso==="dias"?`<div class="avd">${t("avisoDias")}</div>`:""}
-   <div class="tags">${precoTag(e)}${e.areas.slice(0,1).map(a=>`<span class="tag">${esc(tA(a))}</span>`).join("")}${e.na_rua?`<span class="tag">${t("ruaTag")}</span>`:""}</div></button>
+   ${precoTag(e)?`<div class="tags">${precoTag(e)}</div>`:""}</button>
    <div class="mais"><p>${esc(sin(e))}</p>
     <p style="font-size:13px;color:var(--tinta2)">${esc(e.endereco)} – ${esc(e.bairro)} · ${esc(e.regiao)}</p>
     ${!e.gratis&&!e.preco_texto?`<p class="extra">${t("precoFonte")}</p>`:""}${e.classificacao||e.acessibilidade?`<p class="extra">${e.classificacao?`${t("classif")}: ${esc(e.classificacao)}`:""}${e.classificacao&&e.acessibilidade?" · ":""}${e.acessibilidade?`♿︎ ${esc(e.acessibilidade)}`:""}</p>`:""}
@@ -648,7 +685,21 @@ function render(){
   let html="", ultima=null;
   if(S.q||S.dia==="mes"){ let ud=null; its.forEach((it,k)=>{ if(it.data!==ud){ ud=it.data; html+=`<li class="hora">${it.data==="~"?t("cartaz"):(it.data===hojeISO?t("hoje"):tituloDiaCurto(dDia(it.data)))}</li>`; }
       html+=card(it,k,it.porque||null,it.hora); }); }
-  else its.forEach((it,k)=>{ if(it.hora && it.hora!==ultima){ html+=`<li class="hora${passou(S.dia,it.hora)?" passou":""}">${hh(it.hora)}</li>`; ultima=it.hora;} html+=card(it,k); });
+  else if(S.dia==="cartaz") its.forEach((it,k)=>{ html+=card(it,k); });
+  else {
+    // hoje, o que já começou (uma hora depois do início) fica recolhido num bloco no alto
+    const velhos=its.filter(it=>passou(S.dia,it.hora)), novos=its.filter(it=>!passou(S.dia,it.hora));
+    const porHora={}; novos.forEach(it=>{ if(it.hora) porHora[it.hora]=(porHora[it.hora]||0)+1; });
+    const bloco=(lst,base,marca)=>{ let h="", u=null; lst.forEach((it,k)=>{ if(it.hora && it.hora!==u){ u=it.hora;
+        h+=`<li class="hora${marca?" passou":""}">${hh(it.hora)}${!marca&&porHora[it.hora]>1?` <small>· ${porHora[it.hora]}</small>`:""}</li>`; }
+        h+=card(it,base+k); }); return h; };
+    if(velhos.length){ html+=`<li class="passados"><button type="button" id="verPassados" aria-expanded="${!!S.verPassados}"><span><b>${t("jaComecaram")(velhos.length)}</b></span><span class="seta-p">${S.verPassados?t("esconderP"):t("verP")}</span></button></li>`;
+      if(S.verPassados) html+=bloco(velhos,0,true)+(novos.length?`<li class="agora">${t("agoraP")}</li>`:""); }
+    html+=bloco(novos,velhos.length,false);
+    if(velhos.length&&novos.length) document.querySelector("#contagem").textContent=t("aSeguir")(novos.length,its.length);
+    const i=DIAS.indexOf(S.dia), prox=DIAS[i+1];
+    if(its.length) html+=`<li class="fimlista"><span>${t("fimDia")(S.dia===hojeISO?t("fimDe"):(S.lang==="en"?"for ":"")+tituloDiaCurto(dDia(S.dia)))}<small>${t("n")(its.length)}</small></span>${prox?`<button class="btn" data-dia="${prox}">${t("verDia")(prox===DIAS[DIAS.indexOf(hojeISO)+1]&&S.dia===hojeISO?(S.lang==="en"?"tomorrow":S.lang==="es"?"mañana":"amanhã"):tituloDiaCurto(dDia(prox)))}</button>`:""}</li>`;
+  }
   document.querySelector("#lista").innerHTML = html || `<li class="vazio">${t("vazio")}</li>`;
   document.querySelector("#lista").classList.toggle("mes", S.dia==="mes"&&!S.q);  // as boas do mês no mesmo box de "A boa"
   // grade dos cinemas: um bloco por cinema, um filme por linha com os horários do dia
@@ -818,6 +869,28 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',pinta); pin
     if(mostra){ ft.innerHTML=t("filtrando")+' <b>'+l.map(esc).join(" · ")+'</b><button type="button" id="limpaFaixa">'+t("limpa")+'</button>'; }
     ft.hidden=!mostra; }
   addEventListener("scroll",presa,{passive:true});
+  // marcador de leitura (28/11/2026): na faixa presa, a hora em que a pessoa está e quantas atividades já passaram pela tela;
+  // no computador, uma linha fina no alto da janela. Só aparece enquanto a lista está à vista.
+  var pg=document.querySelector("#progresso"), pt=document.querySelector("#progTxt"), pb=document.querySelector("#progBar"), pl=document.querySelector("#progLado"), agendado=false;
+  function progresso(){ agendado=false;
+    var lista=document.querySelector("#lista"), evs=lista.querySelectorAll(":scope > .ev"), n=evs.length, larga=innerWidth>=1080;
+    var topo=larga?0:cx.getBoundingClientRect().bottom, r=lista.getBoundingClientRect();
+    var ativo=n>4 && r.top<topo+8 && r.bottom>topo+60 && (larga||cx.classList.contains("presa"));
+    if(!ativo){ pg.hidden=true; pl.style.width="0"; return; }
+    // busca binária: quantos cartões já subiram além da faixa
+    var lo=0, hi=n; while(lo<hi){ var m=(lo+hi)>>1; if(evs[m].getBoundingClientRect().top<topo+24) lo=m+1; else hi=m; }
+    var vistos=Math.max(1,lo), hora="";
+    if(r.bottom<=innerHeight+2) vistos=n; // chegou ao fim da lista
+    var horas=lista.querySelectorAll(":scope > .hora"); for(var i=0;i<horas.length;i++){ if(horas[i].getBoundingClientRect().top<topo+24) hora=horas[i].firstChild.textContent; else break; }
+    var fr=Math.min(1,vistos/n);
+    if(larga){ pl.style.width=(fr*100)+"%"; pg.hidden=true; return; }
+    pt.innerHTML=(hora?"<b>"+esc(hora)+"</b> · ":"")+t("prog")(vistos,n); pb.style.width=(fr*100)+"%"; pg.hidden=false; }
+  function agenda(){ if(!agendado){ agendado=true; requestAnimationFrame(progresso); } }
+  addEventListener("scroll",agenda,{passive:true}); addEventListener("resize",agenda,{passive:true});
+  document.addEventListener("click",function(ev){
+    if(ev.target.closest("#verPassados")){ S.verPassados=!S.verPassados; render(); setTimeout(agenda,0); return; }
+    var fim=ev.target.closest(".fimlista [data-dia]"); if(fim) setTimeout(function(){ var q=document.querySelector(".qb"); if(q) q.scrollIntoView({block:"start"}); scrollBy(0,-90); agenda(); },0);
+    else setTimeout(agenda,0); });
   document.addEventListener("click",function(ev){ if(ev.target.closest("#limpaFaixa")){ Object.assign(S,{areas:[],regioes:[],gratis:false,popular:false,rua:false});
     ["areas","regioes"].forEach(function(k){guarda.set(k,[])}); ["gratis","popular","rua"].forEach(function(k){guarda.set(k,false)}); render(); presa(); }
     else if(ev.target.closest("[data-f],[data-reg],[data-area]")) setTimeout(presa,0); });
