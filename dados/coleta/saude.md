@@ -10,9 +10,7 @@
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 7709 sessões de cinema
-- Sympla: 2125 eventos no Rio
-- Fever: 58 eventos no Rio
+- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`.
 
 ## Fichas automáticas (sem IA)
 
@@ -21,14 +19,14 @@
 
 ## Redação (tarefa diária do Claude)
 
-- Última entrega: 2026-11-26
-  - 2026-11-26: 8 novas, 9 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf), parte a1
+- Última entrega: 2026-11-28
   - 2026-11-26: 2 novas, 15 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf), parte b1
   - 2026-11-26: 6 novas, 6 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf), parte c1
   - 2026-11-26: 6 novas, 4 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf), parte d1
   - 2026-11-26: 0 novas, 0 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf): pendentes atualizados
   - 2026-11-26: 0 novas, 0 corrigidas, 0 recusadas — Decisões editoriais de 26/11: apresentações de alunos ficam de fora (5 removidas); em conflito de horário vale a Sympla, salvo hora padrão
   - 2026-11-26: 0 novas, 0 corrigidas, 0 recusadas — EcoVilla Ri Happy: programação infantil entra sempre (decisão de 26/11)
+  - 2026-11-28: 0 novas, 16 corrigidas, 0 recusadas — Links (decisão de 28/11): 16 fichas da rede municipal deixam a página da Secretaria
 
 ## Edição no ar
 
@@ -39,4 +37,4 @@
 
 ## Alarmes
 
-- a tarefa diária do Claude não entrega fichas desde 2026-11-26; o site segue no ar, mas só com o que o robô monta sozinho
+- Nenhum.
