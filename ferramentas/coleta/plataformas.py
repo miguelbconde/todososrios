@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Extração das plataformas de ingresso — Ingresso.com (cinema), Sympla, Fever e Uhuu (eventos).
+"""Extração das plataformas de ingresso — Ingresso.com (cinema), Sympla, Fever e Uhuu (eventos);
+Ingresso.com também para teatro e shows (desde 28/11/2026).
 
 Faz parte da ronda diária. Segue o protocolo do Todos os Rios para plataformas (plano diretor, seção 5):
 só fatos sobre eventos (título, datas, horários, local, preço, classificação, link), nunca dados de
@@ -12,6 +13,7 @@ Saídas (na pasta de texto bruto da ronda, fora da linha principal):
   (a lista da Sympla para a redação é feita depois, por triagem_sympla.py)
   FPLAT_fever.txt         candidatos da Fever, triados pelas mesmas regras, lidos pela peneira e pela redação
   FPLAT_uhuu.txt          candidatos da Uhuu (desde 24/11/2026), idem
+  FPLAT_ingresso.txt      candidatos de teatro e shows da Ingresso.com (desde 28/11/2026), idem
 E na linha principal, só números: dados/coleta/plataformas.md
 Uso: python3 plataformas.py <pasta de saída>
 """
@@ -396,6 +398,99 @@ def triagem_uhuu(uh, pasta):
     return len(cand), len(fora)
 
 
+# ------------------------------------------------------------------ Ingresso.com, teatro e shows (desde 28/11/2026)
+INGRESSO_SITE = "https://www.ingresso.com"
+
+
+def _next_data(html):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html or "", re.S)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(1)).get("props", {}).get("pageProps", {})
+    except ValueError:
+        return None
+
+
+def ingresso_palcos():
+    """Teatro, shows, stand-up, exposições e eventos da Ingresso.com. O mapa público do site (sitemap.xml)
+    lista as casas (/eventos/local/...); a página pública de cada casa traz, embutidos, os eventos em cartaz,
+    com período, horário em texto, tipo e endereço. Ficam só as casas da cidade do Rio. Não usamos a chave
+    interna que a página de listagem usa no navegador (mesma regra da Riotur)."""
+    eventos, falhas, casas = [], [], {}
+    st, mapa = baixar(f"{INGRESSO_SITE}/sitemap.xml", limite=20_000_000)
+    time.sleep(PAUSA)
+    slugs = sorted(set(re.findall(r"<loc>https://www\.ingresso\.com/eventos/local/([^</?#]+)/?</loc>", mapa or "")))
+    if not slugs:
+        return {"eventos": [], "casas": {}, "falhas": [f"mapa do site sem casas (código {st})"], "casas_lidas": 0}
+    lidas = 0
+    for slug in slugs:
+        st, html = baixar(f"{INGRESSO_SITE}/espetaculos/locais/{slug}")
+        time.sleep(PAUSA)
+        pp = _next_data(html) if st == 200 else None
+        if pp is None:
+            falhas.append(f"{slug} (código {st})"); continue
+        lidas += 1
+        lugar = pp.get("place") or {}
+        if ((lugar.get("city") or {}).get("name") or "").strip() != "Rio de Janeiro":
+            continue
+        resp = pp.get("response") or {}
+        lista = resp.get("events") or []
+        total = (resp.get("pagination") or {}).get("total_count") or len(lista)
+        nome = (lugar.get("name") or "").strip().rstrip(".")
+        bairro = (lugar.get("neighborhood") or "").strip()
+        casas[slug] = {"nome": nome, "bairro": bairro, "regiao": REGIAO_BAIRRO.get(bairro, ""), "eventos": total}
+        if total > len(lista):
+            falhas.append(f"{nome}: a página mostra {len(lista)} de {total} eventos")
+        for e in lista:
+            lg = e.get("place") or lugar
+            eventos.append({
+                "id": str(e.get("id") or ""), "titulo": (e.get("title") or "").strip(),
+                "local": ((lg.get("name") or nome).strip().rstrip(".")), "bairro": (lg.get("neighborhood") or bairro).strip(),
+                "endereco": (lg.get("full_address") or "").strip(),
+                "categoria": ((e.get("event_type") or {}).get("name") or "").strip(),
+                "inicio": (e.get("start_date") or "")[:10], "fim": (e.get("end_date") or "")[:10],
+                "quando": " ".join(x for x in [(e.get("date") or "").strip(), texto_html(e.get("schedule"))] if x)[:400],
+                "classificacao": ((e.get("rating") or {}).get("name") or "") if isinstance(e.get("rating"), dict) else "",
+                "texto": texto_html(e.get("synopsis"))[:1500],
+                "link": f"{INGRESSO_SITE}/espetaculos/{e.get('path')}" if e.get("path") else ""})
+    return {"eventos": eventos, "casas": casas, "falhas": falhas, "casas_lidas": lidas}
+
+
+def triagem_ingresso_palcos(ip, pasta):
+    """Mesmas regras da triagem da Sympla. A Ingresso.com dá o período e o horário em texto: a redação confere
+    os dias na página do evento ou no site do espaço."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import triagem_sympla as T
+    hoje = dt.date.today().isoformat(); limite = (dt.date.today() + dt.timedelta(days=62)).isoformat()
+    cand, fora = [], []
+    for e in ip["eventos"]:
+        if (e["fim"] and e["fim"] < hoje) or (e["inicio"] and e["inicio"] > limite):
+            continue
+        alvo = T.n(" ".join([e["titulo"], e["local"]]))
+        motivo = next((m for m, r in T.FORA if re.search(r, alvo)), None)
+        if motivo:
+            fora.append((motivo, e)); continue
+        prio = 2 if re.search(T.PUBLICO, alvo) or re.search(r"sesc|cidade das artes|theatro municipal", alvo) else 1
+        cand.append((prio, e))
+    cand.sort(key=lambda x: (-x[0], x[1]["inicio"]))
+    rotulo = {2: "PRIORIDADE: equipamento público ou espaço cultural", 1: "cultural"}
+    with open(os.path.join(pasta, "FPLAT_ingresso.txt"), "w", encoding="utf-8") as f:
+        f.write("FPLAT_ingresso | Ingresso.com, teatro e shows (extração e triagem automática do Todos os Rios) | " + INGRESSO_SITE + "/espetaculos\n")
+        for nivel in (2, 1):
+            f.write(f"## {rotulo[nivel]}\n")
+            for pr, e in cand:
+                if pr != nivel:
+                    continue
+                f.write(f"{e['inicio']} até {e['fim']} | {e['titulo']} | {e['local']} ({e['bairro']}), {e['endereco']} | "
+                        f"{e['categoria']} | quando: {e['quando']} | classificação: {e['classificacao']} | "
+                        f"TEMPORADA: conferir os dias na página | {e['link']} | texto da página: {e['texto']}\n")
+    with open(os.path.join(pasta, "ingresso-descartados.txt"), "w", encoding="utf-8") as f:
+        for m, e in sorted(fora, key=lambda x: x[0]):
+            f.write(f"{m} | {e['inicio']} | {e['titulo']} | {e['local']}\n")
+    return len(cand), len(fora)
+
+
 def hora_rio(iso):
     """'2026-11-19T22:00:00+00:00' -> ('2026-11-19', '19:00') no horário do Rio (UTC−3)."""
     try:
@@ -418,7 +513,11 @@ def main(saida):
         uh = uhuu()
     except Exception as e:  # a Uhuu nunca derruba a ronda
         uh = {"eventos": [], "falhas": [f"erro: {type(e).__name__}"], "paginas_lidas": 0}
-    json.dump({"feito_em": feito, "ingresso": ing, "sympla": sym, "fever": fv, "uhuu": uh},
+    try:
+        ip = ingresso_palcos()
+    except Exception as e:  # nunca derruba a ronda
+        ip = {"eventos": [], "casas": {}, "falhas": [f"erro: {type(e).__name__}"], "casas_lidas": 0}
+    json.dump({"feito_em": feito, "ingresso": ing, "sympla": sym, "fever": fv, "uhuu": uh, "ingresso_palcos": ip},
               open(os.path.join(saida, "plataformas.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     por_cinema = {}
     for s in ing["sessoes"]:
@@ -442,9 +541,16 @@ def main(saida):
         nu, nd = 0, 0; uh["falhas"].append(f"triagem: {type(e).__name__}")
     linhas += ["", f"## Uhuu: {len(uh['eventos'])} eventos no Rio ({uh['paginas_lidas']} páginas lidas; {nu} candidatos para a redação, {nd} descartados pela regra)", ""]
     linhas += [f"- Falhou: {x}" for x in uh["falhas"]] or ["- Sem falhas."]
+    try:
+        ni, ndi = triagem_ingresso_palcos(ip, saida)
+    except Exception as e:
+        ni, ndi = 0, 0; ip["falhas"].append(f"triagem: {type(e).__name__}")
+    linhas += ["", f"## Ingresso.com (teatro e shows): {len(ip['eventos'])} eventos no Rio ({ip['casas_lidas']} casas lidas no país; {ni} candidatos para a redação, {ndi} descartados pela regra)", ""]
+    linhas += [f"- {v['nome']} ({v['bairro']}): {v['eventos']} eventos" for v in ip["casas"].values() if v["eventos"]]
+    linhas += [f"- Falhou: {x}" for x in ip["falhas"]] or ["- Sem falhas."]
     os.makedirs(os.path.join(RAIZ, "dados", "coleta"), exist_ok=True)
     open(os.path.join(RAIZ, "dados", "coleta", "plataformas.md"), "w", encoding="utf-8").write("\n".join(linhas) + "\n")
-    print(f"Ingresso.com: {len(ing['sessoes'])} sessões · Sympla: {len(sym['eventos'])} eventos · Fever: {len(fv['eventos'])} eventos · Uhuu: {len(uh['eventos'])} eventos")
+    print(f"Ingresso.com: {len(ing['sessoes'])} sessões · Sympla: {len(sym['eventos'])} eventos · Fever: {len(fv['eventos'])} eventos · Uhuu: {len(uh['eventos'])} eventos · Ingresso.com palcos: {len(ip['eventos'])} eventos")
 
 
 if __name__ == "__main__":
