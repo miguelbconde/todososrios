@@ -1,14 +1,14 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-11-28 05:57 UTC, em 196 segundos, no serviço de automação do GitHub.
+Feita em 2026-11-28 19:49 UTC, em 177 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
 
-- coletada: **64**
+- coletada: **63**
 - não respondeu: **20**
-- coletada, mas sem datas à vista: **10**
-- recusou a visita: **3**
+- coletada, mas sem datas à vista: **9**
+- recusou a visita: **5**
 
 ## Fonte a fonte
 
@@ -16,7 +16,6 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 |---|---|---|
 | A Gentil Carioca | coletada | texto de 13 página(s) |
 | Academia Brasileira de Letras (ABL) | coletada | texto de 12 página(s) |
-| Anita Schwartz Galeria de Arte | coletada | feed (1 itens), texto de 12 página(s) |
 | ArtRio | coletada | texto de 12 página(s) |
 | Artur Fidalgo Galeria | coletada | feed (20 itens), texto de 5 página(s) |
 | Beco das Garrafas | coletada | texto de 1 página(s) |
@@ -64,9 +63,9 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Pinakotheke Cultural | coletada | texto de 14 página(s) |
 | Portas Vilaseca Galeria | coletada | texto de 6 página(s) |
 | Qualistage | coletada | texto de 11 página(s) |
-| Real Gabinete Português de Leitura | coletada | texto de 13 página(s) |
+| Real Gabinete Português de Leitura | coletada | texto de 12 página(s) |
 | Rio Scenarium | coletada | texto de 2 página(s) |
-| Sala Cecília Meireles | coletada | texto de 12 página(s) |
+| Sala Cecília Meireles | coletada | texto de 13 página(s) |
 | Teatro Bangu Shopping | coletada | texto de 13 página(s) |
 | Teatro Casa Grande | coletada | texto de 6 página(s) |
 | Teatro Multiplan | coletada | texto de 8 página(s) |
@@ -79,7 +78,6 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Theatro Municipal do Rio de Janeiro | coletada | feed (9 itens), texto de 5 página(s) |
 | Vivo Rio | coletada | texto de 12 página(s) |
 | Blue Note Rio | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 2 página(s) |
-| Caixa Cultural Rio de Janeiro | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
 | Cinesystem Belas Artes Botafogo | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
 | Circo Voador | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
 | Festival do Rio | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
@@ -108,6 +106,8 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Galeria Nara Roesler | não respondeu: URLError: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)> |  |
 | Imperator (Centro Cultural João Nogueira) | não respondeu: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)> |  |
 | Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | não respondeu: URLError: <urlopen error timed out> |  |
+| Anita Schwartz Galeria de Arte | recusou a visita (código 403) |  |
 | Biblioteca Nacional | recusou a visita (código 403) |  |
+| Caixa Cultural Rio de Janeiro | recusou a visita (código 403) |  |
 | Solar de Botafogo | recusou a visita (código 403) |  |
 | Teatro João Caetano; Teatro Glaucio Gill; Teatro Armando Gonzaga; Teat | recusou a visita (código 503) |  |

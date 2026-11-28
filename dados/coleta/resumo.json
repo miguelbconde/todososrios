@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-11-28 05:57 UTC",
- "segundos": 196,
+ "feito_em": "2026-11-28 19:49 UTC",
+ "segundos": 177,
  "fontes": [
   {
    "ids": [
@@ -111,7 +111,7 @@
     "feed (10 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 31162,
+   "caracteres": 31134,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -133,17 +133,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 1 página(s)"
-   ],
-   "caracteres": 270,
-   "url_final": "https://www.caixacultural.gov.br/Paginas/default.aspx",
-   "paginas": [
-    "https://www.caixacultural.gov.br/Paginas/default.aspx"
-   ],
-   "mencoes_de_data": 0,
-   "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
-   "arquivo": "F014.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 403)"
   },
   {
    "ids": [
@@ -193,7 +185,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 42193,
+   "caracteres": 42467,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -320,7 +312,7 @@
     "feed (10 itens)",
     "texto de 12 página(s)"
    ],
-   "caracteres": 37854,
+   "caracteres": 37875,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -565,14 +557,13 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 13 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 33190,
+   "caracteres": 31009,
    "url_final": "https://www.realgabinete.com.br",
    "paginas": [
     "https://www.realgabinete.com.br",
     "https://www.realgabinete.com.br/Agenda",
-    "https://www.realgabinete.com.br/Agenda/xxi-dialogos-de-poesia-de-lingua-portuguesa",
     "https://www.realgabinete.com.br/O-RGPL/Associe-se",
     "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
     "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
@@ -584,7 +575,7 @@
     "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
     "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
    ],
-   "mencoes_de_data": 13,
+   "mencoes_de_data": 5,
    "situacao": "coletada",
    "arquivo": "F049.txt"
   },
@@ -620,9 +611,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 13 página(s)"
    ],
-   "caracteres": 28196,
+   "caracteres": 31341,
    "url_final": "https://salaceciliameireles.rj.gov.br",
    "paginas": [
     "https://salaceciliameireles.rj.gov.br",
@@ -636,9 +627,10 @@
     "https://salaceciliameireles.rj.gov.br/programacao/30-anos-da-academia-brasileira-de-literatura-de-cordel/",
     "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/",
     "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-do-conservatorio-de-musica-de-sydney/",
-    "https://salaceciliameireles.rj.gov.br/programacao/laura-valle-canta-porter/"
+    "https://salaceciliameireles.rj.gov.br/programacao/laura-valle-canta-porter/",
+    "https://salaceciliameireles.rj.gov.br/programacao/duo-gazzana/"
    ],
-   "mencoes_de_data": 288,
+   "mencoes_de_data": 310,
    "situacao": "coletada",
    "arquivo": "F051.txt"
   },
@@ -760,29 +752,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "feed (1 itens)",
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 88038,
-   "url_final": "https://www.anitaschwartz.com.br/",
-   "paginas": [
-    "https://www.anitaschwartz.com.br/",
-    "https://www.anitaschwartz.com.br/exposicoes/",
-    "https://www.anitaschwartz.com.br/exposicoes/nuas-e-vestidas-de-cristina-salgado/",
-    "https://www.anitaschwartz.com.br/2026/10/save-the-date-quintal-de-rosana-palazyan/",
-    "https://www.anitaschwartz.com.br/2026/08/save-the-date-nuas-e-vestidas-de-cristina-saldago/",
-    "https://www.anitaschwartz.com.br/2026/04/luciano-figueiredo-inaugura-a-individual-por-toda-parte-escreverei-o-teu-nome/",
-    "https://www.anitaschwartz.com.br/2026/04/michelle-rosset-participa-da-exposicao-coletiva-espacotempo/",
-    "https://www.anitaschwartz.com.br/2026/04/veludo-exposicao-coletiva-abre-dia-14-04-2026-com-curadoria-de-ulisses-carrilho/",
-    "https://www.anitaschwartz.com.br/2026/03/cristina-salgado-inaugura-instalacao-no-octogono-da-pinacote-da-sao-paulo/",
-    "https://www.anitaschwartz.com.br/2026/02/marjo-mizumoto-inaugura-aonde-eu-queria-estar/",
-    "https://www.anitaschwartz.com.br/2025/11/apresentando-abertura-da-exposicao-gas-25-26/",
-    "https://www.anitaschwartz.com.br/2025/11/visita-guiada-com-pedro-valera/"
-   ],
-   "mencoes_de_data": 384,
-   "situacao": "coletada",
-   "arquivo": "F065.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 403)"
   },
   {
    "ids": [
@@ -1201,7 +1173,7 @@
     "feed (7 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 36368,
+   "caracteres": 36236,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1219,7 +1191,7 @@
     "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/",
     "https://grupoestacao.com.br/filme/enfeiticadas-bem-vindos-a-hexe/"
    ],
-   "mencoes_de_data": 162,
+   "mencoes_de_data": 158,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1332,7 +1304,7 @@
     "feed (5 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 59889,
+   "caracteres": 59904,
    "url_final": "https://mam.rio",
    "paginas": [
     "https://mam.rio",
@@ -1840,7 +1812,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 18729,
+   "caracteres": 18787,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -2061,7 +2033,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 59437,
+   "caracteres": 59392,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2352,7 +2324,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5282,
+   "caracteres": 5280,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2375,7 +2347,7 @@
     "feed (20 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 18241,
+   "caracteres": 7584,
    "url_final": "https://www.arturfidalgo.com.br/",
    "paginas": [
     "https://www.arturfidalgo.com.br/",
@@ -2384,7 +2356,7 @@
     "https://www.arturfidalgo.com.br/blog/categories/feiras",
     "https://www.arturfidalgo.com.br/post/o-engano-do-olhar"
    ],
-   "mencoes_de_data": 42,
+   "mencoes_de_data": 60,
    "situacao": "coletada",
    "arquivo": "F286.txt"
   }
