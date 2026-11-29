@@ -485,7 +485,7 @@
 - **08/12**: Orquestra Furiosa Portátil: 80 anos de Cristóvão Bastos; "Poema Sujo", de Ferreira Gullar – com Antonio Carlos Secchin; Nama Pariret – Mawaca em Cena
 - **09/12**: Orquestra Sinfônica Brasileira – Concertos na Enseada, edição de Natal; Baile Charme de Natal; Cá Entre Nós, com Fátima Bernardes e Bia Bonemer
 - **10/12**: Gilsons; Caminhos de Ciata: a história da matriarca do samba – passeio; Concurso da Corte Real do Carnaval 2027: eliminatórias
-- **11/12**: Velha Guarda Musical da Mangueira: 70 anos; Samba da Constituição canta Djavan; Patati Patatá Circo Show
+- **11/12**: Velha Guarda Musical da Mangueira: 70 anos; Escola do Rock; Gilsons
 - **12/12**: Jota Quest; Feijoada da Mangueira com Leci Brandão; O Quebra-Nozes
 - **13/12**: Sandra de Sá e Jet Samba Black na Batuq; Djavan – O Musical: Vidas pra contar; Bita em Festa dos Bichos
 - **14/12**: Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120; Carioquinha: Lu Oliveira e Rogério Guimarães
@@ -499,34 +499,34 @@
 - **22/12**: Carioquinha: Flávia Dantas & Bernardo Dantas; O Quebra-Nozes; Marcos Ariel: "Rio Bossa Nova"
 - **23/12**: Dilma Oliveira; O Quebra-Nozes – versão de Thiago Soares; O Quebra-Nozes
 - **25/12**: Yumi Park – Alma de Artista; O Quebra-Nozes – versão de Thiago Soares; A Vida Passou por Aqui
-- **26/12**: Jay Vaquer; Patati Patatá Circo Show; O Quebra-Nozes
-- **27/12**: Puro Suco do Samba; Patati Patatá Circo Show; O Quebra-Nozes
+- **26/12**: Jay Vaquer; O Quebra-Nozes – versão de Thiago Soares; O Quebra-Nozes
+- **27/12**: Puro Suco do Samba; O Quebra-Nozes; Elba Ramalho e Geraldo Azevedo
 - **28/12**: Yayá do Cavaco: De Raiz em Flor; O Quebra-Nozes – versão de Thiago Soares; Carioquinha: Lu Oliveira e Rogério Guimarães
 - **29/12**: Carioquinha: Flávia Dantas & Bernardo Dantas; Marcos Ariel: "Rio Bossa Nova"
 - **30/12**: Festival de Verão do Rio: Alok – Rave the World; Dilma Oliveira
 - **31/12**: Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove; João Gomes
 - **01/01**: Fruta do Pé pra Oxalá na Batuq; Festival de Verão do Rio: Festa RARO
-- **02/01**: Deixa Clarear, musical sobre Clara Nunes; Patati Patatá Circo Show; Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo
-- **03/01**: Festival de Verão do Rio: Sound of Sunset, com Mochakk; Patati Patatá Circo Show; Dora e Theo – 2ª temporada
+- **02/01**: Deixa Clarear, musical sobre Clara Nunes; Leandro Sapucahy: Que Nem Antigamente; Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo
+- **03/01**: Festival de Verão do Rio: Sound of Sunset, com Mochakk
 - **06/01**: Abba Alive; Aurora – O Despertar da Mulher Exausta
-- **07/01**: Patati Patatá Circo Show; Aurora – O Despertar da Mulher Exausta; Dora e Theo – 2ª temporada
-- **08/01**: Elymar Santos: Estrela Luminosa; Patati Patatá Circo Show; Eles Não Usam Black Tie
-- **09/01**: Quintal da Quintão – Revive; Patati Patatá Circo Show; Eles Não Usam Black Tie
-- **10/01**: Patati Patatá Circo Show; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
+- **07/01**: Aurora – O Despertar da Mulher Exausta
+- **08/01**: Elymar Santos: Estrela Luminosa; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
+- **09/01**: Quintal da Quintão – Revive; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
+- **10/01**: Eles Não Usam Black Tie; Durval e Valcylange – com Cacau Protasio e Rômulo Bellotti; Aurora – O Despertar da Mulher Exausta
 - **11/01**: Nany (En)canta; O Formigueiro
 - **12/01**: O Formigueiro
 - **13/01**: Aurora – O Despertar da Mulher Exausta
-- **14/01**: Tributo a Tim Maia, com André Marçal; Percy Jackson – O Ladrão de Raios: O Musical; Marcelo Duque: Sem Filtro
-- **15/01**: Muato – DERÊ: Concerto sobre o Pagode; Percy Jackson – O Ladrão de Raios: O Musical; Eles Não Usam Black Tie
-- **16/01**: Péricles; Top 10 da Galinha Pintadinha; Percy Jackson – O Ladrão de Raios: O Musical
-- **17/01**: The Jazz Room: Marvin Gaye em uma noite de soul; Percy Jackson – O Ladrão de Raios: O Musical; Top 10 da Galinha Pintadinha
+- **14/01**: Tributo a Tim Maia, com André Marçal; Marcelo Duque: Sem Filtro; Aurora – O Despertar da Mulher Exausta
+- **15/01**: Muato – DERÊ: Concerto sobre o Pagode; Eles Não Usam Black Tie; Marcelo Duque: Sem Filtro
+- **16/01**: Péricles; Marcelo Duque: Sem Filtro; Kwesny em Manual do Carioca
+- **17/01**: The Jazz Room: Marvin Gaye em uma noite de soul; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
 - **18/01**: O Formigueiro
 - **19/01**: Pablo; O Formigueiro
 - **20/01**: Iron Maiden Symphonic – The Beast Experience; Aurora – O Despertar da Mulher Exausta; Feijoada do Samba de Caboclo – feriado de São Sebastião
-- **21/01**: Percy Jackson – O Ladrão de Raios: O Musical; Aurora – O Despertar da Mulher Exausta; A Gente Mira no Amor e Acerta na Solidão
-- **22/01**: The Wailers e Pato Banton; Percy Jackson – O Ladrão de Raios: O Musical; Eles Não Usam Black Tie
-- **23/01**: Baco Exu do Blues; Percy Jackson – O Ladrão de Raios: O Musical; Eles Não Usam Black Tie
-- **24/01**: Candlelight: Vivaldi, As Quatro Estações; Vila Anime – Edição Verão 2027; Percy Jackson – O Ladrão de Raios: O Musical
+- **21/01**: Aurora – O Despertar da Mulher Exausta; A Gente Mira no Amor e Acerta na Solidão; Feliz Ano Velho – O Musical
+- **22/01**: The Wailers e Pato Banton; Diego Besou em Upa que Pariu; Eles Não Usam Black Tie
+- **23/01**: Baco Exu do Blues; Eles Não Usam Black Tie; Oswaldo Montenegro – A Dança dos Signos
+- **24/01**: Candlelight: Vivaldi, As Quatro Estações; Vila Anime – Edição Verão 2027; Eles Não Usam Black Tie
 - **25/01**: O Formigueiro
 - **26/01**: Bluchanga: um tributo a João Donato; Flávio Andrade: Sobrevivendo à Própria Família; Tom Jobim: uma biografia orquestrada
 - **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta

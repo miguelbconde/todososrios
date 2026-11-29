@@ -175,12 +175,12 @@
     "porque": "A Velha Guarda Musical da Mangueira festeja 70 anos de história."
    },
    {
-    "id": "f-02f112b40f",
-    "porque": "A roda do Samba da Constituição dedica a noite a Djavan, na Gamboa."
+    "id": "2026-11-19-143",
+    "porque": "Musical inspirado no filme \"Escola do Rock\", na EcoVilla Ri Happy, no Jardim Botânico."
    },
    {
-    "id": "f-44d3abbad6",
-    "porque": "O circo da dupla Patati Patatá monta a lona na Barra para a temporada de fim de ano."
+    "id": "f-46ea0de5be",
+    "porque": "Os Gilsons seguem pelas areninhas públicas da Zona Oeste, agora em Realengo."
    }
   ],
   "2026-12-12": [
@@ -376,7 +376,7 @@
     "automatico": true
    },
    {
-    "id": "f-44d3abbad6",
+    "id": "f-33ab9caca1",
     "porque": "Em Barra da Tijuca.",
     "automatico": true
    },
@@ -393,13 +393,13 @@
     "automatico": true
    },
    {
-    "id": "f-44d3abbad6",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-e7300b7d46",
+    "porque": "A preço popular, em Centro (Cinelândia).",
     "automatico": true
    },
    {
-    "id": "f-e7300b7d46",
-    "porque": "A preço popular, em Centro (Cinelândia).",
+    "id": "f-3f48af07d4",
+    "porque": "Em Gávea.",
     "automatico": true
    }
   ],
@@ -475,8 +475,8 @@
     "automatico": true
    },
    {
-    "id": "f-44d3abbad6",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-d035932a07",
+    "porque": "Em Olaria.",
     "automatico": true
    },
    {
@@ -489,16 +489,6 @@
    {
     "id": "f-ff2363c326",
     "porque": "Em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-44d3abbad6",
-    "porque": "Em Barra da Tijuca.",
-    "automatico": true
-   },
-   {
-    "id": "f-8ba6415706",
-    "porque": "Em Gávea.",
     "automatico": true
    }
   ],
@@ -516,18 +506,8 @@
   ],
   "2027-01-07": [
    {
-    "id": "f-44d3abbad6",
-    "porque": "Em Barra da Tijuca.",
-    "automatico": true
-   },
-   {
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-8ba6415706",
-    "porque": "Em Gávea.",
     "automatico": true
    }
   ],
@@ -538,12 +518,12 @@
     "automatico": true
    },
    {
-    "id": "f-44d3abbad6",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
+    "id": "f-30327b9bf9",
     "porque": "Em Centro.",
     "automatico": true
    }
@@ -555,25 +535,25 @@
     "automatico": true
    },
    {
-    "id": "f-44d3abbad6",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
+    "id": "f-30327b9bf9",
     "porque": "Em Centro.",
     "automatico": true
    }
   ],
   "2027-01-10": [
    {
-    "id": "f-44d3abbad6",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-f31424ba66",
+    "porque": "Em Bangu.",
     "automatico": true
    },
    {
@@ -615,13 +595,13 @@
     "automatico": true
    },
    {
-    "id": "f-abce1b60e3",
-    "porque": "A preço popular, em Barra da Tijuca.",
+    "id": "f-ea4cefe17f",
+    "porque": "Em Cocotá (Ilha do Governador).",
     "automatico": true
    },
    {
-    "id": "f-ea4cefe17f",
-    "porque": "Em Cocotá (Ilha do Governador).",
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
     "automatico": true
    }
   ],
@@ -632,13 +612,13 @@
     "automatico": true
    },
    {
-    "id": "f-abce1b60e3",
-    "porque": "A preço popular, em Barra da Tijuca.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-f16a9f483b",
+    "porque": "Em Bangu.",
     "automatico": true
    }
   ],
@@ -649,13 +629,13 @@
     "automatico": true
    },
    {
-    "id": "f-12ac528534",
-    "porque": "Em Cachambi.",
+    "id": "f-47a736f90a",
+    "porque": "Em Pechincha.",
     "automatico": true
    },
    {
-    "id": "f-abce1b60e3",
-    "porque": "A preço popular, em Barra da Tijuca.",
+    "id": "f-b32caf22f6",
+    "porque": "Em Realengo.",
     "automatico": true
    }
   ],
@@ -666,13 +646,13 @@
     "automatico": true
    },
    {
-    "id": "f-abce1b60e3",
-    "porque": "A preço popular, em Barra da Tijuca.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
-    "id": "f-12ac528534",
-    "porque": "Em Cachambi.",
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
     "automatico": true
    }
   ],
@@ -714,11 +694,6 @@
   ],
   "2027-01-21": [
    {
-    "id": "f-abce1b60e3",
-    "porque": "A preço popular, em Barra da Tijuca.",
-    "automatico": true
-   },
-   {
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
     "automatico": true
@@ -726,6 +701,11 @@
    {
     "id": "f-3e2475e823",
     "porque": "Em Glória.",
+    "automatico": true
+   },
+   {
+    "id": "f-3efac883d1",
+    "porque": "Em Centro.",
     "automatico": true
    }
   ],
@@ -736,8 +716,8 @@
     "automatico": true
    },
    {
-    "id": "f-abce1b60e3",
-    "porque": "A preço popular, em Barra da Tijuca.",
+    "id": "f-e76aa0e4f0",
+    "porque": "Em Pechincha.",
     "automatico": true
    },
    {
@@ -753,13 +733,13 @@
     "automatico": true
    },
    {
-    "id": "f-abce1b60e3",
-    "porque": "A preço popular, em Barra da Tijuca.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-7a37651211",
+    "porque": "Em Barra da Tijuca.",
     "automatico": true
    }
   ],
@@ -775,8 +755,8 @@
     "automatico": true
    },
    {
-    "id": "f-abce1b60e3",
-    "porque": "A preço popular, em Barra da Tijuca.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    }
   ],
