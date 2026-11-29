@@ -6226,6 +6226,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço e gênero não informados na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Flávio Andrade: Como Sobreviver à Própria Família?",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Miguel Falabella (Norte Shopping)",
+   "endereco": "Av. Dom Hélder Câmara, 5.474",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Flávio Andrade leva o espetáculo \"Como Sobreviver à Própria Família?\" ao Teatro Miguel Falabella, no Norte Shopping.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130089",
+   "trecho_fonte": "2027-01-28 20:00 até 2027-01-28 20:00 | COMO SOBREVIVER À PRÓPRIA FAMÍLIA? COM FLAVIO ANDRADDE | Teatro Miguel Falabella, Norte Shopping - Av. Dom Hélder Câmara, 5474 | organizador: Teatro Miguel Falabella",
+   "id": "f-0332d6f066",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-04",
      "hora": "20:00"
     }
@@ -9873,6 +9906,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-28",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na listagem. 'Rock rural' vem do nome de um dos grupos.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Brasil Adentro – Viola na mão e pé na estrada",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Noite de viola e rock rural no Teatro Rival com B2 Regional, Tuia e Os Caminhos do Rock Rural, e participação de Ian Guedes.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130175",
+   "trecho_fonte": "2027-01-28 19:30 até 2027-01-28 19:30 | BRASIL ADENTRO – Viola na mão e pé na estrada! Com B2 Regional, Tuia, Os Caminhos do Rock Rural Participação especial: Ian Guedes | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo | organizador: TEATRO RIVAL",
+   "id": "f-2f821a8c3d",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-16",
      "hora": "21:00"
     }
@@ -13026,6 +13092,39 @@
    "trecho_fonte": "Fábrica Mágica de Natal || 17, 18, 19 e 20 de dezembro, às 15h || De 17 a 20 de dezembro, o Teatro EcoVilla Ri Happy convida crianças e adultos para viver uma experiência natalina replet [...] A programação também contará com uma apresentação especial do Ballet Dalal Achcar",
    "id": "f-556068237b",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem só dá o título; intérpretes e preço não informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Tom Jobim: uma biografia orquestrada",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "\"Tom Jobim: uma biografia orquestrada\", espetáculo sobre o compositor no Teatro Vanucci, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130501",
+   "trecho_fonte": "2027-01-26 20:00 até 2027-01-26 20:00 | Tom Jobim: Uma biografia orquestrada | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371 | organizador: Teatro Vanucci",
+   "id": "f-5649c647c0",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -16974,6 +17073,95 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-07",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dias presumidos (temporada sem os dias): quinta a sábado às 18h, hora do início, e domingo às 17h, hora do fim da temporada; listei até 28/1, fim da janela. Que é o mesmo espetáculo da 1ª temporada no Sesc Copacabana é leitura do título. Preço não informado.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "titulo": "Dora e Theo – 2ª temporada",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Nova temporada do espetáculo sobre a avó Dora e o neto Theo, que se encontram no cruzamento de seus caminhos, agora no Teatro Vanucci, de 2 a 31 de janeiro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130931",
+   "trecho_fonte": "2027-01-02 18:00 até 2027-01-31 17:00 | DORA E THEO — 2ª TEMPORADA | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371 | organizador: Teatro Vanucci || (Ingresso.com, 1ª temporada no Sesc Copacabana) Dora deixa seu passado para trás. Theo tem um futuro pela frente. Avó e neto juntos, se encontram na interseção de seus caminhos.",
+   "id": "f-8ba6415706",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "20:00"
     }
@@ -17892,6 +18080,39 @@
    "trecho_fonte": "2026-12-02 12:00 | Duo Entre Papéis | Museu da República (74 lugares) — Rua do Catete, 153 – Catete – Tel. (21) 3470-7692 – https:// museudarepublica.museus.gov.br/ | ingressos: não informado [...] programa segundo a revista: Beatriz Satie - soprano e Bernardo Calvão - piano. Programa: Ernest Chausson – Sèrenade Italienne; Reynaldo Hahn – Fêtes Galantes e L’Heure Exquise; Rentarō Taki – Kōjō no Tsuki (A Lua sobre o Castelo em Ruínas); Haseo Sugiyama – Defune (Partida de um barco); Tomezō Narit",
    "id": "f-950b841600",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-26",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Intérpretes e preço não informados na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Bluchanga: um tributo a João Donato",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Show \"Bluchanga\" em tributo a João Donato, no Teatro Rival, na Cinelândia.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130146",
+   "trecho_fonte": "2027-01-26 19:30 até 2027-01-26 19:30 | BLUCHANGA: UM TRIBUTO A JOÃO DONATO | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo | organizador: TEATRO RIVAL",
+   "id": "f-95cab216ad",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -18985,6 +19206,39 @@
    "trecho_fonte": "2026-11-24 20:00 até 2026-11-24 20:00 | GAME DRAG SHOW COM SAMARA RIOS | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/128074",
    "id": "f-a4b33a2570",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado. Endereço sem número na fonte.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Reencontro da Orquestra Republicana",
+   "areas": [
+    "Música"
+   ],
+   "local": "Alfa Bar e Cultura",
+   "endereco": "Rua do Mercado",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "A Orquestra Republicana se reencontra numa tarde de domingo no Alfa Bar e Cultura, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/reencontro-da-orquestra-republicana-no-alfa-bar/3667643",
+   "trecho_fonte": "2026-12-27 16:00 até 2026-12-27 20:00 | Reencontro da Orquestra Republicana no Alfa Bar ! | Alfa Bar e Cultura, Rua do Mercado | organizador: Nano Ribeiro",
+   "id": "f-a4bf86b18a",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -20928,6 +21182,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço e gênero não informados na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Flávio Andrade: Sobrevivendo à Própria Família",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Del'Art – Teatros da Barra",
+   "endereco": "Av. Armando Lombardi, 350, 3º piso",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Flávio Andrade apresenta o espetáculo \"Sobrevivendo à Própria Família\" no Del'Art, na Barra.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130839",
+   "trecho_fonte": "2027-01-26 20:00 até 2027-01-26 20:00 | Flávio Andrade em 'Sobrevivendo à Própria Família' | Del'Art - Teatros da Barra, Av. Armando Lombardi, 350 - 3º Piso | organizador: ESPACO PROVOCACOES",
+   "id": "f-b953f68f34",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-10",
      "hora": "19:00"
     }
@@ -21264,6 +21551,39 @@
    "trecho_fonte": "2026-12-13 16:00 até 2026-12-13 23:59 | SANDRA DE SÁ + JET SAMBA BLACK na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba",
    "id": "f-c0b45d18fe",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ricky Vallen – A Voz Mutante",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Ricky Vallen apresenta no Teatro Rival o show \"A Voz Mutante\".",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130942",
+   "trecho_fonte": "2027-01-23 19:30 até 2027-01-23 19:30 | RICKY VALLEN NO SHOW “A VOZ MUTANTE” | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo | organizador: TEATRO RIVAL",
+   "id": "f-c0be65f6ed",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": {
@@ -23187,6 +23507,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-06",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 50 (inteira) / R$ 25 (meia)",
+   "preco_min": 25,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não diz quem se apresenta. Camarote para 10 pessoas (R$ 1.000) fora da faixa de preço.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Dona da Clareou",
+   "areas": [
+    "Música"
+   ],
+   "local": "Shopping Metropolitano",
+   "endereco": "Av. Embaixador Abelardo Bueno, 1.300",
+   "bairro": "Barra Olímpica",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Show \"Dona da Clareou\" no Shopping Metropolitano, na Barra Olímpica, com portões abertos às 14h.",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/donada-clareou-06-de-dezembro",
+   "trecho_fonte": "preços: PISTA (Meia): R$ 25,00; PISTA (Inteira): R$ 50,00; CAMAROTE PARA 10 PESSOAS: R$ 1.000,00 | •⁠ ⁠Nome do Evento:Dona da Clareou · •⁠ ⁠Data: 06/12/2026 · •⁠ ⁠Horário: 14h · •⁠ ⁠Local: Shopping Metropolitano · •⁠ ⁠Endereço do local: Av. Embaixador Abelardo Bueno, 1300- Barra Olímpica [...] •⁠ ⁠Classificação: livre · •⁠ ⁠Estilo do Evento: show · •⁠ ⁠Hora de Abertura dos Portões: 14h",
+   "id": "f-d3b12be209",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-11",
      "hora": "19:00"
     },
@@ -24602,6 +24955,39 @@
    "trecho_fonte": "Horário: Quintas, sextas e sábados, às 19h, e domingos, às 17h Local: Teatro Sesc Ginástico Endereço: Av. Graça Aranha, 187 – Centro",
    "id": "f-e449afdfbe",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem só dá o título; intérpretes e preço não informados. 'Shopping da Gávea' pelo endereço.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Concerto – O Natal pelo Mundo",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Concerto de Natal \"O Natal pelo Mundo\" no Teatro Clara Nunes, no Shopping da Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130843",
+   "trecho_fonte": "2026-12-21 20:00 até 2026-12-21 20:00 | CONCERTO - O NATAL PELO MUNDO | Teatro Clara Nunes, Rua Marquês de São Vicente,52 - Loja 370 | organizador: Teatro Clara Nunes",
+   "id": "f-e4534366d8",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,

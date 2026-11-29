@@ -1,6 +1,12 @@
 {
  "pendentes": [
   {
+   "fonte": "F034",
+   "titulo": "Fundição Progresso: Bloco do Silva (9/1)",
+   "data": "2027-01-09",
+   "motivo": "a fonte não dá a hora; sem release"
+  },
+  {
    "fonte": "FPLAT_sympla",
    "titulo": "grupo 'cultural' da Sympla: linhas antigas que ainda não viraram ficha (as novas de 26/11 foram redigidas)",
    "data": "2026-11-25",
@@ -31,12 +37,6 @@
    "motivo": "a fonte não dá a hora"
   },
   {
-   "fonte": "F034",
-   "titulo": "Fundição Progresso: Bloco do Silva (9/1) e Armandinho (5/12)",
-   "data": "2026-12-05",
-   "motivo": "a fonte não dá a hora; sem release"
-  },
-  {
    "fonte": "FPLAT_sympla",
    "titulo": "grupo 'a verificar' da Sympla (só títulos)",
    "data": "2026-11-25",
@@ -65,12 +65,6 @@
    "titulo": "Sympla 'cultural' sem dado suficiente: Histórias que a gente canta – Glee (Tijuca Tênis, 28 e 29/11), Grupo Meu Samba é Assim (Rio Scenarium, 3/12, hora 23h59), Roda do Gab (Av. Dom Hélder Câmara, 7775, 5/12), A Lapa é Aqui (Arena Elza Osborne, 16/12)",
    "data": "2026-11-28",
    "motivo": "pode ser apresentação de escola, hora ou bairro incertos"
-  },
-  {
-   "fonte": "FAGENDA_sesc",
-   "titulo": "Vozerê",
-   "data": "2026-12-03",
-   "motivo": "a fonte não diz o que é (sinopse oficial quebrada na ronda; Sesc Ramos, 19h, grátis)"
   },
   {
    "fonte": "F028",
@@ -140,12 +134,6 @@
   },
   {
    "fonte": "FPLAT_sympla",
-   "titulo": "WD – Eclipse Tour (Teatro Domingos Oliveira, correção)",
-   "data": "2026-11-26",
-   "motivo": "Sympla dá temporada até 26/11 às 19h; o PDF anterior dizia só 12 e 19/11 às 20h. Sessão de hoje e horário não confirmados."
-  },
-  {
-   "fonte": "FPLAT_sympla",
    "titulo": "CELEBRA 2026 (Jacob do Bandolim, 5/12); Mostra Final da Arena Dicró (5/12); Espetáculo de dança Essência (Hermeto Pascoal, 19/12)",
    "data": "2026-12-05",
    "motivo": "Só o título na fonte; podem ser apresentações de alunos das oficinas ou de escola/academia."
@@ -194,33 +182,9 @@
   },
   {
    "fonte": "FPLAT_bilheteriadigital",
-   "titulo": "Santo Sábado: Nosso Sentimento",
-   "data": "2026-11-28",
-   "motivo": "casa noturna sem atração clara: pode ser festa, conferir"
-  },
-  {
-   "fonte": "FPLAT_bilheteriadigital",
    "titulo": "Vou de Lado B apresenta: Entre Nós na Casa Savana",
    "data": "2026-11-29",
    "motivo": "casa noturna sem atração clara: pode ser festa, conferir"
-  },
-  {
-   "fonte": "FPLAT_bilheteriadigital",
-   "titulo": "Dona da Clareou",
-   "data": "2026-12-06",
-   "motivo": "casa noturna sem atração clara: pode ser festa, conferir"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Piano em Cena – Rogério Koury (Teatro Vanucci)",
-   "data": "2026-10-28",
-   "motivo": "Temporada de música até 15/12, 20h, sem os dias; a presunção de quinta a domingo é para teatro, dança e circo, e nenhuma outra fonte da ronda dá os dias."
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "1ª Festa da Ala dos Compositores – Celebração ao Samba (Quadra do Império da Penha)",
-   "data": "2026-11-28",
-   "motivo": "A Sympla dá um período (29/10 a 28/11, 15h), não o dia da festa; provavelmente 28/11, sem confirmação."
   },
   {
    "fonte": "FPLAT_sympla",
@@ -230,33 +194,9 @@
   },
   {
    "fonte": "FPLAT_sympla",
-   "titulo": "Samba do Luna (Realengo)",
-   "data": "2026-11-28",
-   "motivo": "Início às 11h07 (hora de criação da página) e fim 28/11, 23h30: dia e hora do samba não confirmados."
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Samba da Barão (Gamboa/Providência)",
-   "data": "2026-11-27",
-   "motivo": "Início às 11h21 (hora de criação da página) e fim 27/11, 18h: dia e hora não confirmados."
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Clube do Livro Entre Páginas e Taças – encontro de novembro (Janela Livraria)",
-   "data": "2026-11-27",
-   "motivo": "Início às 15h09 (hora de criação da página) e fim 27/11, 18h: hora do encontro não confirmada."
-  },
-  {
-   "fonte": "FPLAT_sympla",
    "titulo": "Musical O Milagre do Natal (Igreja Batista Atitude, Barra)",
    "data": "2026-12-15",
    "motivo": "Período de 24/8 a 15/12 sem dias nem hora confiáveis; montagem de igreja, pode ser apresentação interna."
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Bianca Ramoneda – Oficina de Escritas Poéticas (Sesc Tijuca, Livro Labirinto)",
-   "data": "2026-11-28",
-   "motivo": "Oficina vendida na Sympla, preço não informado: se for paga, fica de fora."
   },
   {
    "fonte": "FPLAT_sympla",
@@ -284,24 +224,6 @@
   },
   {
    "fonte": "FAGENDA_riotur",
-   "titulo": "Roberto Carlos na Farmasi Arena",
-   "data": "2026-11-26",
-   "motivo": "Só a Riotur dá (21h); não aparece na agenda da Farmasi Arena lida hoje. Confirmar antes de publicar."
-  },
-  {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "Major RD na Fundição Progresso",
-   "data": "2026-11-27",
-   "motivo": "Só a Riotur dá (abertura 21h); não aparece na agenda da Fundição lida hoje. Confirmar."
-  },
-  {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "Noites de Verão: Biquíni Cavadão e Léo Jaime (Morro da Urca)",
-   "data": "2026-11-28",
-   "motivo": "A página da Riotur lista as datas da série inteira (28/11, 4, 5, 12 e 19/12) sem dizer a noite desta atração."
-  },
-  {
-   "fonte": "FAGENDA_riotur",
    "titulo": "Noites de Verão: Sorriso Maroto, Toda Forma de Amor e DJ Tubarão (Morro da Urca)",
    "data": "2026-12-04",
    "motivo": "Riotur cita 4, 5, 12 e 19/12 (4/12 esgotado) sem dizer qual noite é desta atração."
@@ -317,12 +239,6 @@
    "titulo": "90's Festival 2026 (Morro da Urca)",
    "data": "2026-12-11",
    "motivo": "Sem hora e atrações 'em breve'; a página cita 11, 12, 18 e 19/12 e depois só 18 e 19/12."
-  },
-  {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "A Culpa é dos Amigos na Farmasi Arena",
-   "data": "2026-12-12",
-   "motivo": "Dia e hora confirmados (Farmasi + Riotur, 21h), mas nenhuma fonte da ronda diz o que é o espetáculo; sem base para sinopse."
   },
   {
    "fonte": "FAGENDA_riotur",
@@ -355,12 +271,6 @@
    "motivo": "Grátis, mas a Riotur manda 'consultar a programação' para os horários; LIESA só traz a manchete do calendário."
   },
   {
-   "fonte": "FAGENDA_visitrio",
-   "titulo": "Árvore da Lagoa (Árvore do Rio): inauguração",
-   "data": "2026-11-28",
-   "motivo": "Só o Visit Rio dá (28/11, a partir das 17h, no Lagoon, com Orquestra Petrobras Sinfônica e fogos); falta segunda fonte com dia, hora e lugar."
-  },
-  {
    "fonte": "FAGENDA_allevents",
    "titulo": "Edgar Allan Poe Speakeasy (Solar de Botafogo)",
    "data": "2027-01-09",
@@ -368,21 +278,9 @@
   },
   {
    "fonte": "FAGENDA_allevents",
-   "titulo": "Djonga (Fundição Progresso)",
-   "data": "2026-11-27",
-   "motivo": "só o AllEvents; nada no site da Fundição na ronda"
-  },
-  {
-   "fonte": "FAGENDA_allevents",
    "titulo": "Diogo Nogueira (Parque Madureira)",
    "data": "2026-12-02",
    "motivo": "só o AllEvents; nenhuma fonte oficial com esse show"
-  },
-  {
-   "fonte": "FAGENDA_allevents",
-   "titulo": "Rio Fantastik Festival 2026 (Casas Casadas)",
-   "data": "2026-11-26",
-   "motivo": "só o AllEvents; sem programação oficial na ronda"
   },
   {
    "fonte": "FPLAT_sympla",
@@ -427,22 +325,10 @@
    "motivo": "a data só aparece nas datas citadas da Riotur; confirmar"
   },
   {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "Dia Nacional do Samba na Cidade do Samba",
-   "data": "2026-11-28",
-   "motivo": "a data só aparece nas datas citadas da Riotur; confirmar"
-  },
-  {
    "fonte": "F066",
    "titulo": "Projeto Maravilha: Anna Bella Geiger",
    "data": "2027-01-14",
    "motivo": "a ArtRio não dá o ano; pode já ter acabado"
-  },
-  {
-   "fonte": "FPLAT_bilheteriadigital",
-   "titulo": "Pé no Chão – Balacobaco (Bohêmios de Irajá, 28/11)",
-   "data": "2026-11-28",
-   "motivo": "a fonte não dá o endereço"
   },
   {
    "fonte": "F092",
@@ -458,21 +344,9 @@
   },
   {
    "fonte": "PDF SMC 26/11–02/12",
-   "titulo": "Rio WebFest 2026 (Cidade das Artes)",
-   "data": "2026-11-27",
-   "motivo": "27 a 30/11 sem hora; o PDF dá R$ 60 a R$ 120 e, no texto, 'programação gratuita' (contraditório). Também mistura painéis, oficinas e eventos de mercado."
-  },
-  {
-   "fonte": "PDF SMC 26/11–02/12",
    "titulo": "Tempo Travesso (Centro Coreográfico, f-5d78dd59cd)",
    "data": "2026-12-02",
    "motivo": "PDF diz 19h, base (Sympla) diz 18h30; classificação 'XX' no PDF. Trabalho de conclusão de curso de Dança da UFRJ: conferir se cabe nos critérios."
-  },
-  {
-   "fonte": "PDF SMC 26/11–02/12",
-   "titulo": "Palco Leopoldina: Antes de Mim (Arena Dicró, f-87c5ee44d2)",
-   "data": "2026-11-28",
-   "motivo": "PDF diz 17h, base (Sympla) diz 22h; o texto fala em 'nossas alunas' (pode ser apresentação de escola de dança). Grátis, Livre."
   },
   {
    "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
@@ -485,6 +359,84 @@
    "titulo": "Clube do Livro (Espaço de Leitura Moacyr Teixeira, Areninha Sandra de Sá)",
    "data": "2026-12-01",
    "motivo": "Encontros semanais de 1º a 18/12 sem dia da semana nem hora."
+  },
+  {
+   "fonte": "F016",
+   "titulo": "Carioca da Gema: 12 shows de 1 a 18/12 (Pedro Alvorada, Samba de Lei, Andrezão do Cacique, Enzo Belmonte, Família Moadir, Alana Valentte, Turbilhão Carioca, Rennan Ribeiro, Samba d'Jorge, Dani Coimbra)",
+   "data": "2026-12-01",
+   "motivo": "a listagem da casa não dá a hora; as páginas de cada noite não vieram na ronda"
+  },
+  {
+   "fonte": "F063",
+   "titulo": "Série Interações – Natal pelo mundo (Salão Assyrio, 13/12)",
+   "data": "2026-12-13",
+   "motivo": "o texto da ronda corta antes do horário e do preço"
+  },
+  {
+   "fonte": "F088",
+   "titulo": "Big Bang, espetáculo infantil (Petrobras Futuros, 5 a 20/12)",
+   "data": "2026-12-05",
+   "motivo": "só o período; sem dias, hora nem preço"
+  },
+  {
+   "fonte": "FPLAT_bilheteriadigital",
+   "titulo": "Assucena e Catto (Caixa Cultural – Teatro Nelson Rodrigues, 9/12)",
+   "data": "2026-12-09",
+   "motivo": "a página traz o texto de outro espetáculo; sem a hora"
+  },
+  {
+   "fonte": "FAGENDA_riotur",
+   "titulo": "A Lira da Boca do Inferno – Gregório de Matos (CCJF 17h e Centro da Música Carioca 11h; 11 e 13/12)",
+   "data": "2026-12-11",
+   "motivo": "a Riotur não diz que data é em qual lugar"
+  },
+  {
+   "fonte": "F091",
+   "titulo": "Estação Claro Rio: Cine Bacante (1/12) e Clássicos Brasileiros Restaurados com Cavi Borges (2/12)",
+   "data": "2026-12-01",
+   "motivo": "a fonte não dá a hora nem o filme"
+  },
+  {
+   "fonte": "F097",
+   "titulo": "Cinemateca do MAM: sessão de 10/12 da mostra do cinema feminino (CCBB), Mostra de Cinema de Rua (9/12), sessões no Museu dos Povos Indígenas (2/12)",
+   "data": "2026-12-02",
+   "motivo": "programa ou hora cortados na ronda"
+  },
+  {
+   "fonte": "F092",
+   "titulo": "IMS: Alvorada de Glória (1/12) e Senzala Hi-Tech (5/12)",
+   "data": "2026-12-01",
+   "motivo": "o calendário do IMS mistura Rio e São Paulo; conferir a unidade"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Rede municipal de dezembro só com título: Chapeuzinho Vermelho, Madureira, Os Mamutes, Os Saltimbancos, Uma Noite na Broadway (Teatro Gonzaguinha); Gasparzinho (Jacob do Bandolim); Celebra Muda (Carlos Gomes); Cantata de Natal Orquestok (Centro da Música Carioca)",
+   "data": "2026-12-07",
+   "motivo": "pode ser apresentação de escola; conferir"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Teatros comerciais com título sem descrição: Pepperband e Times (Brigitte Blair), Fantasy – Uma Viagem Musical (Clara Nunes), Filho da Mãe (Miguel Falabella)",
+   "data": "2026-12-18",
+   "motivo": "não dá para saber o gênero nem o público pelo título"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "grupo 'cultural' da Sympla de 29/11: rodas de samba e bares (Samba Luiz Gama, Glorioso Cultural 7 e 17/12, Batuq 26/12 e 14/1, Pagode do Biro, Samba do Tijolinho e outros)",
+   "data": "2026-12-04",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FPLAT_ingresso",
+   "titulo": "O Santo Inquérito (EAD-USP, Teatro TotalEnergies, 2 e 3/12)",
+   "data": "2026-12-02",
+   "motivo": "montagem de escola de teatro: decidir se entra (regra das apresentações de alunos)"
+  },
+  {
+   "fonte": "FAGENDA_concerto",
+   "titulo": "Projeto Rio de Música – Concertos na Enseada (FGV, 3/12, alunos e professores)",
+   "data": "2026-12-03",
+   "motivo": "apresentação de alunos e professores: decidir se entra"
   }
  ]
 }
