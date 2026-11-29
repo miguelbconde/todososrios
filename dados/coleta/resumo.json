@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-11-28 19:49 UTC",
- "segundos": 177,
+ "feito_em": "2026-11-29 05:59 UTC",
+ "segundos": 181,
  "fontes": [
   {
    "ids": [
@@ -111,7 +111,7 @@
     "feed (10 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 31134,
+   "caracteres": 31066,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -150,7 +150,7 @@
     "feed (20 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 7825,
+   "caracteres": 7843,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -185,7 +185,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 42467,
+   "caracteres": 41820,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -201,7 +201,7 @@
     "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/cinemateca-do-mam-no-ccbb/"
    ],
-   "mencoes_de_data": 355,
+   "mencoes_de_data": 353,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -428,7 +428,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28468,
+   "caracteres": 28298,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -446,7 +446,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 235,
+   "mencoes_de_data": 231,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -611,14 +611,14 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 13 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 31341,
+   "caracteres": 28129,
    "url_final": "https://salaceciliameireles.rj.gov.br",
    "paginas": [
     "https://salaceciliameireles.rj.gov.br",
     "https://salaceciliameireles.rj.gov.br/programacao-2/",
-    "https://salaceciliameireles.rj.gov.br/programacao/colecoes/",
+    "https://salaceciliameireles.rj.gov.br/programacao/duo-gazzana/",
     "https://salaceciliameireles.rj.gov.br/programacao/teste-1-en/",
     "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versailles/",
     "https://salaceciliameireles.rj.gov.br/salas/sala-cecilia-meireles/",
@@ -627,10 +627,9 @@
     "https://salaceciliameireles.rj.gov.br/programacao/30-anos-da-academia-brasileira-de-literatura-de-cordel/",
     "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/",
     "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-do-conservatorio-de-musica-de-sydney/",
-    "https://salaceciliameireles.rj.gov.br/programacao/laura-valle-canta-porter/",
-    "https://salaceciliameireles.rj.gov.br/programacao/duo-gazzana/"
+    "https://salaceciliameireles.rj.gov.br/programacao/laura-valle-canta-porter/"
    ],
-   "mencoes_de_data": 310,
+   "mencoes_de_data": 288,
    "situacao": "coletada",
    "arquivo": "F051.txt"
   },
@@ -752,9 +751,29 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "recusou a visita (código 403)"
+   "degraus": [
+    "feed (1 itens)",
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 88038,
+   "url_final": "https://www.anitaschwartz.com.br/",
+   "paginas": [
+    "https://www.anitaschwartz.com.br/",
+    "https://www.anitaschwartz.com.br/exposicoes/",
+    "https://www.anitaschwartz.com.br/exposicoes/nuas-e-vestidas-de-cristina-salgado/",
+    "https://www.anitaschwartz.com.br/2026/10/save-the-date-quintal-de-rosana-palazyan/",
+    "https://www.anitaschwartz.com.br/2026/08/save-the-date-nuas-e-vestidas-de-cristina-saldago/",
+    "https://www.anitaschwartz.com.br/2026/04/luciano-figueiredo-inaugura-a-individual-por-toda-parte-escreverei-o-teu-nome/",
+    "https://www.anitaschwartz.com.br/2026/04/michelle-rosset-participa-da-exposicao-coletiva-espacotempo/",
+    "https://www.anitaschwartz.com.br/2026/04/veludo-exposicao-coletiva-abre-dia-14-04-2026-com-curadoria-de-ulisses-carrilho/",
+    "https://www.anitaschwartz.com.br/2026/03/cristina-salgado-inaugura-instalacao-no-octogono-da-pinacote-da-sao-paulo/",
+    "https://www.anitaschwartz.com.br/2026/02/marjo-mizumoto-inaugura-aonde-eu-queria-estar/",
+    "https://www.anitaschwartz.com.br/2025/11/apresentando-abertura-da-exposicao-gas-25-26/",
+    "https://www.anitaschwartz.com.br/2025/11/visita-guiada-com-pedro-valera/"
+   ],
+   "mencoes_de_data": 384,
+   "situacao": "coletada",
+   "arquivo": "F065.txt"
   },
   {
    "ids": [
@@ -768,7 +787,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 61937,
+   "caracteres": 61269,
    "url_final": "https://artrio.com",
    "paginas": [
     "https://artrio.com",
@@ -784,7 +803,7 @@
     "https://artrio.com/agenda-cultural/claraboia-e-portas-vilaseca-meia-luz-de-emilia-estrada",
     "https://artrio.com/agenda-cultural/cassia-bomeny-galeria-adrianna-eu"
    ],
-   "mencoes_de_data": 801,
+   "mencoes_de_data": 789,
    "situacao": "coletada",
    "arquivo": "F066.txt"
   },
@@ -800,12 +819,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 4020,
+   "caracteres": 3911,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 91,
+   "mencoes_de_data": 87,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -961,13 +980,12 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 50616,
+   "caracteres": 50044,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/638?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR",
@@ -975,9 +993,10 @@
     "https://casarobertomarinho.org.br/acontece/634?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/633?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/632?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/630?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/630?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/631?locale=pt-BR"
    ],
-   "mencoes_de_data": 659,
+   "mencoes_de_data": 658,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1173,7 +1192,7 @@
     "feed (7 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 36236,
+   "caracteres": 36127,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1191,7 +1210,7 @@
     "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/",
     "https://grupoestacao.com.br/filme/enfeiticadas-bem-vindos-a-hexe/"
    ],
-   "mencoes_de_data": 158,
+   "mencoes_de_data": 153,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1209,7 +1228,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 70810,
+   "caracteres": 70706,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1736,7 +1755,7 @@
     "feed (1 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 7305,
+   "caracteres": 7339,
    "url_final": "https://espacohall.com.br",
    "paginas": [
     "https://espacohall.com.br",
@@ -1845,12 +1864,11 @@
    "degraus": [
     "texto de 11 página(s)"
    ],
-   "caracteres": 80874,
+   "caracteres": 80460,
    "url_final": "https://qualistage.com.br",
    "paginas": [
     "https://qualistage.com.br",
     "https://qualistage.com.br/eventos",
-    "https://qualistage.com.br/evento/438/jorge-vercillo",
     "https://qualistage.com.br/evento/431/gipsy-kings-part-sidney-magal",
     "https://qualistage.com.br/evento/435/geriatricus",
     "https://qualistage.com.br/evento/441/ferrugem",
@@ -1858,9 +1876,10 @@
     "https://qualistage.com.br/evento/443/di-ferrero-e-thiago-castanho-e-marcao-britto-charlie-brown-jr",
     "https://qualistage.com.br/evento/424/rodrigo-teaser-data-extra-2",
     "https://qualistage.com.br/evento/426/jack-johnson",
-    "https://qualistage.com.br/evento/449/ballet-de-kiev"
+    "https://qualistage.com.br/evento/449/ballet-de-kiev",
+    "https://qualistage.com.br/evento/447/emicida"
    ],
-   "mencoes_de_data": 25,
+   "mencoes_de_data": 28,
    "situacao": "coletada",
    "arquivo": "F137.txt"
   },
@@ -1965,15 +1984,14 @@
     "Zona Oeste"
    ],
    "degraus": [
-    "texto de 13 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 25676,
+   "caracteres": 24079,
    "url_final": "https://teatrobangushopping.com.br",
    "paginas": [
     "https://teatrobangushopping.com.br",
     "https://teatrobangushopping.com.br/eventos",
     "https://teatrobangushopping.com.br/programacao",
-    "https://teatrobangushopping.com.br/evento/brincando-com-bento-e-toto",
     "https://teatrobangushopping.com.br/evento/melodrama",
     "https://teatrobangushopping.com.br/evento/rodrigo-santanna-mulheres-em-turbulencia",
     "https://teatrobangushopping.com.br/evento/bita-em-festa-dos-bichos",
@@ -1984,7 +2002,7 @@
     "https://teatrobangushopping.com.br/evento/evy-baddie-vai-tour",
     "https://teatrobangushopping.com.br/evento/show-da-jessica"
    ],
-   "mencoes_de_data": 142,
+   "mencoes_de_data": 131,
    "situacao": "coletada",
    "arquivo": "F181.txt"
   },
@@ -2033,7 +2051,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 59392,
+   "caracteres": 59926,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2051,7 +2069,7 @@
     "https://www.travessa.com.br/dvds/filmes",
     "https://www.travessa.com.br/dvds/show"
    ],
-   "mencoes_de_data": 68,
+   "mencoes_de_data": 61,
    "situacao": "coletada",
    "arquivo": "F189.txt"
   },
@@ -2324,7 +2342,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5280,
+   "caracteres": 5275,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",

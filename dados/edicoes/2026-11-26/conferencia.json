@@ -144,22 +144,6 @@
    "resolucao": "Corrigido: a nota estava errada; o endereço consta na fonte e entrou no trecho."
   },
   {
-   "id": "f-c6b14b6989",
-   "titulo": "Rosana Palazyan: Quintal",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "'conviveu' no lugar de 'conversou durante a preparação da mostra'",
-   "resolucao": "Corrigido: sinopse e trecho seguem a fonte."
-  },
-  {
-   "id": "f-c6b14b6989",
-   "titulo": "Rosana Palazyan: Quintal",
-   "campo": "cartaz.fim",
-   "veredito": "duvida",
-   "detalhe": "galeria diz 28/11, Arte que Acontece diz 26/11",
-   "resolucao": "Mantido: 28/11, data da fonte oficial (galeria)."
-  },
-  {
    "id": "f-d85692266b",
    "titulo": "Tainan Cabral: Armadilhas no Paraíso",
    "campo": "sinopse",
@@ -181,14 +165,6 @@
    "campo": "areas",
    "veredito": "duvida",
    "detalhe": "A fonte não diz o gênero; Teatro presumido pelo palco.",
-   "resolucao": ""
-  },
-  {
-   "id": "f-c21b141a4f",
-   "titulo": "1ª Mostra de Artes de Terreiro Os Ciclomáticos",
-   "campo": "areas",
-   "veredito": "duvida",
-   "detalhe": "A fonte não detalha a programação; Teatro é suposição.",
    "resolucao": ""
   },
   {
@@ -256,22 +232,6 @@
    "resolucao": "Mantido: é o endereço da quadra da escola, já usado em outras fichas."
   },
   {
-   "id": "f-82d5149dfc",
-   "titulo": "Forró de Pife Descalço",
-   "campo": "endereco",
-   "veredito": "duvida",
-   "detalhe": "O endereço da Sympla é Rua Sá Ferreira, Copacabana, mas as coordenadas apontam para a Zona Oeste.",
-   "resolucao": "Mantido: segui o endereço escrito."
-  },
-  {
-   "id": "f-c8546d5963",
-   "titulo": "Quintal da Magia e Délcio Luiz",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
    "id": "f-74efc97d70",
    "titulo": "Canela de Velho no Quintal de Benfica: homenagem a Oxum",
    "campo": "sinopse",
@@ -294,14 +254,6 @@
    "veredito": "nao_encontrado",
    "detalhe": "A Sympla não dava o bairro do Mocamba Livre.",
    "resolucao": "Corrigido: Rua do Livramento, 98, Gamboa (informado pela coordenação editorial)."
-  },
-  {
-   "id": "f-af2f73c61f",
-   "titulo": "Orquestra Forte de Copacabana",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "'Big band' não está na fonte.",
-   "resolucao": "Corrigido: tirado 'big band'."
   },
   {
    "id": "f-181efa9e0b",
@@ -424,22 +376,6 @@
    "resolucao": "Corrigido: sinopse só com o que a fonte diz."
   },
   {
-   "id": "f-543be3e01a",
-   "titulo": "Quintal da VP: roda de samba do Papo de Quintal na rua",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Afirmação além da fonte.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
-   "id": "f-a239d37d31",
-   "titulo": "ATO 021 – 4ª edição: Atos da Noite (Circo no Ato)",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Afirmação além da fonte.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
    "id": "f-3d33915b69",
    "titulo": "Baile Charme Essência Black",
    "campo": "sinopse",
@@ -494,14 +430,6 @@
    "veredito": "diverge",
    "detalhe": "Afirmação além da fonte.",
    "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
-   "id": "f-fc28817220",
-   "titulo": "Clássicos do Brasil: Alceu Valença, Maria Bethânia e Vanessa da Mata",
-   "campo": "preco_texto",
-   "veredito": "duvida",
-   "detalhe": "Página da bilheteria mostra 'TÉRMINO DAS VENDAS ONLINE'.",
-   "resolucao": "Mantido: é contagem regressiva para o fim da venda online; preços e lotes seguem à venda."
   },
   {
    "id": "f-049eaa80c8",
@@ -773,14 +701,6 @@
    "campo": "sessoes",
    "veredito": "diverge",
    "detalhe": "o PDF diz sábados e domingos às 11h; a Sympla, sexta e sábado às 20h e domingo às 19h",
-   "resolucao": "Mantido: horário da Sympla (decisão da coordenação editorial de 26/11: em conflito de horário, vale a Sympla, salvo hora padrão)"
-  },
-  {
-   "id": "f-c21b141a4f",
-   "titulo": "Ciclomáticos",
-   "campo": "sessoes.hora",
-   "veredito": "diverge",
-   "detalhe": "28/11: o PDF diz 19h, a Sympla 18h",
    "resolucao": "Mantido: horário da Sympla (decisão da coordenação editorial de 26/11: em conflito de horário, vale a Sympla, salvo hora padrão)"
   },
   {

@@ -1,20 +1,6 @@
 {
  "criterios_versao": "2026-11-15",
  "dias": {
-  "2026-11-28": [
-   {
-    "id": "f-8d7f1ac2c1",
-    "porque": "Os Gilsons no palco público de Madureira."
-   },
-   {
-    "id": "f-aa1e08f5a1",
-    "porque": "Três rodas de samba ao ar livre na Praça Marechal Âncora."
-   },
-   {
-    "id": "f-474fbba1fc",
-    "porque": "Fim de semana do Festival Arpoarte, no Píer Mauá."
-   }
-  ],
   "2026-11-29": [
    {
     "id": "f-37698fe132",
@@ -873,6 +859,13 @@
     "porque": "Em Centro.",
     "automatico": true
    }
+  ],
+  "2027-01-28": [
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
   ]
  },
  "mes": [
@@ -903,7 +896,6 @@
   {
    "titulo": "Clássicos do Brasil",
    "ids": [
-    "f-fc28817220",
     "f-049eaa80c8",
     "f-1d861140a7",
     "f-cb7d616a7a"
@@ -963,6 +955,7 @@
   "2027-01-24",
   "2027-01-25",
   "2027-01-26",
-  "2027-01-27"
+  "2027-01-27",
+  "2027-01-28"
  ]
 }
