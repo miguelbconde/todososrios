@@ -1,7 +1,7 @@
 // Todos os Rios — funcionamento como aplicativo (sem rastreadores, nada de terceiros).
 // Páginas: busca sempre a versão mais nova na rede; sem sinal, mostra a última edição guardada no aparelho.
 // Ícones e manifesto: guardados no aparelho. Calendários (.ics) e dados abertos passam direto, sem guardar.
-const VERSAO = "todososrios-v1";
+const VERSAO = "todososrios-v2";
 const BASICO = ["./", "en/", "es/", "manifest.webmanifest", "icones/icone-192.png", "icones/icone-512.png", "icones/icone-180.png", "icones/icone-32.png"];
 
 self.addEventListener("install", (ev) => {

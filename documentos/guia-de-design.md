@@ -1,6 +1,8 @@
 # Guia de design — Todos os Rios
 
-*Em 19/11/2026 o projeto trocou o nome provisório Largo por Todos os Rios. As referências abaixo a "Largo" e ao "Mar Largo" são da fase anterior e ficam como registro; a marca atual está descrita em "Marca Todos os Rios", na seção 4.*
+*Em 19/11/2026 o projeto trocou o nome provisório Largo por Todos os Rios. As referências abaixo a "Largo" e ao "Mar Largo" são da fase anterior e ficam como registro.*
+
+**Em vigor desde 29/11/2026: a nova identidade da seção 10 (marca, ícone, paleta, modo escuro e eventos). Ela substitui a marca, a paleta e o ícone descritos nas seções 4, 7 e 8.**
 versão 1.1 · 19/11/2026 · **Site: Estudo F (modo claro e modo escuro, com botão) mais linha sinuosa e dia selecionado em forma orgânica (G1)**
 
 Este guia orienta qualquer trabalho futuro na aparência do site. Ele registra de onde vem a linguagem visual, o que aproveitamos de cada referência e o que fica de fora. Deve ser lido antes de qualquer mudança de layout.
@@ -387,3 +389,50 @@ Motivo: com a programação maior (cem atividades num sábado), a lista virou um
 - **"Já começaram" recolhido.** Hoje, o que começou há mais de uma hora sai da lista e vira uma linha no alto ("24 atividades já começaram · Ver ▾"). Aberta, mostra esses eventos apagados e, em seguida, a faixa laranja "A partir de agora". A contagem diz "73 atividades a seguir · 97 no dia".
 - **Marcador de leitura.** No celular, quando a faixa de dias fica presa no topo, ganha uma linha embaixo com a hora em que a pessoa está, quantas atividades já passaram pela tela ("21h · 72 de 73") e uma barrinha que enche. No computador, uma linha azul fina no alto da janela faz o mesmo papel.
 - **Fim da lista.** Um fio grosso fecha o dia: "Fim da programação de hoje · 97 atividades" e o botão "Ver amanhã →".
+
+## 10. Nova identidade (29/11/2026, aplicada ao site no mesmo dia)
+
+Motivo: sites feitos com IA estão ficando parecidos entre si (fundo creme, título em serifa, ponto colorido no logo), e o Todos os Rios tinha essa cara. Estudos e caminhos descartados: documento do Projeto `estudos-k-paleta-e-marca.md` e tela de estudos no claude.ai ("Todos os Rios — estudos de paleta e marca").
+
+**Marca.** "todos os rios" em Gabarito 800, minúsculas, letras apertadas (−0,045 em), sem símbolo e sem ponto.
+- **Modo claro:** "todos os" em preto #111111, "rios" em laranja-fechado #d97706 e, sob "rios", uma onda em azul de água rasa #2a8bd8.
+- **Modo escuro:** "todos os" #e8eaed, "rios" #f59e0b e onda #5ab0ef.
+- **Regra:** o azul existe só na onda da marca e do ícone, nunca na interface.
+
+**Ícone.** Fundo branco, "rios" laranja #d97706 e onda azul #2a8bd8.
+- "rios" vem convertido em desenho vetorial a partir da Gabarito, para não depender da fonte instalada.
+- No ícone de 32 px, a onda fica mais grossa, para não sumir.
+- Há versão "maskable" (com margem para os recortes redondos do Android).
+- Arquivos em `docs/icones/`.
+
+**Paleta, modo claro.**
+- **Fundo e cartões:** fundo branco #ffffff; caixas #f5f5f5; cartões brancos com borda #dcdcdc.
+- **Texto:** texto, horas, seção e links em #111111; texto secundário #5c5c5c (6,1:1).
+- **Laranja #ffc83d (o do MigShow), só como forma, sempre com letra preta:** dia selecionado, etiqueta "A boa", fio de 3 px sob "A boa de hoje" e botão "Adicionar à agenda". Nunca é cor de letra sobre branco (1,55:1).
+- **"Grátis":** etiqueta preta cheia com letra branca; volta a ser a etiqueta mais forte da ficha.
+
+**Modo escuro "noite azulada".**
+- **Fundo:** #111820, com caixas e cartões #1a2430 e linhas #273445. Nada de preto puro, que faz o texto "brilhar" e cansa.
+- **Texto:** #e8eaed (14,8:1); secundário #a3adb8 (7,9:1).
+- **Laranja:** o mesmo #ffc83d; aqui também serve de cor de letra (seção, links), com 11,5:1.
+- **"Grátis":** inverte para etiqueta clara com letra escura.
+
+**Eventos no modelo do MigShow.** A coordenação editorial achou a leitura do MigShow mais agradável.
+- **Hora:** numa coluna fixa à esquerda de cada evento.
+- **Linha de cima:** seção em caixa-alta pequena, seguida de "Na rua" e das etiquetas "grátis" e "A boa".
+- **Título** em Gabarito 800, 18 px (20 px no computador).
+- **Linha de serviço** em cinza: lugar, bairro, preço (quando a fonte informa) e classificação.
+- **Sinopse curta** em itálico. Nos destaques, no lugar dela, vai o "por que ir" da redação; a sinopse passa para o detalhe.
+- **Na lista do dia:** as faixas de hora viram Manhã, Tarde e Noite. "A boa" aparece também na lista, no seu horário, em cartão com borda e etiqueta.
+- **Cartões:** "A boa de hoje" e as boas do mês usam cartão com borda fina, sem a barra lateral.
+- **Fios:** fio fino entre os eventos.
+- **Fica de fora:** o ponto antes de "A boa de hoje".
+- **Linha sinuosa:** sob o cabeçalho e as seções continua, em cinza discreto.
+
+**Mudam decisões anteriores:**
+- marca empilhada com "Rios." em serifa;
+- paleta da paisagem (areia, mar, sol);
+- etiqueta de preço popular colorida (o preço agora vai por extenso na linha de serviço);
+- classificação só no detalhe;
+- faixas de hora na lista (28/11).
+
