@@ -5,7 +5,7 @@
   "fim": "2027-01-28",
   "titulo": "Programação de hoje até 28 de janeiro de 2027"
  },
- "atualizado_em": "2026-11-29T03:34-03:00",
+ "atualizado_em": "2026-11-29T05:51-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1632,6 +1632,40 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-05",
+    "fim": "2027-02-14",
+    "horario": "Abertura no sábado, 5/12, às 10h"
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Ar Livre: Artes Visuais",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "EAV Parque Lage",
+   "endereco": "Rua Jardim Botânico, 414",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Mais de 70 artistas ocupam a Escola de Artes Visuais do Parque Lage numa exposição que aproxima arte contemporânea e natureza.",
+   "fonte": "Site da EAV Parque Lage (ronda de 29/11)",
+   "link": "https://eavparquelage.rj.gov.br/acontece",
+   "id": "f-caa5104c81",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "More than 70 artists take over the Parque Lage School of Visual Arts in an exhibition that brings contemporary art and nature together.",
+   "sinopse_es": "Más de 70 artistas ocupan la Escuela de Artes Visuales del Parque Lage en una exposición que acerca el arte contemporáneo y la naturaleza.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-09-15",
     "fim": "2027-02-28",
     "horario": ""
@@ -1793,6 +1827,40 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Exhibition by Fernanda Gomes at Carpintaria, the Fortes D'Aloia & Gabriel gallery space in Rio, in Jardim Botânico.",
    "sinopse_es": "Exposición de Fernanda Gomes en Carpintaria, el espacio de la galería Fortes D'Aloia & Gabriel en Río, en Jardim Botânico.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-03",
+    "fim": "2026-12-05",
+    "horario": "Abertura na quinta, 3/12, às 18h; até sábado, 5/12, 19h"
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Virunduns",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "EAV Parque Lage",
+   "endereco": "Rua Jardim Botânico, 414",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Mostra de videoarte que investiga os desencontros entre intenção e interpretação, por três dias na EAV Parque Lage.",
+   "fonte": "Site da EAV Parque Lage (ronda de 29/11)",
+   "link": "https://eavparquelage.rj.gov.br/acontece",
+   "id": "f-fc4636308c",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A video art show investigating the mismatches between intention and interpretation, for three days at EAV Parque Lage.",
+   "sinopse_es": "Muestra de videoarte que investiga los desencuentros entre intención e interpretación, durante tres días en la EAV Parque Lage.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -3389,6 +3457,42 @@
    "sinopse_en": "\"Três Porquinhos Contra o Lobo Mau\" at Teatro Henriqueta Brieba, in Tijuca Tênis Clube, until November 29.",
    "sinopse_es": "\"Três Porquinhos Contra o Lobo Mau\" en el Teatro Henriqueta Brieba, en el Tijuca Tênis Clube, hasta el 29 de noviembre.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-11-29",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "BAIAFRO: as origens do afro-futurismo no Acervo Djalma Corrêa",
+   "areas": [
+    "Cinema",
+    "Música"
+   ],
+   "local": "MAM Rio",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Sessão na Cinemateca do MAM com materiais audiovisuais restaurados do Acervo Djalma Corrêa (Coleção Baiafro), entrevistas com o Grupo Baiafro e trechos de espetáculos em homenagem a Djalma Corrêa, seguida de conversa.",
+   "fonte": "Site da Cinemateca do MAM (ronda de 29/11)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "id": "f-3ccee5f520",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A session at the MAM Cinemateca with restored audiovisual material from the Djalma Corrêa Archive (Baiafro Collection), interviews with the Baiafro group and excerpts of tribute performances, followed by a talk.",
+   "sinopse_es": "Sesión en la Cinemateca del MAM con materiales audiovisuales restaurados del Acervo Djalma Corrêa (Colección Baiafro), entrevistas con el Grupo Baiafro y fragmentos de espectáculos en homenaje, seguida de conversación.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -5465,6 +5569,41 @@
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Jota.Pê",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Sesc Ginástico",
+   "endereco": "Av. Graça Aranha, 187",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Jota.pê apresenta no Teatro Sesc Ginástico o show da nova fase da carreira, que amplia sua sonoridade e seu trabalho visual.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/jotape",
+   "id": "f-bc8f8c495d",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Jota.pê presents at Teatro Sesc Ginástico the show from the new phase of his career, which broadens his sound and visual work.",
+   "sinopse_es": "Jota.pê presenta en el Teatro Sesc Ginástico el show de la nueva fase de su carrera, que amplía su sonoridad y su trabajo visual.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-01",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
@@ -5828,6 +5967,41 @@
    "sessoes": [
     {
      "data": "2026-12-02",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Bonde da História: Misericórdia, o bairro que o Rio esqueceu",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Museu Histórico Nacional (MHN)",
+   "endereco": "Praça Marechal Âncora, s/nº",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Passeio mediado e gratuito, sem inscrição, sobre a geografia perdida da cidade, com foco no antigo bairro da Misericórdia e nas mudanças entre o Morro do Castelo e a Praia da Piaçava, paisagem de que o Museu Histórico Nacional é testemunha.",
+   "fonte": "Site do Museu Histórico Nacional (ronda de 29/11)",
+   "link": "https://mhn.museus.gov.br/dia-2-de-dezembro-tem-bonde-da-historia/",
+   "id": "f-c6412289e5",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A free guided walk, no registration needed, on the city's lost geography, focusing on the old Misericórdia neighbourhood and the changes between Morro do Castelo and Praia da Piaçava, a landscape the Museu Histórico Nacional bears witness to.",
+   "sinopse_es": "Paseo mediado y gratuito, sin inscripción, sobre la geografía perdida de la ciudad, centrado en el antiguo barrio de la Misericórdia y en los cambios entre el Morro do Castelo y la Praia da Piaçava, paisaje del que el Museu Histórico Nacional es testigo.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-02",
      "hora": "12:00"
     }
    ],
@@ -5926,6 +6100,81 @@
    "sinopse_en": "A meeting on relationships without violence, men's education, women's autonomy and self-care, at Centro Cultural da Justiça Federal.",
    "sinopse_es": "Encuentro sobre relaciones sin violencia, educación de los hombres, autonomía femenina y autocuidado, en el Centro Cultural da Justiça Federal.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-02",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada às 9h do dia da sessão, na bilheteria ou no site)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB",
+   "areas": [
+    "Cinema"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mostra com curadoria de Hernani Heffner e Maria Rita Nepomuceno sobre o cinema de realizadoras brasileiras desde o fim dos anos 1960: filmes de Helena Solberg, Tetê Moraes, Eunice Gutman, Ana Carolina, Norma Bengell e outras, sobre trabalho, corpo, política e reforma agrária.",
+   "fonte": "Site da Cinemateca do MAM (ronda de 29/11)",
+   "link": "https://mam.rio/cinemateca/cinemateca-no-ccbbrj/",
+   "id": "f-72955bbd16",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A programme curated by Hernani Heffner and Maria Rita Nepomuceno on films by Brazilian women directors since the late 1960s: works by Helena Solberg, Tetê Moraes, Eunice Gutman, Ana Carolina, Norma Bengell and others, on work, the body, politics and land reform.",
+   "sinopse_es": "Muestra con curaduría de Hernani Heffner y Maria Rita Nepomuceno sobre el cine de realizadoras brasileñas desde fines de los años 1960: películas de Helena Solberg, Tetê Moraes, Eunice Gutman, Ana Carolina, Norma Bengell y otras, sobre trabajo, cuerpo, política y reforma agraria.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -6536,6 +6785,69 @@
     {
      "data": "2026-12-03",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "À(e)spera",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Sesc Copacabana",
+   "endereco": "Rua Domingos Ferreira, 160",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo de dança contemporânea que propõe uma reflexão sobre os direitos das mulheres em tempos de retrocesso.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/aespera",
+   "id": "f-20f6238efb",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A contemporary dance piece reflecting on women's rights in times of setbacks.",
+   "sinopse_es": "Espectáculo de danza contemporánea que propone una reflexión sobre los derechos de las mujeres en tiempos de retroceso.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 25",
@@ -6573,6 +6885,41 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "R$ 40 (inteira) / R$ 20 (meia)",
+   "preco_min": 20,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Local acessível para cadeirantes",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Canções brasileiras e italianas – Série Interações",
+   "areas": [
+    "Música"
+   ],
+   "local": "Theatro Municipal do Rio de Janeiro – Salão Assyrio",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "O tenor Ilem Vargas e o pianista Leandro Turano interpretam canções brasileiras e italianas no Salão Assyrio, na série que convida a plateia a participar. Cerca de uma hora de duração.",
+   "fonte": "Site do Theatro Municipal (ronda de 29/11)",
+   "link": "https://feverup.com/m/859059",
+   "id": "f-25487ab9ea",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Tenor Ilem Vargas and pianist Leandro Turano perform Brazilian and Italian songs in the Salão Assyrio, in a series that invites the audience to take part. About one hour long.",
+   "sinopse_es": "El tenor Ilem Vargas y el pianista Leandro Turano interpretan canciones brasileñas e italianas en el Salão Assyrio, en la serie que invita al público a participar. Cerca de una hora de duración.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -6597,6 +6944,76 @@
    "entrou_em": "2026-11-23",
    "sinopse_en": "Saulo Ligo and André Bertini present \"Abênça\" at Casa do Choro, downtown.",
    "sinopse_es": "Saulo Ligo y André Bertini presentan \"Abênça\" en la Casa do Choro, en el Centro.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Macacos",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Espetáculo sobre a estruturação do racismo no Brasil: a partir do relato de um homem negro diante do xingamento que dá nome à peça, percorre a história do país até os relatos de mães de jovens negros presos ou mortos pela polícia.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/macacos2026macacos",
+   "id": "f-6123349553",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A play about the structuring of racism in Brazil: starting from the account of a Black man confronting the insult that gives the piece its name, it runs through the country's history up to the testimonies of mothers of young Black men imprisoned or killed by the police.",
+   "sinopse_es": "Espectáculo sobre la estructuración del racismo en Brasil: a partir del relato de un hombre negro ante el insulto que da nombre a la obra, recorre la historia del país hasta los relatos de madres de jóvenes negros presos o muertos por la policía.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Vozerê",
+   "areas": [
+    "Música"
+   ],
+   "local": "Sesc Ramos",
+   "endereco": "Rua Teixeira Franco, 38",
+   "bairro": "Ramos",
+   "regiao": "Zona Norte",
+   "sinopse": "Show no Sesc Ramos que parte dos avanços tecnológicos, da inteligência artificial e das crises globais e climáticas para pensar os limites do que é possível para a humanidade.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/vozeresescramos",
+   "id": "f-7e74b91103",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A concert at Sesc Ramos that starts from technological advances, artificial intelligence and global and climate crises to reflect on the limits of what is possible for humanity.",
+   "sinopse_es": "Show en el Sesc Ramos que parte de los avances tecnológicos, la inteligencia artificial y las crisis globales y climáticas para pensar los límites de lo posible para la humanidad.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -8258,6 +8675,86 @@
    "sessoes": [
     {
      "data": "2026-12-05",
+     "hora": "09:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sábado Musical com Jubarte – Uma Viagem pelo Brasil",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Projeto de arte e educação musical para bebês, crianças e adultos, numa manhã de canções pelo Brasil na EcoVilla Ri Happy.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/sabado-musical-com-jubarte-uma-viagem-pelo-brasil",
+   "id": "f-cd5736cab1",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "An art and music education project for babies, children and adults, in a morning of songs from across Brazil at EcoVilla Ri Happy.",
+   "sinopse_es": "Proyecto de arte y educación musical para bebés, niños y adultos, en una mañana de canciones por Brasil en EcoVilla Ri Happy.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "11:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "11:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Dingo Béu e o Elfo Maluco",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Aventura musical de Natal: o Elfo Maluco perdeu o prazo para virar entregador oficial de presentes, e os elfos da Fábrica de Natal, com a ajuda das crianças da plateia, tentam realizar o sonho do amigo.",
+   "fonte": "Site da EcoVilla Ri Happy",
+   "link": "https://www.ingresso.com/espetaculos/dingo-beu-e-o-elfo-maluco",
+   "id": "f-438a649c4e",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A Christmas musical adventure: the Crazy Elf missed the deadline to become an official present deliverer, and the elves of the Christmas Factory, helped by the children in the audience, try to make their friend's dream come true.",
+   "sinopse_es": "Aventura musical de Navidad: el Elfo Loco perdió el plazo para ser repartidor oficial de regalos, y los elfos de la Fábrica de Navidad, con la ayuda de los niños del público, intentan cumplir el sueño del amigo.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
      "hora": "11:00"
     },
     {
@@ -9684,6 +10181,41 @@
    "sessoes": [
     {
      "data": "2026-12-08",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "\"Poema Sujo\", de Ferreira Gullar – com Antonio Carlos Secchin",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Academia Brasileira de Letras (ABL)",
+   "endereco": "Av. Presidente Wilson, 203",
+   "bairro": "Centro (Castelo)",
+   "regiao": "Centro",
+   "sinopse": "Encontro na ABL dedicado ao \"Poema Sujo\", de Ferreira Gullar, com coordenação do acadêmico Antonio Carlos Secchin. Inscrição pelo site da Academia.",
+   "fonte": "Site da ABL (ronda de 29/11)",
+   "link": "https://academia.org.br/eventos",
+   "id": "f-aa1e2464cb",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A session at the ABL devoted to Ferreira Gullar's \"Poema Sujo\", coordinated by academician Antonio Carlos Secchin. Registration on the Academy's website.",
+   "sinopse_es": "Encuentro en la ABL dedicado al \"Poema Sujo\", de Ferreira Gullar, coordinado por el académico Antonio Carlos Secchin. Inscripción en el sitio de la Academia.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-08",
      "hora": "19:00"
     }
    ],
@@ -9925,6 +10457,41 @@
    "entrou_em": "2026-11-25",
    "sinopse_en": "UFRJ's Pre-Choir, Children's Choir and Youth Choir give a Christmas concert at the Candelária Church. Free admission.",
    "sinopse_es": "El Pre-Coro, el Coro Infantil y el Coro Infantojuvenil de la UFRJ ofrecen un concierto de Navidad en la Iglesia de la Candelária. Entrada libre.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Entrada franca",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Orquestra Sinfônica Brasileira – Concertos na Enseada, edição de Natal",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural FGV",
+   "endereco": "Praia de Botafogo, 186",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "A Orquestra Sinfônica Brasileira toca na edição de Natal da série Concertos na Enseada, no Centro Cultural FGV, em Botafogo, com entrada franca.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-09",
+   "id": "f-d7a9fab080",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The Orquestra Sinfônica Brasileira plays the Christmas edition of the Concertos na Enseada series at Centro Cultural FGV, in Botafogo, with free admission.",
+   "sinopse_es": "La Orquestra Sinfônica Brasileira toca en la edición navideña de la serie Concertos na Enseada, en el Centro Cultural FGV, en Botafogo, con entrada libre.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -11876,11 +12443,15 @@
     {
      "data": "2026-12-12",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
     }
    ],
-   "preco_texto": "a partir de R$ 56,40",
-   "preco_min": 56.4,
-   "preco_max": 56.4,
+   "preco_texto": "a partir de R$ 38,40",
+   "preco_min": 38.4,
+   "preco_max": 38.4,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -11900,9 +12471,10 @@
    "link": "https://feverup.com/m/651376",
    "id": "f-ff7d8023dc",
    "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-29",
    "sinopse_en": "A string quartet plays MPB classics in a candlelit space at Museu do Amanhã. It is a tribute concert, with no ties to the artists.",
    "sinopse_es": "Un cuarteto de cuerdas toca clásicos de la MPB en un espacio iluminado por velas, en el Museu do Amanhã. Es un concierto tributo, sin vínculo con los artistas.",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -12231,11 +12803,15 @@
     {
      "data": "2026-12-13",
      "hora": "16:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "16:00"
     }
    ],
-   "preco_texto": "a partir de R$ 51,20",
-   "preco_min": 51.2,
-   "preco_max": 51.2,
+   "preco_texto": "a partir de R$ 49,35",
+   "preco_min": 49.35,
+   "preco_max": 49.35,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -12255,6 +12831,7 @@
    "link": "https://feverup.com/m/111570",
    "id": "f-ace70f183f",
    "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-29",
    "sinopse_en": "A concert of Vivaldi's \"As Quatro Estações\" (The Four Seasons) in a candlelit space at Museu do Amanhã. It is a tribute concert, with no ties to the artists.",
    "sinopse_es": "Concierto con \"As Quatro Estações\" (Las cuatro estaciones), de Vivaldi, en un espacio iluminado por velas, en el Museu do Amanhã. Es un concierto tributo, sin vínculo con los artistas.",
    "faixa": "ate80",
@@ -12539,6 +13116,41 @@
    "sinopse_en": "Quarteto Maogani welcomes Daniel Migliavacca at Casa do Choro, as part of the Festival Radamés Gnattali 120.",
    "sinopse_es": "El Quarteto Maogani recibe a Daniel Migliavacca en la Casa do Choro, dentro del Festival Radamés Gnattali 120.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Entrada franca",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Candlelight na Esplanada – Concertos na Enseada, edição de Natal",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural FGV",
+   "endereco": "Praia de Botafogo, 186",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Concerto da série Candlelight na esplanada do Centro Cultural FGV, em Botafogo, dentro da edição de Natal da série Concertos na Enseada, com entrada franca.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-15",
+   "id": "f-5353a763c7",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A Candlelight series concert on the esplanade of Centro Cultural FGV, in Botafogo, part of the Christmas edition of the Concertos na Enseada series, with free admission.",
+   "sinopse_es": "Concierto de la serie Candlelight en la explanada del Centro Cultural FGV, en Botafogo, dentro de la edición navideña de la serie Concertos na Enseada, con entrada libre.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -13596,6 +14208,41 @@
    "sinopse_en": "Fidelisx and Evy perform the launch show \"VVM\" at Areninha Cultural João Bosco, in Vista Alegre.",
    "sinopse_es": "Fidelisx y Evy presentan el espectáculo de lanzamiento \"VVM\" en la Areninha Cultural João Bosco, en Vista Alegre.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 44,80",
+   "preco_min": 44.8,
+   "preco_max": 44.8,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Candlelight: Tributo a Chris Cornell",
+   "areas": [
+    "Música"
+   ],
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas apresenta novos arranjos de canções de Chris Cornell, à luz de velas, no Museu do Amanhã. Concerto-tributo, sem ligação com o artista ou seu espólio.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/771785",
+   "id": "f-f945e7f7dd",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A string quartet plays new arrangements of Chris Cornell songs by candlelight at the Museu do Amanhã. A tribute concert, with no connection to the artist or his estate.",
+   "sinopse_es": "Un cuarteto de cuerdas presenta nuevos arreglos de canciones de Chris Cornell, a la luz de las velas, en el Museu do Amanhã. Concierto tributo, sin vínculo con el artista ni con su patrimonio.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -15422,6 +16069,73 @@
     },
     {
      "data": "2027-01-17",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Feliz Ano Velho – O Musical",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Primeira versão musical do romance autobiográfico de Marcelo Rubens Paiva, com direção de Gustavo Barchilon e adaptação de Marília Toledo, embalada por canções dos anos 80 de Legião Urbana, Titãs, Lulu Santos e Barão Vermelho.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/feliz-ano-velho-o-musical",
+   "id": "f-3efac883d1",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The first musical version of Marcelo Rubens Paiva's autobiographical novel, directed by Gustavo Barchilon and adapted by Marília Toledo, set to 1980s songs by Legião Urbana, Titãs, Lulu Santos and Barão Vermelho.",
+   "sinopse_es": "Primera versión musical de la novela autobiográfica de Marcelo Rubens Paiva, con dirección de Gustavo Barchilon y adaptación de Marília Toledo, al ritmo de canciones de los años 80 de Legião Urbana, Titãs, Lulu Santos y Barão Vermelho.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
      "hora": "19:30"
     },
     {
@@ -15890,6 +16604,41 @@
    "sinopse_en": "The group The Beast Experience, with singer Raphael Mendes, performs an Iron Maiden tribute with orchestra, sets and costumes.",
    "sinopse_es": "El grupo The Beast Experience, con el vocalista Raphael Mendes, hace un tributo a Iron Maiden con orquesta, escenografía y vestuario.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Viver é Melhor que Sonhar: Uma Celebração a Belchior",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Espetáculo musical em homenagem a Belchior, com sucessos de discos como \"Alucinação\" e \"Coração Selvagem\" e recriação da atmosfera dos anos 1970.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/uma-celebracao-a-belchior",
+   "id": "f-ccd8741365",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A musical tribute to Belchior, with hits from albums such as \"Alucinação\" and \"Coração Selvagem\" and a recreation of the 1970s atmosphere.",
+   "sinopse_es": "Espectáculo musical en homenaje a Belchior, con éxitos de discos como \"Alucinação\" y \"Coração Selvagem\" y la recreación de la atmósfera de los años 1970.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -16388,6 +17137,76 @@
    "entrou_em": "2026-11-25",
    "sinopse_en": "Projeto Teatro Nômade celebrates ten years at Regi Sabor Cozinha, downtown, from 2 pm to 8 pm.",
    "sinopse_es": "El Projeto Teatro Nômade celebra diez años en el Regi Sabor Cozinha, en el Centro, de las 14 h a las 20 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "U2 One Love & Orquestra",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Tributo ao U2 com mais de duas décadas de estrada divide o palco com músicos de orquestra, em novos arranjos para canções de diferentes fases da banda irlandesa.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/tributo-u2-one-love-orquestra",
+   "id": "f-686ba32d28",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A U2 tribute band with more than two decades on the road shares the stage with orchestral musicians, in new arrangements of songs from different phases of the Irish band.",
+   "sinopse_es": "Tributo a U2 con más de dos décadas de carrera comparte el escenario con músicos de orquesta, en nuevos arreglos para canciones de distintas fases de la banda irlandesa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Laila Garin canta Elis e Piaf",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Laila Garin apresenta no Teatro Riachuelo um show com canções de Elis Regina e Edith Piaf.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/laila-garin-canta-elis-e-piaf",
+   "id": "f-ff05a0ddda",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Laila Garin presents at Teatro Riachuelo a show with songs by Elis Regina and Edith Piaf.",
+   "sinopse_es": "Laila Garin presenta en el Teatro Riachuelo un show con canciones de Elis Regina y Edith Piaf.",
    "faixa": "nao_informado",
    "status": "conferido"
   },

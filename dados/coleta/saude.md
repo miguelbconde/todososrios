@@ -10,9 +10,7 @@
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 7064 sessões de cinema
-- Sympla: 1931 eventos no Rio
-- Fever: 58 eventos no Rio
+- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`.
 
 ## Fichas automáticas (sem IA)
 
@@ -21,21 +19,21 @@
 
 ## Redação (tarefa diária do Claude)
 
-- Última entrega: 2026-11-28
-  - 2026-11-26: 2 novas, 15 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf), parte b1
+- Última entrega: 2026-11-29
   - 2026-11-26: 6 novas, 6 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf), parte c1
   - 2026-11-26: 6 novas, 4 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf), parte d1
   - 2026-11-26: 0 novas, 0 corrigidas, 0 recusadas — PDF da Secretaria (PROGRAMACAO-SEMANAL-DE-26_11-a-02_12.pdf): pendentes atualizados
   - 2026-11-26: 0 novas, 0 corrigidas, 0 recusadas — Decisões editoriais de 26/11: apresentações de alunos ficam de fora (5 removidas); em conflito de horário vale a Sympla, salvo hora padrão
   - 2026-11-26: 0 novas, 0 corrigidas, 0 recusadas — EcoVilla Ri Happy: programação infantil entra sempre (decisão de 26/11)
   - 2026-11-28: 0 novas, 16 corrigidas, 0 recusadas — Links (decisão de 28/11): 16 fichas da rede municipal deixam a página da Secretaria
+  - 2026-11-29: 20 novas, 2 corrigidas, 0 recusadas — Lote 1 de 29/11: ronda de 29/11 (MHN, Theatro Municipal, EcoVilla, EAV, ABL, Cinemateca do MAM, Revista CONCERTO, Ingresso.com, Fever)
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-01-28: **423**
-- Por região: Centro 148, Zona Sul 133, Zona Norte 83, Zona Sudoeste 39, Zona Oeste 20
-- Fora da Zona Sul: 69%
-- Grátis: 68
+- Fichas da redação de hoje até 2027-01-28: **443**
+- Por região: Centro 160, Zona Sul 140, Zona Norte 84, Zona Sudoeste 39, Zona Oeste 20
+- Fora da Zona Sul: 68%
+- Grátis: 73
 
 ## Alarmes
 

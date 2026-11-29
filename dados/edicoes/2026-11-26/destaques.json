@@ -83,8 +83,8 @@
     "automatico": true
    },
    {
-    "id": "f-df79058627",
-    "porque": "Em Centro.",
+    "id": "f-72955bbd16",
+    "porque": "De graça, em Centro.",
     "automatico": true
    }
   ],
@@ -117,8 +117,8 @@
     "automatico": true
    },
    {
-    "id": "f-dcc73bca1e",
-    "porque": "Em Santa Teresa.",
+    "id": "f-72955bbd16",
+    "porque": "De graça, em Centro.",
     "automatico": true
    }
   ],
@@ -129,13 +129,13 @@
     "automatico": true
    },
    {
-    "id": "f-88b8321d33",
-    "porque": "De graça, em Manguinhos.",
+    "id": "f-72955bbd16",
+    "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-d7cbeae19c",
-    "porque": "Em Centro.",
+    "id": "f-88b8321d33",
+    "porque": "De graça, em Manguinhos.",
     "automatico": true
    }
   ],
@@ -265,13 +265,13 @@
     "automatico": true
    },
    {
-    "id": "f-abe3a23c33",
-    "porque": "Em Leblon.",
+    "id": "f-5353a763c7",
+    "porque": "De graça, em Botafogo.",
     "automatico": true
    },
    {
-    "id": "2026-11-19-150",
-    "porque": "Em Botafogo.",
+    "id": "f-abe3a23c33",
+    "porque": "Em Leblon.",
     "automatico": true
    }
   ],
@@ -824,6 +824,11 @@
   ],
   "2027-01-24": [
    {
+    "id": "f-ace70f183f",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-6dad32d7c9",
     "porque": "Em Madureira.",
     "automatico": true
@@ -831,11 +836,6 @@
    {
     "id": "f-abce1b60e3",
     "porque": "A preço popular, em Barra da Tijuca.",
-    "automatico": true
-   },
-   {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
     "automatico": true
    }
   ],
@@ -855,12 +855,22 @@
   ],
   "2027-01-27": [
    {
+    "id": "f-686ba32d28",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
     "automatico": true
    }
   ],
   "2027-01-28": [
+   {
+    "id": "f-ff05a0ddda",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
    {
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
