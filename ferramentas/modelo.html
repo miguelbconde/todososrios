@@ -410,6 +410,26 @@ body.sem-linhas #lista .ev:has(+ .hora){border-bottom:1px solid var(--linha)}
 #destaques .ev,#lista.mes .ev,body.sem-linhas #lista .ev.boa{border:1px solid var(--linha);border-left:1px solid var(--linha);border-radius:10px;background:var(--cartao);padding:13px 12px;margin:10px 0}
 /* modo escuro: o "grátis" inverte para continuar a etiqueta mais forte; links em laranja */
 .nota-boa a,.filtrando button,.nav-limpa,details.grade-toda>summary h3::after,.passados button .seta-p{color:var(--link)}
+
+/* Computador mais compacto (29/11/2026): só a partir de 1080 px; celular e tablet não mudam.
+   Letra um pouco menor, menos espaço entre os eventos e sinopse numa linha só (inteira ao abrir a ficha). */
+@media (min-width:1080px){
+  .qb{font-size:28px;margin:6px 0 2px}
+  .ev button.abre:has(> .quando){grid-template-columns:46px minmax(0,1fr);gap:0 10px}
+  .ev .quando{font-size:14px;line-height:1.3}
+  .ret,.ret .tag{font-size:10.5px;line-height:1.35}
+  .ret{margin:0 0 2px}
+  .ev h3{font-size:16.5px;line-height:1.2}
+  .ev .onde{font-size:13.5px;line-height:1.4;margin-top:1px}
+  .ev .sin{font-size:13.5px;line-height:1.4;margin-top:2px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+  .ev.aberto .sin{display:block;-webkit-line-clamp:unset}
+  .porque{font-size:14px;margin-top:3px}
+  body.sem-linhas #lista .ev{padding:8px 0}
+  body.sem-linhas #lista .hora.periodo{margin:18px 0 0;font-size:12px}
+  #destaques .ev,#lista.mes .ev,body.sem-linhas #lista .ev.boa{padding:9px 11px;margin:7px 0}
+  .mais{margin-top:6px}
+  .mais p{font-size:14px;margin:0 0 6px}
+}
 </style>
 </head>
 <body class="sem-linhas">
@@ -656,7 +676,7 @@ function card(it,k,porque,horaVisivel,boa){
   const mapa = "https://www.openstreetmap.org/search?query="+encodeURIComponent(`${e.endereco}, ${e.bairro}, Rio de Janeiro`);
   // "Mais informações": busca na web com o título entre aspas, o lugar e a cidade (só um link; nada do buscador é carregado no site)
   const busca = "https://www.google.com/search?q="+encodeURIComponent(`"${e.titulo}" ${e.local} Rio de Janeiro`);
-  return `<li class="ev${aberto?" aberto":""}${passou((it.data&&it.data!=="~")?it.data:S.dia,it.hora)?" passou":""}" data-id="${id}">
+  return `<li class="ev${boa?" boa":""}${aberto?" aberto":""}${passou((it.data&&it.data!=="~")?it.data:S.dia,it.hora)?" passou":""}" data-id="${id}">
    <button class="abre" aria-expanded="${aberto}">${(porque||horaVisivel)&&it.hora?`<div class="quando">${hh(it.hora)}</div>`:""}<div class="corpo">${retranca(e,boa)}<h3>${esc(e.titulo)}</h3>${porque?`<p class="porque">${esc(porque)}</p>`:""}
    <div class="onde">${[esc(e.local)+(e.bairro?", "+esc(e.bairro):""), !e.gratis&&e.preco_texto?esc(e.preco_texto):"", e.classificacao?esc(e.classificacao):""].filter(Boolean).join(" · ")}${quando?`<br>${quando}`:""}</div>${e.aviso==="dias"?`<div class="avd">${t("avisoDias")}</div>`:""}
    ${!porque&&sin(e)?`<p class="sin">${esc(sin(e))}</p>`:""}</div></button>

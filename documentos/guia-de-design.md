@@ -436,3 +436,10 @@ Motivo: sites feitos com IA estão ficando parecidos entre si (fundo creme, tít
 - classificação só no detalhe;
 - faixas de hora na lista (28/11).
 
+**Computador mais compacto (29/11/2026, mesmo dia).** No navegador do computador, a lista cansava de rolar. A partir de 1080 px de largura, o site fica mais compacto; celular e tablet não mudam.
+- Letras um pouco menores: título do evento em 16,5 px e linha de serviço em 13,5 px.
+- Menos espaço entre os eventos e entre os blocos de Manhã, Tarde e Noite.
+- A sinopse fica numa linha só e aparece inteira quando a ficha é aberta.
+- Resultado: a lista do dia fica cerca de 30% mais curta.
+
+Correção junto: "A boa" dentro da lista ganhou o cartão com borda previsto (antes só aparecia a etiqueta).
