@@ -1,15 +1,15 @@
 # Relatório da edição — Programação de hoje até 28 de janeiro de 2027
 
-- Eventos e exposições: **964** (908 eventos com 7723 sessões; 56 em cartaz)
+- Eventos e exposições: **974** (918 eventos com 7747 sessões; 56 em cartaz)
 - Grátis: **73** · preço popular (até R$ 40): **96**
-- Conferidos sem ressalva: **951** · a confirmar: **13**
+- Conferidos sem ressalva: **961** · a confirmar: **13**
 
 ## Distribuição por região
 
-- Centro: 173
-- Zona Sul: 307
-- Zona Sudoeste: 194
-- Zona Norte: 213
+- Centro: 177
+- Zona Sul: 310
+- Zona Sudoeste: 196
+- Zona Norte: 214
 - Zona Oeste: 77
 
 ## Conferente independente (IA)
@@ -350,9 +350,11 @@
 - [baixa] **Tiago Santineli** (f-270310ea16) — Preço não informado na fonte
 - [baixa] **Durval e Valcylange – com Cacau Protasio (Vista Alegre)** (f-7937a4860b) — Preço não informado na fonte
 - [baixa] **Samba in Rio – Sons & Vozes das Damas do Samba** (f-6f0af60fe5) — Preço não informado na fonte
+- [baixa] **Concerto – O Natal pelo Mundo** (f-e4534366d8) — Preço não informado na fonte
 - [baixa] **O Grinch – Uma História de Natal** (f-13a08de757) — Preço não informado na fonte
 - [baixa] **Jay Vaquer** (f-2feb9d5fbf) — Preço não informado na fonte
 - [baixa] **Molengotengo Samba Clube** (f-3e37d78e6b) — Preço não informado na fonte
+- [baixa] **Reencontro da Orquestra Republicana** (f-a4bf86b18a) — Preço não informado na fonte
 - [baixa] **Elba Ramalho e Geraldo Azevedo** (f-3f48af07d4) — Preço não informado na fonte
 - [baixa] **Yayá do Cavaco: De Raiz em Flor** (f-e05e6a72a2) — Preço não informado na fonte
 - [baixa] **Matuê + LeaLL: Pré-Réveillon no MAM** (f-206cca97d1) — Preço não informado na fonte
@@ -362,6 +364,7 @@
 - [baixa] **Fruta do Pé pra Oxalá na Batuq** (f-6233780e60) — Preço não informado na fonte
 - [baixa] **Festival de Verão do Rio: Festa RARO** (f-b72825cc62) — Preço não informado na fonte
 - [baixa] **Leandro Sapucahy: Que Nem Antigamente** (f-d035932a07) — Preço não informado na fonte
+- [baixa] **Dora e Theo – 2ª temporada** (f-8ba6415706) — Preço não informado na fonte
 - [baixa] **Psicóloga Segundo Meu Psiquiatra** (f-d8051ffef7) — Preço não informado na fonte
 - [baixa] **Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo** (f-ee9fdd6c71) — Preço não informado na fonte
 - [baixa] **Deixa Clarear, musical sobre Clara Nunes** (f-a9adb52cda) — Preço não informado na fonte
@@ -387,11 +390,17 @@
 - [baixa] **Alegria – Tribute to Sade** (f-b0fb3a7157) — Preço não informado na fonte
 - [baixa] **Diego Besou em Upa que Pariu** (f-e76aa0e4f0) — Preço não informado na fonte
 - [baixa] **Trilhas Épicas de Game of Thrones e Senhor dos Anéis** (f-f38b8f0baa) — Preço não informado na fonte
+- [baixa] **Ricky Vallen – A Voz Mutante** (f-c0be65f6ed) — Preço não informado na fonte
 - [baixa] **Vila Anime – Edição Verão 2027** (f-6dad32d7c9) — Preço não informado na fonte
 - [baixa] **Lavagem do Rio ao Bonfim** (f-9356acd839) — Preço não informado na fonte
 - [baixa] **10 anos do Projeto Teatro Nômade** (f-a213bf0a58) — Preço não informado na fonte
 - [baixa] **Diego Besou em Upa que Pariu** (f-fb632f329d) — Preço não informado na fonte
+- [baixa] **Bluchanga: um tributo a João Donato** (f-95cab216ad) — Preço não informado na fonte
+- [baixa] **Tom Jobim: uma biografia orquestrada** (f-5649c647c0) — Preço não informado na fonte
+- [baixa] **Flávio Andrade: Sobrevivendo à Própria Família** (f-b953f68f34) — Preço não informado na fonte
 - [baixa] **U2 One Love & Orquestra** (f-686ba32d28) — Preço não informado na fonte
+- [baixa] **Brasil Adentro – Viola na mão e pé na estrada** (f-2f821a8c3d) — Preço não informado na fonte
+- [baixa] **Flávio Andrade: Como Sobreviver à Própria Família?** (f-0332d6f066) — Preço não informado na fonte
 - [baixa] **Laila Garin canta Elis e Piaf** (f-ff05a0ddda) — Preço não informado na fonte
 - [baixa] **Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador)** (f-d059749940) — Preço não informado na fonte
 - [media] **Vingadores: Doutor Destino** (2026-11-26-cine-1664-25347) — Horário incomum: 00:01
@@ -466,12 +475,12 @@
 
 - **29/11**: Gilsons; Rio Blues Festival; Os Saltimbancos
 - **30/11**: Tiago Nacarato: Segredo dos Deuses; Dramaturgia em Leituras: Marlim Azul; Moacyr Luz e Samba do Trabalhador
-- **01/12**: Terças no Ipanema: João Nabuco; Ensaio aberto: X-I-N’TEA; Um Brasileiro em Israel: lançamento e bate-papo
+- **01/12**: Terças no Ipanema: João Nabuco; Ensaio aberto: X-I-N’TEA; Caminhos de Ciata: a história da matriarca do samba – passeio
 - **02/12**: Dia do Samba na Batuq: Breno Bené, Mauro Diniz, PH Mocidade, Leandro Fab e Tendinha da Sorte; Entre Direitos e Afetos: relações sem violência; Cineclube Carlos Gomes #6: Macumbaria + Arruma um Pessoal pra Gente Botar uma Macumba num Disco
-- **03/12**: Memórias do Samba: Teresa Cristina e Velha Guarda da Portela (Penha); Luan Pureza celebra Iansã – Santa Bárbara; O Rabo da Lagartixa, ficções em voz alta – Quinta é Cultura
-- **04/12**: OSB: Especial Harry Potter; Escola do Rock; Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB
-- **05/12**: Ferrugem: Sentimento – gravação do audiovisual; Festival Contarolando Histórias; La Strada – Os Que Vieram Antes de Nós
-- **06/12**: Canta Navidad – Coro Intercantus e convidados (Cidade das Artes); La Strada – Os Que Vieram Antes de Nós; Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB
+- **03/12**: Memórias do Samba: Teresa Cristina e Velha Guarda da Portela (Penha); Luan Pureza celebra Iansã – Santa Bárbara; Caminhos de Ciata: a história da matriarca do samba – passeio
+- **04/12**: Guilherme Arantes; Juste Debout – World Tour Brasil: competição; Escola do Rock
+- **05/12**: Capital Inicial; Arlindinho na Batuq; Festival Contarolando Histórias
+- **06/12**: Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso; Batuq em Verde e Rosa – 5ª edição; La Strada – Os Que Vieram Antes de Nós
 - **07/12**: Carioquinha: Lu Oliveira e Rogério Guimarães; Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB; Saúde & Ciências em Jogo
 - **08/12**: Ana Bispo canta Te Amos; Cá Entre Nós, com Fátima Bernardes e Bia Bonemer; Nama Pariret – Mawaca em Cena
 - **09/12**: Luiz Bomfim e Regina Lacerda – Concertos de Natal; Cá Entre Nós, com Fátima Bernardes e Bia Bonemer; Nasce uma FrankStella
@@ -498,9 +507,9 @@
 - **31/12**: Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove; João Gomes
 - **01/01**: Fruta do Pé pra Oxalá na Batuq; Festival de Verão do Rio: Festa RARO
 - **02/01**: Deixa Clarear, musical sobre Clara Nunes; Patati Patatá Circo Show; Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo
-- **03/01**: Festival de Verão do Rio: Sound of Sunset, com Mochakk; Patati Patatá Circo Show; Psicóloga Segundo Meu Psiquiatra
+- **03/01**: Festival de Verão do Rio: Sound of Sunset, com Mochakk; Patati Patatá Circo Show; Dora e Theo – 2ª temporada
 - **06/01**: Abba Alive; Aurora – O Despertar da Mulher Exausta
-- **07/01**: Patati Patatá Circo Show; Aurora – O Despertar da Mulher Exausta; Psicóloga Segundo Meu Psiquiatra
+- **07/01**: Patati Patatá Circo Show; Aurora – O Despertar da Mulher Exausta; Dora e Theo – 2ª temporada
 - **08/01**: Elymar Santos: Estrela Luminosa; Patati Patatá Circo Show; Eles Não Usam Black Tie
 - **09/01**: Quintal da Quintão – Revive; Patati Patatá Circo Show; Eles Não Usam Black Tie
 - **10/01**: Patati Patatá Circo Show; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
@@ -519,13 +528,11 @@
 - **23/01**: Baco Exu do Blues; Percy Jackson – O Ladrão de Raios: O Musical; Eles Não Usam Black Tie
 - **24/01**: Candlelight: Vivaldi, As Quatro Estações; Vila Anime – Edição Verão 2027; Percy Jackson – O Ladrão de Raios: O Musical
 - **25/01**: O Formigueiro
-- **26/01**: O Formigueiro
+- **26/01**: Bluchanga: um tributo a João Donato; Flávio Andrade: Sobrevivendo à Própria Família; Tom Jobim: uma biografia orquestrada
 - **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta
-- **28/01**: Creedence Forever; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); Aurora – O Despertar da Mulher Exausta
+- **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); Flávio Andrade: Como Sobreviver à Própria Família?
 
 Regras de curadoria:
-- ⚠️ 01/12 — Falta um destaque na rua (o dia oferecia)
-- ⚠️ 03/12 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 10/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 
 ## Traduções
@@ -779,6 +786,7 @@ Regras de curadoria:
 - **1º Encontro de Violonistas Compositores: concerto com convidados** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Feijuca com Samba: Samba do Xoxó** — A listagem da Sympla não informa preço nem classificação. Organizador: Jo&Joe Rio. Vai até as 21h.
 - **Bruno Bellandi e Banda: Feijão Retrô** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Dona da Clareou** — A fonte não diz quem se apresenta. Camarote para 10 pessoas (R$ 1.000) fora da faixa de preço.
 - **Os Piores Pirralhos do Mundo!** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte só dá o título; Teatro presumido pelo título e pelo espaço.
 - **Puro Suco do Samba** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca. Não confundir com a festa "Puro Suco – Brasil em Estado de Festa", na Praça XV.
 - **Samba das Rosalinas na Batuq** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa.
@@ -926,10 +934,12 @@ Regras de curadoria:
 - **Tiago Santineli** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). A listagem não diz o nome do show; Tiago Santineli é humorista (classificado em Teatro).
 - **Durval e Valcylange – com Cacau Protasio (Vista Alegre)** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). Que é comédia vem da página da mesma peça na Uhuu.
 - **Samba in Rio – Sons & Vozes das Damas do Samba** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
+- **Concerto – O Natal pelo Mundo** — A listagem só dá o título; intérpretes e preço não informados. 'Shopping da Gávea' pelo endereço.
 - **O Quebra-Nozes – versão de Thiago Soares** — Venda pela Sympla (bileto) ou na bilheteria. O roteiro não diz se R$ 50 é meia nem a classificação.
 - **O Grinch – Uma História de Natal** — A listagem da Sympla não informa preço nem classificação. A Sympla dá de 26/12, 17h, a 27/12, 17h: presumida uma sessão por dia, às 17h. Gênero não informado; Teatro presumido pelo espaço.
 - **Jay Vaquer** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
 - **Molengotengo Samba Clube** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço. Vai até as 22h.
+- **Reencontro da Orquestra Republicana** — Preço não informado. Endereço sem número na fonte.
 - **Elba Ramalho e Geraldo Azevedo** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
 - **Yayá do Cavaco: De Raiz em Flor** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
 - **Matuê + LeaLL: Pré-Réveillon no MAM** — Só a Sympla tem o evento; a listagem não informa preço nem classificação. Organizador: produtora particular. Show com horário de festa (22h às 4h): mantive por ser apresentação de artista, não festa de boate; confirmar.
@@ -939,6 +949,7 @@ Regras de curadoria:
 - **Fruta do Pé pra Oxalá na Batuq** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa. Fim às 23h59, que parece horário padrão da Sympla.
 - **Festival de Verão do Rio: Festa RARO** — Hora e lugar da Riotur e do Visit Rio, que concordam; escalação do Visit Rio. A venda é pela Q2 Ingressos, que não lemos: sem preço. Classificação não informada.
 - **Leandro Sapucahy: Que Nem Antigamente** — A listagem da Sympla não informa preço nem classificação. Bairro presumido (a sede do Cacique fica na Rua Uranos, em Olaria).
+- **Dora e Theo – 2ª temporada** — Dias presumidos (temporada sem os dias): quinta a sábado às 18h, hora do início, e domingo às 17h, hora do fim da temporada; listei até 28/1, fim da janela. Que é o mesmo espetáculo da 1ª temporada no Sesc Copacabana é leitura do título. Preço não informado.
 - **Psicóloga Segundo Meu Psiquiatra** — A fonte dá o período (2 a 31/1) e 'Horário 19h e 18h', sem dizer os dias. Dias presumidos de quinta a domingo (mais o primeiro dia), 19h, e 18h aos domingos. Preço não informado.
 - **Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo** — Hora e lugar da Riotur; datas confirmadas pela matéria do Visit Rio sobre a Festa RARO. Sem preço (a Riotur manda ao link de venda). Classificação não informada.
 - **Deixa Clarear, musical sobre Clara Nunes** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
@@ -978,13 +989,19 @@ Regras de curadoria:
 - **The Wailers e Pato Banton** — O release não dá a hora do show; 21h é a abertura da casa. Só o menor preço, de meia-entrada solidária. O release dá dois nomes para a turnê ('Exódus 2027 World Tour' e '50 Years of Positive Vibrations'); deixei fora do título.
 - **Trilhas Épicas de Game of Thrones e Senhor dos Anéis** — Preço não informado.
 - **Candlelight: Tributo a Phil Collins** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
+- **Ricky Vallen – A Voz Mutante** — Preço não informado na listagem.
 - **Baco Exu do Blues** — O release só dá o menor preço, que é de meia-entrada solidária; a inteira não é informada. Venda pela Shotgun.
 - **Oswaldo Montenegro – A Dança dos Signos** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 20h; o show está previsto para 22h. Preço máximo é de camarote.
 - **Vila Anime – Edição Verão 2027** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio).
 - **Lavagem do Rio ao Bonfim** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
 - **10 anos do Projeto Teatro Nômade** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Programação da comemoração não informada; número da rua não informado.
 - **Diego Besou em Upa que Pariu** — Mesmo espetáculo da ficha 'Diego Besou em Upa que Pariu' da Areninha Jacob do Bandolim (22/1); a listagem desta data não traz o nome do humorista nem o preço. Organizador: órgão público.
+- **Bluchanga: um tributo a João Donato** — Intérpretes e preço não informados na listagem.
+- **Tom Jobim: uma biografia orquestrada** — A listagem só dá o título; intérpretes e preço não informados.
+- **Flávio Andrade: Sobrevivendo à Própria Família** — Preço e gênero não informados na listagem.
 - **U2 One Love & Orquestra** — Preço não informado. Classificação 'General Audiences' lida como livre.
+- **Brasil Adentro – Viola na mão e pé na estrada** — Preço não informado na listagem. 'Rock rural' vem do nome de um dos grupos.
+- **Flávio Andrade: Como Sobreviver à Própria Família?** — Preço e gênero não informados na listagem.
 - **Creedence Forever** — O menor preço pode ser meia-entrada; a Uhuu não separa a inteira.
 - **Laila Garin canta Elis e Piaf** — Preço não informado. A página não tem texto; a sinopse fica só no título.
 - **Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador)** — 'Pantão' na fonte é erro de digitação de 'Plantão' (nome do espetáculo em outra ficha da base). 'Humorista' vem da ficha anterior do mesmo espetáculo no Teatro Multiplan. Preço não informado.

@@ -5,7 +5,7 @@
   "fim": "2027-01-28",
   "titulo": "Programação de hoje até 28 de janeiro de 2027"
  },
- "atualizado_em": "2026-11-29T05:56-03:00",
+ "atualizado_em": "2026-11-29T06:01-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -10042,6 +10042,41 @@
    "sessoes": [
     {
      "data": "2026-12-06",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 50 (inteira) / R$ 25 (meia)",
+   "preco_min": 25,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Dona da Clareou",
+   "areas": [
+    "Música"
+   ],
+   "local": "Shopping Metropolitano",
+   "endereco": "Av. Embaixador Abelardo Bueno, 1.300",
+   "bairro": "Barra Olímpica",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Show \"Dona da Clareou\" no Shopping Metropolitano, na Barra Olímpica, com portões abertos às 14h.",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/donada-clareou-06-de-dezembro",
+   "id": "f-d3b12be209",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The show \"Dona da Clareou\" at Shopping Metropolitano, in Barra Olímpica, with gates opening at 2 pm.",
+   "sinopse_es": "Show \"Dona da Clareou\" en el Shopping Metropolitano, en Barra Olímpica, con apertura de puertas a las 14 h.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
      "hora": "14:30"
     }
    ],
@@ -15437,6 +15472,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Concerto – O Natal pelo Mundo",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Concerto de Natal \"O Natal pelo Mundo\" no Teatro Clara Nunes, no Shopping da Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130843",
+   "id": "f-e4534366d8",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The Christmas concert \"O Natal pelo Mundo\" at Teatro Clara Nunes, in the Gávea shopping centre.",
+   "sinopse_es": "Concierto de Navidad \"O Natal pelo Mundo\" en el Teatro Clara Nunes, en el Shopping da Gávea.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-23",
      "hora": "17:00"
     },
@@ -15606,6 +15676,41 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Molengotengo Samba Clube at Terraço Sambola Hall, in Piedade.",
    "sinopse_es": "Molengotengo Samba Clube en el Terraço Sambola Hall, en Piedade.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Reencontro da Orquestra Republicana",
+   "areas": [
+    "Música"
+   ],
+   "local": "Alfa Bar e Cultura",
+   "endereco": "Rua do Mercado",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "A Orquestra Republicana se reencontra numa tarde de domingo no Alfa Bar e Cultura, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/reencontro-da-orquestra-republicana-no-alfa-bar/3667643",
+   "id": "f-a4bf86b18a",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The Orquestra Republicana reunites on a Sunday afternoon at Alfa Bar e Cultura, downtown.",
+   "sinopse_es": "La Orquestra Republicana se reencuentra en una tarde de domingo en el Alfa Bar e Cultura, en el Centro.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -15923,6 +16028,97 @@
    "entrou_em": "2026-11-23",
    "sinopse_en": "Leandro Sapucahy presents \"Que Nem Antigamente\" at Cacique de Ramos.",
    "sinopse_es": "Leandro Sapucahy presenta \"Que Nem Antigamente\" en el Cacique de Ramos.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-07",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "titulo": "Dora e Theo – 2ª temporada",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Nova temporada do espetáculo sobre a avó Dora e o neto Theo, que se encontram no cruzamento de seus caminhos, agora no Teatro Vanucci, de 2 a 31 de janeiro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130931",
+   "id": "f-8ba6415706",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A new run of the play about grandmother Dora and grandson Theo, who meet where their paths cross, now at Teatro Vanucci, from 2 to 31 January.",
+   "sinopse_es": "Nueva temporada del espectáculo sobre la abuela Dora y el nieto Theo, que se encuentran en el cruce de sus caminos, ahora en el Teatro Vanucci, del 2 al 31 de enero.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -17618,6 +17814,41 @@
    "sessoes": [
     {
      "data": "2027-01-23",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ricky Vallen – A Voz Mutante",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Ricky Vallen apresenta no Teatro Rival o show \"A Voz Mutante\".",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130942",
+   "id": "f-c0be65f6ed",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Ricky Vallen presents the show \"A Voz Mutante\" at Teatro Rival.",
+   "sinopse_es": "Ricky Vallen presenta en el Teatro Rival el show \"A Voz Mutante\".",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
      "hora": "21:00"
     }
    ],
@@ -17827,6 +18058,111 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-26",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Bluchanga: um tributo a João Donato",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Show \"Bluchanga\" em tributo a João Donato, no Teatro Rival, na Cinelândia.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130146",
+   "id": "f-95cab216ad",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The show \"Bluchanga\", a tribute to João Donato, at Teatro Rival, in Cinelândia.",
+   "sinopse_es": "Show \"Bluchanga\" en tributo a João Donato, en el Teatro Rival, en Cinelândia.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Tom Jobim: uma biografia orquestrada",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "\"Tom Jobim: uma biografia orquestrada\", espetáculo sobre o compositor no Teatro Vanucci, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130501",
+   "id": "f-5649c647c0",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "\"Tom Jobim: uma biografia orquestrada\", a show about the composer at Teatro Vanucci, in Gávea.",
+   "sinopse_es": "\"Tom Jobim: uma biografia orquestrada\", espectáculo sobre el compositor en el Teatro Vanucci, en Gávea.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Flávio Andrade: Sobrevivendo à Própria Família",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Del'Art – Teatros da Barra",
+   "endereco": "Av. Armando Lombardi, 350, 3º piso",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Flávio Andrade apresenta o espetáculo \"Sobrevivendo à Própria Família\" no Del'Art, na Barra.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130839",
+   "id": "f-b953f68f34",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Flávio Andrade presents the show \"Sobrevivendo à Própria Família\" at Del'Art, in Barra.",
+   "sinopse_es": "Flávio Andrade presenta el espectáculo \"Sobrevivendo à Própria Família\" en el Del'Art, en Barra.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-27",
      "hora": "20:00"
     }
@@ -17855,6 +18191,76 @@
    "entrou_em": "2026-11-29",
    "sinopse_en": "A U2 tribute band with more than two decades on the road shares the stage with orchestral musicians, in new arrangements of songs from different phases of the Irish band.",
    "sinopse_es": "Tributo a U2 con más de dos décadas de carrera comparte el escenario con músicos de orquesta, en nuevos arreglos para canciones de distintas fases de la banda irlandesa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Brasil Adentro – Viola na mão e pé na estrada",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Noite de viola e rock rural no Teatro Rival com B2 Regional, Tuia e Os Caminhos do Rock Rural, e participação de Ian Guedes.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130175",
+   "id": "f-2f821a8c3d",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "An evening of viola and rural rock at Teatro Rival with B2 Regional, Tuia and Os Caminhos do Rock Rural, with a guest appearance by Ian Guedes.",
+   "sinopse_es": "Noche de viola y rock rural en el Teatro Rival con B2 Regional, Tuia y Os Caminhos do Rock Rural, y participación de Ian Guedes.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Flávio Andrade: Como Sobreviver à Própria Família?",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Miguel Falabella (Norte Shopping)",
+   "endereco": "Av. Dom Hélder Câmara, 5.474",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Flávio Andrade leva o espetáculo \"Como Sobreviver à Própria Família?\" ao Teatro Miguel Falabella, no Norte Shopping.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130089",
+   "id": "f-0332d6f066",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Flávio Andrade brings the show \"Como Sobreviver à Própria Família?\" to Teatro Miguel Falabella, at Norte Shopping.",
+   "sinopse_es": "Flávio Andrade lleva el espectáculo \"Como Sobreviver à Própria Família?\" al Teatro Miguel Falabella, en el Norte Shopping.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
