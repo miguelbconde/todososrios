@@ -473,28 +473,28 @@
 
 ## Destaques (A boa)
 
-- **29/11**: Gilsons; Rio Blues Festival; Os Saltimbancos
+- **29/11**: Gilsons; Cortejo Escola Olodum; A Bruxinha que Era Boa
 - **30/11**: Tiago Nacarato: Segredo dos Deuses; Dramaturgia em Leituras: Marlim Azul; Moacyr Luz e Samba do Trabalhador
-- **01/12**: Terças no Ipanema: João Nabuco; Ensaio aberto: X-I-N’TEA; Caminhos de Ciata: a história da matriarca do samba – passeio
+- **01/12**: Jota.Pê; Caminhos de Ciata: a história da matriarca do samba – passeio; Roda de Leitura: clássicos e autores dos subúrbios
 - **02/12**: Dia do Samba na Batuq: Breno Bené, Mauro Diniz, PH Mocidade, Leandro Fab e Tendinha da Sorte; Entre Direitos e Afetos: relações sem violência; Cineclube Carlos Gomes #6: Macumbaria + Arruma um Pessoal pra Gente Botar uma Macumba num Disco
-- **03/12**: Memórias do Samba: Teresa Cristina e Velha Guarda da Portela (Penha); Luan Pureza celebra Iansã – Santa Bárbara; Caminhos de Ciata: a história da matriarca do samba – passeio
-- **04/12**: Guilherme Arantes; Juste Debout – World Tour Brasil: competição; Escola do Rock
-- **05/12**: Capital Inicial; Arlindinho na Batuq; Festival Contarolando Histórias
-- **06/12**: Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso; Batuq em Verde e Rosa – 5ª edição; La Strada – Os Que Vieram Antes de Nós
-- **07/12**: Carioquinha: Lu Oliveira e Rogério Guimarães; Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB; Saúde & Ciências em Jogo
-- **08/12**: Ana Bispo canta Te Amos; Cá Entre Nós, com Fátima Bernardes e Bia Bonemer; Nama Pariret – Mawaca em Cena
-- **09/12**: Luiz Bomfim e Regina Lacerda – Concertos de Natal; Cá Entre Nós, com Fátima Bernardes e Bia Bonemer; Nasce uma FrankStella
-- **10/12**: Djavan – O Musical: Vidas pra contar; Caminhos de Ciata: a história da matriarca do samba – passeio; Concurso da Corte Real do Carnaval 2027: eliminatórias
-- **11/12**: Orquestra Sinfônica da UFRJ e coros: música de Natal (Sala Cecília); Patati Patatá Circo Show; 16º Sarau Pretos Novos
-- **12/12**: A Culpa é dos Amigos; Cadê o Sobrevento?; Olhar para Dentro
-- **13/12**: Oratório de Natal – Associação de Canto Coral (Cidade das Artes); Festival Contarolando Histórias; Cadê o Sobrevento?
-- **14/12**: Carioquinha: Lu Oliveira e Rogério Guimarães; Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120; Leandro Freixo Trio
-- **15/12**: Terças no Ipanema: Sandra Pêra; Candlelight na Esplanada – Concertos na Enseada, edição de Natal; Primeira Pessoa
-- **16/12**: Música Antiga da UFF; O Quebra-Nozes; Corais do Novo Leblon e Olé Ola – Concertos de Natal
-- **17/12**: Vidal Assis: Emílio Santiago – 80 anos; Patati Patatá Circo Show; Concurso da Corte Real do Carnaval 2027: finais
-- **18/12**: Thalita Pertuzatti em Whitney Forever; Patati Patatá Circo Show; Concurso da Corte Real do Carnaval 2027: finais
-- **19/12**: Cone Crew Diretoria; Roda de conversa: Quintais do Samba como lugar de resistência étnico-racial; Concerto Harmonia, Amor e Voz – tributo a Solange P. Mendonça
-- **20/12**: Awurê Veste Branco; Durval e Valcylange – com Cacau Protasio (Vista Alegre); Festival Contarolando Histórias
+- **03/12**: Memórias do Samba: Teresa Cristina e Velha Guarda da Portela (Penha); Leo Gandelman: Cosmos; Caminhos de Ciata: a história da matriarca do samba – passeio
+- **04/12**: Matuê e Brandão; Juste Debout – World Tour Brasil: competição; Escola do Rock
+- **05/12**: Thiaguinho – turnê Bem Black; Arlindinho na Batuq; Festival Contarolando Histórias
+- **06/12**: Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso; Batuq em Verde e Rosa – 5ª edição; Brás Cubas (Armazém Companhia de Teatro)
+- **07/12**: Samba, Livre, Leve e Solto, com Paulão 7 Cordas; Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB; Saúde & Ciências em Jogo
+- **08/12**: Orquestra Furiosa Portátil: 80 anos de Cristóvão Bastos; "Poema Sujo", de Ferreira Gullar – com Antonio Carlos Secchin; Nama Pariret – Mawaca em Cena
+- **09/12**: Orquestra Sinfônica Brasileira – Concertos na Enseada, edição de Natal; Baile Charme de Natal; Cá Entre Nós, com Fátima Bernardes e Bia Bonemer
+- **10/12**: Gilsons; Caminhos de Ciata: a história da matriarca do samba – passeio; Concurso da Corte Real do Carnaval 2027: eliminatórias
+- **11/12**: Velha Guarda Musical da Mangueira: 70 anos; Samba da Constituição canta Djavan; Patati Patatá Circo Show
+- **12/12**: Jota Quest; Feijoada da Mangueira com Leci Brandão; O Quebra-Nozes
+- **13/12**: Sandra de Sá e Jet Samba Black na Batuq; Djavan – O Musical: Vidas pra contar; Bita em Festa dos Bichos
+- **14/12**: Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120; Carioquinha: Lu Oliveira e Rogério Guimarães
+- **15/12**: Candlelight na Esplanada – Concertos na Enseada, edição de Natal; Terças no Ipanema: Sandra Pêra; Margaridas
+- **16/12**: Leila Pinheiro – Viva Meu Samba; O Quebra-Nozes
+- **17/12**: OSB e OSB Jovem: encerramento da temporada; Vidal Assis: Emílio Santiago – 80 anos; Fábrica Mágica de Natal
+- **18/12**: Lenine; Cantos de Força – 10 anos de Afrotelúricos; Murilo Couto – Novo Show
+- **19/12**: Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico; Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam; Roda de conversa: Quintais do Samba como lugar de resistência étnico-racial
+- **20/12**: Fabinho e Santo de Casa na Batuq; Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita; Awurê Veste Branco
 - **21/12**: Samba in Rio – Sons & Vozes das Damas do Samba; Carioquinha: Lu Oliveira e Rogério Guimarães; Leandro Freixo Trio
 - **22/12**: Carioquinha: Flávia Dantas & Bernardo Dantas; O Quebra-Nozes; Marcos Ariel: "Rio Bossa Nova"
 - **23/12**: Dilma Oliveira; O Quebra-Nozes – versão de Thiago Soares; O Quebra-Nozes
@@ -533,7 +533,7 @@
 - **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); Flávio Andrade: Como Sobreviver à Própria Família?
 
 Regras de curadoria:
-- ⚠️ 10/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- Todas as regras cumpridas.
 
 ## Traduções
 
