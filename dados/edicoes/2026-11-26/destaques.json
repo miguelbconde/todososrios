@@ -180,13 +180,13 @@
     "automatico": true
    },
    {
-    "id": "f-09fb8bccf4",
-    "porque": "Em Gamboa.",
+    "id": "f-103b3921eb",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
-    "id": "f-10ec79340e",
-    "porque": "De graça, em Maracanã.",
+    "id": "f-09fb8bccf4",
+    "porque": "Em Gamboa.",
     "automatico": true
    }
   ],
@@ -209,8 +209,8 @@
   ],
   "2026-12-12": [
    {
-    "id": "f-21597b84cf",
-    "porque": "Em Lapa.",
+    "id": "f-18c472ac54",
+    "porque": "Em Barra da Tijuca.",
     "automatico": true
    },
    {
@@ -867,8 +867,13 @@
   ],
   "2027-01-28": [
    {
-    "id": "f-ff05a0ddda",
-    "porque": "Em Centro.",
+    "id": "f-06e42f5182",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
+    "id": "f-d059749940",
+    "porque": "Em Cocotá (Ilha do Governador).",
     "automatico": true
    },
    {

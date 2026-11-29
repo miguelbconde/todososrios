@@ -5,7 +5,7 @@
   "fim": "2027-01-28",
   "titulo": "Programação de hoje até 28 de janeiro de 2027"
  },
- "atualizado_em": "2026-11-29T05:51-03:00",
+ "atualizado_em": "2026-11-29T05:56-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1148,6 +1148,40 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Group show curated by Lilia Schwarcz that starts from the Brazilian Baroque, seen as a language of faith and power.",
    "sinopse_es": "Muestra colectiva con curaduría de Lilia Schwarcz que parte del barroco brasileño, pensado como lenguaje de fe y de poder.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-11-28",
+    "fim": "2027-01-06",
+    "horario": "Iluminação diária a partir das 19h"
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Árvore do Rio, na Lagoa",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "local": "Lagoa Rodrigo de Freitas",
+   "endereco": "Lagoa Rodrigo de Freitas",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "A árvore de Natal de 60 metros da Lagoa Rodrigo de Freitas completa 30 anos e acende todos os dias a partir das 19h, até 6 de janeiro.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/arvore-do-rio-lagoa-rodrigo-de-freitas/",
+   "id": "f-24569668bf",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The 60-metre Christmas tree on Lagoa Rodrigo de Freitas turns 30 and lights up every day from 7 pm, until 6 January.",
+   "sinopse_es": "El árbol de Navidad de 60 metros de la Lagoa Rodrigo de Freitas cumple 30 años y se enciende todos los días a partir de las 19 h, hasta el 6 de enero.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -2538,6 +2572,41 @@
      "hora": "15:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Piaf – Eu Não Me Arrependo",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Musical com Laila Garin no papel de Edith Piaf, da infância pobre à consagração, acompanhada por uma orquestra e 12 atores, e canções como \"La Vie en Rose\" e \"Non, Je Ne Regrette Rien\". Última sessão.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/piaf-eu-nao-me-arrependo",
+   "id": "f-c32aaebd7a",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A musical with Laila Garin as Edith Piaf, from her poor childhood to worldwide fame, accompanied by an orchestra and 12 actors, with songs such as \"La Vie en Rose\" and \"Non, Je Ne Regrette Rien\". Last performance.",
+   "sinopse_es": "Musical con Laila Garin en el papel de Edith Piaf, de la infancia pobre a la consagración, acompañada por una orquesta y 12 actores, con canciones como \"La Vie en Rose\" y \"Non, Je Ne Regrette Rien\". Última función.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-11-29",
+     "hora": "15:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": null,
    "preco_max": null,
@@ -3355,6 +3424,41 @@
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Dora & Theo",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Sesc Copacabana",
+   "endereco": "Rua Domingos Ferreira, 160",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Avó e neto, Dora e Theo, se encontram no cruzamento de seus caminhos: ela deixando o passado para trás, ele com o futuro pela frente. Última sessão da temporada.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/dora-theo",
+   "id": "f-e6f660a198",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Grandmother and grandson, Dora and Theo, meet where their paths cross: she leaving the past behind, he with the future ahead. Last performance of the run.",
+   "sinopse_es": "Abuela y nieto, Dora y Theo, se encuentran en el cruce de sus caminos: ella dejando atrás el pasado, él con el futuro por delante. Última función de la temporada.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-11-29",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
@@ -3667,6 +3771,41 @@
    "sinopse_en": "Play written and directed by Marcio Abreu, by companhia brasileira de teatro, created in dialogue with the work of neuroscientist Sidarta Ribeiro. A band member struck by lightning falls into a coma and travels through memories and dreams between life and death. With a pianist live on stage.",
    "sinopse_es": "Obra con texto y dirección de Marcio Abreu, por la companhia brasileira de teatro, creada en diálogo con la obra del neurocientífico Sidarta Ribeiro. Una artista de una banda alcanzada por un rayo queda en coma y recorre recuerdos y sueños entre la vida y la muerte. Con pianista en vivo en escena.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-11-29",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Morra, Amor",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro TotalEnergies",
+   "endereco": "Rua do Russel, 804",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Solo de Mariana Santos com direção de Victor Garcia Peralta. Última sessão da temporada.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/morra-amor",
+   "id": "f-7d70eaacd7",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A solo performance by Mariana Santos, directed by Victor Garcia Peralta. Last performance of the run.",
+   "sinopse_es": "Solo de Mariana Santos con dirección de Victor Garcia Peralta. Última función de la temporada.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -5281,6 +5420,49 @@
    "sessoes": [
     {
      "data": "2026-12-01",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "09:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Caminhos de Ciata: a história da matriarca do samba – passeio",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Casa da Tia Ciata",
+   "endereco": "Rua Camerino, 5",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Passeio pelo Circuito de Herança Africana que conta a história de Tia Ciata, a matriarca do samba, saindo da Rua Camerino, 5.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/passeio-caminhos-de-ciata-a-historia-da-matriarca-do-samba-no-circuito-de-heranca-africana/3668793",
+   "id": "f-103b3921eb",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A walk along the African Heritage Circuit telling the story of Tia Ciata, the matriarch of samba, starting from Rua Camerino, 5.",
+   "sinopse_es": "Paseo por el Circuito de Herencia Africana que cuenta la historia de Tia Ciata, la matriarca del samba, saliendo de la Rua Camerino, 5.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-01",
      "hora": "16:00"
     }
    ],
@@ -5589,6 +5771,42 @@
    "entrou_em": "2026-11-29",
    "sinopse_en": "Jota.pê presents at Teatro Sesc Ginástico the show from the new phase of his career, which broadens his sound and visual work.",
    "sinopse_es": "Jota.pê presenta en el Teatro Sesc Ginástico el show de la nueva fase de su carrera, que amplía su sonoridad y su trabajo visual.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-01",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Choro Batucada",
+   "areas": [
+    "Música"
+   ],
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite do grupo Choro Batucada no Glorioso Cultural, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/choro-batucada-01-12/3668693",
+   "id": "f-d119469024",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-29",
+   "sinopse_en": "An evening with Choro Batucada at Glorioso Cultural, in Catete.",
+   "sinopse_es": "Noche de Choro Batucada en el Glorioso Cultural, en Catete.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -6627,6 +6845,41 @@
    "sinopse_en": "Dilma Oliveira performs on Wednesdays at Bottle's Bar, at Beco das Garrafas, in Copacabana. Five nights in December.",
    "sinopse_es": "Dilma Oliveira se presenta los miércoles en el Bottle's Bar, en el Beco das Garrafas, en Copacabana. Cinco noches en diciembre.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Memórias tecidas com o Nosso Sagrado: o restauro das peças têxteis – roda de conversa",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Museu de Folclore Edison Carneiro",
+   "endereco": "Rua do Catete, 179",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de conversa no Museu de Folclore Edison Carneiro sobre o processo de restauro das peças têxteis de Nosso Sagrado.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-conversa-memorias-tecidas-com-o-nosso-sagrado-o-processo-de-restauro-das-pecas-texteis/3668545",
+   "id": "f-2bec8c93ab",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A talk at the Museu de Folclore Edison Carneiro on the restoration of the textile pieces of Nosso Sagrado.",
+   "sinopse_es": "Rueda de conversación en el Museu de Folclore Edison Carneiro sobre el proceso de restauración de las piezas textiles de Nosso Sagrado.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -8460,6 +8713,81 @@
    "sessoes": [
     {
      "data": "2026-12-04",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "titulo": "Onde Estão as Pessoas que Você Amou?",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Peça em temporada no Teatro Municipal Café Pequeno, no Leblon, de 4 a 20 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130948",
+   "id": "f-f0cb92de2c",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A play running at Teatro Municipal Café Pequeno, in Leblon, from 4 to 20 December.",
+   "sinopse_es": "Obra en temporada en el Teatro Municipal Café Pequeno, en Leblon, del 4 al 20 de diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
      "hora": "20:30"
     }
    ],
@@ -8557,6 +8885,41 @@
    "entrou_em": "2026-11-23",
    "sinopse_en": "Marina Aquino presents \"Um Coração que Canta\" at Teatro Cesgranrio, in Rio Comprido.",
    "sinopse_es": "Marina Aquino presenta \"Um Coração que Canta\" en el Teatro Cesgranrio, en Rio Comprido.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Juste Debout – World Tour Brasil: competição",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Arena Cultural Dicró",
+   "endereco": "Rua Flora Lobo, Parque Ary Barroso, s/nº",
+   "bairro": "Penha Circular",
+   "regiao": "Zona Norte",
+   "sinopse": "Etapa brasileira do circuito mundial de dança de rua Juste Debout, com a competição na Arena Dicró, na Penha. Na mesma semana, a arena recebe workshops do evento.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130827",
+   "id": "f-90f1202eff",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The Brazilian leg of the Juste Debout world street dance circuit, with the competition at Arena Dicró, in Penha. The same week, the arena hosts the event's workshops.",
+   "sinopse_es": "Etapa brasileña del circuito mundial de danza urbana Juste Debout, con la competición en la Arena Dicró, en Penha. La misma semana, la arena recibe talleres del evento.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -8978,6 +9341,41 @@
    "sessoes": [
     {
      "data": "2026-12-05",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Arlindinho na Batuq",
+   "areas": [
+    "Música"
+   ],
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Tarde de samba com Arlindinho na Batuq Casa de Samba, na Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arlindinho-na-batuq/3665460",
+   "id": "f-8b1104fd8d",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "An afternoon of samba with Arlindinho at Batuq Casa de Samba, in Penha.",
+   "sinopse_es": "Tarde de samba con Arlindinho en la Batuq Casa de Samba, en Penha.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
      "hora": "17:00"
     }
    ],
@@ -9076,6 +9474,41 @@
    "sinopse_en": "Third day of the Clássicos do Brasil festival at Marina da Glória, with shows by Fábio Jr., Roupa Nova and Paulo Ricardo.",
    "sinopse_es": "Tercer día del festival Clássicos do Brasil en la Marina da Glória, con shows de Fábio Jr., Roupa Nova y Paulo Ricardo.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Samba da Sil – Temporada de Verão, edição de dezembro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Quadra do Chapéu Mangueira",
+   "endereco": "Ladeira Ary Barroso",
+   "bairro": "Leme",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba da Sil na quadra do Chapéu Mangueira, no Leme, na edição de dezembro da temporada de verão.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-da-sil-temporada-de-verao-edicao-dezembro/3668128",
+   "id": "f-d53b7cf7df",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Samba da Sil at the Chapéu Mangueira community court, in Leme, in the December edition of its summer season.",
+   "sinopse_es": "Samba da Sil en la cancha del Chapéu Mangueira, en Leme, en la edición de diciembre de su temporada de verano.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -9356,6 +9789,41 @@
    "sinopse_en": "Ithamara Koorax presents the show \"Bossa Project\" at Bottle's Bar, at Beco das Garrafas, in Copacabana. One night only.",
    "sinopse_es": "Ithamara Koorax presenta el espectáculo \"Bossa Project\" en el Bottle's Bar, en el Beco das Garrafas, en Copacabana. Presentación única.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Armandinho – Verão na Fundição",
+   "areas": [
+    "Música"
+   ],
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Armandinho faz show na Fundição Progresso, na Lapa, dentro da temporada de verão da casa.",
+   "fonte": "Site da Fundição Progresso (ronda de 29/11)",
+   "link": "https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-armandinho/",
+   "id": "f-7af74b85c1",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Armandinho plays Fundição Progresso, in Lapa, as part of the venue's summer season.",
+   "sinopse_es": "Armandinho se presenta en la Fundição Progresso, en Lapa, dentro de la temporada de verano de la casa.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -10468,6 +10936,42 @@
      "hora": "18:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Baile Charme de Natal",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "local": "Arena Cultural Jovelina Pérola Negra",
+   "endereco": "Praça Ênio, s/nº",
+   "bairro": "Pavuna",
+   "regiao": "Zona Norte",
+   "sinopse": "Baile charme com clima de Natal na Arena Jovelina Pérola Negra, na Pavuna.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130959",
+   "id": "f-bd492022d1",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A Christmas-themed charme dance party at Arena Jovelina Pérola Negra, in Pavuna.",
+   "sinopse_es": "Baile charme con ambiente navideño en la Arena Jovelina Pérola Negra, en Pavuna.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "18:00"
+    }
+   ],
    "preco_texto": "Entrada franca",
    "preco_min": 0,
    "preco_max": 0,
@@ -10640,6 +11144,45 @@
    "entrou_em": "2026-11-23",
    "sinopse_en": "The grand final of Dragstar's 14th season at Teatro Rival.",
    "sinopse_es": "Gran final de la 14ª temporada de Dragstar en el Teatro Rival.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-10",
+     "hora": "09:30"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "09:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "XXI Encontro de Escritores e Artistas Indígenas",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Fundação Biblioteca Nacional",
+   "endereco": "Av. Rio Branco, 219",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Dois dias de programação do XXI Encontro de Escritores e Artistas Indígenas na Biblioteca Nacional, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/xxi-encontro-de-escritores-e-artistas-indigenas-programacao-10-e-11-12-na-biblioteca-nacional/3667170",
+   "id": "f-19760d4ced",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Two days of the XXI Meeting of Indigenous Writers and Artists at the Biblioteca Nacional, downtown.",
+   "sinopse_es": "Dos días de programación del XXI Encuentro de Escritores y Artistas Indígenas en la Biblioteca Nacional, en el Centro.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -10836,6 +11379,41 @@
    "atualizado_em": "2026-11-25",
    "sinopse_en": "\"Hienas: Uma Comédia Tóxica\" runs at Teatro Correios Léa Garcia, downtown, from December 10 to 19.",
    "sinopse_es": "\"Hienas: Uma Comédia Tóxica\" en cartel en el Teatro Correios Léa Garcia, en el Centro, del 10 al 19 de diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Anselmo Mazzoni",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de Anselmo Mazzoni no Centro da Música Carioca Artur da Távola, na Tijuca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130954",
+   "id": "f-5240c910fe",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "A concert by Anselmo Mazzoni at the Centro da Música Carioca Artur da Távola, in Tijuca.",
+   "sinopse_es": "Show de Anselmo Mazzoni en el Centro da Música Carioca Artur da Távola, en Tijuca.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -12528,6 +13106,41 @@
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "A Culpa é dos Amigos",
+   "areas": [
+    "Música"
+   ],
+   "local": "Farmasi Arena",
+   "endereco": "Av. Embaixador Abelardo Bueno, 3.401",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Show \"A Culpa é dos Amigos\" na Farmasi Arena, na Barra, com abertura dos portões às 19h.",
+   "fonte": "Site da Farmasi Arena (ronda de 29/11)",
+   "link": "https://riotur.rio/evento-calendario/a-culpa-e-dos-amigos-na-farmasi-arena/",
+   "id": "f-18c472ac54",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The show \"A Culpa é dos Amigos\" at Farmasi Arena, in Barra, with gates opening at 7 pm.",
+   "sinopse_es": "Show \"A Culpa é dos Amigos\" en la Farmasi Arena, en Barra, con apertura de puertas a las 19 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
    "classificacao": "18 anos (menores só com pais ou responsável)",
    "acessibilidade": "",
    "na_rua": false,
@@ -13291,6 +13904,41 @@
    "sinopse_en": "The Novo Leblon and Olé Ola choirs, conducted by Edu Feijó, sing Brazilian music and Christmas classics at CCBB, at lunchtime. Free admission.",
    "sinopse_es": "Los coros del Novo Leblon y Olé Ola, dirigidos por Edu Feijó, cantan música brasileña y clásicos navideños en el CCBB, a la hora del almuerzo. Entrada libre.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Plateia R$ 40 (inteira) / R$ 20 (meia); balcão R$ 30 / R$ 15",
+   "preco_min": 15,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Leila Pinheiro – Viva Meu Samba",
+   "areas": [
+    "Música"
+   ],
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "endereco": "Av. República do Paraguai, 230",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Leila Pinheiro celebra 45 anos de carreira com um show dedicado ao samba e a clássicos da música brasileira, no ano em que o Teatro Nelson Rodrigues faz 50 anos.",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/leila-pinheiro-viva-meu-samba-16-de-dezembro",
+   "id": "f-7396c5aa96",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Leila Pinheiro celebrates 45 years on stage with a show devoted to samba and Brazilian music classics, in the year Teatro Nelson Rodrigues turns 50.",
+   "sinopse_es": "Leila Pinheiro celebra 45 años de carrera con un show dedicado al samba y a clásicos de la música brasileña, en el año en que el Teatro Nelson Rodrigues cumple 50.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -17144,6 +17792,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-24",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Diego Besou em Upa que Pariu",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Areninha Cultural João Bosco",
+   "endereco": "Av. São Félix, 601",
+   "bairro": "Vista Alegre",
+   "regiao": "Zona Norte",
+   "sinopse": "Diego Besou leva o espetáculo de humor \"Upa que Pariu\" à Areninha Cultural João Bosco, em Vista Alegre.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130957",
+   "id": "f-fb632f329d",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Diego Besou brings his comedy show \"Upa que Pariu\" to Areninha Cultural João Bosco, in Vista Alegre.",
+   "sinopse_es": "Diego Besou lleva su espectáculo de humor \"Upa que Pariu\" a la Areninha Cultural João Bosco, en Vista Alegre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-27",
      "hora": "20:00"
     }
@@ -17183,6 +17866,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "de R$ 90 a R$ 240",
+   "preco_min": 90,
+   "preco_max": 240,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Creedence Forever",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "A banda Creedence 4Ever, reconhecida por fundadores do Creedence Clearwater Revival, recria a sonoridade do grupo americano com instrumentos e amplificadores iguais aos da época, pela primeira vez no Rio.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/creedence-forever-17021",
+   "id": "f-06e42f5182",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "The band Creedence 4Ever, recognised by founding members of Creedence Clearwater Revival, recreates the American group's sound with instruments and amplifiers identical to those of the period, for the first time in Rio.",
+   "sinopse_es": "La banda Creedence 4Ever, reconocida por fundadores de Creedence Clearwater Revival, recrea la sonoridad del grupo estadounidense con instrumentos y amplificadores iguales a los de la época, por primera vez en Río.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -17207,6 +17925,41 @@
    "entrou_em": "2026-11-29",
    "sinopse_en": "Laila Garin presents at Teatro Riachuelo a show with songs by Elis Regina and Edith Piaf.",
    "sinopse_es": "Laila Garin presenta en el Teatro Riachuelo un show con canciones de Elis Regina y Edith Piaf.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador)",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Areninha Cultural Renato Russo",
+   "endereco": "Parque Poeta Manuel Bandeira, s/nº",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "A humorista Camila Cardoso apresenta o espetáculo \"Antes e Depois do Plantão\" na Areninha Cultural Renato Russo, na Ilha do Governador.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/camila-cardoso-antes-e-depois-do-pantao-ilha-do-governador/3648434",
+   "id": "f-d059749940",
+   "entrou_em": "2026-11-29",
+   "sinopse_en": "Comedian Camila Cardoso presents her show \"Antes e Depois do Plantão\" at Areninha Cultural Renato Russo, on Ilha do Governador.",
+   "sinopse_es": "La humorista Camila Cardoso presenta el espectáculo \"Antes e Depois do Plantão\" en la Areninha Cultural Renato Russo, en la Ilha do Governador.",
    "faixa": "nao_informado",
    "status": "conferido"
   },

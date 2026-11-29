@@ -1081,6 +1081,38 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-11-28",
+    "fim": "2027-01-06",
+    "horario": "Iluminação diária a partir das 19h"
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Fonte: calendário da Riotur (o Visit Rio confirma a inauguração em 28/11). A fonte não fala de preço; é atração em espaço público, mas não marquei grátis.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Árvore do Rio, na Lagoa",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "local": "Lagoa Rodrigo de Freitas",
+   "endereco": "Lagoa Rodrigo de Freitas",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "A árvore de Natal de 60 metros da Lagoa Rodrigo de Freitas completa 30 anos e acende todos os dias a partir das 19h, até 6 de janeiro.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/arvore-do-rio-lagoa-rodrigo-de-freitas/",
+   "trecho_fonte": "Árvore do Rio celebra 30 anos de tradição na Lagoa [...] Serviço Árvore do Rio Local: Lagoa Rodrigo de Freitas Temporada: 28 de novembro de 2026 até 6 de janeiro de 2027 Altura: 60 metros Iluminação: diariamente, a partir das 19h",
+   "id": "f-24569668bf",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-07",
     "fim": "2026-12-17",
     "horario": "Segunda a sexta, com agendamento prévio"
@@ -2388,6 +2420,39 @@
      "hora": "15:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "nota_redacao": "Só a sessão de hoje (domingo, 15h), a última da temporada. Preço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Piaf – Eu Não Me Arrependo",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Musical com Laila Garin no papel de Edith Piaf, da infância pobre à consagração, acompanhada por uma orquestra e 12 atores, e canções como \"La Vie en Rose\" e \"Non, Je Ne Regrette Rien\". Última sessão.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/piaf-eu-nao-me-arrependo",
+   "trecho_fonte": "Piaf - Eu Não Me Arrependo TEATRO | 10 DE OUTUBRO ATÉ 29 DE NOVEMBRO [...] acompanha a jornada de Piaf desde a infância marcada pela pobreza até a consagração mundial [...] Acompanhada por uma orquestra (com direção musical de Claudia Elizeu) e 12 atores em cena, Laila Garin encara o desafio de dar voz a canções icônicas, como ‘La Vie en Rose’ [...] e ‘Non, Je Ne Regrette Rien’. || (Ingresso.com) Temporada de 10/10/2026 a 29/11/2026 [...] Domingo: às 15h00 | classificação: Não recomendado para menores de 12 anos || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
+   "id": "f-c32aaebd7a",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-11-29",
+     "hora": "15:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": null,
    "preco_max": null,
@@ -3169,6 +3234,39 @@
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a sessão de hoje (domingo, 17h), a última da temporada. Preço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Dora & Theo",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Sesc Copacabana",
+   "endereco": "Rua Domingos Ferreira, 160",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Avó e neto, Dora e Theo, se encontram no cruzamento de seus caminhos: ela deixando o passado para trás, ele com o futuro pela frente. Última sessão da temporada.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/dora-theo",
+   "trecho_fonte": "Dora & Theo | Sesc Copacabana (Copacabana), Rua Domingos Ferreira, 160 [...] quando: Temporada de 05 a 29/11/2026. Quintas e Sextas: às 19h00, Sábados e Domingos: às 17h00 | classificação: Não recomendado para menores de 12 anos [...] Dora deixa seu passado para trás. Theo tem um futuro pela frente. Avó e neto juntos, se encontram na interseção de seus caminhos.",
+   "id": "f-e6f660a198",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-11-29",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
@@ -3466,6 +3564,39 @@
    "trecho_fonte": "PLATEIA: R$ 10,00; Plateia (Meia Cliente CAIXA): R$ 10,00; Plateia (Inteira): R$ 20,00; BALCÃO: R$ 5,00; Balcão (Meia Cliente CAIXA): R$ 5,00; Balcão (Inteira): R$ 10,00 || Com texto e direção de Marcio Abreu e produção da companhia brasileira de teatro [...] · Local: CAIXA Cultural - Teatro Nelson Rodrigues · Endereço: Av. República do Paraguai, 230 - Centro, RJ · Período: 27 de novembro a 06 de dezembro de 2026 · Horário: Quinta e sexta, 19h; sábado e domingo, 18h · Sessão extra em 28 de novembro, sábado, 15h",
    "id": "f-41ca124f0d",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-11-29",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a sessão de hoje (domingo, 18h), a última. A fonte não diz a sala nem o preço.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Morra, Amor",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro TotalEnergies",
+   "endereco": "Rua do Russel, 804",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Solo de Mariana Santos com direção de Victor Garcia Peralta. Última sessão da temporada.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/morra-amor",
+   "trecho_fonte": "Morra, amor | Teatro TotalEnergies (Glória), Rua do Russel, 804, Glória [...] quando: 09/10 a 29/11/2026. Sextas e Sábados às 20h00 e Domingos às 18h00 | classificação: Não recomendado para menores de 14 anos [...] Victor Garcia Peralta dirige Mariana Santos no espetáculo solo.",
+   "id": "f-7d70eaacd7",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -5001,6 +5132,47 @@
    "sessoes": [
     {
      "data": "2026-12-01",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "09:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Preço não informado. Ponto de partida: o endereço da listagem. Organizador: Casa da Tia Ciata. Cada data tem uma página própria na Sympla; o link é o de 10/12.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Caminhos de Ciata: a história da matriarca do samba – passeio",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Casa da Tia Ciata",
+   "endereco": "Rua Camerino, 5",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Passeio pelo Circuito de Herança Africana que conta a história de Tia Ciata, a matriarca do samba, saindo da Rua Camerino, 5.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/passeio-caminhos-de-ciata-a-historia-da-matriarca-do-samba-no-circuito-de-heranca-africana/3668793",
+   "trecho_fonte": "2026-12-01 14:00 até 2026-12-01 16:00 | Passeio Caminhos de Ciata: A História da Matriarca do Samba no Circuito de Herança Africana | R. Camerino, 5 [...] || 2026-12-10 09:00 até 2026-12-10 11:00 | Passeio Caminhos de Ciata: A História da Matriarca do Samba no Circuito de Herança Africana | R. Camerino, 5, Rua Camerino | organizador: Casa da Tia Ciata || 2026-12-03 14:00 até 2026-12-03 16:00 | Passeio Caminhos de Ciata [...] | R. Camerino, 5",
+   "id": "f-103b3921eb",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-01",
      "hora": "16:00"
     }
    ],
@@ -5293,6 +5465,40 @@
    "trecho_fonte": "Jota.Pê | Teatro Sesc Ginástico (Centro), Avenida Graça Aranha, 187, Centro [...] | Shows | quando: 01/12/2026 Terça-feira às 19h00 | classificação: Livre [...] Jota.pê expande seus horizontes sonoros e visuais, demonstrando maturidade artística e versatilidade em cada detalhe dessa nova fase.",
    "id": "f-bc8f8c495d",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-01",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na listagem. 'Grupo' é leitura do organizador (Choro Batucada).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Choro Batucada",
+   "areas": [
+    "Música"
+   ],
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite do grupo Choro Batucada no Glorioso Cultural, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/choro-batucada-01-12/3668693",
+   "trecho_fonte": "2026-12-01 19:00 até 2026-12-02 00:00 | Choro Batucada 01/12 | Glorioso Cultural, Rua do Catete Catete | organizador: Choro Batucada",
+   "id": "f-d119469024",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -6280,6 +6486,39 @@
    "trecho_fonte": "02 / dez || DILMA OLIVEIRA || 21:00 (QUA) | Bottle's Bar || R$ 80,00 || 09 / dez [...] 16 / dez [...] 23 / dez [...] 30 / dez || DILMA OLIVEIRA || 21:00 (QUA) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-f816fad6ae",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Organizador: o próprio museu. Preço não informado. Número do endereço pelo conhecimento da redação.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Memórias tecidas com o Nosso Sagrado: o restauro das peças têxteis – roda de conversa",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Museu de Folclore Edison Carneiro",
+   "endereco": "Rua do Catete, 179",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de conversa no Museu de Folclore Edison Carneiro sobre o processo de restauro das peças têxteis de Nosso Sagrado.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-conversa-memorias-tecidas-com-o-nosso-sagrado-o-processo-de-restauro-das-pecas-texteis/3668545",
+   "trecho_fonte": "2026-12-03 14:00 até 2026-12-03 16:00 | Roda de Conversa Memórias tecidas com o Nosso Sagrado – o processo de restauro das peças têxteis | Museu de Folclore Edison Carneiro, Rua do Catete Catete | organizador: Museu de Folclore Edison Carneiro",
+   "id": "f-2bec8c93ab",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -8030,6 +8269,79 @@
    "sessoes": [
     {
      "data": "2026-12-04",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dias presumidos (temporada sem os dias): quinta a sábado às 20h, hora de início da temporada, e domingo às 18h, hora do fim dela em 20/12. Nenhuma outra fonte da ronda traz os dias. Organizador: órgão público (Município do Rio). Preço não informado.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "titulo": "Onde Estão as Pessoas que Você Amou?",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Peça em temporada no Teatro Municipal Café Pequeno, no Leblon, de 4 a 20 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130948",
+   "trecho_fonte": "2026-12-04 20:00 até 2026-12-20 18:00 | Onde estão as pessoas que você amou? | Teatro Municipal Café Pequeno, Av. Ataulfo de Paiva, 269 | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO CAFÉ PEQUENO | https://bileto.sympla.com.br/event/130948",
+   "id": "f-f0cb92de2c",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
      "hora": "20:30"
     }
    ],
@@ -8123,6 +8435,39 @@
    "trecho_fonte": "2026-12-04 20:30 até 2026-12-04 20:30 | MARINA AQUINO - UM CORAÇÃO QUE CANTA | Teatro Cesgranrio, Rua Santa Alexandrina, 1011  | organizador: FUNDACAO CESGRANRIO | https://bileto.sympla.com.br/event/127168",
    "id": "f-af1638ec9a",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Organizador: órgão público (Município do Rio). A listagem não informa preço. 'Dança de rua' e 'circuito mundial' vêm do nome do evento (Juste Debout, World Tour); a hora é a da listagem, que nas arenas às vezes é padrão: conferir.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Juste Debout – World Tour Brasil: competição",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Arena Cultural Dicró",
+   "endereco": "Rua Flora Lobo, Parque Ary Barroso, s/nº",
+   "bairro": "Penha Circular",
+   "regiao": "Zona Norte",
+   "sinopse": "Etapa brasileira do circuito mundial de dança de rua Juste Debout, com a competição na Arena Dicró, na Penha. Na mesma semana, a arena recebe workshops do evento.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130827",
+   "trecho_fonte": "2026-12-04 21:00 até 2026-12-04 21:00 | Juste Debout - World Tour Brasil: Competição | Arena Cultural Carlos Roberto de Oliveira (Dicró), Entrada pela R. Flora Lôbo, s/n ,0 - Parque Ari Barroso | organizador: Município de Rio de Janeiro - Arena Cultural Carlos Alberto de Oliveira || 2026-12-01 09:00 até 2026-12-02 13:30 | Workshops: Juste Debout - World Tour Brasil",
+   "id": "f-90f1202eff",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -8524,6 +8869,39 @@
    "sessoes": [
     {
      "data": "2026-12-05",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Arlindinho na Batuq",
+   "areas": [
+    "Música"
+   ],
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Tarde de samba com Arlindinho na Batuq Casa de Samba, na Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arlindinho-na-batuq/3665460",
+   "trecho_fonte": "2026-12-05 16:00 até 2026-12-05 23:59 | ARLINDINHO na BATUQ! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba",
+   "id": "f-8b1104fd8d",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
      "hora": "17:00"
     }
    ],
@@ -8617,6 +8995,39 @@
    "trecho_fonte": "CLÁSSICOS DO BRASIL / FÁBIO JR + ROUPA NOVA + PAULO RICARDO 05 DEZ Rio de Janeiro - RJ Marina da Glória Sábado às 17:00 [...] ARENA LOTE 06 A PARTIR DE R$ 170,00 LOUNGE ICATU SEGUROS LOTE 06 A PARTIR DE R$ 310,00 [...] INGRESSO ARENA - INTEIRA LOTE 06 [...] VALOR R$ 340,00 TAXA R$ 34,00 || INGRESSO LOUNGE ICATU SEGUROS - INTEIRA LOTE 06 [...] VALOR R$ 620,00 TAXA R$ 62,00 [...] Todos os shows contam com tradução em Libras, além de recursos de audiodescrição. || Classificação: 18 anos",
    "id": "f-1d861140a7",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Samba da Sil – Temporada de Verão, edição de dezembro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Quadra do Chapéu Mangueira",
+   "endereco": "Ladeira Ary Barroso",
+   "bairro": "Leme",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba da Sil na quadra do Chapéu Mangueira, no Leme, na edição de dezembro da temporada de verão.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-da-sil-temporada-de-verao-edicao-dezembro/3668128",
+   "trecho_fonte": "2026-12-05 17:30 até 2026-12-05 23:59 | Samba da Sil - Temporada de Verão, Edição Dezembro | Quadra do Chapéu Mangueira, Ladeira Ary Barroso Leme | organizador: Amarra Produções e Eventos",
+   "id": "f-d53b7cf7df",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -8881,6 +9292,39 @@
    "trecho_fonte": "05 / dez || ITHAMARA KOORAX • BOSSA PROJECT || 21:00 (SÁB) | Bottle’s Bar || R$ 90,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-5ea90d6bcf",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora pelo calendário da Riotur ('a partir das 21h'). Preço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Armandinho – Verão na Fundição",
+   "areas": [
+    "Música"
+   ],
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Armandinho faz show na Fundição Progresso, na Lapa, dentro da temporada de verão da casa.",
+   "fonte": "Site da Fundição Progresso (ronda de 29/11)",
+   "link": "https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-armandinho/",
+   "trecho_fonte": "5 DEZ ARMANDINHO SAIBA MAIS Show || (Riotur) Verão na Fundição Progresso com Armandinho [...] Serviço Horário : A partir das 21h Local : Fundição Progresso Endereço : Rua dos Arcos, 24 – Lapa",
+   "id": "f-7af74b85c1",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -9930,6 +10374,40 @@
      "hora": "18:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Organizador: órgão público (Município do Rio). Preço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Baile Charme de Natal",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "local": "Arena Cultural Jovelina Pérola Negra",
+   "endereco": "Praça Ênio, s/nº",
+   "bairro": "Pavuna",
+   "regiao": "Zona Norte",
+   "sinopse": "Baile charme com clima de Natal na Arena Jovelina Pérola Negra, na Pavuna.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130959",
+   "trecho_fonte": "2026-12-09 18:00 até 2026-12-09 18:00 | Baile charme de Natal | Arena Carioca Jovelina Pérola Negra, Praça Ênio | organizador: Município de Rio de Janeiro - Arena Cultural Jovelina Pérola Negra",
+   "id": "f-bd492022d1",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "18:00"
+    }
+   ],
    "preco_texto": "Entrada franca",
    "preco_min": 0,
    "preco_max": 0,
@@ -10094,6 +10572,43 @@
    "trecho_fonte": "2026-12-09 20:00 até 2026-12-09 20:00 | DRAGSTAR – 14ª TEMPORADA – A GRANDE FINAL | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/130027",
    "id": "f-f1aadd3e01",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-10",
+     "hora": "09:30"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "09:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem dá início às 9h30 de 10/12 e fim às 17h de 11/12; pus as duas manhãs às 9h30. Programação e preço não informados. Número do endereço pelo conhecimento da redação.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "XXI Encontro de Escritores e Artistas Indígenas",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Fundação Biblioteca Nacional",
+   "endereco": "Av. Rio Branco, 219",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Dois dias de programação do XXI Encontro de Escritores e Artistas Indígenas na Biblioteca Nacional, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/xxi-encontro-de-escritores-e-artistas-indigenas-programacao-10-e-11-12-na-biblioteca-nacional/3667170",
+   "trecho_fonte": "2026-12-10 09:30 até 2026-12-11 17:00 | XXI Encontro de Escritores e Artistas Indígenas [Programação 10 e 11/12 na Biblioteca Nacional] | Fundação Biblioteca Nacional, Avenida Rio Branco | organizador: XXI Encontro de Escritores e Artistas Indígenas",
+   "id": "f-19760d4ced",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -10280,6 +10795,39 @@
    "id": "f-4e91eb3d3d",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte só dá o nome; não informa o repertório nem o preço. Organizador: órgão público (Município do Rio).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Anselmo Mazzoni",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de Anselmo Mazzoni no Centro da Música Carioca Artur da Távola, na Tijuca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130954",
+   "trecho_fonte": "2026-12-10 19:00 até 2026-12-10 19:00 | Anselmo Mazzoni | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola",
+   "id": "f-5240c910fe",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -11882,6 +12430,39 @@
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Nem a casa nem a Riotur dizem quem se apresenta nem o preço. Hora pela Riotur. Link: página da Riotur, a única com os dados do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "A Culpa é dos Amigos",
+   "areas": [
+    "Música"
+   ],
+   "local": "Farmasi Arena",
+   "endereco": "Av. Embaixador Abelardo Bueno, 3.401",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Show \"A Culpa é dos Amigos\" na Farmasi Arena, na Barra, com abertura dos portões às 19h.",
+   "fonte": "Site da Farmasi Arena (ronda de 29/11)",
+   "link": "https://riotur.rio/evento-calendario/a-culpa-e-dos-amigos-na-farmasi-arena/",
+   "trecho_fonte": "A culpa é dos amigos 12/12/2026 Mais Informações Comprar Ingresso || (Riotur) A Culpa é dos Amigos na Farmasi Arena [...] Serviço Horário: 21h (abertura dos portões às 19h) Local: Farmasi Arena Endereço: Av. Embaixador Abelardo Bueno, 3.401 – Barra da Tijuca",
+   "id": "f-18c472ac54",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
    "classificacao": "18 anos (menores só com pais ou responsável)",
    "acessibilidade": "",
    "na_rua": false,
@@ -12602,6 +13183,39 @@
    "trecho_fonte": "2026-12-16 12:30 | Corais do Novo Leblon e Olé Ola | Centro Cultural Banco do Brasil (155 lugares) — Rua Primeiro de Março, 66 – Centro – Tel. (21) 3808-2020 - – https://ccbb.com.br/rio-de-janeiro/ | ingressos: Entrada franca. [...] programa segundo a revista: Música no Museu. Grandes concertos de Natal. Edu Feijó – regente. Programa: músicas brasileiras e clássicos do Natal.",
    "id": "f-3172bb4187",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Plateia R$ 40 (inteira) / R$ 20 (meia); balcão R$ 30 / R$ 15",
+   "preco_min": 15,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço popular pela inteira (R$ 40 na plateia).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Leila Pinheiro – Viva Meu Samba",
+   "areas": [
+    "Música"
+   ],
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "endereco": "Av. República do Paraguai, 230",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Leila Pinheiro celebra 45 anos de carreira com um show dedicado ao samba e a clássicos da música brasileira, no ano em que o Teatro Nelson Rodrigues faz 50 anos.",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/leila-pinheiro-viva-meu-samba-16-de-dezembro",
+   "trecho_fonte": "preços: PLATÉIA: R$ 20,00; Plateia (Inteira): R$ 40,00; BALCÃO: R$ 15,00; Balcão (Inteira): R$ 30,00 | 🎶 Leila Pinheiro – Viva Meu Samba · Uma celebração aos 45 anos de carreira [...] sobe ao palco do · Teatro Nelson Rodrigues · , no dia · 16 de dezembro de 2026, às 19h [...] a artista presta uma homenagem ao samba [...] O espetáculo também marca um momento especial para o · Teatro Nelson Rodrigues · , que celebra seus · 50 anos de história",
+   "id": "f-7396c5aa96",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -16258,6 +16872,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-24",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Mesmo espetáculo da ficha 'Diego Besou em Upa que Pariu' da Areninha Jacob do Bandolim (22/1); a listagem desta data não traz o nome do humorista nem o preço. Organizador: órgão público.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Diego Besou em Upa que Pariu",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Areninha Cultural João Bosco",
+   "endereco": "Av. São Félix, 601",
+   "bairro": "Vista Alegre",
+   "regiao": "Zona Norte",
+   "sinopse": "Diego Besou leva o espetáculo de humor \"Upa que Pariu\" à Areninha Cultural João Bosco, em Vista Alegre.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130957",
+   "trecho_fonte": "2027-01-24 19:30 até 2027-01-24 19:30 | Upa que Pariu | Areninha Cultural João Bosco de Vista Alegre, Av São Felix, 601 | organizador: Município de Rio de Janeiro - Areninha Cultural João Bosco",
+   "id": "f-fb632f329d",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-27",
      "hora": "20:00"
     }
@@ -16295,6 +16942,39 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "de R$ 90 a R$ 240",
+   "preco_min": 90,
+   "preco_max": 240,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O menor preço pode ser meia-entrada; a Uhuu não separa a inteira.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Creedence Forever",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "A banda Creedence 4Ever, reconhecida por fundadores do Creedence Clearwater Revival, recria a sonoridade do grupo americano com instrumentos e amplificadores iguais aos da época, pela primeira vez no Rio.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/creedence-forever-17021",
+   "trecho_fonte": "2027-01-28 20:00 até 2027-01-28 20:00 | Creedence Forever | Teatro Claro MAIS RJ | Show | de R$ 90,00 a R$ 240,00 (o menor pode ser meia) | classificação: Livre | [...] Pela primeira vez no Rio de Janeiro [...] A Creedence 4Ever foi reconhecida pessoalmente por John Fogerty, Stu Cook e Doug “Cosmo” Clifford , integrantes fundadores do Creedence Clearwater Revival [...] a banda utiliza instrumentos e amplificadores idênticos aos utilizados naquela época",
+   "id": "f-06e42f5182",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -16318,6 +16998,39 @@
    "link": "https://www.ingresso.com/espetaculos/laila-garin-canta-elis-e-piaf",
    "trecho_fonte": "Laila Garin Canta Elis E Piaf | Teatro Riachuelo Rio (Centro), Rua do Passeio, 38 [...] quando: 28/01/2027, às 20h00 | classificação: Livre || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
    "id": "f-ff05a0ddda",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "'Pantão' na fonte é erro de digitação de 'Plantão' (nome do espetáculo em outra ficha da base). 'Humorista' vem da ficha anterior do mesmo espetáculo no Teatro Multiplan. Preço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador)",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Areninha Cultural Renato Russo",
+   "endereco": "Parque Poeta Manuel Bandeira, s/nº",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "A humorista Camila Cardoso apresenta o espetáculo \"Antes e Depois do Plantão\" na Areninha Cultural Renato Russo, na Ilha do Governador.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/camila-cardoso-antes-e-depois-do-pantao-ilha-do-governador/3648434",
+   "trecho_fonte": "2027-01-28 21:00 até 2027-01-28 21:00 | CAMILA CARDOSO \"ANTES E DEPOIS DO PANTÃO\" - (ILHA DO GOVERNADOR) | Areninha Cultural Renato Russo, Parque Poeta Manuel Bandeira, SN | organizador: DH Artes Entretenimento",
+   "id": "f-d059749940",
    "entrou_em": "2026-11-29"
   }
  ]
