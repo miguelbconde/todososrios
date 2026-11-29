@@ -192,7 +192,8 @@ if __name__ == "__main__":
         hoje = dt.date.today()
         for i in range(1, 8):
             k = (hoje + dt.timedelta(days=i)).isoformat()
-            pool = [f for f in fichas if f["tipo"] == "evento" and any(s["data"] == k for s in f.get("sessoes", []))]
+            pool = [f for f in fichas if f["tipo"] == "evento" and any(s["data"] == k for s in f.get("sessoes", []))
+                    and not gerar.faltas_para_destaque(dict(f, status="conferido"))]  # só fichas completas concorrem (29/11/2026)
             print(k, gerar.secao_da_vez(k, pool) or "(nenhuma seção com evento)")
     else:
         main(sys.argv[1])

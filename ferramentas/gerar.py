@@ -101,20 +101,42 @@ def secao_da_vez(dia, pool):
     return None
 
 
+def faltas_para_destaque(e):
+    """Regra essencial (decisão de 29/11/2026): A boa do dia e as boas do mês só saem de ficha de evento completa,
+    com os dias confirmados pela fonte. Devolve o que falta; lista vazia = pode ser destaque."""
+    f = []
+    if e.get("tipo") != "evento":
+        f.append("não é evento com sessões (exposição em cartaz não entra)")
+    if e.get("aviso") == "dias":
+        f.append("dias da temporada presumidos, não confirmados pela fonte")
+    if not e.get("sessoes") or any(not x.get("data") or not re.fullmatch(r"\d\d:\d\d", x.get("hora") or "") for x in e.get("sessoes", [])):
+        f.append("sessão sem data ou horário")
+    if e.get("status") != "conferido":
+        f.append("não está conferido")
+    for campo, nome in (("local", "lugar"), ("endereco", "endereço"), ("bairro", "bairro"), ("regiao", "região"),
+                        ("sinopse", "sinopse"), ("link", "link")):
+        if not (e.get(campo) or "").strip():
+            f.append("sem " + nome)
+    if "trecho_fonte" in e and not (e.get("trecho_fonte") or "").strip():
+        f.append("sem trecho da fonte")
+    return f
+
+
 def validar_destaques(eventos, destaques):
     """Regras públicas de curadoria. Uma regra só é cobrada se o dia oferece opções para cumpri-la."""
     por_id = {e["id"]: e for e in eventos}
     alertas = []
     for dia, lista in destaques["dias"].items():
         pool = [e for e in eventos if e["tipo"] == "evento" and e["status"] == "conferido"
-                and any(x["data"] == dia for x in e["sessoes"])]
+                and any(x["data"] == dia for x in e["sessoes"]) and not faltas_para_destaque(e)]
         esc = []
         for d in lista:
             e = por_id.get(d["id"])
             if not e:
                 alertas.append((dia, f"ID inexistente: {d['id']}")); continue
-            if e["status"] != "conferido":
-                alertas.append((dia, f"“{e['titulo']}” não está conferido e não pode ser destaque"))
+            falta = faltas_para_destaque(e)
+            if falta:
+                alertas.append((dia, f"“{e['titulo']}” não pode ser destaque: {'; '.join(falta)}"))
             if not any(x["data"] == dia for x in e["sessoes"]):
                 alertas.append((dia, f"“{e['titulo']}” não tem sessão neste dia"))
             esc.append(e)
@@ -138,8 +160,9 @@ def validar_destaques(eventos, destaques):
     for d in mes:
         for i in (d.get("ids") or [d.get("id")]):
             e = por_id.get(i)
-            if e and e["status"] != "conferido":
-                alertas.append(("mês", f"“{e['titulo']}” não está conferido e não pode estar nas boas do mês"))
+            falta = faltas_para_destaque(e) if e else []
+            if falta:
+                alertas.append(("mês", f"“{e['titulo']}” não pode estar nas boas do mês: {'; '.join(falta)}"))
     return alertas
 
 

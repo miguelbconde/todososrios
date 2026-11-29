@@ -147,6 +147,7 @@ Recomendações personalizadas que respeitam os princípios do projeto: **sem ca
   - pelo menos 1 fora do eixo Centro–Zona Sul;
   - no máximo 1 destaque por espaço;
   - só eventos com status "conferido";
+  - **regra essencial (29/11/2026): só fichas de evento completas, com os dias confirmados pela fonte** (data e horário de cada sessão, lugar, endereço, bairro, sinopse, link e trecho da fonte). Temporada com dias presumidos e exposição em cartaz nunca viram destaque, nem na A boa do dia nem nas boas do mês;
   - nunca patrocínio.
 
   Por que assim (23/11/2026): a missão de democratizar a cidade não pode brigar com a razão de o site existir para quem o usa, que é achar coisa boa para fazer. A vaga do show garante que o melhor do dia esteja sempre lá; a vaga da rua e a regra do território carregam o compromisso com o espaço público e com a cidade inteira; o rodízio faz todas as seções passarem pelo topo.

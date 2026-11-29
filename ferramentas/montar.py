@@ -68,7 +68,7 @@ def escolher_destaques(eventos, dia, n=3):
     um da seção da vez (gerar.RODIZIO), com pelo menos um fora do eixo Centro–Zona Sul quando der.
     O robô não julga relevância artística: para o show, prefere as casas que recebem grandes nomes."""
     pool = [e for e in eventos if e["tipo"] == "evento" and not e.get("automatica") and not e.get("robo") and e["status"] == "conferido"
-            and any(s["data"] == dia for s in e["sessoes"])]
+            and any(s["data"] == dia for s in e["sessoes"]) and not gerar.faltas_para_destaque(e)]
 
     def nota(e):
         return (e["faixa"] in ("gratis", "popular")) * 4 + any(k in e["local"] for k in PUBLICOS) * 2
@@ -145,7 +145,16 @@ def main(plataformas=None):
     d = dt.date.fromisoformat(dia)
     while d.isoformat() <= ed["fim"]:
         k = d.isoformat()
-        lista = [x for x in dest_base["dias"].get(k, []) if x["id"] in por_id]
+        # regra essencial (29/11/2026): ficha incompleta ou com dias presumidos nunca vira destaque, nem por escolha da redação
+        lista = []
+        for x in dest_base["dias"].get(k, []):
+            if x["id"] not in por_id:
+                continue
+            falta = gerar.faltas_para_destaque(por_id[x["id"]])
+            if falta:
+                print(f"ALERTA de curadoria: {k} — “{por_id[x['id']]['titulo']}” saiu de A boa: {'; '.join(falta)}")
+            else:
+                lista.append(x)
         if not lista:
             for e in escolher_destaques(eventos, k):
                 pt, en, es = porque_automatico(e)
@@ -165,10 +174,10 @@ def main(plataformas=None):
     mes = []
     for x in dest_base.get("mes", []):
         if x.get("ids"):
-            ids = [i for i in x["ids"] if i in por_id]
+            ids = [i for i in x["ids"] if i in por_id and not gerar.faltas_para_destaque(por_id[i])]
             if ids:
                 mes.append(dict(x, ids=ids))
-        elif x.get("id") in por_id:
+        elif x.get("id") in por_id and not gerar.faltas_para_destaque(por_id[x["id"]]):
             mes.append(x)
     base.gravar(os.path.join(pasta, "destaques.json"),
                 {"criterios_versao": dest_base.get("criterios_versao", "2026-11-15"), "dias": dias, "mes": mes, "automaticos": auto})
