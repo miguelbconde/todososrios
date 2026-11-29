@@ -8648,6 +8648,67 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dias pela fonte (quinta a domingo). Preço não informado na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "À(e)spera",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Sesc Copacabana",
+   "endereco": "Rua Domingos Ferreira, 160",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo de dança contemporânea que propõe uma reflexão sobre os direitos das mulheres em tempos de retrocesso.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/aespera",
+   "trecho_fonte": "À(e)spera | Sesc Copacabana (Copacabana), Rua Domingos Ferreira, 160 [...] quando: Temporada de 03 a 13/12/2026. Quintas e Sextas: às 19h00, Sábados e Domingos: às 17h00 | classificação: Não recomendado para menores de 18 anos [...] Em um momento de retrocessos, o espetáculo traz ao público, por meio da dança contemporânea, uma reflexão urgente sobre os direitos das mulheres.",
+   "id": "f-20f6238efb",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-12",
      "hora": "21:00"
     }
@@ -8957,6 +9018,39 @@
    "trecho_fonte": "2026-12-03 19:00 | Som Bonde Carioca em Tão Iguais | Sala Mário Tavares, Avenida Almirante Barroso, 14 - Centro [...] | a partir de R$ 25 || Quinta-Feira, 03 de Dezenbro de 2026, às 19h ⏱ Duração: 1 hora [...] ♿ Acessibilidade: este local não é acessível para cadeiras de rodas 👤 Idade: livre para todas as idades ❗ Importante: não será permitida a entrada após o início da apresentação",
    "id": "f-24c0dccb9e",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 40 (inteira) / R$ 20 (meia)",
+   "preco_min": 20,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Local acessível para cadeirantes",
+   "na_rua": false,
+   "nota_redacao": "Link da venda oficial na Fever (página do evento). A segunda data da série (13/12, 'Natal pelo mundo') ficou para depois: o texto da ronda corta antes do horário. Duração: o site diz 60 min, a Fever 70 min.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Canções brasileiras e italianas – Série Interações",
+   "areas": [
+    "Música"
+   ],
+   "local": "Theatro Municipal do Rio de Janeiro – Salão Assyrio",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "O tenor Ilem Vargas e o pianista Leandro Turano interpretam canções brasileiras e italianas no Salão Assyrio, na série que convida a plateia a participar. Cerca de uma hora de duração.",
+   "fonte": "Site do Theatro Municipal (ronda de 29/11)",
+   "link": "https://feverup.com/m/859059",
+   "trecho_fonte": "Programação: Canções brasileiras e italianas Sinopse: O tenor Ilem Vargas e o pianista Leandro Turano apresentam as mais lindas canções brasileiras e italianas. Data e Horário: Quinta-feira, 03 de dezembro de 2026, às 19h Classificação: Livre Ingressos: R$ 40,00 (inteira) / R$ 20,00 (meia) Duração: 60 minutos || (Fever) Quinta-feira 03 de dezembro de 2026 - Início 19h – Abertura das Portas 18h ⏳ Duração: 70 minutos. [...] ♿ Acessibilidade: local acessível para cadeirantes",
+   "id": "f-25487ab9ea",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -10799,6 +10893,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-11-29",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Grátis pela regra geral da Cinemateca do MAM (\"Todas as sessões são gratuitas\").",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "BAIAFRO: as origens do afro-futurismo no Acervo Djalma Corrêa",
+   "areas": [
+    "Cinema",
+    "Música"
+   ],
+   "local": "MAM Rio",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Sessão na Cinemateca do MAM com materiais audiovisuais restaurados do Acervo Djalma Corrêa (Coleção Baiafro), entrevistas com o Grupo Baiafro e trechos de espetáculos em homenagem a Djalma Corrêa, seguida de conversa.",
+   "fonte": "Site da Cinemateca do MAM (ronda de 29/11)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "trecho_fonte": "DOM 29 NOV . 17h30 BAIAFRO: as origens do afro-futurismo no Acervo Djalma Corrêa. Materiais audiovisuais restaurados do Acervo Djalma Corrêa (Coleção Baiafro) . Brasil, 1960-1980. 15′. + Entrevistas com o Grupo Baiafro . Brasil, 2025. 15′. + Trechos de espetáculos em homenagem a Djalma Corrêa . Brasil, 2025–2026. 20′. Classificação indicativa 10 anos. Sessão seguida de conversa. || Todas as sessões são gratuitas.",
+   "id": "f-3ccee5f520",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-11",
      "hora": "17:00"
     }
@@ -10933,6 +11061,71 @@
    "trecho_fonte": "2026-12-27 14:00 até 2026-12-27 22:00 | Molengotengo Samba Clube | Terraço Sambola Hall, Avenida Dom Hélder Câmara Piedade | organizador: ConnectaZX | https://www.sympla.com.br/evento/molengotengo-samba-clube/3667259",
    "id": "f-3e37d78e6b",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "nota_redacao": "Dias pela Ingresso.com. A temporada vai até 28/2/2027; listei as sessões até 28/1, fim da janela de 60 dias do site, e as seguintes entram com o avanço da janela. Preço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Feliz Ano Velho – O Musical",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Primeira versão musical do romance autobiográfico de Marcelo Rubens Paiva, com direção de Gustavo Barchilon e adaptação de Marília Toledo, embalada por canções dos anos 80 de Legião Urbana, Titãs, Lulu Santos e Barão Vermelho.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/feliz-ano-velho-o-musical",
+   "trecho_fonte": "FELIZ ANO VELHO TEATRO | 14 de janeiro a 28 de fevereiro de 2027 Com direção de Gustavo Barchilon e adaptação de Marília Toledo, espetáculo conta a história do acidente do escritor e conta com hits dos anos 80 de Legião Urbana, Titãs, Lulu Santos e Barão Vermelho. O premiado romance autobiográfico Feliz Ano Velho, do escritor [...] Marcelo Rubens Paiva [...] está prestes a ganhar sua primeira versão musical || (Ingresso.com) Temporada de 14/01 a 28/02/2027. De Quinta a Sábado: às 20h00, Domingo: às 17h00 | classificação: Não recomendado para menores de 14 anos || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
+   "id": "f-3efac883d1",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -11273,6 +11466,48 @@
    "id": "f-4282152e9c",
    "entrou_em": "2026-11-24",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "11:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "11:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado. Link: página do evento na venda oficial (Ingresso.com).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Dingo Béu e o Elfo Maluco",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Aventura musical de Natal: o Elfo Maluco perdeu o prazo para virar entregador oficial de presentes, e os elfos da Fábrica de Natal, com a ajuda das crianças da plateia, tentam realizar o sonho do amigo.",
+   "fonte": "Site da EcoVilla Ri Happy",
+   "link": "https://www.ingresso.com/espetaculos/dingo-beu-e-o-elfo-maluco",
+   "trecho_fonte": "Dingo Béu e o Elfo Maluco 5, 6 e 12 de dezembro, às 11h [...] Depois de perder o prazo de inscrição para realizar seu maior sonho — tornar-se um dos entregadores oficiais de presentes do Papai Noel [...] os elfos trabalhadores da Fábrica de Natal [...] as crianças da plateia! || (Ingresso.com) Dias 05, 06 e 12/12/2026. Sábados e Domingo: às 11h00. | classificação: Livre",
+   "id": "f-438a649c4e",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -12336,6 +12571,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-15",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Entrada franca",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Marquei 'na rua' porque a revista indica a esplanada. Programa e intérpretes não informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Candlelight na Esplanada – Concertos na Enseada, edição de Natal",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural FGV",
+   "endereco": "Praia de Botafogo, 186",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Concerto da série Candlelight na esplanada do Centro Cultural FGV, em Botafogo, dentro da edição de Natal da série Concertos na Enseada, com entrada franca.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-15",
+   "trecho_fonte": "2026-12-15 18:00 | Candlelight | Centro Cultural FGV — Praia de Botafogo, 186 - Botafogo [...] | ingressos: Entrada franca. | [...] programa segundo a revista: Concertos na Enseada – Edição de Natal. Esplanada.",
+   "id": "f-5353a763c7",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "17:00"
     }
@@ -13254,6 +13522,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Macacos",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Espetáculo sobre a estruturação do racismo no Brasil: a partir do relato de um homem negro diante do xingamento que dá nome à peça, percorre a história do país até os relatos de mães de jovens negros presos ou mortos pela polícia.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/macacos2026macacos",
+   "trecho_fonte": "Macacos TEATRO | 03 de dezembro MACACOS é um espetáculo sobre a estruturação do racismo e do apagamento das memórias e ancestralidades negras [...] a partir do relato de um homem negro [...] até chegar aos relatos e estatísticas das mães e famílias dos jovens negros presos ou executados pela polícia militar no Brasil || (Ingresso.com) quando: 03/12/2026, às 19h00 | classificação: Não recomendado para menores de 14 anos || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
+   "id": "f-6123349553",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-08",
      "hora": "19:30"
     }
@@ -13604,6 +13905,39 @@
    "trecho_fonte": "2026-12-19 20:00 até 2026-12-19 20:00 | RANTHER MELO \"Vem Que Tá Maneirinho\" | Teatro de Arena Elza Osborne - Lona Cultural, Estrada Rio do A  | organizador: Arte & Entretenimento | https://www.sympla.com.br/evento/ranther-melo-vem-que-ta-maneirinho/3617656",
    "id": "f-666f8d5c79",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado. Classificação 'General Audiences' lida como livre.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "U2 One Love & Orquestra",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Tributo ao U2 com mais de duas décadas de estrada divide o palco com músicos de orquestra, em novos arranjos para canções de diferentes fases da banda irlandesa.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/tributo-u2-one-love-orquestra",
+   "trecho_fonte": "U2 One Love & Orquestra MÚSICA | 27 DE JANEIRO DE 2027 Reconhecido como um dos principais tributos ao U2 na América Latina, o U2 One Love completa mais de duas décadas de estrada [...] Nesta montagem, o grupo divide o palco com músicos de orquestra, em novos arranjos para clássicos [...] || (Ingresso.com) quando: 27/01/2027, às 20h00 | classificação: General Audiences || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
+   "id": "f-686ba32d28",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -14184,6 +14518,79 @@
    "trecho_fonte": "2026-11-22 16:00 até 2026-11-23 02:00 | Roda de Samba do Vinny Santa Fé (22/11) - Essência do Samba | ESSENCIA DO SAMBA, Rua Honório Cachambi | organizador: Rafael caus Azevedo | https://www.sympla.com.br/evento/roda-de-samba-do-vinny-santa-fe-22-11-essencia-do-samba/3645389",
    "id": "f-71017228ea",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-02",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada às 9h do dia da sessão, na bilheteria ou no site)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Página da Cinemateca do MAM no CCBB. Sala de Cinema 2 (50 lugares). A classificação muda por sessão (livre a 16 anos). Há uma sessão em 10/12 às 17h cujo programa a ronda cortou; não entrou.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB",
+   "areas": [
+    "Cinema"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mostra com curadoria de Hernani Heffner e Maria Rita Nepomuceno sobre o cinema de realizadoras brasileiras desde o fim dos anos 1960: filmes de Helena Solberg, Tetê Moraes, Eunice Gutman, Ana Carolina, Norma Bengell e outras, sobre trabalho, corpo, política e reforma agrária.",
+   "fonte": "Site da Cinemateca do MAM (ronda de 29/11)",
+   "link": "https://mam.rio/cinemateca/cinemateca-no-ccbbrj/",
+   "trecho_fonte": "Uma trajetória para o cinema feminino brasileiro curadoria de Hernani Heffner e Maria Rita Nepomuceno A mostra [...] apresenta o cinema das realizadoras brasileiras, em seu momento de afirmação, a partir do final dos anos 1960 [...] QUA 2 DEZ . 17h [...] Dupla jornada (The Double Day), de Helena Solberg [...] QUI 3 DEZ . 17h [...] SEX 4 DEZ . 17h [...] SÁB 5 DEZ . 14h [...] SÁB 5 DEZ . 16h [...] As divas negras do cinema brasileiro [...] SÁB 5 DEZ . 18h [...] DOM 6 DEZ . 14h [...] Classificação indicativa 16 anos. DOM 6 DEZ . 16h [...] Terra para Rose , de Tetê Moraes [...] DOM 6 DEZ . 18h [...] SEG 7 DEZ . 17h [...] QUA 9 DEZ . 17h [...] Anatomia do espectador, de Ana Carolina || Ingressos gratuitos, disponibilizados às 9h do dia da sessão na bilheteria física ou no site . || Sala de Cinema 2, 50 lugares",
+   "id": "f-72955bbd16",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -15036,6 +15443,39 @@
    "trecho_fonte": "2026-12-20 12:30 | Trio Laetare | Igreja Nossa Senhora da Glória do Outeiro — Praça Nossa Senhora da Glória, 135/204 - Glória - Tel. (21) 2557-4600 (120 lugares) | ingressos: Entrada franca. [...] programa segundo a revista: Música no Museu. Grandes concertos de Natal. Encerramento da temporada. Pierre Jatobá – oboé, corne inglês e flautas, Rafael Araújo – violino e Gabriel Lucena – violão. Programa: músicas natalinas.",
    "id": "f-7e2637ca79",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na listagem; a fonte não diz quem se apresenta.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Vozerê",
+   "areas": [
+    "Música"
+   ],
+   "local": "Sesc Ramos",
+   "endereco": "Rua Teixeira Franco, 38",
+   "bairro": "Ramos",
+   "regiao": "Zona Norte",
+   "sinopse": "Show no Sesc Ramos que parte dos avanços tecnológicos, da inteligência artificial e das crises globais e climáticas para pensar os limites do que é possível para a humanidade.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/vozeresescramos",
+   "trecho_fonte": "Vozerê | Sesc Ramos (Ramos), Rua Teixeira Franco, 38, Ramos [...] | Shows | quando: 03/12/2026 19h00 | classificação: Livre [...] Os limites do que é possível e impossível para a humanidade vêm se expandindo com os avanços tecnológicos, a ascensão da inteligência artificial e da robotização, as mudanças nageopolítica e as constantes crises globais e climáticas.",
+   "id": "f-7e74b91103",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -18811,6 +19251,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-08",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não diz o formato (aula, leitura ou conferência) nem o preço; pede inscrição. Lugar: sede da ABL, como nos outros eventos da listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "\"Poema Sujo\", de Ferreira Gullar – com Antonio Carlos Secchin",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Academia Brasileira de Letras (ABL)",
+   "endereco": "Av. Presidente Wilson, 203",
+   "bairro": "Centro (Castelo)",
+   "regiao": "Centro",
+   "sinopse": "Encontro na ABL dedicado ao \"Poema Sujo\", de Ferreira Gullar, com coordenação do acadêmico Antonio Carlos Secchin. Inscrição pelo site da Academia.",
+   "fonte": "Site da ABL (ronda de 29/11)",
+   "link": "https://academia.org.br/eventos",
+   "trecho_fonte": "\"Poema Sujo\", de Ferreira Gullar Data e horário: 8 de Dezembro de 2026 às 17h30 Coordenação: Acadêmico Antonio Carlos Secchin INSCREVA-SE CLICANDO AQUI",
+   "id": "f-aa1e2464cb",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-22",
      "hora": "18:00"
     }
@@ -19167,11 +19640,15 @@
     {
      "data": "2026-12-13",
      "hora": "16:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "16:00"
     }
    ],
-   "preco_texto": "a partir de R$ 51,20",
-   "preco_min": 51.2,
-   "preco_max": 51.2,
+   "preco_texto": "a partir de R$ 49,35",
+   "preco_min": 49.35,
+   "preco_max": 49.35,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -19190,9 +19667,10 @@
    "sinopse": "Concerto com \"As Quatro Estações\", de Vivaldi, num espaço iluminado por velas, no Museu do Amanhã. É um concerto tributo, sem ligação com os artistas.",
    "fonte": "Fever (extração do Todos os Rios)",
    "link": "https://feverup.com/m/111570",
-   "trecho_fonte": "2026-11-28 20:00 até 2027-01-24 16:00 | Candlelight: Vivaldi, As Quatro Estações | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 51.2 | datas: 2026-11-28 20:00; 2026-12-13 16:00; 2027-01-24 16:00 | https://feverup.com/m/111570 || Redescubra As Quatro Estações de Vivaldi em um concerto Candlelight no Museu do Amanhã, no Rio de Janeiro, iluminado por um mar de velas. Este evento é um concerto tributo.",
+   "trecho_fonte": "2026-11-28 20:00 até 2027-01-24 16:00 | Candlelight: Vivaldi, As Quatro Estações | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 51.2 | datas: 2026-11-28 20:00; 2026-12-13 16:00; 2027-01-24 16:00 | https://feverup.com/m/111570 || Redescubra As Quatro Estações de Vivaldi em um concerto Candlelight no Museu do Amanhã, no Rio de Janeiro, iluminado por um mar de velas. Este evento é um concerto tributo. || (ronda de 29/11) a partir de R$ 49.35 | datas: 2026-12-13 16:00; 2027-01-24 16:00",
    "id": "f-ace70f183f",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -20139,6 +20617,39 @@
    "entrou_em": "2026-11-26"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-01",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Jota.Pê",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Sesc Ginástico",
+   "endereco": "Av. Graça Aranha, 187",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Jota.pê apresenta no Teatro Sesc Ginástico o show da nova fase da carreira, que amplia sua sonoridade e seu trabalho visual.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/jotape",
+   "trecho_fonte": "Jota.Pê | Teatro Sesc Ginástico (Centro), Avenida Graça Aranha, 187, Centro [...] | Shows | quando: 01/12/2026 Terça-feira às 19h00 | classificação: Livre [...] Jota.pê expande seus horizontes sonoros e visuais, demonstrando maturidade artística e versatilidade em cada detalhe dessa nova fase.",
+   "id": "f-bc8f8c495d",
+   "entrou_em": "2026-11-29"
+  },
+  {
    "cartaz": {
     "inicio": "2026-11-26",
     "fim": "2027-01-06",
@@ -20687,6 +21198,39 @@
    "entrou_em": "2026-11-26"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-02",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não diz o ponto de encontro nem se o percurso é ao ar livre; presumi o próprio museu e não marquei 'na rua'. Endereço do MHN pelo conhecimento da redação.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Bonde da História: Misericórdia, o bairro que o Rio esqueceu",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Museu Histórico Nacional (MHN)",
+   "endereco": "Praça Marechal Âncora, s/nº",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Passeio mediado e gratuito, sem inscrição, sobre a geografia perdida da cidade, com foco no antigo bairro da Misericórdia e nas mudanças entre o Morro do Castelo e a Praia da Piaçava, paisagem de que o Museu Histórico Nacional é testemunha.",
+   "fonte": "Site do Museu Histórico Nacional (ronda de 29/11)",
+   "link": "https://mhn.museus.gov.br/dia-2-de-dezembro-tem-bonde-da-historia/",
+   "trecho_fonte": "Na próxima quarta-feira, 2 de dezembro, às 10h, o Bonde da História está de volta com o passeio “Misericórdia, o bairro que o Rio esqueceu”! [...] em uma visita gratuita e sem necessidade de inscrição prévia. Instalado na antiga Ponta do Calabouço, o conjunto arquitetônico do MHN [...] entre o antigo Morro do Castelo e a Praia da Piaçava.",
+   "id": "f-c6412289e5",
+   "entrou_em": "2026-11-29"
+  },
+  {
    "cartaz": {
     "inicio": "2026-10-28",
     "fim": "2026-11-28",
@@ -20946,6 +21490,38 @@
    "trecho_fonte": "2026-11-25 18:00 | Orquestra da Unirio | Igreja da Candelária — Praça Pio X, s/nº - Centro - Tel. (21) 2233-2324 - https://www.candelariario.org.br/ | ingressos: Entrada franca. [...] programa segundo a revista: Projeto Candelária. Guilherme Bernstein – regente.",
    "id": "f-c9ad8c2488",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-05",
+    "fim": "2027-02-14",
+    "horario": "Abertura no sábado, 5/12, às 10h"
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não dá o horário de visitação nem o preço; registrei só a abertura. Numa das listagens o fim aparece como '14 FEV 2026', erro evidente; vale 14/2/2027, como na outra listagem.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Ar Livre: Artes Visuais",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "EAV Parque Lage",
+   "endereco": "Rua Jardim Botânico, 414",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Mais de 70 artistas ocupam a Escola de Artes Visuais do Parque Lage numa exposição que aproxima arte contemporânea e natureza.",
+   "fonte": "Site da EAV Parque Lage (ronda de 29/11)",
+   "link": "https://eavparquelage.rj.gov.br/acontece",
+   "trecho_fonte": "AR LIVRE: ARTES VISUAIS Mais de 70 artistas ocupam a EAV Parque Lage com exposição que aproxima arte contemporânea e natureza. [...] 05 DEZ 2026 14 FEV 2027 sáb 10h",
+   "id": "f-caa5104c81",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -21322,6 +21898,73 @@
    "trecho_fonte": "2026-11-30 19:00 [...] | filme “We Are Making a Film About Mark Fisher” | Sala Mário Tavares, Avenida Almirante Barroso, 14 - Centro [...] | a partir de R$ 25 || Segunda-Feira, 30 de Novembro de 2026, às 19h – Abertura das Portas, às 18h. ⏳ Duração: 60 minutos [...] ♿ Acessibilidade: este local não é acessível para cadeiras de rodas 👤 Idade: livre para todas as idades || um evento dedicado à obra do escritor e teórico cultural britânico Mark Fisher (1968–2017), autor de Realismo Capitalista",
    "id": "f-cc87a92854",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "nota_redacao": "Preço e intérpretes não informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Viver é Melhor que Sonhar: Uma Celebração a Belchior",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Espetáculo musical em homenagem a Belchior, com sucessos de discos como \"Alucinação\" e \"Coração Selvagem\" e recriação da atmosfera dos anos 1970.",
+   "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
+   "link": "https://www.ingresso.com/espetaculos/uma-celebracao-a-belchior",
+   "trecho_fonte": "UMA CELEBRAÇÃO A BELCHIOR MÚSICA | 20 DE JANEIRO DE 2027 [...] Viver é Melhor que Sonhar: Uma Celebração a Belchior” é uma experiência musical e sensorial que homenageia o legado de Belchior [...] resgata a atmosfera da década de 1970 e revive os grandes sucessos de álbuns icônicos como Alucinação e Coração Selvagem || (Ingresso.com) quando: 20/01/2027, às 21h00 | classificação: Livre || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
+   "id": "f-ccd8741365",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "09:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na listagem.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sábado Musical com Jubarte – Uma Viagem pelo Brasil",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Projeto de arte e educação musical para bebês, crianças e adultos, numa manhã de canções pelo Brasil na EcoVilla Ri Happy.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/sabado-musical-com-jubarte-uma-viagem-pelo-brasil",
+   "trecho_fonte": "Sábado Musical Com Jubarte - Uma Viagem Pelo Brasil | Teatro EcoVilla Ri Happy (Jardim Botânico), R. Jardim Botânico, 1008 [...] quando: 05/12/2026, às 09h30min | classificação: Livre [...] O Sábado Musical com Jubarte é um projeto de arte e educação para bebês, crianças e adultos.",
+   "id": "f-cd5736cab1",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -22259,6 +22902,39 @@
    "trecho_fonte": "2026-11-29 18:00 até 2026-11-29 21:30 | 29/11 | ¿Quién habla por los espíritus? (BO/AR) // La Caballota (MX) | Dança à Deriva - Edição RJ | Teatro Cacilda Becker, Rua do Catete  | organizador: Solange Borelli /  RADAR CULTURAL GESTÃO E PROJETOS | https://www.sympla.com.br/evento/29-11-quien-habla-por-los-espiritus-bo-ar-la-caballota-mx-danca-a-deriva-edicao-rj/3651229",
    "id": "f-d78c0013ec",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Entrada franca",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A revista não informa o programa nem se é no auditório ou na esplanada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Orquestra Sinfônica Brasileira – Concertos na Enseada, edição de Natal",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural FGV",
+   "endereco": "Praia de Botafogo, 186",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "A Orquestra Sinfônica Brasileira toca na edição de Natal da série Concertos na Enseada, no Centro Cultural FGV, em Botafogo, com entrada franca.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-09",
+   "trecho_fonte": "2026-12-09 18:00 | Orquestra Sinfônica Brasileira | Centro Cultural FGV — Praia de Botafogo, 186 - Botafogo [...] | ingressos: Entrada franca. | [...] programa segundo a revista: Concertos na Enseada – Edição de Natal.",
+   "id": "f-d7a9fab080",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -25323,6 +25999,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 44,80",
+   "preco_min": 44.8,
+   "preco_max": 44.8,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço 'a partir de' da Fever; a inteira não é informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Candlelight: Tributo a Chris Cornell",
+   "areas": [
+    "Música"
+   ],
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas apresenta novos arranjos de canções de Chris Cornell, à luz de velas, no Museu do Amanhã. Concerto-tributo, sem ligação com o artista ou seu espólio.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/771785",
+   "trecho_fonte": "2026-12-19 18:00 até 2026-12-19 18:00 | Candlelight: Tributo a Chris Cornell | Museu do Amanhã, Praça Mauá, 1 - Centro [...] | a partir de R$ 44.8 | [...] No Museu do Amanhã, no Rio de Janeiro, um quarteto de cordas presta tributo a Chris Cornell, com novos arranjos das canções que marcaram a sua carreira. Este evento é um concerto tributo. Não possui afiliação, endosso ou patrocínio por parte do artista, de seu espólio ou de seus representantes oficiais.",
+   "id": "f-f945e7f7dd",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-15",
      "hora": "19:00"
     }
@@ -25449,6 +26158,38 @@
    "trecho_fonte": "CLÁSSICOS DO BRASIL / ALCEU VALENÇA + MARIA BETHANIA + VANESSA DA MATA 28 NOV Rio de Janeiro - RJ Marina da Glória Sábado às 17:00 [...] ARENA LOTE 06 A PARTIR DE R$ 210,00 [...] INGRESSO ARENA - INTEIRA LOTE 06 [...] VALOR R$ 420,00 TAXA R$ 42,00 [...] O Clássicos do Brasil conta com uma plataforma exclusiva para pessoas com deficiência (PCD), com acesso livre para todos os tipos de ingresso, localizada próxima ao palco || Av. Infante Dom Henrique, S/N - Glória, Rio de Janeiro - RJ [...] Classificação: 18 anos",
    "id": "f-fc28817220",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-03",
+    "fim": "2026-12-05",
+    "horario": "Abertura na quinta, 3/12, às 18h; até sábado, 5/12, 19h"
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Li as duas datas como início e fim da mostra, como nas outras atividades da listagem. Horário entre as duas pontas e preço não informados.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Virunduns",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "EAV Parque Lage",
+   "endereco": "Rua Jardim Botânico, 414",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Mostra de videoarte que investiga os desencontros entre intenção e interpretação, por três dias na EAV Parque Lage.",
+   "fonte": "Site da EAV Parque Lage (ronda de 29/11)",
+   "link": "https://eavparquelage.rj.gov.br/acontece",
+   "trecho_fonte": "VIRUNDUNS Mostra de videoarte investiga os desencontros entre intenção e interpretação 03 DEZ 2026 QUI - 18h 05 DEZ 2026 SáB - 19h",
+   "id": "f-fc4636308c",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -25619,6 +26360,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado. A página não tem texto; a sinopse fica só no título.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Laila Garin canta Elis e Piaf",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Laila Garin apresenta no Teatro Riachuelo um show com canções de Elis Regina e Edith Piaf.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/espetaculos/laila-garin-canta-elis-e-piaf",
+   "trecho_fonte": "Laila Garin Canta Elis E Piaf | Teatro Riachuelo Rio (Centro), Rua do Passeio, 38 [...] quando: 28/01/2027, às 20h00 | classificação: Livre || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
+   "id": "f-ff05a0ddda",
+   "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-03",
      "hora": "16:00"
     }
@@ -25709,11 +26483,15 @@
     {
      "data": "2026-12-12",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
     }
    ],
-   "preco_texto": "a partir de R$ 56,40",
-   "preco_min": 56.4,
-   "preco_max": 56.4,
+   "preco_texto": "a partir de R$ 38,40",
+   "preco_min": 38.4,
+   "preco_max": 38.4,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -25732,9 +26510,10 @@
    "sinopse": "Quarteto de cordas toca clássicos da MPB num espaço iluminado por velas, no Museu do Amanhã. É um concerto tributo, sem ligação com os artistas.",
    "fonte": "Fever (extração do Todos os Rios)",
    "link": "https://feverup.com/m/651376",
-   "trecho_fonte": "2026-12-12 20:00 até 2027-01-24 18:00 | Candlelight: O Melhor da MPB | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 56.4 | datas: 2026-12-12 20:00; 2027-01-24 18:00 | https://feverup.com/m/651376 || Os clássicos da Música Popular Brasileira ganham nova vida em um concerto Candlelight no Museu do Amanhã [...] Um quarteto de cordas interpreta ao vivo canções que marcaram gerações, em um espaço iluminado por velas. Este evento é um concerto tributo.",
+   "trecho_fonte": "2026-12-12 20:00 até 2027-01-24 18:00 | Candlelight: O Melhor da MPB | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 56.4 | datas: 2026-12-12 20:00; 2027-01-24 18:00 | https://feverup.com/m/651376 || Os clássicos da Música Popular Brasileira ganham nova vida em um concerto Candlelight no Museu do Amanhã [...] Um quarteto de cordas interpreta ao vivo canções que marcaram gerações, em um espaço iluminado por velas. Este evento é um concerto tributo. || (ronda de 29/11) a partir de R$ 38.4 | datas: 2026-12-12 20:00; 2027-01-24 18:00",
    "id": "f-ff7d8023dc",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-29"
   }
  ]
 }
