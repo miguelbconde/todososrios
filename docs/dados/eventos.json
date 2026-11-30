@@ -5,7 +5,7 @@
   "fim": "2027-01-29",
   "titulo": "Programação de hoje até 29 de janeiro de 2027"
  },
- "atualizado_em": "2026-11-30T03:52-03:00",
+ "atualizado_em": "2026-11-30T05:49-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1903,6 +1903,41 @@
    "sinopse_en": "Staged reading of \"Marlim Azul\", a play by Ruy Borba about grief and the conflicts of a family after the patriarch's death, mixing humor and magical realism.",
    "sinopse_es": "Lectura dramatizada de \"Marlim Azul\", texto de Ruy Borba sobre el duelo y los conflictos de una familia tras la muerte del patriarca, con humor y realismo mágico.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-11-30",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira) e R$ 15 (meia-entrada)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Duas Vezes Ponto de Partida – Na Corda Bamba de Sombrinha",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Espetáculo inédito no Rio, criado a partir de uma pesquisa de letras, no Teatro I do CCBB. Última sessão da temporada.",
+   "fonte": "CCBB Rio",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-na-corda-bamba-de-sombrinha/",
+   "id": "f-8cc485aff4",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "A show never before staged in Rio, built from research into lyrics, at CCBB's Teatro I. Last performance of the run.",
+   "sinopse_es": "Espectáculo inédito en Río, creado a partir de una investigación de letras, en el Teatro I del CCBB. Última función de la temporada.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5377,6 +5412,45 @@
     {
      "data": "2026-12-04",
      "hora": "17:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Nosso Pagode no Terraço da Vila",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Roda de pagode no Terraço da Vila, em Vila Isabel: na sexta 4/12, das 17h às 22h; no domingo 13/12, das 15h às 22h.",
+   "link": "https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3669871",
+   "id": "f-89134a5874",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "A pagode samba session at Terraço da Vila, in Vila Isabel: Friday 12/4, 5 pm to 10 pm; Sunday 12/13, 3 pm to 10 pm.",
+   "sinopse_es": "Rueda de pagode en el Terraço da Vila, en Vila Isabel: el viernes 4/12, de 17 h a 22 h; el domingo 13/12, de 15 h a 22 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "17:00"
     }
    ],
    "preco_texto": "",
@@ -6581,6 +6655,41 @@
    "sinopse_en": "Marvio Ciribelli Trio plays at Bottle's Bar, at Beco das Garrafas, in Copacabana. One night only.",
    "sinopse_es": "El Marvio Ciribelli Trio toca en el Bottle's Bar, en el Beco das Garrafas, en Copacabana. Presentación única.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Samba do JB: Cozinha Arrumada e Roda do Firma",
+   "areas": [
+    "Música"
+   ],
+   "local": "Clube dos Macacos",
+   "endereco": "Rua Pacheco Leão",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "O Samba do JB reúne Cozinha Arrumada e Roda do Firma no Clube dos Macacos, no Jardim Botânico; a divulgação anuncia uma hora de cerveja liberada, com condições não detalhadas.",
+   "link": "https://www.sympla.com.br/evento/samba-do-jb-cozinha-arrumada-roda-do-firma-1h-open-cerveja-jardim-botanico-rio-de-janeiro/3669961",
+   "id": "f-9ed6f60400",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Samba do JB brings together Cozinha Arrumada and Roda do Firma at Clube dos Macacos, in Jardim Botânico; the listing advertises one hour of free-flowing beer, with conditions not detailed.",
+   "sinopse_es": "El Samba do JB reúne a Cozinha Arrumada y Roda do Firma en el Clube dos Macacos, en Jardim Botânico; el anuncio ofrece una hora de cerveza libre, con condiciones no detalladas.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -7910,6 +8019,41 @@
      "hora": "15:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Samba da Alvorada no Terraço da Vila",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Samba da Alvorada no Terraço da Vila, em Vila Isabel, das 15h às 22h.",
+   "link": "https://www.sympla.com.br/evento/samba-da-alvorada-no-terraco-da-vila/3669876",
+   "id": "f-ca4086a84d",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Samba da Alvorada at Terraço da Vila, in Vila Isabel, from 3 pm to 10 pm.",
+   "sinopse_es": "Samba da Alvorada en el Terraço da Vila, en Vila Isabel, de 15 h a 22 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "15:00"
+    }
+   ],
    "preco_texto": "Arena: R$ 340 (inteira) + taxa de R$ 34; Lounge: R$ 620 (inteira) + taxa de R$ 62; meia pela metade (lote 06)",
    "preco_min": 340,
    "preco_max": 620,
@@ -7935,6 +8079,42 @@
    "sinopse_en": "Closing day of the Clássicos do Brasil festival at Marina da Glória, with shows by Pepeu Gomes, Os Paralamas do Sucesso and Caetano Veloso.",
    "sinopse_es": "Día de cierre del festival Clássicos do Brasil en la Marina da Glória, con shows de Pepeu Gomes, Os Paralamas do Sucesso y Caetano Veloso.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Domingo das Crianças: Coloridos Coral em \"Amores Coloridos\"",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "O Coloridos Coral apresenta \"Amores Coloridos\" na série Domingo das Crianças do Centro da Música Carioca, na Tijuca.",
+   "link": "https://bileto.sympla.com.br/event/130986",
+   "id": "f-384a6c9c43",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Coloridos Coral performs \"Amores Coloridos\" in the Domingo das Crianças series at Centro da Música Carioca, in Tijuca.",
+   "sinopse_es": "El Coloridos Coral presenta \"Amores Coloridos\" en la serie Domingo das Crianças del Centro da Música Carioca, en Tijuca.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -9668,6 +9848,41 @@
     {
      "data": "2026-12-11",
      "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Baile Charme de Madureira no Terraço da Vila",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "O Baile Charme de Madureira vai ao Terraço da Vila, em Vila Isabel, das 17h às 22h.",
+   "link": "https://www.sympla.com.br/evento/baile-charme-de-madureira-no-terraco-da-vila/3669883",
+   "id": "f-e76d5ce92e",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "The Baile Charme de Madureira comes to Terraço da Vila, in Vila Isabel, from 5 pm to 10 pm.",
+   "sinopse_es": "El Baile Charme de Madureira llega al Terraço da Vila, en Vila Isabel, de 17 h a 22 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "17:00"
     },
     {
      "data": "2026-12-11",
@@ -10120,6 +10335,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Kid Abelha",
+   "areas": [
+    "Música"
+   ],
+   "local": "Brava Arena Jockey",
+   "endereco": "Praça Santos Dumont, 31 (Jockey Club Brasileiro)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Show do Kid Abelha na Brava Arena, no Jockey Club; portões abrem às 18h.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/kid-abelha-na-brava-arena-jockey/",
+   "id": "f-d069568b1c",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Kid Abelha in concert at Brava Arena, at the Jockey Club; gates open at 6 pm.",
+   "sinopse_es": "Show de Kid Abelha en la Brava Arena, en el Jockey Club; las puertas abren a las 18 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "R$ 80",
    "preco_min": 80,
    "preco_max": 80,
@@ -10320,6 +10570,41 @@
    "sinopse_en": "Meeting with Ana Maria Gonçalves, author of \"Um Defeito de Cor\", closing the 2026 season of the Sesc Tijuca Reading Club.",
    "sinopse_es": "Encuentro con Ana Maria Gonçalves, autora de \"Um Defeito de Cor\", que cierra la temporada 2026 del Club de Lectura del Sesc Tijuca.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Kiloucura e Billy SP no Terraço da Vila",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Kiloucura e Billy SP se apresentam no Terraço da Vila, em Vila Isabel, num evento das 15h às 22h.",
+   "link": "https://www.sympla.com.br/evento/kiloucura-e-billy-sp-no-terraco-da-vila/3669885",
+   "id": "f-4bab3dec04",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Kiloucura and Billy SP perform at Terraço da Vila, in Vila Isabel, at an event running from 3 pm to 10 pm.",
+   "sinopse_es": "Kiloucura y Billy SP se presentan en el Terraço da Vila, en Vila Isabel, en un evento de 15 h a 22 h.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -11694,6 +11979,42 @@
    "sessoes": [
     {
      "data": "2026-12-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Declama na ABI: homenagem ao Natal",
+   "areas": [
+    "Livros & Debates",
+    "Música"
+   ],
+   "local": "Associação Brasileira de Imprensa (ABI)",
+   "endereco": "Rua Araújo Porto Alegre, 71, 11º andar",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Sarau de Natal na ABI, com o Coral Vocalizarth e o professor Eduardo Pinheiro ao violão. O público pode levar seus textos para declamar poemas e músicas.",
+   "fonte": "ABI (site oficial)",
+   "link": "https://www.abi.org.br/declama-na-abi/",
+   "id": "f-a074d332cc",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "A Christmas poetry and music gathering at ABI, with the Coral Vocalizarth choir and teacher Eduardo Pinheiro on guitar. Audience members can bring their own poems and songs to perform.",
+   "sinopse_es": "Velada de Navidad en la ABI, con el Coral Vocalizarth y el profesor Eduardo Pinheiro a la guitarra. El público puede llevar sus textos para declamar poemas y canciones.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
      "hora": "19:00"
     }
    ],
@@ -11909,6 +12230,41 @@
    "sinopse_en": "UFRJ's Symphony Orchestra, Coral Brasil Ensemble and the UFRJ School of Music choir play Christmas pastorals by Heinichen and Schiassi and Mozart's Vesperae Solemnes at the São Francisco de Paula Church. Free admission.",
    "sinopse_es": "La Orquesta Sinfónica de la UFRJ, el Coral Brasil Ensemble y el coro de la Escuela de Música de la UFRJ tocan pastorales navideñas de Heinichen y Schiassi y las Vísperas Solemnes de Mozart en la Iglesia de São Francisco de Paula. Entrada libre.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Fest Gospel in Concert – Canta Zona Norte",
+   "areas": [
+    "Música"
+   ],
+   "local": "Areninha Cultural Carlos Zéfiro",
+   "endereco": "Estrada Marechal Alencastro, s/nº",
+   "bairro": "Anchieta",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Noite de música gospel na Areninha Cultural Carlos Zéfiro, em Anchieta.",
+   "link": "https://bileto.sympla.com.br/event/130109",
+   "id": "f-78f434451c",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "An evening of gospel music at Areninha Cultural Carlos Zéfiro, in Anchieta.",
+   "sinopse_es": "Noche de música gospel en la Areninha Cultural Carlos Zéfiro, en Anchieta.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -12287,6 +12643,41 @@
    "entrou_em": "2026-11-25",
    "sinopse_en": "Baile da Didi at Rio Scenarium, on Rua do Lavradio.",
    "sinopse_es": "Baile da Didi en el Rio Scenarium, en la Calle do Lavradio.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "MulheRio do Samba, com Clarisse Grova",
+   "areas": [
+    "Música"
+   ],
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Noite \"MulheRio do Samba\", comandada pela cantora Clarisse Grova, no Glorioso Cultural, no Catete.",
+   "link": "https://www.sympla.com.br/evento/mulherio-do-samba-comandado-por-clarisse-grova/3670041",
+   "id": "f-bdab8de257",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "\"MulheRio do Samba\" night, led by singer Clarisse Grova, at Glorioso Cultural, in Catete.",
+   "sinopse_es": "Noche \"MulheRio do Samba\", conducida por la cantante Clarisse Grova, en el Glorioso Cultural, en Catete.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -12998,6 +13389,42 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Festival Wakanda Literário: PagoJazz do Kalebe",
+   "areas": [
+    "Música",
+    "Livros & Debates"
+   ],
+   "local": "Muhcab – Museu da História e da Cultura Afro-Brasileira",
+   "endereco": "Rua Pedro Ernesto, 80",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "O Festival Wakanda Literário ocupa o Muhcab, na Gamboa, das 15h às 22h, com o PagoJazz do Kalebe e outras atrações.",
+   "link": "https://www.sympla.com.br/evento/festival-wakanda-literario-pagojazz-do-kalebe-e/3670300",
+   "id": "f-c9e9a1edf7",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "The Festival Wakanda Literário takes over Muhcab, in Gamboa, from 3 pm to 10 pm, with PagoJazz do Kalebe and other acts.",
+   "sinopse_es": "El Festival Wakanda Literário ocupa el Muhcab, en Gamboa, de 15 h a 22 h, con el PagoJazz do Kalebe y otras atracciones.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "15:30"
     },
     {
@@ -13108,6 +13535,42 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "The Awurê party holds its \"Veste Branco\" edition on the São Sebastião stage at Fundição Progresso, in Lapa, from 4 p.m.",
    "sinopse_es": "La fiesta Awurê hace su edición \"Veste Branco\" en el escenario São Sebastião de la Fundição Progresso, en Lapa, desde las 16 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Domingo das Crianças: Coral Canta Piá",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Apresentação do Coral Canta Piá na série Domingo das Crianças do Centro da Música Carioca, na Tijuca.",
+   "link": "https://bileto.sympla.com.br/event/130985",
+   "id": "f-dc8beb6685",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Coral Canta Piá performs in the Domingo das Crianças series at Centro da Música Carioca, in Tijuca.",
+   "sinopse_es": "Presentación del Coral Canta Piá en la serie Domingo das Crianças del Centro da Música Carioca, en Tijuca.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -16271,6 +16734,252 @@
    "sinopse_en": "Comedian Camila Cardoso presents her show \"Antes e Depois do Plantão\" at Areninha Cultural Renato Russo, on Ilha do Governador.",
    "sinopse_es": "La humorista Camila Cardoso presenta el espectáculo \"Antes e Depois do Plantão\" en la Areninha Cultural Renato Russo, en la Ilha do Governador.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 50,80",
+   "preco_min": 50.8,
+   "preco_max": 50.8,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Candlelight: Peaky Blinders",
+   "areas": [
+    "Música"
+   ],
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas toca músicas da série \"Peaky Blinders\" num espaço iluminado por velas, no Museu do Amanhã.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/842151",
+   "id": "f-104dcc4c1b",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "A string quartet plays music from the series \"Peaky Blinders\" in a candlelit space at Museu do Amanhã.",
+   "sinopse_es": "Un cuarteto de cuerdas toca música de la serie \"Peaky Blinders\" en un espacio iluminado con velas, en el Museu do Amanhã.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Canto de Rainha – Homenagem à Dona Ivone Lara",
+   "areas": [
+    "Música"
+   ],
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Show em homenagem a Dona Ivone Lara na Areninha Cultural Gilberto Gil, em Realengo.",
+   "link": "https://bileto.sympla.com.br/event/130320",
+   "id": "f-77c86bb6c0",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "A concert honoring Dona Ivone Lara at Areninha Cultural Gilberto Gil, in Realengo.",
+   "sinopse_es": "Show en homenaje a Dona Ivone Lara en la Areninha Cultural Gilberto Gil, en Realengo.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Pearl Jam by Black Circle",
+   "areas": [
+    "Música"
+   ],
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "A banda Black Circle toca o repertório do Pearl Jam no Rio Scenarium, na Rua do Lavradio.",
+   "link": "https://bileto.sympla.com.br/event/126357",
+   "id": "f-71c3c5adb8",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "The band Black Circle plays Pearl Jam's songbook at Rio Scenarium, on Rua do Lavradio.",
+   "sinopse_es": "La banda Black Circle toca el repertorio de Pearl Jam en el Rio Scenarium, en la Rua do Lavradio.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 45 a R$ 90",
+   "preco_min": 45,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "Cadeirantes têm acesso pela lateral da plateia; o balcão só tem acesso por escadas.",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Flávio Andradde dá vida a avós, tias, pais e outros parentes num show de comédia sobre encontros de família, como reuniões de domingo e festas.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/flavio-andrade-como-sobreviver-a-propria-familia-17133",
+   "id": "f-cd4650efa5",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Flávio Andradde brings grandparents, aunts, parents and other relatives to life in a comedy show about family gatherings such as Sunday lunches and parties.",
+   "sinopse_es": "Flávio Andradde da vida a abuelos, tías, padres y otros parientes en un show de comedia sobre encuentros familiares, como reuniones de domingo y fiestas.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 72,40",
+   "preco_min": 72.4,
+   "preco_max": 72.4,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Candlelight: Tributo a Linkin Park",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Solar de Botafogo",
+   "endereco": "Rua General Polidoro, 180",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Quarteto de cordas interpreta músicas do Linkin Park num espaço iluminado por velas, no Solar de Botafogo. É um concerto tributo, sem ligação com a banda.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/460502",
+   "id": "f-066e58ea3f",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "A string quartet plays Linkin Park songs in a candlelit space at Solar de Botafogo. It is a tribute concert, with no ties to the band.",
+   "sinopse_es": "Un cuarteto de cuerdas interpreta canciones de Linkin Park en un espacio iluminado con velas, en el Solar de Botafogo. Es un concierto tributo, sin vínculo con la banda.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá)",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Areninha Cultural Jacob do Bandolim",
+   "endereco": "Praça do Barro Vermelho (Praça Geraldo Simonard), s/nº",
+   "bairro": "Pechincha",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "A humorista Camila Cardoso apresenta o espetáculo \"Antes e Depois do Plantão\" na Areninha Cultural Jacob do Bandolim, em Jacarepaguá.",
+   "link": "https://www.sympla.com.br/evento/camila-cardoso-antes-de-depois-do-plantao-jacarepagua/3648448",
+   "id": "f-5492693305",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Comedian Camila Cardoso performs her show \"Antes e Depois do Plantão\" at Areninha Cultural Jacob do Bandolim, in Jacarepaguá.",
+   "sinopse_es": "La humorista Camila Cardoso presenta el espectáculo \"Antes e Depois do Plantão\" en la Areninha Cultural Jacob do Bandolim, en Jacarepaguá.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "de R$ 40 a R$ 6.000",
+   "preco_min": 40,
+   "preco_max": 6000,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Fervo da Lud",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Espaço Hall",
+   "endereco": "Av. Ayrton Senna, 5.850",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Ludmilla volta ao Espaço Hall com o \"Fervo da Lud\", seu ensaio de bloco de carnaval, em apresentação única. A casa abre às 22h; o show está previsto para 1h.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fervo-da-lud-17143",
+   "id": "f-3d0d4c402e",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Ludmilla returns to Espaço Hall with \"Fervo da Lud\", her carnival bloco rehearsal, in a one-off performance. Doors open at 10 pm; the show is expected at 1 am.",
+   "sinopse_es": "Ludmilla vuelve al Espaço Hall con el \"Fervo da Lud\", su ensayo de bloco de carnaval, en presentación única. El local abre a las 22 h; el show está previsto para la 1 h.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
