@@ -49,6 +49,8 @@ ESPERA = 25              # segundos por visita
 MAX_PAGINA = 14_000      # caracteres de texto guardados por página
 MAX_PAGINAS_PROG = 3     # páginas de listagem (programação, agenda...) seguidas a partir da inicial
 MAX_DETALHES = 10        # páginas de eventos individuais seguidas a partir das listagens
+# fontes cuja listagem só dá o período e deixa a hora para a página de cada evento: abrir mais páginas
+MAX_DETALHES_FONTE = {"F019": 45}   # CCBB Rio (30/11/2026): ~40 itens por mês na listagem
 MAX_DETALHE = 6_000      # caracteres guardados por página de evento
 MAX_ITENS = 40           # itens por feed ou por calendário
 DIAS_FEED = 45           # itens de feed mais antigos que isso ficam de fora
@@ -371,7 +373,10 @@ def coletar(grupo):
     if len(paginas) == 1:      # nenhuma listagem achada: os eventos podem estar ligados direto na inicial
         detalhes = links_de_detalhe(h, final, vistos)
         detalhes = [l for l in detalhes if PROG.search(urlparse(l).path)]
-    for link in detalhes[:MAX_DETALHES]:
+    # a mesma listagem com filtro (?cartaz=hoje, ?cartaz=semana...) não é página de evento: não gastar vaga com ela
+    listagens = {urlparse(p[0]).path.rstrip("/") for p in paginas}
+    detalhes = [l for l in dict.fromkeys(detalhes) if urlparse(l).path.rstrip("/") not in listagens]
+    for link in detalhes[:MAX_DETALHES_FONTE.get(f["id"], MAX_DETALHES)]:
         time.sleep(PAUSA)
         if not permitido(link):
             continue
