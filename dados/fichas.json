@@ -6699,6 +6699,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-03",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingressos a partir das 9h do dia)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Cinema I do CCBB.",
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Dia do Cinema Polonês: O Interrogatório",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "sinopse": "Sessão especial de \"O Interrogatório\" (Polônia, 1982), de Ryszard Bugajski, sobre uma cantora de cabaré presa e interrogada no período stalinista; Krystyna Janda ganhou o prêmio de atriz em Cannes. Com legendas em português, em parceria com o consulado da Polônia.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/dia-do-cinema-polones/",
+   "trecho_fonte": "Dia do Cinema Polonês || 03/12/26 || Classificação || 18 anos || Quinta, 17h30 || Cinema I [...] Entrada gratuita. Retirada de ingressos a partir das 9h, no dia da sessão. [...] 17h30 , Sessão especial: Interrogatório ( Przesłuchanie) , de Ryszard Bugajski. Polônia, 1982, 118'. Legendas em português.",
+   "id": "f-088a256397",
+   "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-05",
      "hora": "17:00"
     }
@@ -8050,6 +8083,83 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O site corta a hora de sábado e domingo (\"18\"); lida como 18h. Sessões montadas pelo período e pelos dias da semana informados. Teatro III do CCBB.",
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "ERICO – Solo de Clarineta",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "sinopse": "Solo de Rafa Sieg a partir de fragmentos da obra e das memórias autobiográficas de Erico Verissimo, com o escritor falando de si, da família e da dificuldade de expressar sentimentos fora da ficção. Dramaturgia de Rafa Sieg e Renato Farias, que dirige.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/erico-solo-de-clarineta/",
+   "trecho_fonte": "ERICO – Solo de Clarineta || 03/12/26 a 20/12/26 || Classificação || 12 anos || Quinta e sexta, 19h I Sábado e domingo, 18 || Teatro III || R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "id": "f-16b7c82e25",
+   "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-25",
      "hora": "20:30"
     }
@@ -9298,6 +9408,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "O período 05 a 06/12 é uma noite só (sábado, das 18h às 4h de domingo). O resumo da página diz 18 anos e o bloco de serviço diz 16 anos: ficou 16, do serviço. O site não informa preço.",
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Jazz Proibidão no CCBB",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "sinopse": "Noite que junta jazz e funk carioca, criada pelo trombonista e cantor Josiel Konrad, da Baixada Fluminense, com participação de Leo Gandelman e Carol Dall Farra, Bonde das Maravilhas, AfroJazz, AfroFunk Rio e DJs, das 18h às 4h na área externa.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/jazz-proibidao-no-ccbb/",
+   "trecho_fonte": "Jazz Proibidão no CCBB || 05/12/26 a 06/12/26 || Ingressos || Classificação || 16 anos || Sáb, das 18h às 04h || Área externa do CCBB || 22h30 , Josiel Konrad e Banda feat. Leo Gandelman [...] 00h45 , Josiel Konrad e Banda feat. Carol Dall Farra [...] 02h , Bonde das Maravilhas",
+   "id": "f-252c0f5825",
+   "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-03",
      "hora": "19:00"
     }
@@ -10352,15 +10495,15 @@
     }
    ],
    "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_min": 0,
+   "preco_max": 0,
    "gratis": true,
-   "classificacao": "",
+   "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "O roteiro não informa classificação etária nem acessibilidade.",
+   "nota_redacao": "Corrigido em 30/11/2026: a Revista CONCERTO dava \"Corais do Novo Leblon e Olé Ola\"; a programação oficial do CCBB dá Coral do Sisejufe, mesmo regente e programa. Vale a fonte oficial.",
    "aviso": "",
-   "titulo": "Corais do Novo Leblon e Olé Ola – Concertos de Natal",
+   "titulo": "Música no Museu: Coral do Sisejufe",
    "areas": [
     "Música"
    ],
@@ -10369,12 +10512,13 @@
    "endereco": "Rua Primeiro de Março, 66",
    "bairro": "Centro",
    "regiao": "Centro",
-   "sinopse": "Os Corais do Novo Leblon e Olé Ola, regidos por Edu Feijó, cantam música brasileira e clássicos de Natal no CCBB, na hora do almoço. Entrada franca.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-12-16",
-   "trecho_fonte": "2026-12-16 12:30 | Corais do Novo Leblon e Olé Ola | Centro Cultural Banco do Brasil (155 lugares) — Rua Primeiro de Março, 66 – Centro – Tel. (21) 3808-2020 - – https://ccbb.com.br/rio-de-janeiro/ | ingressos: Entrada franca. [...] programa segundo a revista: Música no Museu. Grandes concertos de Natal. Edu Feijó – regente. Programa: músicas brasileiras e clássicos do Natal.",
+   "sinopse": "O Coral do Sisejufe, regido por Edu Feijó, canta músicas brasileiras e clássicos do Natal na série Música no Museu, às 12h30, na sala 26 do 4º andar. Entrada gratuita.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
+   "trecho_fonte": "Música no Museu || 02/12/26 a 16/12/26 || Classificação || Livre || Quartas, 12h30 || 4º andar - sala 26 || Entrada gratuita [...] 16/12, quarta || Músico: Coral do Sisejufe. Regência: Edu Feijó. || Programa: Músicas brasileiras e clássicos do Natal.",
    "id": "f-3172bb4187",
-   "entrou_em": "2026-11-25"
+   "entrou_em": "2026-11-25",
+   "atualizado_em": "2026-11-30"
   },
   {
    "cartaz": null,
@@ -14620,6 +14764,52 @@
    "id": "f-6a27b066b3",
    "entrou_em": "2026-11-25",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O período começa em 03/12 (quinta), mas os dias informados são sex, sáb, dom e seg: listadas só as sessões de 04 a 07/12. Teatro I.",
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou",
+   "areas": [
+    "Teatro",
+    "Música"
+   ],
+   "tipo": "evento",
+   "sinopse": "Musical do grupo mineiro Ponto de Partida, inédito no Rio, construído sobre a obra do letrista Fernando Brant, com canções como \"Travessia\", \"Encontros e Despedidas\" e \"Nos Bailes da Vida\". Direção e dramaturgia de Regina Bertola.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
+   "trecho_fonte": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou || 03/12/26 a 07/12/26 || Classificação || 12 anos || Sex e seg, 19h | Sáb e dom, 18h || Teatro I || R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "id": "f-6a29fd4761",
+   "entrou_em": "2026-11-30"
   },
   {
    "cartaz": null,
@@ -21787,6 +21977,38 @@
    "atualizado_em": "2026-11-26"
   },
   {
+   "cartaz": {
+    "inicio": "2026-12-04",
+    "fim": "2026-12-07",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis (retirada de ingressos a partir das 9h do dia)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A ronda guarda só o começo da programação (sessão de 04/12, 16h); horários dos outros dias no link. Classificação varia por sessão.",
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "6ª Mostra de Cinema Árabe Feminino",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "cartaz",
+   "sinopse": "Mostra de filmes dirigidos por mulheres árabes, com sessões comentadas e atividades de mediação. Abre em 04/12, às 16h, com homenagem à cineasta Atteyat Al Abnoudy, com filmes feitos no Egito nos anos 1970. Curadoria de Alia Ayman e Carol Almeida.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/",
+   "trecho_fonte": "6ª Mostra de Cinema Árabe Feminino || 04/12/26 a 07/12/26 || Classificação || Verificar Programação [...] Cinema I || Entrada gratuita. Retirada de ingressos a partir das 9h, no dia da sessão. [...] 04/12, sexta || 16h , Homenagem à Atteyat Al Abnoudy",
+   "id": "f-ba8530f53e",
+   "entrou_em": "2026-11-30"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -22093,6 +22315,75 @@
    "trecho_fonte": "aberta de 2026-10-06 até 2027-01-03 | “Gestos cotidianos”, de Renato Bezerra de Mello, no Sesc Tijuca | Sesc Tijuca, R. Barão de Mesquita, 539 - Tijuca || A curadoria é de Daniela Name e Jocelino Pessoa, em que a mostra reúne 11 conjuntos de trabalhos",
    "id": "f-bef83bad71",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Uma ficha para a mostra; o espetáculo de cada dia e a classificação de cada um estão no link. Sessões de quarta a domingo, como diz a fonte.",
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "PT-BR Mostra de Teatro Brasil",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "sinopse": "Primeira edição no Brasil da mostra que levou teatro brasileiro a Portugal e a países africanos de língua portuguesa: oito espetáculos de teatro e dança sobre memória, identidade afro-brasileira e migração, entre eles \"Mãe preta\" e \"Migraaaantes\", além de duas mesas de debate.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/",
+   "trecho_fonte": "PT-BR Mostra de Teatro Brasil || 09/12/26 a 20/12/26 || Classificação || Verificar Programação || Quarta a domingo, 19h || Teatro I || R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "id": "f-bfd51f48b2",
+   "entrou_em": "2026-11-30"
   },
   {
    "cartaz": null,
@@ -26356,6 +26647,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-12",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingressos a partir de 30/11, na bilheteria ou pelo site)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "O resumo da página diz classificação livre e o bloco de serviço diz 18 anos: ficou 18, do serviço. Evento patrocinado por marca de cerveja; a ficha cobre só o palco do CCBB (o festival tem outros dois endereços).",
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Cidade do Encanto – Palco Praya CCBB",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "sinopse": "Festival gratuito no Centro histórico, com palco na área externa do CCBB: Gloriosa Orquestra da Guanabara tocando Gil e Jorge Ben Jor, Os Garotin, o paredão do Ministereo Público e DJs de sound system, das 16h às 2h.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/cidade-do-encanto/",
+   "trecho_fonte": "Cidade do Encanto – Palco Praya CCBB || 12/12/26 || Classificação || 18 anos || Sáb, das 16h às 2h || Área externa || Entrada gratuita. Retirada de ingressos a partir do dia 30/11, na bilheteria ou pelo site. [...] 19h30 às 21h , Gloriosa Orquestra Guanabara || 21h às 22h30 , Ministereo Público [...] 23h30 às 00h30 , Os Garotin",
+   "id": "f-e94937b79f",
+   "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-02",
      "hora": "12:30"
     }
@@ -27316,6 +27641,39 @@
    "trecho_fonte": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis [...] Classificação Livre Duração 60 minutos [...] sáb, 23 de janeiro de 2027 16h00 O Multiply Strings apresenta um tributo especial às trilhas de Game of Thrones e O Senhor dos Anéis , em versões especialmente arranjadas para quarteto de cordas. Com dois violinos, viola e violoncelo",
    "id": "f-f38b8f0baa",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis (ingressos às 9h do dia, na bilheteria ou em bb.com.br/cultura)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "",
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Clube de Leitura CCBB com Valter Hugo Mãe",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "sinopse": "Último encontro do ano do clube de leitura, com o escritor português Valter Hugo Mãe conversando sobre \"O Filho de Mil Homens\" e o tema \"Literatura e Vida\". Mediação de Ramón Nunes Mello e Suzana Vargas, no Salão de Leitura da Biblioteca (5º andar).",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/clube-de-leitura-ccbb/",
+   "trecho_fonte": "Clube de Leitura CCBB || 09/12/26 || Com Valter Hugo Mãe || Classificação || 14 anos || Quarta, 17h30 || Salão de Leitura da Biblioteca, || 5º andar || Evento gratuito. Ingressos às 9h, no dia do evento, na bilheteria física ou no site bb.com.br/cultura",
+   "id": "f-f3a957f459",
+   "entrou_em": "2026-11-30"
   },
   {
    "cartaz": {

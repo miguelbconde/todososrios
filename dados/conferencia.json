@@ -1416,6 +1416,38 @@
    "detalhe": "Sinopse com dado fora da fonte (conferência).",
    "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
    "id": "f-b954da38f8"
+  },
+  {
+   "titulo": "Jazz Proibidão no CCBB",
+   "campo": "classificacao",
+   "veredito": "diverge",
+   "detalhe": "Resumo da página diz 18 anos; bloco de serviço diz 16 anos.",
+   "resolucao": "Mantido: 16 anos, do bloco de serviço.",
+   "id": "f-252c0f5825"
+  },
+  {
+   "titulo": "Cidade do Encanto – Palco Praya CCBB",
+   "campo": "classificacao",
+   "veredito": "diverge",
+   "detalhe": "Resumo da página diz Livre; bloco de serviço diz 18 anos.",
+   "resolucao": "Mantido: 18 anos, do bloco de serviço.",
+   "id": "f-e94937b79f"
+  },
+  {
+   "titulo": "6ª Mostra de Cinema Árabe Feminino",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Conferente: a fonte não chama a cineasta de documentarista egípcia.",
+   "resolucao": "Corrigido: 'cineasta, com filmes feitos no Egito nos anos 1970'.",
+   "id": "f-ba8530f53e"
+  },
+  {
+   "id": "f-3172bb4187",
+   "titulo": "Música no Museu: Coral do Sisejufe",
+   "campo": "titulo",
+   "veredito": "diverge",
+   "detalhe": "Conferente: 'Concertos de Natal' não está na fonte; preço nulo; 'hora do almoço' é dedução.",
+   "resolucao": "Corrigido: título da série, preço 0 e sinopse só com a hora."
   }
  ]
 }
