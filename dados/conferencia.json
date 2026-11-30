@@ -1360,6 +1360,54 @@
    "veredito": "duvida",
    "detalhe": "o site chama \"Escola do Rock - CEFTEM\"",
    "resolucao": "Mantido: a programação da EcoVilla Ri Happy entra sempre (decisão editorial de 26/11)"
+  },
+  {
+   "titulo": "Duas Vezes Ponto de Partida – Na Corda Bamba de Sombrinha",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-8cc485aff4"
+  },
+  {
+   "titulo": "Canto de Rainha – Homenagem à Dona Ivone Lara",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-77c86bb6c0"
+  },
+  {
+   "titulo": "Pearl Jam by Black Circle",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-71c3c5adb8"
+  },
+  {
+   "titulo": "Kiloucura e Billy SP no Terraço da Vila",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-4bab3dec04"
+  },
+  {
+   "titulo": "Samba do JB: Cozinha Arrumada e Roda do Firma",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-9ed6f60400"
+  },
+  {
+   "titulo": "Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)",
+   "campo": "acessibilidade",
+   "veredito": "nao_encontrado",
+   "detalhe": "Acessibilidade vazia; a Uhuu informa.",
+   "resolucao": "Corrigido: acessibilidade preenchida com o texto da Uhuu.",
+   "id": "f-cd4650efa5"
   }
  ]
 }
