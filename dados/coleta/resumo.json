@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-11-29 05:59 UTC",
- "segundos": 181,
+ "feito_em": "2026-11-30 06:15 UTC",
+ "segundos": 206,
  "fontes": [
   {
    "ids": [
@@ -111,7 +111,7 @@
     "feed (10 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 31066,
+   "caracteres": 31120,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -150,7 +150,7 @@
     "feed (20 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 7843,
+   "caracteres": 7939,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -185,7 +185,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 41820,
+   "caracteres": 43531,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -196,12 +196,12 @@
     "https://ccbb.com.br/rio-de-janeiro/programacao/meme-no-brsil-da-memeficacao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/palavras-em-cena-o-cinema-que-veio-dos-livros/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/um-atlas-de-lembrancas/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/entre-sim-e-o-nunca/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/21o-festival-de-cinema-italiano-no-brasil/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/cinemateca-do-mam-no-ccbb/"
+    "https://ccbb.com.br/rio-de-janeiro/programacao/cinemateca-do-mam-no-ccbb/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-na-corda-bamba-de-sombrinha/"
    ],
-   "mencoes_de_data": 353,
+   "mencoes_de_data": 339,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -310,13 +310,14 @@
    ],
    "degraus": [
     "feed (10 itens)",
-    "texto de 12 página(s)"
+    "texto de 13 página(s)"
    ],
-   "caracteres": 37875,
+   "caracteres": 39463,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
     "http://www.abi.org.br/tabela-de-eventos-alugueis-de-auditorios/",
+    "https://www.abi.org.br/guido-mantega-debate-a-economia-brasileira-no-governo-lula-4-em-evento-na-abi/",
     "http://www.abi.org.br/institucional/historia/",
     "http://www.abi.org.br/institucional/historia/presidentes/",
     "http://www.abi.org.br/institucional/datas-da-abi/",
@@ -328,7 +329,7 @@
     "http://www.abi.org.br/institucional/direcao/conselho-fiscal/",
     "http://www.abi.org.br/institucional/direcao/comissoes/"
    ],
-   "mencoes_de_data": 9,
+   "mencoes_de_data": 15,
    "situacao": "coletada",
    "arquivo": "F028.txt"
   },
@@ -428,7 +429,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28298,
+   "caracteres": 28284,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -446,7 +447,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 231,
+   "mencoes_de_data": 229,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -667,7 +668,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 13132,
+   "caracteres": 13051,
    "url_final": "https://teatroriachuelorio.com.br",
    "paginas": [
     "https://teatroriachuelorio.com.br",
@@ -686,22 +687,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 6 página(s)"
-   ],
-   "caracteres": 8238,
-   "url_final": "https://teatrorivalrefit.com.br",
-   "paginas": [
-    "https://teatrorivalrefit.com.br",
-    "https://teatrorivalrefit.com.br/eventos/",
-    "https://teatrorivalrefit.com.br/",
-    "https://teatrorivalrefit.com.br/page/2/",
-    "https://teatrorivalrefit.com.br/page/3/",
-    "https://teatrorivalrefit.com.br/page/60/"
-   ],
-   "mencoes_de_data": 43,
-   "situacao": "coletada",
-   "arquivo": "F062.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 503)"
   },
   {
    "ids": [
@@ -787,7 +775,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 61269,
+   "caracteres": 60435,
    "url_final": "https://artrio.com",
    "paginas": [
     "https://artrio.com",
@@ -803,7 +791,7 @@
     "https://artrio.com/agenda-cultural/claraboia-e-portas-vilaseca-meia-luz-de-emilia-estrada",
     "https://artrio.com/agenda-cultural/cassia-bomeny-galeria-adrianna-eu"
    ],
-   "mencoes_de_data": 789,
+   "mencoes_de_data": 781,
    "situacao": "coletada",
    "arquivo": "F066.txt"
   },
@@ -819,12 +807,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 3911,
+   "caracteres": 3741,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 87,
+   "mencoes_de_data": 83,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -840,7 +828,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 4754,
+   "caracteres": 4647,
    "url_final": "https://bluenoterio.com.br/shows/",
    "paginas": [
     "https://bluenoterio.com.br/shows/",
@@ -947,7 +935,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 29110,
+   "caracteres": 28959,
    "url_final": "https://www.evaklabin.org.br/pt",
    "paginas": [
     "https://www.evaklabin.org.br/pt",
@@ -980,12 +968,13 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 50044,
+   "caracteres": 50313,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/638?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR",
@@ -993,10 +982,9 @@
     "https://casarobertomarinho.org.br/acontece/634?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/633?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/632?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/630?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/631?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/630?locale=pt-BR"
    ],
-   "mencoes_de_data": 658,
+   "mencoes_de_data": 656,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1087,14 +1075,14 @@
    "degraus": [
     "texto de 3 página(s)"
    ],
-   "caracteres": 15118,
+   "caracteres": 13833,
    "url_final": "https://ecovillarihappy.com.br",
    "paginas": [
     "https://ecovillarihappy.com.br",
     "https://ecovillarihappy.com.br/programacao/",
     "https://ecovillarihappy.com.br/realize-seu-evento/"
    ],
-   "mencoes_de_data": 61,
+   "mencoes_de_data": 57,
    "situacao": "coletada",
    "arquivo": "F084.txt"
   },
@@ -1192,7 +1180,7 @@
     "feed (7 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 36127,
+   "caracteres": 35869,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1210,7 +1198,7 @@
     "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/",
     "https://grupoestacao.com.br/filme/enfeiticadas-bem-vindos-a-hexe/"
    ],
-   "mencoes_de_data": 153,
+   "mencoes_de_data": 143,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1228,7 +1216,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 70706,
+   "caracteres": 70738,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1496,7 +1484,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 41363,
+   "caracteres": 41361,
    "url_final": "https://pinakotheke.com.br",
    "paginas": [
     "https://pinakotheke.com.br",
@@ -1589,19 +1577,18 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 6 página(s)"
+    "texto de 5 página(s)"
    ],
-   "caracteres": 21971,
+   "caracteres": 15692,
    "url_final": "https://www.teatroaxiacasagrande.com.br/",
    "paginas": [
     "https://www.teatroaxiacasagrande.com.br/",
     "https://www.teatroaxiacasagrande.com.br/eventos/",
     "https://www.teatroaxiacasagrande.com.br/programacao/",
-    "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/o-mercador-de-veneza/",
     "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/leo-gandelman-cosmos/",
     "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculous-o-show-oficial-da-ladybug/"
    ],
-   "mencoes_de_data": 92,
+   "mencoes_de_data": 80,
    "situacao": "coletada",
    "arquivo": "F114.txt"
   },
@@ -1615,10 +1602,10 @@
     "Zona Sul"
    ],
    "degraus": [
-    "dados estruturados (19 eventos)",
-    "texto de 11 página(s)"
+    "dados estruturados (18 eventos)",
+    "texto de 10 página(s)"
    ],
-   "caracteres": 37589,
+   "caracteres": 34812,
    "url_final": "https://teatrodasartes.com.br",
    "paginas": [
     "https://teatrodasartes.com.br",
@@ -1626,14 +1613,13 @@
     "https://teatrodasartes.com.br/programacao/",
     "https://teatrodasartes.com.br/eventos-passados/",
     "https://teatrodasartes.com.br/eventos/universo-infantil/",
-    "https://teatrodasartes.com.br/eventos/hetero-sigilo-novembro-2026/",
     "https://teatrodasartes.com.br/eventos/ca-entre-nos-dezembro-2026/",
     "https://teatrodasartes.com.br/eventos/ca-entre-nos-9-dezembro-2026/",
     "https://teatrodasartes.com.br/eventos/a-gongada-das-mil-xuxas-dezembro-2026/",
     "https://teatrodasartes.com.br/eventos/psicologa-segundo-meu-psiquiatra-janeiro-2027/",
     "https://teatrodasartes.com.br/eventos/uma-vida-de-amizade-janeiro-2027/"
    ],
-   "mencoes_de_data": 99,
+   "mencoes_de_data": 87,
    "situacao": "coletada",
    "arquivo": "F116.txt"
   },
@@ -1864,12 +1850,11 @@
    "degraus": [
     "texto de 11 página(s)"
    ],
-   "caracteres": 80460,
+   "caracteres": 79668,
    "url_final": "https://qualistage.com.br",
    "paginas": [
     "https://qualistage.com.br",
     "https://qualistage.com.br/eventos",
-    "https://qualistage.com.br/evento/431/gipsy-kings-part-sidney-magal",
     "https://qualistage.com.br/evento/435/geriatricus",
     "https://qualistage.com.br/evento/441/ferrugem",
     "https://qualistage.com.br/evento/423/mauricio-manieri",
@@ -1877,9 +1862,10 @@
     "https://qualistage.com.br/evento/424/rodrigo-teaser-data-extra-2",
     "https://qualistage.com.br/evento/426/jack-johnson",
     "https://qualistage.com.br/evento/449/ballet-de-kiev",
-    "https://qualistage.com.br/evento/447/emicida"
+    "https://qualistage.com.br/evento/447/emicida",
+    "https://qualistage.com.br/evento/442/viceversa"
    ],
-   "mencoes_de_data": 28,
+   "mencoes_de_data": 51,
    "situacao": "coletada",
    "arquivo": "F137.txt"
   },
@@ -2051,7 +2037,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 59926,
+   "caracteres": 59062,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2069,7 +2055,7 @@
     "https://www.travessa.com.br/dvds/filmes",
     "https://www.travessa.com.br/dvds/show"
    ],
-   "mencoes_de_data": 61,
+   "mencoes_de_data": 56,
    "situacao": "coletada",
    "arquivo": "F189.txt"
   },
@@ -2145,25 +2131,18 @@
     "Várias"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 5 página(s)"
    ],
-   "caracteres": 68895,
+   "caracteres": 26356,
    "url_final": "https://firjan.com.br/atracoes/",
    "paginas": [
     "https://firjan.com.br/atracoes/",
     "https://firjan.com.br/eventos/",
     "https://firjan.com.br/english/who-we-are/default.htm",
     "https://firjan.com.br/espanol/quienes-somos/default.htm",
-    "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/juridica/default.htm",
-    "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/sustentabilidade/default.htm",
-    "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/suporte-ao-investidor/default.htm",
-    "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/firjan-internacional/default.htm",
-    "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/atestado-de-nao-similaridade/default.htm",
-    "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/conselhos-empresariais/default.htm",
-    "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/foruns-empresariais/default.htm",
-    "https://www.firjan.com.br/o-sistema-firjan/sindicatos/default.htm"
+    "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/sustentabilidade/default.htm"
    ],
-   "mencoes_de_data": 45,
+   "mencoes_de_data": 13,
    "situacao": "coletada",
    "arquivo": "F194.txt"
   },
@@ -2294,7 +2273,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 4073,
+   "caracteres": 4074,
    "url_final": "https://www.galeriamovimento.com.br/exposicoes",
    "paginas": [
     "https://www.galeriamovimento.com.br/exposicoes"
@@ -2342,7 +2321,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5275,
+   "caracteres": 5301,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2365,7 +2344,7 @@
     "feed (20 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 7584,
+   "caracteres": 18229,
    "url_final": "https://www.arturfidalgo.com.br/",
    "paginas": [
     "https://www.arturfidalgo.com.br/",
@@ -2374,7 +2353,7 @@
     "https://www.arturfidalgo.com.br/blog/categories/feiras",
     "https://www.arturfidalgo.com.br/post/o-engano-do-olhar"
    ],
-   "mencoes_de_data": 60,
+   "mencoes_de_data": 42,
    "situacao": "coletada",
    "arquivo": "F286.txt"
   }

@@ -1,22 +1,6 @@
 {
  "resultado": [
   {
-   "id": "2026-11-19-005",
-   "titulo": "A Cura da Terra – Pequenas Revoluções",
-   "campo": "local",
-   "veredito": "nao_encontrado",
-   "detalhe": "A ficha traz \"Teatro Municipal Domingos Oliveira (Planetário)\"; o cabeçalho da fonte semanal é só \"Teatro Municipal Domingos Oliveira / Rua Padre Leonel Franca 240, Gávea\". \"(Planetário)\" não consta em nenhuma das fontes.",
-   "resolucao": "Mantido: “(Planetário)” é o nome do teatro no cadastro do projeto, para ajudar a achar o lugar."
-  },
-  {
-   "id": "2026-11-19-006",
-   "titulo": "Superiores",
-   "campo": "local",
-   "veredito": "nao_encontrado",
-   "detalhe": "A ficha traz \"Teatro Municipal Domingos Oliveira (Planetário)\"; o cabeçalho da fonte semanal é só \"Teatro Municipal Domingos Oliveira / Rua Padre Leonel Franca 240, Gávea\". \"(Planetário)\" não consta em nenhuma das fontes.",
-   "resolucao": "Mantido: “(Planetário)” é o nome do teatro no cadastro do projeto, para ajudar a achar o lugar."
-  },
-  {
    "id": "2026-11-19-008",
    "titulo": "Exposição principal do Museu Histórico da Cidade",
    "campo": "sinopse",
@@ -47,14 +31,6 @@
    "veredito": "nao_encontrado",
    "detalhe": "A ficha diz \"Exposição de longa duração do museu da Pequena África sobre personalidades e lutas negras\". A fonte traz só o título e o horário (\"Exposição “Protagonismos: Memória, Orgulho e Identidade” Terça-feira a domingo, das 10h às 17h. Grátis. Livre.\"), sem descrição. Tudo na sinopse é acréscimo.",
    "resolucao": "Corrigido: sinopse reduzida ao que a fonte informa."
-  },
-  {
-   "id": "2026-11-19-030",
-   "titulo": "Zanele Muholi",
-   "campo": "sinopse",
-   "veredito": "duvida",
-   "detalhe": "A ficha escreve \"da ativista visual sul-africana\", no feminino. A fonte usa forma neutra de propósito: \"Muholi é um(a) ativista visual e fotógrafo(a) sul-africano(a)\". O gênero atribuído não vem da fonte.",
-   "resolucao": "Corrigido: sinopse reescrita sem atribuir gênero."
   },
   {
    "id": "2026-11-19-032",
@@ -96,22 +72,6 @@
    "resolucao": "Corrigido: acrescentado “grátis às quartas”."
   },
   {
-   "id": "2026-11-19-148",
-   "titulo": "O Mercador de Veneza",
-   "campo": "classificacao",
-   "veredito": "diverge",
-   "detalhe": "A ficha deixa vazio. F114 traz \"Classificação etária: 14 anos. Menores a partir de 10 anos entram acompanhados dos pais ou responsáveis.\"",
-   "resolucao": "Corrigido: 14 anos."
-  },
-  {
-   "id": "2026-11-19-148",
-   "titulo": "O Mercador de Veneza",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A nota diz que a coleta não trouxe a sinopse. F114 traz: \"O Mercador de Veneza, do dramaturgo inglês William Shakespeare [...] A peça tem direção de Daniela Stirbulov e é protagonizada por Dan Stulbach que dá vida ao marcante agiota Shylock\" e \"Duração: 120 minutos\". A nota está errada (o preço, de fato, não aparece).",
-   "resolucao": "Corrigido: sinopse refeita a partir da fonte."
-  },
-  {
    "id": "2026-11-19-150",
    "titulo": "Margaridas",
    "campo": "classificacao",
@@ -150,14 +110,6 @@
    "veredito": "diverge",
    "detalhe": "'e equipe' não está na fonte",
    "resolucao": "Corrigido: os cinco curadores pelo nome."
-  },
-  {
-   "id": "f-d9430fc970",
-   "titulo": "Carnaval Como Método",
-   "campo": "cartaz.fim",
-   "veredito": "duvida",
-   "detalhe": "ArtRio diz 29/11/2026; Arte que Acontece diz 21/02/2027",
-   "resolucao": ""
   },
   {
    "id": "f-9c2207768d",
@@ -368,14 +320,6 @@
    "resolucao": "Corrigido: frase sobre acessibilidade retirada."
   },
   {
-   "id": "f-6a27b066b3",
-   "titulo": "Rodrigo Sant'Anna – Mulheres em Turbulência (Norte Shopping)",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Afirmação além da fonte.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
    "id": "f-3d33915b69",
    "titulo": "Baile Charme Essência Black",
    "campo": "sinopse",
@@ -432,14 +376,6 @@
    "resolucao": "Corrigido: sinopse só com o que a fonte diz."
   },
   {
-   "id": "f-049eaa80c8",
-   "titulo": "Clássicos do Brasil: Alexandre Pires, Péricles e Ferrugem",
-   "campo": "preco_texto",
-   "veredito": "duvida",
-   "detalhe": "Página da bilheteria mostra 'TÉRMINO DAS VENDAS ONLINE'.",
-   "resolucao": "Mantido: é contagem regressiva para o fim da venda online; preços e lotes seguem à venda."
-  },
-  {
    "id": "f-1d861140a7",
    "titulo": "Clássicos do Brasil: Fábio Jr., Roupa Nova e Paulo Ricardo",
    "campo": "preco_texto",
@@ -454,14 +390,6 @@
    "veredito": "duvida",
    "detalhe": "Página da bilheteria mostra 'TÉRMINO DAS VENDAS ONLINE'.",
    "resolucao": "Mantido: é contagem regressiva para o fim da venda online; preços e lotes seguem à venda."
-  },
-  {
-   "id": "f-049eaa80c8",
-   "titulo": "Clássicos do Brasil: Alexandre Pires, Péricles e Ferrugem",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Show às 15h chamado de 'noite'.",
-   "resolucao": "Corrigido: 'dia' no lugar de 'noite'."
   },
   {
    "id": "f-cb7d616a7a",
@@ -550,38 +478,6 @@
    "detalhe": "\"retoma a forma\" ia além da fonte",
    "resolucao": "Corrigido: \"uma homenagem à proposta original\"",
    "id": "f-b4f6e88fed"
-  },
-  {
-   "titulo": "Os Saltimbancos",
-   "campo": "areas",
-   "veredito": "duvida",
-   "detalhe": "espetáculo infantil pelo título, sem marca da Sympla",
-   "resolucao": "Corrigido: acrescentado Infantil (decisão editorial)",
-   "id": "f-beb283b529"
-  },
-  {
-   "titulo": "João e Maria na Casa de Chocolate",
-   "campo": "areas",
-   "veredito": "duvida",
-   "detalhe": "espetáculo infantil pelo título, sem marca da Sympla",
-   "resolucao": "Corrigido: acrescentado Infantil (decisão editorial)",
-   "id": "f-e93b1ae67b"
-  },
-  {
-   "titulo": "Três Porquinhos Contra o Lobo Mau",
-   "campo": "areas",
-   "veredito": "duvida",
-   "detalhe": "espetáculo infantil pelo título, sem marca da Sympla",
-   "resolucao": "Corrigido: acrescentado Infantil (decisão editorial)",
-   "id": "f-0c0ff790ad"
-  },
-  {
-   "titulo": "Noite do Melodrama",
-   "campo": "sessoes.hora",
-   "veredito": "duvida",
-   "detalhe": "a Sympla indica a última sessão às 19:30; outras sessões podem ter o mesmo horário",
-   "resolucao": "",
-   "id": "f-92e994a1ae"
   },
   {
    "titulo": "Víboras – A Arte do Insulto",
@@ -702,14 +598,6 @@
    "veredito": "diverge",
    "detalhe": "o PDF diz sábados e domingos às 11h; a Sympla, sexta e sábado às 20h e domingo às 19h",
    "resolucao": "Mantido: horário da Sympla (decisão da coordenação editorial de 26/11: em conflito de horário, vale a Sympla, salvo hora padrão)"
-  },
-  {
-   "id": "2026-11-19-086",
-   "titulo": "Domingo recreativo",
-   "campo": "sessoes.hora",
-   "veredito": "diverge",
-   "detalhe": "a Sympla dá 16h, mas como hora padrão de temporada sem dias (16h até 16h); o PDF dá 10h",
-   "resolucao": "Mantido: 10h do PDF, porque a hora da Sympla é a padrão"
   },
   {
    "id": "2026-11-19-143",
