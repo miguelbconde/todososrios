@@ -20,20 +20,20 @@
 ## Redação (tarefa do Claude, segundas e quintas)
 
 - Última entrega: 2026-11-30
-  - 2026-11-30: 20 novas, 0 corrigidas, 0 recusadas — Ronda de 30/11: lote 1 (20 fichas novas, Sympla, Fever, Uhuu, Riotur, CCBB, ABI)
   - 2026-11-30: 0 novas, 0 corrigidas, 0 recusadas
   - 2026-11-30: 2 novas, 3 corrigidas, 0 recusadas — Ronda de 30/11: lote 2 (2 fichas novas, 3 correções)
   - 2026-11-30: 0 novas, 0 corrigidas, 0 recusadas
   - 2026-11-30: 8 novas, 1 corrigidas, 0 recusadas — CCBB Rio: atrações de dezembro que ficavam de fora (8 novas) e Música no Museu de 16/12 corrigida pela fonte oficial
   - 2026-11-30: 0 novas, 0 corrigidas, 0 recusadas — CCBB: apontamentos do conferente e A boa de 05 e 12/12 com destaque na rua
   - 2026-11-30: 0 novas, 0 corrigidas, 0 recusadas — A boa de 12/12: Leci Brandão na Mangueira no lugar de Jota Quest, para manter um destaque fora do eixo Centro–Zona Sul
+  - 2026-11-30: 1 novas, 0 corrigidas, 0 recusadas — Picasso no Sesc (Galeria VÃO) na agenda e nas boas do mês; ronda do Sesc passa a ler a galeria
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-01-29: **447**
-- Por região: Centro 169, Zona Sul 129, Zona Norte 86, Zona Sudoeste 43, Zona Oeste 20
+- Fichas da redação de hoje até 2027-01-29: **448**
+- Por região: Centro 170, Zona Sul 129, Zona Norte 86, Zona Sudoeste 43, Zona Oeste 20
 - Fora da Zona Sul: 71%
-- Grátis: 64
+- Grátis: 65
 
 ## Alarmes
 
