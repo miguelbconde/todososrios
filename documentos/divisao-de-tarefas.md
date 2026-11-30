@@ -7,7 +7,7 @@
 O site precisa se atualizar sozinho todo dia, com o mínimo de trabalho à mão. Para isso, o trabalho é dividido pelo tipo de esforço que exige:
 
 - **O que é mecânico** (buscar, copiar fatos, montar e publicar o site) fica com um **robô** que roda de graça no GitHub. Ele não usa inteligência artificial e não gasta o plano do Claude.
-- **O que pede julgamento** (ler texto corrido, decidir se entra, escrever a sinopse, conferir) fica com o **Claude**, numa tarefa diária curta.
+- **O que pede julgamento** (ler texto corrido, decidir se entra, escrever a sinopse, conferir) fica com o **Claude**, numa tarefa curta, às segundas e quintas (desde 30/11/2026; antes, diária).
 - **O que melhora o sistema** (novas fontes, consertos, decisões) se resolve em **conversa** entre o Claude e a coordenação editorial.
 - **O que só uma pessoa pode fazer** fica com a **coordenação editorial**.
 
@@ -27,10 +27,10 @@ Meta de longo prazo: cada fonte que o robô aprende a ler sozinho sai da fila do
 - Publica o site, os calendários e os dados abertos.
 - Publica de novo sempre que o Claude entrega fichas.
 - Escreve o **boletim de saúde** (`dados/coleta/saude.md`).
-- **Alarme:** se a ronda falhar, se as plataformas vierem vazias ou se o Claude passar 2 dias sem entregar, registra no boletim e abre um aviso no GitHub ("Alarme do robô"), que se fecha sozinho quando tudo volta ao normal. Esse aviso não chega por e-mail: quem leva o alarme à coordenação é a notificação de celular da tarefa diária do Claude (ver abaixo).
+- **Alarme:** se a ronda falhar, se as plataformas vierem vazias ou se o Claude passar 5 dias sem entregar (uma rodada de segunda ou quinta pulada), registra no boletim e abre um aviso no GitHub ("Alarme do robô"), que se fecha sozinho quando tudo volta ao normal. Esse aviso não chega por e-mail: quem leva o alarme à coordenação é a notificação de celular da tarefa diária do Claude (ver abaixo).
 - **Não redige nem publica fichas de evento sozinho** (decisão de 22/11/2026: a confiabilidade do site vem primeiro). O leitor automático da rede municipal na Sympla e dos palcos públicos na Fever fica desligado e só volta como último recurso, se o limite de uso tornar a redação inviável. A grade de cinema continua automática, porque vem pronta da Ingresso.com.
 
-### 2. Claude, tarefa diária (todo dia às 5h43, sem conversa)
+### 2. Claude, tarefa da redação (segundas e quintas às 5h43, sem conversa)
 
 - Lê só o que é novo na ronda desde ontem, mais as pendências do dia anterior.
 - Às quintas e sextas, incorpora o PDF da Secretaria, se ele estiver na pasta `entrada/`.

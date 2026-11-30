@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import base  # noqa: E402
 
 MIN_FONTES = 40          # abaixo disso, a ronda quebrou
-DIAS_SEM_REDACAO = 2     # a partir daí, a tarefa diária do Claude parou
+DIAS_SEM_REDACAO = 5     # a redação roda às segundas e quintas (desde 30/11/2026); 5 dias sem entrega = pulou uma rodada
 
 
 def main(plat=None):
@@ -51,7 +51,7 @@ def main(plat=None):
     linhas += ["", "## Fichas automáticas (sem IA)", "",
                f"- Fichas automáticas: {len(robo['fichas'])} (desligadas desde 22/11/2026; toda ficha é da redação)",
                "- Locais da Sympla que o robô ainda não reconhece: " + (", ".join(f"{k} ({v})" for k, v in robo.get("sem_local", {}).items()) or "nenhum")]
-    linhas += ["", "## Redação (tarefa diária do Claude)", ""]
+    linhas += ["", "## Redação (tarefa do Claude, segundas e quintas)", ""]
     ent = base.ler(base.ARQ_ENTREGAS, {"entregas": []})["entregas"]
     ultima = max((e["data"] for e in ent), default="nunca")
     linhas.append(f"- Última entrega: {ultima}")
@@ -59,7 +59,7 @@ def main(plat=None):
         linhas.append(f"  - {e['data']}: {e.get('novas', e.get('fichas', 0))} novas, {e.get('corrigidas', 0)} corrigidas, "
                       f"{len(e.get('recusadas', []))} recusadas{(' — ' + e['nota']) if e.get('nota') else ''}")
     if ultima == "nunca" or (dt.date.fromisoformat(dia) - dt.date.fromisoformat(ultima)).days >= DIAS_SEM_REDACAO:
-        alarmes.append(f"a tarefa diária do Claude não entrega fichas desde {ultima}; o site segue no ar, "
+        alarmes.append(f"a redação do Claude (segundas e quintas) não entrega fichas desde {ultima}; o site segue no ar, "
                        "mas só com o que o robô monta sozinho")
 
     fichas = base.ler(base.ARQ_FICHAS, {"fichas": []})["fichas"]
