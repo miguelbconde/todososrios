@@ -3440,6 +3440,39 @@
     {
      "data": "2026-12-02",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 70",
+   "preco_min": 70,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço só 'a partir de' (pode não ser a inteira). Duração 70 min. Acessibilidade não informada.",
+   "aviso": "",
+   "titulo": "Terapia, com Marcelo Serrado",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Multiplan",
+   "endereco": "Av. das Américas, 3.900",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Marcelo Serrado interpreta o monólogo cômico \"Terapia\", em que um homem à beira de um ataque de nervos expõe medos, crises conjugais e dilemas existenciais num divã no palco.",
+   "fonte": "Teatro Multiplan (site oficial)",
+   "link": "https://teatromultiplan.com.br/eventos/terapia-2026/",
+   "trecho_fonte": "Terapia com Marcelo Serrado 02 de dezembro Quarta às 20h || “TERAPIA\" é um espetáculo cômico [...] Um monólogo moderno [...] através da mente de um homem à beira de um ataque de nervos e de riso. Interpretado por Marcelo Serrado [...] crises conjugais e dilemas existenciais em um divã escancarado no palco. [...] Duração 70 min Classificação etária 14 Ingressos a partir de a partir de R$ 70",
+   "id": "f-d7ec732b5d",
+   "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-02",
+     "hora": "20:00"
     },
     {
      "data": "2026-12-03",
@@ -6025,6 +6058,111 @@
     },
     {
      "data": "2026-12-06",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Berlin Kabarett, da Companhia Ensaio Aberto",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Armazém da Utopia",
+   "endereco": "Avenida Rodrigues Alves",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "A Companhia Ensaio Aberto apresenta \"Berlin Kabarett\" no Armazém da Utopia, na Gamboa, de sexta a domingo, às 20h.",
+   "link": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426",
+   "trecho_fonte": "2026-12-04 20:00 até 2026-12-04 21:30 | ESGOTADO - Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 04 de dezembro | Armazém da Utopia, Avenida Rodrigues Alves Gambôa | organizador: ARMAZÉM DA UTOPIA || [...] 2027-01-29 20:00 até 2027-01-29 21:30 | Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 29 de janeiro",
+   "id": "f-b954da38f8",
+   "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-06",
      "hora": "19:00"
     }
    ],
@@ -6591,6 +6729,39 @@
    "trecho_fonte": "2026-12-05 14:00 | Um Defeito de Cor na Pequena África | Sesc Tijuca (Tijuca, Zona Norte) | grátis | 16 ANOS, GRÁTIS | [...] O Clube de Leitura do Sesc Tijuca [...] o livro “Um Defeito de Cor”, de Ana Maria Gonçalves [...] Os encontros são mediados por Carla Nascimento, em rodas de conversa abertas [...] O guiamento será do grupo Contos da Guia.",
    "id": "f-a1a4cb66cb",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Nova data (5/12) na Sympla; a sessão de 22/11 já passou. A listagem não informa preço nem classificação.",
+   "titulo": "Samba do Xoxó no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba do Xoxó no Terraço da Vila, em Vila Isabel, das 15h às 22h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-xoxo-no-terraco-da-vila/3669873",
+   "trecho_fonte": "2026-12-05 15:00 até 2026-12-05 22:00 | SAMBA DO XOXÓ NO TERRAÇO DA VILA | R. Barão de São Francisco, 236, Rua Barão de São Francisco Vila Isabel | organizador: Terraço da Vila | https://www.sympla.com.br/evento/samba-do-xoxo-no-terraco-da-vila/3669873",
+   "id": "f-7d69feeb3e",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-30"
   },
   {
    "cartaz": null,
@@ -9385,16 +9556,24 @@
     {
      "data": "2026-12-11",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "19:00"
     }
    ],
-   "preco_texto": "a partir de R$ 48",
-   "preco_min": 48.0,
-   "preco_max": 48.0,
+   "preco_texto": "a partir de R$ 59,85",
+   "preco_min": 59.85,
+   "preco_max": 59.85,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de 2027 fora da janela.",
+   "nota_redacao": "Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira (subiu de R$ 48 para R$ 59,85 na ronda de 30/11). Classificação e acessibilidade não informadas. Sessões de 29/1 entram com a janela; as de fevereiro ficam fora.",
    "aviso": "",
    "titulo": "Candlelight: Tributo a Michael Jackson",
    "areas": [
@@ -9408,9 +9587,10 @@
    "sinopse": "Quarteto de cordas toca sucessos de Michael Jackson num espaço iluminado por velas, no Solar de Botafogo. É um concerto tributo, sem ligação com os artistas.",
    "fonte": "Fever (extração do Todos os Rios)",
    "link": "https://feverup.com/m/669348",
-   "trecho_fonte": "2026-11-28 17:00 até 2027-02-26 21:00 | Candlelight: Tributo a Michael Jackson | Solar de Botafogo, Rua General Polidoro, 180 - Botafogo, Rio de Janeiro, 22280-003 | a partir de R$ 48 | datas: 2026-11-28 17:00, 21:00; 2026-12-11 17:00, 19:00; 2027-01-29 17:00, 19:00; 2027-02-26 19:00, 21:00 | https://feverup.com/m/669348 || No Solar de Botafogo, no Rio de Janeiro, um quarteto de cordas presta homenagem a Michael Jackson e revisita os grandes sucessos do Rei do Pop [...] Este evento é um concerto tributo.",
+   "trecho_fonte": "2026-12-11 17:00 até 2027-02-26 21:00 | Candlelight: Tributo a Michael Jackson | Solar de Botafogo, Rua General Polidoro, 180 - Botafogo, Rio de Janeiro, 22280-003 | a partir de R$ 59.85 | datas: 2026-12-11 17:00, 19:00; 2027-01-29 17:00, 19:00; 2027-02-26 19:00, 21:00 | https://feverup.com/m/669348 || No Solar de Botafogo, no Rio de Janeiro, um quarteto de cordas presta homenagem a Michael Jackson e revisita os grandes sucessos do Rei do Pop [...] Este evento é um concerto tributo.",
    "id": "f-ef4882f406",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-30"
   },
   {
    "cartaz": null,
@@ -12735,7 +12915,11 @@
     },
     {
      "data": "2027-01-16",
-     "hora": "18:00"
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "18:30"
     },
     {
      "data": "2027-01-16",
@@ -12749,7 +12933,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de fevereiro e março fora da janela. Há degustação de vinho: a idade mínima não aparece no trecho coletado.",
+   "nota_redacao": "Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de fevereiro e março fora da janela. Há degustação de vinho: a idade mínima não aparece no trecho coletado. Em 30/11 a Fever mudou os horários de 16/1 para 16h, 18h30 e 21h.",
    "aviso": "",
    "titulo": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho",
    "areas": [
@@ -12763,9 +12947,10 @@
    "sinopse": "Sucesso australiano, o stand-up sobre vinho com roteiro de Merrick Watts tem degustação de cinco rótulos e é apresentado em português por um humorista local.",
    "fonte": "Fever (extração do Todos os Rios)",
    "link": "https://feverup.com/m/664701",
-   "trecho_fonte": "2026-12-20 15:30 até 2027-03-20 21:00 | An Idiot's Guide to Wine: Uma Comédia sobre Vinho | Teatro Rival Petrobras, Rua Álvaro Alvim, 33 - Cinelândia, Rio de Janeiro, 20031-010 | a partir de R$ 76 | datas: 2026-12-20 15:30, 18:30; 2027-01-16 18:00, 21:00; 2027-02-28 15:30, 18:30; 2027-03-20 18:00, 21:00 | https://feverup.com/m/664701 || grande sucesso australiano, para uma noite inesquecível de comédia e degustação de vinhos, apresentada ao vivo por um humorista local em português. O público terá a oportunidade de degustar 5 variedades diferentes [...] Roteiro Merrick Watts, interpretado por um humorista local.",
+   "trecho_fonte": "2027-01-16 16:00 até 2027-03-20 21:00 | An Idiot's Guide to Wine: Uma Comédia sobre Vinho | Teatro Rival Petrobras, Rua Álvaro Alvim, 33 - Cinelândia [...] | a partir de R$ 76 | datas: 2026-12-20 15:30, 18:30; 2027-01-16 16:00, 18:30, 21:00; 2027-02-28 15:30, 18:30; 2027-03-20 18:00, 21:00 | https://feverup.com/m/664701 || O público terá a oportunidade de degustar 5 variedades diferentes [...] show de stand-up hilário, criado por Merrick Watts.",
    "id": "f-dfa1349655",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-30"
   },
   {
    "cartaz": null,

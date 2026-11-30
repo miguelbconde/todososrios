@@ -654,6 +654,14 @@
    "detalhe": "Acessibilidade vazia; a Uhuu informa.",
    "resolucao": "Corrigido: acessibilidade preenchida com o texto da Uhuu.",
    "id": "f-cd4650efa5"
+  },
+  {
+   "titulo": "Berlin Kabarett, da Companhia Ensaio Aberto",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-b954da38f8"
   }
  ]
 }

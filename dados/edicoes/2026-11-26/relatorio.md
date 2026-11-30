@@ -1,15 +1,15 @@
 # Relatório da edição — Programação de hoje até 29 de janeiro de 2027
 
-- Eventos e exposições: **919** (866 eventos com 6939 sessões; 53 em cartaz)
+- Eventos e exposições: **922** (869 eventos com 6963 sessões; 53 em cartaz)
 - Grátis: **60** · preço popular (até R$ 40): **128**
-- Conferidos sem ressalva: **908** · a confirmar: **11**
+- Conferidos sem ressalva: **911** · a confirmar: **11**
 
 ## Distribuição por região
 
-- Centro: 168
+- Centro: 169
 - Zona Sul: 280
-- Zona Sudoeste: 192
-- Zona Norte: 205
+- Zona Sudoeste: 193
+- Zona Norte: 206
 - Zona Oeste: 74
 
 ## Conferente independente (IA)
@@ -96,6 +96,7 @@
 - **Kiloucura e Billy SP no Terraço da Vila** (f-4bab3dec04) · sinopse · *diverge* — Sinopse com dado fora da fonte (conferência). → **Corrigido: sinopse restrita ao que a fonte diz.**
 - **Samba do JB: Cozinha Arrumada e Roda do Firma** (f-9ed6f60400) · sinopse · *diverge* — Sinopse com dado fora da fonte (conferência). → **Corrigido: sinopse restrita ao que a fonte diz.**
 - **Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)** (f-cd4650efa5) · acessibilidade · *nao_encontrado* — Acessibilidade vazia; a Uhuu informa. → **Corrigido: acessibilidade preenchida com o texto da Uhuu.**
+- **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) · sinopse · *diverge* — Sinopse com dado fora da fonte (conferência). → **Corrigido: sinopse restrita ao que a fonte diz.**
 
 ## Conferência mecânica (regras)
 
@@ -188,6 +189,7 @@
 - [baixa] **Cabaret – Absurdos e Variedades** (f-0c1ae21378) — Preço não informado na fonte
 - [baixa] **Procura-se Messias** (f-2428b38459) — Preço não informado na fonte
 - [baixa] **Música de Cinema – Magia em Concerto** (f-8978d3f62f) — Preço não informado na fonte
+- [baixa] **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) — Preço não informado na fonte
 - [baixa] **Arriba** (f-d1b5f7b7eb) — Preço não informado na fonte
 - [baixa] **ZO Livre Festival** (f-d930a64f3b) — Preço não informado na fonte
 - [baixa] **Onde Estão as Pessoas que Você Amou?** (f-f0cb92de2c) — Preço não informado na fonte
@@ -199,6 +201,7 @@
 - [baixa] **Sábado Musical com Jubarte – Uma Viagem pelo Brasil** (f-cd5736cab1) — Preço não informado na fonte
 - [baixa] **Dingo Béu e o Elfo Maluco** (f-438a649c4e) — Preço não informado na fonte
 - [baixa] **Festival Contarolando Histórias** (f-dcc73bca1e) — Preço não informado na fonte
+- [baixa] **Samba do Xoxó no Terraço da Vila** (f-7d69feeb3e) — Preço não informado na fonte
 - [baixa] **Pagode com Molho** (f-a30fd6d928) — Preço não informado na fonte
 - [baixa] **Arlindinho na Batuq** (f-8b1104fd8d) — Preço não informado na fonte
 - [baixa] **Orquestra de Cordas Dedilhadas da UNIRIO – Série Vitrine Musical** (f-088e8527d9) — Preço não informado na fonte
@@ -612,6 +615,7 @@ Regras de curadoria:
 - **Coral Altivoz – Diálogos Transversos (Uerj Sem Muros)** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Divisão de Teatro da UERJ. Endereço completo do campus (nº 524) não vem da listagem.
 - **Tori: Areia e Voz** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
 - **Tributo a Delcio Carvalho** — A listagem da Sympla não informa preço nem classificação. Intérpretes não informados.
+- **Terapia, com Marcelo Serrado** — Preço só 'a partir de' (pode não ser a inteira). Duração 70 min. Acessibilidade não informada.
 - **Simplesmente Shakespeare: Romeu e Julieta** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Dilma Oliveira** — A fonte repete a linha de 30/12; contei uma sessão só. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Memórias tecidas com o Nosso Sagrado: o restauro das peças têxteis – roda de conversa** — Organizador: o próprio museu. Preço não informado. Número do endereço pelo conhecimento da redação.
@@ -668,6 +672,7 @@ Regras de curadoria:
 - **Música de Cinema – Magia em Concerto** — A listagem da Sympla não informa preço nem classificação. Organizador: Fundação Cidade das Artes (órgão público). A fonte dá só o período (4/12, 20h, a 6/12, 17h); presumi sessões em cada dia, 20h na sexta e no sábado e 17h no domingo. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Kay Lyra** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Minha Vó Ri** — Correção de 26/11 com o PDF da Secretaria: preço e classificação. DIVERGÊNCIA de dias e hora: o PDF diz sábados e domingos às 11h; a página da Sympla diz sexta e sábado às 20h e domingo às 19h. Mantive as sessões da Sympla até a confirmação; fonte e link mantidos na Sympla. Organizador: órgão público (Município do Rio).
+- **Berlin Kabarett, da Companhia Ensaio Aberto** — Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação.
 - **Arriba** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **ZO Livre Festival** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). Atrações não informadas.
 - **Onde Estão as Pessoas que Você Amou?** — Dias presumidos (temporada sem os dias): quinta a sábado às 20h, hora de início da temporada, e domingo às 18h, hora do fim dela em 20/12. Nenhuma outra fonte da ronda traz os dias. Organizador: órgão público (Município do Rio). Preço não informado.
@@ -683,6 +688,7 @@ Regras de curadoria:
 - **Dingo Béu e o Elfo Maluco** — Preço não informado. Link: página do evento na venda oficial (Ingresso.com).
 - **Festival Contarolando Histórias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Um Defeito de Cor na Pequena África** — Grátis. A fonte cita guiamento do grupo Contos da Guia, mas não diz se parte da atividade acontece fora da unidade; local mantido como Sesc Tijuca e sem marca de "Na rua".
+- **Samba do Xoxó no Terraço da Vila** — Nova data (5/12) na Sympla; a sessão de 22/11 já passou. A listagem não informa preço nem classificação.
 - **Pagode com Molho** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca.
 - **Djavan – O Musical: Vidas pra contar** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026)).
 - **Cadê o Sobrevento?** — Ronda de 26/11: novas sessões em 5, 6, 12 e 13/12. Para essas a agenda não informa o preço; o preço da ficha (R$ 20, meia R$ 10) é o das sessões de novembro. A sessão de 22/11 (a única com Libras) já passou e saiu. Classificação livre. O Sesc ainda não informou o preço das sessões de dezembro; mantido o de novembro.
@@ -761,7 +767,7 @@ Regras de curadoria:
 - **Tem Culpa Eu? – comédia de improviso investigativo** — A listagem da Sympla não informa preço nem classificação.
 - **Baile Charme Essência Black** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Casa Carnaval. Número da rua não informado.
 - **Baile Charme de Madureira no Terraço da Vila** — A listagem da Sympla não informa preço nem classificação. Seção Música, como os outros bailes de charme da base.
-- **Candlelight: Tributo a Michael Jackson** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de 2027 fora da janela.
+- **Candlelight: Tributo a Michael Jackson** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira (subiu de R$ 48 para R$ 59,85 na ronda de 30/11). Classificação e acessibilidade não informadas. Sessões de 29/1 entram com a janela; as de fevereiro ficam fora.
 - **Samba da Constituição canta Djavan** — A listagem da Sympla não informa preço nem classificação. Organização independente. Endereço completo e bairro informados pela coordenação editorial em 24/11.
 - **16º Sarau Pretos Novos** — A listagem da Sympla não informa preço nem classificação. organizador: INSTITUTO DE PESQUISSA E MEMÓRIA PRETOS NOVOS - IPN. Organizador: Instituto de Pesquisa e Memória Pretos Novos (sem fins lucrativos). A fonte não dá o número do endereço.
 - **Velha Guarda Musical da Mangueira: 70 anos** — A listagem da Sympla não informa preço nem classificação. Organizador: o próprio Circo Crescer e Viver. Três datas, cada uma com página própria; link da primeira.
@@ -859,7 +865,7 @@ Regras de curadoria:
 - **Trio Laetare – Concertos de Natal** — O roteiro indica 120 lugares. O roteiro não informa classificação etária nem acessibilidade.
 - **Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita** — Venda pelo site da orquestra e pela Ticket360. O roteiro não informa classificação etária nem acessibilidade.
 - **Festival Wakanda Literário: PagoJazz do Kalebe** — A fonte só dá o título ('e +++'); não detalha as outras atrações, preço nem classificação. Número do endereço repetido das outras fichas do Muhcab.
-- **An Idiot's Guide to Wine: Uma Comédia sobre Vinho** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de fevereiro e março fora da janela. Há degustação de vinho: a idade mínima não aparece no trecho coletado.
+- **An Idiot's Guide to Wine: Uma Comédia sobre Vinho** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de fevereiro e março fora da janela. Há degustação de vinho: a idade mínima não aparece no trecho coletado. Em 30/11 a Fever mudou os horários de 16/1 para 16h, 18h30 e 21h.
 - **Fabinho e Santo de Casa na Batuq** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
 - **Awurê Veste Branco** — Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-a-festa-awure-veste-branco/). Nenhuma das duas dá preço nem classificação na ronda.
 - **Domingo das Crianças: Coral Canta Piá** — A fonte só dá o título; não informa preço nem classificação. Organizador: órgão público (Município do Rio).

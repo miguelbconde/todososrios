@@ -5,7 +5,7 @@
   "fim": "2027-01-29",
   "titulo": "Programação de hoje até 29 de janeiro de 2027"
  },
- "atualizado_em": "2026-11-30T05:49-03:00",
+ "atualizado_em": "2026-11-30T05:50-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -3644,6 +3644,41 @@
     {
      "data": "2026-12-02",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 70",
+   "preco_min": 70,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Terapia, com Marcelo Serrado",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Multiplan",
+   "endereco": "Av. das Américas, 3.900",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Marcelo Serrado interpreta o monólogo cômico \"Terapia\", em que um homem à beira de um ataque de nervos expõe medos, crises conjugais e dilemas existenciais num divã no palco.",
+   "fonte": "Teatro Multiplan (site oficial)",
+   "link": "https://teatromultiplan.com.br/eventos/terapia-2026/",
+   "id": "f-d7ec732b5d",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Marcelo Serrado performs the comic monologue \"Terapia\", in which a man on the verge of a nervous breakdown lays bare his fears, marital crises and existential dilemmas on a couch on stage.",
+   "sinopse_es": "Marcelo Serrado interpreta el monólogo cómico \"Terapia\", en el que un hombre al borde de un ataque de nervios expone sus miedos, crisis conyugales y dilemas existenciales en un diván sobre el escenario.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-02",
+     "hora": "20:00"
     },
     {
      "data": "2026-12-03",
@@ -6341,6 +6376,113 @@
     },
     {
      "data": "2026-12-06",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Berlin Kabarett, da Companhia Ensaio Aberto",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Armazém da Utopia",
+   "endereco": "Avenida Rodrigues Alves",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "A Companhia Ensaio Aberto apresenta \"Berlin Kabarett\" no Armazém da Utopia, na Gamboa, de sexta a domingo, às 20h.",
+   "link": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426",
+   "id": "f-b954da38f8",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Companhia Ensaio Aberto stages \"Berlin Kabarett\" at Armazém da Utopia, in Gamboa, Friday to Sunday at 8 pm.",
+   "sinopse_es": "La Companhia Ensaio Aberto presenta \"Berlin Kabarett\" en el Armazém da Utopia, en Gamboa, de viernes a domingo a las 20 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-06",
      "hora": "19:00"
     }
    ],
@@ -6937,6 +7079,41 @@
    "sinopse_es": "Encuentro del Club de Lectura del Sesc Tijuca sobre \"Um Defeito de Cor\", de Ana Maria Gonçalves, en rueda de conversación mediada por Carla Nascimento, con guía del grupo Contos da Guia.",
    "faixa": "gratis",
    "status": "a_confirmar"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "titulo": "Samba do Xoxó no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba do Xoxó no Terraço da Vila, em Vila Isabel, das 15h às 22h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-xoxo-no-terraco-da-vila/3669873",
+   "id": "f-7d69feeb3e",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-30",
+   "sinopse_en": "Samba do Xoxó at Terraço da Vila, in Vila Isabel, from 3 pm to 10 pm.",
+   "sinopse_es": "Samba do Xoxó en el Terraço da Vila, en Vila Isabel, de 15 h a 22 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
   },
   {
    "cartaz": null,
@@ -9887,11 +10064,19 @@
     {
      "data": "2026-12-11",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "19:00"
     }
    ],
-   "preco_texto": "a partir de R$ 48",
-   "preco_min": 48.0,
-   "preco_max": 48.0,
+   "preco_texto": "a partir de R$ 59,85",
+   "preco_min": 59.85,
+   "preco_max": 59.85,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -9911,6 +10096,7 @@
    "link": "https://feverup.com/m/669348",
    "id": "f-ef4882f406",
    "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-30",
    "sinopse_en": "A string quartet plays Michael Jackson hits in a candlelit space at Solar de Botafogo. It is a tribute concert, with no ties to the artists.",
    "sinopse_es": "Un cuarteto de cuerdas toca éxitos de Michael Jackson en un espacio iluminado por velas, en el Solar de Botafogo. Es un concierto tributo, sin vínculo con los artistas.",
    "faixa": "ate80",
@@ -13433,7 +13619,11 @@
     },
     {
      "data": "2027-01-16",
-     "hora": "18:00"
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "18:30"
     },
     {
      "data": "2027-01-16",
@@ -13462,6 +13652,7 @@
    "link": "https://feverup.com/m/664701",
    "id": "f-dfa1349655",
    "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-30",
    "sinopse_en": "An Australian hit, this stand-up show about wine, scripted by Merrick Watts, includes a tasting of five wines and is performed in Portuguese by a local comedian.",
    "sinopse_es": "Éxito australiano, el stand-up sobre vino con guion de Merrick Watts incluye degustación de cinco variedades y lo presenta en portugués un humorista local.",
    "faixa": "ate80",
