@@ -1,14 +1,14 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-11-30 06:15 UTC, em 206 segundos, no serviço de automação do GitHub.
+Feita em 2026-11-30 14:40 UTC, em 257 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
 
-- coletada: **63**
+- coletada: **64**
 - não respondeu: **20**
 - coletada, mas sem datas à vista: **9**
-- recusou a visita: **5**
+- recusou a visita: **4**
 
 ## Fonte a fonte
 
@@ -20,11 +20,11 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | ArtRio | coletada | texto de 12 página(s) |
 | Artur Fidalgo Galeria | coletada | feed (20 itens), texto de 5 página(s) |
 | Beco das Garrafas | coletada | texto de 1 página(s) |
-| Biblioteca Parque Estadual; Bibliotecas Parque de Manguinhos e Rocinha | coletada | feed (10 itens), texto de 5 página(s) |
-| CCBB Rio | coletada | texto de 12 página(s) |
+| Biblioteca Parque Estadual; Bibliotecas Parque de Manguinhos e Rocinha | coletada | feed (10 itens), texto de 3 página(s) |
+| CCBB Rio | coletada | texto de 26 página(s) |
 | Carioca da Gema | coletada | feed (20 itens), texto de 2 página(s) |
 | Carpintaria (Fortes D'Aloia & Gabriel) | coletada | texto de 9 página(s) |
-| Casa Firjan | coletada | texto de 13 página(s) |
+| Casa Firjan | coletada | texto de 12 página(s) |
 | Casa Museu Eva Klabin | coletada | texto de 13 página(s) |
 | Casa Roberto Marinho | coletada | texto de 12 página(s) |
 | Casa da Ciência da UFRJ | coletada | texto de 3 página(s) |
@@ -60,7 +60,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Museu da República (Palácio do Catete) | coletada | feed (2 itens), texto de 9 página(s) |
 | Museu da Vida (Fiocruz) | coletada | texto de 14 página(s) |
 | Museu do Pontal | coletada | feed (10 itens), texto de 13 página(s) |
-| Orquestra Sinfônica Brasileira (OSB) | coletada | texto de 8 página(s) |
+| Orquestra Sinfônica Brasileira (OSB) | coletada | texto de 7 página(s) |
 | Pinakotheke Cultural | coletada | texto de 14 página(s) |
 | Portas Vilaseca Galeria | coletada | texto de 6 página(s) |
 | Qualistage | coletada | texto de 11 página(s) |
@@ -72,6 +72,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Teatro Multiplan | coletada | texto de 8 página(s) |
 | Teatro Poeira & Poeirinha | coletada | texto de 4 página(s) |
 | Teatro Riachuelo Rio | coletada | texto de 2 página(s) |
+| Teatro Rival Petrobras | coletada | texto de 6 página(s) |
 | Teatro TotalEnergies (antigo PetraGold) | coletada | dados estruturados (5 eventos), texto de 2 página(s) |
 | Teatro das Artes | coletada | dados estruturados (18 eventos), texto de 10 página(s) |
 | Teatros Firjan SESI | coletada | texto de 5 página(s) |
@@ -110,4 +111,3 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Caixa Cultural Rio de Janeiro | recusou a visita (código 403) |  |
 | Solar de Botafogo | recusou a visita (código 403) |  |
 | Teatro João Caetano; Teatro Glaucio Gill; Teatro Armando Gonzaga; Teat | recusou a visita (código 503) |  |
-| Teatro Rival Petrobras | recusou a visita (código 503) |  |

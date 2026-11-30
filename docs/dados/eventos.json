@@ -5,7 +5,7 @@
   "fim": "2027-01-29",
   "titulo": "Programação de hoje até 29 de janeiro de 2027"
  },
- "atualizado_em": "2026-11-30T05:50-03:00",
+ "atualizado_em": "2026-11-30T12:22-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1493,6 +1493,40 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "The Museu do Pontal's main long-term exhibition, a tribute to the original way of presenting its Brazilian folk art collection devised by the founder, Jacques Van de Beuque. Free admission.",
    "sinopse_es": "Exposición central y de larga duración del Museu do Pontal, un homenaje a la propuesta original de presentación del acervo de arte popular brasileño creada por el fundador, Jacques Van de Beuque. Entrada gratuita.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-04",
+    "fim": "2026-12-07",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis (retirada de ingressos a partir das 9h do dia)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "6ª Mostra de Cinema Árabe Feminino",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "cartaz",
+   "sinopse": "Mostra de filmes dirigidos por mulheres árabes, com sessões comentadas e atividades de mediação. Abre em 04/12, às 16h, com homenagem à cineasta Atteyat Al Abnoudy, com filmes feitos no Egito nos anos 1970. Curadoria de Alia Ayman e Carol Almeida.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/",
+   "id": "f-ba8530f53e",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Showcase of films directed by Arab women, with commented screenings and mediation activities. It opens on 12/04, at 4 pm, with a tribute to filmmaker Atteyat Al Abnoudy, with films made in Egypt in the 1970s. Curated by Alia Ayman and Carol Almeida.",
+   "sinopse_es": "Muestra de películas dirigidas por mujeres árabes, con sesiones comentadas y actividades de mediación. Abre el 04/12, a las 16 h, con un homenaje a la cineasta Atteyat Al Abnoudy, con películas hechas en Egipto en los años 1970. Curaduría de Alia Ayman y Carol Almeida.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -3946,6 +3980,41 @@
      "hora": "17:30"
     }
    ],
+   "preco_texto": "Grátis (retirada de ingressos a partir das 9h do dia)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Dia do Cinema Polonês: O Interrogatório",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "sinopse": "Sessão especial de \"O Interrogatório\" (Polônia, 1982), de Ryszard Bugajski, sobre uma cantora de cabaré presa e interrogada no período stalinista; Krystyna Janda ganhou o prêmio de atriz em Cannes. Com legendas em português, em parceria com o consulado da Polônia.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/dia-do-cinema-polones/",
+   "id": "f-088a256397",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Special screening of \"O Interrogatório\" (Poland, 1982), by Ryszard Bugajski, about a cabaret singer arrested and interrogated in the Stalinist period; Krystyna Janda won the acting award at Cannes. With Portuguese subtitles, in partnership with the Polish consulate.",
+   "sinopse_es": "Sesión especial de \"O Interrogatório\" (Polonia, 1982), de Ryszard Bugajski, sobre una cantante de cabaret detenida e interrogada en el período estalinista; Krystyna Janda ganó el premio a la mejor actriz en Cannes. Con subtítulos en portugués, en colaboración con el consulado de Polonia.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "17:30"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -4053,6 +4122,85 @@
    "entrou_em": "2026-11-25",
    "sinopse_en": "Peruvian singer Laura Valle performs Cole Porter songs in the Sala Jazz series at Sala Cecília Meireles.",
    "sinopse_es": "La cantante peruana Laura Valle interpreta canciones de Cole Porter en la serie Sala Jazz, de la Sala Cecília Meireles.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "ERICO – Solo de Clarineta",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "sinopse": "Solo de Rafa Sieg a partir de fragmentos da obra e das memórias autobiográficas de Erico Verissimo, com o escritor falando de si, da família e da dificuldade de expressar sentimentos fora da ficção. Dramaturgia de Rafa Sieg e Renato Farias, que dirige.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/erico-solo-de-clarineta/",
+   "id": "f-16b7c82e25",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Solo by Rafa Sieg drawn from fragments of Erico Verissimo's work and autobiographical memoirs, with the writer speaking about himself, his family and how hard it was for him to express feelings outside fiction. Written by Rafa Sieg and Renato Farias, who directs.",
+   "sinopse_es": "Solo de Rafa Sieg a partir de fragmentos de la obra y de las memorias autobiográficas de Erico Verissimo, con el escritor hablando de sí mismo, de su familia y de la dificultad de expresar sentimientos fuera de la ficción. Dramaturgia de Rafa Sieg y Renato Farias, que dirige.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -5631,6 +5779,54 @@
    "sinopse_en": "\"VibraSons\" at the Centro Coreográfico da Cidade, in Tijuca, from December 4 to 6.",
    "sinopse_es": "\"VibraSons\" en el Centro Coreográfico da Cidade, en Tijuca, del 4 al 6 de diciembre.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou",
+   "areas": [
+    "Teatro",
+    "Música"
+   ],
+   "tipo": "evento",
+   "sinopse": "Musical do grupo mineiro Ponto de Partida, inédito no Rio, construído sobre a obra do letrista Fernando Brant, com canções como \"Travessia\", \"Encontros e Despedidas\" e \"Nos Bailes da Vida\". Direção e dramaturgia de Regina Bertola.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
+   "id": "f-6a29fd4761",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Musical by the Minas Gerais group Ponto de Partida, never before staged in Rio, built on the work of lyricist Fernando Brant, with songs such as \"Travessia\", \"Encontros e Despedidas\" and \"Nos Bailes da Vida\". Directed and written by Regina Bertola.",
+   "sinopse_es": "Musical del grupo minero Ponto de Partida, inédito en Río, construido sobre la obra del letrista Fernando Brant, con canciones como \"Travessia\", \"Encontros e Despedidas\" y \"Nos Bailes da Vida\". Dirección y dramaturgia de Regina Bertola.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -7518,6 +7714,41 @@
      "hora": "18:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Jazz Proibidão no CCBB",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "sinopse": "Noite que junta jazz e funk carioca, criada pelo trombonista e cantor Josiel Konrad, da Baixada Fluminense, com participação de Leo Gandelman e Carol Dall Farra, Bonde das Maravilhas, AfroJazz, AfroFunk Rio e DJs, das 18h às 4h na área externa.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/jazz-proibidao-no-ccbb/",
+   "id": "f-252c0f5825",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "A night bringing together jazz and Rio funk, created by trombonist and singer Josiel Konrad, from the Baixada Fluminense, with guest appearances by Leo Gandelman and Carol Dall Farra, Bonde das Maravilhas, AfroJazz, AfroFunk Rio and DJs, from 6 pm to 4 am in the outdoor area.",
+   "sinopse_es": "Noche que une jazz y funk carioca, creada por el trombonista y cantante Josiel Konrad, de la Baixada Fluminense, con participación de Leo Gandelman y Carol Dall Farra, Bonde das Maravilhas, AfroJazz, AfroFunk Rio y DJs, de 18 h a 4 h en el área externa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": null,
    "preco_max": null,
@@ -9038,6 +9269,41 @@
    "sessoes": [
     {
      "data": "2026-12-09",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis (ingressos às 9h do dia, na bilheteria ou em bb.com.br/cultura)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Clube de Leitura CCBB com Valter Hugo Mãe",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "sinopse": "Último encontro do ano do clube de leitura, com o escritor português Valter Hugo Mãe conversando sobre \"O Filho de Mil Homens\" e o tema \"Literatura e Vida\". Mediação de Ramón Nunes Mello e Suzana Vargas, no Salão de Leitura da Biblioteca (5º andar).",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/clube-de-leitura-ccbb/",
+   "id": "f-f3a957f459",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Last meeting of the year of the book club, with Portuguese writer Valter Hugo Mãe discussing \"O Filho de Mil Homens\" and the theme \"Literatura e Vida\". Moderated by Ramón Nunes Mello and Suzana Vargas, in the Library Reading Room (5th floor).",
+   "sinopse_es": "Último encuentro del año del club de lectura, con el escritor portugués Valter Hugo Mãe conversando sobre \"O Filho de Mil Homens\" y el tema \"Literatura e Vida\". Mediación de Ramón Nunes Mello y Suzana Vargas, en el Salón de Lectura de la Biblioteca (5º piso).",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
      "hora": "18:00"
     }
    ],
@@ -9215,6 +9481,77 @@
    "sinopse_en": "Comic horror play with puppets, objects and masks about a creature made in pursuit of artistic perfection. Directed by Márcio Nascimento; created at the Laboratório Cênico.",
    "sinopse_es": "Obra de terror cómico con títeres, objetos y máscaras sobre una criatura creada en busca de la perfección artística. Dirección de Márcio Nascimento; creada en el Laboratório Cênico.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-11",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-12",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "PT-BR Mostra de Teatro Brasil",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "sinopse": "Primeira edição no Brasil da mostra que levou teatro brasileiro a Portugal e a países africanos de língua portuguesa: oito espetáculos de teatro e dança sobre memória, identidade afro-brasileira e migração, entre eles \"Mãe preta\" e \"Migraaaantes\", além de duas mesas de debate.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/",
+   "id": "f-bfd51f48b2",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "First edition in Brazil of the showcase that took Brazilian theatre to Portugal and to Portuguese-speaking African countries: eight theatre and dance pieces on memory, Afro-Brazilian identity and migration, including \"Mãe preta\" and \"Migraaaantes\", plus two panel discussions.",
+   "sinopse_es": "Primera edición en Brasil de la muestra que llevó teatro brasileño a Portugal y a países africanos de lengua portuguesa: ocho espectáculos de teatro y danza sobre memoria, identidad afrobrasileña y migración, entre ellos \"Mãe preta\" y \"Migraaaantes\", además de dos mesas de debate.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -10903,6 +11240,42 @@
    "sessoes": [
     {
      "data": "2026-12-12",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingressos a partir de 30/11, na bilheteria ou pelo site)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Cidade do Encanto – Palco Praya CCBB",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "sinopse": "Festival gratuito no Centro histórico, com palco na área externa do CCBB: Gloriosa Orquestra da Guanabara tocando Gil e Jorge Ben Jor, Os Garotin, o paredão do Ministereo Público e DJs de sound system, das 16h às 2h.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/cidade-do-encanto/",
+   "id": "f-e94937b79f",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Free festival in the historic Centro, with a stage in CCBB's outdoor area: Gloriosa Orquestra da Guanabara playing Gil and Jorge Ben Jor, Os Garotin, the Ministereo Público sound wall and sound system DJs, from 4 pm to 2 am.",
+   "sinopse_es": "Festival gratuito en el Centro histórico, con escenario en el área externa del CCBB: Gloriosa Orquestra da Guanabara tocando a Gil y Jorge Ben Jor, Os Garotin, el paredão de Ministereo Público y DJs de sound system, de 16 h a 2 h.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
      "hora": "17:00"
     },
     {
@@ -12134,14 +12507,14 @@
     }
    ],
    "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_min": 0,
+   "preco_max": 0,
    "gratis": true,
-   "classificacao": "",
+   "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
-   "titulo": "Corais do Novo Leblon e Olé Ola – Concertos de Natal",
+   "titulo": "Música no Museu: Coral do Sisejufe",
    "areas": [
     "Música"
    ],
@@ -12150,13 +12523,14 @@
    "endereco": "Rua Primeiro de Março, 66",
    "bairro": "Centro",
    "regiao": "Centro",
-   "sinopse": "Os Corais do Novo Leblon e Olé Ola, regidos por Edu Feijó, cantam música brasileira e clássicos de Natal no CCBB, na hora do almoço. Entrada franca.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-12-16",
+   "sinopse": "O Coral do Sisejufe, regido por Edu Feijó, canta músicas brasileiras e clássicos do Natal na série Música no Museu, às 12h30, na sala 26 do 4º andar. Entrada gratuita.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
    "id": "f-3172bb4187",
    "entrou_em": "2026-11-25",
-   "sinopse_en": "The Novo Leblon and Olé Ola choirs, conducted by Edu Feijó, sing Brazilian music and Christmas classics at CCBB, at lunchtime. Free admission.",
-   "sinopse_es": "Los coros del Novo Leblon y Olé Ola, dirigidos por Edu Feijó, cantan música brasileña y clásicos navideños en el CCBB, a la hora del almuerzo. Entrada libre.",
+   "atualizado_em": "2026-11-30",
+   "sinopse_en": "The Coral do Sisejufe, conducted by Edu Feijó, sings Brazilian songs and Christmas classics in the Música no Museu series, at 12:30 pm, in room 26 on the 4th floor. Free admission.",
+   "sinopse_es": "El Coral do Sisejufe, dirigido por Edu Feijó, canta canciones brasileñas y clásicos de Navidad en la serie Música no Museu, a las 12:30, en la sala 26 del 4º piso. Entrada gratuita.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -17976,6 +18350,16 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
+     "data": "2026-11-30",
+     "hora": "16:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87788198"
+    },
+    {
+     "data": "2026-11-30",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87788364"
+    },
+    {
      "data": "2026-12-01",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87787993"
@@ -18255,6 +18639,11 @@
    "sessoes": [
     {
      "data": "2026-11-30",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87788123"
+    },
+    {
+     "data": "2026-11-30",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87788023"
     },
@@ -18451,6 +18840,11 @@
    "bairro": "Méier",
    "regiao": "Zona Norte",
    "sessoes": [
+    {
+     "data": "2026-11-30",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87788137"
+    },
     {
      "data": "2026-11-30",
      "hora": "18:45",
@@ -27572,6 +27966,47 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-11-26-cine-1210-32983",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Entrando Numa Grande Fria",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Metropolitano Barra",
+   "endereco": "Av. Abelardo Bueno 1300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-01",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87813579"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87813588"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 49,02 (preço da plataforma)",
+   "preco_min": 49.02,
+   "preco_max": 49.02,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Focker In-Law. Direção de John Hamburg. Estados Unidos, 2026, 105 min.",
+   "sinopse_en": "Original title: Focker In-Law. Directed by John Hamburg. United States, 2026, 105 min.",
+   "sinopse_es": "Título original: Focker In-Law. Dirección de John Hamburg. Estados Unidos, 2026, 105 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "id": "2026-11-26-cine-1210-30651",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -57518,47 +57953,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Dona Onete - Meu Coração Neste Pedacinho Aqui",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI New York City Center",
-   "endereco": "Av. das Américas 5000",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "21:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87782439"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "21:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87782476"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 43,32 (preço da plataforma)",
-   "preco_min": 43.32,
-   "preco_max": 43.32,
-   "gratis": false,
-   "classificacao": "10 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Mini Kerti. Brasil, 2026, 90 min.",
-   "sinopse_en": "Directed by Mini Kerti. Brazil, 2026, 90 min.",
-   "sinopse_es": "Dirección de Mini Kerti. Brasil, 2026, 90 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/dona-onete-meu-coracao-neste-pedacinho-aqui?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-11-26-cine-25-30986",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Duna (Relançamento)",
    "areas": [
     "Cinema"
@@ -59267,57 +59661,6 @@
    "automatica": true,
    "id": "2026-11-26-cine-25-1819",
    "faixa": "popular",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Tudo Pode Ser Visto",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI New York City Center",
-   "endereco": "Av. das Américas 5000",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87690385"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "18:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87690405"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87690407"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "18:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87690409"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 43,32 (preço da plataforma)",
-   "preco_min": 43.32,
-   "preco_max": 43.32,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: You Can See Everything. Direção de Nathan Fielder, Lance Oppenheim. Estados Unidos, 2026, 174 min.",
-   "sinopse_en": "Original title: You Can See Everything. Directed by Nathan Fielder, Lance Oppenheim. United States, 2026, 174 min.",
-   "sinopse_es": "Título original: You Can See Everything. Dirección de Nathan Fielder, Lance Oppenheim. Estados Unidos, 2026, 174 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-11-26-cine-25-34336",
-   "faixa": "ate80",
    "status": "conferido"
   },
   {

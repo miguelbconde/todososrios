@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-11-30T06:15:04Z",
+ "feito_em": "2026-11-30T14:40:22Z",
  "fichas": [
   {
    "titulo": "Camisas Negras",
@@ -804,6 +804,16 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
+     "data": "2026-11-30",
+     "hora": "16:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87788198"
+    },
+    {
+     "data": "2026-11-30",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87788364"
+    },
+    {
      "data": "2026-12-01",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87787993"
@@ -838,7 +848,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/camisas-negras?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · CineCarioca Méier · Camisas Negras · 2026-12-01 16:15 Sala 1 R$ 46,40; 2026-12-01 20:40 Sala 1 R$ 46,40; 2026-12-02 16:15 Sala 1 R$ 46,40; 2026-12-02 20:40 Sala 1 R$ 46,40",
+   "trecho_fonte": "Ingresso.com · CineCarioca Méier · Camisas Negras · 2026-11-30 16:15 Sala 1 R$ 46,40; 2026-11-30 20:40 Sala 1 R$ 46,40; 2026-12-01 16:15 Sala 1 R$ 46,40; 2026-12-01 20:40 Sala 1 R$ 46,40; 2026-12-02 16:15 Sala 1 R$ 46,40; 2026-12-02 20:40 Sala 1 R$ 46,40",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-11-26-cine-1046-34268"
@@ -1083,6 +1093,11 @@
    "sessoes": [
     {
      "data": "2026-11-30",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87788123"
+    },
+    {
+     "data": "2026-11-30",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87788023"
     },
@@ -1121,7 +1136,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · CineCarioca Méier · Entrando Numa Grande Fria · 2026-11-30 21:00 Sala 3 R$ 46,40; 2026-12-01 18:20 Sala 1 R$ 46,40; 2026-12-01 21:00 Sala 3 R$ 46,40; 2026-12-02 18:20 Sala 1 R$ 46,40; 2026-12-02 21:00 Sala 3 R$ 46,40",
+   "trecho_fonte": "Ingresso.com · CineCarioca Méier · Entrando Numa Grande Fria · 2026-11-30 18:20 Sala 1 R$ 46,40; 2026-11-30 21:00 Sala 3 R$ 46,40; 2026-12-01 18:20 Sala 1 R$ 46,40; 2026-12-01 21:00 Sala 3 R$ 46,40; 2026-12-02 18:20 Sala 1 R$ 46,40; 2026-12-02 21:00 Sala 3 R$ 46,40",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-11-26-cine-1046-30651"
@@ -1281,6 +1296,11 @@
    "sessoes": [
     {
      "data": "2026-11-30",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87788137"
+    },
+    {
+     "data": "2026-11-30",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87787997"
     },
@@ -1319,7 +1339,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · CineCarioca Méier · Os Farofeiros 3 · 2026-11-30 18:45 Sala 3 R$ 46,40; 2026-12-01 14:00 Sala 1 R$ 46,40; 2026-12-01 18:45 Sala 3 R$ 46,40; 2026-12-02 14:00 Sala 1 R$ 46,40; 2026-12-02 18:45 Sala 3 R$ 46,40",
+   "trecho_fonte": "Ingresso.com · CineCarioca Méier · Os Farofeiros 3 · 2026-11-30 14:00 Sala 1 R$ 46,40; 2026-11-30 18:45 Sala 3 R$ 46,40; 2026-12-01 14:00 Sala 1 R$ 46,40; 2026-12-01 18:45 Sala 3 R$ 46,40; 2026-12-02 14:00 Sala 1 R$ 46,40; 2026-12-02 18:45 Sala 3 R$ 46,40",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-11-26-cine-1046-30202"
@@ -10402,6 +10422,47 @@
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-11-26-cine-1210-32983"
+  },
+  {
+   "titulo": "Entrando Numa Grande Fria",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Metropolitano Barra",
+   "endereco": "Av. Abelardo Bueno 1300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-01",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87813579"
+    },
+    {
+     "data": "2026-12-02",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87813588"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 49,02 (preço da plataforma)",
+   "preco_min": 49.02,
+   "preco_max": 49.02,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Focker In-Law. Direção de John Hamburg. Estados Unidos, 2026, 105 min.",
+   "sinopse_en": "Original title: Focker In-Law. Directed by John Hamburg. United States, 2026, 105 min.",
+   "sinopse_es": "Título original: Focker In-Law. Dirección de John Hamburg. Estados Unidos, 2026, 105 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=rio-de-janeiro",
+   "link_espaco": "",
+   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Entrando Numa Grande Fria · 2026-12-01 14:00 Sala 7 R$ 49,02; 2026-12-02 14:00 Sala 7 R$ 49,02",
+   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
+   "automatica": true,
+   "id": "2026-11-26-cine-1210-30651"
   },
   {
    "titulo": "Eu Sou O Rocky",
@@ -40346,47 +40407,6 @@
    "id": "2026-11-26-cine-25-34380"
   },
   {
-   "titulo": "Dona Onete - Meu Coração Neste Pedacinho Aqui",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI New York City Center",
-   "endereco": "Av. das Américas 5000",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "21:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87782439"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "21:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87782476"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 43,32 (preço da plataforma)",
-   "preco_min": 43.32,
-   "preco_max": 43.32,
-   "gratis": false,
-   "classificacao": "10 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Mini Kerti. Brasil, 2026, 90 min.",
-   "sinopse_en": "Directed by Mini Kerti. Brazil, 2026, 90 min.",
-   "sinopse_es": "Dirección de Mini Kerti. Brasil, 2026, 90 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/dona-onete-meu-coracao-neste-pedacinho-aqui?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Dona Onete - Meu Coração Neste Pedacinho Aqui · 2026-12-01 21:30 Sala 1 R$ 43,32; 2026-12-02 21:30 Sala 1 R$ 43,32",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "id": "2026-11-26-cine-25-30986"
-  },
-  {
    "titulo": "Duna (Relançamento)",
    "areas": [
     "Cinema"
@@ -42096,57 +42116,6 @@
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-11-26-cine-25-1819"
-  },
-  {
-   "titulo": "Tudo Pode Ser Visto",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI New York City Center",
-   "endereco": "Av. das Américas 5000",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87690385"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "18:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87690405"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87690407"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "18:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87690409"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 43,32 (preço da plataforma)",
-   "preco_min": 43.32,
-   "preco_max": 43.32,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: You Can See Everything. Direção de Nathan Fielder, Lance Oppenheim. Estados Unidos, 2026, 174 min.",
-   "sinopse_en": "Original title: You Can See Everything. Directed by Nathan Fielder, Lance Oppenheim. United States, 2026, 174 min.",
-   "sinopse_es": "Título original: You Can See Everything. Dirección de Nathan Fielder, Lance Oppenheim. Estados Unidos, 2026, 174 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Tudo Pode Ser Visto · 2026-12-01 14:40 Sala 1 R$ 43,32; 2026-12-01 18:05 Sala 1 R$ 43,32; 2026-12-02 14:40 Sala 1 R$ 43,32; 2026-12-02 18:05 Sala 1 R$ 43,32",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "id": "2026-11-26-cine-25-34336"
   },
   {
    "titulo": "Vingadores: Doutor Destino",

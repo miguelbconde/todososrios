@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-11-30 06:15 UTC",
- "segundos": 206,
+ "feito_em": "2026-11-30 14:40 UTC",
+ "segundos": 257,
  "fontes": [
   {
    "ids": [
@@ -109,18 +109,16 @@
    ],
    "degraus": [
     "feed (10 itens)",
-    "texto de 5 página(s)"
+    "texto de 3 página(s)"
    ],
-   "caracteres": 31120,
+   "caracteres": 22113,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
     "https://cultura.rj.gov.br/da-producao-de-espetaculos-a-comunicacao-conheca-profissoes-que-movimentam-a-economia-criativa/",
-    "https://cultura.rj.gov.br/governo-do-estado-lanca-programa-cultura-em-dia-para-regularizacao-de-pendencias-de-projetos-culturais/",
-    "https://cultura.rj.gov.br/da-producao-de-espetaculos-a-comunicacao-conheca-profissoes-que-movimentam-a-economia-criativa/",
     "https://cultura.rj.gov.br/governo-do-estado-lanca-programa-cultura-em-dia-para-regularizacao-de-pendencias-de-projetos-culturais/"
    ],
-   "mencoes_de_data": 17,
+   "mencoes_de_data": 9,
    "situacao": "coletada",
    "arquivo": "F013.txt"
   },
@@ -183,25 +181,39 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 26 página(s)"
    ],
-   "caracteres": 43531,
+   "caracteres": 88682,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/?cartaz=hoje",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/?cartaz=semana",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/?cartaz=mes",
     "https://ccbb.com.br/rio-de-janeiro/programacao/meme-no-brsil-da-memeficacao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/palavras-em-cena-o-cinema-que-veio-dos-livros/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/um-atlas-de-lembrancas/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/21o-festival-de-cinema-italiano-no-brasil/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/cinemateca-do-mam-no-ccbb/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-na-corda-bamba-de-sombrinha/"
+    "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-na-corda-bamba-de-sombrinha/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/dia-do-cinema-polones/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/erico-solo-de-clarineta/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/jazz-proibidao-no-ccbb/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/clube-de-leitura-ccbb/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/cidade-do-encanto/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/do-sal-ao-digital-o-dinheiro-na-colecao-banco-do-brasil/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/o-banco-do-brasil-e-sua-historia/",
+    "https://ccbb.com.br/programacao-digital/",
+    "https://ccbb.com.br/programacao-digital/vik-muniz-a-olho-nu/",
+    "https://ccbb.com.br/programacao-digital/atlantico-sertao/",
+    "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
+    "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 339,
+   "mencoes_de_data": 373,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -312,7 +324,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 39463,
+   "caracteres": 39523,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -329,7 +341,7 @@
     "http://www.abi.org.br/institucional/direcao/conselho-fiscal/",
     "http://www.abi.org.br/institucional/direcao/comissoes/"
    ],
-   "mencoes_de_data": 15,
+   "mencoes_de_data": 12,
    "situacao": "coletada",
    "arquivo": "F028.txt"
   },
@@ -687,9 +699,22 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "recusou a visita (código 503)"
+   "degraus": [
+    "texto de 6 página(s)"
+   ],
+   "caracteres": 8238,
+   "url_final": "https://teatrorivalrefit.com.br",
+   "paginas": [
+    "https://teatrorivalrefit.com.br",
+    "https://teatrorivalrefit.com.br/eventos/",
+    "https://teatrorivalrefit.com.br/",
+    "https://teatrorivalrefit.com.br/page/2/",
+    "https://teatrorivalrefit.com.br/page/3/",
+    "https://teatrorivalrefit.com.br/page/60/"
+   ],
+   "mencoes_de_data": 43,
+   "situacao": "coletada",
+   "arquivo": "F062.txt"
   },
   {
    "ids": [
@@ -775,23 +800,23 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 60435,
+   "caracteres": 47467,
    "url_final": "https://artrio.com",
    "paginas": [
     "https://artrio.com",
     "https://artrio.com/agenda-cultural",
     "https://artrio.com/",
-    "https://artrio.com/agenda-cultural?year=2026&month=11",
-    "https://artrio.com/agenda-cultural?year=2026&month=12",
-    "https://artrio.com/agenda-cultural?year=2027&month=01",
     "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-revolta-em-preto-e-branco",
     "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-xxxv-silviano-santiago-por-helio-oiticica",
     "https://artrio.com/agenda-cultural/luisa-strina-juliana-santos",
     "https://artrio.com/agenda-cultural/luisa-strina-pedro-zylbersztajn",
     "https://artrio.com/agenda-cultural/claraboia-e-portas-vilaseca-meia-luz-de-emilia-estrada",
-    "https://artrio.com/agenda-cultural/cassia-bomeny-galeria-adrianna-eu"
+    "https://artrio.com/agenda-cultural/cassia-bomeny-galeria-adrianna-eu",
+    "https://artrio.com/agenda-cultural/dan-galeria-interior-ordenar-para-desordenar-arte-como-transformacao-coletiva",
+    "https://artrio.com/agenda-cultural/galeria-bere-7-ervas",
+    "https://artrio.com/agenda-cultural/casa-roberto-marinho-guardar"
    ],
-   "mencoes_de_data": 781,
+   "mencoes_de_data": 511,
    "situacao": "coletada",
    "arquivo": "F066.txt"
   },
@@ -828,7 +853,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 4647,
+   "caracteres": 4754,
    "url_final": "https://bluenoterio.com.br/shows/",
    "paginas": [
     "https://bluenoterio.com.br/shows/",
@@ -900,9 +925,9 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 13 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 98110,
+   "caracteres": 92219,
    "url_final": "https://casafirjan.com.br/",
    "paginas": [
     "https://casafirjan.com.br/",
@@ -915,11 +940,10 @@
     "https://casafirjan.com.br/fab-lab/o-que-e-fab-lab",
     "https://casafirjan.com.br/noticias/inscreva-se-no-fab-lab-open-day-e-vivencie-cultura-maker-na-casa-firjan",
     "https://casafirjan.com.br/fab-lab/fab-lab-para-empresas",
-    "https://casafirjan.com.br/palestras-debates-e-entrevistas/aquario-casa-firjan",
     "https://casafirjan.com.br/palestras-debates-entrevistas/podcasts",
     "https://casafirjan.com.br/palestras-debates-e-entrevistas/podcast/lab-de-tendencias"
    ],
-   "mencoes_de_data": 130,
+   "mencoes_de_data": 105,
    "situacao": "coletada",
    "arquivo": "F074.txt"
   },
@@ -1216,7 +1240,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 70738,
+   "caracteres": 70724,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1695,7 +1719,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 34339,
+   "caracteres": 34243,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -2037,7 +2061,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 59062,
+   "caracteres": 59070,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2103,9 +2127,9 @@
     "Várias"
    ],
    "degraus": [
-    "texto de 8 página(s)"
+    "texto de 7 página(s)"
    ],
-   "caracteres": 36242,
+   "caracteres": 31861,
    "url_final": "https://www.osb.com.br/",
    "paginas": [
     "https://www.osb.com.br/",
@@ -2113,11 +2137,10 @@
     "https://www.osb.com.br/programacao/",
     "https://www.osb.com.br/conexoes-musicais/",
     "https://www.osb.com.br/programa-de-amigos-da-osb/",
-    "https://www.osb.com.br/programacao/serie-mundo-alemanha-integracao-osb-e-osb-jovem-encerramento-da-temporada/",
     "https://www.osb.com.br/orquestra-sinfonica-brasileira-anuncia-temporada-2026-com-programas-inspirados-na-literatura-e-nas-artes-visuais/",
-    "https://www.osb.com.br/programacao/musica-de-cinema-especial-harry-potter/"
+    "https://www.osb.com.br/programacao/osb-em-mossoro-rn/"
    ],
-   "mencoes_de_data": 106,
+   "mencoes_de_data": 60,
    "situacao": "coletada",
    "arquivo": "F192.txt"
   },
@@ -2133,13 +2156,13 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 26356,
+   "caracteres": 26354,
    "url_final": "https://firjan.com.br/atracoes/",
    "paginas": [
     "https://firjan.com.br/atracoes/",
-    "https://firjan.com.br/eventos/",
-    "https://firjan.com.br/english/who-we-are/default.htm",
-    "https://firjan.com.br/espanol/quienes-somos/default.htm",
+    "https://www.firjan.com.br/eventos/",
+    "https://www.firjan.com.br/english/who-we-are/default.htm",
+    "https://www.firjan.com.br/espanol/quienes-somos/default.htm",
     "https://www.firjan.com.br/firjan/empresas/competitividade-empresarial/sustentabilidade/default.htm"
    ],
    "mencoes_de_data": 13,
@@ -2179,7 +2202,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 16909,
+   "caracteres": 17712,
    "url_final": "https://arte.fgv.br",
    "paginas": [
     "https://arte.fgv.br",
@@ -2192,11 +2215,11 @@
     "https://arte.fgv.br/agenda/educativo",
     "https://arte.fgv.br/sobre-nos/equipe",
     "https://arte.fgv.br/exposicao/hugo-franca-max-lamb",
+    "https://arte.fgv.br/exposicao/infancias",
     "https://arte.fgv.br/evento/afrofabulacoes-programacao-de-encerramento-de-afro-brasilidade",
-    "https://arte.fgv.br/evento/festival-infantil-criar-mundos-1a-edicao",
-    "https://arte.fgv.br/evento/visita-guiada-e-dialogo-com-thiago-martins-de-mello"
+    "https://arte.fgv.br/evento/festival-infantil-criar-mundos-1a-edicao"
    ],
-   "mencoes_de_data": 219,
+   "mencoes_de_data": 223,
    "situacao": "coletada",
    "arquivo": "F276.txt"
   },

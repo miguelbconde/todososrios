@@ -8,13 +8,13 @@ Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataf
 - Cine Odeon: 24 sessões
 - Cine Santa Teresa: 12 sessões
 - CineCarioca José Wilker: 23 sessões
-- CineCarioca Méier: 106 sessões
+- CineCarioca Méier: 110 sessões
 - Cineflix Center Shopping Rio de Janeiro (RIO): 82 sessões
 - Cineflix Taquara Plaza (TAQ): 94 sessões
 - Cinemark Botafogo: 311 sessões
 - Cinemark Carioca Shopping: 306 sessões
 - Cinemark Downtown: 506 sessões
-- Cinemark Metropolitano Barra: 286 sessões
+- Cinemark Metropolitano Barra: 288 sessões
 - Cinemark Village Mall: 196 sessões
 - Cinépolis Rio Design Barra: 103 sessões
 - Cinesystem Américas: 211 sessões
@@ -41,14 +41,14 @@ Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataf
 - Kinoplex West Shopping: 167 sessões
 - Ponto Cine: 12 sessões
 - UCI Kinoplex Norte Shopping: 279 sessões
-- UCI New York City Center: 461 sessões
+- UCI New York City Center: 455 sessões
 - UCI Park Campo Grande: 187 sessões
 - UCI Park Jacarepagua: 148 sessões
 - Falhou: Cine Araújo Jardim Guadalupe (código 404)
 - Falhou: Festival do Rio (código 404)
 - Falhou: Instituto Moreira Salles RJ (código 404)
 
-## Sympla: 1827 eventos no Rio (80 páginas lidas; 0 na categoria infantil)
+## Sympla: 1861 eventos no Rio (81 páginas lidas; 0 na categoria infantil)
 
 - Sem falhas.
 
