@@ -5,7 +5,7 @@
   "fim": "2027-01-29",
   "titulo": "Programação de hoje até 29 de janeiro de 2027"
  },
- "atualizado_em": "2026-11-30T12:22-03:00",
+ "atualizado_em": "2026-11-30T15:14-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1357,6 +1357,40 @@
    "sinopse_en": "MAR hosts 115 works from 28 countries from the IDB Group's Latin American and Caribbean art collection, originally housed at the group's headquarters in Washington; Brazil is the first country to receive it.",
    "sinopse_es": "El MAR recibe 115 obras de 28 países de la colección de arte latinoamericano y caribeño del Grupo BID, originalmente albergada en la sede del grupo en Washington; Brasil es el primer país en recibirla.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-22",
+    "fim": "2027-02-14",
+    "horario": "Terça a domingo, 10h–17h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis (retirada de ingresso na Ingresso.com ou na bilheteria da galeria)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "Mapa tátil, piso tátil direcional, textos curatoriais em braile, obras táteis e rota acessível para pessoas com mobilidade reduzida",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Picasso – A Construção de um Gênio",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Galeria VÃO – Centro de Ciências e Culturas Sesc RJ",
+   "endereco": "Avenida Presidente Vargas, 62",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mostra itinerante com 120 obras: 80 de Picasso (gravuras, litografias, aquatintas, cerâmicas), entre elas as séries completas Suite des Saltimbanques e Tauromaquia, e 40 de Robert Capa, Dora Maar e Françoise Gilot. Tem mapa tátil, textos em braile e obras para tocar.",
+   "fonte": "Sesc RJ, notícia de 26/11/2026 (enviada à coordenação editorial em 30/11)",
+   "link": "https://www.sescrio.org.br/noticias/cultura/picasso-chega-ao-sesc-rj-em-exposicao-gratuita-e-acessivel/",
+   "id": "f-8d65ee0c8a",
+   "entrou_em": "2026-11-30",
+   "sinopse_en": "Touring show of 120 works: 80 by Picasso (etchings, lithographs, aquatints, ceramics), including the complete Suite des Saltimbanques and Tauromaquia series, and 40 by Robert Capa, Dora Maar and Françoise Gilot. Tactile map, Braille texts and works you can touch.",
+   "sinopse_es": "Muestra itinerante con 120 obras: 80 de Picasso (grabados, litografías, aguatintas, cerámicas), entre ellas las series completas Suite des Saltimbanques y Tauromaquia, y 40 de Robert Capa, Dora Maar y Françoise Gilot. Tiene mapa táctil, textos en braille y obras para tocar.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {

@@ -1,12 +1,12 @@
 # Relatório da edição — Programação de hoje até 29 de janeiro de 2027
 
-- Eventos e exposições: **929** (875 eventos com 6993 sessões; 54 em cartaz)
-- Grátis: **64** · preço popular (até R$ 40): **131**
-- Conferidos sem ressalva: **918** · a confirmar: **11**
+- Eventos e exposições: **930** (875 eventos com 6993 sessões; 55 em cartaz)
+- Grátis: **65** · preço popular (até R$ 40): **131**
+- Conferidos sem ressalva: **919** · a confirmar: **11**
 
 ## Distribuição por região
 
-- Centro: 177
+- Centro: 178
 - Zona Sul: 280
 - Zona Sudoeste: 192
 - Zona Norte: 206
@@ -560,6 +560,7 @@ Regras de curadoria:
 - **Borda, de Mateu Velasco** — Período só na ArtRio (07.NOV a 09.JAN; a mostra aparece também na lista de janeiro de 2027, por isso o fim é 9/1/2027). Horário igual nas duas fontes. O site da galeria não tem página própria da exposição: link da página de exposições. Preço não informado (galerias costumam ser grátis, mas nenhuma fonte diz).
 - **Festas, Sambas e Outros Carnavais** — Exposição de longa duração, sem data de fim (fim vazio, aparece como "Em cartaz"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu.
 - **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** — Nenhuma fonte oficial do MAR na ronda; fatos do portal Arte que Acontece. Horário de visitação e preço não informados pela fonte (o MAR costuma abrir de quinta a terça; conferir).
+- **Picasso – A Construção de um Gênio** — Pedido da coordenação editorial (30/11). Link provisório: a notícia do Sesc; trocar pela página do evento (Sesc ou Ingresso.com) quando sair. Exposição nas boas do mês por exceção aberta em 30/11 (período e horário confirmados).
 - **Hipertelia – Marés de Mudanças** — O fim em 13/12 vem do texto da página da Riotur (o site do museu não dá o encerramento). A ronda não trouxe página própria da exposição no site do museu: link para a página inicial. Endereço igual ao da outra ficha da casa na base (a Riotur dá a entrada pela Praça Benedito Cerqueira). Entrada gratuita só pela Riotur; o museu fala em visitas mediadas gratuitas. Preço deixado vazio.
 - **Rio Carnaval Expo** — Achado pelo AllEvents (que dava fim em 25/12); período, horário e endereço da Riotur, confirmados em parte pela LIESA (F037, só a manchete da estreia). Riotur dá ingressos de R$ 25 (terça a sexta) a R$ 40 (sábado e domingo), meia para carioca; pela regra, preço da Riotur só com confirmação, então ficou sem preço. Não achei na ronda a página própria da exposição (site oficial citado: riocarnavalexpo.com); link é o da Riotur. Fim do ano: a Riotur não diz se abre em 24, 25 e 31/12 e 1º/1. Ano do fim (2027) presumido pela janela. Nenhuma outra ficha da Cidade do Samba na base para copiar o endereço.
 - **Adrianna Eu: Trago um mar de incertezas** — O site da própria galeria não está na ronda: fonte é a agenda da ArtRio. Horário de sábado diverge na ArtRio: a página da exposição diz 11h–14h, a listagem diz 11h–15h; ficou o da página. Fim (21.JAN) sem ano na fonte: 2027. Classificação não informada. Primeira ficha da galeria na base.

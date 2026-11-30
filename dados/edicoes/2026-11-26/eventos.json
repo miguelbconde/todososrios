@@ -1277,6 +1277,38 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-22",
+    "fim": "2027-02-14",
+    "horario": "Terça a domingo, 10h–17h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis (retirada de ingresso na Ingresso.com ou na bilheteria da galeria)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "Mapa tátil, piso tátil direcional, textos curatoriais em braile, obras táteis e rota acessível para pessoas com mobilidade reduzida",
+   "na_rua": false,
+   "nota_redacao": "Pedido da coordenação editorial (30/11). Link provisório: a notícia do Sesc; trocar pela página do evento (Sesc ou Ingresso.com) quando sair. Exposição nas boas do mês por exceção aberta em 30/11 (período e horário confirmados).",
+   "aviso": "",
+   "titulo": "Picasso – A Construção de um Gênio",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Galeria VÃO – Centro de Ciências e Culturas Sesc RJ",
+   "endereco": "Avenida Presidente Vargas, 62",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mostra itinerante com 120 obras: 80 de Picasso (gravuras, litografias, aquatintas, cerâmicas), entre elas as séries completas Suite des Saltimbanques e Tauromaquia, e 40 de Robert Capa, Dora Maar e Françoise Gilot. Tem mapa tátil, textos em braile e obras para tocar.",
+   "fonte": "Sesc RJ, notícia de 26/11/2026 (enviada à coordenação editorial em 30/11)",
+   "link": "https://www.sescrio.org.br/noticias/cultura/picasso-chega-ao-sesc-rj-em-exposicao-gratuita-e-acessivel/",
+   "trecho_fonte": "Período: 22 de dezembro de 2026 a 14 de fevereiro de 2027 Local: Galeria VÃO – Centro de Ciências e Culturas Sesc RJ Endereço: Avenida Presidente Vargas, 62 – Centro – Rio de Janeiro Funcionamento: terça a domingo, das 10h às 17h Entrada gratuita. Os ingressos poderão ser retirados via Ingresso.com ou na bilheteria física da galeria VÃO.",
+   "id": "f-8d65ee0c8a",
+   "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-09-12",
     "fim": "2026-12-13",
     "horario": "Quarta a domingo, 14h–18h"

@@ -47,7 +47,40 @@ SESC_RIO = {
     "Sesc Tijuca": ("Tijuca", "Zona Norte"),
     "Sesc Engenho de Dentro": ("Engenho de Dentro", "Zona Norte"),
     "Sesc Campo Grande": ("Campo Grande", "Zona Oeste"),
+    # desde 30/11/2026: Galeria VÃO, no Centro de Ciências e Culturas Sesc RJ (Av. Presidente Vargas, 62),
+    # que recebe "Picasso – A Construção de um Gênio" a partir de 22/12/2026
+    "Centro de Ciências e Culturas Sesc RJ": ("Centro", "Centro"),
+    "Galeria VÃO": ("Centro", "Centro"),
+    "Sesc Presidente Vargas": ("Centro", "Centro"),
 }
+
+
+def _chave_unidade(nome):
+    """Compara nomes de unidade sem ligar para travessão, acento, caixa ou espaços (o site do Sesc varia:
+    "Sesc Botafogo - Biblioteca…" e "Sesc Botafogo – Biblioteca…"; "Sesc Cocotá" e "Sesc Cocotá - Biblioteca…")."""
+    import unicodedata
+    s = unicodedata.normalize("NFKD", nome or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+_UNIDADES = {_chave_unidade(k): k for k in SESC_RIO}
+
+
+def unidade_rio(nome):
+    """Nome oficial da unidade no município do Rio, ou None. Aceita variações de grafia e o nome curto
+    (ex.: "Sesc Cocotá" → "Sesc Cocotá - Biblioteca Euclides da Cunha"); qualquer nome com "VÃO" ou
+    "Ciências e Culturas" é a galeria do Centro."""
+    k = _chave_unidade(nome)
+    if not k:
+        return None
+    if k in _UNIDADES:
+        return _UNIDADES[k]
+    if "ciencias e culturas" in k or re.search(r"\bvao\b", k):
+        return "Centro de Ciências e Culturas Sesc RJ"
+    for kk, oficial in _UNIDADES.items():
+        if kk.startswith(k + " ") and k.startswith("sesc "):
+            return oficial
+    return None
 FORA_DO_RIO = re.compile(r"vassouras|niter[oó]i|petr[oó]polis|s[aã]o paulo|belo horizonte|bras[ií]lia|salvador|"
                          r"curitiba|recife|porto alegre|inhotim|paraty|búzios|buzios|teres[oó]polis", re.I)
 
@@ -121,7 +154,7 @@ def sesc(pasta):
             if e.get("slug") in vistos:
                 continue
             vistos.add(e.get("slug"))
-            if e.get("location") not in SESC_RIO:
+            if not unidade_rio(e.get("location")):
                 continue
             try:
                 d = dt.datetime.strptime(e.get("date", ""), "%d/%m/%Y").date()
@@ -155,8 +188,8 @@ def sesc(pasta):
                 motivos["já passou"] = motivos.get("já passou", 0) + 1; continue
             if s["data"] > limite.isoformat():
                 motivos["depois da janela"] = motivos.get("depois da janela", 0) + 1; continue
-            unidade = s["unidade"] if s["unidade"] in SESC_RIO else e.get("location")
-            if unidade not in SESC_RIO:
+            unidade = unidade_rio(s["unidade"]) or unidade_rio(e.get("location"))
+            if not unidade:
                 motivos["unidade fora do Rio: " + s["unidade"]] = motivos.get("unidade fora do Rio: " + s["unidade"], 0) + 1; continue
             bairro, regiao = SESC_RIO[unidade]
             # sessão de um dia, ou período (exposição, temporada): o período aparece por inteiro

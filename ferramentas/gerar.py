@@ -88,7 +88,7 @@ PUBLICOS = ("municipal", "Municipal", "Arena", "Areninha", "Biblioteca", "Muhcab
 MAX_BOA = 3
 RODIZIO = ("Teatro", "Artes Visuais", "Cinema", "Livros & Debates", "Festas & Feiras", "Infantil")
 EIXO = ("Centro", "Zona Sul")
-MES_MIN, MES_MAX = 3, 7  # "As boas do mês": 3 a 7 grandes nomes e eventos de compra antecipada (até 7 desde 25/11/2026)
+MES_MIN, MES_MAX = 3, 8  # "As boas do mês": 3 a 8 grandes nomes e eventos de compra antecipada (até 7 desde 25/11/2026; até 8 desde 30/11/2026)
 
 
 def secao_da_vez(dia, pool):
@@ -101,15 +101,25 @@ def secao_da_vez(dia, pool):
     return None
 
 
-def faltas_para_destaque(e):
+def exposicao_confirmada(e):
+    """Exposição com período (início e fim) e horário de visitação dados pela fonte."""
+    c = e.get("cartaz") or {}
+    return e.get("tipo") == "cartaz" and bool(c.get("inicio")) and bool(c.get("fim")) and bool((c.get("horario") or "").strip())
+
+
+def faltas_para_destaque(e, mes=False):
     """Regra essencial (decisão de 29/11/2026): A boa do dia e as boas do mês só saem de ficha de evento completa,
-    com os dias confirmados pela fonte. Devolve o que falta; lista vazia = pode ser destaque."""
+    com os dias confirmados pela fonte. Devolve o que falta; lista vazia = pode ser destaque.
+    Exceção (30/11/2026, coordenação editorial): nas boas do mês (mes=True) entra também exposição com período
+    e horário confirmados pela fonte (ex.: Picasso no Sesc, entrada gratuita com retirada antecipada)."""
     f = []
-    if e.get("tipo") != "evento":
-        f.append("não é evento com sessões (exposição em cartaz não entra)")
+    expo = mes and exposicao_confirmada(e)
+    if e.get("tipo") != "evento" and not expo:
+        f.append("não é evento com sessões (exposição só entra nas boas do mês, com período e horário confirmados)")
     if e.get("aviso") == "dias":
         f.append("dias da temporada presumidos, não confirmados pela fonte")
-    if not e.get("sessoes") or any(not x.get("data") or not re.fullmatch(r"\d\d:\d\d", x.get("hora") or "") for x in e.get("sessoes", [])):
+    if not expo and (not e.get("sessoes") or any(not x.get("data") or not re.fullmatch(r"\d\d:\d\d", x.get("hora") or "")
+                                                 for x in e.get("sessoes", []))):
         f.append("sessão sem data ou horário")
     if e.get("status") != "conferido":
         f.append("não está conferido")
@@ -160,7 +170,7 @@ def validar_destaques(eventos, destaques):
     for d in mes:
         for i in (d.get("ids") or [d.get("id")]):
             e = por_id.get(i)
-            falta = faltas_para_destaque(e) if e else []
+            falta = faltas_para_destaque(e, mes=True) if e else []
             if falta:
                 alertas.append(("mês", f"“{e['titulo']}” não pode estar nas boas do mês: {'; '.join(falta)}"))
     return alertas

@@ -174,10 +174,10 @@ def main(plataformas=None):
     mes = []
     for x in dest_base.get("mes", []):
         if x.get("ids"):
-            ids = [i for i in x["ids"] if i in por_id and not gerar.faltas_para_destaque(por_id[i])]
+            ids = [i for i in x["ids"] if i in por_id and not gerar.faltas_para_destaque(por_id[i], mes=True)]
             if ids:
                 mes.append(dict(x, ids=ids))
-        elif x.get("id") in por_id and not gerar.faltas_para_destaque(por_id[x["id"]]):
+        elif x.get("id") in por_id and not gerar.faltas_para_destaque(por_id[x["id"]], mes=True):
             mes.append(x)
     base.gravar(os.path.join(pasta, "destaques.json"),
                 {"criterios_versao": dest_base.get("criterios_versao", "2026-11-15"), "dias": dias, "mes": mes, "automaticos": auto})
