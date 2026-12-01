@@ -1,12 +1,12 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-11-30 14:40 UTC, em 257 segundos, no serviço de automação do GitHub.
+Feita em 2026-12-01 07:17 UTC, em 202 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
 
-- coletada: **64**
-- não respondeu: **20**
+- coletada: **63**
+- não respondeu: **21**
 - coletada, mas sem datas à vista: **9**
 - recusou a visita: **4**
 
@@ -21,10 +21,10 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Artur Fidalgo Galeria | coletada | feed (20 itens), texto de 5 página(s) |
 | Beco das Garrafas | coletada | texto de 1 página(s) |
 | Biblioteca Parque Estadual; Bibliotecas Parque de Manguinhos e Rocinha | coletada | feed (10 itens), texto de 3 página(s) |
-| CCBB Rio | coletada | texto de 26 página(s) |
+| CCBB Rio | coletada | texto de 23 página(s) |
 | Carioca da Gema | coletada | feed (20 itens), texto de 2 página(s) |
 | Carpintaria (Fortes D'Aloia & Gabriel) | coletada | texto de 9 página(s) |
-| Casa Firjan | coletada | texto de 12 página(s) |
+| Casa Firjan | coletada | texto de 13 página(s) |
 | Casa Museu Eva Klabin | coletada | texto de 13 página(s) |
 | Casa Roberto Marinho | coletada | texto de 12 página(s) |
 | Casa da Ciência da UFRJ | coletada | texto de 3 página(s) |
@@ -41,7 +41,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Farmasi Arena | coletada | texto de 5 página(s) |
 | Fundição Progresso | coletada | texto de 14 página(s) |
 | Futuros – Arte e Tecnologia (Oi Futuro) | coletada | texto de 12 página(s) |
-| Fórum de Ciência e Cultura da UFRJ | coletada | feed (3 itens), texto de 12 página(s) |
+| Fórum de Ciência e Cultura da UFRJ | coletada | feed (4 itens), texto de 12 página(s) |
 | Galeria Athena | coletada | texto de 3 página(s) |
 | Galeria Cavalo | coletada | texto de 7 página(s) |
 | Galeria Movimento | coletada | texto de 1 página(s) |
@@ -52,7 +52,6 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | LIESA / Rio Carnaval | coletada | texto de 13 página(s) |
 | Livraria Blooks | coletada | texto de 1 página(s) |
 | Livraria da Travessa | coletada | texto de 14 página(s) |
-| MAM Rio (Museu de Arte Moderna) | coletada | feed (5 itens), texto de 14 página(s) |
 | Mercedes Viegas Arte Contemporânea | coletada | texto de 12 página(s) |
 | Mul.ti.plo Espaço Arte | coletada | texto de 12 página(s) |
 | Museu Bispo do Rosário Arte Contemporânea | coletada | feed (2 itens), dados estruturados (1 eventos), texto de 6 página(s) |
@@ -64,15 +63,15 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Pinakotheke Cultural | coletada | texto de 14 página(s) |
 | Portas Vilaseca Galeria | coletada | texto de 6 página(s) |
 | Qualistage | coletada | texto de 11 página(s) |
-| Real Gabinete Português de Leitura | coletada | texto de 12 página(s) |
+| Real Gabinete Português de Leitura | coletada | texto de 13 página(s) |
 | Rio Scenarium | coletada | texto de 2 página(s) |
 | Sala Cecília Meireles | coletada | texto de 12 página(s) |
-| Teatro Bangu Shopping | coletada | texto de 12 página(s) |
-| Teatro Casa Grande | coletada | texto de 5 página(s) |
-| Teatro Multiplan | coletada | texto de 8 página(s) |
+| Teatro Bangu Shopping | coletada | texto de 13 página(s) |
+| Teatro Casa Grande | coletada | texto de 6 página(s) |
+| Teatro Multiplan | coletada | texto de 9 página(s) |
 | Teatro Poeira & Poeirinha | coletada | texto de 4 página(s) |
 | Teatro Riachuelo Rio | coletada | texto de 2 página(s) |
-| Teatro Rival Petrobras | coletada | texto de 6 página(s) |
+| Teatro Rival Petrobras | coletada | texto de 5 página(s) |
 | Teatro TotalEnergies (antigo PetraGold) | coletada | dados estruturados (5 eventos), texto de 2 página(s) |
 | Teatro das Artes | coletada | dados estruturados (18 eventos), texto de 10 página(s) |
 | Teatros Firjan SESI | coletada | texto de 5 página(s) |
@@ -90,6 +89,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Centro Cultural Light | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Cine Santa Teresa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Livraria Martins Fontes / Prefácio | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
+| MAM Rio (Museu de Arte Moderna) | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Teatro dos Quatro | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Trapiche Gamboa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Z42 Arte | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |

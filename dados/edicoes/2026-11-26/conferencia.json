@@ -33,13 +33,6 @@
    "resolucao": "Corrigido: sinopse reduzida ao que a fonte informa."
   },
   {
-   "id": "2026-11-19-032",
-   "titulo": "Ponto de Leitura: Brasilidades que vêm de Áfricas",
-   "campo": "preco_texto",
-   "veredito": "duvida",
-   "detalhe": "As fontes divergem: a semanal diz \"R$ 10 a R$ 20 (terças-feiras são gratuitas)\"; a do Novembro Negro diz \"Local: Biblioteca do MAR | Valor: Gratuita\". A ficha publica o preço da semanal, com gratis=false."
-  },
-  {
    "id": "2026-11-19-035",
    "titulo": "Programa Hélio Oiticica",
    "campo": "sinopse",
@@ -606,14 +599,6 @@
    "veredito": "duvida",
    "detalhe": "o site chama \"Escola do Rock - CEFTEM\"",
    "resolucao": "Mantido: a programação da EcoVilla Ri Happy entra sempre (decisão editorial de 26/11)"
-  },
-  {
-   "titulo": "Duas Vezes Ponto de Partida – Na Corda Bamba de Sombrinha",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Sinopse com dado fora da fonte (conferência).",
-   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
-   "id": "f-8cc485aff4"
   },
   {
    "titulo": "Canto de Rainha – Homenagem à Dona Ivone Lara",

@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-11-26",
-  "inicio": "2026-11-30",
-  "fim": "2027-01-29",
-  "titulo": "Programação de hoje até 29 de janeiro de 2027"
+  "inicio": "2026-12-01",
+  "fim": "2027-01-30",
+  "titulo": "Programação de hoje até 30 de janeiro de 2027"
  },
  "eventos": [
   {
@@ -295,37 +295,6 @@
    "atualizado_em": "2026-11-28"
   },
   {
-   "titulo": "Ponto de Leitura: Brasilidades que vêm de Áfricas",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "cartaz",
-   "local": "Museu de Arte do Rio (MAR)",
-   "endereco": "Praça Mauá, 5",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [],
-   "cartaz": {
-    "inicio": null,
-    "fim": "2026-11-30",
-    "horario": "Quinta a terça, 11h–17h"
-   },
-   "preco_texto": "R$ 10 a R$ 20 (grátis às terças)",
-   "preco_min": 10,
-   "preco_max": 20,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Livros, imagens e sons sobre as contribuições africanas ao Brasil, do “pretuguês” de Lélia Gonzalez às cozinhas da diáspora.",
-   "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
-   "link": "https://cultura.prefeitura.rio/agendacultural/",
-   "trecho_fonte": "Ponto de Leitura - Brasilidades que vêm de Áfricas Quinta a terça-feira, das 11h às 17h. Até 30/11. R$ 10 a R$ 20 (terças-feiras são gratuitas). Livre. || Novembro Negro: das 11h às 17h | Local: Biblioteca do MAR | Valor: Gratuita",
-   "nota_redacao": "Preço diverge entre as fontes: o PDF semanal dá R$ 10 a R$ 20 (grátis às terças); o do Novembro Negro diz “Valor: Gratuita”.",
-   "id": "2026-11-19-032",
-   "entrou_em": "2026-11-19"
-  },
-  {
    "titulo": "Programa Hélio Oiticica",
    "areas": [
     "Artes Visuais"
@@ -419,37 +388,6 @@
    "entrou_em": "2026-11-19"
   },
   {
-   "titulo": "Exposição Literária – Mês da Consciência Negra",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "cartaz",
-   "local": "Biblioteca Municipal Milton Santos (Areninha Jacob do Bandolim)",
-   "endereco": "Praça do Barro Vermelho (Praça Geraldo Simonard), s/nº",
-   "bairro": "Pechincha",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [],
-   "cartaz": {
-    "inicio": "2026-11-01",
-    "fim": "2026-11-30",
-    "horario": "A partir das 10h"
-   },
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Mostra de livros de autoras e autores negros na biblioteca da Areninha Jacob do Bandolim.",
-   "fonte": "Programação Unificada – Novembro Negro 2026 (PDF SMC)",
-   "link": "https://cultura.prefeitura.rio/agendacultural/",
-   "trecho_fonte": "Novembro Negro: Biblioteca Municipal Milton Santos 1. Exposição Literária (Mês da Consciência Negra) Data e horário: em cartaz até 30/11 (de 01/11 a 30/11), a partir das 10h | Classificação indicativa: Livre | Linguagem: Exposição [...] promove uma exposição de livros de autoria negra.",
-   "nota_redacao": "Preço não informado na fonte.",
-   "id": "2026-11-19-046",
-   "entrou_em": "2026-11-19"
-  },
-  {
    "titulo": "Música Brasilis",
    "areas": [
     "Artes Visuais",
@@ -513,38 +451,6 @@
    "id": "2026-11-19-067",
    "entrou_em": "2026-11-19",
    "atualizado_em": "2026-11-28"
-  },
-  {
-   "titulo": "Estante temática: cultura afro-brasileira",
-   "areas": [
-    "Livros & Debates",
-    "Infantil"
-   ],
-   "tipo": "cartaz",
-   "local": "Biblioteca Municipal Marques Rebelo",
-   "endereco": "Rua Guapeni, 61",
-   "bairro": "Tijuca",
-   "regiao": "Zona Norte",
-   "sessoes": [],
-   "cartaz": {
-    "inicio": null,
-    "fim": "2026-11-30",
-    "horario": "Segunda a sexta, 9h–17h; sábados, 9h–13h"
-   },
-   "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Mostra de livros infantis e juvenis sobre cultura afro-brasileira.",
-   "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
-   "link": "https://cultura.prefeitura.rio/agendacultural/",
-   "trecho_fonte": "Estante Temática de Livros Segunda a sexta-feira, das 9h às 17h. Até 30/11. Grátis. Livre. Sábados das 9 às 13 horas. Grátis. Livre. Exposição de livros infantis e juvenis sobre cultura afro-brasileira.",
-   "nota_redacao": "",
-   "id": "2026-11-19-078",
-   "entrou_em": "2026-11-19"
   },
   {
    "titulo": "País Brasa, Planeta Fogo",
@@ -733,68 +639,6 @@
    "trecho_fonte": "Palavras em Cena: O Cinema que Veio dos Livros Até 04/01/27 L Classificação Livre Qua a seg, 9h às 20h Biblioteca, 5º andar Entrada gratuita.",
    "nota_redacao": "Coletado no site em 15–17/11 e relido na ronda de 19/11: datas conferem.",
    "id": "2026-11-19-103",
-   "entrou_em": "2026-11-19"
-  },
-  {
-   "titulo": "21º Festival de Cinema Italiano no Brasil",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "cartaz",
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "endereco": "Rua Primeiro de Março, 66",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [],
-   "cartaz": {
-    "inicio": "2026-11-05",
-    "fim": "2026-11-30",
-    "horario": "Sessões diárias (ver grade no site)"
-   },
-   "preco_texto": "Grátis (retirada no dia, a partir das 9h)",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "Verificar por filme",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Lançamentos e clássicos de Fellini, Rossellini e outros mestres do cinema italiano.",
-   "fonte": "Site CCBB Rio",
-   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/21o-festival-de-cinema-italiano-no-brasil/",
-   "trecho_fonte": "21º Festival de Cinema Italiano no Brasil 05/11/26 a 30/11/26 ... Cinema I Entrada gratuita. Retirada de ingressos a partir das 9h, no dia da sessão.",
-   "nota_redacao": "Coletado no site em 15–17/11 e relido na ronda de 19/11: datas conferem.",
-   "id": "2026-11-19-106",
-   "entrou_em": "2026-11-19"
-  },
-  {
-   "titulo": "Cinemateca do MAM no CCBB",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "cartaz",
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "endereco": "Rua Primeiro de Março, 66",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [],
-   "cartaz": {
-    "inicio": "2026-11-15",
-    "fim": "2026-11-30",
-    "horario": "Sessões diárias (ver grade no site)"
-   },
-   "preco_texto": "Grátis (retirada no dia, a partir das 9h)",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "Verificar por filme",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Mostras da Cinemateca do MAM, entre elas o centenário de Maria Della Costa e uma trajetória do cinema feminino brasileiro.",
-   "fonte": "Site CCBB Rio",
-   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/cinemateca-do-mam-no-ccbb/",
-   "trecho_fonte": "Cinemateca do MAM no CCBB 15/11/26 a 30/11/26 ... Cinema II Entrada gratuita. Retirada de ingressos a partir das 9h, no dia da sessão.",
-   "nota_redacao": "Coletado no site em 15–17/11 e relido na ronda de 19/11: datas conferem.",
-   "id": "2026-11-19-107",
    "entrou_em": "2026-11-19"
   },
   {
@@ -1757,416 +1601,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-11-30",
-     "hora": "14:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Grátis. Endereço tirado da própria fonte: a ficha da base para a Biblioteca Parque de Manguinhos estava com o endereço vazio. A página traz a etiqueta \"Expirado\", que parece ser do sistema do site (a notícia é de 16/11 e o evento é futuro). Classificação não informada.",
-   "aviso": "",
-   "titulo": "Festival PeriferI.A – Conectando saberes, tecnologias e territórios",
-   "areas": [
-    "Livros & Debates",
-    "Festas & Feiras"
-   ],
-   "tipo": "evento",
-   "local": "Biblioteca Parque de Manguinhos",
-   "endereco": "Av. Dom Hélder Câmara, 1.184",
-   "bairro": "Manguinhos",
-   "regiao": "Zona Norte",
-   "sinopse": "Festival feito pela turma 15 do Pró-Cultural, do Museu da Vida Fiocruz: roda de conversa sobre inteligência artificial e cultura periférica às 14h, vogue às 16h, roda de rima às 17h, painel coletivo e exposição de banners.",
-   "fonte": "Museu da Vida Fiocruz (site oficial)",
-   "link": "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2772-festival-perifer-ia-pro-cultural",
-   "trecho_fonte": "Festival PeriferI.A – Conectando saberes, tecnologias e territórios || Quando: 30 de novembro de 2026 (segunda-feira), a partir das 14h || Onde: Biblioteca Parque de Manguinhos – Marielle Franco. Av. Dom Hélder Câmara, 1.184, Manguinhos, Rio de Janeiro. || Entrada gratuita. || A primeira atividade [...] será no Cine Teatro Eduardo Coutinho, às 14h, com a roda de conversa “Usos de I.A. para inovação e sustentabilidade na cultura periférica” [...] Às 16h, o público poderá acompanhar apresentações de Vogue [...] Fechando a programação, às 17h, a Roda de Rima do Pac’stão",
-   "id": "f-dbeb56a60c",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "16:30"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o número do endereço. Nova data (30/11) com página própria: https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador/3665798",
-   "titulo": "Moacyr Luz e Samba do Trabalhador",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Renascença Clube",
-   "endereco": "Rua Barão de São Francisco",
-   "bairro": "Andaraí",
-   "regiao": "Zona Norte",
-   "sinopse": "Roda de samba de segunda-feira com Moacyr Luz e o Samba do Trabalhador no Renascença Clube, no Andaraí, das 16h30 às 21h30.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-23-de-novembro/3657804",
-   "trecho_fonte": "2026-11-23 16:30 até 2026-11-23 21:30 | Moacyr Luz e Samba do Trabalhador - 23 de Novembro | Renascença Clube, Rua Barão de São Francisco Andaraí | organizador: Moacyr Luz e Samba do Trabalhador || 2026-11-30 16:30 até 2026-11-30 21:30 | Moacyr Luz e Samba do Trabalhador | Renascença Clube, Rua Barão de São Francisco Andaraí | organizador: Moacyr Luz e Samba do Trabalhador",
-   "id": "f-9b5a6ff868",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "Grátis (retirada na bilheteria 2h antes)",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Data e gratuidade no site do teatro; hora e sala da Riotur. O site do teatro não tem página própria do evento na ronda: link para a página inicial. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Dramaturgia em Leituras: Marlim Azul",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro TotalEnergies – Sala Adolpho Bloch",
-   "endereco": "Rua do Russel, 804",
-   "bairro": "Glória",
-   "regiao": "Zona Sul",
-   "sinopse": "Leitura dramatizada de \"Marlim Azul\", texto de Ruy Borba sobre o luto e os conflitos de uma família depois da morte do patriarca, com humor e realismo fantástico.",
-   "fonte": "Site do Teatro TotalEnergies e Riotur (Calendário Oficial)",
-   "link": "https://teatrototalenergies.com.br",
-   "trecho_fonte": "30 de novembro Dramaturgia em Leituras: Marlim Azul (GRATUITO) [...] O texto, escrito por Ruy Borba, investiga o luto, a herança emocional e os conflitos internos de uma família após a morte do patriarca. [...] Entrada Gratuita Retirada de ingressos na bilheteria a partir de 2 horas antes do início do espetáculo || Riotur: Horário: A partir das 19h Local : Teatro TotalEnergies – Sala Adolpho Bloch Endereço : Rua do Russel, 804 – Glória",
-   "id": "f-80ee594fbb",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "R$ 30 (inteira) e R$ 15 (meia-entrada)",
-   "preco_min": 15,
-   "preco_max": 30,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Temporada de 27 a 30/11; só resta a sessão de segunda, 30/11, às 19h. O texto da fonte chega cortado: a sinopse fica no que ele diz. Preço popular pela inteira (R$ 30).",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Duas Vezes Ponto de Partida – Na Corda Bamba de Sombrinha",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "endereco": "Rua Primeiro de Março, 66",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Espetáculo inédito no Rio, criado a partir de uma pesquisa de letras, no Teatro I do CCBB. Última sessão da temporada.",
-   "fonte": "CCBB Rio",
-   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-na-corda-bamba-de-sombrinha/",
-   "trecho_fonte": "Teatro Duas Vezes Ponto de Partida – Na Corda Bamba de Sombrinha 27/11/26 a 30/11/26 [...] Classificação 14 anos Qui, sex e seg, 19h, | Sáb e dom, 18h Teatro I R$ 30 (inteira) e R$ 15 (meia-entrada) O espetáculo, inédito no Rio de Janeiro, foi criado a partir da pesquisa de letras e [...]",
-   "id": "f-8cc485aff4",
-   "entrou_em": "2026-11-30"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Programa não informado. O roteiro não informa preço, classificação etária nem acessibilidade.",
-   "aviso": "",
-   "titulo": "Orquestra Sinfônica do Conservatório de Música de Sydney",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Sala Cecília Meireles",
-   "endereco": "Largo da Lapa, 47",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "A orquestra do conservatório australiano, regida por Roger Benedict e com o pianista Daniel Rojas, se apresenta na série Sala Orquestras.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-11-30",
-   "trecho_fonte": "2026-11-30 19:00 | Orquestra Sinfônica do Conservatório de Música de Sidney | Sala Cecília Meireles (647 lugares) — Largo da Lapa, 47 - Centro - Tel. (21) 2332-9223 - http://salaceciliameireles.inf.br/ - Ingressos: https://funarj.eleventickets.com/#!/home. Transmissão digital: https://www.youtube.com/c/salaceciliameireles | ingressos: não informado [...] programa segundo a revista: Série Sala Orquestras. Roger Benedict - regente. Daniel Rojas - piano.",
-   "id": "f-960787124a",
-   "entrou_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 25",
-   "preco_min": 25,
-   "preco_max": 25,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "A fonte informa que o local não é acessível para cadeiras de rodas",
-   "na_rua": false,
-   "nota_redacao": "A Fever dá só o preço 'a partir de' (pode ser meia-entrada); não informa a inteira. O texto da página foi cortado na extração; não há mais detalhes do programa.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "We Are Making a Film About Mark Fisher",
-   "areas": [
-    "Cinema",
-    "Livros & Debates"
-   ],
-   "local": "Sala Mário Tavares (anexo do Theatro Municipal)",
-   "endereco": "Av. Almirante Barroso, 14",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Sessão do filme dedicado ao escritor e teórico britânico Mark Fisher (1968–2017), autor de \"Realismo Capitalista\". Portas abrem às 18h; duração de 60 minutos.",
-   "fonte": "Fever (extração do Todos os Rios)",
-   "link": "https://feverup.com/m/850366",
-   "trecho_fonte": "2026-11-30 19:00 [...] | filme “We Are Making a Film About Mark Fisher” | Sala Mário Tavares, Avenida Almirante Barroso, 14 - Centro [...] | a partir de R$ 25 || Segunda-Feira, 30 de Novembro de 2026, às 19h – Abertura das Portas, às 18h. ⏳ Duração: 60 minutos [...] ♿ Acessibilidade: este local não é acessível para cadeiras de rodas 👤 Idade: livre para todas as idades || um evento dedicado à obra do escritor e teórico cultural britânico Mark Fisher (1968–2017), autor de Realismo Capitalista",
-   "id": "f-cc87a92854",
-   "entrou_em": "2026-11-22"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-01",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período; dias presumidos de quinta a domingo. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
-   "aviso": "",
-   "titulo": "Fera",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Firjan SESI Centro",
-   "endereco": "Avenida Graça Aranha, 1",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "\"Fera\" em temporada no Teatro Firjan SESI Centro, de 23 de novembro a 8 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/128512",
-   "trecho_fonte": "2026-11-23 19:00 até 2026-12-08 19:00 | FERA | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1  | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/128512 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 30 de Novembro a 8 de Dezembro · Segunda e Terça às 19h00",
-   "id": "f-d7cbeae19c",
-   "entrou_em": "2026-11-23",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:30"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.",
-   "aviso": "",
-   "titulo": "Tiago Nacarato: Segredo dos Deuses",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Rival Petrobras",
-   "endereco": "Rua Álvaro Alvim, 33, subsolo",
-   "bairro": "Cinelândia",
-   "regiao": "Centro",
-   "sinopse": "Tiago Nacarato apresenta o show \"Segredo dos Deuses\" no Teatro Rival.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/128464",
-   "trecho_fonte": "2026-11-30 19:30 até 2026-11-30 19:30 | TIAGO NACARATO EM “SEGREDO DOS DEUSES” | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/128464",
-   "id": "f-817525d981",
-   "entrou_em": "2026-11-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "19:30"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O horário é o que a página dá para a noite (a casa informa abertura às 19h30 e show principal às 20h30 de terça a quinta). A casa não informa o preço de segunda-feira.",
-   "aviso": "",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "fonte": "Site do Carioca da Gema (ronda de 24/11)",
-   "link": "https://www.barcariocadagema.com.br/",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Alana Valentte",
-   "sinopse": "Alana Valentte, com mais de 20 anos de samba, passa do samba de raiz ao afrossamba em releituras de clássicos.",
-   "trecho_fonte": "seg., 30 de nov. Alana Valentte / 30 de nov. de 2026, 19:30 Carioca da Gema, Av. Mem de Sá, 79 - Centro, Rio de Janeiro - RJ, 20230-150, Brasil Alana Valentte traz ao palco mais de 20 anos de samba em um baile que une tradição e novos caminhos. Do samba de raiz ao afrosamba, clássicos ganham releituras cheias de personalidade. Uma noite para cantar, dançar e celebrar. Garanta seu ingresso!",
-   "id": "f-d2e296c2af",
-   "entrou_em": "2026-11-24"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
-   "preco_min": 40,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Little Club",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Lu Oliveira e Rogério Guimarães tocam na série Carioquinha, às segundas, no Little Club do Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "30 / nov || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-153694e465",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-11-30",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Leandro Freixo Trio",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "O Leandro Freixo Trio toca às segundas no Bottle's Bar, no Beco das Garrafas, em Copacabana. Cinco noites até o fim de dezembro.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "30 / nov || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-d16cc368ee",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2026-12-01",
      "hora": "09:00"
     },
@@ -2605,6 +2039,48 @@
    "id": "f-d119469024",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-01",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período; dias presumidos de quinta a domingo. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "aviso": "",
+   "titulo": "Fera",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Firjan SESI Centro",
+   "endereco": "Avenida Graça Aranha, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "\"Fera\" em temporada no Teatro Firjan SESI Centro, de 23 de novembro a 8 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128512",
+   "trecho_fonte": "2026-11-23 19:00 até 2026-12-08 19:00 | FERA | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1  | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/128512 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 30 de Novembro a 8 de Dezembro · Segunda e Terça às 19h00",
+   "id": "f-d7cbeae19c",
+   "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-11-25"
   },
   {
    "cartaz": null,
@@ -8535,6 +8011,51 @@
     {
      "data": "2026-12-07",
      "hora": "20:00"
+    },
+    {
+     "data": "2026-12-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
+   "preco_min": 40,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Lu Oliveira e Rogério Guimarães tocam na série Carioquinha, às segundas, no Little Club do Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "30 / nov || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-153694e465",
+   "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-07",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "",
@@ -8561,6 +8082,51 @@
    "id": "f-54fb9840fe",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-07",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-14",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 80",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Leandro Freixo Trio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "O Leandro Freixo Trio toca às segundas no Bottle's Bar, no Beco das Garrafas, em Copacabana. Cinco noites até o fim de dezembro.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "30 / nov || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-d16cc368ee",
+   "entrou_em": "2026-11-26"
   },
   {
    "cartaz": null,
@@ -14519,6 +14085,10 @@
     {
      "data": "2027-01-29",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "17:00"
     }
    ],
    "preco_texto": "",
@@ -14621,6 +14191,10 @@
     },
     {
      "data": "2027-01-29",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-30",
      "hora": "19:00"
     }
    ],
