@@ -1,20 +1,6 @@
 {
  "criterios_versao": "2026-11-15",
  "dias": {
-  "2026-12-01": [
-   {
-    "id": "f-bc8f8c495d",
-    "porque": "Jota.pê, uma das vozes mais celebradas da nova MPB, mostra a nova fase da carreira no Ginástico."
-   },
-   {
-    "id": "f-103b3921eb",
-    "porque": "Passeio pelo Circuito de Herança Africana contando a história de Tia Ciata, a matriarca do samba."
-   },
-   {
-    "id": "f-216e7d6551",
-    "porque": "Leitura aberta e gratuita de clássicos e de autores do subúrbio carioca, numa biblioteca do Pechincha."
-   }
-  ],
   "2026-12-02": [
    {
     "id": "f-fa57985f39",
@@ -813,6 +799,18 @@
     "porque": "Em Centro.",
     "automatico": true
    }
+  ],
+  "2027-01-31": [
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
   ]
  },
  "mes": [
@@ -891,6 +889,7 @@
   "2027-01-27",
   "2027-01-28",
   "2027-01-29",
-  "2027-01-30"
+  "2027-01-30",
+  "2027-01-31"
  ]
 }

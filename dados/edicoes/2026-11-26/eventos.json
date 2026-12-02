@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-11-26",
-  "inicio": "2026-12-01",
-  "fim": "2027-01-30",
-  "titulo": "Programação de hoje até 30 de janeiro de 2027"
+  "inicio": "2026-12-02",
+  "fim": "2027-01-31",
+  "titulo": "Programação de hoje até 31 de janeiro de 2027"
  },
  "eventos": [
   {
@@ -1601,10 +1601,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-01",
-     "hora": "09:00"
-    },
-    {
      "data": "2026-12-02",
      "hora": "09:00"
     }
@@ -1632,808 +1628,6 @@
    "link": "https://cultura.prefeitura.rio/agendacultural/",
    "trecho_fonte": "Areninha Cultural Municipal Terra Rua Marcos de Macedo s/nº, Guadalupe [...] Bazar Colaborativo Marisol Terça e quarta-feira, de 9h às 16h. Grátis. Livre.",
    "id": "f-40e8e22c10",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "10:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O PDF não dá link próprio nem diz a duração. Endereço repetido da ficha da mesma biblioteca na base.",
-   "aviso": "",
-   "titulo": "Roda de Leitura: clássicos e autores dos subúrbios",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "evento",
-   "local": "Biblioteca Municipal Milton Santos (Areninha Jacob do Bandolim)",
-   "endereco": "Praça do Barro Vermelho (Praça Geraldo Simonard), s/nº",
-   "bairro": "Pechincha",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Encontro aberto na biblioteca da Areninha Jacob do Bandolim, no Pechincha, para ler e conversar sobre obras clássicas e textos de escritores do subúrbio e da periferia carioca.",
-   "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
-   "link": "https://cultura.prefeitura.rio/agendacultural/",
-   "trecho_fonte": "Biblioteca Municipal Milton Santos || Na Areninha Jacob do Bandolim: Praça Geraldo Simonard s/nº, Pechincha || Roda de Leitura Terça-feira (1°/12), às 10h. Grátis. Livre.",
-   "id": "f-216e7d6551",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "14:00"
-    },
-    {
-     "data": "2026-12-03",
-     "hora": "14:00"
-    },
-    {
-     "data": "2026-12-10",
-     "hora": "09:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": true,
-   "nota_redacao": "Preço não informado. Ponto de partida: o endereço da listagem. Organizador: Casa da Tia Ciata. Cada data tem uma página própria na Sympla; o link é o de 10/12.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Caminhos de Ciata: a história da matriarca do samba – passeio",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "local": "Casa da Tia Ciata",
-   "endereco": "Rua Camerino, 5",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Passeio pelo Circuito de Herança Africana que conta a história de Tia Ciata, a matriarca do samba, saindo da Rua Camerino, 5.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/passeio-caminhos-de-ciata-a-historia-da-matriarca-do-samba-no-circuito-de-heranca-africana/3668793",
-   "trecho_fonte": "2026-12-01 14:00 até 2026-12-01 16:00 | Passeio Caminhos de Ciata: A História da Matriarca do Samba no Circuito de Herança Africana | R. Camerino, 5 [...] || 2026-12-10 09:00 até 2026-12-10 11:00 | Passeio Caminhos de Ciata: A História da Matriarca do Samba no Circuito de Herança Africana | R. Camerino, 5, Rua Camerino | organizador: Casa da Tia Ciata || 2026-12-03 14:00 até 2026-12-03 16:00 | Passeio Caminhos de Ciata [...] | R. Camerino, 5",
-   "id": "f-103b3921eb",
-   "entrou_em": "2026-11-29"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não informa preço nem classificação. Pede inscrição pelo site. A fonte não diz quem fala.",
-   "aviso": "",
-   "titulo": "A representação feminina na Academia – conferência",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "evento",
-   "local": "Academia Brasileira de Letras (ABL)",
-   "endereco": "Av. Presidente Wilson, 203",
-   "bairro": "Centro (Castelo)",
-   "regiao": "Centro",
-   "sinopse": "Conferência sobre a presença das mulheres na Academia Brasileira de Letras. A inscrição é feita pelo site da Academia.",
-   "fonte": "Site da ABL (ronda de 26/11)",
-   "link": "https://academia.org.br/eventos",
-   "trecho_fonte": "A representação feminina na Academia Conferências Data e horário: 1 de Dezembro de 2026 às 16h00 INSCREVA-SE CLICANDO AQUI",
-   "id": "f-3f3da167ec",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o número do endereço nem quem toca. Nova data (1/12) com página própria: https://www.sympla.com.br/evento/pagode-da-garagem-toda-terca-nao-se-esqueca/3665752",
-   "titulo": "Pagode da Garagem",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Pagode da Garagem",
-   "endereco": "Praça Tiradentes",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Pagode de terça-feira na Praça Tiradentes, no Centro, a partir das 18h30 e até a madrugada.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/pagode-da-garagem-toda-terca-nao-se-esqueca/3658843",
-   "trecho_fonte": "2026-11-24 18:30 até 2026-11-25 03:30 | Pagode da Garagem Toda Terça Não Se Esqueça | Pagode da Garagem, Praça Tiradentes Centro | organizador: Alison Martins | https://www.sympla.com.br/evento/pagode-da-garagem-toda-terca-nao-se-esqueca/3658843 || 2026-12-01 18:00 até 2026-12-02 03:00 | Pagode da Garagem Toda Terça Não Se Esqueça | Pagode da Garagem, Praça Tiradentes Centro | organizador: Alison Martins",
-   "id": "f-8446b1e433",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não informa preço (lançamentos na Travessa costumam ser abertos). O texto da fonte foi cortado depois de \"uma seleção de 180\"; a sinopse não diz 180 o quê.",
-   "aviso": "",
-   "titulo": "Lançamento: Margaret Mee – Cadernos de Campo",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "evento",
-   "local": "Livraria da Travessa – Shopping Leblon",
-   "endereco": "Av. Afrânio de Melo Franco, 290",
-   "bairro": "Leblon",
-   "regiao": "Zona Sul",
-   "sinopse": "Autógrafos e bate-papo com a organizadora Sylvia de Botton Brautigam e autores de \"Margaret Mee – Cadernos de Campo\", seleção que sai pela primeira vez em livro.",
-   "fonte": "Site da Livraria da Travessa (ronda de 26/11)",
-   "link": "https://www.travessa.com.br/eventos",
-   "trecho_fonte": "01/12 . TERÇA [...] Shopping Leblon | 18:00 MARGARET MEE: CADERNOS DE CAMPO Autor(a): Sylvia de Botton Brautigam AUTÓGRAFOS + BATE-PAPO COM ORGANIZADORES SYLVIA DE BOTTON BRAUTIGAM E AUTORES Margaret Mee – Cadernos de Campo apresenta, pela primeira vez em livro, uma seleção de 180",
-   "id": "f-93f00c4a41",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O roteiro não informa classificação etária nem acessibilidade.",
-   "aviso": "",
-   "titulo": "Oficina de Cantoria +60 e Vocal Molho Inglês – Concertos de Natal",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Espaço Cultural Arte Sesc",
-   "endereco": "Rua Marquês de Abrantes, 99",
-   "bairro": "Flamengo",
-   "regiao": "Zona Sul",
-   "sinopse": "Dois grupos vocais cantam clássicos brasileiros no Arte Sesc, no Flamengo, na série de concertos de Natal do Música no Museu. Entrada franca.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-12-01",
-   "trecho_fonte": "2026-12-01 18:00 | Oficina de Cantoria +60 e Vocal Molho Inglês | Espaço Cultural Arte Sesc — Rua Marquês de Abrantes, 99 – Flamengo – Tel. (21) 4020-2101 – https://www.sescrio.org.br/unidades/arte-sesc/ | ingressos: Entrada franca. [...] programa segundo a revista: Música no Museu. Grandes concertos de Natal. Crismarie Hackenberg – direção. Programa: clássicos brasileiros.",
-   "id": "f-9a6230a7a6",
-   "entrou_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O roteiro não informa preço, classificação etária nem acessibilidade.",
-   "aviso": "",
-   "titulo": "Recante – 2ª Mostra Portugal Contemporâneo no Brasil",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Palácio São Clemente (Consulado de Portugal)",
-   "endereco": "Rua São Clemente, 424",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Recante se apresenta no Palácio São Clemente, sede do Consulado de Portugal, dentro da mostra de arte portuguesa contemporânea do Arte Institute.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-12-01",
-   "trecho_fonte": "2026-12-01 18:00 | Recante | Palácio São Clemente - Consulado de Portugal (200 lugares) — Rua São Clemente, 424 – Botafogo – Tel. (21) 3861-6450 – https://riodejaneiro.consuladoportugal.mne.gov.pt/pt/ | ingressos: não informado [...] programa segundo a revista: 2ª Mostra Portugal Contemporâneo no Brasil. Arte Institute. Ana Ventura Miranda - idealização e direção. Informações: http",
-   "id": "f-e5641ae06c",
-   "entrou_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não informa preço. Livro de ofício teatral e de roteiro, não de autoajuda.",
-   "aviso": "",
-   "titulo": "Lançamento: Manual do Personagem",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "evento",
-   "local": "Livraria da Travessa – Botafogo",
-   "endereco": "Rua Voluntários da Pátria, 97",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Carlos Gregorio autografa e conversa sobre \"Manual do Personagem: um guia para atores, diretores e roteiristas\", que trata do que faz um personagem parecer vivo.",
-   "fonte": "Site da Livraria da Travessa (ronda de 26/11)",
-   "link": "https://www.travessa.com.br/eventos",
-   "trecho_fonte": "01/12 . TERÇA [...] Botafogo | 19:00 MANUAL DO PERSONAGEM: UM GUIA PARA ATORES, DIRETORES E ROTEIRISTAS Autor(a): Carlos Gregorio AUTÓGRAFOS + BATE-PAPO COM AUTOR O que faz um personagem parecer vivo enquanto outros não passam de clichê?",
-   "id": "f-0d057df3e2",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O PDF grafa o título \"X-+N'TEA\" (provável erro de extração); mantida a grafia da Sympla. O PDF acrescenta gratuidade e classificação. Link mantido: a página de venda do evento na Sympla (o PDF não dá link próprio). Organizador: órgão público (Município do Rio).",
-   "aviso": "",
-   "titulo": "Ensaio aberto: X-I-N’TEA",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Centro Coreográfico da Cidade do Rio de Janeiro",
-   "endereco": "Rua José Higino, 115",
-   "bairro": "Tijuca",
-   "regiao": "Zona Norte",
-   "sinopse": "Ensaio aberto de uma obra de performance que troca o palco convencional por um espaço expositivo partilhado com o público, com esgotamento físico, suspensão e colapso sobre um pedestal.",
-   "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
-   "link": "https://bileto.sympla.com.br/event/130300",
-   "trecho_fonte": "Ensaio aberto: X-+N'TEA Segunda-feira (01/12), às 19h. Grátis. 18 anos. || Centro Coreográfico da Cidade do Rio de Janeiro || Rua José Higino 115, Tijuca",
-   "id": "f-5f105e75e1",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "Acessibilidade estrutural",
-   "na_rua": false,
-   "nota_redacao": "A agenda do Sesc não informa o preço desta sessão: campo de preço vazio.",
-   "aviso": "",
-   "titulo": "Viva Caymmi",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Sesc Copacabana",
-   "endereco": "Rua Domingos Ferreira, 160",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Danilo Caymmi canta e conta histórias da obra do pai, Dorival Caymmi, acompanhado só pelo violão do maestro Flávio Mendes.",
-   "fonte": "Sesc RJ (programação oficial)",
-   "link": "https://cultura.sescrio.org.br/programacao/viva-caymmi",
-   "trecho_fonte": "2026-12-01 19:00 | VIVA CAYMMI | Sesc Copacabana (Copacabana, Zona Sul) | preço não informado | MÚSICA, LIVRE | acessibilidade: Acessibilidade Estrutural | [...] Danilo Caymmi canta e conta as histórias, as melodias e os afetos que moldaram a obra de seu pai, Dorival Caymmi [...] Acompanhado apenas pelo violão do maestro Flávio Mendes",
-   "id": "f-b39926a98a",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Preço não informado na listagem.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Jota.Pê",
-   "areas": [
-    "Música"
-   ],
-   "local": "Teatro Sesc Ginástico",
-   "endereco": "Av. Graça Aranha, 187",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Jota.pê apresenta no Teatro Sesc Ginástico o show da nova fase da carreira, que amplia sua sonoridade e seu trabalho visual.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/espetaculos/jotape",
-   "trecho_fonte": "Jota.Pê | Teatro Sesc Ginástico (Centro), Avenida Graça Aranha, 187, Centro [...] | Shows | quando: 01/12/2026 Terça-feira às 19h00 | classificação: Livre [...] Jota.pê expande seus horizontes sonoros e visuais, demonstrando maturidade artística e versatilidade em cada detalhe dessa nova fase.",
-   "id": "f-bc8f8c495d",
-   "entrou_em": "2026-11-29"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Preço não informado na listagem. 'Grupo' é leitura do organizador (Choro Batucada).",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Choro Batucada",
-   "areas": [
-    "Música"
-   ],
-   "local": "Glorioso Cultural",
-   "endereco": "Rua do Catete",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sinopse": "Noite do grupo Choro Batucada no Glorioso Cultural, no Catete.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/choro-batucada-01-12/3668693",
-   "trecho_fonte": "2026-12-01 19:00 até 2026-12-02 00:00 | Choro Batucada 01/12 | Glorioso Cultural, Rua do Catete Catete | organizador: Choro Batucada",
-   "id": "f-d119469024",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-29"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período; dias presumidos de quinta a domingo. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
-   "aviso": "",
-   "titulo": "Fera",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Firjan SESI Centro",
-   "endereco": "Avenida Graça Aranha, 1",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "\"Fera\" em temporada no Teatro Firjan SESI Centro, de 23 de novembro a 8 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/128512",
-   "trecho_fonte": "2026-11-23 19:00 até 2026-12-08 19:00 | FERA | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1  | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/128512 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 30 de Novembro a 8 de Dezembro · Segunda e Terça às 19h00",
-   "id": "f-d7cbeae19c",
-   "entrou_em": "2026-11-23",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte não dá o número na Epitácio Pessoa nem o autor.",
-   "aviso": "",
-   "titulo": "Um Brasileiro em Israel: lançamento e bate-papo",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "evento",
-   "local": "LDCM",
-   "endereco": "Avenida Epitácio Pessoa",
-   "bairro": "Lagoa",
-   "regiao": "Zona Sul",
-   "sinopse": "Lançamento do livro \"Um Brasileiro em Israel\", com bate-papo, organizado pelo Midrash Centro Cultural.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/um-brasileiro-em-israel-lancamento-de-livro-bate-papo/3661173",
-   "trecho_fonte": "2026-12-01 19:00 até 2026-12-01 20:30 | UM BRASILEIRO EM ISRAEL - Lançamento de Livro + Bate-papo | LDCM, Avenida Epitácio Pessoa Lagoa | organizador: Midrash Centro Cultural | https://www.sympla.com.br/evento/um-brasileiro-em-israel-lancamento-de-livro-bate-papo/3661173",
-   "id": "f-f2b607a1c8",
-   "entrou_em": "2026-11-23"
-  },
-  {
-   "titulo": "Margaridas",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Poeira",
-   "endereco": "Rua São João Batista, 104",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:00"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "10 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Com texto de Cecília Ripoll e direção de Natasha Corbelino, a peça percorre 200 anos de educação, de 1916 a um futuro imaginado em 2116.",
-   "fonte": "Site do Teatro Poeira (ronda de 19/11)",
-   "link": "https://www.teatropoeira.com.br/margaridas",
-   "trecho_fonte": "Margaridas — Teatro Poeira TEATRO POEIRA 03 NOV a 16 DEZ TER e QUA 20h ingressos Com texto de Cecília Ripoll e direção de Natasha Corbelino, a montagem faz um passeio por temas presentes em 200 anos de educação, de 1916 a um futuro imaginado em 2116 || CLASSIFICAÇÃO ETÁRIA: 10 anos || 2026-11-03 20:00 até 2026-12-16 20:00 | Margaridas - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104  | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/128652",
-   "nota_redacao": "A coleta não trouxe o preço. Correção de 26/11: acrescentadas as terças e quartas até 16/12, segundo a página da peça no site do Teatro Poeira (a Sympla também lista a temporada até 16/12); link trocado pela página da peça.",
-   "id": "2026-11-19-150",
-   "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: Par Teatros. Intérpretes não informados. \"Série\" presumida: o Cândido Mendes teve outra noite Jazz em Dobro em 24/11.",
-   "aviso": "",
-   "titulo": "Jazz em Dobro: Beth Carvalho & Maria Bethânia",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Cândido Mendes",
-   "endereco": "Rua Joana Angélica, 63",
-   "bairro": "Ipanema",
-   "regiao": "Zona Sul",
-   "sinopse": "Noite da série Jazz em Dobro dedicada a Beth Carvalho e Maria Bethânia, no Teatro Cândido Mendes.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/127723",
-   "trecho_fonte": "2026-12-01 20:00 até 2026-12-01 20:00 | Jazz em dobro: Beth Carvalho & Maria Bethânia | Teatro Cândido Mendes, Rua Joana Angélica , 63  | organizador: PAR TEATROS | https://bileto.sympla.com.br/event/127723",
-   "id": "f-336a21fcd4",
-   "entrou_em": "2026-11-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
-   "preco_min": 40,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Little Club",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Flávia Dantas e Bernardo Dantas tocam na série Carioquinha, às terças, no Little Club do Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "01 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 08 / dez [...] 15 / dez [...] 22 / dez [...] 29 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-368d6eb05e",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
-   "aviso": "",
-   "titulo": "Primeira Pessoa",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Municipal Café Pequeno",
-   "endereco": "Av. Ataulfo de Paiva, 269",
-   "bairro": "Leblon",
-   "regiao": "Zona Sul",
-   "sinopse": "\"Primeira Pessoa\" em cartaz no Teatro Municipal Café Pequeno, no Leblon, de 1º a 16 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/130051",
-   "trecho_fonte": "2026-12-01 20:00 até 2026-12-16 20:00 | Primeira Pessoa | Teatro Municipal Café Pequeno, Av. Ataulfo de Paiva, 269 | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO CAFÉ PEQUENO | https://bileto.sympla.com.br/event/130051 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 1 a 16 de Dezembro · Terça e Quarta às 20h00",
-   "id": "f-abe3a23c33",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-02",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
-   "aviso": "",
-   "titulo": "As Coisas que me Tiram o Sono",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Poeira",
-   "endereco": "Rua São João Batista, 104",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "\"As Coisas que me Tiram o Sono\" em cartaz no Teatro Poeira, em Botafogo, até 16 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/128599",
-   "trecho_fonte": "2026-11-03 20:00 até 2026-12-16 20:00 | As coisas que me tiram o sono - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104 | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/128599 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 25 de Novembro a 16 de Dezembro · Terça e Quarta às 20h00",
-   "id": "f-cad0eb95eb",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; classifiquei como Música pela série.",
-   "aviso": "",
-   "titulo": "Terças no Ipanema: João Nabuco",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Municipal Ipanema Rubens Corrêa",
-   "endereco": "Rua Prudente de Morais, 824",
-   "bairro": "Ipanema",
-   "regiao": "Zona Sul",
-   "sinopse": "João Nabuco na série Terças no Ipanema, do Teatro Municipal Ipanema Rubens Corrêa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/130585",
-   "trecho_fonte": "2026-12-01 20:00 até 2026-12-01 20:00 | Terças no Ipanema - João Nabuco | Teatro Municipal Ipanema Rubens Corrêa, Rua Prudente de Morais, 824  | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO IPANEMA | https://bileto.sympla.com.br/event/130585",
-   "id": "f-dc32fb1c6e",
-   "entrou_em": "2026-11-24"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-01",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Não há sessão em 08/12 na fonte. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Marcos Ariel apresenta o show \"Rio Bossa Nova\" às terças no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "01 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || 15 / dez [...] 22 / dez [...] 29 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-a8d323e860",
    "entrou_em": "2026-11-26"
   },
   {
@@ -2942,6 +2136,55 @@
    "entrou_em": "2026-11-23"
   },
   {
+   "titulo": "Margaridas",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Poeira",
+   "endereco": "Rua São João Batista, 104",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-02",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Com texto de Cecília Ripoll e direção de Natasha Corbelino, a peça percorre 200 anos de educação, de 1916 a um futuro imaginado em 2116.",
+   "fonte": "Site do Teatro Poeira (ronda de 19/11)",
+   "link": "https://www.teatropoeira.com.br/margaridas",
+   "trecho_fonte": "Margaridas — Teatro Poeira TEATRO POEIRA 03 NOV a 16 DEZ TER e QUA 20h ingressos Com texto de Cecília Ripoll e direção de Natasha Corbelino, a montagem faz um passeio por temas presentes em 200 anos de educação, de 1916 a um futuro imaginado em 2116 || CLASSIFICAÇÃO ETÁRIA: 10 anos || 2026-11-03 20:00 até 2026-12-16 20:00 | Margaridas - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104  | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/128652",
+   "nota_redacao": "A coleta não trouxe o preço. Correção de 26/11: acrescentadas as terças e quartas até 16/12, segundo a página da peça no site do Teatro Poeira (a Sympla também lista a temporada até 16/12); link trocado pela página da peça.",
+   "id": "2026-11-19-150",
+   "entrou_em": "2026-11-19",
+   "atualizado_em": "2026-11-26"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -2973,6 +2216,106 @@
    "trecho_fonte": "2026-12-02 20:00 até 2026-12-02 20:00 | Tributo a Delcio Carvalho | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h  | organizador: FATIMA PEREIRA DIVERSOES / TEATRO BRIGITE BLAIR | https://bileto.sympla.com.br/event/127748",
    "id": "f-4e93cdffeb",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-02",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "aviso": "",
+   "titulo": "Primeira Pessoa",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "\"Primeira Pessoa\" em cartaz no Teatro Municipal Café Pequeno, no Leblon, de 1º a 16 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130051",
+   "trecho_fonte": "2026-12-01 20:00 até 2026-12-16 20:00 | Primeira Pessoa | Teatro Municipal Café Pequeno, Av. Ataulfo de Paiva, 269 | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO CAFÉ PEQUENO | https://bileto.sympla.com.br/event/130051 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 1 a 16 de Dezembro · Terça e Quarta às 20h00",
+   "id": "f-abe3a23c33",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-02",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "aviso": "",
+   "titulo": "As Coisas que me Tiram o Sono",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Poeira",
+   "endereco": "Rua São João Batista, 104",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "\"As Coisas que me Tiram o Sono\" em cartaz no Teatro Poeira, em Botafogo, até 16 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128599",
+   "trecho_fonte": "2026-11-03 20:00 até 2026-12-16 20:00 | As coisas que me tiram o sono - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104 | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/128599 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 25 de Novembro a 16 de Dezembro · Terça e Quarta às 20h00",
+   "id": "f-cad0eb95eb",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-25"
   },
   {
    "cartaz": null,
@@ -3101,6 +2444,43 @@
    "trecho_fonte": "02 / dez || DILMA OLIVEIRA || 21:00 (QUA) | Bottle's Bar || R$ 80,00 || 09 / dez [...] 16 / dez [...] 23 / dez [...] 30 / dez || DILMA OLIVEIRA || 21:00 (QUA) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-f816fad6ae",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "09:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Preço não informado. Ponto de partida: o endereço da listagem. Organizador: Casa da Tia Ciata. Cada data tem uma página própria na Sympla; o link é o de 10/12.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Caminhos de Ciata: a história da matriarca do samba – passeio",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Casa da Tia Ciata",
+   "endereco": "Rua Camerino, 5",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Passeio pelo Circuito de Herança Africana que conta a história de Tia Ciata, a matriarca do samba, saindo da Rua Camerino, 5.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/passeio-caminhos-de-ciata-a-historia-da-matriarca-do-samba-no-circuito-de-heranca-africana/3668793",
+   "trecho_fonte": "2026-12-01 14:00 até 2026-12-01 16:00 | Passeio Caminhos de Ciata: A História da Matriarca do Samba no Circuito de Herança Africana | R. Camerino, 5 [...] || 2026-12-10 09:00 até 2026-12-10 11:00 | Passeio Caminhos de Ciata: A História da Matriarca do Samba no Circuito de Herança Africana | R. Camerino, 5, Rua Camerino | organizador: Casa da Tia Ciata || 2026-12-03 14:00 até 2026-12-03 16:00 | Passeio Caminhos de Ciata [...] | R. Camerino, 5",
+   "id": "f-103b3921eb",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -8010,6 +7390,44 @@
    "sessoes": [
     {
      "data": "2026-12-07",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período; dias presumidos de quinta a domingo. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "aviso": "",
+   "titulo": "Fera",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Firjan SESI Centro",
+   "endereco": "Avenida Graça Aranha, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "\"Fera\" em temporada no Teatro Firjan SESI Centro, de 23 de novembro a 8 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128512",
+   "trecho_fonte": "2026-11-23 19:00 até 2026-12-08 19:00 | FERA | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1  | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/128512 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 30 de Novembro a 8 de Dezembro · Segunda e Terça às 19h00",
+   "id": "f-d7cbeae19c",
+   "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-07",
      "hora": "20:00"
     },
     {
@@ -8329,6 +7747,51 @@
    "trecho_fonte": "Do YouTube para o palco, o Cá Entre Nós convida o público a acompanhar de perto o papo que Fátima Bernardes e Bia Bonemer comandam juntas. Mãe e filha recebem convidados [...] Gênero: Podcast [...] Data 08 dez 2026 Horário 20h [...] Categoria Livre || Data 09 dez 2026 Horário 20h (página do dia 9)",
    "id": "f-10d9df5efd",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
+   "preco_min": 40,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Flávia Dantas e Bernardo Dantas tocam na série Carioquinha, às terças, no Little Club do Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "01 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 08 / dez [...] 15 / dez [...] 22 / dez [...] 29 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-368d6eb05e",
+   "entrou_em": "2026-11-26"
   },
   {
    "cartaz": null,
@@ -11462,6 +10925,47 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-15",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 80",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Não há sessão em 08/12 na fonte. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Marcos Ariel apresenta o show \"Rio Bossa Nova\" às terças no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "01 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || 15 / dez [...] 22 / dez [...] 29 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-a8d323e860",
+   "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-16",
      "hora": "12:30"
     }
@@ -14089,6 +13593,10 @@
     {
      "data": "2027-01-30",
      "hora": "17:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "17:00"
     }
    ],
    "preco_texto": "",
@@ -14195,6 +13703,10 @@
     },
     {
      "data": "2027-01-30",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-31",
      "hora": "19:00"
     }
    ],
