@@ -20,15 +20,9 @@
   },
   {
    "fonte": "FPLAT_sympla",
-   "titulo": "rede municipal na Sympla com natureza incerta: Negro é a Raiz da Liberdade, Sankofar Saberes Ancestrais, Cadência (Bruno Maia), Deixa Falar, Pequenos Exploradores, Tentativa 74, Amor em Tom Maior, A Biblioteca dos Sonhos Esquecidos, Bronson Guarilha",
+   "titulo": "rede municipal na Sympla com natureza incerta: Negro é a Raiz da Liberdade, Sankofar Saberes Ancestrais, Cadência (Bruno Maia), Deixa Falar, Pequenos Exploradores, Tentativa 74, Amor em Tom Maior, A Biblioteca dos Sonhos Esquecidos, Bronson Guarilha; Os Artistas de Oz, A Revolta dos Brinquedos, Histórias de Um Pescador, Árvore de Palavras (CCJF), Quando a Floresta Dança!",
    "data": "2026-11-28",
    "motivo": "a fonte só dá o título; conferir se é apresentação aberta ou de escola"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "O que resta (Centro Hélio Oiticica)",
-   "data": "2026-11-23",
-   "motivo": "falta confirmar se são exposições e o horário de visitação"
   },
   {
    "fonte": "F028",
@@ -137,12 +131,6 @@
    "titulo": "CELEBRA 2026 (Jacob do Bandolim, 5/12); Mostra Final da Arena Dicró (5/12); Espetáculo de dança Essência (Hermeto Pascoal, 19/12)",
    "data": "2026-12-05",
    "motivo": "Só o título na fonte; podem ser apresentações de alunos das oficinas ou de escola/academia."
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Rodas de Leitura para Mover (Centro Coreográfico, até 4/12); O que resta: cotidiano, registros e formas do visível (Hélio Oiticica, até 11/12); Agroflorestinha – oficina de plantio (Arena Dicró, até 28/11)",
-   "data": "2026-11-27",
-   "motivo": "Temporada sem os dias e sem descrição; não é espetáculo (a regra de quinta a domingo não se aplica) e não se sabe se é aberto/gratuito ou se é exposição."
   },
   {
    "fonte": "FPLAT_bilheteriadigital",
@@ -440,7 +428,7 @@
   },
   {
    "fonte": "FPLAT_sympla",
-   "titulo": "Sympla só com título, natureza incerta: Onírico (base LABo, 7/12), Quintas Intenções (Casa Savana, 3/12), Cabana da Malandra (Mansão L&D, 9/12), Espetáculo de dança Essência (Areninha Hermeto Pascoal, 19/12)",
+   "titulo": "Sympla só com título, natureza incerta: Onírico (base LABo, 7/12), Quintas Intenções (Casa Savana, 3/12), Cabana da Malandra (Mansão L&D, 9/12), Espetáculo de dança Essência (Areninha Hermeto Pascoal, 19/12); Os Artistas de Oz, A Revolta dos Brinquedos, Histórias de Um Pescador, Árvore de Palavras (CCJF), Quando a Floresta Dança!",
    "data": "2026-12-03",
    "motivo": "conferir se é espetáculo aberto, festa ou apresentação de escola"
   },
@@ -449,6 +437,54 @@
    "titulo": "IMS: sessões de cinema de 12 e 13/12 (Fiz um foguete..., O ser querido, Alvorada de Glória, Uma em mil)",
    "data": "2026-12-12",
    "motivo": "o calendário mistura IMS Paulista e IMS Rio; não diz a unidade"
+  },
+  {
+   "fonte": "F016",
+   "titulo": "Carioca da Gema: shows de 5 a 21/12 (Família Moadir, Alana Valentte, Andrezão do Cacique, Turbilhão Carioca, Rennan Ribeiro, Samba d'Jorge, Samba de Lei, Dani Coimbra, Três a Varejo)",
+   "data": "2026-12-05",
+   "motivo": "a listagem não dá a hora; só 3 e 4/12 tinham hora"
+  },
+  {
+   "fonte": "FAGENDA_riotur",
+   "titulo": "TEM no MIS: Choro na Rua e Grupo Cria Infantil (13 e 20/12)",
+   "data": "2026-12-13",
+   "motivo": "a Riotur não deixa claro qual grupo toca em cada data"
+  },
+  {
+   "fonte": "FAGENDA_riotur",
+   "titulo": "Rio Réveillon 2027: palcos de Copacabana, Leme, Flamengo, Ilha e Madureira; Circuito de Natal nos parques",
+   "data": "2026-12-31",
+   "motivo": "sem atrações nem horário confirmados; conferir na fonte oficial"
+  },
+  {
+   "fonte": "F034",
+   "titulo": "Fundição Progresso: ensaios abertos da Orquestra Voadora (10 e 17/1) e do Monobloco (29/1)",
+   "data": "2027-01-10",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "F092",
+   "titulo": "IMS: Desenhar a Invisibilidade, Blecaute ao vivo e sessões de dezembro",
+   "data": "2026-12-05",
+   "motivo": "conferir se é no IMS Rio (a listagem mistura com o IMS Paulista)"
+  },
+  {
+   "fonte": "F097, F277, F074, F116, F090",
+   "titulo": "agenda do MAM (3 a 6/12), Museu da Vida (5 a 10/12), Casa Firjan (12/12 e janeiro), Teatro das Artes (janeiro), galerias (Nara Roesler e outras)",
+   "data": "2026-12-03",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "grupo 'cultural' da Sympla de 3/12: rodas de samba, forró, teatros comerciais (Vanucci, Fashion Mall, Brigitte Blair, Clara Nunes, Miguel Falabella) não redigidos",
+   "data": "2026-12-03",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FPLAT_bilheteriadigital, FAGENDA_allevents, FAGENDA_visitrio",
+   "titulo": "Samba e Pagode Festival (Mocidade, 20/1), Notas e Vozes (Theatro Municipal, 7/12), Encontro com a Música Brasileira (Sala Mário Tavares, 10/12), ensaios do Salgueiro, ensaios técnicos do Carnaval (janeiro)",
+   "data": "2026-12-07",
+   "motivo": "confirmar hora e fonte oficial"
   }
  ]
 }
