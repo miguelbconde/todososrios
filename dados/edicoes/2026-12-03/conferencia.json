@@ -145,6 +145,14 @@
    "id": "f-870b74aa68"
   },
   {
+   "titulo": "Andrezão do Cacique",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
+   "id": "f-25e6d54419"
+  },
+  {
    "id": "f-316f8e3cdb",
    "titulo": "Candlelight: O Melhor de Outlander",
    "campo": "sinopse",
@@ -783,6 +791,30 @@
    "veredito": "diverge",
    "detalhe": "EcoVilla diz 14h às 15h; Riotur diz 15h.",
    "resolucao": "Mantido: vale a fonte oficial do espaço (14h)."
+  },
+  {
+   "id": "f-c4bdbcd9c0",
+   "titulo": "Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Duo de pianos tem nomes na página (Maria Teresa Madeira e Érika Ribeiro); \"abertura\" não estava na fonte.",
+   "resolucao": "Corrigido: título e sinopse com as duas pianistas."
+  },
+  {
+   "id": "f-09e7e807b1",
+   "titulo": "Sob os Céus de Dezembro, com Luciana Zule",
+   "campo": "preco",
+   "veredito": "diverge",
+   "detalhe": "O museu diz que todas as atividades de dezembro são gratuitas.",
+   "resolucao": "Corrigido: grátis."
+  },
+  {
+   "id": "f-5761fe0332",
+   "titulo": "Oficina Xilo na Ecobag, com D'julia Gangary",
+   "campo": "preco",
+   "veredito": "diverge",
+   "detalhe": "O museu diz que todas as atividades de dezembro são gratuitas.",
+   "resolucao": "Corrigido: grátis."
   }
  ]
 }

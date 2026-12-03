@@ -1,15 +1,15 @@
 # Relatório da edição — Programação de hoje até 1 de fevereiro de 2027
 
-- Eventos e exposições: **979** (925 eventos com 9946 sessões; 54 em cartaz)
-- Grátis: **66** · preço popular (até R$ 40): **75**
-- Conferidos sem ressalva: **969** · a confirmar: **10**
+- Eventos e exposições: **991** (936 eventos com 9956 sessões; 55 em cartaz)
+- Grátis: **70** · preço popular (até R$ 40): **76**
+- Conferidos sem ressalva: **981** · a confirmar: **10**
 
 ## Distribuição por região
 
-- Centro: 169
-- Zona Sul: 290
-- Zona Sudoeste: 209
-- Zona Norte: 225
+- Centro: 173
+- Zona Sul: 295
+- Zona Sudoeste: 211
+- Zona Norte: 226
 - Zona Oeste: 86
 
 ## Conferente independente (IA)
@@ -32,6 +32,7 @@
 - **Com[o] Amortecer a Queda: práticas de uma dança inclinada a cair** (f-abef674624) · natureza · *duvida* — A fonte não diz se é apresentação ou prática aberta (aula); se for curso pago, sai. → **pendente (sai como “a confirmar”)**
 - **Novo Quinteto: Radamés Gnattali e Oscar Bolão – Festival Radamés Gnattali 120 anos** (f-f9d32e3634) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse reescrita só com o que a fonte diz.**
 - **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** (f-870b74aa68) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse reescrita só com o que a fonte diz.**
+- **Andrezão do Cacique** (f-25e6d54419) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse reescrita só com o que a fonte diz.**
 - **Candlelight: O Melhor de Outlander** (f-316f8e3cdb) · sinopse · *diverge* — Dizia ser concerto tributo sem ligação com os artistas; a página não diz isso. Faltava a classificação (a partir de 8 anos). → **Corrigido: sinopse e classificação conforme a fonte.**
 - **Candlelight: Tributo ao Oasis** (f-b36c446b0c) · local · *duvida* — A Fever escreve 'Solar de Botafogo'; Teatro Rival e Teatro dos Quatro sem 'subsolo'/'Shopping da Gávea'. → **Mantido: nome e endereço iguais aos das fichas já na base para o mesmo espaço.**
 - **An Idiot's Guide to Wine: Uma Comédia sobre Vinho** (f-dfa1349655) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse só com o que a fonte diz.**
@@ -112,6 +113,9 @@
 - **Ana Carolina: 25 Anas** (f-da095602e6) · sessoes · *duvida* — 20h é a abertura da casa; show previsto para 23h. → **Corrigido: hora do show (23h), abertura na nota.**
 - **Temporada de Encontros e Memórias: Rodrigo Santos** (f-a90e853685) · local · *diverge* — "Terraço" não está no serviço desta data. → **Corrigido: local sem o terraço.**
 - **Dia Mundial do Solo na EcoVilla** (f-c5a4fa874a) · sessoes · *diverge* — EcoVilla diz 14h às 15h; Riotur diz 15h. → **Mantido: vale a fonte oficial do espaço (14h).**
+- **Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro** (f-c4bdbcd9c0) · sinopse · *diverge* — Duo de pianos tem nomes na página (Maria Teresa Madeira e Érika Ribeiro); "abertura" não estava na fonte. → **Corrigido: título e sinopse com as duas pianistas.**
+- **Sob os Céus de Dezembro, com Luciana Zule** (f-09e7e807b1) · preco · *diverge* — O museu diz que todas as atividades de dezembro são gratuitas. → **Corrigido: grátis.**
+- **Oficina Xilo na Ecobag, com D'julia Gangary** (f-5761fe0332) · preco · *diverge* — O museu diz que todas as atividades de dezembro são gratuitas. → **Corrigido: grátis.**
 
 ## Conferência mecânica (regras)
 
@@ -142,6 +146,7 @@
 - [baixa] **Patrulhinha de Natal** (f-836c624a59) — Preço não informado na fonte
 - [baixa] **O Rabo da Lagartixa, ficções em voz alta – Quinta é Cultura** (f-5ac17a363c) — Preço não informado na fonte
 - [baixa] **Paixão de Ler e Festival Literário Rio Diversidade** (f-4f5630df3c) — Preço não informado na fonte
+- [baixa] **Lançamento: Boas Festas – 100 mensagens notáveis de fim de ano** (f-0dffc1487f) — Preço não informado na fonte
 - [baixa] **Dia de Jogo** (f-176da8f5f3) — Preço não informado na fonte
 - [baixa] **À(e)spera** (f-20f6238efb) — Preço não informado na fonte
 - [baixa] **O Sonho de Ícaro** (f-38ba6a7f25) — Preço não informado na fonte
@@ -149,9 +154,11 @@
 - [baixa] **Saulo Ligo e André Bertini: Abênça** (f-535034cd59) — Preço não informado na fonte
 - [baixa] **Macacos** (f-6123349553) — Preço não informado na fonte
 - [baixa] **Vozerê** (f-7e74b91103) — Preço não informado na fonte
+- [baixa] **Lançamento: Histórias da Mata, de Roberto DaMatta** (f-8633a29253) — Preço não informado na fonte
 - [baixa] **Brás Cubas (Armazém Companhia de Teatro)** (f-913b8130f3) — Preço não informado na fonte
 - [baixa] **Pororoca** (f-e449afdfbe) — Preço não informado na fonte
 - [baixa] **O Pulso Ainda Pulsa** (f-eaa477ab3e) — Preço não informado na fonte
+- [baixa] **Andrezão do Cacique** (f-25e6d54419) — Preço não informado na fonte
 - [baixa] **Violões Itinerantes: Do Rio a Exu** (f-31041482e5) — Preço não informado na fonte
 - [baixa] **Luan Pureza celebra Iansã – Santa Bárbara** (f-da9a28b5f7) — Preço não informado na fonte
 - [baixa] **Adorável Face de Andronieva Petrosa** (2026-11-19-151) — Preço não informado na fonte
@@ -170,11 +177,13 @@
 - [baixa] **Nosso Pagode no Terraço da Vila** (f-89134a5874) — Preço não informado na fonte
 - [baixa] **Abertura da exposição "Você já escutou a terra?"** (f-df79058627) — Preço não informado na fonte
 - [baixa] **1º Encontro de Violonistas Compositores: Andrea Perrone** (f-216d584925) — Preço não informado na fonte
+- [baixa] **Lançamento: Tecnologias da Infertilidade, de Fernanda Vecchi Alzuguir** (f-3408ef7613) — Preço não informado na fonte
 - [baixa] **VibraSons** (f-394e86f0c0) — Preço não informado na fonte
 - [baixa] **Sambotica na Capiberibe** (f-a34ef022b5) — Preço não informado na fonte
 - [baixa] **Lisa, Lesa & Louca** (f-ce2b9d48cf) — Preço não informado na fonte
 - [baixa] **Escola do Rock** (2026-11-19-143) — Preço não informado na fonte
 - [baixa] **Patati Patatá Circo Show** (f-44d3abbad6) — Preço não informado na fonte
+- [baixa] **Enzo Belmonte e Banda Santo Samba** (f-513518e6b0) — Preço não informado na fonte
 - [baixa] **Guilherme Arantes** (f-03bc18ee86) — Preço não informado na fonte
 - [baixa] **A Vida Passou por Aqui** (f-0405b8de0e) — Preço não informado na fonte
 - [baixa] **Cabaret – Absurdos e Variedades** (f-0c1ae21378) — Preço não informado na fonte
@@ -192,9 +201,11 @@
 - [baixa] **Sábado Musical com Jubarte – Uma Viagem pelo Brasil** (f-cd5736cab1) — Preço não informado na fonte
 - [baixa] **Dingo Béu e o Elfo Maluco** (f-438a649c4e) — Preço não informado na fonte
 - [baixa] **Festival Contarolando Histórias** (f-dcc73bca1e) — Preço não informado na fonte
+- [baixa] **Lançamento infantil: Lupi e Baduki – O colar perdido da coragem** (f-45fb2bf979) — Preço não informado na fonte
 - [baixa] **Samba do Xoxó no Terraço da Vila** (f-7d69feeb3e) — Preço não informado na fonte
 - [baixa] **Pagode com Molho** (f-a30fd6d928) — Preço não informado na fonte
 - [baixa] **Arlindinho na Batuq** (f-8b1104fd8d) — Preço não informado na fonte
+- [baixa] **As Roupas Mágicas do Rei: autógrafos e contação de história** (f-d7d0dcac3a) — Preço não informado na fonte
 - [baixa] **Orquestra de Cordas Dedilhadas da UNIRIO – Série Vitrine Musical** (f-088e8527d9) — Preço não informado na fonte
 - [baixa] **Burning Love Band: An Elvis Tribute** (f-1b5f7ef2ba) — Preço não informado na fonte
 - [baixa] **Samba da Sil – Temporada de Verão, edição de dezembro** (f-d53b7cf7df) — Preço não informado na fonte
@@ -550,6 +561,7 @@ Regras de curadoria:
 - **Árvore do Rio, na Lagoa** — Fonte: calendário da Riotur (o Visit Rio confirma a inauguração em 28/11). A fonte não fala de preço; é atração em espaço público, mas não marquei grátis.
 - **Modos de (co)existir, de Mariana Fogaça** — A ronda não trouxe o site da galeria: fatos da ArtRio, link da agenda (a página própria da exposição não foi lida). Visita só com agendamento, de segunda a sexta; o telefone da galeria ficou fora da ficha, está no link. Preço não informado.
 - **Natal do Rio: Árvore da Enseada de Botafogo** — Só a Riotur tem o evento na ronda; a página cita outras datas (12, 13, 19, 20 e 25/12) que podem ser de atrações especiais, sem detalhe no serviço.
+- **Wilton Montenegro: o avesso dos olhos abertos** — Endereço do campus como nas outras fichas da UERJ.
 - **Infâncias** — Correção de 26/11: horário de visitação e endereço (nº 190) tirados do site da FGV Arte, que anuncia a inauguração em 26 e 28/11; o site ainda não tem página própria da mostra, então o link continua o do Arte que Acontece. Fim (02/05/2027) e preço só no Arte que Acontece / não informados. Marquei Infantil pelo tema; a fonte não diz se é voltada a crianças.
 - **Gordon Parks: A América Sou Eu** — A ronda só trouxe a listagem do CCBB Rio, sem a página própria da exposição: link para a página de programação. Sem texto de apresentação: sinopse mínima, só com título, artista e datas. Horário de visitação tirado das outras exposições do CCBB Rio no mesmo arquivo (o mesmo das fichas do CCBB na base); a fonte não dá o horário desta. Preço e classificação não informados (a listagem só diz "ingressos"). Horário de visitação desta mostra não informado na fonte; campo vazio.
 - **Projeção mapeada de O Quebra-Nozes na fachada do Theatro Municipal** — Os horários das projeções não vêm no trecho coletado (o texto chega cortado); é à noite, segundo a fonte ('noite de abertura').
@@ -584,6 +596,7 @@ Regras de curadoria:
 - **Paixão de Ler e Festival Literário Rio Diversidade** — A listagem da Sympla só dá título, dia, hora e lugar: não diz a programação, o preço nem a classificação. Organizador: órgão público (Município do Rio). Endereço escrito como nas outras fichas da Arena Dicró (Rua Flora Lobo, Parque Ary Barroso).
 - **La Strada – Os Que Vieram Antes de Nós** — Ronda de 26/11: novas sessões de 3 a 6/12. Para essas a agenda não informa o preço; o preço da ficha (R$ 30, meia R$ 15) é o das sessões de novembro. Sessões já passadas (19 e 22/11) retiradas. Libras só em 28 e 29/11. O Sesc ainda não informou o preço das sessões de dezembro; mantido o de novembro.
 - **Laura Valle canta Cole Porter – Sala Jazz** — O roteiro não diz se R$ 40 é a inteira. O roteiro não informa classificação etária nem acessibilidade.
+- **Lançamento: Boas Festas – 100 mensagens notáveis de fim de ano** — A fonte não informa preço.
 - **ERICO – Solo de Clarineta** — O site corta a hora de sábado e domingo ("18"); lida como 18h. Sessões montadas pelo período e pelos dias da semana informados. Teatro III do CCBB.
 - **Dia de Jogo** — A listagem da Sympla não informa preço nem classificação. organizador: Má Companhia De Teatro. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
 - **À(e)spera** — Dias pela fonte (quinta a domingo). Preço não informado na listagem.
@@ -595,10 +608,12 @@ Regras de curadoria:
 - **Saulo Ligo e André Bertini: Abênça** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria Casa do Choro.
 - **Macacos** — Preço não informado.
 - **Vozerê** — Preço não informado na listagem; a fonte não diz quem se apresenta.
+- **Lançamento: Histórias da Mata, de Roberto DaMatta** — A fonte não informa preço. A fonte só dá o primeiro nome da mediadora (Maria Victória).
 - **Brás Cubas (Armazém Companhia de Teatro)** — A listagem da Sympla não informa preço nem classificação. organizador: Espaço Armazém - Fundição Progresso. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
 - **Gosto Amargo na Pele** — Correção de 26/11 com o PDF da Secretaria (26/11–02/12): preço e classificação; dias e horários iguais aos da Sympla. Link mantido na página de ingressos da Sympla (o PDF não dá página própria). Organizador: órgão público (Município do Rio).
 - **Pororoca** — Só a Riotur traz o espetáculo na ronda (não está na agenda do Sesc lida hoje). Período de 5/11 a 6/12 tirado do texto da página da Riotur; sessões listadas de hoje até 6/12. Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
 - **O Pulso Ainda Pulsa** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; Teatro presumido pelo espaço.
+- **Andrezão do Cacique** — A fonte não informa preço nem classificação.
 - **Violões Itinerantes: Do Rio a Exu** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Luan Pureza celebra Iansã – Santa Bárbara** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
 - **Adorável Face de Andronieva Petrosa** — A coleta não trouxe o preço. Correção de 26/11: acrescentadas as sessões até 20/12 (quinta a sábado, 20h; domingo, 19h), segundo a página da peça no site do Teatro Poeira; link trocado pela página da peça. A Sympla lista a peça no Teatro Poeira; mantido o Poeirinha, como diz o site do teatro.
@@ -621,14 +636,15 @@ Regras de curadoria:
 - **Coral RéP** — Só a Revista CONCERTO tem a apresentação na ronda. A revista termina com "Boulevard", o que pode indicar que a apresentação é no espaço externo do teatro, não na sala; não confirmado. Classificação não informada. Endereço escrito como nas outras fichas do Theatro Municipal na base ("Praça Floriano", a mesma Praça Marechal Floriano).
 - **The Jazz Room: Um Tributo a Frank Sinatra e Louis Armstrong** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A Fever menciona um ingresso 'Entrada Social', sem dar o valor.
 - **1º Encontro de Violonistas Compositores: Andrea Perrone** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Lançamento: Tecnologias da Infertilidade, de Fernanda Vecchi Alzuguir** — A fonte não informa preço. Livro de ciências sociais, não de saúde ou autoajuda.
 - **VibraSons** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou** — O período começa em 03/12 (quinta), mas os dias informados são sex, sáb, dom e seg: listadas só as sessões de 04 a 07/12. Teatro I.
 - **Duo Gazzana – Série Piano na Sala** — O roteiro não diz se R$ 40 é a inteira. O roteiro não informa classificação etária nem acessibilidade.
 - **Sambotica na Capiberibe** — A listagem da Sympla não informa preço, classificação nem quem toca. Música presumida pelo nome e pelo perfil da casa. O número 27 vem do nome do espaço.
 - **Lisa, Lesa & Louca** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 19h, a 20/12); dias presumidos de quinta a domingo, 19h. Gênero não informado; Teatro presumido pelo espaço. Organização independente. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
 - **Ah!Banda – Prezadíssimos Ouvintes (Uerj Sem Muros)** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Divisão de Teatro da UERJ. Endereço completo do campus (nº 524) não vem da listagem.
 - **Escola do Rock** — A fonte não informa o preço. Correção de 26/11: acrescentadas as sessões até o fim da temporada (13/12), pelo próprio trecho do site (sábados e domingos às 15h; sextas às 19h30 só em 4 e 11/12). A Riotur diz 'Sextas, às 19h30' sem restringir; segui o site do espaço e não pus 27/11.
 - **Patati Patatá Circo Show** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas).
+- **Enzo Belmonte e Banda Santo Samba** — A fonte não informa preço nem classificação.
 - **Guilherme Arantes** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
 - **A Vida Passou por Aqui** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Cabaret – Absurdos e Variedades** — A listagem da Sympla não informa preço nem classificação. Organizador: o próprio Circo Crescer e Viver. Noite de cabaré presumida pelo título; a casa já apresentou outras edições do Cabaret, não é mostra de alunos.
@@ -657,17 +673,21 @@ Regras de curadoria:
 - **Um Defeito de Cor na Pequena África** — Grátis. A fonte cita guiamento do grupo Contos da Guia, mas não diz se parte da atividade acontece fora da unidade; local mantido como Sesc Tijuca e sem marca de "Na rua".
 - **Dia Mundial do Solo na EcoVilla** — Conflito de horário: a EcoVilla diz 14h às 15h; a Riotur, 15h. Valeu a fonte oficial do espaço (14h).
 - **A Mensagem de Jequi** — A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). Sessão audiovisual gratuita fora da grade comercial.
+- **Lançamento infantil: Lupi e Baduki – O colar perdido da coragem** — A fonte não informa preço. Infantil pelo tipo do livro.
 - **Samba do Xoxó no Terraço da Vila** — Nova data (5/12) na Sympla; a sessão de 22/11 já passou. A listagem não informa preço nem classificação.
 - **Pagode com Molho** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca.
 - **Djavan – O Musical: Vidas pra contar** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026)).
+- **Oficina Xilo na Ecobag, com D'julia Gangary** — Grátis: o museu diz que todas as atividades de dezembro são gratuitas. Vagas e inscrição não informadas.
 - **Cadê o Sobrevento?** — Ronda de 26/11: novas sessões em 5, 6, 12 e 13/12. Para essas a agenda não informa o preço; o preço da ficha (R$ 20, meia R$ 10) é o das sessões de novembro. A sessão de 22/11 (a única com Libras) já passou e saiu. Classificação livre. O Sesc ainda não informou o preço das sessões de dezembro; mantido o de novembro.
 - **Arlindinho na Batuq** — Preço não informado na listagem.
+- **As Roupas Mágicas do Rei: autógrafos e contação de história** — A fonte não informa preço. Infantil pela contação de história.
 - **Orquestra de Cordas Dedilhadas da UNIRIO – Série Vitrine Musical** — A listagem da Sympla não informa preço nem classificação. organizador: Sérgio Barrenechea. Organizador: pessoa física ligada à série, não órgão público.
 - **Burning Love Band: An Elvis Tribute** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Clássicos do Brasil: Fábio Jr., Roupa Nova e Paulo Ricardo** — Fora das fontes do Núcleo (vende pela Bilheteria Digital); confirmado no calendário da Riotur em 25/11. A página não separa abertura dos portões e início dos shows; endereço igual ao das outras noites. 'TÉRMINO DAS VENDAS ONLINE' na página é uma contagem regressiva (em 25/11 faltavam 3 a 11 dias), não o fim das vendas.
 - **Maria no Fio da Navalha** — Correção de 26/11 com o PDF da Secretaria: preço e classificação; dias e horários iguais aos da Sympla. Link mantido na página de ingressos da Sympla. Organizador: órgão público (Município do Rio).
 - **Samba da Sil – Temporada de Verão, edição de dezembro** — Preço não informado na listagem.
 - **Jazz Proibidão no CCBB** — O período 05 a 06/12 é uma noite só (sábado, das 18h às 4h de domingo). O resumo da página diz 18 anos e o bloco de serviço diz 16 anos: ficou 16, do serviço. O site não informa preço.
+- **Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou** — Estreia adiada pelo CCBB para 5/12 (sábado), por motivo de saúde: saiu a sessão de 4/12. Sessões de 5 a 7/12. Teatro I.
 - **Oratório de Natal – Associação de Canto Coral (Tijuca)** — Mesmo programa repete em 13/12 na Cidade das Artes (ficha própria). O roteiro não informa classificação etária nem acessibilidade.
 - **Samblack II com Paula Quintanilha** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Thais na Casinha convida Ayla e Renata Santiago** — A listagem da Sympla não informa preço, classificação nem gênero; Música presumida pelo formato "convida" e pelo perfil da casa. O número 27 vem do nome do espaço.
@@ -691,6 +711,7 @@ Regras de curadoria:
 - **Samba das Rosalinas na Batuq** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa.
 - **Samba da Alvorada no Terraço da Vila** — A listagem da Sympla não informa preço nem classificação.
 - **Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso** — Fora das fontes do Núcleo (vende pela Bilheteria Digital); confirmado no calendário da Riotur em 25/11. 'Os Paralamas do Sucesso' é o nome completo usado no site do festival; a bilheteria escreve 'Paralamas'. A página não separa abertura dos portões e início dos shows. 'TÉRMINO DAS VENDAS ONLINE' na página é uma contagem regressiva (em 25/11 faltavam 3 a 11 dias), não o fim das vendas.
+- **Sob os Céus de Dezembro, com Luciana Zule** — Grátis: o museu diz que todas as atividades de dezembro são gratuitas. Classificação não informada. Também está na Sympla (bileto.sympla.com.br/event/131121). Endereço como nas outras fichas do museu (a Sympla dá o nº 3300).
 - **Domingo das Crianças: Coloridos Coral em "Amores Coloridos"** — A fonte só dá o título; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Série infantil do equipamento, já presente na base.
 - **Casuarina 25 anos, com João Cavalcanti e Moyseis Marques** — A listagem da Sympla não informa preço nem classificação. Organização independente.
 - **Batuq em Verde e Rosa – 5ª edição** — A listagem da Sympla não informa preço nem classificação. Organizador: Batuq Casa de Samba. Atrações não informadas.
@@ -720,6 +741,7 @@ Regras de curadoria:
 - **Terças no Ipanema: Celso Fonseca** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; classifiquei como Música pela série.
 - **Primeira Pessoa** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **As Coisas que me Tiram o Sono** — A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Música no Museu: Luiz Bomfim e Regina Lacerda** — No 4º andar, sala 26.
 - **Luiz Bomfim e Regina Lacerda – Concertos de Natal** — O roteiro não informa classificação etária nem acessibilidade.
 - **Corais infantis da UFRJ – Concerto de Natal na Candelária** — O roteiro não informa classificação etária nem acessibilidade.
 - **Baile Charme de Natal** — Organizador: órgão público (Município do Rio). Preço não informado.
@@ -727,6 +749,7 @@ Regras de curadoria:
 - **Concurso da Corte Real do Carnaval 2027: eliminatórias** — Só a Riotur traz o evento na ronda. Não informa preço nem classificação; atrações 'em breve'. A Riotur escreve 'LBT+' aqui e 'LGBT+' na página das finais; usei LGBT+.
 - **Nasce uma FrankStella** — Grátis. A peça nasceu no Laboratório Cênico (processo de criação colaborativo); entrou como espetáculo, não como apresentação de curso.
 - **PT-BR Mostra de Teatro Brasil** — Uma ficha para a mostra; o espetáculo de cada dia e a classificação de cada um estão no link. Sessões de quarta a domingo, como diz a fonte.
+- **Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro** — A fonte não diz se R$ 10 é a inteira nem a classificação. "Primeira noite": 9/12 é o primeiro dia do festival.
 - **Quarteto de Cordas da UFF** — O roteiro não diz se R$ 30 é a inteira. O roteiro não informa classificação etária nem acessibilidade.
 - **Dragstar – 14ª temporada: a grande final** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
 - **Dilma Oliveira** — A fonte repete a linha de 30/12; contei uma sessão só. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.

@@ -5,7 +5,7 @@
   "fim": "2027-02-01",
   "titulo": "Programação de hoje até 1 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-03T05:52-03:00",
+ "atualizado_em": "2026-12-03T05:56-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1018,6 +1018,40 @@
    "entrou_em": "2026-12-03",
    "sinopse_en": "Christmas tree on the Enseada de Botafogo, part of the Natal do Rio project, lit every night at 7 pm, from 6 December to 6 January.",
    "sinopse_es": "Árbol de Navidad en la Enseada de Botafogo, del proyecto Natal do Rio, encendido todas las noches a las 19 h, del 6 de diciembre al 6 de enero.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-11-26",
+    "fim": "2027-01-08",
+    "horario": "Segunda a sexta, 9h–19h (exceto feriados)"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Wilton Montenegro: o avesso dos olhos abertos",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Galeria Candido Portinari (UERJ)",
+   "endereco": "Rua São Francisco Xavier, 524",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "Exposição de Wilton Montenegro na Galeria Candido Portinari, no campus Maracanã da UERJ, com curadoria de Fernanda Pequeno e assistência de curadoria de Flavia Paula.",
+   "fonte": "UERJ (agenda oficial)",
+   "link": "https://www.uerj.br/agenda/exposicao-wilton-montenegro-o-avesso-dos-olhos-abertos-na-galeria-candido-portinari/",
+   "id": "f-32450545d0",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Exhibition by Wilton Montenegro at the Galeria Candido Portinari, on UERJ's Maracanã campus, curated by Fernanda Pequeno with curatorial assistance by Flavia Paula.",
+   "sinopse_es": "Exposición de Wilton Montenegro en la Galeria Candido Portinari, en el campus Maracanã de la UERJ, con curaduría de Fernanda Pequeno y asistencia de curaduría de Flavia Paula.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -2307,6 +2341,41 @@
     {
      "data": "2026-12-03",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Lançamento: Boas Festas – 100 mensagens notáveis de fim de ano",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Shopping Leblon",
+   "endereco": "Av. Afrânio de Melo Franco, 290",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Bia Correa do Lago autografa a seleção de cem cartões e cartas de Natal e Ano-Novo de personalidades como Machado de Assis, Drummond, Portinari, Chagall e Paul McCartney, ao longo de quase dois séculos.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "id": "f-0dffc1487f",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Bia Correa do Lago signs her selection of a hundred Christmas and New Year cards and letters by figures such as Machado de Assis, Drummond, Portinari, Chagall and Paul McCartney, spanning almost two centuries.",
+   "sinopse_es": "Bia Correa do Lago firma su selección de cien tarjetas y cartas de Navidad y Año Nuevo de personalidades como Machado de Assis, Drummond, Portinari, Chagall y Paul McCartney, a lo largo de casi dos siglos.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
     },
     {
      "data": "2026-12-04",
@@ -2882,6 +2951,41 @@
     {
      "data": "2026-12-03",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Lançamento: Histórias da Mata, de Roberto DaMatta",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Ipanema",
+   "endereco": "Rua Visconde de Pirajá, 572",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Roberto DaMatta autografa e conversa com Maria Victória sobre \"Histórias da Mata\", contos de autoficção que misturam suas vivências com os indígenas Apinayé e lembranças pessoais.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "id": "f-8633a29253",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Roberto DaMatta signs and talks with Maria Victória about \"Histórias da Mata\", autofiction stories that blend his time with the Apinayé people and personal memories.",
+   "sinopse_es": "Roberto DaMatta firma y conversa con Maria Victória sobre \"Histórias da Mata\", cuentos de autoficción que mezclan sus vivencias con los indígenas Apinayé y recuerdos personales.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
     },
     {
      "data": "2026-12-05",
@@ -3055,6 +3159,42 @@
    "entrou_em": "2026-11-22",
    "sinopse_en": "\"O Pulso Ainda Pulsa\" at Teatro Municipal Gonzaguinha, in Praça XI.",
    "sinopse_es": "\"O Pulso Ainda Pulsa\" en el Teatro Municipal Gonzaguinha, en Praça XI.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Andrezão do Cacique",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Andrezão do Cacique homenageia os poetas que se reuniam em volta da famosa tamarineira, como Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto e Luiz Carlos da Vila, e canta sucessos do Fundo de Quintal.",
+   "fonte": "Site do Carioca da Gema (ronda de 03/12)",
+   "link": "https://www.barcariocadagema.com.br/",
+   "id": "f-25e6d54419",
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-03",
+   "sinopse_en": "Andrezão do Cacique pays tribute to the poets who gathered around the famous tamarind tree, such as Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto and Luiz Carlos da Vila, and sings Fundo de Quintal hits.",
+   "sinopse_es": "Andrezão do Cacique homenajea a los poetas que se reunían alrededor del famoso tamarindo, como Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto y Luiz Carlos da Vila, y canta éxitos de Fundo de Quintal.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -4034,6 +4174,41 @@
     {
      "data": "2026-12-04",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Lançamento: Tecnologias da Infertilidade, de Fernanda Vecchi Alzuguir",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Botafogo",
+   "endereco": "Rua Voluntários da Pátria, 97",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Fernanda Vecchi Alzuguir autografa e conversa com Marcos Carvalho sobre seu livro, que discute como ideias de gênero, ciência e natureza aparecem na promoção das técnicas de reprodução assistida.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "id": "f-3408ef7613",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Fernanda Vecchi Alzuguir signs and talks with Marcos Carvalho about her book, which discusses how ideas of gender, science and nature appear in the promotion of assisted reproduction techniques.",
+   "sinopse_es": "Fernanda Vecchi Alzuguir firma y conversa con Marcos Carvalho sobre su libro, que analiza cómo las ideas de género, ciencia y naturaleza aparecen en la promoción de las técnicas de reproducción asistida.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
     },
     {
      "data": "2026-12-05",
@@ -4070,54 +4245,6 @@
    "sinopse_en": "\"VibraSons\" at the Centro Coreográfico da Cidade, in Tijuca, from December 4 to 6.",
    "sinopse_es": "\"VibraSons\" en el Centro Coreográfico da Cidade, en Tijuca, del 4 al 6 de diciembre.",
    "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-04",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-05",
-     "hora": "18:00"
-    },
-    {
-     "data": "2026-12-06",
-     "hora": "18:00"
-    },
-    {
-     "data": "2026-12-07",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
-   "preco_min": 15,
-   "preco_max": 30,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "endereco": "Rua Primeiro de Março, 66",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "titulo": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou",
-   "areas": [
-    "Teatro",
-    "Música"
-   ],
-   "tipo": "evento",
-   "sinopse": "Musical do grupo mineiro Ponto de Partida, inédito no Rio, construído sobre a obra do letrista Fernando Brant, com canções como \"Travessia\", \"Encontros e Despedidas\" e \"Nos Bailes da Vida\". Direção e dramaturgia de Regina Bertola.",
-   "fonte": "CCBB Rio (programação oficial)",
-   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
-   "id": "f-6a29fd4761",
-   "entrou_em": "2026-11-30",
-   "sinopse_en": "Musical by the Minas Gerais group Ponto de Partida, never before staged in Rio, built on the work of lyricist Fernando Brant, with songs such as \"Travessia\", \"Encontros e Despedidas\" and \"Nos Bailes da Vida\". Directed and written by Regina Bertola.",
-   "sinopse_es": "Musical del grupo minero Ponto de Partida, inédito en Río, construido sobre la obra del letrista Fernando Brant, con canciones como \"Travessia\", \"Encontros e Despedidas\" y \"Nos Bailes da Vida\". Dirección y dramaturgia de Regina Bertola.",
-   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -4463,6 +4590,41 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Patati Patatá Circo Show in the Carrefour Barra parking lot, on Avenida das Américas, in Barra da Tijuca, from December 4 to January 10.",
    "sinopse_es": "Patati Patatá Circo Show en el estacionamiento del Carrefour Barra, en la Avenida das Américas, en Barra da Tijuca, del 4 de diciembre al 10 de enero.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Enzo Belmonte e Banda Santo Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Enzo Belmonte, último afilhado musical de Beth Carvalho e nome da nova geração do samba, se apresenta com a Banda Santo Samba.",
+   "fonte": "Site do Carioca da Gema (ronda de 03/12)",
+   "link": "https://www.barcariocadagema.com.br/",
+   "id": "f-513518e6b0",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Enzo Belmonte, Beth Carvalho's last musical godson and a name of the new generation of samba, performs with Banda Santo Samba.",
+   "sinopse_es": "Enzo Belmonte, último ahijado musical de Beth Carvalho y nombre de la nueva generación del samba, se presenta con la Banda Santo Samba.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -5723,6 +5885,42 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
+   "aviso": "",
+   "titulo": "Lançamento infantil: Lupi e Baduki – O colar perdido da coragem",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Ipanema",
+   "endereco": "Rua Visconde de Pirajá, 572",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Reynaldo Marchesini autografa o livro infantil sobre a amizade entre Lupi, uma jovem loba-guará aventureira, e Baduki, um bicho-preguiça que ama os livros, numa jornada por florestas e lendas.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "id": "f-45fb2bf979",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Reynaldo Marchesini signs his children's book about the friendship between Lupi, an adventurous young maned wolf, and Baduki, a sloth who loves books, on a journey through forests and legends.",
+   "sinopse_es": "Reynaldo Marchesini firma el libro infantil sobre la amistad entre Lupi, una joven loba de crin aventurera, y Baduki, un perezoso que ama los libros, en un viaje por bosques y leyendas.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
    "titulo": "Samba do Xoxó no Terraço da Vila",
    "areas": [
     "Música"
@@ -5881,6 +6079,42 @@
     {
      "data": "2026-12-05",
      "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Oficina Xilo na Ecobag, com D'julia Gangary",
+   "areas": [
+    "Infantil",
+    "Artes Visuais"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Pontal",
+   "endereco": "Av. Célia Ribeiro da Silva Mendes, s/nº",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Oficina para crianças e famílias: o artista D'julia Gangary mostra suas matrizes de madeira e ensina a estampar, em xilogravura, bolsas de tecido com imagens das Folias de Reis, das pastorinhas e do reisado. Cada participante leva a bolsa para casa.",
+   "fonte": "Museu do Pontal (programação oficial)",
+   "link": "https://museudopontal.org.br/programacao/xilogravura-ecobag-5-dezembro-16h/",
+   "id": "f-5761fe0332",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Workshop for children and families: artist D'julia Gangary shows his wooden blocks and teaches how to print, in woodcut, cloth bags with images of the Folias de Reis, the pastorinhas and the reisado. Each participant takes the bag home.",
+   "sinopse_es": "Taller para niños y familias: el artista D'julia Gangary muestra sus matrices de madera y enseña a estampar, en xilografía, bolsas de tela con imágenes de las Folias de Reis, las pastorinhas y el reisado. Cada participante se lleva la bolsa a casa.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "16:00"
     },
     {
      "data": "2026-12-06",
@@ -5955,6 +6189,42 @@
    "entrou_em": "2026-11-29",
    "sinopse_en": "An afternoon of samba with Arlindinho at Batuq Casa de Samba, in Penha.",
    "sinopse_es": "Tarde de samba con Arlindinho en la Batuq Casa de Samba, en Penha.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "As Roupas Mágicas do Rei: autógrafos e contação de história",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Botafogo",
+   "endereco": "Rua Voluntários da Pátria, 97",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Henrique Rodrigues e Talita Almeida autografam o livro infantil sobre um costureiro que põe um pouco de magia em cada peça, com contação de história por Silvia Castro.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "id": "f-d7d0dcac3a",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Henrique Rodrigues and Talita Almeida sign the children's book about a tailor who puts a little magic into every piece, with storytelling by Silvia Castro.",
+   "sinopse_es": "Henrique Rodrigues y Talita Almeida firman el libro infantil sobre un sastre que pone un poco de magia en cada prenda, con narración de cuentos a cargo de Silvia Castro.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -6171,6 +6441,51 @@
    "sinopse_en": "A night bringing together jazz and Rio funk, created by trombonist and singer Josiel Konrad, from the Baixada Fluminense, with guest appearances by Leo Gandelman and Carol Dall Farra, Bonde das Maravilhas, AfroJazz, AfroFunk Rio and DJs, from 6 pm to 4 am in the outdoor area.",
    "sinopse_es": "Noche que une jazz y funk carioca, creada por el trombonista y cantante Josiel Konrad, de la Baixada Fluminense, con participación de Leo Gandelman y Carol Dall Farra, Bonde das Maravilhas, AfroJazz, AfroFunk Rio y DJs, de 18 h a 4 h en el área externa.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "titulo": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou",
+   "areas": [
+    "Teatro",
+    "Música"
+   ],
+   "tipo": "evento",
+   "sinopse": "Musical do grupo mineiro Ponto de Partida, inédito no Rio, construído sobre a obra do letrista Fernando Brant, com canções como \"Travessia\", \"Encontros e Despedidas\" e \"Nos Bailes da Vida\". Direção e dramaturgia de Regina Bertola.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
+   "id": "f-6a29fd4761",
+   "entrou_em": "2026-11-30",
+   "atualizado_em": "2026-12-03",
+   "sinopse_en": "Musical by the Minas Gerais group Ponto de Partida, never before staged in Rio, built on the work of lyricist Fernando Brant, with songs such as \"Travessia\", \"Encontros e Despedidas\" and \"Nos Bailes da Vida\". Directed and written by Regina Bertola.",
+   "sinopse_es": "Musical del grupo minero Ponto de Partida, inédito en Río, construido sobre la obra del letrista Fernando Brant, con canciones como \"Travessia\", \"Encontros e Despedidas\" y \"Nos Bailes da Vida\". Dirección y dramaturgia de Regina Bertola.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6989,6 +7304,42 @@
    "sinopse_en": "Closing day of the Clássicos do Brasil festival at Marina da Glória, with shows by Pepeu Gomes, Os Paralamas do Sucesso and Caetano Veloso.",
    "sinopse_es": "Día de cierre del festival Clássicos do Brasil en la Marina da Glória, con shows de Pepeu Gomes, Os Paralamas do Sucesso y Caetano Veloso.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sob os Céus de Dezembro, com Luciana Zule",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Pontal",
+   "endereco": "Av. Célia Ribeiro da Silva Mendes, s/nº",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "A narradora e dramaturga Luciana Zule conta histórias de como diferentes culturas usaram os nascimentos, de contos de Natal ao nascimento dos astros, para falar da relação entre a Terra e o Sol.",
+   "fonte": "Museu do Pontal (programação oficial)",
+   "link": "https://museudopontal.org.br/programacao/sob-os-ceus-de-dezembro-6-dezembro-16h/",
+   "id": "f-09e7e807b1",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Storyteller and playwright Luciana Zule tells how different cultures have used births, from Christmas tales to the birth of the stars, to speak of the relationship between the Earth and the Sun.",
+   "sinopse_es": "La narradora y dramaturga Luciana Zule cuenta cómo distintas culturas usaron los nacimientos, de los cuentos navideños al nacimiento de los astros, para hablar de la relación entre la Tierra y el Sol.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -8099,6 +8450,41 @@
     }
    ],
    "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Música no Museu: Luiz Bomfim e Regina Lacerda",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O barítono Luiz Bomfim e a pianista Regina Lacerda apresentam o programa \"É tempo de Natal\" na série de concertos gratuitos das quartas-feiras na hora do almoço.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
+   "id": "f-12f8dde785",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Baritone Luiz Bomfim and pianist Regina Lacerda present the programme \"É tempo de Natal\" in the series of free Wednesday lunchtime concerts.",
+   "sinopse_es": "El barítono Luiz Bomfim y la pianista Regina Lacerda presentan el programa \"É tempo de Natal\" en la serie de conciertos gratuitos de los miércoles a la hora del almuerzo.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
    "preco_min": null,
    "preco_max": null,
    "gratis": true,
@@ -8412,6 +8798,41 @@
    "entrou_em": "2026-11-30",
    "sinopse_en": "First edition in Brazil of the showcase that took Brazilian theatre to Portugal and to Portuguese-speaking African countries: eight theatre and dance pieces on memory, Afro-Brazilian identity and migration, including \"Mãe preta\" and \"Migraaaantes\", plus two panel discussions.",
    "sinopse_es": "Primera edición en Brasil de la muestra que llevó teatro brasileño a Portugal y a países africanos de lengua portuguesa: ocho espectáculos de teatro y danza sobre memoria, identidad afrobrasileña y migración, entre ellos \"Mãe preta\" y \"Migraaaantes\", además de dos mesas de debate.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 10",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Sala Cecília Meireles",
+   "endereco": "Largo da Lapa, 47",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Primeira noite do festival que, de 9 a 15 de dezembro, homenageia o pianista, compositor, arranjador e maestro Radamés Gnattali. As pianistas Maria Teresa Madeira e Érika Ribeiro tocam \"Tocata\", \"Canhoto\", \"Vaidosa\", \"Uma rosa para Pixinguinha\" e a \"Brasiliana nº 8\", além de \"Fon-fon\", de Ernesto Nazareth.",
+   "fonte": "Sala Cecília Meireles (programação oficial)",
+   "link": "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos/",
+   "id": "f-c4bdbcd9c0",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "First night of the festival that, from 9 to 15 December, honours the pianist, composer, arranger and conductor Radamés Gnattali. Pianists Maria Teresa Madeira and Érika Ribeiro play \"Tocata\", \"Canhoto\", \"Vaidosa\", \"Uma rosa para Pixinguinha\" and \"Brasiliana nº 8\", plus \"Fon-fon\" by Ernesto Nazareth.",
+   "sinopse_es": "Primera noche del festival que, del 9 al 15 de diciembre, homenajea al pianista, compositor, arreglista y director Radamés Gnattali. Las pianistas Maria Teresa Madeira y Érika Ribeiro tocan \"Tocata\", \"Canhoto\", \"Vaidosa\", \"Uma rosa para Pixinguinha\" y la \"Brasiliana nº 8\", además de \"Fon-fon\", de Ernesto Nazareth.",
    "faixa": "popular",
    "status": "conferido"
   },
