@@ -815,6 +815,14 @@
    "veredito": "diverge",
    "detalhe": "O museu diz que todas as atividades de dezembro são gratuitas.",
    "resolucao": "Corrigido: grátis."
+  },
+  {
+   "id": "f-56e656ee83",
+   "titulo": "Samba do Passeio canta Djavan",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse sugeria evento semanal; bairro na fonte é Lapa.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz; bairro mantido como Centro, padrão da base."
   }
  ]
 }

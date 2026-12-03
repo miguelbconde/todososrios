@@ -4177,6 +4177,39 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço nem quem toca.",
+   "aviso": "",
+   "titulo": "Choro na Rua no Glorioso Cultural",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite do Choro na Rua no Glorioso Cultural, no Catete, das 19h às 23h30.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/choro-na-rua/3657113",
+   "trecho_fonte": "2026-12-04 19:00 até 2026-12-04 23:30 | Choro na Rua | Glorioso Cultural, Rua do Catete Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/choro-na-rua/3657113",
+   "id": "f-d13cdcfc8b",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": null,
    "preco_max": null,
@@ -6648,6 +6681,39 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço nem diz se há debate.",
+   "aviso": "",
+   "titulo": "Cineclube Futuro: \"O Cinema Possível\", de Luiz Carlos Lacerda",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação NET Rio",
+   "endereco": "Rua Voluntários da Pátria",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "O Cineclube Futuro exibe \"O Cinema Possível\", filme de Luiz Carlos Lacerda, numa sessão de domingo de manhã no Estação NET Rio.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/cineclube-futuro-apresenta-o-filme-o-cinema-possivel-de-luiz-carlos-lacerda/3671639",
+   "trecho_fonte": "2026-12-06 11:00 até 2026-12-06 13:00 | Cineclube Futuro apresenta o Filme \"O Cinema Possível \" de Luiz Carlos Lacerda | Estação NET Rio, Rua Voluntários da Pátria Botafogo | organizador: Cineclube Futuro | https://www.sympla.com.br/evento/cineclube-futuro-apresenta-o-filme-o-cinema-possivel-de-luiz-carlos-lacerda/3671639",
+   "id": "f-a7ee3fee8c",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
    "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).",
    "aviso": "",
    "titulo": "1º Encontro de Violonistas Compositores: concerto com convidados",
@@ -6665,6 +6731,39 @@
    "trecho_fonte": "2026-12-06 11:00 até 2026-12-06 11:00 | 1º Encontro de Violonistas Compositores - Concerto - Participações: Cyro Delvizio, Luis Carlos Barbieri, Maria do Ceu e Vicente Paschoal | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola | https://bileto.sympla.com.br/event/130356",
    "id": "f-b17c85b4fa",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Não marquei \"na rua\" porque a fonte não diz que é ao ar livre. Bairro \"Centro\" como na outra ficha do Passeio Público (a Sympla diz Lapa).",
+   "aviso": "",
+   "titulo": "Samba do Passeio canta Djavan",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Passeio Público",
+   "endereco": "Passeio Público",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Samba do Passeio faz um set especial com músicas de Djavan no Passeio Público, do meio-dia às 22h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-passeio-canta-djavan-set-especial/3670997",
+   "trecho_fonte": "2026-12-06 12:00 até 2026-12-06 22:00 | Samba do Passeio - Canta Djavan (Set Especial) | Passeio Público, Rua do Passeio Lapa | organizador: Samba do Passeio | https://www.sympla.com.br/evento/samba-do-passeio-canta-djavan-set-especial/3670997",
+   "id": "f-56e656ee83",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -7444,6 +7543,39 @@
    "sessoes": [
     {
      "data": "2026-12-07",
+     "hora": "16:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o número do endereço. Nova data (30/11) com página própria: https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador/3665798 Nova data (7/12) com página própria; o link passou a ser o da próxima roda.",
+   "titulo": "Moacyr Luz e Samba do Trabalhador",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba de segunda-feira com Moacyr Luz e o Samba do Trabalhador no Renascença Clube, no Andaraí, das 16h30 às 21h30.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-07-de-dezembro/3673423",
+   "trecho_fonte": "2026-11-23 16:30 até 2026-11-23 21:30 | Moacyr Luz e Samba do Trabalhador - 23 de Novembro | Renascença Clube, Rua Barão de São Francisco Andaraí | organizador: Moacyr Luz e Samba do Trabalhador || 2026-11-30 16:30 até 2026-11-30 21:30 | Moacyr Luz e Samba do Trabalhador | Renascença Clube, Rua Barão de São Francisco Andaraí | organizador: Moacyr Luz e Samba do Trabalhador || 2026-12-07 16:30 até 2026-12-07 21:30 | Moacyr Luz e Samba do Trabalhador - 07 de Dezembro!!! | Renascença Clube, Rua Barão de São Francisco Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-07-de-dezembro/3673423",
+   "id": "f-9b5a6ff868",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-07",
      "hora": "19:00"
     },
     {
@@ -7476,6 +7608,43 @@
    "id": "f-d7cbeae19c",
    "entrou_em": "2026-11-23",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-07",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A sessão de 21/12 tem outra página (…/3656469). A fonte não dá o número do endereço nem quem são os convidados.",
+   "aviso": "",
+   "titulo": "Marcos Ariel Trio e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Marcos Ariel toca com seu trio e convidados no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3654385",
+   "trecho_fonte": "2026-12-07 20:00 até 2026-12-07 22:00 | Marcos Ariel Trio e Convidados | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3654385 || 2026-12-21 20:00 até 2026-12-21 22:00 | Marcos Ariel Trio e Convidados | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3656469",
+   "id": "f-029ea1fa36",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -9812,6 +9981,39 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Sobrenomes de Elis (Regina) e Elizeth (Cardoso) completados pelo título. A fonte não dá o número do endereço.",
+   "aviso": "",
+   "titulo": "Eliane Salek canta Elis e Elizeth",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Eliane Salek interpreta repertório de Elis Regina e Elizeth Cardoso no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/eliane-salek-canta-elis-e-elizeth/3672874",
+   "trecho_fonte": "2026-12-11 20:00 até 2026-12-11 21:15 | Eliane Salek canta Elis e Elizeth | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/eliane-salek-canta-elis-e-elizeth/3672874",
+   "id": "f-de2c3cce58",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "R$ 80",
    "preco_min": 80,
    "preco_max": 80,
@@ -11922,6 +12124,39 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A listagem só dá o título: gênero (teatro, provavelmente humor) não confirmado.",
+   "aviso": "",
+   "titulo": "Papai Noel Psicopata",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo \"Papai Noel Psicopata\" no Teatro Vanucci, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131082",
+   "trecho_fonte": "2026-12-17 20:00 até 2026-12-17 20:00 | PAPAI NOEL PSICOPATA | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371  | organizador: Teatro Vanucci | https://bileto.sympla.com.br/event/131082",
+   "id": "f-64eb82f22a",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "R$ 80",
    "preco_min": 80,
    "preco_max": 80,
@@ -12467,6 +12702,39 @@
    "trecho_fonte": "2026-12-19 14:00 até 2026-12-19 14:00 | Roda de Conversa: Quintais do Samba Como Lugar de Resistência Étnico Racial na Cidade do Rio de Janeiro | Centro Municipal de Arte Hélio Oiticica, Rua Luís de Camões, 68  | organizador: Município de Rio de Janeiro - Centro Municipal de Arte Hélio Oiticica | https://bileto.sympla.com.br/event/121338",
    "id": "f-2e459d6746",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Não marquei \"na rua\": a fonte não diz se é ao ar livre.",
+   "aviso": "",
+   "titulo": "Feijuca com Samba: Grupo Arruda no Largo do Boticário",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Largo do Boticário",
+   "endereco": "Beco do Boticário",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "O Grupo Arruda comanda a Feijuca com Samba no Largo do Boticário, no Cosme Velho, das 14h às 21h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-grupo-arruda/3662870",
+   "trecho_fonte": "2026-12-19 14:00 até 2026-12-19 21:00 | Feijuca com Samba apresenta: Grupo Arruda | Largo do Boticário, Beco do Boticário Cosme Velho | organizador: Jo&Joe RIO | https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-grupo-arruda/3662870",
+   "id": "f-480cca6d4d",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -14199,6 +14467,43 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-04",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-11",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (4 a 11/1, 19h30). O primeiro e o último dia são segundas-feiras; listadas só essas duas datas, presumidas, e nenhuma outra fonte da ronda dá os dias. \"Humorista\" vem das outras fichas do espetáculo na base.",
+   "aviso": "dias",
+   "titulo": "Yuri Marçal: Macumbeiro (Teatro Rival)",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "O humorista Yuri Marçal apresenta o espetáculo \"Macumbeiro\" no Teatro Rival.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131072",
+   "trecho_fonte": "2027-01-04 19:30 até 2027-01-11 19:30 | YURI MARÇAL NO ESPETÁCULO “MACUMBEIRO” | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/131072",
+   "id": "f-07c8b89758",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-06",
      "hora": "19:00"
     },
@@ -14337,6 +14642,99 @@
    "trecho_fonte": "2027-01-06 20:00 até 2027-01-06 20:00 | Abba Alive | Teatro Claro MAIS RJ | Show | de R$ 80,00 a R$ 280,00 (o menor pode ser meia) | classificação: Livre || ABBA ALIVE – O Tributo + Próximo do Original está de volta! || O ABBA ALIVE volta com NOVO SHOW",
    "id": "f-ba91d53c2a",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (7/1, 20h, a 28/2, 19h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 20h e domingo às 19h, até 31/1 (fim da janela).",
+   "aviso": "dias",
+   "titulo": "Estratagemas Desesperados",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Poeira",
+   "endereco": "Rua São João Batista, 104",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Peça \"Estratagemas Desesperados\", em temporada no Teatro Poeira, em Botafogo, a partir de 7 de janeiro. Não é permitida a entrada após o início.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131091",
+   "trecho_fonte": "2027-01-07 20:00 até 2027-02-28 19:00 | Estratagemas Desesperados - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104  | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/131091",
+   "id": "f-53ea68a9e4",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -14685,6 +15083,39 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço; local como nas outras fichas da casa.",
+   "aviso": "",
+   "titulo": "Samba da Volta no Cacique de Ramos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Cacique de Ramos",
+   "endereco": "Rua Uranos",
+   "bairro": "Olaria",
+   "regiao": "Zona Norte",
+   "sinopse": "O Samba da Volta se apresenta no Cacique de Ramos, em Olaria, das 15h às 23h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-da-volta-no-cacique-de-ramos/3672803",
+   "trecho_fonte": "2027-01-09 15:00 até 2027-01-09 23:00 | Samba da Volta no Cacique de Ramos | Templo Sagrado do Samba Cacique de Ramos, Rua Uranos  | organizador: Samba da Volta | https://www.sympla.com.br/evento/samba-da-volta-no-cacique-de-ramos/3672803",
+   "id": "f-18a1ba88c5",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "19:00"
     },
     {
@@ -14749,6 +15180,128 @@
    "trecho_fonte": "2027-01-09 19:00 até 2027-01-10 02:30 | Quintal da Quintão - Revive | Pagode da Tia Doca, Rua João Vicente  | organizador: Renata Quintão",
    "id": "f-fdea4298cb",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A Sympla dá o período de 9/1, 20h30, a 10/1, 19h30; presumida uma sessão em cada dia, nessas horas.",
+   "aviso": "dias",
+   "titulo": "Tô Só Desabafando – Rafael Portugal",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Multiplan",
+   "endereco": "Av. das Américas, 3.900",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Rafael Portugal apresenta o espetáculo \"Tô Só Desabafando\" no Teatro Multiplan, no VillageMall.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131063",
+   "trecho_fonte": "2027-01-09 20:30 até 2027-01-10 19:30 | TÔ SÓ DESABAFANDO – Rafael Portugal | Teatro Multiplan - VillageMall, AV. DAS AMÉRICAS, 3900 - PISO SS1  | organizador: MULTIPLAN EMPREENDIMENTOS RJ | https://bileto.sympla.com.br/event/131063",
+   "id": "f-31f3aefc12",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (9/1, 21h, a 31/1, 20h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 21h e domingo às 20h.",
+   "aviso": "dias",
+   "titulo": "Josephine Baker – A Vênus Negra",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Fashion Mall",
+   "endereco": "Estrada da Gávea, 899, loja 213",
+   "bairro": "São Conrado",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo \"Josephine Baker – A Vênus Negra\", em temporada no Teatro Fashion Mall, em São Conrado.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/126955",
+   "trecho_fonte": "2027-01-09 21:00 até 2027-01-31 20:00 | JOSEPHINE BAKER - A VENUS NEGRA | Teatro Fashion Mall, Estrada da Gávea, 899 - loja 213  | organizador: TEATRO FASHION MALL | https://bileto.sympla.com.br/event/126955",
+   "id": "f-2c61aaae5f",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -16023,6 +16576,39 @@
    "trecho_fonte": "2027-01-24 12:00 até 2027-01-24 23:00 | Lavagem Do Rio ao Bonfim | Sarau da Lapa, Avenida Mem de Sá Lapa | organizador: Vitor Ferreira de Jesus",
    "id": "f-9356acd839",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço nem se há outras atrações no horário.",
+   "aviso": "",
+   "titulo": "Dilsinho: Velho Testamento",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça do Trem",
+   "endereco": "Rua José dos Reis",
+   "bairro": "Engenho de Dentro",
+   "regiao": "Zona Norte",
+   "sinopse": "Dilsinho apresenta \"Velho Testamento\" na Praça do Trem, no Engenho de Dentro, em evento das 13h às 23h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/dilsinho-velho-testamento/3655302",
+   "trecho_fonte": "2027-01-24 13:00 até 2027-01-24 23:00 | DILSINHO - VELHO TESTAMENTO | PRAÇA DO TREM, Rua José dos Reis ENGENHO DE DENTRO | organizador: PAGODE DA FEIRA PRODUÇÕES | https://www.sympla.com.br/evento/dilsinho-velho-testamento/3655302",
+   "id": "f-e3231f6e62",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
