@@ -1448,6 +1448,86 @@
    "veredito": "diverge",
    "detalhe": "Conferente: 'Concertos de Natal' não está na fonte; preço nulo; 'hora do almoço' é dedução.",
    "resolucao": "Corrigido: título da série, preço 0 e sinopse só com a hora."
+  },
+  {
+   "id": "f-e7d9d7d671",
+   "titulo": "Pipa, a Passarinha Avoada",
+   "campo": "endereco",
+   "veredito": "nao_encontrado",
+   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
+   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
+  },
+  {
+   "id": "f-3702aefe29",
+   "titulo": "A Mensagem de Jequi",
+   "campo": "endereco",
+   "veredito": "nao_encontrado",
+   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
+   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
+  },
+  {
+   "id": "f-0ce455af49",
+   "titulo": "O Auto da Compadecida 2 (sessão na biblioteca, Ilha do Governador)",
+   "campo": "endereco",
+   "veredito": "nao_encontrado",
+   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
+   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
+  },
+  {
+   "id": "f-2976c8c581",
+   "titulo": "Encontro de Corais (Ilha do Governador)",
+   "campo": "endereco",
+   "veredito": "nao_encontrado",
+   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
+   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
+  },
+  {
+   "id": "f-03a8f6749b",
+   "titulo": "Uma Árvore para o Natal",
+   "campo": "endereco",
+   "veredito": "nao_encontrado",
+   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
+   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
+  },
+  {
+   "id": "f-e0b397fe73",
+   "titulo": "Zarafa",
+   "campo": "endereco",
+   "veredito": "nao_encontrado",
+   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
+   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
+  },
+  {
+   "id": "f-ede2fe1c83",
+   "titulo": "Coral RéP",
+   "campo": "sinopse/trecho",
+   "veredito": "diverge",
+   "detalhe": "trecho sem [...] no corte; endereço com forma diferente da fonte",
+   "resolucao": "Corrigido: texto ajustado à fonte."
+  },
+  {
+   "id": "f-4f5630df3c",
+   "titulo": "Paixão de Ler e Festival Literário Rio Diversidade",
+   "campo": "sinopse/trecho",
+   "veredito": "diverge",
+   "detalhe": "\"circuito\" não estava na fonte",
+   "resolucao": "Corrigido: texto ajustado à fonte."
+  },
+  {
+   "id": "f-e9f2b5a827",
+   "titulo": "Totó Salva o Natal",
+   "campo": "sinopse/trecho",
+   "veredito": "diverge",
+   "detalhe": "sinopse atribuía a descoberta às crianças",
+   "resolucao": "Corrigido: texto ajustado à fonte."
+  },
+  {
+   "id": "f-3702aefe29",
+   "titulo": "A Mensagem de Jequi",
+   "campo": "sinopse/trecho",
+   "veredito": "diverge",
+   "detalhe": "trecho cortado sem [...]",
+   "resolucao": "Corrigido: texto ajustado à fonte."
   }
  ]
 }
