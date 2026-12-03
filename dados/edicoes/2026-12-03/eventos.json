@@ -1057,6 +1057,38 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-01",
+    "fim": "2026-12-31",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla só dá o período (1 a 31/12) e o título; horário de visitação, preço e conteúdo da mostra não informados. Organizador: órgão público (Município do Rio).",
+   "aviso": "",
+   "titulo": "Nova Maré 95",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Areninha Cultural Herbert Vianna",
+   "endereco": "Rua Evanildo Alves, s/nº",
+   "bairro": "Maré",
+   "regiao": "Zona Norte",
+   "sinopse": "Exposição \"Nova Maré 95\" na Areninha Cultural Herbert Vianna, na Maré, em cartaz em dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/117243",
+   "trecho_fonte": "2026-12-01 00:00 até 2026-12-31 00:00 | Exposição Nova Maré 95 | Areninha Cultural Herbert Vianna - Maré, R. Evanildo Alves, s/nº  | organizador: Município de Rio de Janeiro - Areninha Cultural Herbert Vianna | https://bileto.sympla.com.br/event/117243 | TEMPORADA em cartaz na semana até 2026-12-09: dias não informados",
+   "id": "f-6babff2888",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-08",
     "fim": null,
     "horario": "Quinta a domingo, 10h–18h (acesso às exposições até 17h30)"
@@ -1407,6 +1439,38 @@
    "trecho_fonte": "“De onde venho”: Priscila Rooxo transforma memórias da Baixada Fluminense em arte 29 de outubro 13 de dezembro || Nascida e criada em Mesquita, na Baixada Fluminense, Priscila apresenta sua primeira exposição individual no Rio de Janeiro. Reunindo pintura, vídeo e instalação [...] A exposição conta com recursos de acessibilidade, incluindo audiodescrição de obras, legendas na videoarte e interpretação em Libras nas atividades públicas. [...] No dia 5 de dezembro, “De onde venho” ganha uma programação complementar gratuita || Rua Dois de Dezembro, 63 Flamengo, Rio de Janeiro, RJ Petrobras Futuros: De quarta a domingo das 11h às 20h",
    "id": "f-c101572372",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-04",
+    "fim": "2027-03-07",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Nenhuma fonte oficial na ronda deu os fatos; usados os do portal Arte que Acontece. Horário de visitação e preço não informados. A abertura (4/12, 17h) já tem ficha própria.",
+   "aviso": "",
+   "titulo": "Você já escutou a Terra?",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Casa Brasil",
+   "endereco": "Rua Visconde de Itaboraí, 78",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Exposição do Museu da Pessoa sobre a emergência climática a partir dos saberes tradicionais e de histórias de vida, com curadoria de Ailton Krenak e Karen Worcman.",
+   "fonte": "Arte que Acontece",
+   "link": "https://artequeacontece.com.br/evento/voce-ja-escutou-a-terra-na-casa-brasil/",
+   "trecho_fonte": "aberta de 2026-12-04 até 2027-03-07 | “Você já escutou a Terra?” na Casa Brasil | Casa Brasil, Visconde de Itaboraí, 78, Centro, Rio de Janeiro | preço não informado [...] O Museu da Pessoa apresenta, na Casa Brasil [...] a exposição “Você já escutou a Terra?” . Com curadoria do escritor e pensador indígena Ailton Krenak e da historiadora Karen Worcman [...] a mostra aborda a emergência climática a partir dos saberes tradicionais, das histórias de vida [...]",
+   "id": "f-c133dd059e",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": {
@@ -1928,6 +1992,39 @@
    "trecho_fonte": "O Rabo da Lagartixa, ficções em voz alta Quinta é Cultura Data e horário: 3 de Dezembro de 2026 às 17h30 INSCREVA-SE CLICANDO AQUI",
    "id": "f-5ac17a363c",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar: não diz a programação, o preço nem a classificação. Organizador: órgão público (Município do Rio). Endereço escrito como nas outras fichas da Arena Dicró (Rua Flora Lobo, Parque Ary Barroso).",
+   "aviso": "",
+   "titulo": "Paixão de Ler e Festival Literário Rio Diversidade",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Arena Cultural Dicró",
+   "endereco": "Rua Flora Lobo, Parque Ary Barroso, s/nº",
+   "bairro": "Penha Circular",
+   "regiao": "Zona Norte",
+   "sinopse": "Programação do Paixão de Ler, junto com o Festival Literário Rio Diversidade, na Arena Dicró, na Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131128",
+   "trecho_fonte": "2026-12-03 18:00 até 2026-12-03 18:00 | Paixão de Ler  e Festival Literário Rio Diversidade | Arena Cultural Carlos Roberto de Oliveira (Dicró), Entrada pela R. Flora Lôbo, s/n ,0 - Parque Ari Barroso  | organizador: Município de Rio de Janeiro - Arena Cultural Carlos Alberto de Oliveira | https://bileto.sympla.com.br/event/131128",
+   "id": "f-4f5630df3c",
+   "entrou_em": "2026-12-03"
   },
   {
    "titulo": "La Strada – Os Que Vieram Antes de Nós",
@@ -3499,6 +3596,40 @@
      "hora": "17:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Endereço da Biblioteca Machado de Assis (Rua Farani, 53) conferido em matéria do Correio da Manhã de 2024, não na fonte do Sesc. A fonte não diz o formato exato (contação, leitura); área Infantil presumida pelo tema e pela classificação livre.",
+   "aviso": "",
+   "titulo": "Deu Magia no Natal",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Botafogo – Biblioteca Machado de Assis",
+   "endereco": "Rua Farani, 53",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Atividade de literatura de Natal na biblioteca do Sesc Botafogo, com histórias e lendas ligadas à data.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/deu-magia-no-natal",
+   "trecho_fonte": "2026-12-04 17:00 | Deu Magia no Natal | Sesc Botafogo - Biblioteca Machado de Assis (Botafogo, Zona Sul) | grátis | LITERATURA, LIVRE, GRÁTIS | https://cultura.sescrio.org.br/programacao/deu-magia-no-natal | sinopse oficial: É uma viagem pelos mistérios e lendas desse encantamento. [...]",
+   "id": "f-8e747b11af",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "17:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -3523,6 +3654,39 @@
    "trecho_fonte": "2026-12-04 17:00 até 2026-12-04 21:00 | Abertura da exposição Você já escutou a terra?, com curadoria de Ailton Krenak e Karen Worcman | Casa Brasil, Rua Visconde de Itaboraí  | organizador: Domi Valansi",
    "id": "f-df79058627",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Entrada franca",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Revista CONCERTO tem a apresentação na ronda. A revista termina com \"Boulevard\", o que pode indicar que a apresentação é no espaço externo do teatro, não na sala; não confirmado. Classificação não informada. Endereço escrito como nas outras fichas do Theatro Municipal na base (\"Praça Floriano\", a mesma Praça Marechal Floriano).",
+   "aviso": "",
+   "titulo": "Coral RéP",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "Apresentação do coral formado por pessoas em situação de rua, ligado ao projeto Recomeçar é possível, com regência de Ricardo Branco.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-04",
+   "trecho_fonte": "2026-12-04 17:00 | Coral RéP | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro [...] | ingressos: Entrada franca. [...] programa segundo a revista: Formado por pessoas em situação de rua. Projeto Recomeçar é possível. Ricardo Branco - regente. Boulevard.",
+   "id": "f-ede2fe1c83",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -3714,6 +3878,39 @@
    "trecho_fonte": "2026-12-04 19:00 | Duo Gazzana (Itália) – violino e piano | Sala Cecília Meireles (647 lugares) — Largo da Lapa, 47 - Centro - Tel. (21) 2332-9223 - http://salaceciliameireles.inf.br/ - Ingressos: https://funarj.eleventickets.com/#!/home. Transmissão digital: https://www.youtube.com/c/salaceciliameireles | ingressos: R$ 40. [...] programa segundo a revista: Série Piano na Sala. Natascia Gazzana – violino e Raffaella Gazzana – piano. Programa: Alfred Schnittke – Gratulationsrondo; Beethoven – Sonata nº 5, Primavera; Villa-Lobos – Improviso nº 7 W096; Paganini – Sonata em lá maior; e Grieg – Sonata nº 3.",
    "id": "f-7bfa1cf4f1",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço, classificação nem quem toca. Música presumida pelo nome e pelo perfil da casa. O número 27 vem do nome do espaço.",
+   "aviso": "",
+   "titulo": "Sambotica na Capiberibe",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Noite do Sambotica no Centro Cultural Capiberibe 27, no Santo Cristo, das 19h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/sambotica-na-capiberibe/3670591",
+   "trecho_fonte": "2026-12-04 19:00 até 2026-12-05 01:30 | SAMBOTICA NA CAPIBERIBE | CENTRO CULTURAL CAPIBERIBE 27, Rua Capiberibe Santo Cristo | organizador: CENTRO CULTUTAL CAPIBERIBE 27 | https://www.sympla.com.br/evento/sambotica-na-capiberibe/3670591",
+   "id": "f-a34ef022b5",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -4945,6 +5142,39 @@
    "sessoes": [
     {
      "data": "2026-12-05",
+     "hora": "10:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). A fonte não diz o formato (contação ou teatro); área Infantil pelo enredo e pela classificação livre.",
+   "aviso": "",
+   "titulo": "Pipa, a Passarinha Avoada",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "História de Pipa, passarinha de Passápolis que inventa melodias novas enquanto as outras aves repetem as mesmas canções, e da Montanha Cinzenta, onde ninguém nunca chegou.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/pipa-a-passarinha-avoada",
+   "trecho_fonte": "2026-12-05 10:30 | Pipa, a Passarinha Avoada | Sesc Cocotá - Biblioteca Euclides da Cunha (Ilha do Governador, Zona Norte) | grátis | LIVRE, GRÁTIS | https://cultura.sescrio.org.br/programacao/pipa-a-passarinha-avoada | sinopse oficial: Em Passápolis, uma cidade de Pássaros Terrestres, vivia Pipa, a passarinha mais avoada. [...]",
+   "id": "f-e7d9d7d671",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
      "hora": "11:00"
     },
     {
@@ -5068,6 +5298,40 @@
    "trecho_fonte": "2026-12-05 14:00 | Um Defeito de Cor na Pequena África | Sesc Tijuca (Tijuca, Zona Norte) | grátis | 16 ANOS, GRÁTIS | [...] O Clube de Leitura do Sesc Tijuca [...] o livro “Um Defeito de Cor”, de Ana Maria Gonçalves [...] Os encontros são mediados por Carla Nascimento, em rodas de conversa abertas [...] O guiamento será do grupo Contos da Guia.",
    "id": "f-a1a4cb66cb",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). Sessão audiovisual gratuita fora da grade comercial.",
+   "aviso": "",
+   "titulo": "A Mensagem de Jequi",
+   "areas": [
+    "Cinema",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "Sessão de cinema na biblioteca: o menino quilombola Jequi aprende a defender as águas de seu lugar e manda um alerta a outras crianças.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/a-mensagem-de-jequi",
+   "trecho_fonte": "2026-12-05 15:00 | A Mensagem de Jequi | Sesc Cocotá - Biblioteca Euclides da Cunha (Ilha do Governador, Zona Norte) | grátis | AUDIOVISUAL, LIVRE, GRÁTIS | https://cultura.sescrio.org.br/programacao/a-mensagem-de-jequi | sinopse oficial: Jequi brinca nas águas de seu lugar e aprende como defendê-las de uma grande ameaça. Este menino quilombola resolve transmitir um alerta a outras crianças [...]",
+   "id": "f-3702aefe29",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -5577,6 +5841,39 @@
    "trecho_fonte": "2026-12-05 19:00 até 2026-12-05 19:00 | SAMBLACK II com PAULA QUINTANILHA | Arena Carioca Fernando Torres, R. Bernardino de Andrade, 200 | organizador: Município de Rio de Janeiro - Arena Cultural Fernando Torres | https://bileto.sympla.com.br/event/127018",
    "id": "f-9963fe047d",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço, classificação nem gênero; Música presumida pelo formato \"convida\" e pelo perfil da casa. O número 27 vem do nome do espaço.",
+   "aviso": "",
+   "titulo": "Thais na Casinha convida Ayla e Renata Santiago",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Thais recebe as convidadas Ayla e Renata Santiago no Centro Cultural Capiberibe 27, no Santo Cristo, das 19h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/thais-na-casinha-convida-ayla-e-renata-santiago/3670598",
+   "trecho_fonte": "2026-12-05 19:00 até 2026-12-06 01:30 | THAIS NA CASINHA  convida AYLA E RENATA SANTIAGO | CENTRO CULTURAL CAPIBERIBE 27, Rua Capiberibe Santo Cristo | organizador: CENTRO CULTUTAL CAPIBERIBE 27 | https://www.sympla.com.br/evento/thais-na-casinha-convida-ayla-e-renata-santiago/3670598",
+   "id": "f-b5f1f21fce",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -6482,6 +6779,39 @@
    "trecho_fonte": "2026-12-06 18:00 até 2026-12-06 18:00 | Mulheres ao Vento - A terra que piso é Maré | Arena Cultural Carlos Roberto de Oliveira (Dicró), Entrada pela R. Flora Lôbo, s/n ,0 - Parque Ari Barroso | organizador: Município de Rio de Janeiro - Arena Cultural Carlos Alberto de Oliveira | https://bileto.sympla.com.br/event/130373",
    "id": "f-199d2ee2af",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação nem quem toca. O número 27 vem do nome do espaço. Nova data (6/12) em nova página da Sympla; o link passou a ser o da próxima roda. A sessão de 22/11 (já passada) vem da ficha anterior.",
+   "titulo": "Samba pra Roda na Capiberibe",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba no Centro Cultural Capiberibe 27, no Santo Cristo, das 18h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-pra-roda-na-capiberibe/3670574",
+   "trecho_fonte": "2026-11-22 18:00 até 2026-11-23 00:30 | SAMBA PRA RODA NA CAPIBERIBE | CENTRO CULTURAL CAPIBERIBE 27, Rua Capiberibe Santo Cristo | organizador: CENTRO CULTUTAL CAPIBERIBE 27 | https://www.sympla.com.br/evento/samba-pra-roda-na-capiberibe/3655877 || 2026-12-06 18:00 até 2026-12-07 00:30 | SAMBA PRA RODA NA CAPIBERIBE | CENTRO CULTURAL CAPIBERIBE 27, Rua Capiberibe Santo Cristo | organizador: CENTRO CULTUTAL CAPIBERIBE 27 | https://www.sympla.com.br/evento/samba-pra-roda-na-capiberibe/3670574",
+   "id": "f-dd058b1dea",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -7754,6 +8084,43 @@
    "sessoes": [
     {
      "data": "2026-12-10",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "Acessibilidade estrutural (sessão das 20h)",
+   "na_rua": false,
+   "nota_redacao": "Endereço da Biblioteca Machado de Assis (Rua Farani, 53) conferido em matéria do Correio da Manhã de 2024, não na fonte do Sesc. Sessão especial gratuita fora da grade comercial. A fonte cita acessibilidade estrutural só na sessão das 20h.",
+   "aviso": "",
+   "titulo": "O Auto da Compadecida 2 (sessão na biblioteca, Botafogo)",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Botafogo – Biblioteca Machado de Assis",
+   "endereco": "Rua Farani, 53",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Exibição gratuita do filme em que, 20 anos depois, João Grilo volta a Taperoá para reencontrar o amigo Chicó.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/o-auto-da-compadecida-2",
+   "trecho_fonte": "2026-12-10 17:00 | O Auto da Compadecida 2 | Sesc Botafogo - Biblioteca Machado de Assis (Botafogo, Zona Sul) | grátis | AUDIOVISUAL, 12 ANOS, GRÁTIS [...] || 2026-12-10 20:00 | O Auto da Compadecida 2 | Sesc Botafogo - Biblioteca Machado de Assis (Botafogo, Zona Sul) | grátis | AUDIOVISUAL, 12 ANOS, GRÁTIS | acessibilidade: Acessibilidade Estrutural | https://cultura.sescrio.org.br/programacao/o-auto-da-compadecida-2 | sinopse oficial: Depois de 20 anos, João Grilo volta à Taperoá para encontrar o velho amigo, Chicó. [...]",
+   "id": "f-8c716de23a",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-10",
      "hora": "17:30"
     }
    ],
@@ -8317,6 +8684,39 @@
      "hora": "17:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). A fonte não diz quais são os três grupos convidados.",
+   "aviso": "",
+   "titulo": "Encontro de Corais (Ilha do Governador)",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "O Madrigal da Ilha do Governador recebe outros três grupos vocais do Rio, cada um com seu repertório, e todos se juntam no fim numa canção de Natal.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/encontro-de-corais",
+   "trecho_fonte": "2026-12-11 17:00 | Encontro de Corais | Sesc Cocotá - Biblioteca Euclides da Cunha (Ilha do Governador, Zona Norte) | grátis | MÚSICA, LIVRE, GRÁTIS | https://cultura.sescrio.org.br/programacao/encontro-de-corais | sinopse oficial: O Madrigal da Ilha do Governador reúne mais três grupos vocais do Rio de Janeiro para apresentação especial, com repertórios variados, culminando com um grande encontro de vozes em canção natalina. [...]",
+   "id": "f-2976c8c581",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "17:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -8374,6 +8774,40 @@
    "trecho_fonte": "2026-12-11 17:00 até 2026-12-11 22:00 | BAILE CHARME DE MADUREIRA NO TERRAÇO DA VILA | R. Barão de São Francisco, 236, Rua Barão de São Francisco Vila Isabel | organizador: Terraço da Vila",
    "id": "f-e76d5ce92e",
    "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Endereço da Biblioteca Machado de Assis (Rua Farani, 53) conferido em matéria do Correio da Manhã de 2024, não na fonte do Sesc. A fonte classifica como literatura e não diz o formato (contação ou leitura).",
+   "aviso": "",
+   "titulo": "Totó Salva o Natal",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Botafogo – Biblioteca Machado de Assis",
+   "endereco": "Rua Farani, 53",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Na casa da avó, à espera do Papai Noel, Pedro e Júlia contam com o cachorro Totó, que descobre o plano de dois monstrinhos para roubar todas as árvores da vizinhança.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/toto-salva-o-natal",
+   "trecho_fonte": "2026-12-11 17:00 | Totó Salva o Natal | Sesc Botafogo - Biblioteca Machado de Assis (Botafogo, Zona Sul) | grátis | LITERATURA, LIVRE, GRÁTIS | https://cultura.sescrio.org.br/programacao/toto-salva-o-natal | sinopse oficial: Conta a história de Pedro e Júlia, que chegam à casa de sua avó, para passar a noite à espera do Papai Noel, acompanhados do esperto cachorro Totó. [...]",
+   "id": "f-e9f2b5a827",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -8941,6 +9375,39 @@
    "trecho_fonte": "2026-12-11 21:00 até 2026-12-11 21:00 | Candlelight: Tributo aos Oasis | Solar de Botafogo, Rua General Polidoro, 180 - Botafogo, Rio de Janeiro, 22280-003 | a partir de R$ 58 | datas: 2026-12-11 21:00 | https://feverup.com/m/751928 || Um concerto Candlelight em homenagem ao Oasis: os grandes sucessos da banda interpretados ao vivo por um quarteto de cordas no Solar de Botafogo [...] Este evento é um concerto tributo.",
    "id": "f-b36c446b0c",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "10:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). A fonte não diz o formato (contação ou teatro); área Infantil pelo horário e pela classificação livre.",
+   "aviso": "",
+   "titulo": "Uma Árvore para o Natal",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "História de um grupo de pastores que, ao saber do nascimento próximo de Jesus, parte em peregrinação para homenageá-lo e descobre que a viagem não é simples.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/uma-arvore-para-o-natal",
+   "trecho_fonte": "2026-12-12 10:30 | Uma Árvore para o Natal | Sesc Cocotá - Biblioteca Euclides da Cunha (Ilha do Governador, Zona Norte) | grátis | LIVRE, GRÁTIS | https://cultura.sescrio.org.br/programacao/uma-arvore-para-o-natal | sinopse oficial: Uma árvore para o Natal conta a história de um grupo de pastores que, ouvindo a notícia do iminente nascimento de Jesus, organizam um grupo que parte em peregrinação [...]",
+   "id": "f-03a8f6749b",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -10239,6 +10706,39 @@
    "sessoes": [
     {
      "data": "2026-12-15",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). Sessão especial gratuita fora da grade comercial.",
+   "aviso": "",
+   "titulo": "O Auto da Compadecida 2 (sessão na biblioteca, Ilha do Governador)",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "Exibição gratuita do filme em que, 20 anos depois, João Grilo volta a Taperoá para reencontrar o amigo Chicó.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/o-auto-da-compadecida-2",
+   "trecho_fonte": "2026-12-15 15:00 | O Auto da Compadecida 2 | Sesc Cocotá - Biblioteca Euclides da Cunha (Ilha do Governador, Zona Norte) | grátis | AUDIOVISUAL, 12 ANOS, GRÁTIS | https://cultura.sescrio.org.br/programacao/o-auto-da-compadecida-2 | sinopse oficial: Depois de 20 anos, João Grilo volta à Taperoá para encontrar o velho amigo, Chicó. [...]",
+   "id": "f-0ce455af49",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
      "hora": "18:00"
     }
    ],
@@ -11380,6 +11880,40 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). Sessão audiovisual gratuita fora da grade comercial.",
+   "aviso": "",
+   "titulo": "Zarafa",
+   "areas": [
+    "Cinema",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "Sessão de cinema sobre a amizade entre o menino Maki, de 10 anos, e a girafa órfã Zarafa, numa longa viagem do Sudão até Paris.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/zarafa",
+   "trecho_fonte": "2026-12-19 15:00 | Zarafa | Sesc Cocotá - Biblioteca Euclides da Cunha (Ilha do Governador, Zona Norte) | grátis | AUDIOVISUAL, 10 ANOS, GRÁTIS | https://cultura.sescrio.org.br/programacao/zarafa | sinopse oficial: Sob um baobá, um velho conta às crianças a história da amizade entre Maki, de apenas 10 anos, e Zarafa, uma girafa órfã. [...]",
+   "id": "f-e0b397fe73",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "17:00"
     }
    ],
@@ -11738,6 +12272,39 @@
    "trecho_fonte": "2026-12-20 12:30 | Trio Laetare | Igreja Nossa Senhora da Glória do Outeiro — Praça Nossa Senhora da Glória, 135/204 - Glória - Tel. (21) 2557-4600 (120 lugares) | ingressos: Entrada franca. [...] programa segundo a revista: Música no Museu. Grandes concertos de Natal. Encerramento da temporada. Pierre Jatobá – oboé, corne inglês e flautas, Rafael Araújo – violino e Gabriel Lucena – violão. Programa: músicas natalinas.",
    "id": "f-7e2637ca79",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço; nome do espaço igual ao das outras fichas da casa. A fonte chama a casa de \"Centro Cultural Tia Doca\"; mantido o nome \"Espaço Cultural Tia Doca\", usado nas outras fichas, para não duplicar o lugar.",
+   "aviso": "",
+   "titulo": "Pagode da Tia Doca convida Marquinho Sathan e Mauro Diniz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Espaço Cultural Tia Doca",
+   "endereco": "Rua João Vicente",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "O Pagode da Tia Doca, em Madureira, recebe Marquinho Sathan e Mauro Diniz, das 15h até a meia-noite.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-tia-doca-convida-marquinho-sathan-e-mauro-diniz/3671261",
+   "trecho_fonte": "2026-12-20 15:00 até 2026-12-21 00:00 | PAGODE DA TIA DOCA - CONVIDA: MARQUINHO SATHAN E MAURO DINIZ | CENTRO CULTURAL TIA DOCA, Rua João Vicente MADUREIRA | organizador: ROBERTA CARVALHO | https://www.sympla.com.br/evento/pagode-da-tia-doca-convida-marquinho-sathan-e-mauro-diniz/3671261",
+   "id": "f-2de6ca3be6",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -14018,6 +14585,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar; não diz o gênero (provavelmente humor, pelo formato do título), o preço nem a classificação. Teatro presumido. Organizador: órgão público (Município do Rio).",
+   "aviso": "",
+   "titulo": "Dr. Felipe Arthur: Nos Anais da Justiça",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Dr. Felipe Arthur apresenta \"Nos Anais da Justiça\" na Areninha Cultural Gilberto Gil, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131026",
+   "trecho_fonte": "2027-01-17 19:00 até 2027-01-17 19:00 | DR. FELIPE ARTHUR - NOS ANAIS DA JUSTIÇA | Areninha Cultural Gilberto Gil, Av. Marechal Fontenele, 5000  | organizador: Município de Rio de Janeiro - Areninha Cultural Gilberto Gil | https://bileto.sympla.com.br/event/131026",
+   "id": "f-96de8acade",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-19",
      "hora": "22:00"
     }
@@ -15215,6 +15815,39 @@
    "trecho_fonte": "2027-01-29 22:00 até 2027-01-29 22:00 | Fervo da Lud | Espaço Hall | Show | de R$ 40,00 a R$ 6.000,00 | classificação: 18 Anos || Abertura da casa: 22h00 Show previsto: 01h00 FERVO DA LUD no ESPAÇO HALL Sexta, dia 29 de janeiro, quem retorna ao Espaço Hall é cantora Ludmilla, com o “FERVO DA LUD”, o maior e melhor ensaio de bloco de carnaval do Brasil, a partir das 22h, em única apresentação.",
    "id": "f-3d0d4c402e",
    "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não diz quem são os convidados, o preço nem a classificação. Música presumida. Organizador: órgão público (Município do Rio).",
+   "aviso": "",
+   "titulo": "Tiãozinho da Mocidade convida",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Tiãozinho da Mocidade recebe convidados na Areninha Cultural Gilberto Gil, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130323",
+   "trecho_fonte": "2027-01-30 18:00 até 2027-01-30 18:00 | TIÃOZINHO DA MOCIDADE CONVIDA | Areninha Cultural Gilberto Gil, Av. Marechal Fontenele, 5000  | organizador: Município de Rio de Janeiro - Areninha Cultural Gilberto Gil | https://bileto.sympla.com.br/event/130323",
+   "id": "f-b30685889c",
+   "entrou_em": "2026-12-03"
   }
  ]
 }

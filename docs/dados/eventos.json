@@ -5,7 +5,7 @@
   "fim": "2027-02-01",
   "titulo": "Programação de hoje até 1 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-03T05:01-03:00",
+ "atualizado_em": "2026-12-03T05:49-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1127,6 +1127,40 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-01",
+    "fim": "2026-12-31",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Nova Maré 95",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Areninha Cultural Herbert Vianna",
+   "endereco": "Rua Evanildo Alves, s/nº",
+   "bairro": "Maré",
+   "regiao": "Zona Norte",
+   "sinopse": "Exposição \"Nova Maré 95\" na Areninha Cultural Herbert Vianna, na Maré, em cartaz em dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/117243",
+   "id": "f-6babff2888",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Exhibition \"Nova Maré 95\" at Areninha Cultural Herbert Vianna, in Maré, on view in December.",
+   "sinopse_es": "Exposición \"Nova Maré 95\" en la Areninha Cultural Herbert Vianna, en Maré, en cartel en diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-08",
     "fim": null,
     "horario": "Quinta a domingo, 10h–18h (acesso às exposições até 17h30)"
@@ -1497,6 +1531,40 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "First solo show in Rio by Priscila Rooxo, an artist from Mesquita, in the Baixada Fluminense. In three sections of painting, video and installation, it starts from family and territory and ends with works on the 2026 floods in the Baixada. Free programme with the artist on December 5.",
    "sinopse_es": "Primera individual en Río de Priscila Rooxo, artista de Mesquita, en la Baixada Fluminense. En tres núcleos de pintura, video e instalación, parte de la familia y del territorio, y cierra con obras sobre las inundaciones de 2026 en la Baixada. Programación gratuita con la artista el 5 de diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-04",
+    "fim": "2027-03-07",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Você já escutou a Terra?",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Casa Brasil",
+   "endereco": "Rua Visconde de Itaboraí, 78",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Exposição do Museu da Pessoa sobre a emergência climática a partir dos saberes tradicionais e de histórias de vida, com curadoria de Ailton Krenak e Karen Worcman.",
+   "fonte": "Arte que Acontece",
+   "link": "https://artequeacontece.com.br/evento/voce-ja-escutou-a-terra-na-casa-brasil/",
+   "id": "f-c133dd059e",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Exhibition by the Museu da Pessoa on the climate emergency seen through traditional knowledge and life stories, curated by Ailton Krenak and Karen Worcman.",
+   "sinopse_es": "Exposición del Museu da Pessoa sobre la emergencia climática a partir de los saberes tradicionales y de historias de vida, con curaduría de Ailton Krenak y Karen Worcman.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -2044,6 +2112,41 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Quinta é Cultura session with fiction read aloud. Registration through the Academy's website.",
    "sinopse_es": "Encuentro de la serie Quinta é Cultura con lecturas de ficción en voz alta. La inscripción se hace en el sitio de la Academia.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Paixão de Ler e Festival Literário Rio Diversidade",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Arena Cultural Dicró",
+   "endereco": "Rua Flora Lobo, Parque Ary Barroso, s/nº",
+   "bairro": "Penha Circular",
+   "regiao": "Zona Norte",
+   "sinopse": "Programação do Paixão de Ler, junto com o Festival Literário Rio Diversidade, na Arena Dicró, na Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131128",
+   "id": "f-4f5630df3c",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Programme of Paixão de Ler, together with the Festival Literário Rio Diversidade, at Arena Dicró, in Penha.",
+   "sinopse_es": "Programación de Paixão de Ler, junto con el Festival Literário Rio Diversidade, en la Arena Dicró, en Penha.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -3685,6 +3788,42 @@
      "hora": "17:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Deu Magia no Natal",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Botafogo – Biblioteca Machado de Assis",
+   "endereco": "Rua Farani, 53",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Atividade de literatura de Natal na biblioteca do Sesc Botafogo, com histórias e lendas ligadas à data.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/deu-magia-no-natal",
+   "id": "f-8e747b11af",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Christmas literature activity at the Sesc Botafogo library, with stories and legends tied to the season.",
+   "sinopse_es": "Actividad de literatura navideña en la biblioteca del Sesc Botafogo, con historias y leyendas ligadas a la fecha.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "17:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -3710,6 +3849,41 @@
    "sinopse_en": "Opening of the exhibition \"Você já escutou a terra?\", curated by Ailton Krenak and Karen Worcman, at Casa Brasil.",
    "sinopse_es": "Apertura de la exposición \"Você já escutou a terra?\", con curaduría de Ailton Krenak y Karen Worcman, en la Casa Brasil.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Entrada franca",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Coral RéP",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "Apresentação do coral formado por pessoas em situação de rua, ligado ao projeto Recomeçar é possível, com regência de Ricardo Branco.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-04",
+   "id": "f-ede2fe1c83",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Performance by the choir made up of people experiencing homelessness, linked to the project Recomeçar é possível, conducted by Ricardo Branco.",
+   "sinopse_es": "Presentación del coro formado por personas en situación de calle, vinculado al proyecto Recomeçar é possível, con dirección de Ricardo Branco.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -3911,6 +4085,41 @@
    "sinopse_en": "Italian duo Natascia and Raffaella Gazzana, violin and piano, play Schnittke, Beethoven's Spring Sonata, Villa-Lobos and Paganini.",
    "sinopse_es": "El dúo italiano de Natascia y Raffaella Gazzana, violín y piano, toca Schnittke, la Sonata Primavera de Beethoven, Villa-Lobos y Paganini.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sambotica na Capiberibe",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Noite do Sambotica no Centro Cultural Capiberibe 27, no Santo Cristo, das 19h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/sambotica-na-capiberibe/3670591",
+   "id": "f-a34ef022b5",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "A Sambotica night at Centro Cultural Capiberibe 27, in Santo Cristo, from 7 pm into the early hours.",
+   "sinopse_es": "Noche de Sambotica en el Centro Cultural Capiberibe 27, en Santo Cristo, desde las 19 h hasta la madrugada.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -5195,6 +5404,41 @@
    "sessoes": [
     {
      "data": "2026-12-05",
+     "hora": "10:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pipa, a Passarinha Avoada",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "História de Pipa, passarinha de Passápolis que inventa melodias novas enquanto as outras aves repetem as mesmas canções, e da Montanha Cinzenta, onde ninguém nunca chegou.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/pipa-a-passarinha-avoada",
+   "id": "f-e7d9d7d671",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "The story of Pipa, a little bird from Passápolis who invents new melodies while the other birds repeat the same songs, and of the Grey Mountain, where no one has ever been.",
+   "sinopse_es": "La historia de Pipa, pajarita de Passápolis que inventa melodías nuevas mientras las otras aves repiten las mismas canciones, y de la Montaña Gris, adonde nadie ha llegado nunca.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
      "hora": "11:00"
     },
     {
@@ -5324,6 +5568,42 @@
    "sinopse_es": "Encuentro del Club de Lectura del Sesc Tijuca sobre \"Um Defeito de Cor\", de Ana Maria Gonçalves, en rueda de conversación mediada por Carla Nascimento, con guía del grupo Contos da Guia.",
    "faixa": "gratis",
    "status": "a_confirmar"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "A Mensagem de Jequi",
+   "areas": [
+    "Cinema",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "Sessão de cinema na biblioteca: o menino quilombola Jequi aprende a defender as águas de seu lugar e manda um alerta a outras crianças.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/a-mensagem-de-jequi",
+   "id": "f-3702aefe29",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Film screening at the library: the quilombola boy Jequi learns to defend the waters of his home and sends a warning to other children.",
+   "sinopse_es": "Sesión de cine en la biblioteca: el niño quilombola Jequi aprende a defender las aguas de su lugar y envía una alerta a otros niños.",
+   "faixa": "gratis",
+   "status": "conferido"
   },
   {
    "cartaz": null,
@@ -5857,6 +6137,41 @@
    "entrou_em": "2026-11-22",
    "sinopse_en": "Paula Quintanilha at Samblack II, at Arena Carioca Fernando Torres, in Madureira.",
    "sinopse_es": "Paula Quintanilha en el Samblack II, en la Arena Carioca Fernando Torres, en Madureira.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Thais na Casinha convida Ayla e Renata Santiago",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Thais recebe as convidadas Ayla e Renata Santiago no Centro Cultural Capiberibe 27, no Santo Cristo, das 19h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/thais-na-casinha-convida-ayla-e-renata-santiago/3670598",
+   "id": "f-b5f1f21fce",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Thais hosts guests Ayla and Renata Santiago at Centro Cultural Capiberibe 27, in Santo Cristo, from 7 pm into the early hours.",
+   "sinopse_es": "Thais recibe a las invitadas Ayla y Renata Santiago en el Centro Cultural Capiberibe 27, en Santo Cristo, desde las 19 h hasta la madrugada.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -6816,6 +7131,41 @@
    "entrou_em": "2026-11-22",
    "sinopse_en": "\"Mulheres ao Vento – A Terra que Piso é Maré\" at Arena Cultural Dicró, in Penha.",
    "sinopse_es": "\"Mulheres ao Vento – A Terra que Piso é Maré\" en la Arena Cultural Dicró, en Penha.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "titulo": "Samba pra Roda na Capiberibe",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba no Centro Cultural Capiberibe 27, no Santo Cristo, das 18h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-pra-roda-na-capiberibe/3670574",
+   "id": "f-dd058b1dea",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-03",
+   "sinopse_en": "Samba circle at Centro Cultural Capiberibe 27, in Santo Cristo, from 6 pm into the early hours.",
+   "sinopse_es": "Rueda de samba en el Centro Cultural Capiberibe 27, en Santo Cristo, desde las 18 h hasta la madrugada.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -8158,6 +8508,45 @@
    "sessoes": [
     {
      "data": "2026-12-10",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-10",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "Acessibilidade estrutural (sessão das 20h)",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "O Auto da Compadecida 2 (sessão na biblioteca, Botafogo)",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Botafogo – Biblioteca Machado de Assis",
+   "endereco": "Rua Farani, 53",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Exibição gratuita do filme em que, 20 anos depois, João Grilo volta a Taperoá para reencontrar o amigo Chicó.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/o-auto-da-compadecida-2",
+   "id": "f-8c716de23a",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Free screening of the film in which, 20 years later, João Grilo returns to Taperoá to meet his friend Chicó again.",
+   "sinopse_es": "Exhibición gratuita de la película en la que, 20 años después, João Grilo vuelve a Taperoá para reencontrar a su amigo Chicó.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-10",
      "hora": "17:30"
     }
    ],
@@ -8749,6 +9138,41 @@
      "hora": "17:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Encontro de Corais (Ilha do Governador)",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "O Madrigal da Ilha do Governador recebe outros três grupos vocais do Rio, cada um com seu repertório, e todos se juntam no fim numa canção de Natal.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/encontro-de-corais",
+   "id": "f-2976c8c581",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "The Madrigal da Ilha do Governador hosts three other vocal groups from Rio, each with its own repertoire, and all join at the end in a Christmas song.",
+   "sinopse_es": "El Madrigal da Ilha do Governador recibe a otros tres grupos vocales de Río, cada uno con su repertorio, y al final todos se unen en una canción navideña.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "17:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -8809,6 +9233,42 @@
    "sinopse_en": "The Baile Charme de Madureira comes to Terraço da Vila, in Vila Isabel, from 5 pm to 10 pm.",
    "sinopse_es": "El Baile Charme de Madureira llega al Terraço da Vila, en Vila Isabel, de 17 h a 22 h.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Totó Salva o Natal",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Botafogo – Biblioteca Machado de Assis",
+   "endereco": "Rua Farani, 53",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Na casa da avó, à espera do Papai Noel, Pedro e Júlia contam com o cachorro Totó, que descobre o plano de dois monstrinhos para roubar todas as árvores da vizinhança.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/toto-salva-o-natal",
+   "id": "f-e9f2b5a827",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "At their grandmother's house, waiting for Santa Claus, Pedro and Júlia count on the dog Totó, who uncovers two little monsters' plan to steal every tree in the neighbourhood.",
+   "sinopse_es": "En casa de la abuela, esperando a Papá Noel, Pedro y Júlia cuentan con el perro Totó, que descubre el plan de dos monstruitos para robar todos los árboles del vecindario.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -9408,6 +9868,41 @@
    "sinopse_en": "A string quartet plays Oasis hits in a candlelit space at Solar de Botafogo. It is a tribute concert, with no ties to the artists.",
    "sinopse_es": "Un cuarteto de cuerdas toca éxitos de Oasis en un espacio iluminado por velas, en el Solar de Botafogo. Es un concierto tributo, sin vínculo con los artistas.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "10:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Uma Árvore para o Natal",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "História de um grupo de pastores que, ao saber do nascimento próximo de Jesus, parte em peregrinação para homenageá-lo e descobre que a viagem não é simples.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/uma-arvore-para-o-natal",
+   "id": "f-03a8f6749b",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "The story of a group of shepherds who, hearing that Jesus is about to be born, set out on a pilgrimage to honour him and find the journey is not so simple.",
+   "sinopse_es": "La historia de un grupo de pastores que, al saber que Jesús está por nacer, parte en peregrinación para homenajearlo y descubre que el viaje no es tan simple.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -10783,6 +11278,41 @@
    "sessoes": [
     {
      "data": "2026-12-15",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "O Auto da Compadecida 2 (sessão na biblioteca, Ilha do Governador)",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "Exibição gratuita do filme em que, 20 anos depois, João Grilo volta a Taperoá para reencontrar o amigo Chicó.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/o-auto-da-compadecida-2",
+   "id": "f-0ce455af49",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Free screening of the film in which, 20 years later, João Grilo returns to Taperoá to meet his friend Chicó again.",
+   "sinopse_es": "Exhibición gratuita de la película en la que, 20 años después, João Grilo vuelve a Taperoá para reencontrar a su amigo Chicó.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
      "hora": "18:00"
     }
    ],
@@ -11990,6 +12520,42 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Zarafa",
+   "areas": [
+    "Cinema",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
+   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "Sessão de cinema sobre a amizade entre o menino Maki, de 10 anos, e a girafa órfã Zarafa, numa longa viagem do Sudão até Paris.",
+   "fonte": "Sesc RJ (programação oficial)",
+   "link": "https://cultura.sescrio.org.br/programacao/zarafa",
+   "id": "f-e0b397fe73",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Film screening about the friendship between the boy Maki, aged 10, and the orphaned giraffe Zarafa, on a long journey from Sudan to Paris.",
+   "sinopse_es": "Sesión de cine sobre la amistad entre el niño Maki, de 10 años, y la jirafa huérfana Zarafa, en un largo viaje de Sudán a París.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "17:00"
     }
    ],
@@ -12369,6 +12935,41 @@
    "sinopse_en": "Oboe, violin and guitar play Christmas music at the Glória do Outeiro Church, closing the Música no Museu season. Free admission.",
    "sinopse_es": "Oboe, violín y guitarra tocan música navideña en la Iglesia de la Glória do Outeiro, en el cierre de la temporada de Música no Museu. Entrada libre.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode da Tia Doca convida Marquinho Sathan e Mauro Diniz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Espaço Cultural Tia Doca",
+   "endereco": "Rua João Vicente",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "O Pagode da Tia Doca, em Madureira, recebe Marquinho Sathan e Mauro Diniz, das 15h até a meia-noite.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-tia-doca-convida-marquinho-sathan-e-mauro-diniz/3671261",
+   "id": "f-2de6ca3be6",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "The Pagode da Tia Doca, in Madureira, hosts Marquinho Sathan and Mauro Diniz, from 3 pm until midnight.",
+   "sinopse_es": "El Pagode da Tia Doca, en Madureira, recibe a Marquinho Sathan y Mauro Diniz, desde las 15 h hasta la medianoche.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -14760,6 +15361,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Dr. Felipe Arthur: Nos Anais da Justiça",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Dr. Felipe Arthur apresenta \"Nos Anais da Justiça\" na Areninha Cultural Gilberto Gil, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131026",
+   "id": "f-96de8acade",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Dr. Felipe Arthur presents \"Nos Anais da Justiça\" at Areninha Cultural Gilberto Gil, in Realengo.",
+   "sinopse_es": "Dr. Felipe Arthur presenta \"Nos Anais da Justiça\" en la Areninha Cultural Gilberto Gil, en Realengo.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-19",
      "hora": "22:00"
     }
@@ -16028,6 +16664,41 @@
    "sinopse_en": "Ludmilla returns to Espaço Hall with \"Fervo da Lud\", her carnival bloco rehearsal, in a one-off performance. Doors open at 10 pm; the show is expected at 1 am.",
    "sinopse_es": "Ludmilla vuelve al Espaço Hall con el \"Fervo da Lud\", su ensayo de bloco de carnaval, en presentación única. El local abre a las 22 h; el show está previsto para la 1 h.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Tiãozinho da Mocidade convida",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Tiãozinho da Mocidade recebe convidados na Areninha Cultural Gilberto Gil, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130323",
+   "id": "f-b30685889c",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Tiãozinho da Mocidade hosts guests at Areninha Cultural Gilberto Gil, in Realengo.",
+   "sinopse_es": "Tiãozinho da Mocidade recibe invitados en la Areninha Cultural Gilberto Gil, en Realengo.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
