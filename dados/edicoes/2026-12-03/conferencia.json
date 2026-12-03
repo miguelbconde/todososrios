@@ -1,0 +1,676 @@
+{
+ "resultado": [
+  {
+   "id": "2026-11-19-008",
+   "titulo": "Exposição principal do Museu Histórico da Cidade",
+   "campo": "sinopse",
+   "veredito": "nao_encontrado",
+   "detalhe": "A ficha diz \"Acervo permanente sobre a história do Rio, na antiga chácara da Gávea\". A fonte semanal não traz descrição nenhuma (\"Exposição Principal do Museu Histórico da Cidade. Terça-feira a domingo, das 9h às 16h\"); a do Novembro Negro fala só em \"exposição de longa duração do Museu Histórico da Cidade\". \"Antiga chácara\" e \"história do Rio\" não constam.",
+   "resolucao": "Corrigido: sinopse reduzida ao que a fonte informa."
+  },
+  {
+   "id": "2026-11-19-012",
+   "titulo": "Exposição permanente Getúlio Vargas",
+   "campo": "sinopse",
+   "veredito": "nao_encontrado",
+   "detalhe": "A ficha diz \"Mostra permanente do memorial dedicado ao ex-presidente\". A fonte só traz \"Exposição permanente Getulio Vargas\", sem descrição; \"ex-presidente\" é conhecimento geral, não está na fonte.",
+   "resolucao": "Corrigido: sinopse reduzida ao que a fonte informa."
+  },
+  {
+   "id": "2026-11-19-020",
+   "titulo": "Providência 130: Histórias que Fazem Território",
+   "campo": "cartaz",
+   "veredito": "duvida",
+   "detalhe": "A semanal diz \"De 19/11 a 17/11/2027\"; a do Novembro Negro diz \"19/11/2026 a 17/11/2026 (período como informado no material; conferir)\". A ficha usa fim em 17/11/2027. As fontes se contradizem na data final.",
+   "resolucao": "Mantido: 17/11/2027. A exposição abre em 19/11/2026 e o próprio PDF do Novembro Negro marca a sua data como “conferir”."
+  },
+  {
+   "id": "2026-11-19-028",
+   "titulo": "Protagonismos: Memória, Orgulho e Identidade",
+   "campo": "sinopse",
+   "veredito": "nao_encontrado",
+   "detalhe": "A ficha diz \"Exposição de longa duração do museu da Pequena África sobre personalidades e lutas negras\". A fonte traz só o título e o horário (\"Exposição “Protagonismos: Memória, Orgulho e Identidade” Terça-feira a domingo, das 10h às 17h. Grátis. Livre.\"), sem descrição. Tudo na sinopse é acréscimo.",
+   "resolucao": "Corrigido: sinopse reduzida ao que a fonte informa."
+  },
+  {
+   "id": "2026-11-19-035",
+   "titulo": "Programa Hélio Oiticica",
+   "campo": "sinopse",
+   "veredito": "nao_encontrado",
+   "detalhe": "A ficha diz \"Exposição permanente dedicada à obra de Hélio Oiticica\". A fonte traz só \"Exposição “Programa Hélio Oiticica” Segunda-feira a sábado, das 10h às 18h. Grátis. Livre.\"; não diz que é permanente nem descreve o conteúdo.",
+   "resolucao": "Corrigido: sinopse reduzida ao que a fonte informa."
+  },
+  {
+   "id": "2026-11-19-062",
+   "titulo": "Música Brasilis",
+   "campo": "sinopse",
+   "veredito": "nao_encontrado",
+   "detalhe": "A ficha diz \"Exposição sobre a história da música brasileira\". A fonte traz só \"Exposição “Música Brasilis” Terça-feira a domingo, das 10h às 17h. Grátis. Livre.\", sem descrição.",
+   "resolucao": "Corrigido: sinopse reduzida ao que a fonte informa."
+  },
+  {
+   "id": "2026-11-19-067",
+   "titulo": "Cravejar o Corpo, Inventar o Mundo – Madah Sodré",
+   "campo": "local",
+   "veredito": "diverge",
+   "detalhe": "A ficha chama o espaço de \"Arena Carioca Dicró\". Na fonte semanal o cabeçalho é \"Arena Cultural Carlos Roberto de Oliveira - Dicró\"; na do Novembro Negro, \"Arena Cultural Dicró\". \"Arena Carioca\" não aparece em nenhuma.",
+   "resolucao": "Corrigido: “Arena Cultural Dicró”."
+  },
+  {
+   "id": "2026-11-19-135",
+   "titulo": "Guardar – Coleção Marcia e Luiz Chrysostomo",
+   "campo": "preco_texto",
+   "veredito": "diverge",
+   "detalhe": "A ficha traz só \"R$ 10 (meia R$ 5), só na bilheteria\". F066 (ArtRio) acrescenta \"Às quartas-feiras, a entrada é franca para todos os públicos.\" e \"Aos domingos, “ingresso família” a R$10 para grupos de quatro pessoas.\" A quarta gratuita (25/11 cai na edição) não aparece na ficha.",
+   "resolucao": "Corrigido: acrescentado “grátis às quartas”."
+  },
+  {
+   "id": "2026-11-19-150",
+   "titulo": "Margaridas",
+   "campo": "classificacao",
+   "veredito": "diverge",
+   "detalhe": "A ficha deixa vazio. F123 traz \"CLASSIFICAÇÃO ETÁRIA: 10 anos\" (e \"DURAÇÃO: 60 minutos\").",
+   "resolucao": "Corrigido: 10 anos."
+  },
+  {
+   "id": "2026-11-19-151",
+   "titulo": "Adorável Face de Andronieva Petrosa",
+   "campo": "classificacao",
+   "veredito": "diverge",
+   "detalhe": "A ficha deixa vazio. F123 traz \"CLASSIFICAÇÃO: Livre\" (e \"DURAÇÃO: 50 minutos\").",
+   "resolucao": "Corrigido: Livre."
+  },
+  {
+   "id": "2026-11-19-136",
+   "titulo": "ECOS – coletiva",
+   "campo": "sinopse",
+   "veredito": "duvida",
+   "detalhe": "A sinopse diz \"19 trabalhos, entre pinturas, esculturas e um vídeo\", como a ArtRio (F066: \"São dezenove obras, entre pinturas, esculturas e um vídeo\"). O site da galeria (F100) diz \"Reunindo vinte trabalhos, entre pinturas, esculturas, serigrafias e vídeos\". A nota declara a divergência de horário, mas não esta; e nela diz que vale o site da galeria.",
+   "resolucao": "Corrigido: vale o site da galeria (cerca de vinte trabalhos); a divergência fica anotada."
+  },
+  {
+   "id": "2026-11-19-133",
+   "titulo": "Casa da Mônica",
+   "campo": "endereco",
+   "veredito": "duvida",
+   "detalhe": "O endereço da ficha está certo, mas a nota erra ao dizer que ele não está no texto coletado: F013 traz \"Biblioteca Parque Estadual Av. Pres. Vargas, 1261 – Centro, Rio de Janeiro – RJ, 20071-004\".",
+   "resolucao": "Corrigido: a nota estava errada; o endereço consta na fonte e entrou no trecho."
+  },
+  {
+   "id": "f-d85692266b",
+   "titulo": "Tainan Cabral: Armadilhas no Paraíso",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "'e equipe' não está na fonte",
+   "resolucao": "Corrigido: os cinco curadores pelo nome."
+  },
+  {
+   "id": "f-9c2207768d",
+   "titulo": "Gosto Amargo na Pele",
+   "campo": "areas",
+   "veredito": "duvida",
+   "detalhe": "A fonte não diz o gênero; Teatro presumido pelo palco.",
+   "resolucao": ""
+  },
+  {
+   "id": "f-24c0dccb9e",
+   "titulo": "Som Bonde Carioca em Tão Iguais",
+   "campo": "areas",
+   "veredito": "duvida",
+   "detalhe": "Texto da fonte cortado antes da descrição; Música presumida pelo nome.",
+   "resolucao": ""
+  },
+  {
+   "id": "f-abef674624",
+   "titulo": "Com[o] Amortecer a Queda: práticas de uma dança inclinada a cair",
+   "campo": "natureza",
+   "veredito": "duvida",
+   "detalhe": "A fonte não diz se é apresentação ou prática aberta (aula); se for curso pago, sai.",
+   "resolucao": ""
+  },
+  {
+   "titulo": "Novo Quinteto: Radamés Gnattali e Oscar Bolão – Festival Radamés Gnattali 120 anos",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
+   "id": "f-f9d32e3634"
+  },
+  {
+   "titulo": "Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
+   "id": "f-870b74aa68"
+  },
+  {
+   "id": "f-316f8e3cdb",
+   "titulo": "Candlelight: O Melhor de Outlander",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Dizia ser concerto tributo sem ligação com os artistas; a página não diz isso. Faltava a classificação (a partir de 8 anos).",
+   "resolucao": "Corrigido: sinopse e classificação conforme a fonte."
+  },
+  {
+   "id": "f-b36c446b0c",
+   "titulo": "Candlelight: Tributo ao Oasis",
+   "campo": "local",
+   "veredito": "duvida",
+   "detalhe": "A Fever escreve 'Solar de Botafogo'; Teatro Rival e Teatro dos Quatro sem 'subsolo'/'Shopping da Gávea'.",
+   "resolucao": "Mantido: nome e endereço iguais aos das fichas já na base para o mesmo espaço."
+  },
+  {
+   "id": "f-dfa1349655",
+   "titulo": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-f5e92ecd72",
+   "titulo": "Feijoada da Mangueira com Leci Brandão",
+   "campo": "local",
+   "veredito": "duvida",
+   "detalhe": "A Sympla dá só o endereço (R. Visc. de Niterói, 1072) e o organizador 'Mangueira'.",
+   "resolucao": "Mantido: é o endereço da quadra da escola, já usado em outras fichas."
+  },
+  {
+   "id": "f-74efc97d70",
+   "titulo": "Canela de Velho no Quintal de Benfica: homenagem a Oxum",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-02f112b40f",
+   "titulo": "Samba da Constituição canta Djavan",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-02f112b40f",
+   "titulo": "Samba da Constituição canta Djavan",
+   "campo": "bairro",
+   "veredito": "nao_encontrado",
+   "detalhe": "A Sympla não dava o bairro do Mocamba Livre.",
+   "resolucao": "Corrigido: Rua do Livramento, 98, Gamboa (informado pela coordenação editorial)."
+  },
+  {
+   "id": "f-181efa9e0b",
+   "titulo": "Canta Navidad – Coro Intercantus e convidados (Cidade das Artes)",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A fonte não dá o número ou a filiação dos grupos.",
+   "resolucao": "Corrigido: sinopse com os nomes dos grupos da fonte."
+  },
+  {
+   "id": "f-7732c10a1e",
+   "titulo": "Orquestra Sinfônica da UFRJ e coros: música de Natal (Sala Cecília)",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A fonte não dá o número ou a filiação dos grupos.",
+   "resolucao": "Corrigido: sinopse com os nomes dos grupos da fonte."
+  },
+  {
+   "id": "f-07e33c6932",
+   "titulo": "Canta Navidad – Coro Intercantus e convidados (Tijuca)",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A fonte não dá o número ou a filiação dos grupos.",
+   "resolucao": "Corrigido: sinopse com os nomes dos grupos da fonte."
+  },
+  {
+   "id": "f-3172bb4187",
+   "titulo": "Corais do Novo Leblon e Olé Ola – Concertos de Natal",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A fonte não dá o número ou a filiação dos grupos.",
+   "resolucao": "Corrigido: sinopse com os nomes dos grupos da fonte."
+  },
+  {
+   "id": "f-8193aa7749",
+   "titulo": "Orquestra Sinfônica da UFRJ e coros: música de Natal (São Francisco de Paula)",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A fonte não dá o número ou a filiação dos grupos.",
+   "resolucao": "Corrigido: sinopse com os nomes dos grupos da fonte."
+  },
+  {
+   "id": "f-8e32e2382f",
+   "titulo": "Ele Se Fez Boneco",
+   "campo": "nota_redacao",
+   "veredito": "diverge",
+   "detalhe": "A página informa a realização e a duração.",
+   "resolucao": "Corrigido: realização na sinopse e duração na nota; área só Teatro."
+  },
+  {
+   "id": "f-5fdc8179d2",
+   "titulo": "Nany (En)canta",
+   "campo": "sessoes",
+   "veredito": "diverge",
+   "detalhe": "As apresentações são mensais; 18/1 não existe.",
+   "resolucao": "Corrigido: só 11/1 na janela, sem aviso."
+  },
+  {
+   "id": "f-d1b5f7b7eb",
+   "titulo": "Arriba",
+   "campo": "nota_redacao",
+   "veredito": "diverge",
+   "detalhe": "19h de 6/12 pode ser hora de fim, não de sessão.",
+   "resolucao": "Corrigido: nota explica; aviso de dias mantido."
+  },
+  {
+   "id": "f-60fc1e13de",
+   "titulo": "Concerto Harmonia, Amor e Voz – tributo a Solange P. Mendonça",
+   "campo": "titulo",
+   "veredito": "diverge",
+   "detalhe": "A fonte não liga este concerto à Uerj Sem Muros.",
+   "resolucao": "Corrigido: retirado do título."
+  },
+  {
+   "id": "f-270310ea16",
+   "titulo": "Tiago Santineli",
+   "campo": "areas",
+   "veredito": "duvida",
+   "detalhe": "A fonte só dá o nome; humor e área Teatro são julgamento da redação.",
+   "resolucao": ""
+  },
+  {
+   "id": "f-6dad32d7c9",
+   "titulo": "Vila Anime – Edição Verão 2027",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Leitura do título além da fonte.",
+   "resolucao": "Corrigido: sinopse só com o título."
+  },
+  {
+   "id": "f-33ab9caca1",
+   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Há sessões antes do Natal.",
+   "resolucao": "Corrigido: período de 23 a 28/12."
+  },
+  {
+   "id": "f-e7300b7d46",
+   "titulo": "O Quebra-Nozes",
+   "campo": "trecho_fonte",
+   "veredito": "diverge",
+   "detalhe": "Rótulo fora da fonte no trecho.",
+   "resolucao": "Corrigido: rótulo retirado."
+  },
+  {
+   "id": "f-040ee69754",
+   "titulo": "Tangolomango – cantigas, histórias e brincadeiras",
+   "campo": "nota_redacao",
+   "veredito": "diverge",
+   "detalhe": "Afirmação além da fonte.",
+   "resolucao": "Corrigido: frase sobre acessibilidade retirada."
+  },
+  {
+   "id": "f-3d33915b69",
+   "titulo": "Baile Charme Essência Black",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Afirmação além da fonte.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-59e1d0e722",
+   "titulo": "Já Quero Esse Pagode – FM O Dia no Renascença",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Afirmação além da fonte.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-70e1e81da6",
+   "titulo": "Pagode de Verão: Diggo (Conexão Rio-Salvador)",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Afirmação além da fonte.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-9e04c91b88",
+   "titulo": "Baile da Didi no Rio Scenarium",
+   "campo": "nota_redacao",
+   "veredito": "diverge",
+   "detalhe": "Afirmação além da fonte.",
+   "resolucao": "Corrigido: nota sem a taxa."
+  },
+  {
+   "id": "f-fdea4298cb",
+   "titulo": "Quintal da Quintão – Revive",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Afirmação além da fonte.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-c8a5c9df7e",
+   "titulo": "Feijoada do Samba de Caboclo – feriado de São Sebastião",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Afirmação além da fonte.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-9356acd839",
+   "titulo": "Lavagem do Rio ao Bonfim",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Afirmação além da fonte.",
+   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
+  },
+  {
+   "id": "f-1d861140a7",
+   "titulo": "Clássicos do Brasil: Fábio Jr., Roupa Nova e Paulo Ricardo",
+   "campo": "preco_texto",
+   "veredito": "duvida",
+   "detalhe": "Página da bilheteria mostra 'TÉRMINO DAS VENDAS ONLINE'.",
+   "resolucao": "Mantido: é contagem regressiva para o fim da venda online; preços e lotes seguem à venda."
+  },
+  {
+   "id": "f-cb7d616a7a",
+   "titulo": "Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso",
+   "campo": "preco_texto",
+   "veredito": "duvida",
+   "detalhe": "Página da bilheteria mostra 'TÉRMINO DAS VENDAS ONLINE'.",
+   "resolucao": "Mantido: é contagem regressiva para o fim da venda online; preços e lotes seguem à venda."
+  },
+  {
+   "id": "f-cb7d616a7a",
+   "titulo": "Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Show às 15h chamado de 'noite'.",
+   "resolucao": "Corrigido: 'dia' no lugar de 'noite'."
+  },
+  {
+   "titulo": "Nasce uma FrankStella",
+   "campo": "criterios",
+   "veredito": "duvida",
+   "detalhe": "peça nascida do Laboratório Cênico do Sesc; pode ser mostra de curso",
+   "resolucao": "Mantido: espetáculo com direção e supervisão artística, na programação oficial",
+   "id": "f-15df418f78"
+  },
+  {
+   "titulo": "Um Defeito de Cor na Pequena África",
+   "campo": "local",
+   "veredito": "duvida",
+   "detalhe": "o título e o \"guiamento\" do grupo Contos da Guia sugerem percurso pela Pequena África; a fonte não diz o ponto de encontro",
+   "resolucao": "",
+   "id": "f-a1a4cb66cb"
+  },
+  {
+   "id": "2026-11-19-115",
+   "titulo": "La Strada – Os Que Vieram Antes de Nós",
+   "campo": "preco",
+   "veredito": "duvida",
+   "detalhe": "agenda do Sesc diz \"preço não informado\" nas sessões de dezembro",
+   "resolucao": "Mantido: preço de novembro, com aviso na nota"
+  },
+  {
+   "id": "f-811784c086",
+   "titulo": "Cadê o Sobrevento?",
+   "campo": "preco",
+   "veredito": "duvida",
+   "detalhe": "agenda do Sesc diz \"preço não informado\" nas sessões de dezembro",
+   "resolucao": "Mantido: preço de novembro, com aviso na nota"
+  },
+  {
+   "titulo": "Gordon Parks: A América Sou Eu",
+   "campo": "cartaz.horario",
+   "veredito": "nao_encontrado",
+   "detalhe": "horário vinha de outra exposição do CCBB",
+   "resolucao": "Corrigido: horário deixado vazio",
+   "id": "f-364a443249"
+  },
+  {
+   "titulo": "Fernanda Gomes",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "frase sobre a galeria não ter divulgado o título não é da fonte",
+   "resolucao": "Corrigido: passou para a nota",
+   "id": "f-f54e6935b5"
+  },
+  {
+   "id": "f-33ccd17d21",
+   "titulo": "Infâncias",
+   "campo": "areas",
+   "veredito": "diverge",
+   "detalhe": "Infantil marcado só pelo tema",
+   "resolucao": "Corrigido: só Artes Visuais"
+  },
+  {
+   "titulo": "Lançamento de \"Plástico\", de Juan Pinheiro",
+   "campo": "sessoes.hora",
+   "veredito": "duvida",
+   "detalhe": "22h pode ser hora padrão da listagem da Sympla",
+   "resolucao": "",
+   "id": "f-5457418c91"
+  },
+  {
+   "titulo": "Novos ares: Pontal reinventado",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "\"retoma a forma\" ia além da fonte",
+   "resolucao": "Corrigido: \"uma homenagem à proposta original\"",
+   "id": "f-b4f6e88fed"
+  },
+  {
+   "titulo": "Víboras – A Arte do Insulto",
+   "campo": "sessoes.hora",
+   "veredito": "duvida",
+   "detalhe": "a Sympla indica a última sessão às 17:30; outras sessões podem ter o mesmo horário",
+   "resolucao": "",
+   "id": "f-39b3da215f"
+  },
+  {
+   "titulo": "Víboras – A Arte do Insulto",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "\"Shopping da Gávea\" não está na fonte",
+   "resolucao": "Corrigido: \"na Gávea\"",
+   "id": "f-39b3da215f"
+  },
+  {
+   "titulo": "Um Natal Congelante: O Musical ao Vivo",
+   "campo": "sessoes.hora",
+   "veredito": "duvida",
+   "detalhe": "a Sympla indica a última sessão às 15:00; outras sessões podem ter o mesmo horário",
+   "resolucao": "",
+   "id": "f-92342029b1"
+  },
+  {
+   "titulo": "Um Natal Congelante: O Musical ao Vivo",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "\"Shopping da Gávea\" não está na fonte",
+   "resolucao": "Corrigido: \"na Gávea\"",
+   "id": "f-92342029b1"
+  },
+  {
+   "titulo": "O Tigre",
+   "campo": "sessoes.hora",
+   "veredito": "duvida",
+   "detalhe": "a Sympla indica a última sessão às 19:30; outras sessões podem ter o mesmo horário",
+   "resolucao": "",
+   "id": "f-1fcc3e695b"
+  },
+  {
+   "titulo": "O Tigre",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "\"Shopping da Gávea\" não está na fonte",
+   "resolucao": "Corrigido: \"na Gávea\"",
+   "id": "f-1fcc3e695b"
+  },
+  {
+   "titulo": "Patrulhinha de Natal",
+   "campo": "sessoes",
+   "veredito": "duvida",
+   "detalhe": "dias presumidos caíam em feriados",
+   "resolucao": "Corrigido: tirados 24, 25 e 31/12 e 1/1",
+   "id": "f-836c624a59"
+  },
+  {
+   "titulo": "Patrulhinha de Natal",
+   "campo": "sessoes.hora",
+   "veredito": "duvida",
+   "detalhe": "a Sympla indica a última sessão às 15:00; outras sessões podem ter o mesmo horário",
+   "resolucao": "",
+   "id": "f-836c624a59"
+  },
+  {
+   "titulo": "Patrulhinha de Natal",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "\"Shopping da Gávea\" não está na fonte",
+   "resolucao": "Corrigido: \"na Gávea\"",
+   "id": "f-836c624a59"
+  },
+  {
+   "titulo": "Patrulhinha de Natal",
+   "campo": "areas",
+   "veredito": "duvida",
+   "detalhe": "espetáculo infantil pelo título, sem marca da Sympla",
+   "resolucao": "Corrigido: acrescentado Infantil (decisão editorial)",
+   "id": "f-836c624a59"
+  },
+  {
+   "titulo": "Patati Patatá Circo Show",
+   "campo": "sessoes",
+   "veredito": "duvida",
+   "detalhe": "dias presumidos caíam em feriados",
+   "resolucao": "Corrigido: tirados 24, 25 e 31/12 e 1/1",
+   "id": "f-44d3abbad6"
+  },
+  {
+   "titulo": "Rio Carnaval Expo",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "tema deduzido e gratuidade só da Riotur",
+   "resolucao": "Corrigido: sinopse só com os fatos",
+   "id": "f-91e8f08be9"
+  },
+  {
+   "titulo": "Hipertelia – Marés de Mudanças",
+   "campo": "preco",
+   "veredito": "duvida",
+   "detalhe": "gratuidade só pela Riotur",
+   "resolucao": "Corrigido: preço vazio, na nota",
+   "id": "f-8fafc9a14f"
+  },
+  {
+   "titulo": "Cidade Batucada",
+   "campo": "preco",
+   "veredito": "diverge",
+   "detalhe": "gratuidade só pela Riotur",
+   "resolucao": "Corrigido: preço vazio, na nota",
+   "id": "f-bcc6780966"
+  },
+  {
+   "id": "f-a8b365287d",
+   "titulo": "Minha Vó Ri",
+   "campo": "sessoes",
+   "veredito": "diverge",
+   "detalhe": "o PDF diz sábados e domingos às 11h; a Sympla, sexta e sábado às 20h e domingo às 19h",
+   "resolucao": "Mantido: horário da Sympla (decisão da coordenação editorial de 26/11: em conflito de horário, vale a Sympla, salvo hora padrão)"
+  },
+  {
+   "id": "2026-11-19-143",
+   "titulo": "Escola do Rock",
+   "campo": "criterios",
+   "veredito": "duvida",
+   "detalhe": "o site chama \"Escola do Rock - CEFTEM\"",
+   "resolucao": "Mantido: a programação da EcoVilla Ri Happy entra sempre (decisão editorial de 26/11)"
+  },
+  {
+   "titulo": "Canto de Rainha – Homenagem à Dona Ivone Lara",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-77c86bb6c0"
+  },
+  {
+   "titulo": "Pearl Jam by Black Circle",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-71c3c5adb8"
+  },
+  {
+   "titulo": "Kiloucura e Billy SP no Terraço da Vila",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-4bab3dec04"
+  },
+  {
+   "titulo": "Samba do JB: Cozinha Arrumada e Roda do Firma",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-9ed6f60400"
+  },
+  {
+   "titulo": "Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)",
+   "campo": "acessibilidade",
+   "veredito": "nao_encontrado",
+   "detalhe": "Acessibilidade vazia; a Uhuu informa.",
+   "resolucao": "Corrigido: acessibilidade preenchida com o texto da Uhuu.",
+   "id": "f-cd4650efa5"
+  },
+  {
+   "titulo": "Berlin Kabarett, da Companhia Ensaio Aberto",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com dado fora da fonte (conferência).",
+   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
+   "id": "f-b954da38f8"
+  },
+  {
+   "titulo": "Jazz Proibidão no CCBB",
+   "campo": "classificacao",
+   "veredito": "diverge",
+   "detalhe": "Resumo da página diz 18 anos; bloco de serviço diz 16 anos.",
+   "resolucao": "Mantido: 16 anos, do bloco de serviço.",
+   "id": "f-252c0f5825"
+  },
+  {
+   "titulo": "Cidade do Encanto – Palco Praya CCBB",
+   "campo": "classificacao",
+   "veredito": "diverge",
+   "detalhe": "Resumo da página diz Livre; bloco de serviço diz 18 anos.",
+   "resolucao": "Mantido: 18 anos, do bloco de serviço.",
+   "id": "f-e94937b79f"
+  },
+  {
+   "titulo": "6ª Mostra de Cinema Árabe Feminino",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Conferente: a fonte não chama a cineasta de documentarista egípcia.",
+   "resolucao": "Corrigido: 'cineasta, com filmes feitos no Egito nos anos 1970'.",
+   "id": "f-ba8530f53e"
+  },
+  {
+   "id": "f-3172bb4187",
+   "titulo": "Música no Museu: Coral do Sisejufe",
+   "campo": "titulo",
+   "veredito": "diverge",
+   "detalhe": "Conferente: 'Concertos de Natal' não está na fonte; preço nulo; 'hora do almoço' é dedução.",
+   "resolucao": "Corrigido: título da série, preço 0 e sinopse só com a hora."
+  }
+ ]
+}

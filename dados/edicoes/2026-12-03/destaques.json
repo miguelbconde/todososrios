@@ -1,0 +1,889 @@
+{
+ "criterios_versao": "2026-11-15",
+ "dias": {
+  "2026-12-03": [
+   {
+    "id": "f-0a59a101f5",
+    "porque": "Teresa Cristina e a Velha Guarda da Portela no palco público da Penha."
+   },
+   {
+    "id": "f-70d707fb63",
+    "porque": "Leo Gandelman lança \"Cosmos\", seu primeiro disco de inéditas em mais de uma década."
+   },
+   {
+    "id": "f-103b3921eb",
+    "porque": "Passeio pelo Circuito de Herança Africana contando a história de Tia Ciata, a matriarca do samba."
+   }
+  ],
+  "2026-12-04": [
+   {
+    "id": "f-748f99664b",
+    "porque": "Matuê, um dos nomes mais ouvidos do rap brasileiro, divide a noite com Brandão na Barra."
+   },
+   {
+    "id": "f-90f1202eff",
+    "porque": "A etapa brasileira de um circuito mundial de dança de rua, numa arena pública da Penha."
+   },
+   {
+    "id": "2026-11-19-143",
+    "porque": "Musical inspirado no filme \"Escola do Rock\", na EcoVilla Ri Happy, no Jardim Botânico."
+   }
+  ],
+  "2026-12-05": [
+   {
+    "id": "f-ee955a85cd",
+    "porque": "Thiaguinho apresenta a turnê do álbum \"Bem Black\" numa noite única na Barra."
+   },
+   {
+    "id": "f-252c0f5825",
+    "porque": "Jazz e funk carioca juntos na área externa do CCBB, com Leo Gandelman e Bonde das Maravilhas, até as 4h."
+   },
+   {
+    "id": "f-dcc73bca1e",
+    "porque": "Festival de contação de histórias num teatro municipal de Santa Teresa."
+   }
+  ],
+  "2026-12-06": [
+   {
+    "id": "f-cb7d616a7a",
+    "porque": "Caetano Veloso, Paralamas e Pepeu Gomes no mesmo palco, no encerramento do festival."
+   },
+   {
+    "id": "f-e300ee9c73",
+    "porque": "Samba na quadra da Estação Primeira de Mangueira, num domingo à tarde."
+   },
+   {
+    "id": "f-913b8130f3",
+    "porque": "A Armazém, uma das companhias mais importantes do país, leva Machado de Assis ao palco da Fundição."
+   }
+  ],
+  "2026-12-07": [
+   {
+    "id": "f-54fb9840fe",
+    "porque": "Roda de segunda comandada por Paulão 7 Cordas, um dos violões de sete cordas mais requisitados do samba."
+   },
+   {
+    "id": "f-72955bbd16",
+    "porque": "Mostra gratuita com filmes de realizadoras brasileiras, de Helena Solberg a Ana Carolina."
+   },
+   {
+    "id": "f-88b8321d33",
+    "porque": "Jogos de tabuleiro e digitais para falar de ciência, de graça, na Fiocruz, em Manguinhos."
+   }
+  ],
+  "2026-12-08": [
+   {
+    "id": "f-97527d1876",
+    "porque": "A Orquestra Furiosa Portátil celebra os 80 anos do pianista Cristóvão Bastos."
+   },
+   {
+    "id": "f-aa1e2464cb",
+    "porque": "Antonio Carlos Secchin conduz na ABL um encontro sobre o \"Poema Sujo\", de Ferreira Gullar."
+   },
+   {
+    "id": "f-138ca17969",
+    "porque": "O Mawaca traz cantos femininos de várias partes do mundo, com as seis cantoras na percussão."
+   }
+  ],
+  "2026-12-09": [
+   {
+    "id": "f-d7a9fab080",
+    "porque": "A Sinfônica Brasileira em concerto de Natal de graça, em Botafogo."
+   },
+   {
+    "id": "f-bd492022d1",
+    "porque": "Baile charme de Natal numa arena pública da Pavuna."
+   },
+   {
+    "id": "f-10d9df5efd",
+    "porque": "Fátima Bernardes e a filha, Bia, levam ao palco o podcast de conversas sobre bastidores e trajetórias."
+   }
+  ],
+  "2026-12-10": [
+   {
+    "id": "f-74400b5b7e",
+    "porque": "Os Gilsons, filho e netos de Gilberto Gil, numa areninha pública do Pechincha."
+   },
+   {
+    "id": "f-103b3921eb",
+    "porque": "Passeio pelo Circuito de Herança Africana contando a história de Tia Ciata, a matriarca do samba."
+   },
+   {
+    "id": "f-09fb8bccf4",
+    "porque": "Na Cidade do Samba, as eliminatórias que escolhem a Corte Real do Carnaval 2027."
+   }
+  ],
+  "2026-12-11": [
+   {
+    "id": "f-cc466cac8b",
+    "porque": "A Velha Guarda Musical da Mangueira festeja 70 anos de história."
+   },
+   {
+    "id": "2026-11-19-143",
+    "porque": "Musical inspirado no filme \"Escola do Rock\", na EcoVilla Ri Happy, no Jardim Botânico."
+   },
+   {
+    "id": "f-46ea0de5be",
+    "porque": "Os Gilsons seguem pelas areninhas públicas da Zona Oeste, agora em Realengo."
+   }
+  ],
+  "2026-12-12": [
+   {
+    "id": "f-f5e92ecd72",
+    "porque": "Feijoada na quadra da Mangueira com show completo de Leci Brandão."
+   },
+   {
+    "id": "f-e94937b79f",
+    "porque": "Festa de graça no Centro histórico, com a Gloriosa Orquestra da Guanabara tocando Gil e Jorge Ben Jor."
+   },
+   {
+    "id": "f-e7300b7d46",
+    "porque": "O balé de Natal do Theatro Municipal, com ingressos a partir de R$ 10."
+   }
+  ],
+  "2026-12-13": [
+   {
+    "id": "f-c0b45d18fe",
+    "porque": "Sandra de Sá e o Jet Samba Black numa tarde de samba e soul na Penha."
+   },
+   {
+    "id": "f-50b9a79c90",
+    "porque": "O musical que conta a trajetória de Djavan volta ao Rio para poucas sessões."
+   },
+   {
+    "id": "f-8181911451",
+    "porque": "O Mundo Bita apresenta seu show novo, dedicado aos bichos, em Bangu."
+   }
+  ],
+  "2026-12-14": [
+   {
+    "id": "f-aafcf39299",
+    "porque": "O Quarteto Maogani recebe Daniel Migliavacca no festival dos 120 anos de Radamés Gnattali."
+   },
+   {
+    "id": "f-153694e465",
+    "porque": "Lu Oliveira e Rogério Guimarães na série de segunda do Beco das Garrafas, berço da bossa nova."
+   }
+  ],
+  "2026-12-15": [
+   {
+    "id": "f-5353a763c7",
+    "porque": "Concerto à luz de velas, ao ar livre e de graça, na esplanada da FGV, em Botafogo."
+   },
+   {
+    "id": "f-2407d306e6",
+    "porque": "Sandra Pêra num palco municipal de Ipanema, na série das terças."
+   },
+   {
+    "id": "2026-11-19-150",
+    "porque": "Peça de Cecília Ripoll que atravessa 200 anos de educação, de 1916 a 2116."
+   }
+  ],
+  "2026-12-16": [
+   {
+    "id": "f-7396c5aa96",
+    "porque": "Leila Pinheiro comemora 45 anos de carreira com um show dedicado ao samba."
+   },
+   {
+    "id": "f-e7300b7d46",
+    "porque": "O balé de Natal do Theatro Municipal, com ingressos a partir de R$ 10."
+   }
+  ],
+  "2026-12-17": [
+   {
+    "id": "f-f043ec01d6",
+    "porque": "A OSB e a OSB Jovem fecham a temporada com Brahms, Radamés Gnattali e Strauss."
+   },
+   {
+    "id": "f-9b0ed0ac57",
+    "porque": "Vidal Assis canta Emílio Santiago no ano em que ele faria 80 anos."
+   },
+   {
+    "id": "f-556068237b",
+    "porque": "O teatro da EcoVilla vira uma fábrica de Natal, com oficinas e cartinhas ao Papai Noel."
+   }
+  ],
+  "2026-12-18": [
+   {
+    "id": "f-0267941c28",
+    "porque": "Lenine num show de sexta na Brava Arena, no Jockey."
+   },
+   {
+    "id": "f-c3ec0cdbd0",
+    "porque": "Os Afrotelúricos celebram 10 anos num teatro municipal de Santa Teresa."
+   },
+   {
+    "id": "f-6d88fb718b",
+    "porque": "Murilo Couto testa em Bangu o material inédito do próximo especial de stand-up."
+   }
+  ],
+  "2026-12-19": [
+   {
+    "id": "f-2c504191d5",
+    "porque": "Noite dupla na Barra: o Charlie Brown Jr. acústico e Di Ferrero com clássicos do NX Zero."
+   },
+   {
+    "id": "f-9ffbd2d5c8",
+    "porque": "Delacruz e o Pagode do Adame no alto do Morro da Urca, numa noite de verão."
+   },
+   {
+    "id": "f-2e459d6746",
+    "porque": "Conversa sobre os quintais do samba como lugares de resistência étnico-racial no Rio."
+   }
+  ],
+  "2026-12-20": [
+   {
+    "id": "f-09c39fc3aa",
+    "porque": "Fabinho e Santo de Casa numa tarde de samba na Penha."
+   },
+   {
+    "id": "f-5aa91aa5df",
+    "porque": "A Petrobras Sinfônica e o Mundo Bita num concerto de Natal para crianças."
+   },
+   {
+    "id": "f-30448cd19b",
+    "porque": "A festa Awurê faz a edição \"Veste Branco\" na Fundição Progresso."
+   }
+  ],
+  "2026-12-21": [
+   {
+    "id": "f-6f0af60fe5",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-153694e465",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
+    "id": "f-d16cc368ee",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
+  ],
+  "2026-12-22": [
+   {
+    "id": "f-368d6eb05e",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
+    "id": "f-e7300b7d46",
+    "porque": "A preço popular, em Centro (Cinelândia).",
+    "automatico": true
+   },
+   {
+    "id": "f-a8d323e860",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
+  ],
+  "2026-12-23": [
+   {
+    "id": "f-f816fad6ae",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
+    "id": "f-33ab9caca1",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-e7300b7d46",
+    "porque": "A preço popular, em Centro (Cinelândia).",
+    "automatico": true
+   }
+  ],
+  "2026-12-25": [
+   {
+    "id": "f-628411cc66",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
+    "id": "f-33ab9caca1",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-0405b8de0e",
+    "porque": "Em São Conrado.",
+    "automatico": true
+   }
+  ],
+  "2026-12-26": [
+   {
+    "id": "f-2feb9d5fbf",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-33ab9caca1",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-e7300b7d46",
+    "porque": "A preço popular, em Centro (Cinelândia).",
+    "automatico": true
+   }
+  ],
+  "2026-12-27": [
+   {
+    "id": "f-2642cfefce",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-e7300b7d46",
+    "porque": "A preço popular, em Centro (Cinelândia).",
+    "automatico": true
+   },
+   {
+    "id": "f-3f48af07d4",
+    "porque": "Em Gávea.",
+    "automatico": true
+   }
+  ],
+  "2026-12-28": [
+   {
+    "id": "f-e05e6a72a2",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-33ab9caca1",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-153694e465",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
+  ],
+  "2026-12-29": [
+   {
+    "id": "f-368d6eb05e",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
+    "id": "f-a8d323e860",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
+  ],
+  "2026-12-30": [
+   {
+    "id": "f-f0e8bb5026",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-f816fad6ae",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
+  ],
+  "2026-12-31": [
+   {
+    "id": "f-2e3d620019",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-7d1099f28a",
+    "porque": "Em Gávea.",
+    "automatico": true
+   }
+  ],
+  "2027-01-01": [
+   {
+    "id": "f-6233780e60",
+    "porque": "Em Penha.",
+    "automatico": true
+   },
+   {
+    "id": "f-b72825cc62",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-02": [
+   {
+    "id": "f-a9adb52cda",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-d035932a07",
+    "porque": "Em Olaria.",
+    "automatico": true
+   },
+   {
+    "id": "f-ee9fdd6c71",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-03": [
+   {
+    "id": "f-ff2363c326",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-06": [
+   {
+    "id": "f-ba91d53c2a",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-07": [
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-08": [
+   {
+    "id": "f-619ec2e94c",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-09": [
+   {
+    "id": "f-fdea4298cb",
+    "porque": "Em Madureira.",
+    "automatico": true
+   },
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-10": [
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-f31424ba66",
+    "porque": "Em Bangu.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-11": [
+   {
+    "id": "f-5fdc8179d2",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
+    "id": "f-d3cd20fe6a",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-12": [
+   {
+    "id": "f-d3cd20fe6a",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-13": [
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-14": [
+   {
+    "id": "f-75cdb431e3",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-ea4cefe17f",
+    "porque": "Em Cocotá (Ilha do Governador).",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-15": [
+   {
+    "id": "2026-11-19-170",
+    "porque": "Em Bangu.",
+    "automatico": true
+   },
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-f16a9f483b",
+    "porque": "Em Bangu.",
+    "automatico": true
+   }
+  ],
+  "2027-01-16": [
+   {
+    "id": "f-2fe5076eff",
+    "porque": "Em Lapa.",
+    "automatico": true
+   },
+   {
+    "id": "f-47a736f90a",
+    "porque": "Em Pechincha.",
+    "automatico": true
+   },
+   {
+    "id": "f-b32caf22f6",
+    "porque": "Em Realengo.",
+    "automatico": true
+   }
+  ],
+  "2027-01-17": [
+   {
+    "id": "f-70e211e793",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-18": [
+   {
+    "id": "f-d3cd20fe6a",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-19": [
+   {
+    "id": "f-8f0838eb43",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-d3cd20fe6a",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-20": [
+   {
+    "id": "f-48455faef8",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-c8a5c9df7e",
+    "porque": "Em Anil.",
+    "automatico": true
+   }
+  ],
+  "2027-01-21": [
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-3e2475e823",
+    "porque": "Em Glória.",
+    "automatico": true
+   },
+   {
+    "id": "f-3efac883d1",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-22": [
+   {
+    "id": "f-3ba5c300bd",
+    "porque": "Em Lapa.",
+    "automatico": true
+   },
+   {
+    "id": "f-e76aa0e4f0",
+    "porque": "Em Pechincha.",
+    "automatico": true
+   },
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-23": [
+   {
+    "id": "f-162e3eb0a9",
+    "porque": "Em Lapa.",
+    "automatico": true
+   },
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-7a37651211",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   }
+  ],
+  "2027-01-24": [
+   {
+    "id": "f-ace70f183f",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-6dad32d7c9",
+    "porque": "Em Madureira.",
+    "automatico": true
+   },
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-25": [
+   {
+    "id": "f-d3cd20fe6a",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-26": [
+   {
+    "id": "f-95cab216ad",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-b953f68f34",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-5649c647c0",
+    "porque": "Em Gávea.",
+    "automatico": true
+   }
+  ],
+  "2027-01-27": [
+   {
+    "id": "f-686ba32d28",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-28": [
+   {
+    "id": "f-2f821a8c3d",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   },
+   {
+    "id": "f-d059749940",
+    "porque": "Em Cocotá (Ilha do Governador).",
+    "automatico": true
+   },
+   {
+    "id": "f-0332d6f066",
+    "porque": "Em Cachambi.",
+    "automatico": true
+   }
+  ],
+  "2027-01-29": [
+   {
+    "id": "f-066e58ea3f",
+    "porque": "Em Botafogo.",
+    "automatico": true
+   },
+   {
+    "id": "f-5492693305",
+    "porque": "Em Pechincha.",
+    "automatico": true
+   },
+   {
+    "id": "f-3d0d4c402e",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   }
+  ],
+  "2027-01-30": [
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-01-31": [
+   {
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-02-01": [
+   {
+    "id": "f-d3cd20fe6a",
+    "porque": "Em Centro.",
+    "automatico": true
+   }
+  ]
+ },
+ "mes": [
+  {
+   "id": "f-a5ca51917a",
+   "porque": "Paulinho da Viola no Vivo Rio em janeiro: ingresso disputado, vale garantir já."
+  },
+  {
+   "id": "f-e7300b7d46",
+   "porque": "\"O Quebra-Nozes\" no Theatro Municipal costuma esgotar em dezembro."
+  },
+  {
+   "id": "f-2f4279be22",
+   "porque": "Ferrugem grava o audiovisual de \"Sentimento\" no Qualistage, em noite única."
+  },
+  {
+   "id": "f-70d707fb63",
+   "porque": "Leo Gandelman lança seu primeiro disco de inéditas em 14 anos, em noite única no Leblon."
+  },
+  {
+   "id": "f-162e3eb0a9",
+   "porque": "Baco Exu do Blues em noite única na Lapa, com show novo que passa por toda a carreira: costuma lotar."
+  },
+  {
+   "id": "f-2fe5076eff",
+   "porque": "Péricles, o \"Rei da Voz\", em noite única na Fundição, casa onde já gravou audiovisual."
+  },
+  {
+   "titulo": "Clássicos do Brasil",
+   "ids": [
+    "f-1d861140a7",
+    "f-cb7d616a7a"
+   ],
+   "porque": "Quatro noites na Marina da Glória, com três grandes nomes em cada, de Bethânia e Alceu a Caetano e Paralamas: a venda já vai no sexto lote."
+  },
+  {
+   "id": "f-8d65ee0c8a",
+   "porque": "Picasso de graça, com retirada antecipada de ingresso: em Vitória, a mesma mostra passou de 20 mil visitantes em 19 dias."
+  }
+ ],
+ "automaticos": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31",
+  "2027-01-01",
+  "2027-01-02",
+  "2027-01-03",
+  "2027-01-06",
+  "2027-01-07",
+  "2027-01-08",
+  "2027-01-09",
+  "2027-01-10",
+  "2027-01-11",
+  "2027-01-12",
+  "2027-01-13",
+  "2027-01-14",
+  "2027-01-15",
+  "2027-01-16",
+  "2027-01-17",
+  "2027-01-18",
+  "2027-01-19",
+  "2027-01-20",
+  "2027-01-21",
+  "2027-01-22",
+  "2027-01-23",
+  "2027-01-24",
+  "2027-01-25",
+  "2027-01-26",
+  "2027-01-27",
+  "2027-01-28",
+  "2027-01-29",
+  "2027-01-30",
+  "2027-01-31",
+  "2027-02-01"
+ ]
+}

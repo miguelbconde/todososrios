@@ -1,12 +1,12 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-12-02 07:15 UTC, em 213 segundos, no serviço de automação do GitHub.
+Feita em 2026-12-03 07:26 UTC, em 198 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
 
-- coletada: **67**
-- não respondeu: **16**
+- coletada: **70**
+- não respondeu: **13**
 - coletada, mas sem datas à vista: **9**
 - recusou a visita: **5**
 
@@ -31,6 +31,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Casa da Ciência da UFRJ | coletada | texto de 3 página(s) |
 | Centro Cultural Correios RJ | coletada | feed (15 itens), feed (15 itens), texto de 13 página(s) |
 | Centro Cultural Justiça Federal (CCJF) | coletada | texto de 13 página(s) |
+| Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | coletada | feed (10 itens), feed (10 itens), texto de 12 página(s) |
 | Cineclube Macunaíma (ABI) | coletada | feed (10 itens), texto de 13 página(s) |
 | Circo Crescer e Viver | coletada | texto de 8 página(s) |
 | D-Edge Rio | coletada | feed (3 itens), texto de 1 página(s) |
@@ -46,6 +47,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Galeria Athena | coletada | texto de 3 página(s) |
 | Galeria Cavalo | coletada | texto de 7 página(s) |
 | Galeria Movimento | coletada | texto de 1 página(s) |
+| Galeria Nara Roesler | coletada | texto de 12 página(s) |
 | Galeria Patricia Costa | coletada | texto de 2 página(s) |
 | Galeria da Gávea | coletada | texto de 7 página(s) |
 | Grupo Estação (Botafogo, Gávea, Rio) | coletada | feed (7 itens), texto de 14 página(s) |
@@ -58,7 +60,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Mercedes Viegas Arte Contemporânea | coletada | texto de 12 página(s) |
 | Mul.ti.plo Espaço Arte | coletada | texto de 12 página(s) |
 | Museu Bispo do Rosário Arte Contemporânea | coletada | feed (2 itens), dados estruturados (1 eventos), texto de 6 página(s) |
-| Museu Histórico Nacional (MHN) | coletada | feed (10 itens), texto de 4 página(s) |
+| Museu Histórico Nacional (MHN) | coletada | feed (10 itens), texto de 3 página(s) |
 | Museu Nacional de Belas Artes (MNBA) | coletada | texto de 12 página(s) |
 | Museu da República (Palácio do Catete) | coletada | feed (2 itens), texto de 9 página(s) |
 | Museu da Vida (Fiocruz) | coletada | texto de 14 página(s) |
@@ -68,15 +70,16 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Pinakotheke Cultural | coletada | texto de 14 página(s) |
 | Portas Vilaseca Galeria | coletada | texto de 6 página(s) |
 | Qualistage | coletada | texto de 11 página(s) |
+| Real Gabinete Português de Leitura | coletada | texto de 12 página(s) |
 | Rio Scenarium | coletada | texto de 2 página(s) |
 | Sala Cecília Meireles | coletada | texto de 12 página(s) |
 | Teatro Bangu Shopping | coletada | texto de 12 página(s) |
-| Teatro Casa Grande | coletada | texto de 6 página(s) |
-| Teatro Multiplan | coletada | texto de 9 página(s) |
+| Teatro Casa Grande | coletada | texto de 5 página(s) |
+| Teatro Multiplan | coletada | texto de 8 página(s) |
 | Teatro Poeira & Poeirinha | coletada | texto de 4 página(s) |
 | Teatro Riachuelo Rio | coletada | texto de 2 página(s) |
 | Teatro Rival Petrobras | coletada | texto de 5 página(s) |
-| Teatro TotalEnergies (antigo PetraGold) | coletada | dados estruturados (5 eventos), texto de 2 página(s) |
+| Teatro TotalEnergies (antigo PetraGold) | coletada | dados estruturados (4 eventos), texto de 2 página(s) |
 | Teatro das Artes | coletada | dados estruturados (18 eventos), texto de 10 página(s) |
 | Teatros Firjan SESI | coletada | texto de 5 página(s) |
 | Theatro Municipal do Rio de Janeiro | coletada | feed (9 itens), texto de 5 página(s) |
@@ -97,15 +100,12 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Teatro dos Quatro | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Trapiche Gamboa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Z42 Arte | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
-| Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer> |  |
 | Lapa 40 Graus | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lapa40graus. |  |
 | Livraria Argumento | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.livrariaargu |  |
 | Superliga Carnavalesca do Brasil | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)> |  |
 | Casa do Choro | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)> |  |
 | É Tudo Verdade | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)> |  |
-| Galeria Nara Roesler | não respondeu: URLError: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)> |  |
 | Imperator (Centro Cultural João Nogueira) | não respondeu: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)> |  |
-| Real Gabinete Português de Leitura | não respondeu: URLError: <urlopen error timed out> |  |
 | Biblioteca Nacional | recusou a visita (código 403) |  |
 | Caixa Cultural Rio de Janeiro | recusou a visita (código 403) |  |
 | Solar de Botafogo | recusou a visita (código 403) |  |
