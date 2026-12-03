@@ -6971,6 +6971,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-06",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Grátis: o museu diz que todas as atividades de dezembro são gratuitas. Classificação não informada. Também está na Sympla (bileto.sympla.com.br/event/131121). Endereço como nas outras fichas do museu (a Sympla dá o nº 3300).",
+   "aviso": "",
+   "titulo": "Sob os Céus de Dezembro, com Luciana Zule",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Pontal",
+   "endereco": "Av. Célia Ribeiro da Silva Mendes, s/nº",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "A narradora e dramaturga Luciana Zule conta histórias de como diferentes culturas usaram os nascimentos, de contos de Natal ao nascimento dos astros, para falar da relação entre a Terra e o Sol.",
+   "fonte": "Museu do Pontal (programação oficial)",
+   "link": "https://museudopontal.org.br/programacao/sob-os-ceus-de-dezembro-6-dezembro-16h/",
+   "trecho_fonte": "Sob os Céus de Dezembro – 6 de dezembro, 16h | https://museudopontal.org.br/programacao/sob-os-ceus-de-dezembro-6-dezembro-16h/ | A artista, narradora e dramaturga Luciana Zule apresenta Sob os Céus de Dezembro , uma sessão de histórias que narra como diferentes culturas escolheram os nascimentos para falar sobre a relação da Terra e do Sol, seja por meio de contos natalinos ou do nascimento dos astros. || Sympla: 2026-12-06 16:00 | Sob os Céus de Dezembro | Museu do Pontal, Avenida Celia Ribeiro da Silva Mendes, 3300 || [...] Todas as atividades são gratuitas",
+   "id": "f-09e7e807b1",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-09",
      "hora": "19:00"
     },
@@ -7486,6 +7520,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço.",
+   "aviso": "",
+   "titulo": "Lançamento: Boas Festas – 100 mensagens notáveis de fim de ano",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Shopping Leblon",
+   "endereco": "Av. Afrânio de Melo Franco, 290",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Bia Correa do Lago autografa a seleção de cem cartões e cartas de Natal e Ano-Novo de personalidades como Machado de Assis, Drummond, Portinari, Chagall e Paul McCartney, ao longo de quase dois séculos.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "trecho_fonte": "03/12 . QUINTA [...] Shopping Leblon | 19:00 BOAS FESTAS: 100 MENSAGENS NOTÁVEIS DE FIM DE ANO Autor(a): Bia Correa do Lago AUTÓGRAFOS O novo lançamento reúne uma seleção de cem mensagens de Natal e Ano-Novo de personalidades nacionais [...] São cartões ilustrados e cartas com votos de boas festas que compõem um panorama de diferentes países ao longo de quase duzentos anos. [...] Paul McCartney [...] Miró, Portinari e Chagall; mestres da literatura como Machado de Assis [...] Carlos Drummond de Andrade",
+   "id": "f-0dffc1487f",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "21:00"
     }
@@ -7958,6 +8025,39 @@
    "trecho_fonte": "2027-01-16 15:00 até 2027-01-17 15:00 | TOP 10 DA GALINHA PINTADINHA em janeiro | Teatro Miguel Falabella, Norte Shopping - Av. Dom Hélder Câmara, 5474  | organizador: Teatro Miguel Falabella | https://bileto.sympla.com.br/event/130342",
    "id": "f-12ac528534",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "No 4º andar, sala 26.",
+   "aviso": "",
+   "titulo": "Música no Museu: Luiz Bomfim e Regina Lacerda",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O barítono Luiz Bomfim e a pianista Regina Lacerda apresentam o programa \"É tempo de Natal\" na série de concertos gratuitos das quartas-feiras na hora do almoço.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
+   "trecho_fonte": "Música no Museu 02/12/26 a 16/12/26 Ingressos Classificação Livre Quartas, 12h30 4º andar - sala 26 Entrada gratuita [...] 09/12, quarta Músico: Luiz Bomfim, barítono e Regina Lacerda, piano. Programa: É tempo de Natal",
+   "id": "f-12f8dde785",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -9641,32 +9741,37 @@
     {
      "data": "2026-11-26",
      "hora": "19:30"
+    },
+    {
+     "data": "2026-12-03",
+     "hora": "19:30"
     }
    ],
-   "preco_texto": "R$ 30",
-   "preco_min": 30,
-   "preco_max": 30,
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "O horário é o que a página dá para a noite (a casa informa abertura às 19h30 e show principal às 20h30 de terça a quinta). A fonte não cita o Cacique de Ramos pelo nome; diz 'a famosa tamarineira'.",
+   "nota_redacao": "A fonte não informa preço nem classificação.",
    "aviso": "",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "fonte": "Site do Carioca da Gema (ronda de 24/11)",
-   "link": "https://www.barcariocadagema.com.br/",
+   "titulo": "Andrezão do Cacique",
    "areas": [
     "Música"
    ],
    "tipo": "evento",
-   "titulo": "Andrezão do Cacique",
-   "sinopse": "Noite de samba em homenagem aos compositores que se reuniam em volta da famosa tamarineira, como Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto e Luiz Carlos da Vila, com sucessos do Fundo de Quintal.",
-   "trecho_fonte": "qui., 26 de nov. Andrezão do Cacique / 26 de nov. de 2026, 19:30 Carioca da Gema, Av. Mem de Sá, 79 - Centro, Rio de Janeiro - RJ, 20230-150, Brasil Andrezão do Cacique vai se apresentar Mais uma noite no Carioca da Gema , homenageando os poetas que se reuniam em volta da famosa tamarineira: Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto e Luiz Carlos da Vila. Também não vão faltar sucessos do grupo Fundo de Quintal. || Valor entrada de terça ate quinta - R$ 30,00 sexta e sábado - R$ 35,00 véspera de feriado - R$35,00",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Andrezão do Cacique homenageia os poetas que se reuniam em volta da famosa tamarineira, como Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto e Luiz Carlos da Vila, e canta sucessos do Fundo de Quintal.",
+   "fonte": "Site do Carioca da Gema (ronda de 03/12)",
+   "link": "https://www.barcariocadagema.com.br/",
+   "trecho_fonte": "qui., 03 de dez. Andrezão do Cacique / compre aqui 03 de dez. de 2026, 19:30 Carioca da Gema, Av. Mem de Sá, 79 - Centro, Rio de Janeiro - RJ, 20230-150, Brasil Andrezão do Cacique vai se apresentar Mais uma noite no Carioca da Gema , homenageando os poetas que se reuniam em volta da famosa tamarineira: Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto e Luiz Carlos da Vila. Também não vão faltar sucessos do grupo Fundo de Quintal.",
    "id": "f-25e6d54419",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-03"
   },
   {
    "cartaz": {
@@ -10784,6 +10889,38 @@
    "entrou_em": "2026-12-03"
   },
   {
+   "cartaz": {
+    "inicio": "2026-11-26",
+    "fim": "2027-01-08",
+    "horario": "Segunda a sexta, 9h–19h (exceto feriados)"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Endereço do campus como nas outras fichas da UERJ.",
+   "aviso": "",
+   "titulo": "Wilton Montenegro: o avesso dos olhos abertos",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Galeria Candido Portinari (UERJ)",
+   "endereco": "Rua São Francisco Xavier, 524",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "Exposição de Wilton Montenegro na Galeria Candido Portinari, no campus Maracanã da UERJ, com curadoria de Fernanda Pequeno e assistência de curadoria de Flavia Paula.",
+   "fonte": "UERJ (agenda oficial)",
+   "link": "https://www.uerj.br/agenda/exposicao-wilton-montenegro-o-avesso-dos-olhos-abertos-na-galeria-candido-portinari/",
+   "trecho_fonte": "A Diretoria de Cultura (DirCult) da Uerj apresenta a exposição “Wilton Montenegro: o avesso dos olhos abertos”, na Galeria Candido Portinari, no campus Maracanã, com visitação gratuita aberta até 8 de janeiro, de segunda a sexta, exceto feriados, das 9h às 19h. Sob a curadoria de Fernanda Pequeno e assistência de curadoria de Flavia Paula || Exposição ‘Wilton Montenegro: o avesso dos olhos abertos’ na Galeria Candido Portinari 26/11/2026 - 09:00 a 08/01/2027 - 19:00",
+   "id": "f-32450545d0",
+   "entrou_em": "2026-12-03"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -10978,6 +11115,39 @@
    "id": "f-33ccd17d21",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço. Livro de ciências sociais, não de saúde ou autoajuda.",
+   "aviso": "",
+   "titulo": "Lançamento: Tecnologias da Infertilidade, de Fernanda Vecchi Alzuguir",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Botafogo",
+   "endereco": "Rua Voluntários da Pátria, 97",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Fernanda Vecchi Alzuguir autografa e conversa com Marcos Carvalho sobre seu livro, que discute como ideias de gênero, ciência e natureza aparecem na promoção das técnicas de reprodução assistida.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "trecho_fonte": "04/12 . SEXTA [...] Botafogo | 19:00 TECNOLOGIAS DA INFERTILIDADE: GÊNERO, CIÊNCIA E NATUREZA NA REPRODUÇÃO ASSISTIDA Autor(a): Fernanda Vecchi Alzuguir AUTÓGRAFOS + BATE-PAPO COM AUTORA E MARCOS CARVALHO O livro discute como concepções de gênero, ciência e natureza permeiam a promoção das tecnologias de",
+   "id": "f-3408ef7613",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -12587,6 +12757,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-05",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço. Infantil pelo tipo do livro.",
+   "aviso": "",
+   "titulo": "Lançamento infantil: Lupi e Baduki – O colar perdido da coragem",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Ipanema",
+   "endereco": "Rua Visconde de Pirajá, 572",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Reynaldo Marchesini autografa o livro infantil sobre a amizade entre Lupi, uma jovem loba-guará aventureira, e Baduki, um bicho-preguiça que ama os livros, numa jornada por florestas e lendas.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "trecho_fonte": "05/12 . SÁBADO [...] Ipanema | 15:00 LUPI E BADUKI: O COLAR PERDIDO DA CORAGEM Autor(a): Reynaldo Marchesini AUTÓGRAFOS [...] Lupi é uma jovem loba-guará curiosa, corajosa e apaixonada por aventuras. Baduki é um bicho-preguiça reservado, que ama os livros [...] os dois embarcam em uma jornada extraordinária, repleta de florestas, lendas",
+   "id": "f-45fb2bf979",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-11",
      "hora": "20:00"
     }
@@ -13447,6 +13651,39 @@
    "entrou_em": "2026-11-25"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-04",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço nem classificação.",
+   "aviso": "",
+   "titulo": "Enzo Belmonte e Banda Santo Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Enzo Belmonte, último afilhado musical de Beth Carvalho e nome da nova geração do samba, se apresenta com a Banda Santo Samba.",
+   "fonte": "Site do Carioca da Gema (ronda de 03/12)",
+   "link": "https://www.barcariocadagema.com.br/",
+   "trecho_fonte": "sex., 04 de dez. Enzo Belmonte / compre aqui 04 de dez. de 2026, 19:30 Carioca da Gema, Av. Mem de Sá, 79 - Centro, Rio de Janeiro - RJ, 20230-150, Brasil Enzo Belmonte, último afilhado musical de Beth Carvalho, é um dos destaques da nova geração do samba. Com a Banda Santo Samba",
+   "id": "f-513518e6b0",
+   "entrou_em": "2026-12-03"
+  },
+  {
    "cartaz": {
     "inicio": "2026-11-07",
     "fim": "2027-01-09",
@@ -14005,6 +14242,40 @@
    "trecho_fonte": "2026-11-28 18:00 até 2026-11-29 02:00 | Casuarina 28 de novembro, sábado, no Beco do Rato! | Beco do Rato, Rua Joaquim Silva Lapa | organizador: Cola Comigo que Tu Samba | https://www.sympla.com.br/evento/casuarina-28-de-novembro-sabado-no-beco-do-rato/3647605",
    "id": "f-57466b13d8",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Grátis: o museu diz que todas as atividades de dezembro são gratuitas. Vagas e inscrição não informadas.",
+   "aviso": "",
+   "titulo": "Oficina Xilo na Ecobag, com D'julia Gangary",
+   "areas": [
+    "Infantil",
+    "Artes Visuais"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Pontal",
+   "endereco": "Av. Célia Ribeiro da Silva Mendes, s/nº",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Oficina para crianças e famílias: o artista D'julia Gangary mostra suas matrizes de madeira e ensina a estampar, em xilogravura, bolsas de tecido com imagens das Folias de Reis, das pastorinhas e do reisado. Cada participante leva a bolsa para casa.",
+   "fonte": "Museu do Pontal (programação oficial)",
+   "link": "https://museudopontal.org.br/programacao/xilogravura-ecobag-5-dezembro-16h/",
+   "trecho_fonte": "Xilogravura na Ecobag – 5 de dezembro, 16h | https://museudopontal.org.br/programacao/xilogravura-ecobag-5-dezembro-16h/ | Na oficina Xilo na Ecobag, o artista D’julia Gangary convida crianças e famílias a estampar bolsas de tecido com imagens inspiradas nas Folias de Reis, nas pastorinhas e no reisado. [...] o encontro começa com a apresentação das matrizes de madeira que o artista preparou para a atividade. [...] Após a atividade, os participantes ainda podem levar a bolsa para casa. || [...] Todas as atividades são gratuitas",
+   "id": "f-5761fe0332",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -15215,10 +15486,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-04",
-     "hora": "19:00"
-    },
-    {
      "data": "2026-12-05",
      "hora": "18:00"
     },
@@ -15238,7 +15505,7 @@
    "classificacao": "12 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "O período começa em 03/12 (quinta), mas os dias informados são sex, sáb, dom e seg: listadas só as sessões de 04 a 07/12. Teatro I.",
+   "nota_redacao": "Estreia adiada pelo CCBB para 5/12 (sábado), por motivo de saúde: saiu a sessão de 4/12. Sessões de 5 a 7/12. Teatro I.",
    "aviso": "",
    "local": "Centro Cultural Banco do Brasil (CCBB)",
    "endereco": "Rua Primeiro de Março, 66",
@@ -15253,9 +15520,10 @@
    "sinopse": "Musical do grupo mineiro Ponto de Partida, inédito no Rio, construído sobre a obra do letrista Fernando Brant, com canções como \"Travessia\", \"Encontros e Despedidas\" e \"Nos Bailes da Vida\". Direção e dramaturgia de Regina Bertola.",
    "fonte": "CCBB Rio (programação oficial)",
    "link": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
-   "trecho_fonte": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou || 03/12/26 a 07/12/26 || Classificação || 12 anos || Sex e seg, 19h | Sáb e dom, 18h || Teatro I || R$ 30 (inteira) | R$ 15 (meia-entrada)",
+   "trecho_fonte": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou || 03/12/26 a 07/12/26 || Classificação || 12 anos || Sex e seg, 19h | Sáb e dom, 18h || Teatro I || R$ 30 (inteira) | R$ 15 (meia-entrada) || (ronda de 03/12) Informamos o adiamento da estreia do espetáculo \"Fernando Brant e tudo que a gente sonhou\" para o dia 5 de dezembro (sábado), por motivo de saúde.",
    "id": "f-6a29fd4761",
-   "entrou_em": "2026-11-30"
+   "entrou_em": "2026-11-30",
+   "atualizado_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -17618,6 +17886,39 @@
    "trecho_fonte": "Areninha Cultural Hermeto Pascoal Praça Primeiro de Maio s/nº, Bangu [...] Misturando Som ZONA OESTE JAZZ & BLUES Sábado (28/11), às 20h. Gratuito. 14 anos. [...] reunindo três atrações musicais: Robertinho de Paula, Back in Blues e Cesinha Almuinha. E, nos intervalos, o Clube do Vinil assume o som no varandão",
    "id": "f-84a0f12099",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço. A fonte só dá o primeiro nome da mediadora (Maria Victória).",
+   "aviso": "",
+   "titulo": "Lançamento: Histórias da Mata, de Roberto DaMatta",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Ipanema",
+   "endereco": "Rua Visconde de Pirajá, 572",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Roberto DaMatta autografa e conversa com Maria Victória sobre \"Histórias da Mata\", contos de autoficção que misturam suas vivências com os indígenas Apinayé e lembranças pessoais.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "trecho_fonte": "03/12 . QUINTA [...] Ipanema | 19:00 HISTÓRIAS DA MATA Autor(a): Roberto Damatta AUTÓGRAFOS + BATE-PAPO COM AUTOR E MARIA VICTÓRIA [...] Retrabalhando lembranças pessoais com o mecanismo da autoficção, ele mescla evocações das suas vivências junto aos indígenas Apinayé",
+   "id": "f-8633a29253",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -23638,6 +23939,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 10",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não diz se R$ 10 é a inteira nem a classificação. \"Primeira noite\": 9/12 é o primeiro dia do festival.",
+   "aviso": "",
+   "titulo": "Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Sala Cecília Meireles",
+   "endereco": "Largo da Lapa, 47",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Primeira noite do festival que, de 9 a 15 de dezembro, homenageia o pianista, compositor, arranjador e maestro Radamés Gnattali. As pianistas Maria Teresa Madeira e Érika Ribeiro tocam \"Tocata\", \"Canhoto\", \"Vaidosa\", \"Uma rosa para Pixinguinha\" e a \"Brasiliana nº 8\", além de \"Fon-fon\", de Ernesto Nazareth.",
+   "fonte": "Sala Cecília Meireles (programação oficial)",
+   "link": "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos/",
+   "trecho_fonte": "Festival Radamés Gnattali 120 Anos Sala Cecília Meireles 09 dezembro • quarta-feira • 19h00 R$ 10 [...] O FESTIVAL RADAMÉS GNATTALI – 120 ANOS, a se realizar de 9 a 15 de dezembro, é a homenagem do Rio de Janeiro ao grande compositor gaúcho [...] pianista, compositor, arranjador e maestro. [...] Radamés Gnattali Tocata Canhoto Érika Ribeiro, piano Radamés Gnattali Vaidosa Uma rosa para Pixinguinha Duo de pianos Radamés Gnattali Brasiliana N° 8 Ernesto Nazareth Fon-fon [...] Participação Duo de pianos Maria Teresa Madeira, piano Érika Ribeiro, piano",
+   "id": "f-c4bdbcd9c0",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-29",
      "hora": "12:00"
     }
@@ -25789,6 +26123,40 @@
    "id": "f-d7cbeae19c",
    "entrou_em": "2026-11-23",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço. Infantil pela contação de história.",
+   "aviso": "",
+   "titulo": "As Roupas Mágicas do Rei: autógrafos e contação de história",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Livraria da Travessa – Botafogo",
+   "endereco": "Rua Voluntários da Pátria, 97",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Henrique Rodrigues e Talita Almeida autografam o livro infantil sobre um costureiro que põe um pouco de magia em cada peça, com contação de história por Silvia Castro.",
+   "fonte": "Site da Livraria da Travessa (ronda de 03/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "trecho_fonte": "05/12 . SÁBADO [...] Botafogo | 16:00 AS ROUPAS MÁGICAS DO REI Autor(a): Henrique Rodrigues , Talita Almeida AUTÓGRAFOS + CONTAÇÃO DE HISTÓRIA COM SILVIA CASTRO Era uma vez um costureiro que colocava um pouco de magia em cada peça que fazia.",
+   "id": "f-d7d0dcac3a",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
