@@ -252,12 +252,12 @@
     "automatico": true
    },
    {
-    "id": "f-153694e465",
+    "id": "f-8704a639c4",
     "porque": "Em Copacabana.",
     "automatico": true
    },
    {
-    "id": "f-d16cc368ee",
+    "id": "f-153694e465",
     "porque": "Em Copacabana.",
     "automatico": true
    }
@@ -527,6 +527,11 @@
   ],
   "2027-01-13": [
    {
+    "id": "f-10fb0dcf98",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
+   {
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
     "automatico": true
@@ -648,8 +653,8 @@
     "automatico": true
    },
    {
-    "id": "f-3efac883d1",
-    "porque": "Em Centro.",
+    "id": "f-50091abddb",
+    "porque": "Em Gávea.",
     "automatico": true
    }
   ],
@@ -776,8 +781,8 @@
   ],
   "2027-01-30": [
    {
-    "id": "f-b30685889c",
-    "porque": "Em Realengo.",
+    "id": "f-16e50dce3a",
+    "porque": "Em Urca.",
     "automatico": true
    },
    {
@@ -786,12 +791,17 @@
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
+    "id": "f-b30685889c",
+    "porque": "Em Realengo.",
     "automatico": true
    }
   ],
   "2027-01-31": [
+   {
+    "id": "f-f9cd9156d1",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
    {
     "id": "f-cbf54625b4",
     "porque": "Em Centro.",

@@ -751,6 +751,38 @@
    "veredito": "diverge",
    "detalhe": "trecho cortado sem [...]",
    "resolucao": "Corrigido: texto ajustado à fonte."
+  },
+  {
+   "id": "f-3efac883d1",
+   "titulo": "Feliz Ano Velho – O Musical",
+   "campo": "sessoes",
+   "veredito": "diverge",
+   "detalhe": "Quintas 21 e 28/1 não estão na fonte atual.",
+   "resolucao": "Corrigido: saíram as duas quintas; entraram 23/1 e 30/1 às 16h30, 29/1, 30/1 às 20h e 31/1."
+  },
+  {
+   "id": "f-da095602e6",
+   "titulo": "Ana Carolina: 25 Anas",
+   "campo": "sessoes",
+   "veredito": "duvida",
+   "detalhe": "20h é a abertura da casa; show previsto para 23h.",
+   "resolucao": "Corrigido: hora do show (23h), abertura na nota."
+  },
+  {
+   "id": "f-a90e853685",
+   "titulo": "Temporada de Encontros e Memórias: Rodrigo Santos",
+   "campo": "local",
+   "veredito": "diverge",
+   "detalhe": "\"Terraço\" não está no serviço desta data.",
+   "resolucao": "Corrigido: local sem o terraço."
+  },
+  {
+   "id": "f-c5a4fa874a",
+   "titulo": "Dia Mundial do Solo na EcoVilla",
+   "campo": "sessoes",
+   "veredito": "diverge",
+   "detalhe": "EcoVilla diz 14h às 15h; Riotur diz 15h.",
+   "resolucao": "Mantido: vale a fonte oficial do espaço (14h)."
   }
  ]
 }

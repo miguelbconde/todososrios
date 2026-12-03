@@ -927,6 +927,38 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-06",
+    "fim": "2027-01-06",
+    "horario": "Todos os dias, a partir das 18h; acendimento às 19h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Só a Riotur tem o evento na ronda; a página cita outras datas (12, 13, 19, 20 e 25/12) que podem ser de atrações especiais, sem detalhe no serviço.",
+   "aviso": "",
+   "titulo": "Natal do Rio: Árvore da Enseada de Botafogo",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "tipo": "cartaz",
+   "local": "Enseada de Botafogo",
+   "endereco": "Praia de Botafogo (enseada)",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Árvore de Natal na Enseada de Botafogo, do projeto Natal do Rio, acesa todas as noites às 19h, de 6 de dezembro a 6 de janeiro.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/natal-do-rio-arvore-enseada-de-botafogo/",
+   "trecho_fonte": "Natal do Rio – Árvore da Enseada de Botafogo [...] Serviço Natal do Rio – Enseada de Botafogo Temporada: 6 de dezembro de 2026 a 6 de janeiro de 2027 Local: Enseada de Botafogo Horário: a partir das 18h | Acendimento diário: 19h Entrada: gratuita",
+   "id": "f-31c70a2bfa",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-26",
     "fim": "2027-05-02",
     "horario": "Terça a sexta, 10h–20h; sábado, domingo e feriados, 10h–18h"
@@ -1534,6 +1566,38 @@
    "trecho_fonte": "aberta de 2026-09-15 até 2027-02-28 | “Armadilhas no Paraíso”, de Tainan Cabral no Museu de Arte do Rio (MAR) | Museu de Arte do Rio, 5 Praça Mauá Centro [...] Entre a aridez da vida cotidiana e a potência da celebração popular, a Zona Oeste do Rio de Janeiro é o território a partir do qual Tainan Cabral constrói sua primeira individual institucional, com curadoria de Marcelo Campos, Amanda Bonan, Jean Carlos Azuos, Amanda Rezende e Thayná [Trindade]",
    "id": "f-d85692266b",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-02",
+    "fim": "2027-01-02",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Só a Riotur tem o evento na ronda; o serviço não diz o horário diário em que as luzes ficam acesas (o acendimento de estreia foi em 2/12, às 18h). \"Decoração de luzes\" deduzido do nome; a ronda traz só o bloco de serviço. Na rua presumido (fachada).",
+   "aviso": "",
+   "titulo": "Luzes da Guanabara no Palácio Tiradentes",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "tipo": "cartaz",
+   "local": "Palácio Tiradentes",
+   "endereco": "Rua Primeiro de Março, s/nº (Praça XV)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Decoração de luzes de fim de ano no Palácio Tiradentes, na Praça XV, acesa de 2 de dezembro a 2 de janeiro.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/palacio-tiradentes-luzes-da-guanabara/",
+   "trecho_fonte": "Palácio Tiradentes – Luzes da Guanabara [...] Serviço: Temporada: 2 de dezembro de 2026 a 2 de janeiro de 2027 Local: Palácio Tiradentes – Rua Primeiro de Março, s/nº, Praça XV, Centro Acendimento: 2 de dezembro, às 18h Entrada: gratuita",
+   "id": "f-db242e7700",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": {
@@ -5304,6 +5368,39 @@
    "sessoes": [
     {
      "data": "2026-12-05",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Conflito de horário: a EcoVilla diz 14h às 15h; a Riotur, 15h. Valeu a fonte oficial do espaço (14h).",
+   "aviso": "",
+   "titulo": "Dia Mundial do Solo na EcoVilla",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Atividades para crianças pelo Dia Mundial do Solo, com o Jardim Botânico e a Embrapa Solos: plantio de sementes de temperos em vasinho para levar para casa, pintura com tinta de solo e mosaico de sementes e folhas.",
+   "fonte": "EcoVilla Ri Happy (programação oficial)",
+   "link": "https://ecovillarihappy.com.br/programacao/",
+   "trecho_fonte": "Dia Mundial do Solo (GRATUITO) 05 de dezembro de 2026 | Sábado das 14h às 15h Classificação: Livre Em parceria com o Jardim Botânico e a Embrapa Solos, a EcoVilla Ri Happy promove uma série de atividades pelo Dia Mundial do Solo. [...] Hora de plantar! Vamos escolher sementes de temperos brasileiros, manejar a terra, regar [...] E ainda levar o vasinho de fibra de coco pra casa [...] Vamos pintar com tinta de solo, em desenhos da fauna e flora brasileira! E ainda fazer um mosaico de sementes e folhagens! || Riotur: Serviço Horário : 15h Local : EcoVilla Ri Happy",
+   "id": "f-c5a4fa874a",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
      "hora": "15:00"
     }
    ],
@@ -6205,6 +6302,39 @@
    "trecho_fonte": "Tangolomango – cantigas, histórias e brincadeiras || 06 de dezembro | Domingo, das 9h30 às 10h30 || Tangolomango é um espetáculo musical para toda a família, conduzido por Anna Bello e Tássio Ramos, que dividem o palco em uma viagem por cantigas, histórias, brincadeiras, adivinhas, trava-línguas e muita par",
    "id": "f-040ee69754",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 26,31",
+   "preco_min": 26.31,
+   "preco_max": 26.31,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Local acessível para cadeirantes",
+   "na_rua": false,
+   "nota_redacao": "Só a Fever tem o evento na ronda. O preço é \"a partir de\" e pode ser de meia-entrada (a página cita inteira e meia); a inteira não está no texto. O nome do espetáculo aparece cortado na fonte (\"Cinema in...\").",
+   "aviso": "",
+   "titulo": "Música no Assyrio: Orquestra Strings&Co.",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Theatro Municipal do Rio de Janeiro – Salão Assyrio",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "A Orquestra Strings&Co., com concepção e direção artística de Glauco Fernandes, apresenta o espetáculo \"Cinema in\" no Salão Assyrio do Theatro Municipal. Concerto de 60 minutos.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/861924",
+   "trecho_fonte": "2026-12-06 11:00 até 2026-12-06 11:00 | Música no Assyrio - Orquestra Strings&Co. | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro, Rio de Janeiro, 20031-050 | a partir de R$ 26.31 [...] 📅 Domingo 06 de Dezembro de 2026 às 11h - Abertura das Portas 10h30 ⏳ Duração: 60 minutos. 📍 Local: Theatro Municipal do Rio de Janeiro 👤 Idade: Livre ♿ Acessibilidade: local acessível para cadeirantes [...] Com concepção e direção artística assinadas por Glauco Fernandes, a Orquestra StringsCo. sobe ao palco do histórico Salão Assyrio, no Theatro Municipal do Rio de Janeiro, para apresentar o espetáculo &quot;Cinema in",
+   "id": "f-1a0f7b7c6d",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -9931,6 +10061,39 @@
    "sessoes": [
     {
      "data": "2026-12-12",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur tem o evento na ronda; o serviço não diz o formato (show ou conversa). Música presumida.",
+   "aviso": "",
+   "titulo": "Temporada de Encontros e Memórias: Rodrigo Santos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu da Imagem e do Som (MIS)",
+   "endereco": "Av. Atlântica, 3.432",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Rodrigo Santos é o convidado da Temporada de Encontros e Memórias (TEM), no Museu da Imagem e do Som, em Copacabana, com entrada gratuita.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/temporada-de-encontros-e-memorias-tem-com-rodrigo-santos-no-museu-da-imagem-e-do-som/",
+   "trecho_fonte": "Temporada de Encontros e Memórias (TEM), com Rodrigo Santos, no Museu da Imagem e do Som [...] Serviço Horário : 19h Local : Museu da Imagem e do Som do Rio (MIS) Endereço : Av. Atlântica, 3.432 – Copacabana Ingresso : Entrada Gratuita",
+   "id": "f-a90e853685",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
      "hora": "20:00"
     }
    ],
@@ -10799,6 +10962,39 @@
    "trecho_fonte": "2026-12-15 19:00 até 2026-12-15 21:00 | Mafalda Minnozzi. Voci di Donne, uma homenagem às grandes divas da música | Istituto Italiano di Cultura do Rio de Janeiro, Avenida Presidente Antônio Carlos Centro | organizador: IICRio",
    "id": "f-50f15bb931",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A Ingresso.com dá uma única data (15/12, 19h) dentro do período; a agenda do Sesc na ronda ainda não traz o show. Preço não informado.",
+   "aviso": "",
+   "titulo": "Fausto Fawcett",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Tijuca",
+   "endereco": "Rua Barão de Mesquita, 539",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Espetáculo musical e visual de Fausto Fawcett, com sucessos como \"Santa Clara Poltergeist\", \"Rio 40 Graus\" e \"Katia Flávia\" e músicas inéditas do álbum \"Favelost\".",
+   "fonte": "Ingresso.com (venda oficial)",
+   "link": "https://www.ingresso.com/espetaculos/fausto-fawcett",
+   "trecho_fonte": "2026-12-02 até 2026-12-16 | Fausto Fawcett | Sesc Tijuca (Tijuca), Rua Barão de Mesquita, 539 , Tijuca, 20540-001 - Rio de Janeiro/RJ | Shows | quando: 15/12/2026 19h00 | classificação: Não recomendado para menores de 16 anos | TEMPORADA: conferir os dias na página | https://www.ingresso.com/espetaculos/fausto-fawcett | texto da página: Espetáculo musical e visual combinando sucessos como Santa Clara Poltergeist, Rio 40 Graus e Katia Flávia com músicas inéditas do álbum Favelost.",
+   "id": "f-7bef1eafa6",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -12013,6 +12209,39 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur tem o evento na ronda; o serviço não diz o formato. Música presumida.",
+   "aviso": "",
+   "titulo": "Temporada de Encontros e Memórias: Flores Astrais",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu da Imagem e do Som (MIS) – Terraço",
+   "endereco": "Av. Atlântica, 3.432",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Flores Astrais é a atração da Temporada de Encontros e Memórias (TEM), no terraço do Museu da Imagem e do Som, em Copacabana, com entrada gratuita.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/temporada-de-encontros-e-memorias-tem-com-flores-astrais-no-museu-da-imagem-e-do-som/",
+   "trecho_fonte": "Temporada de Encontros e Memórias (TEM), com Flores Astrais, no Museu da Imagem e do Som [...] Serviço Horário : 19h Local : Terraço do Museu da Imagem e do Som do Rio (MIS) Endereço : Av. Atlântica, 3.432 – Copacabana Ingresso : Entrada Gratuita",
+   "id": "f-722c7b47e8",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "20:00"
     }
    ],
@@ -12081,16 +12310,24 @@
     {
      "data": "2026-12-19",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
     }
    ],
-   "preco_texto": "a partir de R$ 51,20",
-   "preco_min": 51.2,
-   "preco_max": 51.2,
+   "preco_texto": "a partir de R$ 62,50",
+   "preco_min": 62.5,
+   "preco_max": 62.5,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessão de 30/1 fora da janela.",
+   "nota_redacao": "Só a Fever tem o evento. O preço é \"a partir de\" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de 30/1 incluídas com o avanço da janela.",
    "aviso": "",
    "titulo": "Candlelight: O Melhor de Hans Zimmer",
    "areas": [
@@ -12104,9 +12341,10 @@
    "sinopse": "Concerto com trilhas de cinema de Hans Zimmer num espaço iluminado por velas, no Museu do Amanhã. É um concerto tributo, sem ligação com os artistas.",
    "fonte": "Fever (extração do Todos os Rios)",
    "link": "https://feverup.com/m/141393",
-   "trecho_fonte": "2026-11-29 16:00 até 2027-01-30 20:00 | Candlelight: O Melhor de Hans Zimmer | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 51.2 | datas: 2026-11-29 16:00; 2026-12-19 20:00; 2027-01-30 20:00 | https://feverup.com/m/141393 || Deixe-se levar pelas trilhas sonoras mais marcantes do cinema, assinadas por Hans Zimmer, em uma noite inesquecível no Museu do Amanhã [...] Este evento é um concerto tributo.",
+   "trecho_fonte": "2026-11-29 16:00 até 2027-01-30 20:00 | Candlelight: O Melhor de Hans Zimmer | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 51.2 | datas: 2026-11-29 16:00; 2026-12-19 20:00; 2027-01-30 20:00 | https://feverup.com/m/141393 || Deixe-se levar pelas trilhas sonoras mais marcantes do cinema, assinadas por Hans Zimmer, em uma noite inesquecível no Museu do Amanhã [...] Este evento é um concerto tributo. || (ronda de 03/12) 2026-12-19 20:00 até 2027-01-30 20:00 | Candlelight: O Melhor de Hans Zimmer | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 62.5 | datas: 2026-12-19 20:00; 2027-01-30 16:00, 20:00 | https://feverup.com/m/141393",
    "id": "f-6400efaeb4",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -12689,6 +12927,39 @@
    "trecho_fonte": "2026-12-21 19:30 até 2026-12-21 19:30 | SAMBA IN RIO – Sons & Vozes das Damas do Samba com Ana Tozatto, Gina Teixeira, Izabel Costa, Lu Costa, Lucia Sons, Mara Soto, Mariza Sorriso, Maurah Ramos, Neumara Coelho E Selma Rios | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/127892",
    "id": "f-6f0af60fe5",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 45 a R$ 150",
+   "preco_min": 45,
+   "preco_max": 150,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não está no texto. Endereço como nas outras fichas da casa.",
+   "aviso": "",
+   "titulo": "Dois Irmões em: Aí Cê Me Quebra – Especial de Natal",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Lucas Milhomem e Bruno Areneiro levam ao palco, em edição de Natal, o show de comédia nascido das esquetes que viralizaram nas redes com o bordão \"Aí Cê Me Quebra\". Duração de cerca de 90 minutos.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/dois-irmoes-em-ai-ce-me-quebra-especial-de-natal-17236",
+   "trecho_fonte": "2026-12-21 20:00 até 2026-12-21 20:00 | Dois Irmões em: Aí Cê Me Quebra - Especial de Natal | Teatro Claro MAIS RJ | Comédia | de R$ 45,00 a R$ 150,00 (o menor pode ser meia) | classificação: Livre [...] Lucas Milhomem e Bruno Areneiro apresentam o show de comédia \"Aí Cê Me Quebra\" edição ESPECIAL DE NATAL! O bordão viralizou nas redes sociais [...] Duração aproximada: 90 minutos",
+   "id": "f-8704a639c4",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -13859,6 +14130,95 @@
    "sessoes": [
     {
      "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "de R$ 40 a R$ 180",
+   "preco_min": 40,
+   "preco_max": 180,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A Uhuu só dá a primeira (8/1, 20h) e a última apresentação (31/1, 19h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 20h (hora da estreia) e domingo às 19h (hora da última). O menor preço pode ser meia-entrada.",
+   "aviso": "dias",
+   "titulo": "Baixa Sociedade",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Comédia de Juca de Oliveira sobre Otávio, homem disposto a mentir e fingir para subir na vida. Luiz Fernando Guimarães lidera o elenco, com Debora Ozório, Paulo Mathias Jr. e Bruna Trindade, sob direção de Pedro Neschling.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/baixa-sociedade-a-comedia-de-juca-de-oliveira-17235",
+   "trecho_fonte": "2027-01-08 20:00 até 2027-01-31 19:00 | Baixa Sociedade - A Comédia de Juca de Oliveira | Teatro Claro MAIS RJ | Espetáculo | de R$ 40,00 a R$ 180,00 (o menor pode ser meia) | classificação: 16 Anos | TEMPORADA: a listagem só dá a primeira e a última apresentação [...] Quem conduz essa jornada é Luiz Fernando Guimarães [...] Ao lado dele, Debora Ozório, Paulo Mathias Jr. e Bruna Trindade completam o elenco dirigido por Pedro Neschling [...] o público acompanha Otávio, um homem disposto a tudo para mudar de vida — mentir, fingir, inventar",
+   "id": "f-4d21ca50fe",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
      "hora": "21:00"
     },
     {
@@ -14088,6 +14448,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-13",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 25 a R$ 140",
+   "preco_min": 25,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.",
+   "aviso": "",
+   "titulo": "Suzy Brasil em Massagem Tântrica",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Novo show de humor de Suzy Brasil, que conta as histórias que viveu ao se aventurar no universo tântrico depois de fazer um curso online de massoterapia, com participação da plateia.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/suzy-brasil-em-massagem-tantrica-17192",
+   "trecho_fonte": "2027-01-13 20:00 até 2027-01-13 20:00 | Suzy Brasil em Massagem Tântrica | Teatro Claro MAIS RJ | Comédia | de R$ 25,00 a R$ 140,00 (o menor pode ser meia) | classificação: 16 Anos [...] Suzy mergulha no universo tântrico para revelar [...] histórias picantes, situações inusitadas e experiências que viveu ao se aventurar nesse universo [...] Suzy resolveu fazer um curso online para se tornar massoterapeuta [...] essa também conta com a participação dos “alunos”.",
+   "id": "f-10fb0dcf98",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-14",
      "hora": "19:30"
     }
@@ -14137,12 +14530,12 @@
      "hora": "17:00"
     },
     {
-     "data": "2027-01-21",
+     "data": "2027-01-22",
      "hora": "20:00"
     },
     {
-     "data": "2027-01-22",
-     "hora": "20:00"
+     "data": "2027-01-23",
+     "hora": "16:30"
     },
     {
      "data": "2027-01-23",
@@ -14153,8 +14546,20 @@
      "hora": "17:00"
     },
     {
-     "data": "2027-01-28",
+     "data": "2027-01-29",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "16:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "17:00"
     }
    ],
    "preco_texto": "",
@@ -14164,7 +14569,7 @@
    "classificacao": "14 anos",
    "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
    "na_rua": false,
-   "nota_redacao": "Dias pela Ingresso.com. A temporada vai até 28/2/2027; listei as sessões até 28/1, fim da janela de 60 dias do site, e as seguintes entram com o avanço da janela. Preço não informado.",
+   "nota_redacao": "Dias pela Ingresso.com. A temporada vai até 28/2/2027; listei as sessões até 31/1, fim da janela de 60 dias do site, e as seguintes entram com o avanço da janela. Sessões das 16h30 aos sábados a partir de 23/1. Preço não informado. Corrigido em 03/12: a fonte atual só tem quinta em 14/1; saíram as quintas 21 e 28/1.",
    "aviso": "",
    "tipo": "evento",
    "titulo": "Feliz Ano Velho – O Musical",
@@ -14178,9 +14583,10 @@
    "sinopse": "Primeira versão musical do romance autobiográfico de Marcelo Rubens Paiva, com direção de Gustavo Barchilon e adaptação de Marília Toledo, embalada por canções dos anos 80 de Legião Urbana, Titãs, Lulu Santos e Barão Vermelho.",
    "fonte": "Site do Teatro Riachuelo Rio (ronda de 29/11)",
    "link": "https://www.ingresso.com/espetaculos/feliz-ano-velho-o-musical",
-   "trecho_fonte": "FELIZ ANO VELHO TEATRO | 14 de janeiro a 28 de fevereiro de 2027 Com direção de Gustavo Barchilon e adaptação de Marília Toledo, espetáculo conta a história do acidente do escritor e conta com hits dos anos 80 de Legião Urbana, Titãs, Lulu Santos e Barão Vermelho. O premiado romance autobiográfico Feliz Ano Velho, do escritor [...] Marcelo Rubens Paiva [...] está prestes a ganhar sua primeira versão musical || (Ingresso.com) Temporada de 14/01 a 28/02/2027. De Quinta a Sábado: às 20h00, Domingo: às 17h00 | classificação: Não recomendado para menores de 14 anos || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
+   "trecho_fonte": "FELIZ ANO VELHO TEATRO | 14 de janeiro a 28 de fevereiro de 2027 Com direção de Gustavo Barchilon e adaptação de Marília Toledo, espetáculo conta a história do acidente do escritor e conta com hits dos anos 80 de Legião Urbana, Titãs, Lulu Santos e Barão Vermelho. O premiado romance autobiográfico Feliz Ano Velho, do escritor [...] Marcelo Rubens Paiva [...] está prestes a ganhar sua primeira versão musical || (Ingresso.com) Temporada de 14/01 a 28/02/2027. De Quinta a Sábado: às 20h00, Domingo: às 17h00 | classificação: Não recomendado para menores de 14 anos || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem. || (ronda de 03/12) quando: Temporada de 14/01 a 28/02/2027. Quinta (14/01): às 20h00, Sextas: às 20h00, Sábados: às 16h30min (a partir de 23/01) e 20h00, Domingos: às 17h00",
    "id": "f-3efac883d1",
-   "entrou_em": "2026-11-29"
+   "entrou_em": "2026-11-29",
+   "atualizado_em": "2026-12-03"
   },
   {
    "cartaz": null,
@@ -15821,6 +16227,72 @@
    "sessoes": [
     {
      "data": "2027-01-30",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "de R$ 50 a R$ 100",
+   "preco_min": 50,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.",
+   "aviso": "",
+   "titulo": "Evy Baddie: Evy, Baddie, Vai! Tour",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Primeiro show solo de Evy Baddie, revelada em \"Lance de Escola\" e conhecida pelos vídeos de dança, com os sucessos das redes e repertório novo.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/evy-baddie-vai-tour-16691",
+   "trecho_fonte": "2027-01-30 15:00 até 2027-01-30 15:00 | Evy, Baddie, Vai! Tour | Teatro Bangu Shopping | Espetáculo | de R$ 50,00 a R$ 100,00 (o menor pode ser meia) | classificação: Livre [...] Depois de virar fenômeno nas redes com seus vídeos de dança e conteúdo [...] seu primeiro show 100% solo, no Teatro Bangu [...] O show reúne os grandes hits que consagraram Evy nas redes, além de novidades de repertório [...] Evy Baddie foi revelada como uma das protagonistas de Lance de Escola",
+   "id": "f-e48bd55fac",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 68,50",
+   "preco_min": 68.5,
+   "preco_max": 68.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Fever tem o evento. O preço é \"a partir de\" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Nova sessão em 30/1/2027.",
+   "titulo": "Candlelight: Queen & ABBA",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas toca repertório do Queen e do ABBA num espaço iluminado por velas, no Museu do Amanhã. É um concerto tributo, sem ligação com os artistas.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/384590",
+   "trecho_fonte": "2026-11-22 16:00 até 2027-01-30 18:00 | Candlelight: Queen & ABBA | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 56.4 | datas: 2026-11-22 16:00; 2027-01-30 18:00 || No Museu do Amanhã, no Rio de Janeiro, um quarteto de cordas interpreta o melhor do Queen e do ABBA. [...] Este evento é um concerto tributo. || (ronda de 03/12) 2027-01-30 18:00 até 2027-01-30 18:00 | Candlelight: Queen & ABBA | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 68.5 | datas: 2027-01-30 18:00 | https://feverup.com/m/384590",
+   "id": "f-458db0a30e",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
      "hora": "18:00"
     }
    ],
@@ -15847,6 +16319,109 @@
    "link": "https://bileto.sympla.com.br/event/130323",
    "trecho_fonte": "2027-01-30 18:00 até 2027-01-30 18:00 | TIÃOZINHO DA MOCIDADE CONVIDA | Areninha Cultural Gilberto Gil, Av. Marechal Fontenele, 5000  | organizador: Município de Rio de Janeiro - Areninha Cultural Gilberto Gil | https://bileto.sympla.com.br/event/130323",
    "id": "f-b30685889c",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur tem o evento na ronda; preço da Riotur (\"a partir de R$ 180\") não publicado, por falta de confirmação na venda oficial. Classificação não informada. Local escrito como nas outras fichas da série.",
+   "aviso": "",
+   "titulo": "Noites de Verão: Vanessa da Mata",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Morro da Urca (Parque Bondinho Pão de Açúcar)",
+   "endereco": "Av. Pasteur, 520",
+   "bairro": "Urca",
+   "regiao": "Zona Sul",
+   "sinopse": "Vanessa da Mata se apresenta no Morro da Urca, na série Noites de Verão.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/noites-de-verao-2026-2027-vanessa-da-mata-se-apresenta-no-morro-da-urca/",
+   "trecho_fonte": "Noites de Verão 2026/2027: Vanessa da Mata se apresenta no Morro da Urca [...] Serviço: Local: Morro da Urca Endereço: Av. Pasteur, 520 – Morro da Urca Horário: 22h Ingressos: a partir de R$180.",
+   "id": "f-16e50dce3a",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "23:00"
+    }
+   ],
+   "preco_texto": "de R$ 30 a R$ 6.000",
+   "preco_min": 30,
+   "preco_max": 6000,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Uhuu tem o evento. Hora do show prevista (23h); a casa abre às 20h. O menor preço pode ser meia-entrada; o maior é de setor especial.",
+   "aviso": "",
+   "titulo": "Ana Carolina: 25 Anas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Espaço Hall",
+   "endereco": "Av. Ayrton Senna, 5.850",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Ana Carolina traz ao Espaço Hall a turnê \"25 Anas\", que revisita canções de sua trajetória. Apresentação única.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/ana-carolina-17069",
+   "trecho_fonte": "2027-01-30 20:00 até 2027-01-30 20:00 | Ana Carolina | Espaço Hall | Show | de R$ 30,00 a R$ 6.000,00 (o menor pode ser meia) | classificação: 18 Anos [...] Abertura da casa: 20h00 Show previsto para: 23h00 ANA CAROLINA no ESPAÇO HALL Sábado, 30 de Janeiro, o ESPAÇO HALL recebe a cantora Ana Carolina, com sua turnê “25 Anas”, a partir das 20h, em única apresentação. [...] A turnê “25 Anas” revisita momentos importantes da trajetória da cantora",
+   "id": "f-da095602e6",
+   "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 62,50",
+   "preco_min": 62.5,
+   "preco_max": 62.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Fever tem o evento. O preço é \"a partir de\" e pode não ser a inteira. Classificação e acessibilidade não informadas. Sessões de 26/2 fora da janela.",
+   "aviso": "",
+   "titulo": "Candlelight: O Senhor dos Anéis",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas toca trilhas da trilogia \"O Senhor dos Anéis\" num concerto à luz de velas, no Museu do Amanhã, pelos 25 anos da saga, com repertório aprovado por Howard Shore.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/830296",
+   "trecho_fonte": "2027-01-31 16:00 até 2027-02-26 20:00 | Candlelight: O Senhor dos Anéis | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 62.5 | datas: 2027-01-31 16:00, 18:00; 2027-02-26 18:00, 20:00 | https://feverup.com/m/830296 | texto da página: Celebre os 25 anos de O Senhor dos Anéis com Candlelight: O Senhor dos Anéis, no Museu do Amanhã, no Rio de Janeiro. Um quarteto de cordas dá vida às trilhas inesquecíveis da trilogia em um concerto cercado por velas, com repertório e partituras aprovados por Howard Shore",
+   "id": "f-f9cd9156d1",
    "entrou_em": "2026-12-03"
   }
  ]

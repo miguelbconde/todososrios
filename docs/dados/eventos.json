@@ -5,7 +5,7 @@
   "fim": "2027-02-01",
   "titulo": "Programação de hoje até 1 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-03T05:49-03:00",
+ "atualizado_em": "2026-12-03T05:52-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -989,6 +989,40 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-06",
+    "fim": "2027-01-06",
+    "horario": "Todos os dias, a partir das 18h; acendimento às 19h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Natal do Rio: Árvore da Enseada de Botafogo",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "tipo": "cartaz",
+   "local": "Enseada de Botafogo",
+   "endereco": "Praia de Botafogo (enseada)",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Árvore de Natal na Enseada de Botafogo, do projeto Natal do Rio, acesa todas as noites às 19h, de 6 de dezembro a 6 de janeiro.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/natal-do-rio-arvore-enseada-de-botafogo/",
+   "id": "f-31c70a2bfa",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Christmas tree on the Enseada de Botafogo, part of the Natal do Rio project, lit every night at 7 pm, from 6 December to 6 January.",
+   "sinopse_es": "Árbol de Navidad en la Enseada de Botafogo, del proyecto Natal do Rio, encendido todas las noches a las 19 h, del 6 de diciembre al 6 de enero.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-26",
     "fim": "2027-05-02",
     "horario": "Terça a sexta, 10h–20h; sábado, domingo e feriados, 10h–18h"
@@ -1633,6 +1667,40 @@
    "sinopse_en": "Tainan Cabral's first institutional solo show, built from Rio's West Zone, between the harshness of everyday life and popular celebration. Curated by Marcelo Campos, Amanda Bonan, Jean Carlos Azuos, Amanda Rezende and Thayná Trindade.",
    "sinopse_es": "Primera individual institucional de Tainan Cabral, construida a partir de la Zona Oeste de Río, entre la aridez de la vida cotidiana y la celebración popular. Curaduría de Marcelo Campos, Amanda Bonan, Jean Carlos Azuos, Amanda Rezende y Thayná Trindade.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-02",
+    "fim": "2027-01-02",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Luzes da Guanabara no Palácio Tiradentes",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "tipo": "cartaz",
+   "local": "Palácio Tiradentes",
+   "endereco": "Rua Primeiro de Março, s/nº (Praça XV)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Decoração de luzes de fim de ano no Palácio Tiradentes, na Praça XV, acesa de 2 de dezembro a 2 de janeiro.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/palacio-tiradentes-luzes-da-guanabara/",
+   "id": "f-db242e7700",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Year-end light decorations at the Palácio Tiradentes, on Praça XV, lit from 2 December to 2 January.",
+   "sinopse_es": "Decoración de luces de fin de año en el Palácio Tiradentes, en la Praça XV, encendida del 2 de diciembre al 2 de enero.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -5574,6 +5642,41 @@
    "sessoes": [
     {
      "data": "2026-12-05",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Dia Mundial do Solo na EcoVilla",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Atividades para crianças pelo Dia Mundial do Solo, com o Jardim Botânico e a Embrapa Solos: plantio de sementes de temperos em vasinho para levar para casa, pintura com tinta de solo e mosaico de sementes e folhas.",
+   "fonte": "EcoVilla Ri Happy (programação oficial)",
+   "link": "https://ecovillarihappy.com.br/programacao/",
+   "id": "f-c5a4fa874a",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Activities for children for World Soil Day, with the Jardim Botânico and Embrapa Solos: planting herb seeds in a small pot to take home, painting with soil paint and a mosaic of seeds and leaves.",
+   "sinopse_es": "Actividades para niños por el Día Mundial del Suelo, con el Jardim Botânico y Embrapa Solos: siembra de semillas de hierbas en una macetita para llevar a casa, pintura con tinta de suelo y mosaico de semillas y hojas.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-05",
      "hora": "15:00"
     }
    ],
@@ -6524,6 +6627,41 @@
    "sinopse_en": "Anna Bello and Tássio Ramos lead a family music show with folk songs, stories, riddles and tongue twisters, with live music and audience participation.",
    "sinopse_es": "Anna Bello y Tássio Ramos conducen un espectáculo musical para la familia con canciones, historias, adivinanzas y trabalenguas de la cultura popular, con música en vivo y participación del público.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-06",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 26,31",
+   "preco_min": 26.31,
+   "preco_max": 26.31,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Local acessível para cadeirantes",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Música no Assyrio: Orquestra Strings&Co.",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Theatro Municipal do Rio de Janeiro – Salão Assyrio",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "A Orquestra Strings&Co., com concepção e direção artística de Glauco Fernandes, apresenta o espetáculo \"Cinema in\" no Salão Assyrio do Theatro Municipal. Concerto de 60 minutos.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/861924",
+   "id": "f-1a0f7b7c6d",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "The Orquestra Strings&Co., with concept and artistic direction by Glauco Fernandes, presents the show \"Cinema in\" at the Salão Assyrio of the Theatro Municipal. A 60-minute concert.",
+   "sinopse_es": "La Orquestra Strings&Co., con concepción y dirección artística de Glauco Fernandes, presenta el espectáculo \"Cinema in\" en el Salão Assyrio del Theatro Municipal. Concierto de 60 minutos.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -10457,6 +10595,41 @@
    "sessoes": [
     {
      "data": "2026-12-12",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Temporada de Encontros e Memórias: Rodrigo Santos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu da Imagem e do Som (MIS)",
+   "endereco": "Av. Atlântica, 3.432",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Rodrigo Santos é o convidado da Temporada de Encontros e Memórias (TEM), no Museu da Imagem e do Som, em Copacabana, com entrada gratuita.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/temporada-de-encontros-e-memorias-tem-com-rodrigo-santos-no-museu-da-imagem-e-do-som/",
+   "id": "f-a90e853685",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Rodrigo Santos is the guest of the Temporada de Encontros e Memórias (TEM), at the Museu da Imagem e do Som, in Copacabana, with free admission.",
+   "sinopse_es": "Rodrigo Santos es el invitado de la Temporada de Encontros e Memórias (TEM), en el Museu da Imagem e do Som, en Copacabana, con entrada gratuita.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
      "hora": "20:00"
     }
    ],
@@ -11375,6 +11548,41 @@
    "entrou_em": "2026-11-25",
    "sinopse_en": "Mafalda Minnozzi pays tribute to great divas of music in the show \"Voci di Donne\", at the Italian Cultural Institute.",
    "sinopse_es": "Mafalda Minnozzi homenajea a grandes divas de la música en el show \"Voci di Donne\", en el Instituto Italiano de Cultura.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fausto Fawcett",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Tijuca",
+   "endereco": "Rua Barão de Mesquita, 539",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Espetáculo musical e visual de Fausto Fawcett, com sucessos como \"Santa Clara Poltergeist\", \"Rio 40 Graus\" e \"Katia Flávia\" e músicas inéditas do álbum \"Favelost\".",
+   "fonte": "Ingresso.com (venda oficial)",
+   "link": "https://www.ingresso.com/espetaculos/fausto-fawcett",
+   "id": "f-7bef1eafa6",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Musical and visual show by Fausto Fawcett, with hits such as \"Santa Clara Poltergeist\", \"Rio 40 Graus\" and \"Katia Flávia\" and unreleased songs from the album \"Favelost\".",
+   "sinopse_es": "Espectáculo musical y visual de Fausto Fawcett, con éxitos como \"Santa Clara Poltergeist\", \"Rio 40 Graus\" y \"Katia Flávia\" y canciones inéditas del álbum \"Favelost\".",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -12661,6 +12869,41 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Temporada de Encontros e Memórias: Flores Astrais",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu da Imagem e do Som (MIS) – Terraço",
+   "endereco": "Av. Atlântica, 3.432",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Flores Astrais é a atração da Temporada de Encontros e Memórias (TEM), no terraço do Museu da Imagem e do Som, em Copacabana, com entrada gratuita.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/temporada-de-encontros-e-memorias-tem-com-flores-astrais-no-museu-da-imagem-e-do-som/",
+   "id": "f-722c7b47e8",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Flores Astrais is the attraction of the Temporada de Encontros e Memórias (TEM), on the terrace of the Museu da Imagem e do Som, in Copacabana, with free admission.",
+   "sinopse_es": "Flores Astrais es la atracción de la Temporada de Encontros e Memórias (TEM), en la terraza del Museu da Imagem e do Som, en Copacabana, con entrada gratuita.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "20:00"
     }
    ],
@@ -12733,11 +12976,19 @@
     {
      "data": "2026-12-19",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
     }
    ],
-   "preco_texto": "a partir de R$ 51,20",
-   "preco_min": 51.2,
-   "preco_max": 51.2,
+   "preco_texto": "a partir de R$ 62,50",
+   "preco_min": 62.5,
+   "preco_max": 62.5,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -12757,6 +13008,7 @@
    "link": "https://feverup.com/m/141393",
    "id": "f-6400efaeb4",
    "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-03",
    "sinopse_en": "A concert of Hans Zimmer film scores in a candlelit space at Museu do Amanhã. It is a tribute concert, with no ties to the artists.",
    "sinopse_es": "Concierto con bandas sonoras de cine de Hans Zimmer en un espacio iluminado por velas, en el Museu do Amanhã. Es un concierto tributo, sin vínculo con los artistas.",
    "faixa": "ate80",
@@ -13376,6 +13628,41 @@
    "sinopse_en": "Ten ladies of samba, among them Ana Tozatto, Mariza Sorriso, Selma Rios and Neumara Coelho, come together in the \"Samba in Rio\" show at Teatro Rival.",
    "sinopse_es": "Encuentro de diez damas del samba, entre ellas Ana Tozatto, Mariza Sorriso, Selma Rios y Neumara Coelho, en el show \"Samba in Rio\", en el Teatro Rival.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 45 a R$ 150",
+   "preco_min": 45,
+   "preco_max": 150,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Dois Irmões em: Aí Cê Me Quebra – Especial de Natal",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Lucas Milhomem e Bruno Areneiro levam ao palco, em edição de Natal, o show de comédia nascido das esquetes que viralizaram nas redes com o bordão \"Aí Cê Me Quebra\". Duração de cerca de 90 minutos.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/dois-irmoes-em-ai-ce-me-quebra-especial-de-natal-17236",
+   "id": "f-8704a639c4",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Lucas Milhomem and Bruno Areneiro bring to the stage, in a Christmas edition, the comedy show born from the sketches that went viral online with the catchphrase \"Aí Cê Me Quebra\". About 90 minutes long.",
+   "sinopse_es": "Lucas Milhomem y Bruno Areneiro llevan al escenario, en edición navideña, el show de comedia nacido de los sketches que se viralizaron en las redes con la frase \"Aí Cê Me Quebra\". Duración de unos 90 minutos.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -14599,6 +14886,97 @@
    "sessoes": [
     {
      "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "de R$ 40 a R$ 180",
+   "preco_min": 40,
+   "preco_max": 180,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "titulo": "Baixa Sociedade",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Comédia de Juca de Oliveira sobre Otávio, homem disposto a mentir e fingir para subir na vida. Luiz Fernando Guimarães lidera o elenco, com Debora Ozório, Paulo Mathias Jr. e Bruna Trindade, sob direção de Pedro Neschling.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/baixa-sociedade-a-comedia-de-juca-de-oliveira-17235",
+   "id": "f-4d21ca50fe",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Comedy by Juca de Oliveira about Otávio, a man willing to lie and pretend to get ahead in life. Luiz Fernando Guimarães leads the cast, with Debora Ozório, Paulo Mathias Jr. and Bruna Trindade, directed by Pedro Neschling.",
+   "sinopse_es": "Comedia de Juca de Oliveira sobre Otávio, un hombre dispuesto a mentir y fingir para ascender en la vida. Luiz Fernando Guimarães encabeza el elenco, con Debora Ozório, Paulo Mathias Jr. y Bruna Trindade, bajo la dirección de Pedro Neschling.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
      "hora": "21:00"
     },
     {
@@ -14838,6 +15216,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-13",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 25 a R$ 140",
+   "preco_min": 25,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Suzy Brasil em Massagem Tântrica",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Novo show de humor de Suzy Brasil, que conta as histórias que viveu ao se aventurar no universo tântrico depois de fazer um curso online de massoterapia, com participação da plateia.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/suzy-brasil-em-massagem-tantrica-17192",
+   "id": "f-10fb0dcf98",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Suzy Brasil's new comedy show, in which she tells the stories she lived venturing into the tantric world after taking an online massage therapy course, with audience participation.",
+   "sinopse_es": "Nuevo show de humor de Suzy Brasil, que cuenta las historias que vivió al aventurarse en el universo tántrico tras hacer un curso en línea de masoterapia, con participación del público.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-14",
      "hora": "19:30"
     }
@@ -14889,12 +15302,12 @@
      "hora": "17:00"
     },
     {
-     "data": "2027-01-21",
+     "data": "2027-01-22",
      "hora": "20:00"
     },
     {
-     "data": "2027-01-22",
-     "hora": "20:00"
+     "data": "2027-01-23",
+     "hora": "16:30"
     },
     {
      "data": "2027-01-23",
@@ -14905,8 +15318,20 @@
      "hora": "17:00"
     },
     {
-     "data": "2027-01-28",
+     "data": "2027-01-29",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "16:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "17:00"
     }
    ],
    "preco_texto": "",
@@ -14931,6 +15356,7 @@
    "link": "https://www.ingresso.com/espetaculos/feliz-ano-velho-o-musical",
    "id": "f-3efac883d1",
    "entrou_em": "2026-11-29",
+   "atualizado_em": "2026-12-03",
    "sinopse_en": "The first musical version of Marcelo Rubens Paiva's autobiographical novel, directed by Gustavo Barchilon and adapted by Marília Toledo, set to 1980s songs by Legião Urbana, Titãs, Lulu Santos and Barão Vermelho.",
    "sinopse_es": "Primera versión musical de la novela autobiográfica de Marcelo Rubens Paiva, con dirección de Gustavo Barchilon y adaptación de Marília Toledo, al ritmo de canciones de los años 80 de Legião Urbana, Titãs, Lulu Santos y Barão Vermelho.",
    "faixa": "nao_informado",
@@ -16671,6 +17097,76 @@
    "sessoes": [
     {
      "data": "2027-01-30",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "de R$ 50 a R$ 100",
+   "preco_min": 50,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Evy Baddie: Evy, Baddie, Vai! Tour",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Primeiro show solo de Evy Baddie, revelada em \"Lance de Escola\" e conhecida pelos vídeos de dança, com os sucessos das redes e repertório novo.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/evy-baddie-vai-tour-16691",
+   "id": "f-e48bd55fac",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "First solo show by Evy Baddie, who rose to fame in \"Lance de Escola\" and is known for her dance videos, with her online hits and new repertoire.",
+   "sinopse_es": "Primer show en solitario de Evy Baddie, revelada en \"Lance de Escola\" y conocida por sus videos de baile, con sus éxitos de las redes y repertorio nuevo.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 68,50",
+   "preco_min": 68.5,
+   "preco_max": 68.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "titulo": "Candlelight: Queen & ABBA",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas toca repertório do Queen e do ABBA num espaço iluminado por velas, no Museu do Amanhã. É um concerto tributo, sem ligação com os artistas.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/384590",
+   "id": "f-458db0a30e",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-03",
+   "sinopse_en": "A string quartet plays songs by Queen and ABBA in a candlelit space at Museu do Amanhã. It is a tribute concert, not affiliated with the artists.",
+   "sinopse_es": "Un cuarteto de cuerdas toca canciones de Queen y ABBA en un espacio iluminado con velas, en el Museu do Amanhã. Es un concierto tributo, sin vínculo con los artistas.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
      "hora": "18:00"
     }
    ],
@@ -16699,6 +17195,115 @@
    "sinopse_en": "Tiãozinho da Mocidade hosts guests at Areninha Cultural Gilberto Gil, in Realengo.",
    "sinopse_es": "Tiãozinho da Mocidade recibe invitados en la Areninha Cultural Gilberto Gil, en Realengo.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Noites de Verão: Vanessa da Mata",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Morro da Urca (Parque Bondinho Pão de Açúcar)",
+   "endereco": "Av. Pasteur, 520",
+   "bairro": "Urca",
+   "regiao": "Zona Sul",
+   "sinopse": "Vanessa da Mata se apresenta no Morro da Urca, na série Noites de Verão.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/noites-de-verao-2026-2027-vanessa-da-mata-se-apresenta-no-morro-da-urca/",
+   "id": "f-16e50dce3a",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Vanessa da Mata performs at Morro da Urca, in the Noites de Verão series.",
+   "sinopse_es": "Vanessa da Mata se presenta en el Morro da Urca, en la serie Noites de Verão.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "23:00"
+    }
+   ],
+   "preco_texto": "de R$ 30 a R$ 6.000",
+   "preco_min": 30,
+   "preco_max": 6000,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ana Carolina: 25 Anas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Espaço Hall",
+   "endereco": "Av. Ayrton Senna, 5.850",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Ana Carolina traz ao Espaço Hall a turnê \"25 Anas\", que revisita canções de sua trajetória. Apresentação única.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/ana-carolina-17069",
+   "id": "f-da095602e6",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "Ana Carolina brings her \"25 Anas\" tour, revisiting songs from her career, to Espaço Hall. One night only.",
+   "sinopse_es": "Ana Carolina lleva al Espaço Hall la gira \"25 Anas\", que repasa canciones de su trayectoria. Presentación única.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 62,50",
+   "preco_min": 62.5,
+   "preco_max": 62.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Candlelight: O Senhor dos Anéis",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas toca trilhas da trilogia \"O Senhor dos Anéis\" num concerto à luz de velas, no Museu do Amanhã, pelos 25 anos da saga, com repertório aprovado por Howard Shore.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/830296",
+   "id": "f-f9cd9156d1",
+   "entrou_em": "2026-12-03",
+   "sinopse_en": "A string quartet plays music from \"The Lord of the Rings\" trilogy in a candlelit concert at the Museu do Amanhã, marking the saga's 25th anniversary, with a repertoire approved by Howard Shore.",
+   "sinopse_es": "Un cuarteto de cuerdas interpreta bandas sonoras de la trilogía \"El Señor de los Anillos\" en un concierto a la luz de las velas, en el Museu do Amanhã, por los 25 años de la saga, con repertorio aprobado por Howard Shore.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
