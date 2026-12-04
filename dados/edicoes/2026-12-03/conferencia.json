@@ -113,14 +113,6 @@
    "resolucao": ""
   },
   {
-   "id": "f-24c0dccb9e",
-   "titulo": "Som Bonde Carioca em Tão Iguais",
-   "campo": "areas",
-   "veredito": "duvida",
-   "detalhe": "Texto da fonte cortado antes da descrição; Música presumida pelo nome.",
-   "resolucao": ""
-  },
-  {
    "id": "f-abef674624",
    "titulo": "Com[o] Amortecer a Queda: práticas de uma dança inclinada a cair",
    "campo": "natureza",
@@ -143,14 +135,6 @@
    "detalhe": "A sinopse afirmava algo que a fonte não diz.",
    "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
    "id": "f-870b74aa68"
-  },
-  {
-   "titulo": "Andrezão do Cacique",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
-   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
-   "id": "f-25e6d54419"
   },
   {
    "id": "f-316f8e3cdb",
@@ -457,14 +441,6 @@
    "resolucao": "Corrigido: só Artes Visuais"
   },
   {
-   "titulo": "Lançamento de \"Plástico\", de Juan Pinheiro",
-   "campo": "sessoes.hora",
-   "veredito": "duvida",
-   "detalhe": "22h pode ser hora padrão da listagem da Sympla",
-   "resolucao": "",
-   "id": "f-5457418c91"
-  },
-  {
    "titulo": "Novos ares: Pontal reinventado",
    "campo": "sinopse",
    "veredito": "diverge",
@@ -734,14 +710,6 @@
    "campo": "sinopse/trecho",
    "veredito": "diverge",
    "detalhe": "trecho sem [...] no corte; endereço com forma diferente da fonte",
-   "resolucao": "Corrigido: texto ajustado à fonte."
-  },
-  {
-   "id": "f-4f5630df3c",
-   "titulo": "Paixão de Ler e Festival Literário Rio Diversidade",
-   "campo": "sinopse/trecho",
-   "veredito": "diverge",
-   "detalhe": "\"circuito\" não estava na fonte",
    "resolucao": "Corrigido: texto ajustado à fonte."
   },
   {
