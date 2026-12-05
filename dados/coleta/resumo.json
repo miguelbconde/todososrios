@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-04 06:02 UTC",
- "segundos": 225,
+ "feito_em": "2026-12-05 06:00 UTC",
+ "segundos": 265,
  "fontes": [
   {
    "ids": [
@@ -80,7 +80,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 51499,
+   "caracteres": 51423,
    "url_final": "https://www.gov.br/arquivonacional/pt-br",
    "paginas": [
     "https://www.gov.br/arquivonacional/pt-br",
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 31424,
+   "caracteres": 31410,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -168,7 +168,7 @@
     "feed (20 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 7762,
+   "caracteres": 8455,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -203,7 +203,7 @@
    "degraus": [
     "texto de 23 página(s)"
    ],
-   "caracteres": 76790,
+   "caracteres": 76832,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -230,7 +230,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 256,
+   "mencoes_de_data": 251,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -248,7 +248,7 @@
     "feed (15 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 71318,
+   "caracteres": 71309,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
@@ -341,7 +341,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 39147,
+   "caracteres": 39177,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -358,7 +358,7 @@
     "http://www.abi.org.br/institucional/direcao/conselho-fiscal/",
     "http://www.abi.org.br/institucional/direcao/comissoes/"
    ],
-   "mencoes_de_data": 15,
+   "mencoes_de_data": 14,
    "situacao": "coletada",
    "arquivo": "F028.txt"
   },
@@ -458,7 +458,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28799,
+   "caracteres": 28788,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -476,7 +476,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 243,
+   "mencoes_de_data": 241,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -539,7 +539,7 @@
     "feed (10 itens)",
     "texto de 3 página(s)"
    ],
-   "caracteres": 10982,
+   "caracteres": 10916,
    "url_final": "https://mhn.museus.gov.br",
    "paginas": [
     "https://mhn.museus.gov.br",
@@ -592,18 +592,20 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 5 página(s)"
+    "texto de 7 página(s)"
    ],
-   "caracteres": 15247,
+   "caracteres": 14399,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
-    "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial",
-    "https://www.gov.br/iphan/pt-br/assuntos/programa-conviver",
-    "https://www.gov.br/iphan/pt-br/acesso-a-informacao/acoes-e-programas",
-    "https://www.gov.br/iphan/pt-br/composicao"
+    "https://www.gov.br/iphan/pt-br/composicao",
+    "https://www.gov.br/iphan/pt-br/assuntos/noticias",
+    "https://www.gov.br/iphan/pt-br/assuntos/publicacoes-patrimonio-de-matriz-africana",
+    "https://www.gov.br/iphan/pt-br/assuntos/pnab",
+    "https://www.gov.br/iphan/pt-br/assuntos/patrimonio-cultural-na-lei-rouanet",
+    "https://www.gov.br/iphan/pt-br/assuntos/praca-dos-tres-poderes"
    ],
-   "mencoes_de_data": 19,
+   "mencoes_de_data": 21,
    "situacao": "coletada",
    "arquivo": "F046.txt"
   },
@@ -619,7 +621,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 31838,
+   "caracteres": 32038,
    "url_final": "https://www.realgabinete.com.br",
    "paginas": [
     "https://www.realgabinete.com.br",
@@ -673,12 +675,12 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 29722,
+   "caracteres": 30652,
    "url_final": "https://salaceciliameireles.rj.gov.br",
    "paginas": [
     "https://salaceciliameireles.rj.gov.br",
     "https://salaceciliameireles.rj.gov.br/programacao-2/",
-    "https://salaceciliameireles.rj.gov.br/programacao/duo-gazzana/",
+    "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos/",
     "https://salaceciliameireles.rj.gov.br/programacao/teste-1-en/",
     "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versailles/",
     "https://salaceciliameireles.rj.gov.br/salas/sala-cecilia-meireles/",
@@ -686,10 +688,10 @@
     "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versaille-a-lopera/",
     "https://salaceciliameireles.rj.gov.br/programacao/30-anos-da-academia-brasileira-de-literatura-de-cordel/",
     "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/",
-    "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos/",
-    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-ufrj-concerto-de-natal/"
+    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-ufrj-concerto-de-natal/",
+    "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos-2/"
    ],
-   "mencoes_de_data": 290,
+   "mencoes_de_data": 292,
    "situacao": "coletada",
    "arquivo": "F051.txt"
   },
@@ -776,7 +778,7 @@
     "feed (9 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 46084,
+   "caracteres": 46280,
    "url_final": "https://theatromunicipal.rj.gov.br",
    "paginas": [
     "https://theatromunicipal.rj.gov.br",
@@ -785,7 +787,7 @@
     "https://theatromunicipal.rj.gov.br/exposicao-ritmo-revista-interdisciplinar-do-theatro-municipal-do-rio-de-janeiro/",
     "https://theatromunicipal.rj.gov.br/novo-calendario-da-chamada-publica-de-ocupacao-da-sala-mario-tavares/"
    ],
-   "mencoes_de_data": 63,
+   "mencoes_de_data": 64,
    "situacao": "coletada",
    "arquivo": "F063.txt"
   },
@@ -879,12 +881,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 3236,
+   "caracteres": 3395,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 70,
+   "mencoes_de_data": 74,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -920,9 +922,9 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 9 página(s)"
+    "texto de 10 página(s)"
    ],
-   "caracteres": 35712,
+   "caracteres": 39932,
    "url_final": "https://fdag.com.br",
    "paginas": [
     "https://fdag.com.br",
@@ -933,9 +935,10 @@
     "https://fdag.com.br/exposicoes/frank-walter-filosofia-da-cor/",
     "https://fdag.com.br/exposicoes/troca-de-segredos/",
     "https://fdag.com.br/exposicoes/lady-snowblood/",
-    "https://fdag.com.br/exposicoes/mare-baixa/"
+    "https://fdag.com.br/exposicoes/mare-baixa/",
+    "https://fdag.com.br/exposicoes/fernanda-gomes-carpintaria/"
    ],
-   "mencoes_de_data": 103,
+   "mencoes_de_data": 113,
    "situacao": "coletada",
    "arquivo": "F071.txt"
   },
@@ -974,7 +977,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 98211,
+   "caracteres": 98328,
    "url_final": "https://casafirjan.com.br/",
    "paginas": [
     "https://casafirjan.com.br/",
@@ -1236,25 +1239,20 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 7 página(s)"
    ],
-   "caracteres": 69773,
+   "caracteres": 45331,
    "url_final": "https://nararoesler.art/",
    "paginas": [
     "https://nararoesler.art/",
     "https://nararoesler.art/exhibitions/",
     "https://nararoesler.art/exhibitions/300/",
     "https://nararoesler.art/en/exhibitions/",
-    "https://nararoesler.art/exhibitions/312/",
-    "https://nararoesler.art/exhibitions/317/",
     "https://nararoesler.art/exhibitions/318/",
     "https://nararoesler.art/exhibitions/319/",
-    "https://nararoesler.art/exhibitions/320/",
-    "https://nararoesler.art/exhibitions/321/",
-    "https://nararoesler.art/exhibitions/315/",
-    "https://nararoesler.art/exhibitions/316/"
+    "https://nararoesler.art/exhibitions/320/"
    ],
-   "mencoes_de_data": 205,
+   "mencoes_de_data": 172,
    "situacao": "coletada",
    "arquivo": "F090.txt"
   },
@@ -1271,7 +1269,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 37710,
+   "caracteres": 37617,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1289,7 +1287,7 @@
     "https://grupoestacao.com.br/filme/os-demonios-relancamento/",
     "https://grupoestacao.com.br/filme/uma-em-mil/"
    ],
-   "mencoes_de_data": 168,
+   "mencoes_de_data": 160,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1307,7 +1305,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 70868,
+   "caracteres": 70827,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1378,7 +1376,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 9366,
+   "caracteres": 9301,
    "url_final": "https://blooks.com.br",
    "paginas": [
     "https://blooks.com.br"
@@ -1586,7 +1584,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 41726,
+   "caracteres": 41682,
    "url_final": "https://pinakotheke.com.br",
    "paginas": [
     "https://pinakotheke.com.br",
@@ -1604,7 +1602,7 @@
     "https://pinakotheke.com.br/exhibitions/31-anima-christian-cravo-multiarte/overview/",
     "https://pinakotheke.com.br/exhibitions/23-djanira-110-anos-pinakotheke-cultural/overview/"
    ],
-   "mencoes_de_data": 159,
+   "mencoes_de_data": 157,
    "situacao": "coletada",
    "arquivo": "F105.txt"
   },
@@ -1679,17 +1677,19 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 4 página(s)"
+    "texto de 6 página(s)"
    ],
-   "caracteres": 9424,
+   "caracteres": 22017,
    "url_final": "https://www.teatroaxiacasagrande.com.br/",
    "paginas": [
     "https://www.teatroaxiacasagrande.com.br/",
     "https://www.teatroaxiacasagrande.com.br/eventos/",
     "https://www.teatroaxiacasagrande.com.br/programacao/",
+    "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/encontro-literario-com-fernanda-torres/",
+    "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/ainda-da-tempo/",
     "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculous-o-show-oficial-da-ladybug/"
    ],
-   "mencoes_de_data": 54,
+   "mencoes_de_data": 119,
    "situacao": "coletada",
    "arquivo": "F114.txt"
   },
@@ -1796,7 +1796,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 34612,
+   "caracteres": 34370,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1886,11 +1886,10 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "feed (2 itens)",
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 16471,
+   "caracteres": 15175,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -1948,14 +1947,13 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "texto de 11 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 79365,
+   "caracteres": 83652,
    "url_final": "https://qualistage.com.br",
    "paginas": [
     "https://qualistage.com.br",
     "https://qualistage.com.br/eventos",
-    "https://qualistage.com.br/evento/435/geriatricus",
     "https://qualistage.com.br/evento/441/ferrugem",
     "https://qualistage.com.br/evento/423/mauricio-manieri",
     "https://qualistage.com.br/evento/443/di-ferrero-e-thiago-castanho-e-marcao-britto-charlie-brown-jr",
@@ -1963,9 +1961,11 @@
     "https://qualistage.com.br/evento/426/jack-johnson",
     "https://qualistage.com.br/evento/449/ballet-de-kiev",
     "https://qualistage.com.br/evento/451/festival-humor-contraataca-bruna-louise",
-    "https://qualistage.com.br/evento/447/emicida"
+    "https://qualistage.com.br/evento/447/emicida",
+    "https://qualistage.com.br/evento/442/viceversa",
+    "https://qualistage.com.br/evento/452/festival-humor-contraataca-comedia-em-pe"
    ],
-   "mencoes_de_data": 46,
+   "mencoes_de_data": 75,
    "situacao": "coletada",
    "arquivo": "F137.txt"
   },
@@ -2007,9 +2007,30 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "degraus": [
+    "feed (10 itens)",
+    "feed (10 itens)",
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 55501,
+   "url_final": "https://www.uerj.br",
+   "paginas": [
+    "https://www.uerj.br",
+    "https://www.uerj.br/toda-agenda/",
+    "https://www.uerj.br/a-uerj/a-universidade/",
+    "https://www.uerj.br/a-uerj/institucional/",
+    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
+    "https://www.uerj.br/ensino/ensino-na-uerj/",
+    "https://www.uerj.br/ensino/cursos-de-graduacao/",
+    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
+    "https://www.uerj.br/ensino/educacao-basica/",
+    "https://www.uerj.br/ensino/ensino-a-distancia/",
+    "https://www.uerj.br/ensino/estude-na-uerj/",
+    "https://www.uerj.br/ensino/departamentos/"
+   ],
+   "mencoes_de_data": 25,
+   "situacao": "coletada",
+   "arquivo": "F152.txt"
   },
   {
    "ids": [
@@ -2103,10 +2124,10 @@
     "Várias"
    ],
    "degraus": [
-    "feed (4 itens)",
+    "feed (3 itens)",
     "texto de 12 página(s)"
    ],
-   "caracteres": 37204,
+   "caracteres": 36275,
    "url_final": "https://forum.ufrj.br",
    "paginas": [
     "https://forum.ufrj.br",
@@ -2138,7 +2159,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 59564,
+   "caracteres": 57770,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2156,7 +2177,7 @@
     "https://www.travessa.com.br/dvds/filmes",
     "https://www.travessa.com.br/dvds/show"
    ],
-   "mencoes_de_data": 64,
+   "mencoes_de_data": 54,
    "situacao": "coletada",
    "arquivo": "F189.txt"
   },
@@ -2233,7 +2254,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 26304,
+   "caracteres": 26297,
    "url_final": "https://firjan.com.br/atracoes/",
    "paginas": [
     "https://firjan.com.br/atracoes/",
@@ -2277,9 +2298,9 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 13 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 18267,
+   "caracteres": 14931,
    "url_final": "https://arte.fgv.br",
    "paginas": [
     "https://arte.fgv.br",
@@ -2293,10 +2314,9 @@
     "https://arte.fgv.br/sobre-nos/equipe",
     "https://arte.fgv.br/exposicao/hugo-franca-max-lamb",
     "https://arte.fgv.br/exposicao/infancias",
-    "https://arte.fgv.br/evento/afrofabulacoes-programacao-de-encerramento-de-afro-brasilidade",
     "https://arte.fgv.br/evento/festival-infantil-criar-mundos-1a-edicao"
    ],
-   "mencoes_de_data": 230,
+   "mencoes_de_data": 215,
    "situacao": "coletada",
    "arquivo": "F276.txt"
   },
@@ -2312,13 +2332,14 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 75652,
+   "caracteres": 75441,
    "url_final": "https://www.museudavida.fiocruz.br/index.php/pt-br/",
    "paginas": [
     "https://www.museudavida.fiocruz.br/index.php/pt-br/",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias-menu",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/agende",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/agende",
+    "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2782-exposicoes-itinerantes-primeiro-semestre-22-mil-visitantes",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2781-evento-pro-cultural-biblioteca-manguinhos",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2780-programacao-dezembro-2026",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2779-pesquisadora-mvf-ganha-premio-pop-ciencia-2026",
@@ -2327,10 +2348,9 @@
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2773-funcionamento-especial-sabados",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2772-festival-perifer-ia-pro-cultural",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2765-programacao-novembro-2026",
-    "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2764-snct-2026-30-10",
-    "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2763-snct-2026-29-10"
+    "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2764-snct-2026-30-10"
    ],
-   "mencoes_de_data": 191,
+   "mencoes_de_data": 189,
    "situacao": "coletada",
    "arquivo": "F277.txt"
   },
@@ -2421,7 +2441,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5290,
+   "caracteres": 5275,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",

@@ -601,14 +601,6 @@
    "id": "f-4bab3dec04"
   },
   {
-   "titulo": "Samba do JB: Cozinha Arrumada e Roda do Firma",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Sinopse com dado fora da fonte (conferência).",
-   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
-   "id": "f-9ed6f60400"
-  },
-  {
    "titulo": "Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)",
    "campo": "acessibilidade",
    "veredito": "nao_encontrado",
@@ -703,14 +695,6 @@
    "veredito": "nao_encontrado",
    "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
    "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
-  },
-  {
-   "id": "f-ede2fe1c83",
-   "titulo": "Coral RéP",
-   "campo": "sinopse/trecho",
-   "veredito": "diverge",
-   "detalhe": "trecho sem [...] no corte; endereço com forma diferente da fonte",
-   "resolucao": "Corrigido: texto ajustado à fonte."
   },
   {
    "id": "f-e9f2b5a827",
