@@ -1,0 +1,132 @@
+# F280 | Galeria Movimento
+# endereço: https://galeriamovimento.com.br/exposicoes
+# coletado em 2026-12-05 05:59 UTC
+
+## PÁGINA (página inicial) — https://www.galeriamovimento.com.br/exposicoes
+exposições | galeria movimento
+top of page
+home
+a galeria
+artistas
+exposições
+feiras
+notícias
+contato
+Shop MPOA
+Use tab to navigate through the menu items.
+MATEU VELASCO
+BORDA
+Texto: Bia Coslovsky
+Nov/26
+EDU MONTEIRO
+SONO DO BEIJA-FLOR
+Texto: Luiza Interlenghi
+Ago/26
+BRUNO MIGUEL
+FORA DE CONTEXTO
+Curadoria: Benjamin Moreh
+Mai/2026
+TOZ
+CICLO
+Curadoria: Paula Mesquita
+Mar/2026
+PAULO VIEIRA
+ACHADOS E PERDIDOS
+Curadoria: Mauro Trindade
+Out/2025
+VIVIANE TEIXEIRA
+ENTRE PENAS E PLUMAS, O OLHO DE DEUS
+Texto Crítico: Anna Bella Geiger
+Set/2025
+XICO CHAVES E CLÁUDIA LYRIO
+DESLIMITES DA ESCRITA
+Texto crítico: Marisa Flórido Cesar
+Jul/2025
+TINHO
+TUDO QUE AINDA MORA EM NÓS
+Curadoria: Paula Mesquita
+Mai/2025
+TOZ
+NINA & SHIMU: dos muros às telas digitais
+Texto: Grupo SAL
+Abr/2025
+EXPOSIÇÃO COLETIVA
+ENSAIO SOBRE A BELEZA
+Curadoria: Bruno Miguel
+Fev/2025
+JAN KALÁB
+CORTE CONSTRUÇÃO
+Texto: Vinicius Fadel
+Nov/2024
+XICO CHAVES
+LUZ DA MATÉRIA
+Texto: Xico Chaves
+Set/2024
+KBOCO
+QUENTCHURA
+Texto: Ana Avelar
+Ago/2024
+MARCELO MONTEIRO
+NO LIMITE DO POSSÍVEL
+Curadoria: Vanda Klabin
+Jun/2024
+BRUNO MIGUEL
+HOME SWEET HOME
+Texto: Letícia Cardoso
+Mar/2024
+MATEU VELASCO
+PONTOCEGO
+Curadoria: Rafael Fortes Peixoto
+Dez/2023
+TINHO
+VOCÊ É O QUE VOCÊ VESTE!
+Texto: Fernanda Terra
+Nov/2023
+TOZ
+PERMUTAÇÕES CROMÁTICAS
+Curadoria: Vanda Klabin
+Ago/2023
+ALLAN SOUZA LIMA E JOTA ANDRADE
+SERTÃO ÍNTIMO
+Curadoria: Marcus de Lontra Costa
+Jul/2023
+TOZ | MAC - MUSEU DE ARTE CONTEMPORÂNEA
+TODAS AS CORES
+Curadoria: Cammila Ferreira
+Jun/2023
+MARCOS ROBERTO
+PÁGINAS PARA UM TEMPO EM BRANCO
+Texto: Lucas Albuquerque
+Jun/2023
+EDU MONTEIRO
+PEDRA AFIADA
+Curadoria: Maurício Barros de Castro
+Mar/2023
+EXPOSIÇÃO COLETIVA
+Dias melhores, VERÃO
+ocupação TINHO | série MARCAS DE PODER
+Curadoria: Ricardo Kimaid e Erika Nascimento
+Dez/2022
+MARCELA GONTIJO
+ORÁCULO
+Curadoria: Felipe Scovino
+Nov/2022
+PEDRO CARNEIRO
+CARTAS AO AFETO
+Texto: Thayná Trindade
+Set/2022
+>
+Rua dos Oitis, 15 | Gávea
+22451-050 | Rio de Janeiro, RJ
+Telefone +55 21 3197-1331
+WhatsApp +55 21 97114-3641
+contato@galeriamovimento.com.br
+CNPJ 09.161.956/0001-40
+Cadastre-se em nossa newsletter!
+Email *
+inscreva-se
+Terça - Sexta | 11h - 19h
+Sabado | 13h - 17h
+© 2026 Galeria Movimento All rights reserved
+bottom of page
+"use strict";(self.webpackJsonp__wix_thunderbolt_app=self.webpackJsonp__wix_thunderbolt_app||[]).push([["6901"],{29032(e,t,i){i.r(t),i.d(t,{BackgroundParallax:()=>n,BackgroundParallaxZoom:()=>o,BackgroundReveal:()=>l,BgCloseUp:()=>d,BgExpand:()=>c,BgFabeBack:()=>h,BgFadeIn:()=>u,BgFadeOut:()=>g,BgFake3D:()=>m,BgPanLeft:()=>f,BgPanRight:()=>b,BgParallax:()=>v,BgPullBack:()=>p,BgReveal:()=>w,BgRotate:()=>M,BgShrink:()=>y,BgSkew:()=>I,BgUnwind:()=>x,BgZoomIn:()=>L,BgZoomOut:()=>D,ImageParallax:()=>P,ImageReveal:()=>R});var a=i(55441);let r=(e,t)=>({width:e,height:t}),s=(e,t,i)=>({width:e,height:Math.max(t,i)}),n={hasParallax:!0,getMediaDimensions:s},o={hasParallax:!0,getMediaDimensions:s},l={hasParallax:!0,getMediaDimensions:s},d={getMediaDimensions:r},c={getMediaDimensions:r},h={getMediaDimensions:r},u={getMediaDimensions:r},g={getMediaDimensions:r},m={hasParallax:!0,getMediaDimensions:s},f={getMediaDimensions:(e,t)=>({width:1.2*e,height:t})},b={getMediaDimensions:(e,t)=>({width:1.2*e,height:t})},v={hasParallax:!0,getMediaDimensions:s},p={getMediaDimensions:r},w={hasParallax:!0,getMediaDimensions:s},M={getMediaDimensions:(e,t)=>{let i,r,s,n,o;return i=(0,a.kU)(22),r=Math.hypot(e,t)/2,s=Math.acos(e/2/r),n=e*Math.abs(Math.cos(i))+t*Math.abs(Math.sin(i)),o=e*Math.abs(Math.sin(i))+t*Math.abs(Math.cos(i)),{width:Math.ceil(i ({width:e,height:e*Math.tan((0,a.kU)(20))+t})},x={getMediaDimensions:r},L={hasParallax:!0,getMediaDimensions:s},D={getMediaDimensions:(e,t)=>({width:1.15*e,height:1.15*t})},P={getMediaDimensions:(e,t)=>({width:e,height:1.5*t})},R={getMediaDimensions:(e,t,i)=>({width:e,height:i})}},26120(e,t,i){i.d(t,{g:()=>b});var a=i(38884);let r={columnCount:1,columns:1,fontWeight:1,lineHeight:1,opacity:1,zIndex:1,zoom:1},s=(e,t)=>(Array.isArray(t)?t:[t]).reduce((t,i)=>{let a=e[i];return void 0!==a?Object.assign(t,{[i]:a}):t},{}),n=(e,t)=>e&&t&&Object.keys(t).forEach(i=>{let a=t[i];if(void 0!==a)e.style[i]="number"!=typeof a||r[i]?a.toString():`${a}px`;else e.style.removeProperty(i)}),o=e=>e.endsWith("/")?e:`${e}/`,l=(e,t,i)=>{if(!e.targetWidth||!e.targetHeight||!e.imageData.uri)return{uri:"",css:{},transformed:!1};let{imageData:r}=e,n=e.displayMode||a.fittingTypes.SCALE_TO_FILL,l=Object.assign(s(r,["upscaleMethod"]),s(e,["filters","encoding","allowFullGIFTransformation"]),e.quality||r.quality,{hasAnimation:e?.hasAnimation||r?.hasAnimation}),h=c(e.imageData.devicePixelRatio||t.devicePixelRatio),u=Object.assign(s(r,["width","height","crop","name","focalPoint"]),{id:r.uri}),g={width:e.targetWidth,height:e.targetHeight,htmlTag:i||"img",pixelAspectRatio:h,alignment:e.alignType||a.alignTypes.CENTER},m=(0,a.getData)(n,u,g,l),f=r.userDomainMediaURL?r.userDomainMediaURL:(({uri:e,envConsts:t})=>{let{externalBaseUrl:i,userDomainMediaPrefixes:a=[],staticMediaUrl:r}=t;return a.some(t=>e.startsWith(`${t}_`))&&i?`${o(i)}_media/`:o(r)})({uri:r.uri,envConsts:t});return m.uri=d(m.uri,f,t.mediaRootUrl),m},d=(e,t,i)=>{if(/(^https?)|(^data)|(^blob)|(^\/\/)/.test(e))return e;let a=o(t);return e&&(/^micons\//.test(e)?a=o(i):/[^.]+$/.exec(e)?.[0]==="ico"&&(a=a.replace("media","ficons"))),a+e},c=e=>{let t=window.location.search.split("&").map(e=>e.split("=")).find(e=>e[0]?.toLowerCase().includes("devicepixelratio"));return(t?.[1]?Number(t[1]):null)||e||1},h=function(e,t,i,{containerElm:a,bgEffect:r="none",sourceSets:s},n){var o,l;let d,c=i.image,h=i[e],u=n.getScreenHeightOverride?.()||document.documentElement.clientHeight||window.innerHeight||0,g=a?.dataset.mediaHeightOverrideType,m=r&&"none"!==r||s&&s.some(e=>e.scrollEffect),f=a&&m?a:h,b=window.getComputedStyle(h).getPropertyValue("--bg-scrub-effect"),{width:v,height:p}=n.getMediaDimensionsByEffect?.(b||r,f.offsetWidth,f.offsetHeight,u)||{width:h.offsetWidth,height:h.offsetHeight};if(s&&(o=f.offsetWidth,l=f.offsetHeight,d={},s.forEach(({mediaQuery:e,scrollEffect:t})=>{d[e]=n.getMediaDimensionsByEffect?.(t,o,l,u).height||l}),t.sourceSetsTargetHeights=d),!c)return;let w=c.getAttribute("src");b&&(t.top=.5*(h.offsetHeight-p),t.left=.5*(h.offsetWidth-v)),t.width=v,t.height="fixed"===g||"viewport"===g?document.documentElement.clientHeight+80:p,t.screenHeight=u,t.imgSrc=w,t.boundingRect=h.getBoundingClientRect(),t.mediaHeightOverrideType=g,t.srcset=c.srcset},u=function(e,t,i,r,s,o,d,c,h,u){if(!Object.keys(t).length)return;let{imageData:g}=r,m=i[e],f=i.image;h&&(g.devicePixelRatio=1);let b=r.targetScale||1,v=s.isExperimentOpen?.("specs.thunderbolt.allowFullGIFTransformation"),p={...r,...!r.skipMeasure&&{targetWidth:(t.width||0)*b,targetHeight:(t.height||0)*b},displayMode:g.displayMode,allowFullGIFTransformation:v},w=l(p,o,"img"),M=w?.css?.img||{};n(f,function(e,t,i,a,r){let s=function(e,t=1){return 1!==t?{...e,width:"100%",height:"100%"}:e}(t,a);if(r&&(delete s.height,s.width="100%"),!e)return s;let n={...s};return"fill"===i?(n.position="absolute",n.top="0"):"fit"===i&&(n.height="100%"),"fixed"===e&&(n["will-change"]="transform"),n.objectPosition&&(n.objectPosition=t.objectPosition.replace(/(center|bottom)$/,"top")),n}(t.mediaHeightOverrideType,M,g.displayMode,b,c)),(t.top||t.left)&&n(m,{top:`${t.top}px`,left:`${t.left}px`});let y=w?.uri||"",I=g?.hasAnimation||r?.hasAnimation,x=function(e,t,i){let{sourceSets:a}=t;if(!a||!a.length)return;let r={};return a.forEach(({mediaQuery:a,crop:s,focalPoint:n})=>{let o=l({...t,targetHeight:(e.sourceSetsTargetHeights||{})[a]||0,imageData:{...t.imageData,crop:s,focalPoint:n}},i,"img");r[a]=o.uri||""}),r}(t,p,o);if(u&&(f.dataset.ssrSrcDone="true"),!r.isLQIP||!r.lqipTransition||"transitioned"in m.dataset||(m.dataset.transitioned="",f.complete?f.onload=function(){f.dataset.loadDone=""}:f.onload=function(){f.complete?f.dataset.loadDone="":f.onload=function(){f.dataset.loadDone=""}}),d){let e;(e=g.uri,(0,a.getFileExtension)(e)===a.fileType.GIF||(0,a.getFileExtension)(e)===a.fileType.WEBP&&I)?(f.setAttribute("fetchpriority","low"),f.setAttribute("loading","lazy"),f.setAttribute("decoding","async")):f.setAttribute("fetchpriority","high"),f.currentSrc!==y&&f.setAttribute("src",y),t.srcset&&!t.srcset.split(", ").some(e=>e.split(" ")[0]===y)&&f.setAttribute("srcset",y),i.picture&&p.sourceSets&&Array.from(i.picture.querySelectorAll("source")).forEach(e=>{let t=e.media||"",i=x?.[t];e.srcset!==i&&e.setAttribute("srcset",i||"")})}},g={parallax:"ImageParallax",fixed:"ImageReveal"};var m=i(43413),f=i.n(m);function b(e={},t=null,i={}){if("undefined"==typeof window)return;let r={staticMediaUrl:a.STATIC_MEDIA_URL,mediaRootUrl:a.MEDIA_ROOT_URL,experiments:{},devicePixelRatio:/iemobile/i.test(navigator.userAgent)?Math.round(window.screen.availWidth/(window.screen.width||window.document.documentElement.clientWidth)):window.devicePixelRatio,disableImagesLazyLoading:(()=>{try{return"true"===new URL(window.location.href).searchParams.get("disableLazyLoading")}catch{return!1}})(),...i},s=function(e,t){let i="wow-image";if(void 0===(e=e||window).customElements.get(i)){let a,r;return e.ResizeObserver&&(a=new e.ResizeObserver(e=>e.map(e=>e.target.reLayout()))),e.IntersectionObserver&&(r=new IntersectionObserver(e=>e.map(e=>{if(e.isIntersecting){let t=e.target;t.unobserveIntersect(),t.observeResize()}return e}),{rootMargin:"150% 100%"})),function(s){var n,o;let l=(n={resizeService:a,intersectionService:r,mutationService:f(),...t},o=e,class extends o.HTMLElement{constructor(){super(),this.childListObserver=null,this.timeoutId=null}attributeChangedCallback(e,t){t&&this.reLayout()}connectedCallback(){s.disableImagesLazyLoading?this.reLayout():this.observeIntersect()}disconnectedCallback(){this.unobserveResize(),this.unobserveIntersect(),this.unobserveChildren()}static get observedAttributes(){return["data-image-info"]}reLayout(){let e={},t={},i=this.getAttribute("id"),a=JSON.parse(this.dataset.imageInfo||""),r="true"===this.dataset.isResponsive,{bgEffectName:l}=this.dataset,{scrollEffect:d}=a.imageData,{sourceSets:c}=a,m=l||d&&g[d];c&&c.length&&c.forEach(e=>{e.scrollEffect&&(e.scrollEffect=g[e.scrollEffect])}),e[i]=this,a.containerId&&(e[a.containerId]=o.document.getElementById(`${a.containerId}`));let f=a.containerId?e[a.containerId]:void 0;if(e.image=this.querySelector("img"),e.picture=this.querySelector("picture"),!e.image)return void this.observeChildren(this);this.unobserveChildren(),this.observeChildren(this),n.mutationService.measure(()=>{h(i,t,e,{containerElm:f,bgEffect:m,sourceSets:c},n)});let b=(o,l)=>{n.mutationService.mutate(()=>{u(i,t,e,a,n,s,o,r,m,l)})},v=e.image,p=this.dataset.hasSsrSrc&&!v.dataset.ssrSrcDone;!v.getAttribute("src")||p?b(!0,!0):this.debounceImageLoad(b)}debounceImageLoad(e){clearTimeout(this.timeoutId),this.timeoutId=o.setTimeout(()=>{e(!0)},250),e(!1)}observeResize(){n.resizeService?.observe(this)}unobserveResize(){n.resizeService?.unobserve(this)}observeIntersect(){n.intersectionService?.observe(this)}unobserveIntersect(){n.intersectionService?.unobserve(this)}observeChildren(e){this.childListObserver||(this.childListObserver=new o.MutationObserver(()=>{this.reLayout()})),this.childListObserver.observe(e,{childList:!0})}unobserveChildren(){this.childListObserver&&(this.childListObserver.disconnect(),this.childListObserver=null)}});e.customElements.define(i,l)}}}(t,e);s&&s(r)}},55441(e,t,i){function a(e,t,i,a,r){return(r-e)*(a-i)/(t-e)+i}function r(e,t){let[i,a]=e,[r,s]=t;return Math.sqrt((r-i)**2+(s-a)**2)}function s(e){return e*Math.PI/180}function n(e,t,i){return void 0===e&&(e=[0,0]),void 0===t&&(t=[0,0]),void 0===i&&(i=0),(360+i+180*Math.atan2(t[1]-e[1],t[0]-e[0])/Math.PI)%360}i.d(t,{Io:()=>r,Rb:()=>n,_b:()=>a,kU:()=>s})},76526(e,t,i){i.d(t,{KP:()=>r,kg:()=>s});var a=i(68236);let r=[],s=(e,t)=>r.includes(t)||(0,a.kg)(e,t)},68236(e,t,i){i.d(t,{kg:()=>r});var a=["true","b","c","new","enabled"];function r(e,t){let i=e[t];return!0===i||"string"==typeof i&&a.includes(i.toLowerCase())}}},function(e){e.

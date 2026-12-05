@@ -1,0 +1,52 @@
+{
+ "feito_em": "2026-12-05T06:16:24Z",
+ "sesc": {
+  "paginas": 61,
+  "eventos_no_rio_em_cartaz": 14,
+  "eventos_no_rio_ja_encerrados": 273,
+  "linhas": 16,
+  "fora": {
+   "já passou": 58
+  },
+  "falhas": []
+ },
+ "arte_que_acontece": {
+  "exposicoes_no_rio": 16,
+  "falhas": []
+ },
+ "concerto": {
+  "dias_lidos": 63,
+  "dias_com_rio": 21,
+  "apresentacoes_no_rio": 50,
+  "falhas": []
+ },
+ "riotur": {
+  "paginas_no_site": 2884,
+  "paginas_do_ultimo_ano": 2397,
+  "baixadas_hoje": 300,
+  "adiadas_para_a_proxima_ronda": 15,
+  "sem_data_no_texto": 255,
+  "eventos_na_janela": 99,
+  "provavelmente_fora": 12,
+  "falhas": []
+ },
+ "bilheteria_digital": {
+  "eventos_no_rj": 50,
+  "na_cidade_do_rio": 37,
+  "lidos": 37,
+  "falhas": []
+ },
+ "allevents": {
+  "eventos_lidos": 183,
+  "na_janela": 84,
+  "provavelmente_fora": 15,
+  "ja_lidos_pela_fever": 30,
+  "fora_da_cidade": 6,
+  "falhas": []
+ },
+ "visitrio": {
+  "materias_lidas": 40,
+  "com_datas_a_frente": 11,
+  "falhas": []
+ }
+}
