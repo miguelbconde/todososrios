@@ -1,12 +1,12 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-12-05 06:00 UTC, em 265 segundos, no serviço de automação do GitHub.
+Feita em 2026-12-06 05:59 UTC, em 201 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
 
-- coletada: **70**
-- não respondeu: **13**
+- coletada: **68**
+- não respondeu: **15**
 - coletada, mas sem datas à vista: **9**
 - recusou a visita: **5**
 
@@ -22,7 +22,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Artur Fidalgo Galeria | coletada | feed (20 itens), texto de 5 página(s) |
 | Beco das Garrafas | coletada | texto de 1 página(s) |
 | Biblioteca Parque Estadual; Bibliotecas Parque de Manguinhos e Rocinha | coletada | feed (10 itens), texto de 4 página(s) |
-| CCBB Rio | coletada | texto de 23 página(s) |
+| CCBB Rio | coletada | texto de 22 página(s) |
 | Carioca da Gema | coletada | feed (20 itens), texto de 2 página(s) |
 | Carpintaria (Fortes D'Aloia & Gabriel) | coletada | texto de 10 página(s) |
 | Casa Firjan | coletada | texto de 13 página(s) |
@@ -31,7 +31,6 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Casa da Ciência da UFRJ | coletada | texto de 3 página(s) |
 | Centro Cultural Correios RJ | coletada | feed (15 itens), feed (15 itens), texto de 13 página(s) |
 | Centro Cultural Justiça Federal (CCJF) | coletada | texto de 13 página(s) |
-| Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | coletada | feed (10 itens), feed (10 itens), texto de 12 página(s) |
 | Cineclube Macunaíma (ABI) | coletada | feed (10 itens), texto de 13 página(s) |
 | Circo Crescer e Viver | coletada | texto de 8 página(s) |
 | D-Edge Rio | coletada | feed (3 itens), texto de 1 página(s) |
@@ -39,7 +38,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | EAV Parque Lage | coletada | texto de 12 página(s) |
 | EcoVilla Ri Happy | coletada | texto de 3 página(s) |
 | Espaço Hall | coletada | texto de 2 página(s) |
-| FGV Arte | coletada | texto de 12 página(s) |
+| FGV Arte | coletada | texto de 13 página(s) |
 | Farmasi Arena | coletada | texto de 5 página(s) |
 | Fundição Progresso | coletada | texto de 14 página(s) |
 | Futuros – Arte e Tecnologia (Oi Futuro) | coletada | texto de 12 página(s) |
@@ -47,26 +46,25 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Galeria Athena | coletada | texto de 3 página(s) |
 | Galeria Cavalo | coletada | texto de 7 página(s) |
 | Galeria Movimento | coletada | texto de 1 página(s) |
-| Galeria Nara Roesler | coletada | texto de 7 página(s) |
+| Galeria Nara Roesler | coletada | texto de 12 página(s) |
 | Galeria Patricia Costa | coletada | texto de 2 página(s) |
 | Galeria da Gávea | coletada | texto de 7 página(s) |
 | Grupo Estação (Botafogo, Gávea, Rio) | coletada | feed (10 itens), texto de 14 página(s) |
-| IMS Rio (Instituto Moreira Salles) | coletada | feed (5 itens), calendário WordPress (40 eventos), texto de 14 página(s) |
-| Jardim Botânico do Rio de Janeiro | coletada | texto de 4 página(s) |
+| IMS Rio (Instituto Moreira Salles) | coletada | feed (4 itens), calendário WordPress (40 eventos), texto de 14 página(s) |
 | LIESA / Rio Carnaval | coletada | texto de 13 página(s) |
 | Livraria Blooks | coletada | texto de 1 página(s) |
 | Livraria da Travessa | coletada | texto de 14 página(s) |
-| MAM Rio (Museu de Arte Moderna) | coletada | feed (5 itens), texto de 14 página(s) |
+| MAM Rio (Museu de Arte Moderna) | coletada | feed (4 itens), texto de 14 página(s) |
 | Mercedes Viegas Arte Contemporânea | coletada | texto de 12 página(s) |
 | Mul.ti.plo Espaço Arte | coletada | texto de 12 página(s) |
-| Museu Bispo do Rosário Arte Contemporânea | coletada | dados estruturados (1 eventos), texto de 6 página(s) |
+| Museu Bispo do Rosário Arte Contemporânea | coletada | feed (2 itens), dados estruturados (1 eventos), texto de 6 página(s) |
 | Museu Histórico Nacional (MHN) | coletada | feed (10 itens), texto de 3 página(s) |
-| Museu Nacional de Belas Artes (MNBA) | coletada | texto de 12 página(s) |
+| Museu Nacional de Belas Artes (MNBA) | coletada | texto de 11 página(s) |
 | Museu da República (Palácio do Catete) | coletada | feed (2 itens), texto de 9 página(s) |
 | Museu da Vida (Fiocruz) | coletada | texto de 14 página(s) |
 | Museu do Pontal | coletada | feed (10 itens), texto de 13 página(s) |
 | Orquestra Sinfônica Brasileira (OSB) | coletada | texto de 7 página(s) |
-| Paço Imperial | coletada | texto de 7 página(s) |
+| Paço Imperial | coletada | texto de 5 página(s) |
 | Pinakotheke Cultural | coletada | texto de 14 página(s) |
 | Portas Vilaseca Galeria | coletada | texto de 6 página(s) |
 | Qualistage | coletada | texto de 12 página(s) |
@@ -96,10 +94,12 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Centro Cultural Light | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Cine Santa Teresa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Livraria Martins Fontes / Prefácio | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
-| Museus Castro Maya (Chácara do Céu / Açude) | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Teatro dos Quatro | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Trapiche Gamboa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Z42 Arte | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
+| Museus Castro Maya (Chácara do Céu / Açude) | não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> |  |
+| Jardim Botânico do Rio de Janeiro | não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable> |  |
+| Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer> |  |
 | Lapa 40 Graus | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lapa40graus. |  |
 | Livraria Argumento | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.livrariaargu |  |
 | Superliga Carnavalesca do Brasil | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)> |  |

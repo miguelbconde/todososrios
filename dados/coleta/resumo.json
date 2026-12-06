@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-05 06:00 UTC",
- "segundos": 265,
+ "feito_em": "2026-12-06 05:59 UTC",
+ "segundos": 201,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 31410,
+   "caracteres": 31353,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -168,7 +168,7 @@
     "feed (20 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 8455,
+   "caracteres": 8452,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -201,9 +201,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 23 página(s)"
+    "texto de 22 página(s)"
    ],
-   "caracteres": 76832,
+   "caracteres": 71928,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -217,7 +217,6 @@
     "https://ccbb.com.br/rio-de-janeiro/programacao/erico-solo-de-clarineta/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/jazz-proibidao-no-ccbb/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/clube-de-leitura-ccbb/",
@@ -230,7 +229,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 251,
+   "mencoes_de_data": 232,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -341,7 +340,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 39177,
+   "caracteres": 39041,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -424,12 +423,12 @@
     "feed (3 itens)",
     "texto de 1 página(s)"
    ],
-   "caracteres": 1574,
+   "caracteres": 3408,
    "url_final": "https://www.d-edge.com.br/",
    "paginas": [
     "https://www.d-edge.com.br/"
    ],
-   "mencoes_de_data": 1,
+   "mencoes_de_data": 2,
    "situacao": "coletada",
    "arquivo": "F031.txt"
   },
@@ -458,7 +457,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28788,
+   "caracteres": 28767,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -476,7 +475,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 241,
+   "mencoes_de_data": 235,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -560,14 +559,13 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 11 página(s)"
    ],
-   "caracteres": 29575,
+   "caracteres": 27152,
    "url_final": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
    "paginas": [
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias",
-    "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/agenda-de-autoridades",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/programa-de-gestao-e-desempenho-do-ibram",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades",
@@ -578,7 +576,7 @@
     "https://www.gov.br/museus/pt-br/museus-ibram/museu-regional-de-caete/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias/escultura-de-auguste-rodin-volta-a-ser-exibida-no-museu-nacional-de-belas-artes"
    ],
-   "mencoes_de_data": 61,
+   "mencoes_de_data": 56,
    "situacao": "coletada",
    "arquivo": "F045.txt"
   },
@@ -592,20 +590,18 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 7 página(s)"
+    "texto de 5 página(s)"
    ],
-   "caracteres": 14399,
+   "caracteres": 15247,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
-    "https://www.gov.br/iphan/pt-br/composicao",
-    "https://www.gov.br/iphan/pt-br/assuntos/noticias",
-    "https://www.gov.br/iphan/pt-br/assuntos/publicacoes-patrimonio-de-matriz-africana",
-    "https://www.gov.br/iphan/pt-br/assuntos/pnab",
-    "https://www.gov.br/iphan/pt-br/assuntos/patrimonio-cultural-na-lei-rouanet",
-    "https://www.gov.br/iphan/pt-br/assuntos/praca-dos-tres-poderes"
+    "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial",
+    "https://www.gov.br/iphan/pt-br/assuntos/programa-conviver",
+    "https://www.gov.br/iphan/pt-br/acesso-a-informacao/acoes-e-programas",
+    "https://www.gov.br/iphan/pt-br/composicao"
    ],
-   "mencoes_de_data": 21,
+   "mencoes_de_data": 19,
    "situacao": "coletada",
    "arquivo": "F046.txt"
   },
@@ -849,23 +845,23 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 48318,
+   "caracteres": 49377,
    "url_final": "https://artrio.com",
    "paginas": [
     "https://artrio.com",
     "https://artrio.com/agenda-cultural",
     "https://artrio.com/",
+    "https://artrio.com/agenda-cultural/casa-de-cultura-laura-alvim-marina-ryfer",
     "https://artrio.com/agenda-cultural/irmas-gelli",
+    "https://artrio.com/agenda-cultural/lenora-de-barros-quem-e-quem",
     "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-revolta-em-preto-e-branco",
     "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-xxxv-silviano-santiago-por-helio-oiticica",
     "https://artrio.com/agenda-cultural/luisa-strina-juliana-santos",
     "https://artrio.com/agenda-cultural/luisa-strina-pedro-zylbersztajn",
     "https://artrio.com/agenda-cultural/claraboia-e-portas-vilaseca-meia-luz-de-emilia-estrada",
-    "https://artrio.com/agenda-cultural/cassia-bomeny-galeria-adrianna-eu",
-    "https://artrio.com/agenda-cultural/dan-galeria-interior-ordenar-para-desordenar-arte-como-transformacao-coletiva",
-    "https://artrio.com/agenda-cultural/galeria-bere-7-ervas"
+    "https://artrio.com/agenda-cultural/cassia-bomeny-galeria-adrianna-eu"
    ],
-   "mencoes_de_data": 515,
+   "mencoes_de_data": 536,
    "situacao": "coletada",
    "arquivo": "F066.txt"
   },
@@ -881,12 +877,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 3395,
+   "caracteres": 3271,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 74,
+   "mencoes_de_data": 70,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -902,7 +898,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 4754,
+   "caracteres": 4647,
    "url_final": "https://bluenoterio.com.br/shows/",
    "paginas": [
     "https://bluenoterio.com.br/shows/",
@@ -1010,12 +1006,12 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 28890,
+   "caracteres": 29824,
    "url_final": "https://www.evaklabin.org.br/pt",
    "paginas": [
     "https://www.evaklabin.org.br/pt",
     "https://www.evaklabin.org.br/pt/eventos",
-    "https://www.evaklabin.org.br/pt/programacao/oficina/erika-palomino",
+    "https://www.evaklabin.org.br/pt/programacao/prog-musical/carol-panesi",
     "https://www.evaklabin.org.br/pt/sobre/eva-klabin",
     "https://www.evaklabin.org.br/pt/sobre/casa-museu",
     "https://www.evaklabin.org.br/pt/sobre/quem-somos",
@@ -1027,7 +1023,7 @@
     "https://www.evaklabin.org.br/pt/explore/educacao",
     "https://www.evaklabin.org.br/pt/explore/musica"
    ],
-   "mencoes_de_data": 60,
+   "mencoes_de_data": 58,
    "situacao": "coletada",
    "arquivo": "F075.txt"
   },
@@ -1043,13 +1039,12 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 52197,
+   "caracteres": 50884,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/640?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/638?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR",
@@ -1057,9 +1052,10 @@
     "https://casarobertomarinho.org.br/acontece/635?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/634?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/633?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/632?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/632?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/630?locale=pt-BR"
    ],
-   "mencoes_de_data": 683,
+   "mencoes_de_data": 679,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1118,7 +1114,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 45435,
+   "caracteres": 45856,
    "url_final": "https://eavparquelage.rj.gov.br",
    "paginas": [
     "https://eavparquelage.rj.gov.br",
@@ -1134,7 +1130,7 @@
     "https://eavparquelage.rj.gov.br/apoie/programa-amigo-eav",
     "https://eavparquelage.rj.gov.br/apoie/doe-seu-ir"
    ],
-   "mencoes_de_data": 78,
+   "mencoes_de_data": 86,
    "situacao": "coletada",
    "arquivo": "F083.txt"
   },
@@ -1150,14 +1146,14 @@
    "degraus": [
     "texto de 3 página(s)"
    ],
-   "caracteres": 13833,
+   "caracteres": 11836,
    "url_final": "https://ecovillarihappy.com.br",
    "paginas": [
     "https://ecovillarihappy.com.br",
     "https://ecovillarihappy.com.br/programacao/",
     "https://ecovillarihappy.com.br/realize-seu-evento/"
    ],
-   "mencoes_de_data": 57,
+   "mencoes_de_data": 52,
    "situacao": "coletada",
    "arquivo": "F084.txt"
   },
@@ -1239,20 +1235,25 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 7 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 45331,
+   "caracteres": 69773,
    "url_final": "https://nararoesler.art/",
    "paginas": [
     "https://nararoesler.art/",
     "https://nararoesler.art/exhibitions/",
     "https://nararoesler.art/exhibitions/300/",
     "https://nararoesler.art/en/exhibitions/",
+    "https://nararoesler.art/exhibitions/312/",
+    "https://nararoesler.art/exhibitions/317/",
     "https://nararoesler.art/exhibitions/318/",
     "https://nararoesler.art/exhibitions/319/",
-    "https://nararoesler.art/exhibitions/320/"
+    "https://nararoesler.art/exhibitions/320/",
+    "https://nararoesler.art/exhibitions/321/",
+    "https://nararoesler.art/exhibitions/315/",
+    "https://nararoesler.art/exhibitions/316/"
    ],
-   "mencoes_de_data": 172,
+   "mencoes_de_data": 205,
    "situacao": "coletada",
    "arquivo": "F090.txt"
   },
@@ -1269,7 +1270,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 37617,
+   "caracteres": 37205,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1287,7 +1288,7 @@
     "https://grupoestacao.com.br/filme/os-demonios-relancamento/",
     "https://grupoestacao.com.br/filme/uma-em-mil/"
    ],
-   "mencoes_de_data": 160,
+   "mencoes_de_data": 145,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1301,11 +1302,11 @@
     "Zona Sul"
    ],
    "degraus": [
-    "feed (5 itens)",
+    "feed (4 itens)",
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 70827,
+   "caracteres": 70084,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1336,20 +1337,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 4 página(s)"
-   ],
-   "caracteres": 6009,
-   "url_final": "https://www.gov.br/jbrj/pt-br",
-   "paginas": [
-    "https://www.gov.br/jbrj/pt-br",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
-    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
-   ],
-   "mencoes_de_data": 16,
-   "situacao": "coletada",
-   "arquivo": "F093.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
@@ -1376,7 +1366,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 9301,
+   "caracteres": 9244,
    "url_final": "https://blooks.com.br",
    "paginas": [
     "https://blooks.com.br"
@@ -1408,10 +1398,10 @@
     "Zona Sul"
    ],
    "degraus": [
-    "feed (5 itens)",
+    "feed (4 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 59959,
+   "caracteres": 59514,
    "url_final": "https://mam.rio",
    "paginas": [
     "https://mam.rio",
@@ -1886,10 +1876,11 @@
     "Zona Sudoeste"
    ],
    "degraus": [
+    "feed (2 itens)",
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 15175,
+   "caracteres": 16172,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -1916,7 +1907,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 19068,
+   "caracteres": 19010,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -1949,12 +1940,11 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 83652,
+   "caracteres": 87968,
    "url_final": "https://qualistage.com.br",
    "paginas": [
     "https://qualistage.com.br",
     "https://qualistage.com.br/eventos",
-    "https://qualistage.com.br/evento/441/ferrugem",
     "https://qualistage.com.br/evento/423/mauricio-manieri",
     "https://qualistage.com.br/evento/443/di-ferrero-e-thiago-castanho-e-marcao-britto-charlie-brown-jr",
     "https://qualistage.com.br/evento/424/rodrigo-teaser-data-extra-2",
@@ -1963,9 +1953,10 @@
     "https://qualistage.com.br/evento/451/festival-humor-contraataca-bruna-louise",
     "https://qualistage.com.br/evento/447/emicida",
     "https://qualistage.com.br/evento/442/viceversa",
-    "https://qualistage.com.br/evento/452/festival-humor-contraataca-comedia-em-pe"
+    "https://qualistage.com.br/evento/452/festival-humor-contraataca-comedia-em-pe",
+    "https://qualistage.com.br/evento/459/flavio-venturini-participacao-especial-beto-guedes"
    ],
-   "mencoes_de_data": 75,
+   "mencoes_de_data": 53,
    "situacao": "coletada",
    "arquivo": "F137.txt"
   },
@@ -2007,30 +1998,9 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [
-    "feed (10 itens)",
-    "feed (10 itens)",
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 55501,
-   "url_final": "https://www.uerj.br",
-   "paginas": [
-    "https://www.uerj.br",
-    "https://www.uerj.br/toda-agenda/",
-    "https://www.uerj.br/a-uerj/a-universidade/",
-    "https://www.uerj.br/a-uerj/institucional/",
-    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
-    "https://www.uerj.br/ensino/ensino-na-uerj/",
-    "https://www.uerj.br/ensino/cursos-de-graduacao/",
-    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
-    "https://www.uerj.br/ensino/educacao-basica/",
-    "https://www.uerj.br/ensino/ensino-a-distancia/",
-    "https://www.uerj.br/ensino/estude-na-uerj/",
-    "https://www.uerj.br/ensino/departamentos/"
-   ],
-   "mencoes_de_data": 25,
-   "situacao": "coletada",
-   "arquivo": "F152.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "ids": [
@@ -2159,7 +2129,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 57770,
+   "caracteres": 52748,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2177,7 +2147,7 @@
     "https://www.travessa.com.br/dvds/filmes",
     "https://www.travessa.com.br/dvds/show"
    ],
-   "mencoes_de_data": 54,
+   "mencoes_de_data": 46,
    "situacao": "coletada",
    "arquivo": "F189.txt"
   },
@@ -2213,7 +2183,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "ids": [
@@ -2298,9 +2268,9 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 13 página(s)"
    ],
-   "caracteres": 14931,
+   "caracteres": 18267,
    "url_final": "https://arte.fgv.br",
    "paginas": [
     "https://arte.fgv.br",
@@ -2314,9 +2284,10 @@
     "https://arte.fgv.br/sobre-nos/equipe",
     "https://arte.fgv.br/exposicao/hugo-franca-max-lamb",
     "https://arte.fgv.br/exposicao/infancias",
+    "https://arte.fgv.br/evento/afrofabulacoes-programacao-de-encerramento-de-afro-brasilidade",
     "https://arte.fgv.br/evento/festival-infantil-criar-mundos-1a-edicao"
    ],
-   "mencoes_de_data": 215,
+   "mencoes_de_data": 230,
    "situacao": "coletada",
    "arquivo": "F276.txt"
   },
@@ -2393,7 +2364,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 12279,
+   "caracteres": 12276,
    "url_final": "https://www.galeriamovimento.com.br/exposicoes",
    "paginas": [
     "https://www.galeriamovimento.com.br/exposicoes"
@@ -2441,7 +2412,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5275,
+   "caracteres": 5281,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",

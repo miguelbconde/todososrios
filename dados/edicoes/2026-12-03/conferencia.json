@@ -105,14 +105,6 @@
    "resolucao": "Corrigido: os cinco curadores pelo nome."
   },
   {
-   "id": "f-9c2207768d",
-   "titulo": "Gosto Amargo na Pele",
-   "campo": "areas",
-   "veredito": "duvida",
-   "detalhe": "A fonte não diz o gênero; Teatro presumido pelo palco.",
-   "resolucao": ""
-  },
-  {
    "id": "f-abef674624",
    "titulo": "Com[o] Amortecer a Queda: práticas de uma dança inclinada a cair",
    "campo": "natureza",
@@ -361,14 +353,6 @@
    "resolucao": "Corrigido: sinopse só com o que a fonte diz."
   },
   {
-   "id": "f-1d861140a7",
-   "titulo": "Clássicos do Brasil: Fábio Jr., Roupa Nova e Paulo Ricardo",
-   "campo": "preco_texto",
-   "veredito": "duvida",
-   "detalhe": "Página da bilheteria mostra 'TÉRMINO DAS VENDAS ONLINE'.",
-   "resolucao": "Mantido: é contagem regressiva para o fim da venda online; preços e lotes seguem à venda."
-  },
-  {
    "id": "f-cb7d616a7a",
    "titulo": "Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso",
    "campo": "preco_texto",
@@ -391,14 +375,6 @@
    "detalhe": "peça nascida do Laboratório Cênico do Sesc; pode ser mostra de curso",
    "resolucao": "Mantido: espetáculo com direção e supervisão artística, na programação oficial",
    "id": "f-15df418f78"
-  },
-  {
-   "titulo": "Um Defeito de Cor na Pequena África",
-   "campo": "local",
-   "veredito": "duvida",
-   "detalhe": "o título e o \"guiamento\" do grupo Contos da Guia sugerem percurso pela Pequena África; a fonte não diz o ponto de encontro",
-   "resolucao": "",
-   "id": "f-a1a4cb66cb"
   },
   {
    "id": "2026-11-19-115",
@@ -617,14 +593,6 @@
    "id": "f-b954da38f8"
   },
   {
-   "titulo": "Jazz Proibidão no CCBB",
-   "campo": "classificacao",
-   "veredito": "diverge",
-   "detalhe": "Resumo da página diz 18 anos; bloco de serviço diz 16 anos.",
-   "resolucao": "Mantido: 16 anos, do bloco de serviço.",
-   "id": "f-252c0f5825"
-  },
-  {
    "titulo": "Cidade do Encanto – Palco Praya CCBB",
    "campo": "classificacao",
    "veredito": "diverge",
@@ -647,22 +615,6 @@
    "veredito": "diverge",
    "detalhe": "Conferente: 'Concertos de Natal' não está na fonte; preço nulo; 'hora do almoço' é dedução.",
    "resolucao": "Corrigido: título da série, preço 0 e sinopse só com a hora."
-  },
-  {
-   "id": "f-e7d9d7d671",
-   "titulo": "Pipa, a Passarinha Avoada",
-   "campo": "endereco",
-   "veredito": "nao_encontrado",
-   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
-   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
-  },
-  {
-   "id": "f-3702aefe29",
-   "titulo": "A Mensagem de Jequi",
-   "campo": "endereco",
-   "veredito": "nao_encontrado",
-   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
-   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
   },
   {
    "id": "f-0ce455af49",
@@ -705,14 +657,6 @@
    "resolucao": "Corrigido: texto ajustado à fonte."
   },
   {
-   "id": "f-3702aefe29",
-   "titulo": "A Mensagem de Jequi",
-   "campo": "sinopse/trecho",
-   "veredito": "diverge",
-   "detalhe": "trecho cortado sem [...]",
-   "resolucao": "Corrigido: texto ajustado à fonte."
-  },
-  {
    "id": "f-3efac883d1",
    "titulo": "Feliz Ano Velho – O Musical",
    "campo": "sessoes",
@@ -737,14 +681,6 @@
    "resolucao": "Corrigido: local sem o terraço."
   },
   {
-   "id": "f-c5a4fa874a",
-   "titulo": "Dia Mundial do Solo na EcoVilla",
-   "campo": "sessoes",
-   "veredito": "diverge",
-   "detalhe": "EcoVilla diz 14h às 15h; Riotur diz 15h.",
-   "resolucao": "Mantido: vale a fonte oficial do espaço (14h)."
-  },
-  {
    "id": "f-c4bdbcd9c0",
    "titulo": "Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro",
    "campo": "sinopse",
@@ -755,14 +691,6 @@
   {
    "id": "f-09e7e807b1",
    "titulo": "Sob os Céus de Dezembro, com Luciana Zule",
-   "campo": "preco",
-   "veredito": "diverge",
-   "detalhe": "O museu diz que todas as atividades de dezembro são gratuitas.",
-   "resolucao": "Corrigido: grátis."
-  },
-  {
-   "id": "f-5761fe0332",
-   "titulo": "Oficina Xilo na Ecobag, com D'julia Gangary",
    "campo": "preco",
    "veredito": "diverge",
    "detalhe": "O museu diz que todas as atividades de dezembro são gratuitas.",
