@@ -1,16 +1,16 @@
-# Relatório da edição — Programação de hoje até 4 de fevereiro de 2027
+# Relatório da edição — Programação de hoje até 5 de fevereiro de 2027
 
-- Eventos e exposições: **939** (885 eventos com 8897 sessões; 54 em cartaz)
-- Grátis: **60** · preço popular (até R$ 40): **85**
-- Conferidos sem ressalva: **933** · a confirmar: **6**
+- Eventos e exposições: **876** (825 eventos com 8097 sessões; 51 em cartaz)
+- Grátis: **56** · preço popular (até R$ 40): **135**
+- Conferidos sem ressalva: **873** · a confirmar: **3**
 
 ## Distribuição por região
 
-- Centro: 151
-- Zona Sul: 278
-- Zona Sudoeste: 207
-- Zona Norte: 218
-- Zona Oeste: 85
+- Centro: 142
+- Zona Sul: 258
+- Zona Sudoeste: 194
+- Zona Norte: 204
+- Zona Oeste: 78
 
 ## Conferente independente (IA)
 
@@ -37,20 +37,17 @@
 - **Canela de Velho no Quintal de Benfica: homenagem a Oxum** (f-74efc97d70) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse só com o que a fonte diz.**
 - **Samba da Constituição canta Djavan** (f-02f112b40f) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse só com o que a fonte diz.**
 - **Samba da Constituição canta Djavan** (f-02f112b40f) · bairro · *nao_encontrado* — A Sympla não dava o bairro do Mocamba Livre. → **Corrigido: Rua do Livramento, 98, Gamboa (informado pela coordenação editorial).**
-- **Canta Navidad – Coro Intercantus e convidados (Cidade das Artes)** (f-181efa9e0b) · sinopse · *diverge* — A fonte não dá o número ou a filiação dos grupos. → **Corrigido: sinopse com os nomes dos grupos da fonte.**
 - **Orquestra Sinfônica da UFRJ e coros: música de Natal (Sala Cecília)** (f-7732c10a1e) · sinopse · *diverge* — A fonte não dá o número ou a filiação dos grupos. → **Corrigido: sinopse com os nomes dos grupos da fonte.**
 - **Canta Navidad – Coro Intercantus e convidados (Tijuca)** (f-07e33c6932) · sinopse · *diverge* — A fonte não dá o número ou a filiação dos grupos. → **Corrigido: sinopse com os nomes dos grupos da fonte.**
 - **Corais do Novo Leblon e Olé Ola – Concertos de Natal** (f-3172bb4187) · sinopse · *diverge* — A fonte não dá o número ou a filiação dos grupos. → **Corrigido: sinopse com os nomes dos grupos da fonte.**
 - **Orquestra Sinfônica da UFRJ e coros: música de Natal (São Francisco de Paula)** (f-8193aa7749) · sinopse · *diverge* — A fonte não dá o número ou a filiação dos grupos. → **Corrigido: sinopse com os nomes dos grupos da fonte.**
 - **Ele Se Fez Boneco** (f-8e32e2382f) · nota_redacao · *diverge* — A página informa a realização e a duração. → **Corrigido: realização na sinopse e duração na nota; área só Teatro.**
 - **Nany (En)canta** (f-5fdc8179d2) · sessoes · *diverge* — As apresentações são mensais; 18/1 não existe. → **Corrigido: só 11/1 na janela, sem aviso.**
-- **Arriba** (f-d1b5f7b7eb) · nota_redacao · *diverge* — 19h de 6/12 pode ser hora de fim, não de sessão. → **Corrigido: nota explica; aviso de dias mantido.**
 - **Concerto Harmonia, Amor e Voz – tributo a Solange P. Mendonça** (f-60fc1e13de) · titulo · *diverge* — A fonte não liga este concerto à Uerj Sem Muros. → **Corrigido: retirado do título.**
 - **Tiago Santineli** (f-270310ea16) · areas · *duvida* — A fonte só dá o nome; humor e área Teatro são julgamento da redação. → **pendente (sai como “a confirmar”)**
 - **Vila Anime – Edição Verão 2027** (f-6dad32d7c9) · sinopse · *diverge* — Leitura do título além da fonte. → **Corrigido: sinopse só com o título.**
 - **O Quebra-Nozes – versão de Thiago Soares** (f-33ab9caca1) · sinopse · *diverge* — Há sessões antes do Natal. → **Corrigido: período de 23 a 28/12.**
 - **O Quebra-Nozes** (f-e7300b7d46) · trecho_fonte · *diverge* — Rótulo fora da fonte no trecho. → **Corrigido: rótulo retirado.**
-- **Tangolomango – cantigas, histórias e brincadeiras** (f-040ee69754) · nota_redacao · *diverge* — Afirmação além da fonte. → **Corrigido: frase sobre acessibilidade retirada.**
 - **Baile Charme Essência Black** (f-3d33915b69) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
 - **Já Quero Esse Pagode – FM O Dia no Renascença** (f-59e1d0e722) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
 - **Pagode de Verão: Diggo (Conexão Rio-Salvador)** (f-70e1e81da6) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
@@ -58,21 +55,12 @@
 - **Quintal da Quintão – Revive** (f-fdea4298cb) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
 - **Feijoada do Samba de Caboclo – feriado de São Sebastião** (f-c8a5c9df7e) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
 - **Lavagem do Rio ao Bonfim** (f-9356acd839) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
-- **Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso** (f-cb7d616a7a) · preco_texto · *duvida* — Página da bilheteria mostra 'TÉRMINO DAS VENDAS ONLINE'. → **Mantido: é contagem regressiva para o fim da venda online; preços e lotes seguem à venda.**
-- **Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso** (f-cb7d616a7a) · sinopse · *diverge* — Show às 15h chamado de 'noite'. → **Corrigido: 'dia' no lugar de 'noite'.**
 - **Nasce uma FrankStella** (f-15df418f78) · criterios · *duvida* — peça nascida do Laboratório Cênico do Sesc; pode ser mostra de curso → **Mantido: espetáculo com direção e supervisão artística, na programação oficial**
-- **La Strada – Os Que Vieram Antes de Nós** (2026-11-19-115) · preco · *duvida* — agenda do Sesc diz "preço não informado" nas sessões de dezembro → **Mantido: preço de novembro, com aviso na nota**
 - **Cadê o Sobrevento?** (f-811784c086) · preco · *duvida* — agenda do Sesc diz "preço não informado" nas sessões de dezembro → **Mantido: preço de novembro, com aviso na nota**
 - **Gordon Parks: A América Sou Eu** (f-364a443249) · cartaz.horario · *nao_encontrado* — horário vinha de outra exposição do CCBB → **Corrigido: horário deixado vazio**
 - **Fernanda Gomes** (f-f54e6935b5) · sinopse · *diverge* — frase sobre a galeria não ter divulgado o título não é da fonte → **Corrigido: passou para a nota**
 - **Infâncias** (f-33ccd17d21) · areas · *diverge* — Infantil marcado só pelo tema → **Corrigido: só Artes Visuais**
 - **Novos ares: Pontal reinventado** (f-b4f6e88fed) · sinopse · *diverge* — "retoma a forma" ia além da fonte → **Corrigido: "uma homenagem à proposta original"**
-- **Víboras – A Arte do Insulto** (f-39b3da215f) · sessoes.hora · *duvida* — a Sympla indica a última sessão às 17:30; outras sessões podem ter o mesmo horário → **pendente (sai como “a confirmar”)**
-- **Víboras – A Arte do Insulto** (f-39b3da215f) · sinopse · *diverge* — "Shopping da Gávea" não está na fonte → **Corrigido: "na Gávea"**
-- **Um Natal Congelante: O Musical ao Vivo** (f-92342029b1) · sessoes.hora · *duvida* — a Sympla indica a última sessão às 15:00; outras sessões podem ter o mesmo horário → **pendente (sai como “a confirmar”)**
-- **Um Natal Congelante: O Musical ao Vivo** (f-92342029b1) · sinopse · *diverge* — "Shopping da Gávea" não está na fonte → **Corrigido: "na Gávea"**
-- **O Tigre** (f-1fcc3e695b) · sessoes.hora · *duvida* — a Sympla indica a última sessão às 19:30; outras sessões podem ter o mesmo horário → **pendente (sai como “a confirmar”)**
-- **O Tigre** (f-1fcc3e695b) · sinopse · *diverge* — "Shopping da Gávea" não está na fonte → **Corrigido: "na Gávea"**
 - **Patrulhinha de Natal** (f-836c624a59) · sessoes · *duvida* — dias presumidos caíam em feriados → **Corrigido: tirados 24, 25 e 31/12 e 1/1**
 - **Patrulhinha de Natal** (f-836c624a59) · sessoes.hora · *duvida* — a Sympla indica a última sessão às 15:00; outras sessões podem ter o mesmo horário → **pendente (sai como “a confirmar”)**
 - **Patrulhinha de Natal** (f-836c624a59) · sinopse · *diverge* — "Shopping da Gávea" não está na fonte → **Corrigido: "na Gávea"**
@@ -100,8 +88,6 @@
 - **Ana Carolina: 25 Anas** (f-da095602e6) · sessoes · *duvida* — 20h é a abertura da casa; show previsto para 23h. → **Corrigido: hora do show (23h), abertura na nota.**
 - **Temporada de Encontros e Memórias: Rodrigo Santos** (f-a90e853685) · local · *diverge* — "Terraço" não está no serviço desta data. → **Corrigido: local sem o terraço.**
 - **Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro** (f-c4bdbcd9c0) · sinopse · *diverge* — Duo de pianos tem nomes na página (Maria Teresa Madeira e Érika Ribeiro); "abertura" não estava na fonte. → **Corrigido: título e sinopse com as duas pianistas.**
-- **Sob os Céus de Dezembro, com Luciana Zule** (f-09e7e807b1) · preco · *diverge* — O museu diz que todas as atividades de dezembro são gratuitas. → **Corrigido: grátis.**
-- **Samba do Passeio canta Djavan** (f-56e656ee83) · sinopse · *diverge* — Sinopse sugeria evento semanal; bairro na fonte é Lapa. → **Corrigido: sinopse só com o que a fonte diz; bairro mantido como Centro, padrão da base.**
 
 ## Conferência mecânica (regras)
 
@@ -125,53 +111,6 @@
 - [baixa] **Romain Dumesnil: EXORAMA** (f-dbb5dba5a3) — Preço não informado na fonte
 - [baixa] **Andréa Hygino: Projeto parquinho** (f-f3b05f223f) — Preço não informado na fonte
 - [baixa] **Fernanda Gomes** (f-f54e6935b5) — Preço não informado na fonte
-- [baixa] **Tangolomango – cantigas, histórias e brincadeiras** (f-040ee69754) — Preço não informado na fonte
-- [baixa] **Dingo Béu e o Elfo Maluco** (f-438a649c4e) — Preço não informado na fonte
-- [baixa] **Cineclube Futuro: "O Cinema Possível", de Luiz Carlos Lacerda** (f-a7ee3fee8c) — Preço não informado na fonte
-- [baixa] **1º Encontro de Violonistas Compositores: concerto com convidados** (f-b17c85b4fa) — Preço não informado na fonte
-- [baixa] **Festival Contarolando Histórias** (f-dcc73bca1e) — Preço não informado na fonte
-- [baixa] **Samba do Passeio canta Djavan** (f-56e656ee83) — Preço não informado na fonte
-- [baixa] **Feijuca com Samba: Samba do Xoxó** (f-d22d4a7643) — Preço não informado na fonte
-- [baixa] **Bruno Bellandi e Banda: Feijão Retrô** (f-d2ba37a102) — Preço não informado na fonte
-- [baixa] **Os Piores Pirralhos do Mundo!** (f-0d86b3e831) — Preço não informado na fonte
-- [baixa] **Escola do Rock** (2026-11-19-143) — Preço não informado na fonte
-- [baixa] **Puro Suco do Samba** (f-2642cfefce) — Preço não informado na fonte
-- [baixa] **Samba das Rosalinas na Batuq** (f-6dcd487bb1) — Preço não informado na fonte
-- [baixa] **Um Natal Congelante: O Musical ao Vivo** (f-92342029b1) — Preço não informado na fonte
-- [baixa] **Samba da Alvorada no Terraço da Vila** (f-ca4086a84d) — Preço não informado na fonte
-- [baixa] **Domingo das Crianças: Coloridos Coral em "Amores Coloridos"** (f-384a6c9c43) — Preço não informado na fonte
-- [baixa] **Casuarina 25 anos, com João Cavalcanti e Moyseis Marques** (f-864ff362e9) — Preço não informado na fonte
-- [baixa] **Batuq em Verde e Rosa – 5ª edição** (f-e300ee9c73) — Preço não informado na fonte
-- [baixa] **À(e)spera** (f-20f6238efb) — Preço não informado na fonte
-- [baixa] **O Sonho de Ícaro** (f-38ba6a7f25) — Preço não informado na fonte
-- [baixa] **Patrulhinha de Natal** (f-836c624a59) — Preço não informado na fonte
-- [baixa] **Música de Cinema – Magia em Concerto** (f-8978d3f62f) — Preço não informado na fonte
-- [baixa] **Quintal do Batuqg** (f-93557939f7) — Preço não informado na fonte
-- [baixa] **Concerto ACC 85 anos: Canta Navidad, de Jean Kleeb** (f-afcf69a61e) — Preço não informado na fonte
-- [baixa] **Pororoca** (f-e449afdfbe) — Preço não informado na fonte
-- [baixa] **Víboras – A Arte do Insulto** (f-39b3da215f) — Preço não informado na fonte
-- [baixa] **Quem Matou o Leão?** (f-a903a7e2cd) — Preço não informado na fonte
-- [baixa] **Mulheres ao Vento – A Terra que Piso é Maré** (f-199d2ee2af) — Preço não informado na fonte
-- [baixa] **VibraSons** (f-394e86f0c0) — Preço não informado na fonte
-- [baixa] **Brás Cubas (Armazém Companhia de Teatro)** (f-913b8130f3) — Preço não informado na fonte
-- [baixa] **{FÉ}STA** (f-a545bbdf78) — Preço não informado na fonte
-- [baixa] **Lisa, Lesa & Louca** (f-ce2b9d48cf) — Preço não informado na fonte
-- [baixa] **Samba pra Roda na Capiberibe** (f-dd058b1dea) — Preço não informado na fonte
-- [baixa] **Onde Estão as Pessoas que Você Amou?** (f-f0cb92de2c) — Preço não informado na fonte
-- [baixa] **Adorável Face de Andronieva Petrosa** (2026-11-19-151) — Preço não informado na fonte
-- [baixa] **A Vida Passou por Aqui** (f-0405b8de0e) — Preço não informado na fonte
-- [baixa] **Dia de Jogo** (f-176da8f5f3) — Preço não informado na fonte
-- [baixa] **A Solidão do Feio** (f-1da07461ee) — Preço não informado na fonte
-- [baixa] **Procura-se Messias** (f-2428b38459) — Preço não informado na fonte
-- [baixa] **Baby Rei** (f-4282152e9c) — Preço não informado na fonte
-- [baixa] **Matheus Pessanha: Entrelaçando Sambas e Histórias** (f-5c8d9ab2fe) — Preço não informado na fonte
-- [baixa] **O que Meu Peito Carrega Sobre Mim** (f-b6ff10b271) — Preço não informado na fonte
-- [baixa] **Arriba** (f-d1b5f7b7eb) — Preço não informado na fonte
-- [baixa] **O Tigre** (f-1fcc3e695b) — Preço não informado na fonte
-- [baixa] **Patati Patatá Circo Show** (f-44d3abbad6) — Preço não informado na fonte
-- [baixa] **Matheus Ceará: Desculpa Eu Ter Vindo** (f-ad2ab9a962) — Preço não informado na fonte
-- [baixa] **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) — Preço não informado na fonte
-- [baixa] **Diogo Defante: especial de fim de ano** (f-5822127c1d) — Preço não informado na fonte
 - [baixa] **Moacyr Luz e Samba do Trabalhador** (f-9b5a6ff868) — Preço não informado na fonte
 - [baixa] **Fera** (f-d7cbeae19c) — Preço não informado na fonte
 - [baixa] **Marcos Ariel Trio e convidados** (f-029ea1fa36) — Preço não informado na fonte
@@ -192,17 +131,28 @@
 - [baixa] **Simplesmente Shakespeare: Romeu e Julieta** (f-ff4b3d06a0) — Preço não informado na fonte
 - [baixa] **Caminhos de Ciata: a história da matriarca do samba – passeio** (f-103b3921eb) — Preço não informado na fonte
 - [baixa] **XXI Encontro de Escritores e Artistas Indígenas** (f-19760d4ced) — Preço não informado na fonte
+- [baixa] **Patrulhinha de Natal** (f-836c624a59) — Preço não informado na fonte
 - [baixa] **Quarteto Jequitibá – Série Vitrine Musical UNIRIO** (f-51fccee40a) — Preço não informado na fonte
 - [baixa] **Victor Giudice e a ficção: o insólito que habita o cotidiano – Quinta é Cultura** (f-c263ccf73d) — Preço não informado na fonte
+- [baixa] **Dia de Jogo** (f-176da8f5f3) — Preço não informado na fonte
+- [baixa] **À(e)spera** (f-20f6238efb) — Preço não informado na fonte
+- [baixa] **O Sonho de Ícaro** (f-38ba6a7f25) — Preço não informado na fonte
 - [baixa] **Hienas: Uma Comédia Tóxica** (f-4e91eb3d3d) — Preço não informado na fonte
 - [baixa] **Anselmo Mazzoni** (f-5240c910fe) — Preço não informado na fonte
+- [baixa] **Brás Cubas (Armazém Companhia de Teatro)** (f-913b8130f3) — Preço não informado na fonte
 - [baixa] **Simplesmente Maysa: homenagem aos 90 anos** (f-b9f598d320) — Preço não informado na fonte
+- [baixa] **Lisa, Lesa & Louca** (f-ce2b9d48cf) — Preço não informado na fonte
 - [baixa] **Praticar o Encontro: Mostra Cenas Curtas** (f-e01682e00d) — Preço não informado na fonte
 - [baixa] **Silvério Pontes e Marcelo Caldi** (f-f104dc9ece) — Preço não informado na fonte
 - [baixa] **O Nariz** (f-fd2a4cbafe) — Preço não informado na fonte
+- [baixa] **Patati Patatá Circo Show** (f-44d3abbad6) — Preço não informado na fonte
+- [baixa] **Adorável Face de Andronieva Petrosa** (2026-11-19-151) — Preço não informado na fonte
+- [baixa] **Baby Rei** (f-4282152e9c) — Preço não informado na fonte
 - [baixa] **Gilsons** (f-74400b5b7e) — Preço não informado na fonte
 - [baixa] **Tiê** (f-aac77f6a65) — Preço não informado na fonte
+- [baixa] **O que Meu Peito Carrega Sobre Mim** (f-b6ff10b271) — Preço não informado na fonte
 - [baixa] **Matheus Ceará: Desculpa Eu Ter Vindo** (f-c212229e5d) — Preço não informado na fonte
+- [baixa] **Onde Estão as Pessoas que Você Amou?** (f-f0cb92de2c) — Preço não informado na fonte
 - [baixa] **Tem Culpa Eu? – comédia de improviso investigativo** (f-6657731272) — Preço não informado na fonte
 - [baixa] **Baile Charme Essência Black** (f-3d33915b69) — Preço não informado na fonte
 - [baixa] **Baile Charme de Madureira no Terraço da Vila** (f-e76d5ce92e) — Preço não informado na fonte
@@ -213,12 +163,18 @@
 - [baixa] **Noite da Floresta – Cabaré ao Som de Ney** (f-3a127a821b) — Preço não informado na fonte
 - [baixa] **Orquestra Sinfônica da UFRJ e coros: música de Natal (Sala Cecília)** (f-7732c10a1e) — Preço não informado na fonte
 - [baixa] **Quarteto Radamés Gnattali – Festival Radamés Gnattali 120** (f-f4a253c2e2) — Preço não informado na fonte
+- [baixa] **Escola do Rock** (2026-11-19-143) — Preço não informado na fonte
+- [baixa] **A Vida Passou por Aqui** (f-0405b8de0e) — Preço não informado na fonte
+- [baixa] **Procura-se Messias** (f-2428b38459) — Preço não informado na fonte
 - [baixa] **Gilsons** (f-46ea0de5be) — Preço não informado na fonte
 - [baixa] **Stand-up: Wêlson Nunes** (f-4c8ae58ab7) — Preço não informado na fonte
 - [baixa] **Cuidado Quando For Falar de Mim** (f-b945f69659) — Preço não informado na fonte
+- [baixa] **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) — Preço não informado na fonte
 - [baixa] **Kid Abelha** (f-d069568b1c) — Preço não informado na fonte
 - [baixa] **Eliane Salek canta Elis e Elizeth** (f-de2c3cce58) — Preço não informado na fonte
 - [baixa] **Matheus Ceará** (f-96ac8e8073) — Preço não informado na fonte
+- [baixa] **Dingo Béu e o Elfo Maluco** (f-438a649c4e) — Preço não informado na fonte
+- [baixa] **Festival Contarolando Histórias** (f-dcc73bca1e) — Preço não informado na fonte
 - [baixa] **Feijoada da Mangueira com Leci Brandão** (f-f5e92ecd72) — Preço não informado na fonte
 - [baixa] **Cineclube Adélia Sampaio** (f-cc108ee630) — Preço não informado na fonte
 - [baixa] **Kiloucura e Billy SP no Terraço da Vila** (f-4bab3dec04) — Preço não informado na fonte
@@ -235,6 +191,7 @@
 - [baixa] **Orquestra Petrobras Sinfônica – Festival Radamés Gnattali 120 anos** (f-f7f4acada2) — Preço não informado na fonte
 - [baixa] **Um Ano de Pagode da Gigi** (f-a0c35676c9) — Preço não informado na fonte
 - [baixa] **Quintal da Piedade – 5ª edição: A Paz** (f-111b66f8b9) — Preço não informado na fonte
+- [baixa] **Puro Suco do Samba** (f-2642cfefce) — Preço não informado na fonte
 - [baixa] **Nosso Pagode no Terraço da Vila** (f-89134a5874) — Preço não informado na fonte
 - [baixa] **Canela de Velho** (f-f78460d8a7) — Preço não informado na fonte
 - [baixa] **Sandra de Sá e Jet Samba Black na Batuq** (f-c0b45d18fe) — Preço não informado na fonte
@@ -416,7 +373,6 @@
 
 ## Destaques (A boa)
 
-- **06/12**: Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso; Batuq em Verde e Rosa – 5ª edição; Brás Cubas (Armazém Companhia de Teatro)
 - **07/12**: Samba, Livre, Leve e Solto, com Paulão 7 Cordas; Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB; Saúde & Ciências em Jogo
 - **08/12**: Orquestra Furiosa Portátil: 80 anos de Cristóvão Bastos; "Poema Sujo", de Ferreira Gullar – com Antonio Carlos Secchin; Nama Pariret – Mawaca em Cena
 - **09/12**: Orquestra Sinfônica Brasileira – Concertos na Enseada, edição de Natal; Baile Charme de Natal; Cá Entre Nós, com Fátima Bernardes e Bia Bonemer
@@ -485,9 +441,6 @@ Regras de curadoria:
 ## Notas de redação
 
 - **Exposição principal do Museu Histórico da Cidade** — Link trocado em 28/11: a página da Secretaria deu lugar à página do evento, achada em a Sympla (Exposição principal).
-- **Pai – Pretos no Branco, de Diogo Brozoski** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz).
-- **CORPO: onde a memória e os processos se inscrevem** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz).
-- **Uma vida à beira-mar sob o olhar do arquiteto, de Gisele Nossar** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz).
 - **Exposição permanente Getúlio Vargas** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz).
 - **Providência 130: Histórias que Fazem Território** — Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição).
 - **Do Cosmos a Nós** — Link trocado em 25/11/2026 da agenda geral da Prefeitura pela página da exposição no site do museu (endereço conferido pelo MigShow em 25/11; o site do museu barra leitores automáticos).
@@ -533,69 +486,10 @@ Regras de curadoria:
 - **Romain Dumesnil: EXORAMA** — Preço não informado. Achada pelo radar do Arte que Acontece; fatos do site da galeria.
 - **Andréa Hygino: Projeto parquinho** — Nenhuma fonte oficial do MAM na ronda; fatos do Arte que Acontece. Horário é o geral do museu, dado pela ArtRio. Preço não informado.
 - **Fernanda Gomes** — Candidata indicada (12 Nov–30 Jan) era de duas mostras na FDAG Barra Funda, em São Paulo (Sarah Morris e João Maria Gusmão): ficaram de fora. A única mostra listada na Carpintaria é esta, em "Próximas", sem título nem página própria: link para a página de próximas exposições; título = nome da artista. Primeira ficha da Carpintaria na base: endereço e bairro do site da galeria. Preço e classificação não informados. A fonte não traz título nem texto da mostra.
-- **Tangolomango – cantigas, histórias e brincadeiras** — Preço não informado no trecho coletado. Duração de uma hora (9h30 às 10h30).
-- **Música no Assyrio: Orquestra Strings&Co.** — Só a Fever tem o evento na ronda. O preço é "a partir de" e pode ser de meia-entrada (a página cita inteira e meia); a inteira não está no texto. O nome do espetáculo aparece cortado na fonte ("Cinema in...").
-- **Dingo Béu e o Elfo Maluco** — Preço não informado. Link: página do evento na venda oficial (Ingresso.com).
-- **Cineclube Futuro: "O Cinema Possível", de Luiz Carlos Lacerda** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço nem diz se há debate.
-- **1º Encontro de Violonistas Compositores: concerto com convidados** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
-- **Festival Contarolando Histórias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Samba do Passeio canta Djavan** — A listagem da Sympla não informa preço nem classificação. Não marquei "na rua" porque a fonte não diz que é ao ar livre. Bairro "Centro" como na outra ficha do Passeio Público (a Sympla diz Lapa).
-- **Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB** — Página da Cinemateca do MAM no CCBB. Sala de Cinema 2 (50 lugares). A classificação muda por sessão (livre a 16 anos). Há uma sessão em 10/12 às 17h cujo programa a ronda cortou; não entrou.
-- **Feijuca com Samba: Samba do Xoxó** — A listagem da Sympla não informa preço nem classificação. Organizador: Jo&Joe Rio. Vai até as 21h.
-- **Bruno Bellandi e Banda: Feijão Retrô** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
-- **Dona da Clareou** — A fonte não diz quem se apresenta. Camarote para 10 pessoas (R$ 1.000) fora da faixa de preço.
-- **Os Piores Pirralhos do Mundo!** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte só dá o título; Teatro presumido pelo título e pelo espaço.
-- **Escola do Rock** — A fonte não informa o preço. Correção de 26/11: acrescentadas as sessões até o fim da temporada (13/12), pelo próprio trecho do site (sábados e domingos às 15h; sextas às 19h30 só em 4 e 11/12). A Riotur diz 'Sextas, às 19h30' sem restringir; segui o site do espaço e não pus 27/11.
-- **Puro Suco do Samba** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca. Não confundir com a festa "Puro Suco – Brasil em Estado de Festa", na Praça XV.
-- **Samba das Rosalinas na Batuq** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa.
-- **Um Natal Congelante: O Musical ao Vivo** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 15h como fim no dia 6. Musical, pelo título; Teatro. A Sympla dá o fim da temporada em 06/12 às 15:00; a última sessão foi ajustada para essa hora. A hora das outras sessões do mesmo dia da semana pode ser a mesma.
-- **Samba da Alvorada no Terraço da Vila** — A listagem da Sympla não informa preço nem classificação.
-- **Clássicos do Brasil: Pepeu Gomes, Paralamas do Sucesso e Caetano Veloso** — Fora das fontes do Núcleo (vende pela Bilheteria Digital); confirmado no calendário da Riotur em 25/11. 'Os Paralamas do Sucesso' é o nome completo usado no site do festival; a bilheteria escreve 'Paralamas'. A página não separa abertura dos portões e início dos shows. 'TÉRMINO DAS VENDAS ONLINE' na página é uma contagem regressiva (em 25/11 faltavam 3 a 11 dias), não o fim das vendas.
-- **Sob os Céus de Dezembro, com Luciana Zule** — Grátis: o museu diz que todas as atividades de dezembro são gratuitas. Classificação não informada. Também está na Sympla (bileto.sympla.com.br/event/131121). Endereço como nas outras fichas do museu (a Sympla dá o nº 3300).
-- **Domingo das Crianças: Coloridos Coral em "Amores Coloridos"** — A fonte só dá o título; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Série infantil do equipamento, já presente na base.
-- **Cadê o Sobrevento?** — Ronda de 26/11: novas sessões em 5, 6, 12 e 13/12. Para essas a agenda não informa o preço; o preço da ficha (R$ 20, meia R$ 10) é o das sessões de novembro. A sessão de 22/11 (a única com Libras) já passou e saiu. Classificação livre. O Sesc ainda não informou o preço das sessões de dezembro; mantido o de novembro.
-- **Casuarina 25 anos, com João Cavalcanti e Moyseis Marques** — A listagem da Sympla não informa preço nem classificação. Organização independente.
-- **Batuq em Verde e Rosa – 5ª edição** — A listagem da Sympla não informa preço nem classificação. Organizador: Batuq Casa de Samba. Atrações não informadas.
-- **Canta Navidad – Coro Intercantus e convidados (Cidade das Artes)** — O roteiro não diz se R$ 40 é a inteira. Repete em 12/12, de graça, na Tijuca (ficha própria). O roteiro não informa classificação etária nem acessibilidade.
-- **À(e)spera** — Dias pela fonte (quinta a domingo). Preço não informado na listagem.
-- **O Sonho de Ícaro** — A listagem da Sympla não informa preço nem classificação. organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026) e página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Patrulhinha de Natal** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 15h como fim no dia 26. Gênero não informado; Teatro presumido pelo espaço. Não marcado Infantil: a fonte não dá classificação nem público. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). A Sympla dá o fim da temporada em 26/12 às 15:00; a última sessão foi ajustada para essa hora. A hora das outras sessões do mesmo dia da semana pode ser a mesma.
-- **Música de Cinema – Magia em Concerto** — A listagem da Sympla não informa preço nem classificação. Organizador: Fundação Cidade das Artes (órgão público). A fonte dá só o período (4/12, 20h, a 6/12, 17h); presumi sessões em cada dia, 20h na sexta e no sábado e 17h no domingo. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Quintal do Batuqg** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço. Vai até as 2h.
-- **Concerto ACC 85 anos: Canta Navidad, de Jean Kleeb** — A listagem da Sympla não informa preço nem classificação. Organizador: Fundação Cidade das Artes (órgão público). A fonte não explica a sigla ACC.
-- **Pororoca** — Só a Riotur traz o espetáculo na ronda (não está na agenda do Sesc lida hoje). Período de 5/11 a 6/12 tirado do texto da página da Riotur; sessões listadas de hoje até 6/12. Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
-- **Maria no Fio da Navalha** — Correção de 26/11 com o PDF da Secretaria: preço e classificação; dias e horários iguais aos da Sympla. Link mantido na página de ingressos da Sympla. Organizador: órgão público (Município do Rio).
-- **Víboras – A Arte do Insulto** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 17h30 como fim no dia 6 (talvez o horário de domingo). Gênero não informado; Teatro presumido pelo espaço. A Sympla dá o fim da temporada em 06/12 às 17:30; a última sessão foi ajustada para essa hora. A hora das outras sessões do mesmo dia da semana pode ser a mesma.
-- **Quem Matou o Leão?** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte só dá o título; Teatro presumido pelo título e pelo espaço.
-- **La Strada – Os Que Vieram Antes de Nós** — Ronda de 26/11: novas sessões de 3 a 6/12. Para essas a agenda não informa o preço; o preço da ficha (R$ 30, meia R$ 15) é o das sessões de novembro. Sessões já passadas (19 e 22/11) retiradas. Libras só em 28 e 29/11. O Sesc ainda não informou o preço das sessões de dezembro; mantido o de novembro.
-- **Mulheres ao Vento – A Terra que Piso é Maré** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero.
-- **VibraSons** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Sonho Elétrico** — A Bilheteria Digital tem uma página por sessão (8 páginas, 27/11 a 6/12); juntei numa ficha e usei o link da primeira. Sessões tiradas do horário da apresentação (quinta e sexta 19h, sábado e domingo 18h, extra 28/11 15h), batendo com as páginas. Classificação indicativa não informada. A tabela chama de 'PLATEIA'/'BALCÃO' a meia; a inteira vem marcada.
-- **Djavan – O Musical: Vidas pra contar** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026)).
-- **Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou** — Estreia adiada pelo CCBB para 5/12 (sábado), por motivo de saúde: saiu a sessão de 4/12. Sessões de 5 a 7/12. Teatro I.
-- **Brás Cubas (Armazém Companhia de Teatro)** — A listagem da Sympla não informa preço nem classificação. organizador: Espaço Armazém - Fundição Progresso. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
-- **{FÉ}STA** — Circo, na seção Teatro. A agenda do Sesc não informa o preço: campo de preço vazio.
-- **Lisa, Lesa & Louca** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 19h, a 20/12); dias presumidos de quinta a domingo, 19h. Gênero não informado; Teatro presumido pelo espaço. Organização independente. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
-- **Samba pra Roda na Capiberibe** — A listagem da Sympla não informa preço nem classificação nem quem toca. O número 27 vem do nome do espaço. Nova data (6/12) em nova página da Sympla; o link passou a ser o da próxima roda. A sessão de 22/11 (já passada) vem da ficha anterior.
-- **Onde Estão as Pessoas que Você Amou?** — Dias presumidos (temporada sem os dias): quinta a sábado às 20h, hora de início da temporada, e domingo às 18h, hora do fim dela em 20/12. Nenhuma outra fonte da ronda traz os dias. Organizador: órgão público (Município do Rio). Preço não informado.
-- **Adorável Face de Andronieva Petrosa** — A coleta não trouxe o preço. Correção de 26/11: acrescentadas as sessões até 20/12 (quinta a sábado, 20h; domingo, 19h), segundo a página da peça no site do Teatro Poeira; link trocado pela página da peça. A Sympla lista a peça no Teatro Poeira; mantido o Poeirinha, como diz o site do teatro.
-- **A Vida Passou por Aqui** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Dia de Jogo** — A listagem da Sympla não informa preço nem classificação. organizador: Má Companhia De Teatro. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
-- **A Solidão do Feio** — Só a Riotur traz o espetáculo na ronda (não está na agenda do Sesc lida hoje). O fim em 6/12 vem do texto da página da Riotur; a data de estreia não aparece, então listei as sessões de hoje até 6/12. Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
-- **Procura-se Messias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Baby Rei** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte dá só o período (3/12, 20h, a 20/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Matheus Pessanha: Entrelaçando Sambas e Histórias** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
-- **Minha Vó Ri** — Correção de 26/11 com o PDF da Secretaria: preço e classificação. DIVERGÊNCIA de dias e hora: o PDF diz sábados e domingos às 11h; a página da Sympla diz sexta e sábado às 20h e domingo às 19h. Mantive as sessões da Sympla até a confirmação; fonte e link mantidos na Sympla. Organizador: órgão público (Município do Rio).
-- **O que Meu Peito Carrega Sobre Mim** — A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Arriba** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **O Tigre** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 19h30 como fim no dia 6 (talvez o horário de domingo). Gênero não informado; Teatro presumido pelo espaço. A Sympla dá o fim da temporada em 06/12 às 19:30; a última sessão foi ajustada para essa hora. A hora das outras sessões do mesmo dia da semana pode ser a mesma.
-- **Patati Patatá Circo Show** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas).
-- **Matheus Ceará: Desculpa Eu Ter Vindo** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero.
-- **Berlin Kabarett, da Companhia Ensaio Aberto** — Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação.
-- **Yumi Park** — Ficha separada de "Yumi Park – Alma de Artista" (outra sala e outro título na fonte). Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
-- **Diogo Defante: especial de fim de ano** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; Diogo Defante é humorista.
 - **Saúde & Ciências em Jogo** — Aberto a interessados, grátis e sem inscrição prévia, segundo a fonte. Das 8h30 às 16h30 (workshops das 14h às 16h). Fica no campus da Fiocruz em Manguinhos. Classificação não informada. A página traz a etiqueta "Expirado", que parece ser do sistema do site.
 - **Moacyr Luz e Samba do Trabalhador** — A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o número do endereço. Nova data (30/11) com página própria: https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador/3665798 Nova data (7/12) com página própria; o link passou a ser o da próxima roda.
+- **Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB** — Página da Cinemateca do MAM no CCBB. Sala de Cinema 2 (50 lugares). A classificação muda por sessão (livre a 16 anos). Há uma sessão em 10/12 às 17h cujo programa a ronda cortou; não entrou.
+- **Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou** — Estreia adiada pelo CCBB para 5/12 (sábado), por motivo de saúde: saiu a sessão de 4/12. Sessões de 5 a 7/12. Teatro I.
 - **Fera** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período; dias presumidos de quinta a domingo. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Marcos Ariel Trio e convidados** — A listagem da Sympla não informa preço nem classificação. A sessão de 21/12 tem outra página (…/3656469). A fonte não dá o número do endereço nem quem são os convidados.
 - **Carioquinha: Lu Oliveira e Rogério Guimarães** — A fonte não explica as condições da "meia carioca". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
@@ -629,22 +523,34 @@ Regras de curadoria:
 - **XXI Encontro de Escritores e Artistas Indígenas** — A listagem dá início às 9h30 de 10/12 e fim às 17h de 11/12; pus as duas manhãs às 9h30. Programação e preço não informados. Número do endereço pelo conhecimento da redação.
 - **Cláudio Vettori e convidados – Concertos de Natal** — Programa não informado. O roteiro não informa classificação etária nem acessibilidade.
 - **O Menino e o Vento – Cultura Zona Oeste (Uerj Sem Muros)** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Divisão de Teatro da UERJ. Endereço completo do campus (nº 524) não vem da listagem.
+- **Patrulhinha de Natal** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 15h como fim no dia 26. Gênero não informado; Teatro presumido pelo espaço. Não marcado Infantil: a fonte não dá classificação nem público. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). A Sympla dá o fim da temporada em 26/12 às 15:00; a última sessão foi ajustada para essa hora. A hora das outras sessões do mesmo dia da semana pode ser a mesma.
 - **O Auto da Compadecida 2 (sessão na biblioteca, Botafogo)** — Endereço da Biblioteca Machado de Assis (Rua Farani, 53) conferido em matéria do Correio da Manhã de 2024, não na fonte do Sesc. Sessão especial gratuita fora da grade comercial. A fonte cita acessibilidade estrutural só na sessão das 20h.
 - **Quarteto Jequitibá – Série Vitrine Musical UNIRIO** — A listagem da Sympla não informa preço nem classificação. organizador: Sérgio Barrenechea. Organizador: pessoa física ligada à série, não órgão público.
 - **Victor Giudice e a ficção: o insólito que habita o cotidiano – Quinta é Cultura** — A fonte não informa preço nem classificação. Pede inscrição pelo site.
 - **ERICO – Solo de Clarineta** — O site corta a hora de sábado e domingo ("18"); lida como 18h. Sessões montadas pelo período e pelos dias da semana informados. Teatro III do CCBB.
+- **Dia de Jogo** — A listagem da Sympla não informa preço nem classificação. organizador: Má Companhia De Teatro. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
+- **À(e)spera** — Dias pela fonte (quinta a domingo). Preço não informado na listagem.
+- **O Sonho de Ícaro** — A listagem da Sympla não informa preço nem classificação. organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026) e página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Hienas: Uma Comédia Tóxica** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Anselmo Mazzoni** — A fonte só dá o nome; não informa o repertório nem o preço. Organizador: órgão público (Município do Rio).
+- **Brás Cubas (Armazém Companhia de Teatro)** — A listagem da Sympla não informa preço nem classificação. organizador: Espaço Armazém - Fundição Progresso. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
 - **Simplesmente Maysa: homenagem aos 90 anos** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço nem quem canta. Correção de 26/11: no mesmo link, a Sympla passou a dar 10/12, 19h, no lugar de 25/11; tratado como mudança de data (adiamento ou nova data), não como segunda sessão.
+- **Lisa, Lesa & Louca** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 19h, a 20/12); dias presumidos de quinta a domingo, 19h. Gênero não informado; Teatro presumido pelo espaço. Organização independente. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
 - **Praticar o Encontro: Mostra Cenas Curtas** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Tratada como mostra aberta ao público; a fonte não diz se é encerramento de curso.
 - **Andrea Saffirio – piano** — O roteiro não informa classificação etária nem acessibilidade.
 - **O Quebra-Nozes** — A Fever lista sessões só até 22/12; as de 23, 26 e 27/12 vêm do roteiro da Revista CONCERTO (ronda de 25/11), que dá ingressos de R$ 20 a R$ 100. Preço 'a partir de' da Fever (setor e meia não informados). Classificação não informada. A casa exige traje passeio ou esporte fino.
 - **Silvério Pontes e Marcelo Caldi** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria Casa do Choro.
 - **O Nariz** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 18h como fim no dia 20 (talvez o horário de domingo). Organizador: Tamires Nascimento Produções. Gênero não informado; Teatro presumido pelo espaço.
+- **Patati Patatá Circo Show** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas).
+- **Adorável Face de Andronieva Petrosa** — A coleta não trouxe o preço. Correção de 26/11: acrescentadas as sessões até 20/12 (quinta a sábado, 20h; domingo, 19h), segundo a página da peça no site do Teatro Poeira; link trocado pela página da peça. A Sympla lista a peça no Teatro Poeira; mantido o Poeirinha, como diz o site do teatro.
+- **Baby Rei** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte dá só o período (3/12, 20h, a 20/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Djavan – O Musical: Vidas pra contar** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026)).
 - **Yumi Park – Alma de Artista** — Na noite de 25/12 a hora muda para 21h. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Gilsons** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Tiê** — A listagem da Sympla não informa preço nem classificação. Show presumido pelo nome da artista.
+- **O que Meu Peito Carrega Sobre Mim** — A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Matheus Ceará: Desculpa Eu Ter Vindo** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero.
+- **Onde Estão as Pessoas que Você Amou?** — Dias presumidos (temporada sem os dias): quinta a sábado às 20h, hora de início da temporada, e domingo às 18h, hora do fim dela em 20/12. Nenhuma outra fonte da ronda traz os dias. Organizador: órgão público (Município do Rio). Preço não informado.
 - **Tem Culpa Eu? – comédia de improviso investigativo** — A listagem da Sympla não informa preço nem classificação.
 - **Encontro de Corais (Ilha do Governador)** — A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). A fonte não diz quais são os três grupos convidados.
 - **Baile Charme Essência Black** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Casa Carnaval. Número da rua não informado.
@@ -659,9 +565,14 @@ Regras de curadoria:
 - **Orquestra Sinfônica da UFRJ e coros: música de Natal (Sala Cecília)** — Repete em 17/12, de graça, na Igreja de São Francisco de Paula (ficha própria). O roteiro não informa preço, classificação etária nem acessibilidade.
 - **Dança Boba** — Três páginas de venda (11, 12 e 13/12) juntadas; link da primeira. Dança vai em Teatro.
 - **Quarteto Radamés Gnattali – Festival Radamés Gnattali 120** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria Casa do Choro.
+- **Escola do Rock** — A fonte não informa o preço. Correção de 26/11: acrescentadas as sessões até o fim da temporada (13/12), pelo próprio trecho do site (sábados e domingos às 15h; sextas às 19h30 só em 4 e 11/12). A Riotur diz 'Sextas, às 19h30' sem restringir; segui o site do espaço e não pus 27/11.
+- **A Vida Passou por Aqui** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Procura-se Messias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Gilsons** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Stand-up: Wêlson Nunes** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Minha Vó Ri** — Correção de 26/11 com o PDF da Secretaria: preço e classificação. DIVERGÊNCIA de dias e hora: o PDF diz sábados e domingos às 11h; a página da Sympla diz sexta e sábado às 20h e domingo às 19h. Mantive as sessões da Sympla até a confirmação; fonte e link mantidos na Sympla. Organizador: órgão público (Município do Rio).
 - **Cuidado Quando For Falar de Mim** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Berlin Kabarett, da Companhia Ensaio Aberto** — Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação.
 - **Kid Abelha** — Só a Riotur traz o evento com dia e hora; o Visit Rio confirma Kid Abelha na programação da Brava Arena, sem data. Pela regra, sem preço. Bairro igual às outras fichas do local (Gávea; a Riotur diz Lagoa). Classificação não informada.
 - **Eliane Salek canta Elis e Elizeth** — A listagem da Sympla não informa preço nem classificação. Sobrenomes de Elis (Regina) e Elizeth (Cardoso) completados pelo título. A fonte não dá o número do endereço.
 - **MPB Entre Amigos** — A fonte não diz quem toca. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
@@ -669,6 +580,8 @@ Regras de curadoria:
 - **Candlelight: Tributo ao Oasis** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Olhar para Dentro** — A agenda dá só o horário de início (9h) aos sábados listados; não diz até que horas. Endereço do Sesc Madureira completado pela redação.
 - **Uma Árvore para o Natal** — A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). A fonte não diz o formato (contação ou teatro); área Infantil pelo horário e pela classificação livre.
+- **Dingo Béu e o Elfo Maluco** — Preço não informado. Link: página do evento na venda oficial (Ingresso.com).
+- **Festival Contarolando Histórias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Feijoada da Mangueira com Leci Brandão** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria escola.
 - **Cineclube Adélia Sampaio** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não informa o filme.
 - **Encontro com a Escritora Ana Maria Gonçalves** — Grátis. A fonte não diz se é preciso inscrição.
@@ -676,6 +589,7 @@ Regras de curadoria:
 - **Já Quero Esse Pagode – FM O Dia no Renascença** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Atrações não informadas.
 - **Canela de Velho no Quintal de Benfica: homenagem a Oxum** — A listagem da Sympla não informa preço nem classificação. Organização independente. A fonte não diz o formato; 'roda' é suposição pelo nome do grupo.
 - **Pagode com Molho** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca.
+- **Cadê o Sobrevento?** — Ronda de 26/11: novas sessões em 5, 6, 12 e 13/12. Para essas a agenda não informa o preço; o preço da ficha (R$ 20, meia R$ 10) é o das sessões de novembro. A sessão de 22/11 (a única com Libras) já passou e saiu. Classificação livre. O Sesc ainda não informou o preço das sessões de dezembro; mantido o de novembro.
 - **Cores Sonoras** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; Música presumida pelo título.
 - **Cidade do Encanto – Palco Praya CCBB** — O resumo da página diz classificação livre e o bloco de serviço diz 18 anos: ficou 18, do serviço. Evento patrocinado por marca de cerveja; a ficha cobre só o palco do CCBB (o festival tem outros dois endereços).
 - **Mesmo Rio** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
@@ -699,6 +613,7 @@ Regras de curadoria:
 - **Orquestra Petrobras Sinfônica – Festival Radamés Gnattali 120 anos** — O roteiro não informa preço, classificação etária nem acessibilidade.
 - **Um Ano de Pagode da Gigi** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem atrações. Organizador: produtora particular (não é o museu). Horário de 12h às 22h pela listagem.
 - **Quintal da Piedade – 5ª edição: A Paz** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço (só "Rua Bernardo") nem quem toca. Vai até as 22h.
+- **Puro Suco do Samba** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca. Não confundir com a festa "Puro Suco – Brasil em Estado de Festa", na Praça XV.
 - **Nosso Pagode no Terraço da Vila** — Duas páginas na Sympla (uma por data); o link é o da primeira. A do dia 13 é https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3669888. Preço e classificação não informados.
 - **Canela de Velho** — A listagem da Sympla não informa preço nem classificação. organizador: Canela de Velho. A fonte não diz o gênero; Música presumida (o Tia Doca é espaço de samba). Organizador: o próprio grupo. A fonte não dá o número do endereço.
 - **Candlelight: Vivaldi, As Quatro Estações** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos; 'quarteto de cordas' é o formato da série. Sessão de 24/1 fora da janela.
@@ -870,7 +785,6 @@ Regras de curadoria:
 - **Ana Carolina: 25 Anas** — Só a Uhuu tem o evento. Hora do show prevista (23h); a casa abre às 20h. O menor preço pode ser meia-entrada; o maior é de setor especial.
 - **Candlelight: O Senhor dos Anéis** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação e acessibilidade não informadas. Sessões de 26/2 fora da janela.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Os Demônios** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Alucinação** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -957,7 +871,6 @@ Regras de curadoria:
 - **As Dez Vantagens De Morrer Depois De Você** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Assalto À Brasileira** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna - Parte 2 (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1077,7 +990,6 @@ Regras de curadoria:
 - **A Paixão De Cristo (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Dona Onete - Meu Coração Neste Pedacinho Aqui** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna - Parte 2 (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1132,14 +1044,12 @@ Regras de curadoria:
 - **A Ceia Dos Acusados** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Terra Do Meu Pai** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Vida De Brian** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **As Crianças Estão Bem** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Batman, O Retorno** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Brazil, O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Contos Paralelos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Milagre Na Rua 34** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1153,7 +1063,6 @@ Regras de curadoria:
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Ceia Dos Acusados** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **A General** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Terra Do Meu Pai** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Vida De Brian** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Anastasia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1161,12 +1070,10 @@ Regras de curadoria:
 - **Batman, O Retorno** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Brazil, O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Contos Paralelos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Cronos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **De Férias De Pijama** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Fogaréu** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Josephine - Fragmentos De Um Crime** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Leviticus: Ritual De Sangue** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Milagre Na Rua 34** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1234,7 +1141,6 @@ Regras de curadoria:
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **O Nascimento De Cristo: Zero D.C** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Pecadora** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1248,7 +1154,6 @@ Regras de curadoria:
 - **Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **O Gatola Da Cartola** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1263,7 +1168,6 @@ Regras de curadoria:
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Godzilla Minus Zero** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Noite Ainda Mais Infeliz** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1283,7 +1187,6 @@ Regras de curadoria:
 - **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **O Gatola Da Cartola** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1351,7 +1254,6 @@ Regras de curadoria:
 - **Eu Vou Ter Saudades De Você** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna - Parte 2 (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1369,8 +1271,6 @@ Regras de curadoria:
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Amadeo E O Hipotético Mundo Novo** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna - Parte 2 (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1379,7 +1279,6 @@ Regras de curadoria:
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Noite Ainda Mais Infeliz** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **O Nascimento De Cristo: Zero D.C** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Paris Opera Ballet Swan Lake** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Pecadora** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1388,13 +1287,10 @@ Regras de curadoria:
 - **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna - Parte 2 (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Noite Ainda Mais Infeliz** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1408,10 +1304,7 @@ Regras de curadoria:
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Noite Ainda Mais Infeliz** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **O Nascimento De Cristo: Zero D.C** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.

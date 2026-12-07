@@ -1,20 +1,6 @@
 {
  "criterios_versao": "2026-11-15",
  "dias": {
-  "2026-12-06": [
-   {
-    "id": "f-cb7d616a7a",
-    "porque": "Caetano Veloso, Paralamas e Pepeu Gomes no mesmo palco, no encerramento do festival."
-   },
-   {
-    "id": "f-e300ee9c73",
-    "porque": "Samba na quadra da Estação Primeira de Mangueira, num domingo à tarde."
-   },
-   {
-    "id": "f-913b8130f3",
-    "porque": "A Armazém, uma das companhias mais importantes do país, leva Machado de Assis ao palco da Fundição."
-   }
-  ],
   "2026-12-07": [
    {
     "id": "f-54fb9840fe",
@@ -802,13 +788,6 @@
   {
    "id": "f-2fe5076eff",
    "porque": "Péricles, o \"Rei da Voz\", em noite única na Fundição, casa onde já gravou audiovisual."
-  },
-  {
-   "titulo": "Clássicos do Brasil",
-   "ids": [
-    "f-cb7d616a7a"
-   ],
-   "porque": "Quatro noites na Marina da Glória, com três grandes nomes em cada, de Bethânia e Alceu a Caetano e Paralamas: a venda já vai no sexto lote."
   },
   {
    "id": "f-8d65ee0c8a",

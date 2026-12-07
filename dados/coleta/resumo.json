@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-06 05:59 UTC",
- "segundos": 201,
+ "feito_em": "2026-12-07 06:12 UTC",
+ "segundos": 208,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 31353,
+   "caracteres": 31361,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -168,7 +168,7 @@
     "feed (20 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 8452,
+   "caracteres": 8464,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -203,7 +203,7 @@
    "degraus": [
     "texto de 22 página(s)"
    ],
-   "caracteres": 71928,
+   "caracteres": 71971,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -229,7 +229,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 232,
+   "mencoes_de_data": 230,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -340,7 +340,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 39041,
+   "caracteres": 39171,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -357,7 +357,7 @@
     "http://www.abi.org.br/institucional/direcao/conselho-fiscal/",
     "http://www.abi.org.br/institucional/direcao/comissoes/"
    ],
-   "mencoes_de_data": 14,
+   "mencoes_de_data": 15,
    "situacao": "coletada",
    "arquivo": "F028.txt"
   },
@@ -423,12 +423,12 @@
     "feed (3 itens)",
     "texto de 1 página(s)"
    ],
-   "caracteres": 3408,
+   "caracteres": 1574,
    "url_final": "https://www.d-edge.com.br/",
    "paginas": [
     "https://www.d-edge.com.br/"
    ],
-   "mencoes_de_data": 2,
+   "mencoes_de_data": 1,
    "situacao": "coletada",
    "arquivo": "F031.txt"
   },
@@ -457,7 +457,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28767,
+   "caracteres": 28657,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -475,7 +475,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 235,
+   "mencoes_de_data": 231,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -504,7 +504,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 28182,
+   "caracteres": 28106,
    "url_final": "https://liesa.com.br/noticias/",
    "paginas": [
     "https://liesa.com.br/noticias/",
@@ -559,13 +559,14 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 11 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 27152,
+   "caracteres": 29575,
    "url_final": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
    "paginas": [
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias",
+    "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/agenda-de-autoridades",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/programa-de-gestao-e-desempenho-do-ibram",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades",
@@ -576,7 +577,7 @@
     "https://www.gov.br/museus/pt-br/museus-ibram/museu-regional-de-caete/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias/escultura-de-auguste-rodin-volta-a-ser-exibida-no-museu-nacional-de-belas-artes"
    ],
-   "mencoes_de_data": 56,
+   "mencoes_de_data": 61,
    "situacao": "coletada",
    "arquivo": "F045.txt"
   },
@@ -810,10 +811,9 @@
     "Zona Sul"
    ],
    "degraus": [
-    "feed (1 itens)",
     "texto de 12 página(s)"
    ],
-   "caracteres": 88038,
+   "caracteres": 87638,
    "url_final": "https://www.anitaschwartz.com.br/",
    "paginas": [
     "https://www.anitaschwartz.com.br/",
@@ -877,12 +877,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 3271,
+   "caracteres": 3122,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 70,
+   "mencoes_de_data": 66,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -1039,12 +1039,13 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 50884,
+   "caracteres": 51926,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/640?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/638?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR",
@@ -1052,10 +1053,9 @@
     "https://casarobertomarinho.org.br/acontece/635?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/634?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/633?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/632?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/630?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/632?locale=pt-BR"
    ],
-   "mencoes_de_data": 679,
+   "mencoes_de_data": 680,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1146,14 +1146,14 @@
    "degraus": [
     "texto de 3 página(s)"
    ],
-   "caracteres": 11836,
+   "caracteres": 10588,
    "url_final": "https://ecovillarihappy.com.br",
    "paginas": [
     "https://ecovillarihappy.com.br",
     "https://ecovillarihappy.com.br/programacao/",
     "https://ecovillarihappy.com.br/realize-seu-evento/"
    ],
-   "mencoes_de_data": 52,
+   "mencoes_de_data": 49,
    "situacao": "coletada",
    "arquivo": "F084.txt"
   },
@@ -1270,7 +1270,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 37205,
+   "caracteres": 36789,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1288,7 +1288,7 @@
     "https://grupoestacao.com.br/filme/os-demonios-relancamento/",
     "https://grupoestacao.com.br/filme/uma-em-mil/"
    ],
-   "mencoes_de_data": 145,
+   "mencoes_de_data": 130,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1306,7 +1306,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 70084,
+   "caracteres": 70035,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1337,9 +1337,20 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 4 página(s)"
+   ],
+   "caracteres": 6009,
+   "url_final": "https://www.gov.br/jbrj/pt-br",
+   "paginas": [
+    "https://www.gov.br/jbrj/pt-br",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
+    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
+   ],
+   "mencoes_de_data": 16,
+   "situacao": "coletada",
+   "arquivo": "F093.txt"
   },
   {
    "ids": [
@@ -1786,7 +1797,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 34370,
+   "caracteres": 34379,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1831,13 +1842,13 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 6668,
+   "caracteres": 6184,
    "url_final": "https://espacohall.com.br",
    "paginas": [
     "https://espacohall.com.br",
     "https://espacohall.com.br/agenda/"
    ],
-   "mencoes_de_data": 23,
+   "mencoes_de_data": 19,
    "situacao": "coletada",
    "arquivo": "F133.txt"
   },
@@ -1998,9 +2009,30 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "degraus": [
+    "feed (10 itens)",
+    "feed (10 itens)",
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 55501,
+   "url_final": "https://www.uerj.br",
+   "paginas": [
+    "https://www.uerj.br",
+    "https://www.uerj.br/toda-agenda/",
+    "https://www.uerj.br/a-uerj/a-universidade/",
+    "https://www.uerj.br/a-uerj/institucional/",
+    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
+    "https://www.uerj.br/ensino/ensino-na-uerj/",
+    "https://www.uerj.br/ensino/cursos-de-graduacao/",
+    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
+    "https://www.uerj.br/ensino/educacao-basica/",
+    "https://www.uerj.br/ensino/ensino-a-distancia/",
+    "https://www.uerj.br/ensino/estude-na-uerj/",
+    "https://www.uerj.br/ensino/departamentos/"
+   ],
+   "mencoes_de_data": 25,
+   "situacao": "coletada",
+   "arquivo": "F152.txt"
   },
   {
    "ids": [
@@ -2129,7 +2161,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 52748,
+   "caracteres": 51375,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2183,7 +2215,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "ids": [
@@ -2364,13 +2396,13 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 12276,
+   "caracteres": 225,
    "url_final": "https://www.galeriamovimento.com.br/exposicoes",
    "paginas": [
     "https://www.galeriamovimento.com.br/exposicoes"
    ],
-   "mencoes_de_data": 9,
-   "situacao": "coletada",
+   "mencoes_de_data": 0,
+   "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
    "arquivo": "F280.txt"
   },
   {
@@ -2412,7 +2444,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5281,
+   "caracteres": 5273,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
