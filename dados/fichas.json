@@ -7724,6 +7724,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-30",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Teatro para Bebês: Ninho Musical",
+   "areas": [
+    "Infantil"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo musical para bebês no Teatro Clara Nunes, na Gávea.",
+   "link": "https://bileto.sympla.com.br/event/123142",
+   "trecho_fonte": "2027-01-30 11:00 até 2027-01-30 11:00 | TEATRO PARA BEBÊS - NINHO MUSICAL | Teatro Clara Nunes, Rua Marquês de São Vicente,52 - Loja 370 | organizador: Teatro Clara Nunes",
+   "id": "f-0f010d464c",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "20:00"
     }
@@ -8285,6 +8318,55 @@
    "trecho_fonte": "30 / nov || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-153694e465",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Musical Etc e Tal...",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Cândido Mendes",
+   "endereco": "Rua Joana Angélica, 63",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "O \"Musical Etc e Tal...\" faz temporada curta no Teatro Cândido Mendes, em Ipanema, de 9 a 16 de janeiro, à tarde.",
+   "link": "https://bileto.sympla.com.br/event/131202",
+   "trecho_fonte": "2027-01-09 15:00 até 2027-01-16 17:00 | Musical Etc e Tal... | Teatro Cândido Mendes, Rua Joana Angélica , 63 | organizador: PAR TEATROS",
+   "id": "f-15772e4709",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -10292,6 +10374,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Marquei 'na rua' porque o baile acontece sob o viaduto, espaço aberto.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Baile Charme do Viaduto de Madureira: último do ano",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "local": "Viaduto de Madureira",
+   "endereco": "Rua Carvalho de Souza",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Última edição de 2026 do Baile Charme do Viaduto de Madureira, embaixo do viaduto, da noite de sábado até as 5h.",
+   "link": "https://www.sympla.com.br/evento/ultimo-do-ano-2026-baile-charme-do-viaduto-de-madureira/3675122",
+   "trecho_fonte": "2026-12-26 22:00 até 2026-12-27 05:00 | Último do Ano 2026 - Baile Charme do Viaduto de Madureira | Viaduto de Madureira, Rua Carvalho de Souza Madureira | organizador: Viaduto de Madureira",
+   "id": "f-2b386e182f",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-27",
      "hora": "19:00"
     }
@@ -11596,6 +11712,39 @@
    "trecho_fonte": "Arena Cultural Abelardo Barbosa - Chacrinha Rua Soldado Eliseu Hipólito s/nº, Pedra de Guaratiba [...] Sarau “Herdeiros da Nossa História” Sábado (28/11), às 17h. Grátis. 12 anos",
    "id": "f-349a24b226",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Zé Renato e Conexão Rio: NewTom",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Zé Renato e Conexão Rio visitam o repertório de Newton Mendonça e Tom Jobim no show \"NewTom\".",
+   "link": "https://bileto.sympla.com.br/event/127835",
+   "trecho_fonte": "2027-01-09 21:00 até 2027-01-09 21:00 | Zé Renato e Conexão Rio: NewTom- Uma visita ao repertório de Newton Mendonça e Tom Jobim | Manouche, R. Jardim Botânico,983 | organizador: MIRANDA RESTAURANTE E EVENTOS",
+   "id": "f-35140a47c3",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -13337,6 +13486,39 @@
    "trecho_fonte": "2027-01-16 20:30 até 2027-01-16 20:30 | SEM FILTRO - MARCELO DUQUE | Areninha Cultural Municipal Jacob do Bandolim, Praça do Barro Vermelho  | organizador: Município de Rio de Janeiro - Areninha Cultural Municipal Jacob do Bandolim | https://bileto.sympla.com.br/event/129272",
    "id": "f-47a736f90a",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. O gênero (comédia) foi deduzido do título; elenco não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Minha Kueca Ama Kalcinha",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Cândido Mendes",
+   "endereco": "Rua Joana Angélica, 63",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "O espetáculo \"Minha Kueca Ama Kalcinha\" tem sessão no Teatro Cândido Mendes, em Ipanema.",
+   "link": "https://bileto.sympla.com.br/event/129167",
+   "trecho_fonte": "2026-12-18 20:00 até 2026-12-18 20:00 | Minha Kueca Ama Kalcinha | Teatro Cândido Mendes, Rua Joana Angélica , 63 | organizador: PAR TEATROS",
+   "id": "f-47ad45ff6b",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -15243,6 +15425,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-13",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Número do endereço e atrações não informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Samba do Embalo: estreia",
+   "areas": [
+    "Música"
+   ],
+   "local": "Ponto de Cultura Embalo do Engenho Novo",
+   "endereco": "Rua Vinte e Quatro de Maio",
+   "bairro": "Engenho Novo",
+   "regiao": "Zona Norte",
+   "sinopse": "Estreia do Samba do Embalo, roda no Ponto de Cultura Embalo do Engenho Novo, das 15h às 22h.",
+   "link": "https://www.sympla.com.br/evento/samba-do-embalo-estreia/3672010",
+   "trecho_fonte": "2026-12-13 15:00 até 2026-12-13 22:00 | SAMBA DO EMBALO - ESTRÉIA | Ponto de Cultura Embalo do Engenho Novo, Rua Vinte e Quatro de Maio Engenho Novo | organizador: Flavio Viana",
+   "id": "f-5c524c24be",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-06",
      "hora": "19:00"
     }
@@ -15509,6 +15724,99 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-07",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A última sessão aparece às 19h ; pus os domingos às 19h. A listagem da Sympla não informa preço nem classificação. Organizador: órgão público. A fonte só dá o título. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Adulto",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Espaço Cultural Sérgio Porto",
+   "endereco": "Rua Visconde de Silva, ao lado do nº 292",
+   "bairro": "Humaitá",
+   "regiao": "Zona Sul",
+   "sinopse": "O espetáculo \"Adulto\" faz temporada no Espaço Cultural Sérgio Porto, no Humaitá, de 7 a 31 de janeiro.",
+   "link": "https://bileto.sympla.com.br/event/131174",
+   "trecho_fonte": "2027-01-07 20:00 até 2027-01-31 19:00 | ADULTO | Espaço Cultural Municipal Sérgio Porto - CTPT, Rua Visconde de Silva s/n,0 | organizador: Município do Rio de Janeiro - Espaço Cultural Sergio Porto",
+   "id": "f-5f1f00e0cc",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-11",
      "hora": "20:00"
     }
@@ -15537,6 +15845,39 @@
    "trecho_fonte": "2027-01-11 20:00 até 2027-02-15 20:00 | Nany (En)canta | Teatro Claro MAIS RJ | Espetáculo | de R$ 25,00 a R$ 140,00 (o menor pode ser meia) | classificação: 14 Anos | TEMPORADA: a listagem só dá a primeira e a última apresentação || TEMPORADA: a listagem só dá a primeira e a última apresentação || NANY (EN)CANTA é um projeto musical protagonizado por Nany People || A cada edição, Nany recebe artistas convidados || o projeto terá apresentações mensais",
    "id": "f-5fdc8179d2",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Nilze Carvalho: Nos Combates da Vida",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Nilze Carvalho apresenta o show \"Nos Combates da Vida\" no Manouche, no Jardim Botânico.",
+   "link": "https://bileto.sympla.com.br/event/131195",
+   "trecho_fonte": "2027-01-20 20:00 até 2027-01-20 20:00 | Nilze Carvalho  'Nos combates da vida' | Manouche, R. Jardim Botânico,983 | organizador: MIRANDA RESTAURANTE E EVENTOS",
+   "id": "f-60dff9236a",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -16997,6 +17338,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Gênero não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Isabella Marano em Filho da Mãe",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Miguel Falabella (Norte Shopping)",
+   "endereco": "Av. Dom Hélder Câmara, 5.474",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Isabella Marano apresenta \"Filho da Mãe\" no Teatro Miguel Falabella, no Norte Shopping.",
+   "link": "https://bileto.sympla.com.br/event/130131",
+   "trecho_fonte": "2027-01-09 19:00 até 2027-01-09 19:00 | ISABELLA MARANO em FILHO DA MÂE | Teatro Miguel Falabella, Norte Shopping - Av. Dom Hélder Câmara, 5474 | organizador: Teatro Miguel Falabella",
+   "id": "f-73dd77b7f7",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "21:00"
     },
@@ -17207,6 +17581,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-21",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Theo Bial: da Bossa ao Samba",
+   "areas": [
+    "Música"
+   ],
+   "local": "Dolores Club",
+   "endereco": "Rua do Lavradio, 10",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Theo Bial apresenta um repertório que vai da bossa nova ao samba no Dolores Club, na Rua do Lavradio.",
+   "link": "https://bileto.sympla.com.br/event/131147",
+   "trecho_fonte": "2027-01-21 19:00 até 2027-01-21 19:00 | THEO BIAL  DA BOSSA AO SAMBA  21.01 | Dolores Club, R. do Lavradio, 10 | organizador: Rio Scenarium (taxa)",
+   "id": "f-767a0fca3d",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "20:00"
     },
@@ -17387,6 +17794,79 @@
    "trecho_fonte": "2027-01-29 19:00 até 2027-01-29 19:00 | CANTO DE RAINHA - HOMENAGEM À DONA IVONE LARA | Areninha Cultural Gilberto Gil, Av. Marechal Fontenele, 5000 | organizador: Município de Rio de Janeiro - Areninha Cultural Gilberto Gil",
    "id": "f-77c86bb6c0",
    "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A última sessão aparece às 18h ; pus os domingos às 18h. A listagem da Sympla não informa preço nem classificação. Número do endereço e bairro não informados: pus Santa Teresa pela rua.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Como Sobreviver a uma Comédia Romântica",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Sede Cia dos Atores",
+   "endereco": "Rua Manuel Carneiro",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "A peça \"Como Sobreviver a uma Comédia Romântica\" faz temporada no Teatro Sede Cia dos Atores, em Santa Teresa, de 8 a 24 de janeiro.",
+   "link": "https://www.sympla.com.br/evento/como-sobreviver-a-uma-comedia-romantica-rio-de-janeiro/3671252",
+   "trecho_fonte": "2027-01-08 20:00 até 2027-01-24 18:00 | COMO SOBREVIVER A UMA COMÉDIA ROMÂNTICA - RIO DE JANEIRO | Teatro Sede Cia dos Atores, Rua Manuel Carneiro | organizador: Xodó Produções",
+   "id": "f-77f5090c12",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -19128,6 +19608,51 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Vestido de Noiva – A Genealogia do Ódio",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Henriqueta Brieba (Tijuca Tênis Clube)",
+   "endereco": "Rua Conde de Bonfim",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "O espetáculo \"Vestido de Noiva – A Genealogia do Ódio\" faz temporada curta no Teatro Henriqueta Brieba, na Tijuca, até 22 de dezembro.",
+   "link": "https://www.sympla.com.br/evento/vestido-de-noiva-a-genealogia-do-odio/3677000",
+   "trecho_fonte": "2026-12-17 20:00 até 2026-12-22 20:00 | Vestido de Noiva - A Genealogia do Ódio | Teatro Henriqueta Brieba, Rua Conde de Bonfim Tijuca | organizador: LaborArte Produções",
+   "id": "f-8a5175284c",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "18:00"
     },
@@ -20193,6 +20718,39 @@
    "trecho_fonte": "2026-11-25 19:00 até 2026-11-25 20:00 | Orquestra Furiosa Portátil - Temporada 2026 - Cristovão Bastos 80 anos - Casa do Choro | Rua da Carioca, 38, Rua da Carioca Centro | organizador: Casa do Choro | https://www.sympla.com.br/evento/orquestra-furiosa-portatil-temporada-2026-cristovao-bastos-80-anos-casa-do-choro/3621204 || 2026-11-26 19:00 até 2026-11-26 20:00 | Orquestra Furiosa Portátil - Temporada 2026 - Cristovão Bastos 80 anos - Casa do Choro",
    "id": "f-9253f75471",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Endereço igual ao das outras fichas do Passeio Público. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Palma di Mão: Ramon Ramos e convidados",
+   "areas": [
+    "Música"
+   ],
+   "local": "Passeio Público",
+   "endereco": "Passeio Público",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Ramon Ramos e convidados comandam a noite Palma di Mão, do Samba do Passeio, no Passeio Público, na Lapa.",
+   "link": "https://www.sympla.com.br/evento/palma-di-mao-ramon-ramos-convidados-lapa/3675263",
+   "trecho_fonte": "2026-12-18 19:00 até 2026-12-19 02:00 | PALMA DI MÃO - RAMON RAMOS & CONVIDADOS - LAPA | Passeio Público - Lapa, Rua do Passeio Lapa | organizador: Samba do Passeio",
+   "id": "f-92543c7932",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -22479,6 +23037,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-02-04",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Mulheres de Chico no baile \"Noite dos Mascarados\"",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Mulheres de Chico comandam o baile \"Noite dos Mascarados\" no Teatro Rival, na Cinelândia.",
+   "link": "https://bileto.sympla.com.br/event/130809",
+   "trecho_fonte": "2027-02-04 19:30 até 2027-02-04 19:30 | MULHERES DE CHICO NO BAILE “NOITE DOS MASCARADOS” | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo | organizador: TEATRO RIVAL",
+   "id": "f-a92a19f25d",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-02",
      "hora": "19:30"
     }
@@ -23536,6 +24127,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Número do endereço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Pagode do Feijão: Veste Branco, o último do ano",
+   "areas": [
+    "Música"
+   ],
+   "local": "Armazém do Patriarca",
+   "endereco": "Rua Agostinho Barbalho",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "O Pagode do Feijão faz sua última roda do ano, com o tema Veste Branco, no Armazém do Patriarca, em Madureira.",
+   "link": "https://www.sympla.com.br/evento/pagode-do-feijao-veste-branco-o-ultimo-do-ano/3676540",
+   "trecho_fonte": "2026-12-26 22:00 até 2026-12-27 03:00 | PAGODE DO FEIJÃO  VESTE BRANCO | O ÚLTIMO DO ANO | Armazém do Patriarca, Rua Agostinho Barbalho Madureira | organizador: Pagode do Feijão",
+   "id": "f-b410f180eb",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-25",
      "hora": "17:00"
     },
@@ -24048,6 +24672,55 @@
    "trecho_fonte": "2026-12-04 20:00 até 2026-12-04 21:30 | ESGOTADO - Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 04 de dezembro | Armazém da Utopia, Avenida Rodrigues Alves Gambôa | organizador: ARMAZÉM DA UTOPIA || [...] 2027-01-29 20:00 até 2027-01-29 21:30 | Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 29 de janeiro",
    "id": "f-b954da38f8",
    "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Não está claro se é para crianças.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "A Menina que Não Falava",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Cândido Mendes",
+   "endereco": "Rua Joana Angélica, 63",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "\"A Menina que Não Falava\" faz temporada curta no Teatro Cândido Mendes, em Ipanema, de 23 a 30 de janeiro.",
+   "link": "https://bileto.sympla.com.br/event/131204",
+   "trecho_fonte": "2027-01-23 17:00 até 2027-01-30 17:00 | A Menina que Não Falava | Teatro Cândido Mendes, Rua Joana Angélica , 63 | organizador: PAR TEATROS",
+   "id": "f-b9a4bd7cae",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -25359,6 +26032,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Mais do Mesmo: tributo à Legião Urbana",
+   "areas": [
+    "Música"
+   ],
+   "local": "Dolores Club",
+   "endereco": "Rua do Lavradio, 10",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mais do Mesmo faz um tributo à Legião Urbana no Dolores Club, na Rua do Lavradio.",
+   "link": "https://bileto.sympla.com.br/event/131138",
+   "trecho_fonte": "2027-01-23 19:00 até 2027-01-23 19:00 | MAIS DO MESMO - TRIBUTO A LEGIÃO URBANA  23.01 | Dolores Club, R. do Lavradio, 10 | organizador: Rio Scenarium (taxa)",
+   "id": "f-c9db000149",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-20",
      "hora": "15:00"
     }
@@ -26374,6 +27080,59 @@
    "trecho_fonte": "A partir de R$ 80,00 Sábado - 28 | NOVEMBRO 21h30 18 anos || Jorge Vercillo esgota sua apresentação de outubro e abre show extra com a apresentação final da turnê “JV30 Parte II – Mais um final feliz”. [...] Jorge Vercillo celebra seus 30 anos de carreira e encerra a Tour do espetáculo.",
    "id": "f-d0c27e184b",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Organizador: órgão público. A fonte só dá o título; tratei como espetáculo teatral pelo espaço. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Tebas Iguaçu",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Municipal Gonzaguinha",
+   "endereco": "Rua Benedito Hipólito, 125",
+   "bairro": "Praça XI",
+   "regiao": "Centro",
+   "sinopse": "\"Tebas Iguaçu\" faz temporada no Teatro Municipal Gonzaguinha, na Praça XI, de 7 a 15 de janeiro.",
+   "link": "https://bileto.sympla.com.br/event/131219",
+   "trecho_fonte": "2027-01-07 19:00 até 2027-01-15 19:00 | TEBAS IGUAÇU | Teatro Municipal Gonzaguinha, R. Benedito Hipólito, 125 | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO GONZAGUINHA",
+   "id": "f-d1028017d3",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -27756,6 +28515,91 @@
    "trecho_fonte": "2026-12-01 20:00 até 2026-12-01 20:00 | Terças no Ipanema - João Nabuco | Teatro Municipal Ipanema Rubens Corrêa, Rua Prudente de Morais, 824  | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO IPANEMA | https://bileto.sympla.com.br/event/130585",
    "id": "f-dc32fb1c6e",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Fantasy – Uma Viagem Musical",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "O musical \"Fantasy – Uma Viagem Musical\" faz temporada de tarde no Teatro Clara Nunes, na Gávea, de 9 a 31 de janeiro.",
+   "link": "https://bileto.sympla.com.br/event/121728",
+   "trecho_fonte": "2027-01-09 15:30 até 2027-01-31 15:30 | FANTASY - UMA VIAGEM MUSICAL | Teatro Clara Nunes, Rua Marquês de São Vicente,52 - Loja 370 | organizador: Teatro Clara Nunes",
+   "id": "f-dc378f41e7",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -29775,6 +30619,39 @@
    "id": "f-ef4b37b8ed",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Número do endereço não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Samba do Pasmado com Marquinhos Sensação",
+   "areas": [
+    "Música"
+   ],
+   "local": "Pasmado",
+   "endereco": "Praça Engenheiro Bernardo Saião",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba do Pasmado com Marquinhos Sensação, em Botafogo, das 15h às 22h.",
+   "link": "https://www.sympla.com.br/evento/samba-do-pasmado-com-marquinhos-sensacao/3674607",
+   "trecho_fonte": "2026-12-12 15:00 até 2026-12-12 22:00 | Samba do Pasmado com Marquinhos Sensação | Pasmado, Praça Engenheiro Bernardo Saião Botafogo | organizador: Hard Ent.",
+   "id": "f-efaa527f8d",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,

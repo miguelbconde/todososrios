@@ -485,6 +485,36 @@
    "titulo": "Samba e Pagode Festival (Mocidade, 20/1), Notas e Vozes (Theatro Municipal, 7/12), Encontro com a Música Brasileira (Sala Mário Tavares, 10/12), ensaios do Salgueiro, ensaios técnicos do Carnaval (janeiro)",
    "data": "2026-12-07",
    "motivo": "confirmar hora e fonte oficial"
+  },
+  {
+   "fonte": "FPLAT_bilheteriadigital",
+   "titulo": "SSL World Cup na Marina da Glória: Paulinho Moska (11/12), Monobloco (12/12), Samuel Rosa e Toni Garrido (13/12), grátis",
+   "data": "2026-12-11",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Manouche: Liz Rosa (21/1), Arsonicas + Gustavo Benjão & Marcelo Callado (27/1), Quartetinho Beth Carvalho em Jazz (4/2)",
+   "data": "2027-01-21",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Areninhas e arenas: Bangu Geek (Hermeto Pascoal, 17/1), Festa Arena Flash Back (23/1) e Bloquinho Seu Tom (30/1) na Jacob do Bandolim, Charminho de Sexta (16/12, cai numa quarta), Tiago Santinelli (20/12), Coro Bloco (Hélio Oiticica, 11/12), Exercícios para inventar mundos (Jovelina, 19/12)",
+   "data": "2026-12-11",
+   "motivo": "não deu tempo / a fonte só dá o título"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Rodas e festas com período sem os dias: Samba da Barão, Roda do Bom Gosto (Renascença), Orla Festival Botafogo, Encontro NHZ (Carlos Zéfiro), Nosso Natal no Downtown; e Golden Boys (Vanucci, 22/12), Bloco Tô de Rolé (31/1), Moenda Velha, Sambotica, Kwanzaa Alagbara",
+   "data": "2026-12-12",
+   "motivo": "dias não informados ou não deu tempo"
+  },
+  {
+   "fonte": "FAGENDA_riotur / FAGENDA_visitrio",
+   "titulo": "Riotur: TEM com Rodrigo Santos (MIS, 12/12), Carol Biazin (Fundição, 12/12), Noites de Verão com Blitz e Nenhum de Nós (Morro da Urca, 12 e 19/12); Visit Rio: desfiles da Sapucaí (fev.)",
+   "data": "2026-12-12",
+   "motivo": "não deu tempo"
   }
  ]
 }
