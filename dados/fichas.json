@@ -8843,6 +8843,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-10",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur dá os fatos na ronda. Hora = abertura dos portões. A Riotur diz 'a partir de R$95', mas o protocolo pede confirmação do preço da Riotur: deixei sem preço. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Prainha com Ferrugem",
+   "areas": [
+    "Música"
+   ],
+   "local": "Riocentro",
+   "endereco": "Avenida Salvador Allende, 6555",
+   "bairro": "Barra Olímpica",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Ferrugem leva o evento Prainha ao Riocentro, na Barra Olímpica, com abertura dos portões às 14h.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/prainha-com-ferrugem-2027-riocentro/",
+   "trecho_fonte": "datas citadas: 2027-01-10 | Prainha com Ferrugem no Riocentro | serviço segundo a Riotur: Local: Riocentro Endereço: Avenida Salvador Allende, 6555 – Barra Olímpica Abertura dos portões: 14h",
+   "id": "f-19c782114d",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-06",
      "hora": "11:00"
     }
@@ -9335,6 +9368,39 @@
    "trecho_fonte": "2026-11-20 21:00 até 2026-12-06 19:30 | O TIGRE | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371  | organizador: Teatro Vanucci | https://bileto.sympla.com.br/event/127654",
    "id": "f-1fcc3e695b",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "de R$ 50 a R$ 100 (o menor pode ser meia-entrada)",
+   "preco_min": 50,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Acesso para cadeirantes pela lateral da plateia; balcão só por escadas",
+   "na_rua": false,
+   "nota_redacao": "A inteira não aparece separada na fonte. Acesso ao balcão só por escadas, segundo a página.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Brincando com Bento e Totó: Especial de Carnaval",
+   "areas": [
+    "Infantil"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "sinopse": "Musical interativo com Bento, Totó e sua turma, com canções como \"Funk do Patinho\" e temas como amizade, alimentação e meio ambiente. Duração de 60 minutos.",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/bento-e-toto-especial-de-carnaval-17214",
+   "trecho_fonte": "2027-01-24 15:00 até 2027-01-24 15:00 | Bento e Totó Especial de Carnaval | Teatro Bangu Shopping | Família / Infantil | de R$ 50,00 a R$ 100,00 (o menor pode ser meia) | classificação: Livre || Brincando com Bento e Totó é um musical interativo [...] Com temas essenciais como amizade, bons hábitos alimentares e preservação do meio ambiente [...] ''Funk do Patinho'' [...] DURAÇÃO APROXIMADA: 60 minutos",
+   "id": "f-200c1f3572",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -10288,6 +10354,80 @@
    "trecho_fonte": "2026-12-03 14:00 até 2026-12-03 16:00 | Roda de Conversa Memórias tecidas com o Nosso Sagrado – o processo de restauro das peças têxteis | Museu de Folclore Edison Carneiro, Rua do Catete Catete | organizador: Museu de Folclore Edison Carneiro",
    "id": "f-2bec8c93ab",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Plateia R$ 40 (inteira) e R$ 20 (meia); balcão R$ 30 (inteira) e R$ 15 (meia)",
+   "preco_min": 15,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A Bilheteria Digital tem uma página por noite; usei a da primeira. Acessibilidade não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Quando Eu Me Chamar Saudade – 40 anos sem Nelson Cavaquinho",
+   "areas": [
+    "Música"
+   ],
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "endereco": "Av. República do Paraguai, 230",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Três noites em homenagem a Nelson Cavaquinho, 40 anos após sua morte: Carlinhos Vergueiro na sexta (18), Moacyr Luz no sábado (19) e o Grupo Semente com Simone Mazzer no domingo (20). Celebra também os 50 anos do teatro.",
+   "fonte": "Bilheteria Digital",
+   "link": "https://www.bilheteriadigital.com/quando-eu-me-chamar-saudade-40-anos-sem-nelson-cavaquinho-18-de-dezembro",
+   "trecho_fonte": "PLATEIA: R$ 20,00; PLATEIA (MEIA CLIENTE CAIXA): R$ 20,00; PLATEIA (INTEIRA): R$ 40,00; BALCÃO: R$ 15,00; BALCÃO (MEIA CLIENTE CAIXA): R$ 15,00; BALCÃO (INTEIRA): R$ 30,00 || A programação começa na sexta-feira, 18 de dezembro, com Carlinhos Vergueiro [...] No sábado, 19 de dezembro, o palco recebe Moacyr Luz [...] No domingo, 20 de dezembro, encerram a homenagem o Grupo Semente e Simone Mazzer. [...] Local: CAIXA Cultural – Teatro Nelson Rodrigues Endereço: Avenida República do Paraguai, 230 – Centro [...] Horários: 18 e 19 de dezembro, às 19h; 20 de dezembro, às 18h · Classificação indicativa: 14 anos",
+   "id": "f-2bf002bab2",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Roberta Sá",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Riotur (Calendário Oficial)",
+   "sinopse": "Roberta Sá faz show no Circo Voador, na Lapa.",
+   "link": "https://riotur.rio/evento-calendario/roberta-sa-no-circo-voador/",
+   "trecho_fonte": "datas citadas: 2026-12-12 | Roberta Sá no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa",
+   "id": "f-2c1746df29",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -11456,6 +11596,39 @@
    "trecho_fonte": "Arena Cultural Abelardo Barbosa - Chacrinha Rua Soldado Eliseu Hipólito s/nº, Pedra de Guaratiba [...] Sarau “Herdeiros da Nossa História” Sábado (28/11), às 17h. Grátis. 12 anos",
    "id": "f-349a24b226",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Diogo Almeida: Volta às Aulas",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "O humorista Diogo Almeida apresenta o show \"Volta às Aulas\" no Teatro Clara Nunes, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130867",
+   "trecho_fonte": "2027-01-27 19:30 até 2027-01-27 19:30 | DIOGO ALMEIDA  Volta às Aulas 2027  Rio de Janeiro | Teatro Clara Nunes, Rua Marquês de São Vicente,52 - Loja 370 | organizador: Teatro Clara Nunes",
+   "id": "f-35a73f549f",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": {
@@ -13490,6 +13663,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-20",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 26,31",
+   "preco_min": 26.31,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Local acessível para cadeirantes",
+   "na_rua": false,
+   "nota_redacao": "O preço 'a partir de' da Fever pode ser meia-entrada; a inteira não aparece no texto. Os músicos não são nomeados.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Música no Assyrio: Celebrando o Natal",
+   "areas": [
+    "Música"
+   ],
+   "local": "Theatro Municipal do Rio de Janeiro – Salão Assyrio",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "Concerto de Natal com violinos no Salão Assyrio, com um grande coro formado pelo próprio público para cantar canções natalinas. Duração de 60 minutos.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/861925",
+   "trecho_fonte": "2026-12-20 11:00 até 2026-12-20 11:00 | Música no Assyrio - Celebrando o Natal - 2026 | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro | a partir de R$ 26.31 || Domingo 20 de Dezembro de 2026 às 11h - Abertura das Portas 10h30 ⏳ Duração: 60 minutos. [...] 👤 Idade: Livre ♿ Acessibilidade: local acessível para cadeirantes [...] Um concerto onde a magia do Natal será celebrada com violinos. Participação do grande coro, que será formado pelo público.",
+   "id": "f-4db2d8abbe",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-29",
      "hora": "17:00"
     }
@@ -13911,6 +14117,39 @@
    "trecho_fonte": "2026-12-15 19:00 até 2026-12-15 21:00 | Mafalda Minnozzi. Voci di Donne, uma homenagem às grandes divas da música | Istituto Italiano di Cultura do Rio de Janeiro, Avenida Presidente Antônio Carlos Centro | organizador: IICRio",
    "id": "f-50f15bb931",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). O formato (encontro, seminário) foi deduzido do título.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Desmanche: somáticas, feminismos e processos de criação na cena expandida",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Centro Coreográfico da Cidade do Rio de Janeiro",
+   "endereco": "Rua José Higino, 115",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Programação de um dia no Centro Coreográfico em torno de somáticas, feminismos e processos de criação na cena expandida, das 10h às 19h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131159",
+   "trecho_fonte": "2026-12-09 10:00 até 2026-12-09 19:00 | Desmanche: Somáticas, feminismos e processos de criação na cena expandida | Centro Coreográfico da Cidade do Rio de Janeiro, Rua José Higino, 115 | organizador: MUNICIPIO DE RIO DE JANEIRO - Centro Coreográfico da Cidade do Rio de Janeiro | https://bileto.sympla.com.br/event/131159",
+   "id": "f-512e986608",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -14383,6 +14622,38 @@
    "trecho_fonte": "2026-11-11 20:00 até 2026-11-25 20:00 | Antes que Termine | Teatro Cândido Mendes, Rua Joana Angélica , 63 | organizador: PAR TEATROS | https://bileto.sympla.com.br/event/127411",
    "id": "f-54a5b61566",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-05",
+    "fim": "2027-03-06",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Nenhuma fonte oficial do espaço na ronda; fatos do Arte que Acontece. Horário de visitação e preço não informados; o nome completo do espaço não aparece na fonte.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Feitiço e Conspiração: Para Sonhar Outros Planos de Paz",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Solar",
+   "endereco": "Rua do Senado, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Coletiva com obras de cerca de 40 artistas de diferentes regiões e gerações sobre as relações entre espiritualidade, resistência política e modos de vida em comunidade.",
+   "fonte": "Arte que Acontece",
+   "link": "https://artequeacontece.com.br/evento/feitico-e-conspiracao-para-sonhar-outros-planos-de-paz-no-solar/",
+   "trecho_fonte": "aberta de 2026-12-05 até 2027-03-06 | “Feitiço e Conspiração: Para Sonhar Outros Planos de Paz” no Solar | Solar, Rua do Senado, 48, Centro, Rio de Janeiro || coletiva que investiga as relações entre espiritualidade, resistência política e modos de vida em comunidade. A mostra reúne obras de cerca de 40 artistas de diferentes regiões e gerações",
+   "id": "f-54b1c001c4",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -15137,6 +15408,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz quem se apresenta.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sarau da Jovelina",
+   "areas": [
+    "Música",
+    "Livros & Debates"
+   ],
+   "local": "Arena Cultural Jovelina Pérola Negra",
+   "endereco": "Praça Ênio, s/nº",
+   "bairro": "Pavuna",
+   "regiao": "Zona Norte",
+   "sinopse": "Sarau na Arena Cultural Jovelina Pérola Negra, na Pavuna.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/116101",
+   "trecho_fonte": "2026-12-18 19:00 até 2026-12-18 19:00 | Sarau da Jovelina | Arena Carioca Jovelina Pérola Negra, Praça Ênio | organizador: Município de Rio de Janeiro - Arena Cultural Jovelina Pérola Negra | https://bileto.sympla.com.br/event/116101",
+   "id": "f-5e1c8f1c9c",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-05",
      "hora": "21:00"
     }
@@ -15733,6 +16038,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Quartas Acústicas: Carlos Gadelha apresenta Les Voix Humanes",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Carlos Gadelha apresenta \"Les Voix Humanes\", programa dedicado à voz humana e à música instrumental dos séculos XVI e XVII.",
+   "link": "https://bileto.sympla.com.br/event/131205",
+   "trecho_fonte": "2026-12-09 19:00 até 2026-12-09 19:00 | Quartas Acústicas - Carlos Gadelha apresenta Les Voix Humanes - A Voz Humana e Instrumental nos Séculos XVI e XVII | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola",
+   "id": "f-68363c29ef",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-27",
      "hora": "20:00"
     }
@@ -15945,6 +16283,39 @@
    "id": "f-6a29fd4761",
    "entrou_em": "2026-11-30",
    "atualizado_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "de R$ 45 a R$ 90 (o menor pode ser meia-entrada)",
+   "preco_min": 45,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A inteira não aparece separada na fonte.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Top 10 da Galinha Pintadinha",
+   "areas": [
+    "Infantil"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "sinopse": "Show com as músicas mais conhecidas da Galinha Pintadinha, como \"Pintinho Amarelinho\" e \"A Baratinha\", com os personagens ao vivo e uma MC como anfitriã.",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/top-10-galinha-pintadinha-17212",
+   "trecho_fonte": "2027-01-31 15:00 até 2027-01-31 15:00 | TOP 10 Galinha Pintadinha | Teatro Bangu Shopping | Família / Infantil | de R$ 45,00 a R$ 90,00 (o menor pode ser meia) | classificação: Livre || canções como \"Pintinho Amarelinho\", \"A Baratinha\" e \"Mariana\" [...] O novo show, apresentado pela vibrante MC, que assume o papel de cantora e anfitriã [...] com a participação ao vivo da Galinha Pintadinha e de todos os personagens",
+   "id": "f-6a63990a1f",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -16901,6 +17272,38 @@
    "trecho_fonte": "2026-12-11 19:00 | Orquestra Sinfônica da UFRJ, Coral Brasil Ensemble e Classe de Canto Coral da Escola de Música da UFRJ | Sala Cecília Meireles (647 lugares) — Largo da Lapa, 47 - Centro - Tel. (21) 2332-9223 - http://salaceciliameireles.inf.br/ - Ingressos: https://funarj.eleventickets.com/#!/home. Transmissão digital: https://www.youtube.com/c/salaceciliameireles | ingressos: não informado [...] programa segundo a revista: Série Orquestras. André Cardoso – regente. Maria José Chevitarese e Juliana Melleiro Rheinboldt – regentes dos coros. Lígia Ishitani – soprano, Esther Santiago – mezzo soprano, Guilherme Moreira – tenor e Inácio de Nonno – barítono. Programa: Heinichen – Pastorale per la notte di natale; Gaetano Maria Schiassi – Sinfonia Pastorale per il santissimo natale nº 12 op. 1; Mozart – Vesperae Solemnes de Confessore K 339; e E",
    "id": "f-7732c10a1e",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-08",
+    "fim": "2027-02-13",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Período e link da página da exposição no site da galeria; endereço e descrição das obras do Arte que Acontece. Horário de visitação e preço não informados.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Puro torpor de um transe de sol",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Nara Roesler Rio de Janeiro",
+   "endereco": "Rua Redentor, 241",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Individual de Jonathas de Andrade com 27 obras recentes, entre elas o filme \"Jangadeiros e Canoeiros\" (2025), comissionado pelo Victoria and Albert Museum, de Londres.",
+   "fonte": "Site da Galeria Nara Roesler",
+   "link": "https://nararoesler.art/exhibitions/321/",
+   "trecho_fonte": "puro torpor de um transe de sol – 8.12.2026 - 13.2.2027 | Nara Roesler || (Arte que Acontece) Nara Roesler Rio de Janeiro, R. Redentor, 241 - Ipanema || A exposição “Puro torpor de um transe de sol” , com 27 obras recentes do artista Jonathas de Andrade (1982, Maceió), ocupa a Nara Roesler Rio de Janeiro. Entre os trabalhos, estará o filme “Jangadeiros e Canoeiros” (2025, 13’06’’) [...] fruto do comissionamento feito pelo Victoria and Albert Museum",
+   "id": "f-775df88afb",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -18307,6 +18710,39 @@
    "trecho_fonte": "Areninha Cultural Hermeto Pascoal Praça Primeiro de Maio s/nº, Bangu [...] Misturando Som ZONA OESTE JAZZ & BLUES Sábado (28/11), às 20h. Gratuito. 14 anos. [...] reunindo três atrações musicais: Robertinho de Paula, Back in Blues e Cesinha Almuinha. E, nos intervalos, o Clube do Vinil assume o som no varandão",
    "id": "f-84a0f12099",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Barão Vermelho",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Riotur (Calendário Oficial)",
+   "sinopse": "O Barão Vermelho faz show no Circo Voador, na Lapa.",
+   "link": "https://riotur.rio/evento-calendario/barao-vermelho-no-circo-voador/",
+   "trecho_fonte": "datas citadas: 2026-12-19 | Barão Vermelho no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa",
+   "id": "f-84cc49e77e",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -20692,6 +21128,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-20",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Os corais participantes não são informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Clássicos Domingos: Encontro Natalino de Corais",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Encontro natalino de corais na série Clássicos Domingos, no Centro da Música Carioca, na Tijuca.",
+   "link": "https://bileto.sympla.com.br/event/131210",
+   "trecho_fonte": "2026-12-20 11:00 até 2026-12-20 11:00 | Clássicos Domingos - Encontro Natalino de Corais | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola",
+   "id": "f-9b2ec964ca",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-23",
      "hora": "16:30"
     },
@@ -20816,6 +21285,39 @@
    "trecho_fonte": "2026-12-18 19:00 até 2026-12-18 19:00 | BAILE DA DIDI NO RIO SCENARIUM  18.12 | Rio Scenarium, Rua do Lavradio, 20  | organizador: Rio Scenarium (taxa)",
    "id": "f-9e04c91b88",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sarau da Av Rio: Duo Cantiga, com Pedro Sett e Tácio Prevatto",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "O Duo Cantiga, formado por Pedro Sett e Tácio Prevatto, é a atração do Sarau da Av Rio no Centro da Música Carioca, na Tijuca.",
+   "link": "https://bileto.sympla.com.br/event/131209",
+   "trecho_fonte": "2026-12-12 16:00 até 2026-12-12 16:00 | Sarau da Av Rio apresenta Duo Cantiga com Pedro Sett e Tácio Prevatto | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola",
+   "id": "f-9e4f846774",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -25254,6 +25756,38 @@
    "entrou_em": "2026-11-22"
   },
   {
+   "cartaz": {
+    "inicio": "2026-12-05",
+    "fim": "2027-04-05",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O site do museu (feed) não trouxe a exposição; fatos e link do Arte que Acontece. Horário de visitação e preço não informados.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Nos detalhes vivem as histórias",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Museu Bispo do Rosario Arte Contemporânea",
+   "endereco": "Estrada Rodrigues Caldas, 3400",
+   "bairro": "Taquara",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Pinturas de Agostinho Moura, com curadoria de Napê Rocha, que mostram personagens em ambientes domésticos e situações de aparente quietude.",
+   "fonte": "Arte que Acontece",
+   "link": "https://artequeacontece.com.br/evento/nos-detalhes-vivem-as-historias-de-agostinho-moura-no-museu-bispo-do-rosario/",
+   "trecho_fonte": "aberta de 2026-12-05 até 2027-04-05 | “Nos detalhes vivem as histórias”, de Agostinho Moura, no Museu Bispo do Rosario | Museu Bispo do Rosario, Estrada Rodrigues Caldas, 3400, Taquara || O Museu Bispo do Rosario abre “Nos detalhes vivem as histórias” , de Agostinho Moura, com curadoria de Napê Rocha. [...] Em suas pinturas, personagens aparecem em ambientes domésticos e situações de aparente quietude",
+   "id": "f-cc455486de",
+   "entrou_em": "2026-12-07"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -27666,6 +28200,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-26",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "de R$ 70 a R$ 220 (o menor pode ser meia-entrada)",
+   "preco_min": 70,
+   "preco_max": 220,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A inteira não aparece separada na fonte. Acessibilidade não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Diogo Almeida: Volta às Aulas",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "sinopse": "O humorista Diogo Almeida apresenta o show \"Volta às Aulas\", com a personagem Marli, sobre a volta ao ano letivo depois das férias.",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/diogo-almeida-volta-as-aulas-17184",
+   "trecho_fonte": "2027-01-26 19:30 até 2027-01-26 19:30 | Diogo Almeida | Volta às Aulas 2027 | Rio de Janeiro, RJ | Teatro Bangu Shopping | Comédia | de R$ 70,00 a R$ 220,00 (o menor pode ser meia) | classificação: Livre || Diogo Almeida apresenta seu show “Volta às Aulas”, feito sob medida para encarar o início do ano letivo. O humorista traz ao palco a sua adorada personagem Marli",
+   "id": "f-e17bc7a66f",
+   "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-29",
      "hora": "14:00"
     }
@@ -27694,6 +28261,39 @@
    "trecho_fonte": "2026-11-29 14:00 até 2026-11-29 20:00 | SEDE DE SAMBA | Beco do Rato, Rua Joaquim Silva Centro | organizador: Flavinho May | https://www.sympla.com.br/evento/sede-de-samba/3642472",
    "id": "f-e1922cbf93",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ponto de Equilíbrio",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Riotur (Calendário Oficial)",
+   "sinopse": "Ponto de Equilíbrio faz show no Circo Voador, na Lapa.",
+   "link": "https://riotur.rio/evento-calendario/ponto-de-equilibrio-no-circo-voador/",
+   "trecho_fonte": "datas citadas: 2026-12-11 | Ponto de Equilíbrio no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa",
+   "id": "f-e1bf46db8c",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -28714,6 +29314,43 @@
    "trecho_fonte": "2026-12-02 12:30 | Grupo de Flautas Doces e Teclados e Coral do Centro de Artes Calouste Gulbenkian | Centro Cultural Banco do Brasil (155 lugares) — Rua Primeiro de Março, 66 – Centro – Tel. (21) 3808-2020 - – https://ccbb.com.br/rio-de-janeiro/ | ingressos: Entrada franca. [...] programa segundo a revista: Música no Museu. Grandes concertos de Natal. Nelma Pataro – direção. Programa: Sons que brilham no Natal.",
    "id": "f-e955cc1022",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
+     "hora": "18:30"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não dá número no endereço, preço nem classificação. Organizador: órgão público (Centro Cultural do Poder Judiciário). Elenco não informado. A Sympla tem uma página por sessão; usei a de 15/12 (a de 16/12 é sympla.com.br/evento/.../3673753).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Justiça em Cena: A Alma Imoral",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Centro Cultural do Poder Judiciário – Auditório Desembargador Antonio Carlos Amorim",
+   "endereco": "Avenida Erasmo Braga",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O projeto Justiça em Cena apresenta \"A Alma Imoral\" no auditório do Centro Cultural do Poder Judiciário, no Centro, em duas noites.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/justica-em-cena-apresenta-a-alma-imoral/3673751",
+   "trecho_fonte": "2026-12-15 18:30 até 2026-12-15 20:00 | Justiça em Cena apresenta A Alma Imoral | Auditório Desembargador Antonio Carlos Amorim, Avenida Erasmo Braga Centro | organizador: CENTRO CULTURAL DO PODER JUDICIÁRIO - CCPJ || 2026-12-16 18:30 até 2026-12-16 20:00 | Justiça em Cena apresenta A Alma Imoral",
+   "id": "f-e97ba95fb6",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
@@ -30444,6 +31081,39 @@
    "trecho_fonte": "2026-11-23 20:00 até 2026-11-23 22:00 | Marcos Ariel Quarteto | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar",
    "id": "f-fb442c15f2",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada. A escalação não é informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Matanza Ritual Fest",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Riotur (Calendário Oficial)",
+   "sinopse": "Noite do Matanza Ritual Fest no Circo Voador, na Lapa.",
+   "link": "https://riotur.rio/evento-calendario/matanza-ritual-fest-no-circo-voador/",
+   "trecho_fonte": "datas citadas: 2026-12-18 | Matanza Ritual Fest no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa",
+   "id": "f-fb518bfeaf",
+   "entrou_em": "2026-12-07"
   },
   {
    "cartaz": null,
