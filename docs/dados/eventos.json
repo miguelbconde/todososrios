@@ -5,7 +5,7 @@
   "fim": "2027-02-05",
   "titulo": "Programação de hoje até 5 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-07T05:50-03:00",
+ "atualizado_em": "2026-12-07T05:53-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -6422,6 +6422,41 @@
    "sessoes": [
     {
      "data": "2026-12-12",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Samba do Pasmado com Marquinhos Sensação",
+   "areas": [
+    "Música"
+   ],
+   "local": "Pasmado",
+   "endereco": "Praça Engenheiro Bernardo Saião",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba do Pasmado com Marquinhos Sensação, em Botafogo, das 15h às 22h.",
+   "link": "https://www.sympla.com.br/evento/samba-do-pasmado-com-marquinhos-sensacao/3674607",
+   "id": "f-efaa527f8d",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Samba do Pasmado with Marquinhos Sensação, in Botafogo, from 3 p.m. to 10 p.m.",
+   "sinopse_es": "Samba do Pasmado con Marquinhos Sensação, en Botafogo, de 15 a 22 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
      "hora": "16:00"
     },
     {
@@ -7404,6 +7439,41 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Puro Suco do Samba at Badalado Isla Club, on Ilha do Ipê, in Barra da Tijuca, on Sundays in December.",
    "sinopse_es": "Puro Suco do Samba en el Badalado Isla Club, en la Ilha do Ipê, en Barra da Tijuca, los domingos de diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-13",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Samba do Embalo: estreia",
+   "areas": [
+    "Música"
+   ],
+   "local": "Ponto de Cultura Embalo do Engenho Novo",
+   "endereco": "Rua Vinte e Quatro de Maio",
+   "bairro": "Engenho Novo",
+   "regiao": "Zona Norte",
+   "sinopse": "Estreia do Samba do Embalo, roda no Ponto de Cultura Embalo do Engenho Novo, das 15h às 22h.",
+   "link": "https://www.sympla.com.br/evento/samba-do-embalo-estreia/3672010",
+   "id": "f-5c524c24be",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Debut of Samba do Embalo, a samba circle at the Ponto de Cultura Embalo do Engenho Novo, from 3 p.m. to 10 p.m.",
+   "sinopse_es": "Estreno del Samba do Embalo, rueda en el Ponto de Cultura Embalo do Engenho Novo, de 15 a 22 h.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -8643,6 +8713,53 @@
     {
      "data": "2026-12-18",
      "hora": "20:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Vestido de Noiva – A Genealogia do Ódio",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Henriqueta Brieba (Tijuca Tênis Clube)",
+   "endereco": "Rua Conde de Bonfim",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "O espetáculo \"Vestido de Noiva – A Genealogia do Ódio\" faz temporada curta no Teatro Henriqueta Brieba, na Tijuca, até 22 de dezembro.",
+   "link": "https://www.sympla.com.br/evento/vestido-de-noiva-a-genealogia-do-odio/3677000",
+   "id": "f-8a5175284c",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "The show \"Vestido de Noiva – A Genealogia do Ódio\" has a short run at Teatro Henriqueta Brieba, in Tijuca, until December 22.",
+   "sinopse_es": "El espectáculo \"Vestido de Noiva – A Genealogia do Ódio\" tiene una temporada corta en el Teatro Henriqueta Brieba, en Tijuca, hasta el 22 de diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "R$ 30 a R$ 60",
@@ -8892,6 +9009,41 @@
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Palma di Mão: Ramon Ramos e convidados",
+   "areas": [
+    "Música"
+   ],
+   "local": "Passeio Público",
+   "endereco": "Passeio Público",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Ramon Ramos e convidados comandam a noite Palma di Mão, do Samba do Passeio, no Passeio Público, na Lapa.",
+   "link": "https://www.sympla.com.br/evento/palma-di-mao-ramon-ramos-convidados-lapa/3675263",
+   "id": "f-92543c7932",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Ramon Ramos and guests lead the Palma di Mão night, by Samba do Passeio, at the Passeio Público, in Lapa.",
+   "sinopse_es": "Ramon Ramos e invitados encabezan la noche Palma di Mão, del Samba do Passeio, en el Passeio Público, en Lapa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
    "titulo": "Baile da Didi no Rio Scenarium",
    "areas": [
     "Festas & Feiras",
@@ -9049,6 +9201,41 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Lenine in concert at Brava Arena, at the Jockey Club, in Gávea.",
    "sinopse_es": "Show de Lenine en la Brava Arena, en el Jockey Club, en Gávea.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Minha Kueca Ama Kalcinha",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Cândido Mendes",
+   "endereco": "Rua Joana Angélica, 63",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "O espetáculo \"Minha Kueca Ama Kalcinha\" tem sessão no Teatro Cândido Mendes, em Ipanema.",
+   "link": "https://bileto.sympla.com.br/event/129167",
+   "id": "f-47ad45ff6b",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "The show \"Minha Kueca Ama Kalcinha\" has a performance at Teatro Cândido Mendes, in Ipanema.",
+   "sinopse_es": "El espectáculo \"Minha Kueca Ama Kalcinha\" tiene función en el Teatro Cândido Mendes, en Ipanema.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -10564,6 +10751,77 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Baile Charme do Viaduto de Madureira: último do ano",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "local": "Viaduto de Madureira",
+   "endereco": "Rua Carvalho de Souza",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Última edição de 2026 do Baile Charme do Viaduto de Madureira, embaixo do viaduto, da noite de sábado até as 5h.",
+   "link": "https://www.sympla.com.br/evento/ultimo-do-ano-2026-baile-charme-do-viaduto-de-madureira/3675122",
+   "id": "f-2b386e182f",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Last 2026 edition of the Baile Charme do Viaduto de Madureira, under the overpass, from Saturday night until 5 a.m.",
+   "sinopse_es": "Última edición de 2026 del Baile Charme do Viaduto de Madureira, bajo el viaducto, desde la noche del sábado hasta las 5 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Pagode do Feijão: Veste Branco, o último do ano",
+   "areas": [
+    "Música"
+   ],
+   "local": "Armazém do Patriarca",
+   "endereco": "Rua Agostinho Barbalho",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "O Pagode do Feijão faz sua última roda do ano, com o tema Veste Branco, no Armazém do Patriarca, em Madureira.",
+   "link": "https://www.sympla.com.br/evento/pagode-do-feijao-veste-branco-o-ultimo-do-ano/3676540",
+   "id": "f-b410f180eb",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Pagode do Feijão holds its last samba circle of the year, themed Veste Branco, at Armazém do Patriarca, in Madureira.",
+   "sinopse_es": "El Pagode do Feijão hace su última rueda del año, con el tema Veste Branco, en el Armazém do Patriarca, en Madureira.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-27",
      "hora": "14:00"
     }
@@ -11454,6 +11712,61 @@
    "sessoes": [
     {
      "data": "2027-01-07",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Tebas Iguaçu",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Municipal Gonzaguinha",
+   "endereco": "Rua Benedito Hipólito, 125",
+   "bairro": "Praça XI",
+   "regiao": "Centro",
+   "sinopse": "\"Tebas Iguaçu\" faz temporada no Teatro Municipal Gonzaguinha, na Praça XI, de 7 a 15 de janeiro.",
+   "link": "https://bileto.sympla.com.br/event/131219",
+   "id": "f-d1028017d3",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "\"Tebas Iguaçu\" runs at Teatro Municipal Gonzaguinha, in Praça XI, from January 7 to 15.",
+   "sinopse_es": "\"Tebas Iguaçu\" está en temporada en el Teatro Municipal Gonzaguinha, en Praça XI, del 7 al 15 de enero.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
      "hora": "20:00"
     },
     {
@@ -11541,6 +11854,101 @@
    "entrou_em": "2026-12-03",
    "sinopse_en": "The play \"Estratagemas Desesperados\", in a run at Teatro Poeira, in Botafogo, from 7 January. No entry after the start.",
    "sinopse_es": "La obra \"Estratagemas Desesperados\", en temporada en el Teatro Poeira, en Botafogo, desde el 7 de enero. No se permite la entrada después del inicio.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Adulto",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Espaço Cultural Sérgio Porto",
+   "endereco": "Rua Visconde de Silva, ao lado do nº 292",
+   "bairro": "Humaitá",
+   "regiao": "Zona Sul",
+   "sinopse": "O espetáculo \"Adulto\" faz temporada no Espaço Cultural Sérgio Porto, no Humaitá, de 7 a 31 de janeiro.",
+   "link": "https://bileto.sympla.com.br/event/131174",
+   "id": "f-5f1f00e0cc",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "The show \"Adulto\" runs at Espaço Cultural Sérgio Porto, in Humaitá, from January 7 to 31.",
+   "sinopse_es": "El espectáculo \"Adulto\" está en temporada en el Espaço Cultural Sérgio Porto, en Humaitá, del 7 al 31 de enero.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -11830,6 +12238,81 @@
    "sessoes": [
     {
      "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Como Sobreviver a uma Comédia Romântica",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Sede Cia dos Atores",
+   "endereco": "Rua Manuel Carneiro",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "A peça \"Como Sobreviver a uma Comédia Romântica\" faz temporada no Teatro Sede Cia dos Atores, em Santa Teresa, de 8 a 24 de janeiro.",
+   "link": "https://www.sympla.com.br/evento/como-sobreviver-a-uma-comedia-romantica-rio-de-janeiro/3671252",
+   "id": "f-77f5090c12",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "The play \"Como Sobreviver a uma Comédia Romântica\" runs at Teatro Sede Cia dos Atores, in Santa Teresa, from January 8 to 24.",
+   "sinopse_es": "La obra \"Como Sobreviver a uma Comédia Romântica\" está en temporada en el Teatro Sede Cia dos Atores, en Santa Teresa, del 8 al 24 de enero.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
      "hora": "21:00"
     },
     {
@@ -11902,6 +12385,57 @@
     {
      "data": "2027-01-09",
      "hora": "15:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Musical Etc e Tal...",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Cândido Mendes",
+   "endereco": "Rua Joana Angélica, 63",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "O \"Musical Etc e Tal...\" faz temporada curta no Teatro Cândido Mendes, em Ipanema, de 9 a 16 de janeiro, à tarde.",
+   "link": "https://bileto.sympla.com.br/event/131202",
+   "id": "f-15772e4709",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "\"Musical Etc e Tal...\" has a short afternoon run at Teatro Cândido Mendes, in Ipanema, from January 9 to 16.",
+   "sinopse_es": "\"Musical Etc e Tal...\" tiene una temporada corta en el Teatro Cândido Mendes, en Ipanema, del 9 al 16 de enero, por la tarde.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
     }
    ],
    "preco_texto": "",
@@ -11928,6 +12462,128 @@
    "entrou_em": "2026-12-03",
    "sinopse_en": "Samba da Volta performs at Cacique de Ramos, in Olaria, from 3 pm to 11 pm.",
    "sinopse_es": "El Samba da Volta se presenta en el Cacique de Ramos, en Olaria, de 15 h a 23 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Fantasy – Uma Viagem Musical",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "O musical \"Fantasy – Uma Viagem Musical\" faz temporada de tarde no Teatro Clara Nunes, na Gávea, de 9 a 31 de janeiro.",
+   "link": "https://bileto.sympla.com.br/event/121728",
+   "id": "f-dc378f41e7",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "The musical \"Fantasy – Uma Viagem Musical\" has an afternoon run at Teatro Clara Nunes, in Gávea, from January 9 to 31.",
+   "sinopse_es": "El musical \"Fantasy – Uma Viagem Musical\" tiene temporada de tarde en el Teatro Clara Nunes, en Gávea, del 9 al 31 de enero.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Isabella Marano em Filho da Mãe",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Miguel Falabella (Norte Shopping)",
+   "endereco": "Av. Dom Hélder Câmara, 5.474",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Isabella Marano apresenta \"Filho da Mãe\" no Teatro Miguel Falabella, no Norte Shopping.",
+   "link": "https://bileto.sympla.com.br/event/130131",
+   "id": "f-73dd77b7f7",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Isabella Marano presents \"Filho da Mãe\" at Teatro Miguel Falabella, in Norte Shopping.",
+   "sinopse_es": "Isabella Marano presenta \"Filho da Mãe\" en el Teatro Miguel Falabella, en el Norte Shopping.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -12128,6 +12784,41 @@
    "entrou_em": "2026-12-03",
    "sinopse_en": "The show \"Josephine Baker – A Vênus Negra\", in a run at Teatro Fashion Mall, in São Conrado.",
    "sinopse_es": "El espectáculo \"Josephine Baker – A Vênus Negra\", en temporada en el Teatro Fashion Mall, en São Conrado.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Zé Renato e Conexão Rio: NewTom",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Zé Renato e Conexão Rio visitam o repertório de Newton Mendonça e Tom Jobim no show \"NewTom\".",
+   "link": "https://bileto.sympla.com.br/event/127835",
+   "id": "f-35140a47c3",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Zé Renato and Conexão Rio revisit the repertoire of Newton Mendonça and Tom Jobim in the show \"NewTom\".",
+   "sinopse_es": "Zé Renato y Conexão Rio recorren el repertorio de Newton Mendonça y Tom Jobim en el show \"NewTom\".",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -12981,6 +13672,41 @@
    "sessoes": [
     {
      "data": "2027-01-20",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Nilze Carvalho: Nos Combates da Vida",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Nilze Carvalho apresenta o show \"Nos Combates da Vida\" no Manouche, no Jardim Botânico.",
+   "link": "https://bileto.sympla.com.br/event/131195",
+   "id": "f-60dff9236a",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Nilze Carvalho presents the show \"Nos Combates da Vida\" at Manouche, in Jardim Botânico.",
+   "sinopse_es": "Nilze Carvalho presenta el show \"Nos Combates da Vida\" en el Manouche, en Jardim Botânico.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
      "hora": "21:00"
     }
    ],
@@ -13048,6 +13774,41 @@
    "sinopse_en": "A ballet performance of \"A Bela Adormecida\" (Sleeping Beauty) at Teatro dos Quatro, in Gávea.",
    "sinopse_es": "Espectáculo de ballet con \"A Bela Adormecida\" (La bella durmiente), en el Teatro dos Quatro, en Gávea.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-21",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Theo Bial: da Bossa ao Samba",
+   "areas": [
+    "Música"
+   ],
+   "local": "Dolores Club",
+   "endereco": "Rua do Lavradio, 10",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Theo Bial apresenta um repertório que vai da bossa nova ao samba no Dolores Club, na Rua do Lavradio.",
+   "link": "https://bileto.sympla.com.br/event/131147",
+   "id": "f-767a0fca3d",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Theo Bial presents a repertoire ranging from bossa nova to samba at Dolores Club, on Rua do Lavradio.",
+   "sinopse_es": "Theo Bial presenta un repertorio que va de la bossa nova al samba en el Dolores Club, en la Rua do Lavradio.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -13301,6 +14062,92 @@
    "entrou_em": "2026-11-24",
    "sinopse_en": "Multiply Strings plays themes from \"Game of Thrones\" and \"The Lord of the Rings\" arranged for string quartet (two violins, viola and cello).",
    "sinopse_es": "Multiply Strings toca temas de \"Game of Thrones\" y \"El Señor de los Anillos\" en arreglos para cuarteto de cuerdas (dos violines, viola y violonchelo).",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "A Menina que Não Falava",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Cândido Mendes",
+   "endereco": "Rua Joana Angélica, 63",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "\"A Menina que Não Falava\" faz temporada curta no Teatro Cândido Mendes, em Ipanema, de 23 a 30 de janeiro.",
+   "link": "https://bileto.sympla.com.br/event/131204",
+   "id": "f-b9a4bd7cae",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "\"A Menina que Não Falava\" has a short run at Teatro Cândido Mendes, in Ipanema, from January 23 to 30.",
+   "sinopse_es": "\"A Menina que Não Falava\" tiene una temporada corta en el Teatro Cândido Mendes, en Ipanema, del 23 al 30 de enero.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Mais do Mesmo: tributo à Legião Urbana",
+   "areas": [
+    "Música"
+   ],
+   "local": "Dolores Club",
+   "endereco": "Rua do Lavradio, 10",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mais do Mesmo faz um tributo à Legião Urbana no Dolores Club, na Rua do Lavradio.",
+   "link": "https://bileto.sympla.com.br/event/131138",
+   "id": "f-c9db000149",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Mais do Mesmo pays tribute to Legião Urbana at Dolores Club, on Rua do Lavradio.",
+   "sinopse_es": "Mais do Mesmo hace un tributo a Legião Urbana en el Dolores Club, en la Rua do Lavradio.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -14290,6 +15137,41 @@
    "sessoes": [
     {
      "data": "2027-01-30",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Teatro para Bebês: Ninho Musical",
+   "areas": [
+    "Infantil"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo musical para bebês no Teatro Clara Nunes, na Gávea.",
+   "link": "https://bileto.sympla.com.br/event/123142",
+   "id": "f-0f010d464c",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Musical show for babies at Teatro Clara Nunes, in Gávea.",
+   "sinopse_es": "Espectáculo musical para bebés en el Teatro Clara Nunes, en Gávea.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
      "hora": "15:00"
     }
    ],
@@ -14532,6 +15414,41 @@
    "sinopse_en": "A string quartet plays music from \"The Lord of the Rings\" trilogy in a candlelit concert at the Museu do Amanhã, marking the saga's 25th anniversary, with a repertoire approved by Howard Shore.",
    "sinopse_es": "Un cuarteto de cuerdas interpreta bandas sonoras de la trilogía \"El Señor de los Anillos\" en un concierto a la luz de las velas, en el Museu do Amanhã, por los 25 años de la saga, con repertorio aprobado por Howard Shore.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-04",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Mulheres de Chico no baile \"Noite dos Mascarados\"",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Mulheres de Chico comandam o baile \"Noite dos Mascarados\" no Teatro Rival, na Cinelândia.",
+   "link": "https://bileto.sympla.com.br/event/130809",
+   "id": "f-a92a19f25d",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Mulheres de Chico lead the \"Noite dos Mascarados\" ball at Teatro Rival, in Cinelândia.",
+   "sinopse_es": "Mulheres de Chico encabezan el baile \"Noite dos Mascarados\" en el Teatro Rival, en Cinelândia.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {

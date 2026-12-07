@@ -264,8 +264,8 @@
     "automatico": true
    },
    {
-    "id": "f-33ab9caca1",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-2b386e182f",
+    "porque": "Em Madureira.",
     "automatico": true
    },
    {
@@ -580,12 +580,17 @@
     "automatico": true
    },
    {
-    "id": "f-c8a5c9df7e",
-    "porque": "Em Anil.",
+    "id": "f-60dff9236a",
+    "porque": "Em Jardim Botânico.",
     "automatico": true
    }
   ],
   "2027-01-21": [
+   {
+    "id": "f-767a0fca3d",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
    {
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
@@ -594,11 +599,6 @@
    {
     "id": "f-3e2475e823",
     "porque": "Em Glória.",
-    "automatico": true
-   },
-   {
-    "id": "f-50091abddb",
-    "porque": "Em Gávea.",
     "automatico": true
    }
   ],
@@ -735,8 +735,8 @@
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-0f010d464c",
+    "porque": "Em Gávea.",
     "automatico": true
    },
    {
@@ -773,6 +773,13 @@
    {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-02-04": [
+   {
+    "id": "f-a92a19f25d",
+    "porque": "Em Cinelândia.",
     "automatico": true
    }
   ]
@@ -852,6 +859,7 @@
   "2027-01-30",
   "2027-01-31",
   "2027-02-01",
-  "2027-02-02"
+  "2027-02-02",
+  "2027-02-04"
  ]
 }
