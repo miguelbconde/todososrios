@@ -435,13 +435,13 @@
   ],
   "2027-01-10": [
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-19c782114d",
+    "porque": "Em Barra Olímpica.",
     "automatico": true
    },
    {
-    "id": "f-f31424ba66",
-    "porque": "Em Bangu.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
@@ -687,6 +687,11 @@
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
     "automatico": true
+   },
+   {
+    "id": "f-35a73f549f",
+    "porque": "Em Gávea.",
+    "automatico": true
    }
   ],
   "2027-01-28": [
@@ -747,12 +752,12 @@
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-6a63990a1f",
+    "porque": "Em Bangu.",
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
+    "id": "f-cbf54625b4",
     "porque": "Em Centro.",
     "automatico": true
    }
@@ -796,6 +801,14 @@
   {
    "id": "f-da095602e6",
    "porque": "Ana Carolina em apresentação única no Espaço Hall, com a turnê dos 25 anos de carreira."
+  },
+  {
+   "id": "f-84cc49e77e",
+   "porque": "Barão Vermelho em noite única no Circo Voador, na semana antes do Natal: vale garantir cedo."
+  },
+  {
+   "id": "f-2bf002bab2",
+   "porque": "Três noites para Nelson Cavaquinho num teatro de preço popular, com Moacyr Luz, Simone Mazzer e Carlinhos Vergueiro."
   }
  ],
  "automaticos": [

@@ -5,7 +5,7 @@
   "fim": "2027-02-05",
   "titulo": "Programação de hoje até 5 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-07T03:41-03:00",
+ "atualizado_em": "2026-12-07T05:50-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1093,6 +1093,40 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-05",
+    "fim": "2027-03-06",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Feitiço e Conspiração: Para Sonhar Outros Planos de Paz",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Solar",
+   "endereco": "Rua do Senado, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Coletiva com obras de cerca de 40 artistas de diferentes regiões e gerações sobre as relações entre espiritualidade, resistência política e modos de vida em comunidade.",
+   "fonte": "Arte que Acontece",
+   "link": "https://artequeacontece.com.br/evento/feitico-e-conspiracao-para-sonhar-outros-planos-de-paz-no-solar/",
+   "id": "f-54b1c001c4",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Group show with works by about 40 artists from different regions and generations on the relations between spirituality, political resistance and ways of living in community.",
+   "sinopse_es": "Colectiva con obras de unos 40 artistas de distintas regiones y generaciones sobre las relaciones entre espiritualidad, resistencia política y modos de vida en comunidad.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-12-01",
     "fim": "2026-12-31",
     "horario": ""
@@ -1122,6 +1156,40 @@
    "entrou_em": "2026-12-03",
    "sinopse_en": "Exhibition \"Nova Maré 95\" at Areninha Cultural Herbert Vianna, in Maré, on view in December.",
    "sinopse_es": "Exposición \"Nova Maré 95\" en la Areninha Cultural Herbert Vianna, en Maré, en cartel en diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-08",
+    "fim": "2027-02-13",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Puro torpor de um transe de sol",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Nara Roesler Rio de Janeiro",
+   "endereco": "Rua Redentor, 241",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Individual de Jonathas de Andrade com 27 obras recentes, entre elas o filme \"Jangadeiros e Canoeiros\" (2025), comissionado pelo Victoria and Albert Museum, de Londres.",
+   "fonte": "Site da Galeria Nara Roesler",
+   "link": "https://nararoesler.art/exhibitions/321/",
+   "id": "f-775df88afb",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Solo show by Jonathas de Andrade with 27 recent works, including the film \"Jangadeiros e Canoeiros\" (2025), commissioned by the Victoria and Albert Museum, London.",
+   "sinopse_es": "Individual de Jonathas de Andrade con 27 obras recientes, entre ellas la película \"Jangadeiros e Canoeiros\" (2025), encargada por el Victoria and Albert Museum de Londres.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -1565,6 +1633,40 @@
    "entrou_em": "2026-11-29",
    "sinopse_en": "More than 70 artists take over the Parque Lage School of Visual Arts in an exhibition that brings contemporary art and nature together.",
    "sinopse_es": "Más de 70 artistas ocupan la Escuela de Artes Visuales del Parque Lage en una exposición que acerca el arte contemporáneo y la naturaleza.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-05",
+    "fim": "2027-04-05",
+    "horario": ""
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Nos detalhes vivem as histórias",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Museu Bispo do Rosario Arte Contemporânea",
+   "endereco": "Estrada Rodrigues Caldas, 3400",
+   "bairro": "Taquara",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Pinturas de Agostinho Moura, com curadoria de Napê Rocha, que mostram personagens em ambientes domésticos e situações de aparente quietude.",
+   "fonte": "Arte que Acontece",
+   "link": "https://artequeacontece.com.br/evento/nos-detalhes-vivem-as-historias-de-agostinho-moura-no-museu-bispo-do-rosario/",
+   "id": "f-cc455486de",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Paintings by Agostinho Moura, curated by Napê Rocha, showing characters in domestic settings and situations of apparent stillness.",
+   "sinopse_es": "Pinturas de Agostinho Moura, con curaduría de Napê Rocha, que muestran personajes en ambientes domésticos y situaciones de aparente quietud.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -2533,6 +2635,41 @@
    "sessoes": [
     {
      "data": "2026-12-09",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Desmanche: somáticas, feminismos e processos de criação na cena expandida",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Centro Coreográfico da Cidade do Rio de Janeiro",
+   "endereco": "Rua José Higino, 115",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Programação de um dia no Centro Coreográfico em torno de somáticas, feminismos e processos de criação na cena expandida, das 10h às 19h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131159",
+   "id": "f-512e986608",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "A one-day programme at the Centro Coreográfico around somatics, feminisms and creative processes in the expanded scene, from 10 a.m. to 7 p.m.",
+   "sinopse_es": "Programación de un día en el Centro Coreográfico en torno a somáticas, feminismos y procesos de creación en la escena expandida, de 10 a 19 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
      "hora": "12:30"
     }
    ],
@@ -2815,6 +2952,41 @@
    "sinopse_en": "Comic horror play with puppets, objects and masks about a creature made in pursuit of artistic perfection. Directed by Márcio Nascimento; created at the Laboratório Cênico.",
    "sinopse_es": "Obra de terror cómico con títeres, objetos y máscaras sobre una criatura creada en busca de la perfección artística. Dirección de Márcio Nascimento; creada en el Laboratório Cênico.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Quartas Acústicas: Carlos Gadelha apresenta Les Voix Humanes",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Carlos Gadelha apresenta \"Les Voix Humanes\", programa dedicado à voz humana e à música instrumental dos séculos XVI e XVII.",
+   "link": "https://bileto.sympla.com.br/event/131205",
+   "id": "f-68363c29ef",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Carlos Gadelha presents \"Les Voix Humanes\", a programme devoted to the human voice and instrumental music of the 16th and 17th centuries.",
+   "sinopse_es": "Carlos Gadelha presenta \"Les Voix Humanes\", programa dedicado a la voz humana y a la música instrumental de los siglos XVI y XVII.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -5705,6 +5877,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ponto de Equilíbrio",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Riotur (Calendário Oficial)",
+   "sinopse": "Ponto de Equilíbrio faz show no Circo Voador, na Lapa.",
+   "link": "https://riotur.rio/evento-calendario/ponto-de-equilibrio-no-circo-voador/",
+   "id": "f-e1bf46db8c",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Ponto de Equilíbrio plays at Circo Voador, in Lapa.",
+   "sinopse_es": "Ponto de Equilíbrio se presenta en el Circo Voador, en Lapa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-11",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "R$ 80",
    "preco_min": 80,
    "preco_max": 80,
@@ -6266,6 +6473,41 @@
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sarau da Av Rio: Duo Cantiga, com Pedro Sett e Tácio Prevatto",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "O Duo Cantiga, formado por Pedro Sett e Tácio Prevatto, é a atração do Sarau da Av Rio no Centro da Música Carioca, na Tijuca.",
+   "link": "https://bileto.sympla.com.br/event/131209",
+   "id": "f-9e4f846774",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Duo Cantiga, formed by Pedro Sett and Tácio Prevatto, is the guest of the Sarau da Av Rio at the Centro da Música Carioca, in Tijuca.",
+   "sinopse_es": "El Duo Cantiga, formado por Pedro Sett y Tácio Prevatto, es la atracción del Sarau da Av Rio en el Centro da Música Carioca, en Tijuca.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
    "titulo": "Cores Sonoras",
    "areas": [
     "Música"
@@ -6620,6 +6862,41 @@
    "sinopse_en": "Rodrigo Santos is the guest of the Temporada de Encontros e Memórias (TEM), at the Museu da Imagem e do Som, in Copacabana, with free admission.",
    "sinopse_es": "Rodrigo Santos es el invitado de la Temporada de Encontros e Memórias (TEM), en el Museu da Imagem e do Som, en Copacabana, con entrada gratuita.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Roberta Sá",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Riotur (Calendário Oficial)",
+   "sinopse": "Roberta Sá faz show no Circo Voador, na Lapa.",
+   "link": "https://riotur.rio/evento-calendario/roberta-sa-no-circo-voador/",
+   "id": "f-2c1746df29",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Roberta Sá plays at Circo Voador, in Lapa.",
+   "sinopse_es": "Roberta Sá se presenta en el Circo Voador, en Lapa.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -7596,6 +7873,45 @@
    "sessoes": [
     {
      "data": "2026-12-15",
+     "hora": "18:30"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Justiça em Cena: A Alma Imoral",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Centro Cultural do Poder Judiciário – Auditório Desembargador Antonio Carlos Amorim",
+   "endereco": "Avenida Erasmo Braga",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O projeto Justiça em Cena apresenta \"A Alma Imoral\" no auditório do Centro Cultural do Poder Judiciário, no Centro, em duas noites.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/justica-em-cena-apresenta-a-alma-imoral/3673751",
+   "id": "f-e97ba95fb6",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "The Justiça em Cena project presents \"A Alma Imoral\" in the auditorium of the Centro Cultural do Poder Judiciário, downtown, on two evenings.",
+   "sinopse_es": "El proyecto Justiça em Cena presenta \"A Alma Imoral\" en el auditorio del Centro Cultural do Poder Judiciário, en el Centro, en dos noches.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
      "hora": "19:00"
     }
    ],
@@ -8487,6 +8803,85 @@
     {
      "data": "2026-12-18",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Plateia R$ 40 (inteira) e R$ 20 (meia); balcão R$ 30 (inteira) e R$ 15 (meia)",
+   "preco_min": 15,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Quando Eu Me Chamar Saudade – 40 anos sem Nelson Cavaquinho",
+   "areas": [
+    "Música"
+   ],
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "endereco": "Av. República do Paraguai, 230",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Três noites em homenagem a Nelson Cavaquinho, 40 anos após sua morte: Carlinhos Vergueiro na sexta (18), Moacyr Luz no sábado (19) e o Grupo Semente com Simone Mazzer no domingo (20). Celebra também os 50 anos do teatro.",
+   "fonte": "Bilheteria Digital",
+   "link": "https://www.bilheteriadigital.com/quando-eu-me-chamar-saudade-40-anos-sem-nelson-cavaquinho-18-de-dezembro",
+   "id": "f-2bf002bab2",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Three nights honouring Nelson Cavaquinho, 40 years after his death: Carlinhos Vergueiro on Friday (18), Moacyr Luz on Saturday (19) and Grupo Semente with Simone Mazzer on Sunday (20). It also celebrates the theatre's 50th anniversary.",
+   "sinopse_es": "Tres noches en homenaje a Nelson Cavaquinho, 40 años después de su muerte: Carlinhos Vergueiro el viernes (18), Moacyr Luz el sábado (19) y el Grupo Semente con Simone Mazzer el domingo (20). También celebra los 50 años del teatro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sarau da Jovelina",
+   "areas": [
+    "Música",
+    "Livros & Debates"
+   ],
+   "local": "Arena Cultural Jovelina Pérola Negra",
+   "endereco": "Praça Ênio, s/nº",
+   "bairro": "Pavuna",
+   "regiao": "Zona Norte",
+   "sinopse": "Sarau na Arena Cultural Jovelina Pérola Negra, na Pavuna.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/116101",
+   "id": "f-5e1c8f1c9c",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Sarau (open performance evening) at the Arena Cultural Jovelina Pérola Negra, in Pavuna.",
+   "sinopse_es": "Sarao en la Arena Cultural Jovelina Pérola Negra, en Pavuna.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "",
@@ -8798,6 +9193,41 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Mariroots presents the show \"Só Pedrada!\", marking 20 years, at Fundição Progresso, in Lapa, as part of the venue's summer season.",
    "sinopse_es": "Mariroots presenta el show \"Só Pedrada!\", que marca 20 años, en la Fundição Progresso, en Lapa, dentro de la temporada de verano de la casa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Matanza Ritual Fest",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Riotur (Calendário Oficial)",
+   "sinopse": "Noite do Matanza Ritual Fest no Circo Voador, na Lapa.",
+   "link": "https://riotur.rio/evento-calendario/matanza-ritual-fest-no-circo-voador/",
+   "id": "f-fb518bfeaf",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Matanza Ritual Fest night at Circo Voador, in Lapa.",
+   "sinopse_es": "Noche del Matanza Ritual Fest en el Circo Voador, en Lapa.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -9238,6 +9668,41 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Barão Vermelho",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "fonte": "Riotur (Calendário Oficial)",
+   "sinopse": "O Barão Vermelho faz show no Circo Voador, na Lapa.",
+   "link": "https://riotur.rio/evento-calendario/barao-vermelho-no-circo-voador/",
+   "id": "f-84cc49e77e",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Barão Vermelho plays at Circo Voador, in Lapa.",
+   "sinopse_es": "Barão Vermelho se presenta en el Circo Voador, en Lapa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "21:00"
     }
    ],
@@ -9335,6 +9800,76 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Delacruz, Pagode do Adame and DJ Saddam in the Noites de Verão series, atop Morro da Urca.",
    "sinopse_es": "Delacruz, Pagode do Adame y DJ Saddam en la serie Noites de Verão, en lo alto del Morro da Urca.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 26,31",
+   "preco_min": 26.31,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Local acessível para cadeirantes",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Música no Assyrio: Celebrando o Natal",
+   "areas": [
+    "Música"
+   ],
+   "local": "Theatro Municipal do Rio de Janeiro – Salão Assyrio",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "Concerto de Natal com violinos no Salão Assyrio, com um grande coro formado pelo próprio público para cantar canções natalinas. Duração de 60 minutos.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/861925",
+   "id": "f-4db2d8abbe",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Christmas concert with violins in the Salão Assyrio, with a large choir formed by the audience itself to sing Christmas songs. 60 minutes long.",
+   "sinopse_es": "Concierto de Navidad con violines en el Salão Assyrio, con un gran coro formado por el propio público para cantar canciones navideñas. Duración de 60 minutos.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Clássicos Domingos: Encontro Natalino de Corais",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "sinopse": "Encontro natalino de corais na série Clássicos Domingos, no Centro da Música Carioca, na Tijuca.",
+   "link": "https://bileto.sympla.com.br/event/131210",
+   "id": "f-9b2ec964ca",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Christmas gathering of choirs in the Clássicos Domingos series, at the Centro da Música Carioca, in Tijuca.",
+   "sinopse_es": "Encuentro navideño de coros en la serie Clássicos Domingos, en el Centro da Música Carioca, en Tijuca.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -11600,6 +12135,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-10",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Prainha com Ferrugem",
+   "areas": [
+    "Música"
+   ],
+   "local": "Riocentro",
+   "endereco": "Avenida Salvador Allende, 6555",
+   "bairro": "Barra Olímpica",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Ferrugem leva o evento Prainha ao Riocentro, na Barra Olímpica, com abertura dos portões às 14h.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/prainha-com-ferrugem-2027-riocentro/",
+   "id": "f-19c782114d",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Ferrugem brings the Prainha event to Riocentro, in Barra Olímpica, with gates opening at 2 p.m.",
+   "sinopse_es": "Ferrugem lleva el evento Prainha al Riocentro, en Barra Olímpica, con apertura de puertas a las 14 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-11",
      "hora": "19:00"
     },
@@ -13019,6 +13589,41 @@
    "sessoes": [
     {
      "data": "2027-01-24",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "de R$ 50 a R$ 100 (o menor pode ser meia-entrada)",
+   "preco_min": 50,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Acesso para cadeirantes pela lateral da plateia; balcão só por escadas",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Brincando com Bento e Totó: Especial de Carnaval",
+   "areas": [
+    "Infantil"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "sinopse": "Musical interativo com Bento, Totó e sua turma, com canções como \"Funk do Patinho\" e temas como amizade, alimentação e meio ambiente. Duração de 60 minutos.",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/bento-e-toto-especial-de-carnaval-17214",
+   "id": "f-200c1f3572",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Interactive musical with Bento, Totó and friends, with songs such as \"Funk do Patinho\" and themes like friendship, eating habits and the environment. 60 minutes long.",
+   "sinopse_es": "Musical interactivo con Bento, Totó y su pandilla, con canciones como \"Funk do Patinho\" y temas como la amistad, la alimentación y el medio ambiente. Duración de 60 minutos.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-24",
      "hora": "19:30"
     }
    ],
@@ -13089,6 +13694,41 @@
    "sessoes": [
     {
      "data": "2027-01-26",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "de R$ 70 a R$ 220 (o menor pode ser meia-entrada)",
+   "preco_min": 70,
+   "preco_max": 220,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Diogo Almeida: Volta às Aulas",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "sinopse": "O humorista Diogo Almeida apresenta o show \"Volta às Aulas\", com a personagem Marli, sobre a volta ao ano letivo depois das férias.",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/diogo-almeida-volta-as-aulas-17184",
+   "id": "f-e17bc7a66f",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Comedian Diogo Almeida presents the show \"Volta às Aulas\", with his character Marli, about going back to school after the holidays.",
+   "sinopse_es": "El humorista Diogo Almeida presenta el show \"Volta às Aulas\", con su personaje Marli, sobre la vuelta a clases después de las vacaciones.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-26",
      "hora": "20:00"
     }
    ],
@@ -13151,6 +13791,41 @@
    "entrou_em": "2026-11-29",
    "sinopse_en": "Flávio Andrade presents the show \"Sobrevivendo à Própria Família\" at Del'Art, in Barra.",
    "sinopse_es": "Flávio Andrade presenta el espectáculo \"Sobrevivendo à Própria Família\" en el Del'Art, en Barra.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Diogo Almeida: Volta às Aulas",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "O humorista Diogo Almeida apresenta o show \"Volta às Aulas\" no Teatro Clara Nunes, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130867",
+   "id": "f-35a73f549f",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Comedian Diogo Almeida presents the show \"Volta às Aulas\" at Teatro Clara Nunes, in Gávea.",
+   "sinopse_es": "El humorista Diogo Almeida presenta el show \"Volta às Aulas\" en el Teatro Clara Nunes, en Gávea.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -13782,6 +14457,41 @@
    "entrou_em": "2026-12-03",
    "sinopse_en": "Ana Carolina brings her \"25 Anas\" tour, revisiting songs from her career, to Espaço Hall. One night only.",
    "sinopse_es": "Ana Carolina lleva al Espaço Hall la gira \"25 Anas\", que repasa canciones de su trayectoria. Presentación única.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "de R$ 45 a R$ 90 (o menor pode ser meia-entrada)",
+   "preco_min": 45,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Top 10 da Galinha Pintadinha",
+   "areas": [
+    "Infantil"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "sinopse": "Show com as músicas mais conhecidas da Galinha Pintadinha, como \"Pintinho Amarelinho\" e \"A Baratinha\", com os personagens ao vivo e uma MC como anfitriã.",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/top-10-galinha-pintadinha-17212",
+   "id": "f-6a63990a1f",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "Show with Galinha Pintadinha's best-known songs, such as \"Pintinho Amarelinho\" and \"A Baratinha\", with the characters live and an MC as host.",
+   "sinopse_es": "Show con las canciones más conocidas de Galinha Pintadinha, como \"Pintinho Amarelinho\" y \"A Baratinha\", con los personajes en vivo y una MC como anfitriona.",
    "faixa": "acima80",
    "status": "conferido"
   },

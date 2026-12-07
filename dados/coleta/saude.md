@@ -10,9 +10,7 @@
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 7603 sessões de cinema
-- Sympla: 1771 eventos no Rio
-- Fever: 56 eventos no Rio
+- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`.
 
 ## Fichas automáticas (sem IA)
 
@@ -21,20 +19,20 @@
 
 ## Redação (tarefa do Claude, segundas e quintas)
 
-- Última entrega: 2026-12-03
-  - 2026-11-30: 0 novas, 0 corrigidas, 0 recusadas — A boa de 12/12: Leci Brandão na Mangueira no lugar de Jota Quest, para manter um destaque fora do eixo Centro–Zona Sul
+- Última entrega: 2026-12-07
   - 2026-11-30: 1 novas, 0 corrigidas, 0 recusadas — Picasso no Sesc (Galeria VÃO) na agenda e nas boas do mês; ronda do Sesc passa a ler a galeria
   - 2026-12-03: 18 novas, 1 corrigidas, 0 recusadas — Lote 1 de 03/12: Sesc (bibliotecas de Botafogo e Cocotá), Coral RéP, exposição na Casa Brasil, rede municipal e casas de samba na Sympla
   - 2026-12-03: 14 novas, 3 corrigidas, 0 recusadas — Lote 2 de 03/12: Fever, Uhuu, Ingresso.com e Riotur (Natal na rua, MIS, EcoVilla, Noites de Verão)
   - 2026-12-03: 11 novas, 2 corrigidas, 0 recusadas — Lote 3 de 03/12: CCBB (adiamento e Música no Museu), Festival Radamés Gnattali, Travessa, Carioca da Gema, Museu do Pontal, UERJ
   - 2026-12-03: 13 novas, 1 corrigidas, 0 recusadas — Lote 4 de 03/12: Sympla (samba, choro, cineclube, teatros comerciais de janeiro)
   - 2026-12-03: 0 novas, 0 corrigidas, 0 recusadas — Boas do mês: sai Leo Gandelman (3/12, já passa hoje), entra Ana Carolina no Espaço Hall (30/1)
+  - 2026-12-07: 20 novas, 0 corrigidas, 0 recusadas — Lote 1 de 07/12: 20 fichas novas (exposições, rede municipal na Sympla, Circo Voador, Bilheteria Digital, Fever, Uhuu); boas do mês revistas (saíram Ferrugem e Clássicos do Brasil, já passados).
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-02-05: **350**
-- Por região: Centro 135, Zona Sul 106, Zona Norte 62, Zona Sudoeste 31, Zona Oeste 16
-- Fora da Zona Sul: 70%
+- Fichas da redação de hoje até 2027-02-05: **370**
+- Por região: Centro 143, Zona Sul 108, Zona Norte 67, Zona Sudoeste 33, Zona Oeste 19
+- Fora da Zona Sul: 71%
 - Grátis: 56
 
 ## Alarmes

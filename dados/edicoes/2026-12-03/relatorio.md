@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 5 de fevereiro de 2027
 
-- Eventos e exposições: **876** (825 eventos com 8097 sessões; 51 em cartaz)
-- Grátis: **56** · preço popular (até R$ 40): **135**
-- Conferidos sem ressalva: **873** · a confirmar: **3**
+- Eventos e exposições: **896** (842 eventos com 8117 sessões; 54 em cartaz)
+- Grátis: **56** · preço popular (até R$ 40): **136**
+- Conferidos sem ressalva: **893** · a confirmar: **3**
 
 ## Distribuição por região
 
-- Centro: 142
-- Zona Sul: 258
-- Zona Sudoeste: 194
-- Zona Norte: 204
-- Zona Oeste: 78
+- Centro: 150
+- Zona Sul: 260
+- Zona Sudoeste: 196
+- Zona Norte: 209
+- Zona Oeste: 81
 
 ## Conferente independente (IA)
 
@@ -98,7 +98,9 @@
 - [baixa] **Infâncias** (f-33ccd17d21) — Preço não informado na fonte
 - [baixa] **Gordon Parks: A América Sou Eu** (f-364a443249) — Preço não informado na fonte
 - [baixa] **Borda, de Mateu Velasco** (f-514938dd7f) — Preço não informado na fonte
+- [baixa] **Feitiço e Conspiração: Para Sonhar Outros Planos de Paz** (f-54b1c001c4) — Preço não informado na fonte
 - [baixa] **Nova Maré 95** (f-6babff2888) — Preço não informado na fonte
+- [baixa] **Puro torpor de um transe de sol** (f-775df88afb) — Preço não informado na fonte
 - [baixa] **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** (f-870b74aa68) — Preço não informado na fonte
 - [baixa] **Hipertelia – Marés de Mudanças** (f-8fafc9a14f) — Preço não informado na fonte
 - [baixa] **Rio Carnaval Expo** (f-91e8f08be9) — Preço não informado na fonte
@@ -107,6 +109,7 @@
 - [baixa] **Priscila Rooxo: De onde venho** (f-c101572372) — Preço não informado na fonte
 - [baixa] **Você já escutou a Terra?** (f-c133dd059e) — Preço não informado na fonte
 - [baixa] **Ar Livre: Artes Visuais** (f-caa5104c81) — Preço não informado na fonte
+- [baixa] **Nos detalhes vivem as histórias** (f-cc455486de) — Preço não informado na fonte
 - [baixa] **Tainan Cabral: Armadilhas no Paraíso** (f-d85692266b) — Preço não informado na fonte
 - [baixa] **Romain Dumesnil: EXORAMA** (f-dbb5dba5a3) — Preço não informado na fonte
 - [baixa] **Andréa Hygino: Projeto parquinho** (f-f3b05f223f) — Preço não informado na fonte
@@ -125,8 +128,10 @@
 - [baixa] **Terças no Ipanema: Celso Fonseca** (f-842d0e6d13) — Preço não informado na fonte
 - [baixa] **Primeira Pessoa** (f-abe3a23c33) — Preço não informado na fonte
 - [baixa] **As Coisas que me Tiram o Sono** (f-cad0eb95eb) — Preço não informado na fonte
+- [baixa] **Desmanche: somáticas, feminismos e processos de criação na cena expandida** (f-512e986608) — Preço não informado na fonte
 - [baixa] **Baile Charme de Natal** (f-bd492022d1) — Preço não informado na fonte
 - [baixa] **Concurso da Corte Real do Carnaval 2027: eliminatórias** (f-09fb8bccf4) — Preço não informado na fonte
+- [baixa] **Quartas Acústicas: Carlos Gadelha apresenta Les Voix Humanes** (f-68363c29ef) — Preço não informado na fonte
 - [baixa] **Dragstar – 14ª temporada: a grande final** (f-f1aadd3e01) — Preço não informado na fonte
 - [baixa] **Simplesmente Shakespeare: Romeu e Julieta** (f-ff4b3d06a0) — Preço não informado na fonte
 - [baixa] **Caminhos de Ciata: a história da matriarca do samba – passeio** (f-103b3921eb) — Preço não informado na fonte
@@ -172,6 +177,7 @@
 - [baixa] **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) — Preço não informado na fonte
 - [baixa] **Kid Abelha** (f-d069568b1c) — Preço não informado na fonte
 - [baixa] **Eliane Salek canta Elis e Elizeth** (f-de2c3cce58) — Preço não informado na fonte
+- [baixa] **Ponto de Equilíbrio** (f-e1bf46db8c) — Preço não informado na fonte
 - [baixa] **Matheus Ceará** (f-96ac8e8073) — Preço não informado na fonte
 - [baixa] **Dingo Béu e o Elfo Maluco** (f-438a649c4e) — Preço não informado na fonte
 - [baixa] **Festival Contarolando Histórias** (f-dcc73bca1e) — Preço não informado na fonte
@@ -181,9 +187,11 @@
 - [baixa] **Já Quero Esse Pagode – FM O Dia no Renascença** (f-59e1d0e722) — Preço não informado na fonte
 - [baixa] **Canela de Velho no Quintal de Benfica: homenagem a Oxum** (f-74efc97d70) — Preço não informado na fonte
 - [baixa] **Pagode com Molho** (f-a30fd6d928) — Preço não informado na fonte
+- [baixa] **Sarau da Av Rio: Duo Cantiga, com Pedro Sett e Tácio Prevatto** (f-9e4f846774) — Preço não informado na fonte
 - [baixa] **Cores Sonoras** (f-e5752a0029) — Preço não informado na fonte
 - [baixa] **Mesmo Rio** (f-345c3d2ed6) — Preço não informado na fonte
 - [baixa] **Grupo Vocal TRIAR: Cores do Brasil** (f-b3fb9d4cd7) — Preço não informado na fonte
+- [baixa] **Roberta Sá** (f-2c1746df29) — Preço não informado na fonte
 - [baixa] **Jota Quest** (f-962f9dcd71) — Preço não informado na fonte
 - [baixa] **A Culpa é dos Amigos** (f-18c472ac54) — Preço não informado na fonte
 - [baixa] **Carol Biazin: Odeio Muito a Despedida** (f-21597b84cf) — Preço não informado na fonte
@@ -200,6 +208,7 @@
 - [baixa] **Adrian Cortês: Moonwalk Fest** (f-ad440effa4) — Preço não informado na fonte
 - [baixa] **Pagode de Verão: Diggo (Conexão Rio-Salvador)** (f-70e1e81da6) — Preço não informado na fonte
 - [baixa] **Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120** (f-aafcf39299) — Preço não informado na fonte
+- [baixa] **Justiça em Cena: A Alma Imoral** (f-e97ba95fb6) — Preço não informado na fonte
 - [baixa] **Mafalda Minnozzi – Voci di Donne** (f-50f15bb931) — Preço não informado na fonte
 - [baixa] **Fausto Fawcett** (f-7bef1eafa6) — Preço não informado na fonte
 - [baixa] **Novo Quinteto: Radamés Gnattali e Oscar Bolão – Festival Radamés Gnattali 120 anos** (f-f9d32e3634) — Preço não informado na fonte
@@ -214,6 +223,7 @@
 - [baixa] **Stand-up: Wêlson Nunes** (f-7ee593a290) — Preço não informado na fonte
 - [baixa] **Com[o] Amortecer a Queda: práticas de uma dança inclinada a cair** (f-abef674624) — Preço não informado na fonte
 - [baixa] **Tributo a Cazuza** (f-0202434169) — Preço não informado na fonte
+- [baixa] **Sarau da Jovelina** (f-5e1c8f1c9c) — Preço não informado na fonte
 - [baixa] **Baile da Didi no Rio Scenarium** (f-9e04c91b88) — Preço não informado na fonte
 - [baixa] **MulheRio do Samba, com Clarisse Grova** (f-bdab8de257) — Preço não informado na fonte
 - [baixa] **Cantos de Força – 10 anos de Afrotelúricos** (f-c3ec0cdbd0) — Preço não informado na fonte
@@ -221,14 +231,18 @@
 - [baixa] **Lenine** (f-0267941c28) — Preço não informado na fonte
 - [baixa] **Azul Limão e Taurus: 40 anos de "Vingança" e "Signo de Taurus"** (f-5cf3c97343) — Preço não informado na fonte
 - [baixa] **Mariroots: Só Pedrada! – 20 anos** (f-d6978cb616) — Preço não informado na fonte
+- [baixa] **Matanza Ritual Fest** (f-fb518bfeaf) — Preço não informado na fonte
 - [baixa] **Roda de conversa: Quintais do Samba como lugar de resistência étnico-racial** (f-2e459d6746) — Preço não informado na fonte
 - [baixa] **Feijuca com Samba: Grupo Arruda no Largo do Boticário** (f-480cca6d4d) — Preço não informado na fonte
 - [baixa] **VVM: Fidelisx & Evy – show de lançamento** (f-d399d5a429) — Preço não informado na fonte
 - [baixa] **A Gongada das Mil Xuxas** (f-0f5a748f7c) — Preço não informado na fonte
 - [baixa] **Festa PLOC 22 Anos** (f-4e5365ffa2) — Preço não informado na fonte
 - [baixa] **Ranther Melo: Vem Que Tá Maneirinho** (f-666f8d5c79) — Preço não informado na fonte
+- [baixa] **Barão Vermelho** (f-84cc49e77e) — Preço não informado na fonte
 - [baixa] **Cone Crew Diretoria** (f-0d6da3e8f2) — Preço não informado na fonte
 - [baixa] **Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam** (f-9ffbd2d5c8) — Preço não informado na fonte
+- [baixa] **Música no Assyrio: Celebrando o Natal** (f-4db2d8abbe) — Preço não informado na fonte
+- [baixa] **Clássicos Domingos: Encontro Natalino de Corais** (f-9b2ec964ca) — Preço não informado na fonte
 - [baixa] **Pagode da Tia Doca convida Marquinho Sathan e Mauro Diniz** (f-2de6ca3be6) — Preço não informado na fonte
 - [baixa] **Festival Wakanda Literário: PagoJazz do Kalebe** (f-c9e9a1edf7) — Preço não informado na fonte
 - [baixa] **Fabinho e Santo de Casa na Batuq** (f-09c39fc3aa) — Preço não informado na fonte
@@ -269,6 +283,7 @@
 - [baixa] **Quintal da Quintão – Revive** (f-fdea4298cb) — Preço não informado na fonte
 - [baixa] **Tô Só Desabafando – Rafael Portugal** (f-31f3aefc12) — Preço não informado na fonte
 - [baixa] **Josephine Baker – A Vênus Negra** (f-2c61aaae5f) — Preço não informado na fonte
+- [baixa] **Prainha com Ferrugem** (f-19c782114d) — Preço não informado na fonte
 - [baixa] **O Formigueiro** (f-d3cd20fe6a) — Preço não informado na fonte
 - [baixa] **Tributo a Tim Maia, com André Marçal** (f-75cdb431e3) — Preço não informado na fonte
 - [baixa] **Feliz Ano Velho – O Musical** (f-3efac883d1) — Preço não informado na fonte
@@ -294,6 +309,7 @@
 - [baixa] **Bluchanga: um tributo a João Donato** (f-95cab216ad) — Preço não informado na fonte
 - [baixa] **Tom Jobim: uma biografia orquestrada** (f-5649c647c0) — Preço não informado na fonte
 - [baixa] **Flávio Andrade: Sobrevivendo à Própria Família** (f-b953f68f34) — Preço não informado na fonte
+- [baixa] **Diogo Almeida: Volta às Aulas** (f-35a73f549f) — Preço não informado na fonte
 - [baixa] **U2 One Love & Orquestra** (f-686ba32d28) — Preço não informado na fonte
 - [baixa] **Brasil Adentro – Viola na mão e pé na estrada** (f-2f821a8c3d) — Preço não informado na fonte
 - [baixa] **Flávio Andrade: Como Sobreviver à Própria Família?** (f-0332d6f066) — Preço não informado na fonte
@@ -404,7 +420,7 @@
 - **07/01**: Aurora – O Despertar da Mulher Exausta
 - **08/01**: Elymar Santos: Estrela Luminosa; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
 - **09/01**: Samba da Volta no Cacique de Ramos; Eles Não Usam Black Tie; Quintal da Quintão – Revive
-- **10/01**: Eles Não Usam Black Tie; Durval e Valcylange – com Cacau Protasio e Rômulo Bellotti; Aurora – O Despertar da Mulher Exausta
+- **10/01**: Prainha com Ferrugem; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
 - **11/01**: Nany (En)canta; O Formigueiro
 - **12/01**: O Formigueiro
 - **13/01**: Suzy Brasil em Massagem Tântrica; Aurora – O Despertar da Mulher Exausta
@@ -421,11 +437,11 @@
 - **24/01**: Candlelight: Vivaldi, As Quatro Estações; Vila Anime – Edição Verão 2027; Eles Não Usam Black Tie
 - **25/01**: O Formigueiro
 - **26/01**: Bluchanga: um tributo a João Donato; Flávio Andrade: Sobrevivendo à Própria Família; Tom Jobim: uma biografia orquestrada
-- **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta
+- **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta; Diogo Almeida: Volta às Aulas
 - **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); Flávio Andrade: Como Sobreviver à Própria Família?
 - **29/01**: Candlelight: Tributo a Linkin Park; Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá); Fervo da Lud
 - **30/01**: Noites de Verão: Vanessa da Mata; Eles Não Usam Black Tie; Tiãozinho da Mocidade convida
-- **31/01**: Candlelight: O Senhor dos Anéis; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
+- **31/01**: Candlelight: O Senhor dos Anéis; Top 10 da Galinha Pintadinha; Eles Não Usam Black Tie
 - **01/02**: O Formigueiro
 - **02/02**: O Formigueiro
 
@@ -467,7 +483,9 @@ Regras de curadoria:
 - **Gordon Parks: A América Sou Eu** — A ronda só trouxe a listagem do CCBB Rio, sem a página própria da exposição: link para a página de programação. Sem texto de apresentação: sinopse mínima, só com título, artista e datas. Horário de visitação tirado das outras exposições do CCBB Rio no mesmo arquivo (o mesmo das fichas do CCBB na base); a fonte não dá o horário desta. Preço e classificação não informados (a listagem só diz "ingressos"). Horário de visitação desta mostra não informado na fonte; campo vazio.
 - **Projeção mapeada de O Quebra-Nozes na fachada do Theatro Municipal** — Os horários das projeções não vêm no trecho coletado (o texto chega cortado); é à noite, segundo a fonte ('noite de abertura').
 - **Borda, de Mateu Velasco** — Período só na ArtRio (07.NOV a 09.JAN; a mostra aparece também na lista de janeiro de 2027, por isso o fim é 9/1/2027). Horário igual nas duas fontes. O site da galeria não tem página própria da exposição: link da página de exposições. Preço não informado (galerias costumam ser grátis, mas nenhuma fonte diz).
+- **Feitiço e Conspiração: Para Sonhar Outros Planos de Paz** — Nenhuma fonte oficial do espaço na ronda; fatos do Arte que Acontece. Horário de visitação e preço não informados; o nome completo do espaço não aparece na fonte.
 - **Nova Maré 95** — A listagem da Sympla só dá o período (1 a 31/12) e o título; horário de visitação, preço e conteúdo da mostra não informados. Organizador: órgão público (Município do Rio).
+- **Puro torpor de um transe de sol** — Período e link da página da exposição no site da galeria; endereço e descrição das obras do Arte que Acontece. Horário de visitação e preço não informados.
 - **Festas, Sambas e Outros Carnavais** — Exposição de longa duração, sem data de fim (fim vazio, aparece como "Em cartaz"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu.
 - **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** — Nenhuma fonte oficial do MAR na ronda; fatos do portal Arte que Acontece. Horário de visitação e preço não informados pela fonte (o MAR costuma abrir de quinta a terça; conferir).
 - **Picasso – A Construção de um Gênio** — Pedido da coordenação editorial (30/11). Link provisório: a notícia do Sesc; trocar pela página do evento (Sesc ou Ingresso.com) quando sair. Exposição nas boas do mês por exceção aberta em 30/11 (período e horário confirmados).
@@ -481,6 +499,7 @@ Regras de curadoria:
 - **Priscila Rooxo: De onde venho** — Fora da lista de candidatas, mas está na mesma fonte (F088), em cartaz e ausente da base. Datas da listagem de exposições do site; horário do rodapé do site. Preço e classificação não informados (a outra exposição do espaço na base está como grátis, mas esta página não diz). A programação do dia 5/12 (oficina, mesa, DJ) não virou ficha própria.
 - **Você já escutou a Terra?** — Nenhuma fonte oficial na ronda deu os fatos; usados os do portal Arte que Acontece. Horário de visitação e preço não informados. A abertura (4/12, 17h) já tem ficha própria.
 - **Ar Livre: Artes Visuais** — A fonte não dá o horário de visitação nem o preço; registrei só a abertura. Numa das listagens o fim aparece como '14 FEV 2026', erro evidente; vale 14/2/2027, como na outra listagem.
+- **Nos detalhes vivem as histórias** — O site do museu (feed) não trouxe a exposição; fatos e link do Arte que Acontece. Horário de visitação e preço não informados.
 - **Tainan Cabral: Armadilhas no Paraíso** — Nenhuma fonte oficial do MAR na ronda; fatos do Arte que Acontece. Horário e preço não informados por esta fonte.
 - **Luzes da Guanabara no Palácio Tiradentes** — Só a Riotur tem o evento na ronda; o serviço não diz o horário diário em que as luzes ficam acesas (o acendimento de estreia foi em 2/12, às 18h). "Decoração de luzes" deduzido do nome; a ronda traz só o bloco de serviço. Na rua presumido (fachada).
 - **Romain Dumesnil: EXORAMA** — Preço não informado. Achada pelo radar do Arte que Acontece; fatos do site da galeria.
@@ -506,6 +525,7 @@ Regras de curadoria:
 - **Terças no Ipanema: Celso Fonseca** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; classifiquei como Música pela série.
 - **Primeira Pessoa** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **As Coisas que me Tiram o Sono** — A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Desmanche: somáticas, feminismos e processos de criação na cena expandida** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). O formato (encontro, seminário) foi deduzido do título.
 - **Música no Museu: Luiz Bomfim e Regina Lacerda** — No 4º andar, sala 26.
 - **Luiz Bomfim e Regina Lacerda – Concertos de Natal** — O roteiro não informa classificação etária nem acessibilidade.
 - **Corais infantis da UFRJ – Concerto de Natal na Candelária** — O roteiro não informa classificação etária nem acessibilidade.
@@ -513,6 +533,7 @@ Regras de curadoria:
 - **Orquestra Sinfônica Brasileira – Concertos na Enseada, edição de Natal** — A revista não informa o programa nem se é no auditório ou na esplanada.
 - **Concurso da Corte Real do Carnaval 2027: eliminatórias** — Só a Riotur traz o evento na ronda. Não informa preço nem classificação; atrações 'em breve'. A Riotur escreve 'LBT+' aqui e 'LGBT+' na página das finais; usei LGBT+.
 - **Nasce uma FrankStella** — Grátis. A peça nasceu no Laboratório Cênico (processo de criação colaborativo); entrou como espetáculo, não como apresentação de curso.
+- **Quartas Acústicas: Carlos Gadelha apresenta Les Voix Humanes** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **PT-BR Mostra de Teatro Brasil** — Uma ficha para a mostra; o espetáculo de cada dia e a classificação de cada um estão no link. Sessões de quarta a domingo, como diz a fonte.
 - **Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro** — A fonte não diz se R$ 10 é a inteira nem a classificação. "Primeira noite": 9/12 é o primeiro dia do festival.
 - **Quarteto de Cordas da UFF** — O roteiro não diz se R$ 30 é a inteira. O roteiro não informa classificação etária nem acessibilidade.
@@ -575,6 +596,7 @@ Regras de curadoria:
 - **Berlin Kabarett, da Companhia Ensaio Aberto** — Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação.
 - **Kid Abelha** — Só a Riotur traz o evento com dia e hora; o Visit Rio confirma Kid Abelha na programação da Brava Arena, sem data. Pela regra, sem preço. Bairro igual às outras fichas do local (Gávea; a Riotur diz Lagoa). Classificação não informada.
 - **Eliane Salek canta Elis e Elizeth** — A listagem da Sympla não informa preço nem classificação. Sobrenomes de Elis (Regina) e Elizeth (Cardoso) completados pelo título. A fonte não dá o número do endereço.
+- **Ponto de Equilíbrio** — Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada.
 - **MPB Entre Amigos** — A fonte não diz quem toca. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Matheus Ceará** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero.
 - **Candlelight: Tributo ao Oasis** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
@@ -590,6 +612,7 @@ Regras de curadoria:
 - **Canela de Velho no Quintal de Benfica: homenagem a Oxum** — A listagem da Sympla não informa preço nem classificação. Organização independente. A fonte não diz o formato; 'roda' é suposição pelo nome do grupo.
 - **Pagode com Molho** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca.
 - **Cadê o Sobrevento?** — Ronda de 26/11: novas sessões em 5, 6, 12 e 13/12. Para essas a agenda não informa o preço; o preço da ficha (R$ 20, meia R$ 10) é o das sessões de novembro. A sessão de 22/11 (a única com Libras) já passou e saiu. Classificação livre. O Sesc ainda não informou o preço das sessões de dezembro; mantido o de novembro.
+- **Sarau da Av Rio: Duo Cantiga, com Pedro Sett e Tácio Prevatto** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Cores Sonoras** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; Música presumida pelo título.
 - **Cidade do Encanto – Palco Praya CCBB** — O resumo da página diz classificação livre e o bloco de serviço diz 18 anos: ficou 18, do serviço. Evento patrocinado por marca de cerveja; a ficha cobre só o palco do CCBB (o festival tem outros dois endereços).
 - **Mesmo Rio** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
@@ -600,6 +623,7 @@ Regras de curadoria:
 - **Canta Navidad – Coro Intercantus e convidados (Tijuca)** — O roteiro não informa classificação etária nem acessibilidade.
 - **Candlelight: O Melhor de Outlander** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Acessibilidade não informada.
 - **Temporada de Encontros e Memórias: Rodrigo Santos** — Só a Riotur tem o evento na ronda; o serviço não diz o formato (show ou conversa). Música presumida.
+- **Roberta Sá** — Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada.
 - **Jota Quest** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
 - **4 anos de Vou de Lado B, com Príncipe e Imaginasamba** — Endereço repetido igual ao da base para a quadra (a página dá o número 3102).
 - **Rodrigo Sant'Anna – Mulheres em Turbulência** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada.
@@ -627,6 +651,7 @@ Regras de curadoria:
 - **Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria Casa do Choro.
 - **O Auto da Compadecida 2 (sessão na biblioteca, Ilha do Governador)** — A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). Sessão especial gratuita fora da grade comercial.
 - **Candlelight na Esplanada – Concertos na Enseada, edição de Natal** — Marquei 'na rua' porque a revista indica a esplanada. Programa e intérpretes não informados.
+- **Justiça em Cena: A Alma Imoral** — A listagem da Sympla não dá número no endereço, preço nem classificação. Organizador: órgão público (Centro Cultural do Poder Judiciário). Elenco não informado. A Sympla tem uma página por sessão; usei a de 15/12 (a de 16/12 é sympla.com.br/evento/.../3673753).
 - **Mafalda Minnozzi – Voci di Donne** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: IICRio (o próprio instituto).
 - **Fausto Fawcett** — A Ingresso.com dá uma única data (15/12, 19h) dentro do período; a agenda do Sesc na ronda ainda não traz o show. Preço não informado.
 - **Novo Quinteto: Radamés Gnattali e Oscar Bolão – Festival Radamés Gnattali 120 anos** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria Casa do Choro.
@@ -651,6 +676,8 @@ Regras de curadoria:
 - **Candlelight: Clássicos de Natal** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Com[o] Amortecer a Queda: práticas de uma dança inclinada a cair** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz se é apresentação ou prática aberta (aula).
 - **Tributo a Cazuza** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Intérpretes não informados.
+- **Quando Eu Me Chamar Saudade – 40 anos sem Nelson Cavaquinho** — A Bilheteria Digital tem uma página por noite; usei a da primeira. Acessibilidade não informada.
+- **Sarau da Jovelina** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz quem se apresenta.
 - **Baile da Didi no Rio Scenarium** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
 - **MulheRio do Samba, com Clarisse Grova** — A listagem da Sympla não informa preço, classificação nem o número do endereço. Nova edição da noite que já esteve na base (27/11).
 - **Cantos de Força – 10 anos de Afrotelúricos** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; Música presumida pelo título.
@@ -660,6 +687,7 @@ Regras de curadoria:
 - **Murilo Couto – Novo Show** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. A página cita acessibilidade, mas o texto chega cortado; o balcão só tem acesso por escadas.
 - **Kay Lyra** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Mariroots: Só Pedrada! – 20 anos** — Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-mariroots-so-pedrada/). Nenhuma das duas dá preço nem classificação na ronda.
+- **Matanza Ritual Fest** — Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada. A escalação não é informada.
 - **Fernanda Santanna** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Roda de conversa: Quintais do Samba como lugar de resistência étnico-racial** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Feijuca com Samba: Grupo Arruda no Largo do Boticário** — A listagem da Sympla não informa preço nem classificação. Não marquei "na rua": a fonte não diz se é ao ar livre.
@@ -672,9 +700,12 @@ Regras de curadoria:
 - **Festa PLOC 22 Anos** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação e atrações não informadas.
 - **Candlelight: O Melhor de Hans Zimmer** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de 30/1 incluídas com o avanço da janela.
 - **Ranther Melo: Vem Que Tá Maneirinho** — A listagem da Sympla não informa preço nem classificação. Organizador: Arte & Entretenimento. Humor presumido (Teatro).
+- **Barão Vermelho** — Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada.
 - **Cone Crew Diretoria** — Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-cone-crew-diretoria/). Nenhuma das duas dá preço nem classificação na ronda.
 - **Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico** — O site dá só o preço 'a partir de', sem dizer se é inteira.
 - **Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. A data (19/12) é a única citada no texto da página da Riotur. Acesso pelo bondinho (não informado o custo).
+- **Música no Assyrio: Celebrando o Natal** — O preço 'a partir de' da Fever pode ser meia-entrada; a inteira não aparece no texto. Os músicos não são nomeados.
+- **Clássicos Domingos: Encontro Natalino de Corais** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Os corais participantes não são informados.
 - **Trio Laetare – Concertos de Natal** — O roteiro indica 120 lugares. O roteiro não informa classificação etária nem acessibilidade.
 - **Pagode da Tia Doca convida Marquinho Sathan e Mauro Diniz** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço; nome do espaço igual ao das outras fichas da casa. A fonte chama a casa de "Centro Cultural Tia Doca"; mantido o nome "Espaço Cultural Tia Doca", usado nas outras fichas, para não duplicar o lugar.
 - **Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita** — Venda pelo site da orquestra e pela Ticket360. O roteiro não informa classificação etária nem acessibilidade.
@@ -724,6 +755,7 @@ Regras de curadoria:
 - **Quintal da Quintão – Revive** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizadora: Renata Quintão.
 - **Tô Só Desabafando – Rafael Portugal** — A listagem da Sympla não informa preço nem classificação. A Sympla dá o período de 9/1, 20h30, a 10/1, 19h30; presumida uma sessão em cada dia, nessas horas.
 - **Josephine Baker – A Vênus Negra** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (9/1, 21h, a 31/1, 20h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 21h e domingo às 20h.
+- **Prainha com Ferrugem** — Só a Riotur dá os fatos na ronda. Hora = abertura dos portões. A Riotur diz 'a partir de R$95', mas o protocolo pede confirmação do preço da Riotur: deixei sem preço. Classificação não informada.
 - **O Formigueiro** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período (11/1 a 2/2, 19h); o período começa numa segunda e acaba numa terça, então as sessões podem ser no começo da semana. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Nany (En)canta** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A página fala em apresentações mensais; a fonte dá 11/1 e 15/2 (esta fora da janela de 60 dias). Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa.
 - **Suzy Brasil em Massagem Tântrica** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
@@ -761,10 +793,13 @@ Regras de curadoria:
 - **Lavagem do Rio ao Bonfim** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
 - **Dilsinho: Velho Testamento** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço nem se há outras atrações no horário.
 - **10 anos do Projeto Teatro Nômade** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Programação da comemoração não informada; número da rua não informado.
+- **Brincando com Bento e Totó: Especial de Carnaval** — A inteira não aparece separada na fonte. Acesso ao balcão só por escadas, segundo a página.
 - **Diego Besou em Upa que Pariu** — Mesmo espetáculo da ficha 'Diego Besou em Upa que Pariu' da Areninha Jacob do Bandolim (22/1); a listagem desta data não traz o nome do humorista nem o preço. Organizador: órgão público.
 - **Bluchanga: um tributo a João Donato** — Intérpretes e preço não informados na listagem.
+- **Diogo Almeida: Volta às Aulas** — A inteira não aparece separada na fonte. Acessibilidade não informada.
 - **Tom Jobim: uma biografia orquestrada** — A listagem só dá o título; intérpretes e preço não informados.
 - **Flávio Andrade: Sobrevivendo à Própria Família** — Preço e gênero não informados na listagem.
+- **Diogo Almeida: Volta às Aulas** — A listagem da Sympla não informa preço nem classificação.
 - **U2 One Love & Orquestra** — Preço não informado. Classificação 'General Audiences' lida como livre.
 - **Brasil Adentro – Viola na mão e pé na estrada** — Preço não informado na listagem. 'Rock rural' vem do nome de um dos grupos.
 - **Flávio Andrade: Como Sobreviver à Própria Família?** — Preço e gênero não informados na listagem.
@@ -783,6 +818,7 @@ Regras de curadoria:
 - **Tiãozinho da Mocidade convida** — A listagem da Sympla não diz quem são os convidados, o preço nem a classificação. Música presumida. Organizador: órgão público (Município do Rio).
 - **Noites de Verão: Vanessa da Mata** — Só a Riotur tem o evento na ronda; preço da Riotur ("a partir de R$ 180") não publicado, por falta de confirmação na venda oficial. Classificação não informada. Local escrito como nas outras fichas da série.
 - **Ana Carolina: 25 Anas** — Só a Uhuu tem o evento. Hora do show prevista (23h); a casa abre às 20h. O menor preço pode ser meia-entrada; o maior é de setor especial.
+- **Top 10 da Galinha Pintadinha** — A inteira não aparece separada na fonte.
 - **Candlelight: O Senhor dos Anéis** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação e acessibilidade não informadas. Sessões de 26/2 fora da janela.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
