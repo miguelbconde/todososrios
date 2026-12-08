@@ -1592,6 +1592,14 @@
    "veredito": "diverge",
    "detalhe": "Sinopse sugeria evento semanal; bairro na fonte é Lapa.",
    "resolucao": "Corrigido: sinopse só com o que a fonte diz; bairro mantido como Centro, padrão da base."
+  },
+  {
+   "id": "f-512e986608",
+   "titulo": "Desmanche: somáticas, feminismos e processos de criação na cena expandida",
+   "campo": "preco/horario/sinopse",
+   "veredito": "diverge",
+   "detalhe": "A Sympla dava 10h às 19h, sem preço; o PDF da Secretaria dá 10h às 21h30, grátis, livre, e descreve a programação.",
+   "resolucao": "Corrigido: preço, classificação, horário de término e sinopse pelo PDF."
   }
  ]
 }
