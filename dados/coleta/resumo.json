@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-07 06:12 UTC",
- "segundos": 208,
+ "feito_em": "2026-12-08 06:01 UTC",
+ "segundos": 196,
  "fontes": [
   {
    "ids": [
@@ -15,7 +15,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 64794,
+   "caracteres": 64753,
    "url_final": "https://www.agentilcarioca.com.br/",
    "paginas": [
     "https://www.agentilcarioca.com.br/",
@@ -32,7 +32,7 @@
     "https://www.agentilcarioca.com.br/exhibitions/153-romain-dumesnil-exorama/",
     "https://www.agentilcarioca.com.br/exhibitions/154-amigo-oculto/"
    ],
-   "mencoes_de_data": 266,
+   "mencoes_de_data": 265,
    "situacao": "coletada",
    "arquivo": "F001.txt"
   },
@@ -48,7 +48,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 34130,
+   "caracteres": 34259,
    "url_final": "https://academia.org.br/eventos",
    "paginas": [
     "https://academia.org.br/eventos",
@@ -64,7 +64,7 @@
     "https://www.academia.org.br/academia/academias-estaduais",
     "https://academia.org.br/compliance/manual-de-conduta"
    ],
-   "mencoes_de_data": 37,
+   "mencoes_de_data": 39,
    "situacao": "coletada",
    "arquivo": "F002.txt"
   },
@@ -78,9 +78,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 11 página(s)"
    ],
-   "caracteres": 51423,
+   "caracteres": 47851,
    "url_final": "https://www.gov.br/arquivonacional/pt-br",
    "paginas": [
     "https://www.gov.br/arquivonacional/pt-br",
@@ -89,14 +89,13 @@
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/atendimento-1",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/bases-de-dados-e-instrumentos-de-pesquisa",
     "https://www.gov.br/arquivonacional/pt-br/acesso-a-informacao/institucional/acervo",
-    "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/satisfacao",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/reproducao-de-documentos-e-emissao-de-certidoes",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/decreto",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/orientacao-tecnica-1",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/legislacao"
    ],
-   "mencoes_de_data": 78,
+   "mencoes_de_data": 73,
    "situacao": "coletada",
    "arquivo": "F005.txt"
   },
@@ -130,7 +129,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 31361,
+   "caracteres": 31375,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -168,13 +167,13 @@
     "feed (20 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 8464,
+   "caracteres": 10117,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
     "https://www.barcariocadagema.com.br/shows"
    ],
-   "mencoes_de_data": 20,
+   "mencoes_de_data": 42,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -201,9 +200,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 22 página(s)"
+    "texto de 20 página(s)"
    ],
-   "caracteres": 71971,
+   "caracteres": 59802,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -215,8 +214,6 @@
     "https://ccbb.com.br/rio-de-janeiro/programacao/cinemateca-do-mam-no-ccbb/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/erico-solo-de-clarineta/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/clube-de-leitura-ccbb/",
@@ -229,7 +226,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 230,
+   "mencoes_de_data": 197,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -247,7 +244,7 @@
     "feed (15 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 71309,
+   "caracteres": 70460,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
@@ -340,7 +337,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 39171,
+   "caracteres": 39375,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -357,7 +354,7 @@
     "http://www.abi.org.br/institucional/direcao/conselho-fiscal/",
     "http://www.abi.org.br/institucional/direcao/comissoes/"
    ],
-   "mencoes_de_data": 15,
+   "mencoes_de_data": 11,
    "situacao": "coletada",
    "arquivo": "F028.txt"
   },
@@ -373,7 +370,7 @@
    "degraus": [
     "texto de 8 página(s)"
    ],
-   "caracteres": 25105,
+   "caracteres": 24916,
    "url_final": "https://circocrescereviver.org.br",
    "paginas": [
     "https://circocrescereviver.org.br",
@@ -385,7 +382,7 @@
     "https://circocrescereviver.org.br/apoie-o-circo/doacoes/",
     "https://circocrescereviver.org.br/apoie-o-circo/patrocinios/"
    ],
-   "mencoes_de_data": 18,
+   "mencoes_de_data": 12,
    "situacao": "coletada",
    "arquivo": "F029.txt"
   },
@@ -423,12 +420,12 @@
     "feed (3 itens)",
     "texto de 1 página(s)"
    ],
-   "caracteres": 1574,
+   "caracteres": 3408,
    "url_final": "https://www.d-edge.com.br/",
    "paginas": [
     "https://www.d-edge.com.br/"
    ],
-   "mencoes_de_data": 1,
+   "mencoes_de_data": 2,
    "situacao": "coletada",
    "arquivo": "F031.txt"
   },
@@ -457,7 +454,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28657,
+   "caracteres": 28645,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -475,7 +472,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 231,
+   "mencoes_de_data": 229,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -559,25 +556,23 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 10 página(s)"
    ],
-   "caracteres": 29575,
+   "caracteres": 26773,
    "url_final": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
    "paginas": [
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/agenda-de-autoridades",
-    "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/programa-de-gestao-e-desempenho-do-ibram",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-ao-cidadao.pdf/view",
-    "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/concessoes-de-recursos-financeiros-ou-renuncias-de-receitas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/governanca",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/receitas-e-despesas/quadro-de-detalhamento-de-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/museu-regional-de-caete/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias/escultura-de-auguste-rodin-volta-a-ser-exibida-no-museu-nacional-de-belas-artes"
    ],
-   "mencoes_de_data": 61,
+   "mencoes_de_data": 49,
    "situacao": "coletada",
    "arquivo": "F045.txt"
   },
@@ -593,7 +588,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 15247,
+   "caracteres": 15268,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
@@ -618,7 +613,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 32038,
+   "caracteres": 31838,
    "url_final": "https://www.realgabinete.com.br",
    "paginas": [
     "https://www.realgabinete.com.br",
@@ -634,7 +629,7 @@
     "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
     "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
    ],
-   "mencoes_de_data": 15,
+   "mencoes_de_data": 14,
    "situacao": "coletada",
    "arquivo": "F049.txt"
   },
@@ -726,13 +721,13 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 12391,
+   "caracteres": 12680,
    "url_final": "https://teatroriachuelorio.com.br",
    "paginas": [
     "https://teatroriachuelorio.com.br",
     "https://teatroriachuelorio.com.br/realize-seu-evento/"
    ],
-   "mencoes_de_data": 20,
+   "mencoes_de_data": 23,
    "situacao": "coletada",
    "arquivo": "F061.txt"
   },
@@ -775,7 +770,7 @@
     "feed (9 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 46280,
+   "caracteres": 47039,
    "url_final": "https://theatromunicipal.rj.gov.br",
    "paginas": [
     "https://theatromunicipal.rj.gov.br",
@@ -877,12 +872,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 3122,
+   "caracteres": 2948,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 66,
+   "mencoes_de_data": 62,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -898,7 +893,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 4647,
+   "caracteres": 4754,
    "url_final": "https://bluenoterio.com.br/shows/",
    "paginas": [
     "https://bluenoterio.com.br/shows/",
@@ -973,7 +968,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 98328,
+   "caracteres": 98124,
    "url_final": "https://casafirjan.com.br/",
    "paginas": [
     "https://casafirjan.com.br/",
@@ -1114,7 +1109,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 45856,
+   "caracteres": 45807,
    "url_final": "https://eavparquelage.rj.gov.br",
    "paginas": [
     "https://eavparquelage.rj.gov.br",
@@ -1130,7 +1125,7 @@
     "https://eavparquelage.rj.gov.br/apoie/programa-amigo-eav",
     "https://eavparquelage.rj.gov.br/apoie/doe-seu-ir"
    ],
-   "mencoes_de_data": 86,
+   "mencoes_de_data": 87,
    "situacao": "coletada",
    "arquivo": "F083.txt"
   },
@@ -1237,7 +1232,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 69773,
+   "caracteres": 69733,
    "url_final": "https://nararoesler.art/",
    "paginas": [
     "https://nararoesler.art/",
@@ -1270,7 +1265,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 36789,
+   "caracteres": 36237,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1288,7 +1283,7 @@
     "https://grupoestacao.com.br/filme/os-demonios-relancamento/",
     "https://grupoestacao.com.br/filme/uma-em-mil/"
    ],
-   "mencoes_de_data": 130,
+   "mencoes_de_data": 119,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1306,7 +1301,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 70035,
+   "caracteres": 70174,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1340,15 +1335,15 @@
    "degraus": [
     "texto de 4 página(s)"
    ],
-   "caracteres": 6009,
+   "caracteres": 13772,
    "url_final": "https://www.gov.br/jbrj/pt-br",
    "paginas": [
     "https://www.gov.br/jbrj/pt-br",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
-    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
+    "https://www.gov.br/jbrj/pt-br/assuntos/noticias/um-mundo-de-gigantes-escondido-entre-os-pequenos-museu-do-jardim-botanico-inaugura-exposicao-sobre-o-universo-dos-insetos",
+    "https://www.gov.br/jbrj/pt-br/assuntos/noticias/exposicao-o-tempo-das-plantas-revela-a-historia-do-cha-e-do-cafe",
+    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/horarios-e-ingressos"
    ],
-   "mencoes_de_data": 16,
+   "mencoes_de_data": 36,
    "situacao": "coletada",
    "arquivo": "F093.txt"
   },
@@ -1377,7 +1372,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 9244,
+   "caracteres": 9241,
    "url_final": "https://blooks.com.br",
    "paginas": [
     "https://blooks.com.br"
@@ -1585,7 +1580,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 41682,
+   "caracteres": 41632,
    "url_final": "https://pinakotheke.com.br",
    "paginas": [
     "https://pinakotheke.com.br",
@@ -1593,6 +1588,7 @@
     "https://pinakotheke.com.br/exhibitions/35/overview/",
     "https://pinakotheke.com.br/news/25-revolta-em-preto-e-branco-exposicao-e-destaque-no-segundo-caderno-do-o/",
     "https://pinakotheke.com.br/en/exhibitions/",
+    "https://pinakotheke.com.br/exhibitions/39-abstracao-como-linguagem-pinakotheke-fortaleza/overview/",
     "https://pinakotheke.com.br/exhibitions/38-revolta-em-preto-e-branco-pinakotheke-sao-paulo/overview/",
     "https://pinakotheke.com.br/exhibitions/36-revolta-em-preto-e-branco-pinakotheke-rio-de-janeiro/overview/",
     "https://pinakotheke.com.br/exhibitions/37-xxxv-silviano-santiago-por-helio-oiticica-pinakotheke-rio-de-janeiro/overview/",
@@ -1600,10 +1596,9 @@
     "https://pinakotheke.com.br/exhibitions/34-surrealismos-arte-para-alem-da-razao-pinakotheke-sao-paulo/overview/",
     "https://pinakotheke.com.br/exhibitions/32-frederico-morais-arte-e-critica-pinakotheke-cultural/overview/",
     "https://pinakotheke.com.br/exhibitions/33-o-inicio-do-mundo-pinakotheke-cultural/overview/",
-    "https://pinakotheke.com.br/exhibitions/31-anima-christian-cravo-multiarte/overview/",
-    "https://pinakotheke.com.br/exhibitions/23-djanira-110-anos-pinakotheke-cultural/overview/"
+    "https://pinakotheke.com.br/exhibitions/31-anima-christian-cravo-multiarte/overview/"
    ],
-   "mencoes_de_data": 157,
+   "mencoes_de_data": 158,
    "situacao": "coletada",
    "arquivo": "F105.txt"
   },
@@ -1772,16 +1767,16 @@
     "Zona Sul"
    ],
    "degraus": [
-    "dados estruturados (4 eventos)",
+    "dados estruturados (2 eventos)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 10370,
+   "caracteres": 7965,
    "url_final": "https://teatro.totalenergies.com.br/",
    "paginas": [
     "https://teatro.totalenergies.com.br/",
     "https://teatro.totalenergies.com.br/eventos-corporativos"
    ],
-   "mencoes_de_data": 20,
+   "mencoes_de_data": 16,
    "situacao": "coletada",
    "arquivo": "F125.txt"
   },
@@ -1797,7 +1792,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 34379,
+   "caracteres": 34522,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1813,7 +1808,7 @@
     "https://vivorio.com.br/eventos/natal-do-bita-com-orquestra-petrobras-sinfonica/",
     "https://vivorio.com.br/eventos/kysha-e-mine/"
    ],
-   "mencoes_de_data": 95,
+   "mencoes_de_data": 97,
    "situacao": "coletada",
    "arquivo": "F126.txt"
   },
@@ -1918,7 +1913,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 19010,
+   "caracteres": 19000,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -1931,11 +1926,11 @@
     "https://museudopontal.org.br/exposicao/jose-bezerra-e-artistas-do-vale-do-catimbau-1/",
     "https://museudopontal.org.br/exposicao/jacques-100-anos/",
     "https://museudopontal.org.br/exposicao/novos-ares-pontal-reinventado/",
-    "https://museudopontal.org.br/programacao/sob-os-ceus-de-dezembro-6-dezembro-16h/",
-    "https://museudopontal.org.br/programacao/xilogravura-ecobag-5-dezembro-16h/",
+    "https://museudopontal.org.br/programacao/comunicado-20-de-dezembro-e-o-ultimo-dia-do-ano-para-visitar-o-museu-do-pontal/",
+    "https://museudopontal.org.br/programacao/rede-carioca-de-arte-e-cultura-confira-a-programacao-de-12-e-13-de-dezembro/",
     "https://museudopontal.org.br/programacao/dezembro/"
    ],
-   "mencoes_de_data": 26,
+   "mencoes_de_data": 25,
    "situacao": "coletada",
    "arquivo": "F136.txt"
   },
@@ -2014,7 +2009,7 @@
     "feed (10 itens)",
     "texto de 12 página(s)"
    ],
-   "caracteres": 55501,
+   "caracteres": 56047,
    "url_final": "https://www.uerj.br",
    "paginas": [
     "https://www.uerj.br",
@@ -2030,7 +2025,7 @@
     "https://www.uerj.br/ensino/estude-na-uerj/",
     "https://www.uerj.br/ensino/departamentos/"
    ],
-   "mencoes_de_data": 25,
+   "mencoes_de_data": 31,
    "situacao": "coletada",
    "arquivo": "F152.txt"
   },
@@ -2046,15 +2041,15 @@
    "degraus": [
     "texto de 4 página(s)"
    ],
-   "caracteres": 17633,
+   "caracteres": 16998,
    "url_final": "https://observatoriodefavelas.org.br",
    "paginas": [
     "https://observatoriodefavelas.org.br",
     "https://observatoriodefavelas.org.br/agenda/exposicao-do-mangue-a-laje/",
-    "https://observatoriodefavelas.org.br/agenda/programacao-bela-mare-novembro/",
-    "https://observatoriodefavelas.org.br/agenda/programacao-arena-dicro-novembro/"
+    "https://observatoriodefavelas.org.br/agenda/programacao-bela-mare-dezembro/",
+    "https://observatoriodefavelas.org.br/agenda/programacao-arena-dicro-dezembro-2/"
    ],
-   "mencoes_de_data": 1,
+   "mencoes_de_data": 0,
    "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
    "arquivo": "F157.txt"
   },
@@ -2161,7 +2156,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 51375,
+   "caracteres": 52178,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2256,7 +2251,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 26297,
+   "caracteres": 26323,
    "url_final": "https://firjan.com.br/atracoes/",
    "paginas": [
     "https://firjan.com.br/atracoes/",
@@ -2335,7 +2330,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 75441,
+   "caracteres": 75257,
    "url_final": "https://www.museudavida.fiocruz.br/index.php/pt-br/",
    "paginas": [
     "https://www.museudavida.fiocruz.br/index.php/pt-br/",
@@ -2353,7 +2348,7 @@
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2765-programacao-novembro-2026",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2764-snct-2026-30-10"
    ],
-   "mencoes_de_data": 189,
+   "mencoes_de_data": 186,
    "situacao": "coletada",
    "arquivo": "F277.txt"
   },
@@ -2444,7 +2439,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5273,
+   "caracteres": 5277,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2467,7 +2462,7 @@
     "feed (20 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 6186,
+   "caracteres": 18253,
    "url_final": "https://www.arturfidalgo.com.br/",
    "paginas": [
     "https://www.arturfidalgo.com.br/",
@@ -2476,7 +2471,7 @@
     "https://www.arturfidalgo.com.br/blog/categories/feiras",
     "https://www.arturfidalgo.com.br/post/o-engano-do-olhar"
    ],
-   "mencoes_de_data": 24,
+   "mencoes_de_data": 42,
    "situacao": "coletada",
    "arquivo": "F286.txt"
   }

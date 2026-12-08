@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-12-03",
-  "inicio": "2026-12-07",
-  "fim": "2027-02-05",
-  "titulo": "Programação de hoje até 5 de fevereiro de 2027"
+  "inicio": "2026-12-08",
+  "fim": "2027-02-06",
+  "titulo": "Programação de hoje até 6 de fevereiro de 2027"
  },
  "eventos": [
   {
@@ -1346,38 +1346,6 @@
   },
   {
    "cartaz": {
-    "inicio": "2026-12-04",
-    "fim": "2026-12-07",
-    "horario": ""
-   },
-   "sessoes": [],
-   "preco_texto": "Grátis (retirada de ingressos a partir das 9h do dia)",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A ronda guarda só o começo da programação (sessão de 04/12, 16h); horários dos outros dias no link. Classificação varia por sessão.",
-   "aviso": "",
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "endereco": "Rua Primeiro de Março, 66",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "titulo": "6ª Mostra de Cinema Árabe Feminino",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "cartaz",
-   "sinopse": "Mostra de filmes dirigidos por mulheres árabes, com sessões comentadas e atividades de mediação. Abre em 04/12, às 16h, com homenagem à cineasta Atteyat Al Abnoudy, com filmes feitos no Egito nos anos 1970. Curadoria de Alia Ayman e Carol Almeida.",
-   "fonte": "CCBB Rio (programação oficial)",
-   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/",
-   "trecho_fonte": "6ª Mostra de Cinema Árabe Feminino || 04/12/26 a 07/12/26 || Classificação || Verificar Programação [...] Cinema I || Entrada gratuita. Retirada de ingressos a partir das 9h, no dia da sessão. [...] 04/12, sexta || 16h , Homenagem à Atteyat Al Abnoudy",
-   "id": "f-ba8530f53e",
-   "entrou_em": "2026-11-30"
-  },
-  {
-   "cartaz": {
     "inicio": "2026-11-26",
     "fim": "2027-01-06",
     "horario": "Terça a domingo, 10h–18h"
@@ -1729,342 +1697,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-07",
-     "hora": "08:30"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Aberto a interessados, grátis e sem inscrição prévia, segundo a fonte. Das 8h30 às 16h30 (workshops das 14h às 16h). Fica no campus da Fiocruz em Manguinhos. Classificação não informada. A página traz a etiqueta \"Expirado\", que parece ser do sistema do site.",
-   "aviso": "",
-   "titulo": "Saúde & Ciências em Jogo",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "evento",
-   "local": "Escola Politécnica de Saúde Joaquim Venâncio (Fiocruz)",
-   "endereco": "Av. Brasil, 4.365",
-   "bairro": "Manguinhos",
-   "regiao": "Zona Norte",
-   "sinopse": "Primeira edição de um encontro sobre jogos de tabuleiro e digitais na divulgação científica: palestra, mesa com pesquisadores, lançamento de dois jogos para experimentar e, à tarde, workshops simultâneos.",
-   "fonte": "Museu da Vida Fiocruz (site oficial)",
-   "link": "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2778-evento-fiocruz-criacao-jogos",
-   "trecho_fonte": "No dia 7 de dezembro, [...] realizam a primeira edição do encontro ‘Saúde & Ciências em Jogo’. O evento é gratuito, voltado para educadores, divulgadores da ciência, pesquisadores, designers e demais interessados no assunto. Não há inscrição prévia. || Data: 07 de dezembro de 2026 || Horário: 8h30 a 16h30 || Local: Escola Politécnica de Saúde Joaquim Venâncio (Av. Brasil, 4.365, Manguinhos - Rio de Janeiro – RJ)",
-   "id": "f-88b8321d33",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "16:30"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o número do endereço. Nova data (30/11) com página própria: https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador/3665798 Nova data (7/12) com página própria; o link passou a ser o da próxima roda.",
-   "titulo": "Moacyr Luz e Samba do Trabalhador",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Renascença Clube",
-   "endereco": "Rua Barão de São Francisco",
-   "bairro": "Andaraí",
-   "regiao": "Zona Norte",
-   "sinopse": "Roda de samba de segunda-feira com Moacyr Luz e o Samba do Trabalhador no Renascença Clube, no Andaraí, das 16h30 às 21h30.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-07-de-dezembro/3673423",
-   "trecho_fonte": "2026-11-23 16:30 até 2026-11-23 21:30 | Moacyr Luz e Samba do Trabalhador - 23 de Novembro | Renascença Clube, Rua Barão de São Francisco Andaraí | organizador: Moacyr Luz e Samba do Trabalhador || 2026-11-30 16:30 até 2026-11-30 21:30 | Moacyr Luz e Samba do Trabalhador | Renascença Clube, Rua Barão de São Francisco Andaraí | organizador: Moacyr Luz e Samba do Trabalhador || 2026-12-07 16:30 até 2026-12-07 21:30 | Moacyr Luz e Samba do Trabalhador - 07 de Dezembro!!! | Renascença Clube, Rua Barão de São Francisco Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-07-de-dezembro/3673423",
-   "id": "f-9b5a6ff868",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-12-03"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "17:00"
-    },
-    {
-     "data": "2026-12-09",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "Grátis (retirada às 9h do dia da sessão, na bilheteria ou no site)",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Página da Cinemateca do MAM no CCBB. Sala de Cinema 2 (50 lugares). A classificação muda por sessão (livre a 16 anos). Há uma sessão em 10/12 às 17h cujo programa a ronda cortou; não entrou.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB",
-   "areas": [
-    "Cinema"
-   ],
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "endereco": "Rua Primeiro de Março, 66",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Mostra com curadoria de Hernani Heffner e Maria Rita Nepomuceno sobre o cinema de realizadoras brasileiras desde o fim dos anos 1960: filmes de Helena Solberg, Tetê Moraes, Eunice Gutman, Ana Carolina, Norma Bengell e outras, sobre trabalho, corpo, política e reforma agrária.",
-   "fonte": "Site da Cinemateca do MAM (ronda de 29/11)",
-   "link": "https://mam.rio/cinemateca/cinemateca-no-ccbbrj/",
-   "trecho_fonte": "Uma trajetória para o cinema feminino brasileiro curadoria de Hernani Heffner e Maria Rita Nepomuceno A mostra [...] apresenta o cinema das realizadoras brasileiras, em seu momento de afirmação, a partir do final dos anos 1960 [...] QUA 2 DEZ . 17h [...] Dupla jornada (The Double Day), de Helena Solberg [...] QUI 3 DEZ . 17h [...] SEX 4 DEZ . 17h [...] SÁB 5 DEZ . 14h [...] SÁB 5 DEZ . 16h [...] As divas negras do cinema brasileiro [...] SÁB 5 DEZ . 18h [...] DOM 6 DEZ . 14h [...] Classificação indicativa 16 anos. DOM 6 DEZ . 16h [...] Terra para Rose , de Tetê Moraes [...] DOM 6 DEZ . 18h [...] SEG 7 DEZ . 17h [...] QUA 9 DEZ . 17h [...] Anatomia do espectador, de Ana Carolina || Ingressos gratuitos, disponibilizados às 9h do dia da sessão na bilheteria física ou no site . || Sala de Cinema 2, 50 lugares",
-   "id": "f-72955bbd16",
-   "entrou_em": "2026-11-29"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "R$ 30 (inteira) | R$ 15 (meia-entrada)",
-   "preco_min": 15,
-   "preco_max": 30,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Estreia adiada pelo CCBB para 5/12 (sábado), por motivo de saúde: saiu a sessão de 4/12. Sessões de 5 a 7/12. Teatro I.",
-   "aviso": "",
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "endereco": "Rua Primeiro de Março, 66",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "titulo": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou",
-   "areas": [
-    "Teatro",
-    "Música"
-   ],
-   "tipo": "evento",
-   "sinopse": "Musical do grupo mineiro Ponto de Partida, inédito no Rio, construído sobre a obra do letrista Fernando Brant, com canções como \"Travessia\", \"Encontros e Despedidas\" e \"Nos Bailes da Vida\". Direção e dramaturgia de Regina Bertola.",
-   "fonte": "CCBB Rio (programação oficial)",
-   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/",
-   "trecho_fonte": "Duas Vezes Ponto de Partida – Fernando Brant e Tudo Que a Gente Sonhou || 03/12/26 a 07/12/26 || Classificação || 12 anos || Sex e seg, 19h | Sáb e dom, 18h || Teatro I || R$ 30 (inteira) | R$ 15 (meia-entrada) || (ronda de 03/12) Informamos o adiamento da estreia do espetáculo \"Fernando Brant e tudo que a gente sonhou\" para o dia 5 de dezembro (sábado), por motivo de saúde.",
-   "id": "f-6a29fd4761",
-   "entrou_em": "2026-11-30",
-   "atualizado_em": "2026-12-03"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-08",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período; dias presumidos de quinta a domingo. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
-   "aviso": "",
-   "titulo": "Fera",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Firjan SESI Centro",
-   "endereco": "Avenida Graça Aranha, 1",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "\"Fera\" em temporada no Teatro Firjan SESI Centro, de 23 de novembro a 8 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/128512",
-   "trecho_fonte": "2026-11-23 19:00 até 2026-12-08 19:00 | FERA | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1  | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/128512 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 30 de Novembro a 8 de Dezembro · Segunda e Terça às 19h00",
-   "id": "f-d7cbeae19c",
-   "entrou_em": "2026-11-23",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A sessão de 21/12 tem outra página (…/3656469). A fonte não dá o número do endereço nem quem são os convidados.",
-   "aviso": "",
-   "titulo": "Marcos Ariel Trio e convidados",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Vinícius Show Bar",
-   "endereco": "Rua Vinícius de Moraes",
-   "bairro": "Ipanema",
-   "regiao": "Zona Sul",
-   "sinopse": "Marcos Ariel toca com seu trio e convidados no Vinícius Show Bar, em Ipanema.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3654385",
-   "trecho_fonte": "2026-12-07 20:00 até 2026-12-07 22:00 | Marcos Ariel Trio e Convidados | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3654385 || 2026-12-21 20:00 até 2026-12-21 22:00 | Marcos Ariel Trio e Convidados | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3656469",
-   "id": "f-029ea1fa36",
-   "entrou_em": "2026-12-03"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
-   "preco_min": 40,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Little Club",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Lu Oliveira e Rogério Guimarães tocam na série Carioquinha, às segundas, no Little Club do Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "30 / nov || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-153694e465",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o número do endereço. Correção de 26/11: nova data, 7/12, das 20h às 23h30 (nova página na Sympla, com \"Souto\" no título, tratado como erro de digitação); link trocado pelo da próxima data.",
-   "titulo": "Samba, Livre, Leve e Solto, com Paulão 7 Cordas",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Glorioso Cultural",
-   "endereco": "Rua do Catete",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sinopse": "Roda de samba comandada por Paulão 7 Cordas no Glorioso Cultural, no Catete, das 20h às 23h30.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-livre-leve-e-souto-com-paulao-7-cordas/3666897",
-   "trecho_fonte": "2026-11-23 20:00 até 2026-11-23 23:30 | SAMBA, LIVRE, LEVE E SOLTO  -  Comandado por Paulão 7 Cordas | Glorioso Cultural, Rua do Catete Catete | organizador: Paulo Cesar Figueiredo || 2026-12-07 20:00 até 2026-12-07 23:30 | Samba, Livre, Leve e Souto, com Paulão 7 Cordas | Glorioso Cultural, Rua do Catete Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/samba-livre-leve-e-souto-com-paulao-7-cordas/3666897",
-   "id": "f-54fb9840fe",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-07",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Leandro Freixo Trio",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "O Leandro Freixo Trio toca às segundas no Bottle's Bar, no Beco das Garrafas, em Copacabana. Cinco noites até o fim de dezembro.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "30 / nov || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-d16cc368ee",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2026-12-08",
      "hora": "16:00"
     }
@@ -2192,6 +1824,40 @@
    "trecho_fonte": "2026-12-08 19:00 até 2026-12-08 19:00 | Orquestra Furiosa Portátil - Homenagem aos 80 anos de Cristóvão Bastos | Teatro Municipal Carlos Gomes, Praça Tiradentes | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO CARLOS GOMES | https://bileto.sympla.com.br/event/128474",
    "id": "f-97527d1876",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período; dias presumidos de quinta a domingo. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "aviso": "",
+   "titulo": "Fera",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Firjan SESI Centro",
+   "endereco": "Avenida Graça Aranha, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "\"Fera\" em temporada no Teatro Firjan SESI Centro, de 23 de novembro a 8 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128512",
+   "trecho_fonte": "2026-11-23 19:00 até 2026-12-08 19:00 | FERA | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1  | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/128512 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 30 de Novembro a 8 de Dezembro · Segunda e Terça às 19h00",
+   "id": "f-d7cbeae19c",
+   "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-11-25"
   },
   {
    "cartaz": null,
@@ -2644,6 +2310,39 @@
    "trecho_fonte": "2026-12-09 12:30 | Luiz Bomfim – barítono e Regina Lacerda – piano | Centro Cultural Banco do Brasil (155 lugares) — Rua Primeiro de Março, 66 – Centro – Tel. (21) 3808-2020 - – https://ccbb.com.br/rio-de-janeiro/ | ingressos: Entrada franca. [...] programa segundo a revista: Música no Museu. Grandes concertos de Natal. Programa: É tempo de Natal.",
    "id": "f-171c810416",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-09",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada às 9h do dia da sessão, na bilheteria ou no site)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Página da Cinemateca do MAM no CCBB. Sala de Cinema 2 (50 lugares). A classificação muda por sessão (livre a 16 anos). Há uma sessão em 10/12 às 17h cujo programa a ronda cortou; não entrou.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Uma trajetória para o cinema feminino brasileiro – Cinemateca do MAM no CCBB",
+   "areas": [
+    "Cinema"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mostra com curadoria de Hernani Heffner e Maria Rita Nepomuceno sobre o cinema de realizadoras brasileiras desde o fim dos anos 1960: filmes de Helena Solberg, Tetê Moraes, Eunice Gutman, Ana Carolina, Norma Bengell e outras, sobre trabalho, corpo, política e reforma agrária.",
+   "fonte": "Site da Cinemateca do MAM (ronda de 29/11)",
+   "link": "https://mam.rio/cinemateca/cinemateca-no-ccbbrj/",
+   "trecho_fonte": "Uma trajetória para o cinema feminino brasileiro curadoria de Hernani Heffner e Maria Rita Nepomuceno A mostra [...] apresenta o cinema das realizadoras brasileiras, em seu momento de afirmação, a partir do final dos anos 1960 [...] QUA 2 DEZ . 17h [...] Dupla jornada (The Double Day), de Helena Solberg [...] QUI 3 DEZ . 17h [...] SEX 4 DEZ . 17h [...] SÁB 5 DEZ . 14h [...] SÁB 5 DEZ . 16h [...] As divas negras do cinema brasileiro [...] SÁB 5 DEZ . 18h [...] DOM 6 DEZ . 14h [...] Classificação indicativa 16 anos. DOM 6 DEZ . 16h [...] Terra para Rose , de Tetê Moraes [...] DOM 6 DEZ . 18h [...] SEG 7 DEZ . 17h [...] QUA 9 DEZ . 17h [...] Anatomia do espectador, de Ana Carolina || Ingressos gratuitos, disponibilizados às 9h do dia da sessão na bilheteria física ou no site . || Sala de Cinema 2, 50 lugares",
+   "id": "f-72955bbd16",
+   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -7533,6 +7232,88 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
+   "preco_min": 40,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Lu Oliveira e Rogério Guimarães tocam na série Carioquinha, às segundas, no Little Club do Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "30 / nov || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-153694e465",
+   "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-14",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 80",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Leandro Freixo Trio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "O Leandro Freixo Trio toca às segundas no Bottle's Bar, no Beco das Garrafas, em Copacabana. Cinco noites até o fim de dezembro.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "30 / nov || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-d16cc368ee",
+   "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-15",
      "hora": "15:00"
     }
@@ -10050,6 +9831,39 @@
    "trecho_fonte": "2026-12-21 19:30 até 2026-12-21 19:30 | SAMBA IN RIO – Sons & Vozes das Damas do Samba com Ana Tozatto, Gina Teixeira, Izabel Costa, Lu Costa, Lucia Sons, Mara Soto, Mariza Sorriso, Maurah Ramos, Neumara Coelho E Selma Rios | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/127892",
    "id": "f-6f0af60fe5",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A sessão de 21/12 tem outra página (…/3656469). A fonte não dá o número do endereço nem quem são os convidados.",
+   "aviso": "",
+   "titulo": "Marcos Ariel Trio e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Marcos Ariel toca com seu trio e convidados no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3654385",
+   "trecho_fonte": "2026-12-07 20:00 até 2026-12-07 22:00 | Marcos Ariel Trio e Convidados | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3654385 || 2026-12-21 20:00 até 2026-12-21 22:00 | Marcos Ariel Trio e Convidados | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3656469",
+   "id": "f-029ea1fa36",
+   "entrou_em": "2026-12-03"
   },
   {
    "cartaz": null,
