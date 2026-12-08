@@ -1,13 +1,13 @@
 # Relatório da edição — Programação de hoje até 5 de fevereiro de 2027
 
-- Eventos e exposições: **916** (862 eventos com 8191 sessões; 54 em cartaz)
-- Grátis: **56** · preço popular (até R$ 40): **136**
-- Conferidos sem ressalva: **913** · a confirmar: **3**
+- Eventos e exposições: **918** (864 eventos com 8193 sessões; 54 em cartaz)
+- Grátis: **58** · preço popular (até R$ 40): **138**
+- Conferidos sem ressalva: **915** · a confirmar: **3**
 
 ## Distribuição por região
 
-- Centro: 156
-- Zona Sul: 269
+- Centro: 159
+- Zona Sul: 268
 - Zona Sudoeste: 196
 - Zona Norte: 214
 - Zona Oeste: 81
@@ -88,6 +88,7 @@
 - **Ana Carolina: 25 Anas** (f-da095602e6) · sessoes · *duvida* — 20h é a abertura da casa; show previsto para 23h. → **Corrigido: hora do show (23h), abertura na nota.**
 - **Temporada de Encontros e Memórias: Rodrigo Santos** (f-a90e853685) · local · *diverge* — "Terraço" não está no serviço desta data. → **Corrigido: local sem o terraço.**
 - **Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro** (f-c4bdbcd9c0) · sinopse · *diverge* — Duo de pianos tem nomes na página (Maria Teresa Madeira e Érika Ribeiro); "abertura" não estava na fonte. → **Corrigido: título e sinopse com as duas pianistas.**
+- **Desmanche: somáticas, feminismos e processos de criação na cena expandida** (f-512e986608) · preco/horario/sinopse · *diverge* — A Sympla dava 10h às 19h, sem preço; o PDF da Secretaria dá 10h às 21h30, grátis, livre, e descreve a programação. → **Corrigido: preço, classificação, horário de término e sinopse pelo PDF.**
 
 ## Conferência mecânica (regras)
 
@@ -128,12 +129,10 @@
 - [baixa] **Terças no Ipanema: Celso Fonseca** (f-842d0e6d13) — Preço não informado na fonte
 - [baixa] **Primeira Pessoa** (f-abe3a23c33) — Preço não informado na fonte
 - [baixa] **As Coisas que me Tiram o Sono** (f-cad0eb95eb) — Preço não informado na fonte
-- [baixa] **Desmanche: somáticas, feminismos e processos de criação na cena expandida** (f-512e986608) — Preço não informado na fonte
 - [baixa] **Baile Charme de Natal** (f-bd492022d1) — Preço não informado na fonte
 - [baixa] **Concurso da Corte Real do Carnaval 2027: eliminatórias** (f-09fb8bccf4) — Preço não informado na fonte
 - [baixa] **Quartas Acústicas: Carlos Gadelha apresenta Les Voix Humanes** (f-68363c29ef) — Preço não informado na fonte
 - [baixa] **Dragstar – 14ª temporada: a grande final** (f-f1aadd3e01) — Preço não informado na fonte
-- [baixa] **Simplesmente Shakespeare: Romeu e Julieta** (f-ff4b3d06a0) — Preço não informado na fonte
 - [baixa] **Caminhos de Ciata: a história da matriarca do samba – passeio** (f-103b3921eb) — Preço não informado na fonte
 - [baixa] **XXI Encontro de Escritores e Artistas Indígenas** (f-19760d4ced) — Preço não informado na fonte
 - [baixa] **Patrulhinha de Natal** (f-836c624a59) — Preço não informado na fonte
@@ -539,6 +538,7 @@ Regras de curadoria:
 - **"Poema Sujo", de Ferreira Gullar – com Antonio Carlos Secchin** — A fonte não diz o formato (aula, leitura ou conferência) nem o preço; pede inscrição. Lugar: sede da ABL, como nos outros eventos da listagem.
 - **Nama Pariret – Mawaca em Cena** — A agenda do Sesc não informa o preço: campo de preço vazio.
 - **Orquestra Furiosa Portátil: 80 anos de Cristóvão Bastos** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Chapeuzinho Vermelho** — A sessão de 7/12 já passou quando a ficha entrou. Link da página de ingressos na Sympla (Município do Rio). Elenco não informado.
 - **Ana Bispo canta Te Amos** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
 - **Margaridas** — A coleta não trouxe o preço. Correção de 26/11: acrescentadas as terças e quartas até 16/12, segundo a página da peça no site do Teatro Poeira (a Sympla também lista a temporada até 16/12); link trocado pela página da peça.
 - **Cá Entre Nós, com Fátima Bernardes e Bia Bonemer** — Preço não informado (a listagem do site dá 'preço 0', que não é gratuidade). Duas datas, cada uma com sua página; usei o link do dia 8.
@@ -546,7 +546,8 @@ Regras de curadoria:
 - **Terças no Ipanema: Celso Fonseca** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; classifiquei como Música pela série.
 - **Primeira Pessoa** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **As Coisas que me Tiram o Sono** — A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Desmanche: somáticas, feminismos e processos de criação na cena expandida** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). O formato (encontro, seminário) foi deduzido do título.
+- **Lançamento de "A doce vingança da paixão", de Elon F. Lima** — Não achei página própria do evento nem da biblioteca na ronda; link da página da Secretaria, em último caso. Gênero do livro não informado.
+- **Desmanche: somáticas, feminismos e processos de criação na cena expandida** — Fatos do PDF da Secretaria (3 a 9/12); link da página de ingressos na Sympla. Organizador: órgão público.
 - **Música no Museu: Luiz Bomfim e Regina Lacerda** — No 4º andar, sala 26.
 - **Luiz Bomfim e Regina Lacerda – Concertos de Natal** — O roteiro não informa classificação etária nem acessibilidade.
 - **Corais infantis da UFRJ – Concerto de Natal na Candelária** — O roteiro não informa classificação etária nem acessibilidade.
@@ -554,12 +555,12 @@ Regras de curadoria:
 - **Orquestra Sinfônica Brasileira – Concertos na Enseada, edição de Natal** — A revista não informa o programa nem se é no auditório ou na esplanada.
 - **Concurso da Corte Real do Carnaval 2027: eliminatórias** — Só a Riotur traz o evento na ronda. Não informa preço nem classificação; atrações 'em breve'. A Riotur escreve 'LBT+' aqui e 'LGBT+' na página das finais; usei LGBT+.
 - **Nasce uma FrankStella** — Grátis. A peça nasceu no Laboratório Cênico (processo de criação colaborativo); entrou como espetáculo, não como apresentação de curso.
+- **Madureira** — Link da página de ingressos na Sympla (Município do Rio). Elenco e direção não informados.
 - **Quartas Acústicas: Carlos Gadelha apresenta Les Voix Humanes** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **PT-BR Mostra de Teatro Brasil** — Uma ficha para a mostra; o espetáculo de cada dia e a classificação de cada um estão no link. Sessões de quarta a domingo, como diz a fonte.
 - **Festival Radamés Gnattali 120 anos: Maria Teresa Madeira e Érika Ribeiro** — A fonte não diz se R$ 10 é a inteira nem a classificação. "Primeira noite": 9/12 é o primeiro dia do festival.
 - **Quarteto de Cordas da UFF** — O roteiro não diz se R$ 30 é a inteira. O roteiro não informa classificação etária nem acessibilidade.
 - **Dragstar – 14ª temporada: a grande final** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
-- **Simplesmente Shakespeare: Romeu e Julieta** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Dilma Oliveira** — A fonte repete a linha de 30/12; contei uma sessão só. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Caminhos de Ciata: a história da matriarca do samba – passeio** — Preço não informado. Ponto de partida: o endereço da listagem. Organizador: Casa da Tia Ciata. Cada data tem uma página própria na Sympla; o link é o de 10/12.
 - **XXI Encontro de Escritores e Artistas Indígenas** — A listagem dá início às 9h30 de 10/12 e fim às 17h de 11/12; pus as duas manhãs às 9h30. Programação e preço não informados. Número do endereço pelo conhecimento da redação.
