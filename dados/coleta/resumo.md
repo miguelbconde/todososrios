@@ -1,6 +1,6 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-12-08 06:01 UTC, em 196 segundos, no serviço de automação do GitHub.
+Feita em 2026-12-09 06:43 UTC, em 215 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
@@ -17,7 +17,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | A Gentil Carioca | coletada | texto de 13 página(s) |
 | Academia Brasileira de Letras (ABL) | coletada | texto de 12 página(s) |
 | Anita Schwartz Galeria de Arte | coletada | texto de 12 página(s) |
-| Arquivo Nacional | coletada | texto de 11 página(s) |
+| Arquivo Nacional | coletada | texto de 12 página(s) |
 | ArtRio | coletada | texto de 12 página(s) |
 | Artur Fidalgo Galeria | coletada | feed (20 itens), texto de 5 página(s) |
 | Beco das Garrafas | coletada | texto de 1 página(s) |
@@ -60,7 +60,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Mul.ti.plo Espaço Arte | coletada | texto de 12 página(s) |
 | Museu Bispo do Rosário Arte Contemporânea | coletada | feed (2 itens), dados estruturados (1 eventos), texto de 6 página(s) |
 | Museu Histórico Nacional (MHN) | coletada | feed (10 itens), texto de 3 página(s) |
-| Museu Nacional de Belas Artes (MNBA) | coletada | texto de 10 página(s) |
+| Museu Nacional de Belas Artes (MNBA) | coletada | texto de 12 página(s) |
 | Museu da República (Palácio do Catete) | coletada | feed (2 itens), texto de 9 página(s) |
 | Museu da Vida (Fiocruz) | coletada | texto de 14 página(s) |
 | Museu do Pontal | coletada | feed (10 itens), texto de 13 página(s) |
@@ -79,7 +79,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Teatro Riachuelo Rio | coletada | texto de 2 página(s) |
 | Teatro Rival Petrobras | coletada | texto de 6 página(s) |
 | Teatro TotalEnergies (antigo PetraGold) | coletada | dados estruturados (2 eventos), texto de 2 página(s) |
-| Teatro das Artes | coletada | dados estruturados (18 eventos), texto de 10 página(s) |
+| Teatro das Artes | coletada | dados estruturados (17 eventos), texto de 9 página(s) |
 | Teatros Firjan SESI | coletada | texto de 5 página(s) |
 | Theatro Municipal do Rio de Janeiro | coletada | feed (9 itens), texto de 5 página(s) |
 | Vivo Rio | coletada | texto de 12 página(s) |
@@ -108,6 +108,6 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Imperator (Centro Cultural João Nogueira) | não respondeu: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)> |  |
 | Biblioteca Nacional | recusou a visita (código 403) |  |
 | Caixa Cultural Rio de Janeiro | recusou a visita (código 403) |  |
-| Solar de Botafogo | recusou a visita (código 403) |  |
 | Fundação Casa de Rui Barbosa | recusou a visita (código 404) |  |
 | Teatro João Caetano; Teatro Glaucio Gill; Teatro Armando Gonzaga; Teat | recusou a visita (código 503) |  |
+| Solar de Botafogo | recusou a visita (código 522) |  |
