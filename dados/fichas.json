@@ -6296,6 +6296,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-13",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis (sujeito à lotação)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Temporada de Encontros e Memórias: Grupo Choro na Rua",
+   "areas": [
+    "Música"
+   ],
+   "local": "Museu da Imagem e do Som (MIS) – Terraço",
+   "endereco": "Av. Atlântica, 3.432",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de choro do Grupo Choro na Rua no terraço do MIS de Copacabana, pelo Projeto TEM, com entrada gratuita.",
+   "fonte": "Secretaria de Estado de Cultura e Economia Criativa (SECEC-RJ), programação do MIS Copacabana",
+   "link": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
+   "trecho_fonte": "Nos fins de semana, o Projeto TEM leva música, encontros e atividades culturais ao terraço do MIS [...] 13 de dezembro (domingo) 18h – Projeto TEM: Grupo Choro na Rua (roda de choro). Entrada: Gratuita (sujeito à lotação).",
+   "id": "f-0349fa6cf7",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-12",
      "hora": "10:30"
     }
@@ -6324,6 +6357,40 @@
    "trecho_fonte": "2026-12-12 10:30 | Uma Árvore para o Natal | Sesc Cocotá - Biblioteca Euclides da Cunha (Ilha do Governador, Zona Norte) | grátis | LIVRE, GRÁTIS | https://cultura.sescrio.org.br/programacao/uma-arvore-para-o-natal | sinopse oficial: Uma árvore para o Natal conta a história de um grupo de pastores que, ouvindo a notícia do iminente nascimento de Jesus, organizam um grupo que parte em peregrinação [...]",
    "id": "f-03a8f6749b",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis (sujeito à lotação)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Temporada de Encontros e Memórias: Grupo CRIA",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "local": "Museu da Imagem e do Som (MIS) – Terraço",
+   "endereco": "Av. Atlântica, 3.432",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Apresentação musical do Grupo CRIA para crianças e famílias no terraço do MIS de Copacabana, pelo Projeto TEM, com entrada gratuita.",
+   "fonte": "Secretaria de Estado de Cultura e Economia Criativa (SECEC-RJ), programação do MIS Copacabana",
+   "link": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
+   "trecho_fonte": "Nos fins de semana, o Projeto TEM leva música, encontros e atividades culturais ao terraço do MIS [...] 20 de dezembro (domingo) 17h – Projeto TEM: Grupo CRIA (apresentação musical voltada para crianças e famílias). Entrada: Gratuita (sujeito à lotação).",
+   "id": "f-03b9fcde89",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -8133,6 +8200,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-13",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "a partir de R$ 31,58",
+   "preco_min": 31.58,
+   "preco_max": 31.58,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "Local acessível para cadeirantes",
+   "na_rua": false,
+   "nota_redacao": "A Fever só dá o preço \"a partir de\", que pode ser de meia-entrada; não há a inteira na listagem. Não confundir com \"Concerto – O Natal pelo Mundo\" do Teatro Clara Nunes (21/12).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Natal pelo Mundo – recital na escadaria do Theatro Municipal",
+   "areas": [
+    "Música"
+   ],
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "Recital de canções de Natal na escadaria interna do Theatro Municipal, com 70 minutos de duração.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/870074",
+   "trecho_fonte": "2026-12-13 11:00 | Natal Pelo Mundo | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro [...] | a partir de R$ 31.58 | [...] Ingressos para o Natal Pelo Mundo na Escadaria Interna do Theatro Municipal do Rio de Janeiro [...] Domingo 13 de Dezembro de 2026 às 11h - Abertura das Portas 10h30 ⏳ Duração: 70 minutos. [...] Idade: Livre ♿ Acessibilidade: local acessível para cadeirantes [...] O recital \"Natal pelo Mundo\"",
+   "id": "f-1238e3cb32",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-16",
      "hora": "15:00"
     },
@@ -8719,6 +8819,39 @@
    "id": "f-176da8f5f3",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur tem o show na ronda (a Sympla, onde o teatro vende, veio vazia nesta ronda). Data pela Riotur (18/12). A fonte não informa preço nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Luau Indoor, com Lobão",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Lobão apresenta o \"Luau Indoor\" no Teatro Clara Nunes, na Gávea.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/luau-indoor-com-lobao-no-teatro-clara-nunes/",
+   "trecho_fonte": "Luau Indoor, com Lobão, no Teatro Clara Nunes [...] Serviço Horário : 20H Local : Teatro Clara Nunes Endereço : Rua Marquês de São Vicente,52 LJ 370 – Gávea",
+   "id": "f-179d4ac6a4",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -9777,6 +9910,38 @@
    "entrou_em": "2026-11-23"
   },
   {
+   "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "LALANGUE, de Helena Trindade",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Individual de Helena Trindade em que a letra sai da função de escrita e ganha corpo e espaço, entre som e imagem, palavra e matéria.",
+   "fonte": "Arte que Acontece (fatos) e site do Paço Imperial (horário)",
+   "link": "https://artequeacontece.com.br/evento/lalangue-de-helena-trindade-no-paco-imperial/",
+   "trecho_fonte": "aberta de 2026-12-12 até 2027-02-28 | “LALANGUE”, de Helena Trindade, no Paço Imperial | Paço Imperial, Praça Quinze de Novembro, 48 - Centro [...] Entre som e imagem, palavra e matéria, a letra se desprende de sua função habitual para ganhar corpo, ocupar o espaço e abrir outras possibilidades de sentido. É nesse território de experimentação que se desenvolve a pesquisa de Helena Trindade , apresentada em LALANGUE , exposição individual da artista que abre em 12 de dezembro de 2026 || Horário de funcionamento das exposições: Terça à domingo e feriados das 12h às 18h || Horário de funcionamento do prédio: Segunda à domingo e feriados das 11h às 18h Entrada Franca",
+   "id": "f-22f2f83b7a",
+   "entrou_em": "2026-12-10"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -10137,6 +10302,39 @@
    "trecho_fonte": "2026-12-06 15:00 até 2026-12-06 23:00 | PURO SUCO DO SAMBA | 06.12 | Badalado isla Club, Ilha do IPE 52 LOJA 04 BARRA DA TIJUCA ILHA DO IPE Barra da Tijuca | organizador: BADALADO GIGÓIA | https://www.sympla.com.br/evento/puro-suco-do-samba-06-12/3666590 || 2026-12-13 15:00 até 2026-12-13 23:00 | PURO SUCO DO SAMBA | 13.12 | Badalado isla Club, Ilha do IPE 52 LOJA 04 BARRA DA TIJUCA ILHA DO IPE Barra da Tijuca | organizador: BADALADO GIGÓIA | https://www.sympla.com.br/evento/puro-suco-do-samba-13-12/3666616 || 2026-12-20 15:00 até 2026-12-20 23:00 | PURO SUCO DO SAMBA | 20.12 | Badalado isla Club, Ilha do IPE 52 LOJA 04 BARRA DA TIJUCA ILHA DO IPE Barra da Tijuca | organizador: BADALADO GIGÓIA | https://www.sympla.com.br/evento/puro-suco-do-samba-20-12/3666758 || 2026-12-27 15:00 até 2026-12-27 23:00 | PURO SUCO DO SAMBA | 27.12 | Badalado isla Club, Ilha do IPE 52 LOJA 04 BARRA DA TIJUCA ILHA DO IPE Barra da Tijuca | organizador: BADALADO GIGÓIA | https://www.sympla.com.br/evento/puro-suco-do-samba-27-12/3666794",
    "id": "f-2642cfefce",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis (sujeito à lotação)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Classificação não informada. Local: a programação do Projeto TEM é no terraço; a fonte não diz se a palestra também é lá.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Temporada de Encontros e Memórias: Luiz Antonio Simas",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "local": "Museu da Imagem e do Som (MIS) – Terraço",
+   "endereco": "Av. Atlântica, 3.432",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Palestra do historiador, professor, escritor e compositor Luiz Antonio Simas no MIS de Copacabana, pelo Projeto TEM, com entrada gratuita.",
+   "fonte": "Secretaria de Estado de Cultura e Economia Criativa (SECEC-RJ), programação do MIS Copacabana",
+   "link": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
+   "trecho_fonte": "Nos fins de semana, o Projeto TEM leva música, encontros e atividades culturais ao terraço do MIS [...] 26 de dezembro (sábado) 16h – Projeto TEM: Luiz Antonio Simas (palestra com o historiador, professor, escritor e compositor). Entrada: Gratuita (sujeito à lotação).",
+   "id": "f-26755276bf",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -10760,6 +10958,38 @@
    "trecho_fonte": "2026-12-20 15:00 até 2026-12-21 00:00 | PAGODE DA TIA DOCA - CONVIDA: MARQUINHO SATHAN E MAURO DINIZ | CENTRO CULTURAL TIA DOCA, Rua João Vicente MADUREIRA | organizador: ROBERTA CARVALHO | https://www.sympla.com.br/evento/pagode-da-tia-doca-convida-marquinho-sathan-e-mauro-diniz/3671261",
    "id": "f-2de6ca3be6",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada. Descrição da instalação e hora da abertura (12/12, 15h–19h) pela agenda da ArtRio.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "A Linha e o Tempo, de Afonso Tostes",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Individual de Afonso Tostes com uma instalação em forma de varal, de cerca de 20 metros, que atravessa três salas e junta objetos do artista a pedras, areia, penas e água da Baía de Guanabara. Curadoria de Ulisses Carrilho.",
+   "fonte": "Arte que Acontece e ArtRio (fatos) e site do Paço Imperial (horário)",
+   "link": "https://artequeacontece.com.br/evento/a-linha-e-o-tempo-de-afonso-tostes-no-paco-imperial/",
+   "trecho_fonte": "aberta de 2026-12-12 até 2027-02-28 | “A Linha e o Tempo”, de Afonso Tostes, no Paço Imperial | Paço Imperial, Praça Quinze de Novembro, 48 - Centro || Com aproximadamente 20 metros de extensão por seis de largura, a instalação remete à configuração de um varal que atravessa três ambientes expositivos. [...] somam-se elementos associados ao entorno do Paço Imperial, como pedras, areia, penas de aves e água da Baía de Guanabara. || Abertura: 12 de dezembro de 2026, das 15h às 19h || Horário de funcionamento das exposições: Terça à domingo e feriados das 12h às 18h || Horário de funcionamento do prédio: Segunda à domingo e feriados das 11h às 18h Entrada Franca",
+   "id": "f-2deaad1fc8",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -13088,6 +13318,96 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "14:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "14:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "14:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "14:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "14:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Período pelo site do teatro; dias e horários pela Riotur (sextas às 16h; sábados e domingos às 11h e 14h), sem dias presumidos. A Riotur dá ingressos de R$ 70 (meia) a R$ 200 (inteira), sem confirmação na ronda: ficou sem preço. Classificação não informada. A página do teatro fala em 15 apresentações, o que bate com os dias da Riotur.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Miraculous – O Show Oficial da Ladybug",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "local": "Teatro Casa Grande (Teatro Axia Casa Grande)",
+   "endereco": "Av. Afrânio de Melo Franco, 290",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Show musical com as personagens do desenho \"Miraculous\", a Ladybug, em 15 apresentações no Teatro Casa Grande, no Leblon.",
+   "fonte": "Site do Teatro Casa Grande (período) e Riotur (dias e horários)",
+   "link": "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculous-o-show-oficial-da-ladybug/",
+   "trecho_fonte": "POUCAS APRESENTAÇÕES Miraculous – O Show Oficial da Ladybug 15 de Janeiro a 31 de Janeiro. || Miraculous® Ladybug: O Show Musical no Rio de Janeiro [...] Serviço: Local: Teatro AXIA Casa Grande Endereço: Avenida Afrânio de Melo Franco, 290 – Leblon Horário: sextas-feiras, às 16h; sábados e domingos, às 11h e às 14h || a superprodução inspirada no fenômeno mundial da animação chega ao Teatro AXIA Casa Grande, de 15 a 31 de janeiro, com 15 apresentações.",
+   "id": "f-4370a4f1fe",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-05",
      "hora": "11:00"
     },
@@ -14646,6 +14966,39 @@
    "trecho_fonte": "2026-12-15 18:00 | Candlelight | Centro Cultural FGV — Praia de Botafogo, 186 - Botafogo [...] | ingressos: Entrada franca. | [...] programa segundo a revista: Concertos na Enseada – Edição de Natal. Esplanada.",
    "id": "f-5353a763c7",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "de R$ 20 a R$ 4.000",
+   "preco_min": 20,
+   "preco_max": 4000,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora da ficha: abertura da casa (16h); o primeiro show está previsto para as 18h. A faixa de preço da Uhuu inclui meia e mesas/camarotes; a inteira mais barata não está na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Último Samba do Ano: Fabinho, Thiago Soares e Renan Oliveira",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espaço Hall",
+   "endereco": "Av. Ayrton Senna, 5.850",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Tarde de samba com os cantores Fabinho, Thiago Soares e Renan Oliveira num palco de 360 graus no Espaço Hall, com DJs nos intervalos.",
+   "fonte": "Uhuu (venda oficial) e site do Espaço Hall",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fabinho-thiago-soares-e-renan-oliveira-17268",
+   "trecho_fonte": "2026-12-27 16:00 | Fabinho, Thiago Soares e Renan Oliveira | Espaço Hall | Show | de R$ 20,00 a R$ 4.000,00 (o menor pode ser meia) | classificação: 18 Anos | [...] Abertura da casa: 16h00 Primeiro Show previsto para: 18h00 [...] Domingo, dia 27 de dezembro, o Espaço hall recebe os cantores Fabinho, Thiago Soares e Renan Oliveira, em mais uma edição do evento “Ultimo Samba do Ano”, a partir das 16h. E o melhor, os shows acontecerão num palco 360 graus [...] No intervalo, djs tocando o melhor de todos os ritmos.",
+   "id": "f-53ac464b05",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -16546,6 +16899,39 @@
    "entrou_em": "2026-11-23"
   },
   {
+   "cartaz": {
+    "inicio": "2026-12-14",
+    "fim": "2027-03-12",
+    "horario": "Segunda a sexta, 10h–17h"
+   },
+   "sessoes": [],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço nem classificação. Horário: o de funcionamento da casa (segunda a sexta, 10h–17h); a página não dá um horário próprio da exposição. Não há página própria da exposição na ronda; o link é a página inicial da casa, onde ela aparece.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "D. João VI, 200 anos no Real Gabinete",
+   "areas": [
+    "Artes Visuais",
+    "Livros & Debates"
+   ],
+   "local": "Real Gabinete Português de Leitura",
+   "endereco": "Rua Luís de Camões, 30",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Exposição do Real Gabinete Português de Leitura que lembra os 200 anos da morte de D. João VI.",
+   "fonte": "Site do Real Gabinete Português de Leitura",
+   "link": "https://www.realgabinete.com.br",
+   "trecho_fonte": "De 14 de dezembro de 2026 a 12 de março de 2027 Exposição \"D. João VI, 200 anos no Real Gabinete\" [...] Em 2026, comemoram-se os 200 anos de falecimento de D. João VI, soberano cuja atuação marcou... || Rua Luís de Camões, 30 Centro - Rio de Janeiro - RJ [...] Horário de Funcionamento horário atual Segunda a sexta-feira : 10h00 - 17h00",
+   "id": "f-6987db6e4c",
+   "entrou_em": "2026-12-10"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -17685,11 +18071,19 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-11-26",
+     "data": "2026-12-16",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-16",
      "hora": "20:00"
     },
     {
-     "data": "2026-11-27",
+     "data": "2026-12-23",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "20:00"
     }
    ],
@@ -17700,7 +18094,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Riotur traz o espetáculo na ronda. A página da Riotur dá R$ 50 (inteira) e R$ 25 (meia), mas pela regra o preço da Riotur só entra com confirmação; ficou sem preço. Classificação não informada.",
+   "nota_redacao": "Temporada de 2 a 23/12 pela Riotur (quartas, 18h e 20h); as sessões de 2 e 9/12 já passaram. A Riotur dá R$ 50 (inteira) e R$ 25 (meia), sem confirmação na ronda: ficou sem preço. Classificação não informada.",
    "aviso": "",
    "titulo": "Embarcação Perdue",
    "areas": [
@@ -17711,12 +18105,13 @@
    "endereco": "Praça Cardeal Arcoverde, s/nº",
    "bairro": "Copacabana",
    "regiao": "Zona Sul",
-   "sinopse": "Últimas sessões do espetáculo \"Embarcação Perdue\" no Teatro Gláucio Gill, em Copacabana, que encerra a temporada nesta sexta.",
+   "sinopse": "Temporada de dezembro do espetáculo \"Embarcação Perdue\" no Teatro Gláucio Gill, em Copacabana, às quartas-feiras, com duas sessões por noite.",
    "fonte": "Riotur (Calendário Oficial)",
-   "link": "https://riotur.rio/evento-calendario/embarcacao-perdue-teatro-glaucio-gil/",
-   "trecho_fonte": "Temporada: 5 a 27 de novembro Local: Teatro Glaucio Gil Endereço: Praça Cardeal Arcoverde, s/n – Copacabana Horário: quarta a sexta, às 20h",
+   "link": "https://riotur.rio/evento-calendario/embarcacao-perdue-teatro-glaucio-gill/",
+   "trecho_fonte": "Serviço: Temporada: 2 a 23 de dezembro de 2026 Local: Teatro Glaucio Gill Endereço: Praça Cardeal Arcoverde, s/n – Copacabana Horário: quartas-feiras, às 18h e às 20h",
    "id": "f-76daacf063",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -18807,6 +19202,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-11",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis (sujeito à lotação)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Marcada como na rua: é na calçada do museu; em caso de chuva vai para o térreo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Fim de Tarde no MIS: Pedro Luís convida Luís Filipe de Lima",
+   "areas": [
+    "Música"
+   ],
+   "local": "Museu da Imagem e do Som (MIS) – calçada",
+   "endereco": "Av. Atlântica, 3.432",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Aula-show sobre o samba e o violão de sete cordas, com Pedro Luís e Luís Filipe de Lima, acompanhados por Paulino Dias, Luis Barcelos e Marcus Thadeu, na calçada do MIS. Cerca de 1h20.",
+   "fonte": "Secretaria de Estado de Cultura e Economia Criativa (SECEC-RJ), programação do MIS Copacabana",
+   "link": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
+   "trecho_fonte": "Ainda no dia 11, às 18h, o público poderá prestigiar gratuitamente o projeto Fim de Tarde no MIS. [...] o evento traz Pedro Luís convidando Luís Filipe de Lima para uma aula-show sobre o samba e o violão de sete cordas. A apresentação terá cerca de 1h20 de duração e contará com o acompanhamento dos músicos Paulino Dias, Luis Barcelos e Marcus Thadeu. O show acontece na calçada do museu e, em caso de chuva, será transferido para o térreo. || Entrada: Gratuita (sujeito à lotação).",
+   "id": "f-80dcbadfed",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-30",
      "hora": "19:00"
     }
@@ -18889,6 +19317,38 @@
    "id": "f-811784c086",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-26"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Quarta a domingo, 10h–17h (entrada até 16h30)"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos da agenda da ArtRio; o site do Museu da República não está na ronda. O texto da ArtRio grafa o título ora \"Sussurro da terra\", ora \"Sussurros da terra\"; ficou o do serviço. Classificação não informada.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Sussurro da Terra, de Esther Bonder",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Museu da República – Galeria do Lago",
+   "endereco": "Rua do Catete, 153",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Pinturas de grandes dimensões que Esther Bonder criou a partir da história e dos jardins do Museu da República, com o rosa das flores de jambo. Curadoria de Isabel Portella. Abertura no sábado, 12/12, das 14h às 17h.",
+   "fonte": "ArtRio (agenda cultural)",
+   "link": "https://artrio.com/agenda-cultural/galeria-do-lago-sussurro-da-terra-de-esther-bonder",
+   "trecho_fonte": "Sussurro da Terra, de Esther Bonder Galeria do Lago (Museu da República) | Rua do Catete, 153 – Catete Abertura: 12 de dezembro de 2026, das 14h às 17h Até 28 de fevereiro de 2027 Visitação: de quarta-feira a domingo, das 10h às 17h (entrada permitida até 16h30) Entrada gratuita. || Com curadoria de Isabel Portella, a mostra reúne obras de grandes dimensões que partem de fatos históricos e vivências no local",
+   "id": "f-814dfce2c5",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -20153,6 +20613,38 @@
    "atualizado_em": "2026-11-26"
   },
   {
+   "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "titulo": "Santídio Pereira: A natureza do Olhar",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mostra de Santídio Pereira apresentada pela Galeria Estação na Sala do Trono do Paço Imperial, com curadoria de Vanda Klabin.",
+   "fonte": "Arte que Acontece (fatos) e site do Paço Imperial (horário)",
+   "link": "https://artequeacontece.com.br/evento/santidio-pereira-a-natureza-do-olhar-no-paco-imperial/",
+   "trecho_fonte": "Entre os dias 12 de dezembro de 2026 e 28 de fevereiro de 2027, a Galeria Estação apresenta, no Paço Imperial [...] a exposição Santídio Pereira: A natureza do Olhar . Com curadoria de Vanda Klabin, a mostra ocupa a Sala do Trono || Horário de funcionamento das exposições: Terça à domingo e feriados das 12h às 18h || Horário de funcionamento do prédio: Segunda à domingo e feriados das 11h às 18h Entrada Franca",
+   "id": "f-8db3d73e48",
+   "entrou_em": "2026-12-10"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -20855,6 +21347,39 @@
    "trecho_fonte": "- 2026-11-24 | Vivência musical: Raízes que pulsaM – 28 de novembro, 16h || Raízes que PulsaM é uma proposta da musicista e educadora Renata Sousa Santos que articula educação musical, pesquisa cultural e experiência artística a partir das sonoridades, dos saberes e das expressões musicais de matrizes africanas e afro-brasileiras. || A entrada no Museu do Pontal é gratuita para todos .",
    "id": "f-925dd66711",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O roteiro indica 99 lugares. Não informa classificação nem acessibilidade.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Orquestra Forte de Copacabana: programa natalino",
+   "areas": [
+    "Música"
+   ],
+   "local": "Forte de Copacabana",
+   "endereco": "Praça Coronel Eugênio Franco, 1 (Posto 6)",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "A Camerata do Forte, regida por Diana Sosa, abre com \"The Christmas Waltz\", \"Carol of the Bells\" e \"Jingle Bell Rock\"; a orquestra, com Luiz Potter, segue de \"Noite Feliz\" a \"O Bêbado e a Equilibrista\". Entrada franca.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-19",
+   "trecho_fonte": "2026-12-19 18:00 | Orquestra Forte de Copacabana | Forte de Copacabana — Praça Cel. Eugênio Franco, 1 - Posto 6 - Copacabana - Tel. (21) 2521-1032 (99 lugares) | ingressos: Entrada franca. | programa segundo a revista: Abertura: Camerata Forte de Copacabana. Diana Sosa - regente. Programa: Jule Styne / Sammy Cahn - The Christmas Waltz; Mykola Leontovych / Peter J. Wilhousky - Carol of the Bells; Joseph Carleton Beal / James Ross Boothe - Jingle Bell Rock [...] Orquestra Forte de Copacabana. Luiz Potter - regente. Programa: Franz Xaver Gruber / Joseph Mohr - Noite Feliz [...] e João Bosco / Aldir Blanc - O Bêbado e a Equilibrista.",
+   "id": "f-92ce2c2ae1",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -24535,6 +25060,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-10",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur tem o show na ronda. Ela dá \"a partir de R$ 50\", mas pela regra o preço da Riotur só entra com confirmação; ficou sem preço. Abertura da casa às 18h30. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Zé Renato: Celebração",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Zé Renato apresenta o show \"Celebração\" no Teatro Rival Petrobras, na Cinelândia.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/ze-renato-celebracao-50-anos-carreira/",
+   "trecho_fonte": "Zé Renato apresenta o show “Celebração” no Teatro Rival Petrobras [...] Serviço: Local: Teatro Rival Petrobras Endereço: Rua Álvaro Alvim, 33 – Subsolo, Cinelândia, Rio de Janeiro Abertura da casa: 18h30 | Horário do show: 19h30",
+   "id": "f-b85a4680b5",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-29",
      "hora": "16:00"
     }
@@ -25170,6 +25728,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "Audiodescrição, Libras e legendagem em todas as sessões",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na ronda. Acessibilidade como nas outras fichas do teatro.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Gongada Drag – Gongada de Honra a Natty Hills",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Riachuelo Rio",
+   "endereco": "Rua do Passeio, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roast de comédia criado por Bruno Motta com a cena drag: Suzy Brasil, Shannon Scarllet, Chanel, Ravena Creole, Pahby e Ariel Jah Jah fazem piadas sobre a homenageada, Natty Hills, personagem de Reinaldo Montalvão, e uns sobre os outros.",
+   "fonte": "Site do Teatro Riachuelo Rio e Ingresso.com",
+   "link": "https://www.ingresso.com/espetaculos/gongada-drag",
+   "trecho_fonte": "Gongada Drag Comédia | 26 de janeiro de 2027 | Terça-feira às 20h [...] Criado pelo comediante Bruno Motta, o Gongada Drag une a comédia de roast ao deboche da cena drag brasileira. Nesta Gongada de Honra, a homenageada é Natty Hills, personagem de Reinaldo Montalvão, que estará na mira de Suzy Brasil, Shannon Scarllet, Chanel, Ravena Creole, Pahby e Ariel Jah Jah. || Gongada Drag | Teatro Riachuelo Rio (Centro) [...] quando: 26/01/2027, às 20h00 | classificação: Não recomendado para menores de 14 anos",
+   "id": "f-bf98e9a1b5",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-09",
      "hora": "19:00"
     },
@@ -25397,6 +25988,39 @@
    "trecho_fonte": "aberta de 2026-12-04 até 2027-03-07 | “Você já escutou a Terra?” na Casa Brasil | Casa Brasil, Visconde de Itaboraí, 78, Centro, Rio de Janeiro | preço não informado [...] O Museu da Pessoa apresenta, na Casa Brasil [...] a exposição “Você já escutou a Terra?” . Com curadoria do escritor e pensador indígena Ailton Krenak e da historiadora Karen Worcman [...] a mostra aborda a emergência climática a partir dos saberes tradicionais, das histórias de vida [...]",
    "id": "f-c133dd059e",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "a partir de R$ 75",
+   "preco_min": 75,
+   "preco_max": 75,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Abertura da casa às 19h30, segundo a Riotur. O site dá só o preço \"a partir de\".",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Maurício Manieri: Classics – Tour Inesquecível",
+   "areas": [
+    "Música"
+   ],
+   "local": "Qualistage",
+   "endereco": "Av. Ayrton Senna, 3.000 (Via Parque Shopping)",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Maurício Manieri volta com \"Classics – Tour Inesquecível\", com sucessos como \"Minha Menina\", \"Bem Querer\" e \"Pensando em Você\" e clássicos do pop romântico, em montagem com cenário e figurinos novos.",
+   "fonte": "Site do Qualistage e Riotur (abertura da casa)",
+   "link": "https://qualistage.com.br/evento/423/mauricio-manieri",
+   "trecho_fonte": "MAURÍCIO MANIERI [...] A partir de R$ 75,00 Sábado - 12 | DEZEMBRO 21h30 18 anos [...] “Classics - Tour Inesquecível” traz a trilha sonora de nossas vidas e os grandes sucessos de sua carreira ao lado de clássicos do pop romântico, em um espetáculo renovado, com novo cenário, figurinos [...] Sucessos consagrados como Minha Menina, Bem Querer, Classic e Pensando em Você",
+   "id": "f-c17ab9dffa",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -30366,6 +30990,39 @@
    "trecho_fonte": "2026-12-03 19:00 até 2026-12-03 19:00 | O pulso ainda pulsa | Teatro Municipal Gonzaguinha, R. Benedito Hipólito, 125 | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO GONZAGUINHA | https://bileto.sympla.com.br/event/130514",
    "id": "f-eaa477ab3e",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço nem classificação. Pede inscrição pelo site. A listagem geral da ABL mostra também um horário de 13h no mesmo dia, sem dizer de qual evento; ficou só o das 16h, que é o da página do espetáculo.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "\"Meu Tio, o Iauaretê\", por Cacá Carvalho – Teatro na ABL",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Academia Brasileira de Letras (ABL)",
+   "endereco": "Av. Presidente Wilson, 203",
+   "bairro": "Centro (Castelo)",
+   "regiao": "Centro",
+   "sinopse": "O ator Cacá Carvalho apresenta \"Meu Tio, o Iauaretê\" na série Teatro na ABL, na Academia Brasileira de Letras.",
+   "fonte": "Site da ABL (ronda de 09/12)",
+   "link": "https://academia.org.br/eventos",
+   "trecho_fonte": "\"Meu Tio, o Iauaretê\", por Cacá Carvalho Teatro na ABL Data e horário: 15 de Dezembro de 2026 às 16h00 INSCREVA-SE CLICANDO AQUI",
+   "id": "f-ebb3943ca3",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
