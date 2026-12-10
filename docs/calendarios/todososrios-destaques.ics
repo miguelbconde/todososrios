@@ -8,114 +8,8 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:f-bd492022d1-0@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20261209T210000Z
-DTEND:20261209T230000Z
-SUMMARY:Baile Charme de Natal
-LOCATION:Arena Cultural Jovelina Pérola Negra\, Praça Ênio\, s/nº –
-  Pavuna
-DESCRIPTION:Baile charme com clima de Natal na Arena Jovelina Pérola Neg
- ra\, na Pavuna.\n\nPreço não informado\n\nFonte: https://bileto.sympla
- .com.br/event/130959\nTodos os Rios — agenda cultural aberta do Rio
-URL:https://bileto.sympla.com.br/event/130959
-CATEGORIES:Festas & Feiras\,Música
-END:VEVENT
-BEGIN:VEVENT
-UID:f-d7a9fab080-0@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20261209T210000Z
-DTEND:20261209T230000Z
-SUMMARY:Orquestra Sinfônica Brasileira – Concertos na Enseada\, ediç
- ão de Natal
-LOCATION:Centro Cultural FGV\, Praia de Botafogo\, 186 – Botafogo
-DESCRIPTION:A Orquestra Sinfônica Brasileira toca na edição de Natal d
- a série Concertos na Enseada\, no Centro Cultural FGV\, em Botafogo\, c
- om entrada franca.\n\nEntrada franca\n\nFonte: https://www.concerto.com.
- br/roteiros/2026-12-09\nTodos os Rios — agenda cultural aberta do Rio
-URL:https://www.concerto.com.br/roteiros/2026-12-09
-CATEGORIES:Música
-END:VEVENT
-BEGIN:VEVENT
-UID:f-09fb8bccf4-1@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20261210T220000Z
-DTEND:20261211T000000Z
-SUMMARY:Concurso da Corte Real do Carnaval 2027: eliminatórias
-LOCATION:Cidade do Samba\, R. Rivadávia Corrêa\, 60 – Gamboa
-DESCRIPTION:Eliminatórias do concurso que escolhe a Corte Real do Carnav
- al 2027\, na Cidade do Samba: dia 9\, Corte Real LGBT+\; dias 10 e 11\, 
- Corte Real Tradicional.\n\nPreço não informado\n\nFonte: https://riotu
- r.rio/evento-calendario/elimatorias-concurso-corte-real-carnaval-2027/\n
- Todos os Rios — agenda cultural aberta do Rio
-URL:https://riotur.rio/evento-calendario/elimatorias-concurso-corte-real-
- carnaval-2027/
-CATEGORIES:Festas & Feiras
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-150-1@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20261215T230000Z
-DTEND:20261216T010000Z
-SUMMARY:Margaridas
-LOCATION:Teatro Poeira\, Rua São João Batista\, 104 – Botafogo
-DESCRIPTION:Com texto de Cecília Ripoll e direção de Natasha Corbelino
- \, a peça percorre 200 anos de educação\, de 1916 a um futuro imagina
- do em 2116.\n\nPreço não informado · 10 anos\n\nFonte: https://www.te
- atropoeira.com.br/margaridas\nTodos os Rios — agenda cultural aberta d
- o Rio
-URL:https://www.teatropoeira.com.br/margaridas
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:f-10d9df5efd-0@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20261209T230000Z
-DTEND:20261210T010000Z
-SUMMARY:Cá Entre Nós\, com Fátima Bernardes e Bia Bonemer
-LOCATION:Teatro das Artes\, Rua Marquês de São Vicente\, 52 (Shopping d
- a Gávea) – Gávea
-DESCRIPTION:Fátima Bernardes e Bia Bonemer\, mãe e filha\, levam ao pal
- co o podcast "Cá Entre Nós" e recebem convidados para uma conversa sob
- re bastidores e trajetórias.\n\nPreço não informado · Livre\n\nFonte
- : https://teatrodasartes.com.br/eventos/ca-entre-nos-dezembro-2026/\nTod
- os os Rios — agenda cultural aberta do Rio
-URL:https://teatrodasartes.com.br/eventos/ca-entre-nos-dezembro-2026/
-CATEGORIES:Livros & Debates
-END:VEVENT
-BEGIN:VEVENT
-UID:f-f816fad6ae-2@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20261224T000000Z
-DTEND:20261224T020000Z
-SUMMARY:Dilma Oliveira
-LOCATION:Beco das Garrafas – Bottle's Bar\, Rua Duvivier\, 37 – Copac
- abana
-DESCRIPTION:Dilma Oliveira se apresenta às quartas no Bottle's Bar\, no 
- Beco das Garrafas\, em Copacabana. Cinco noites em dezembro.\n\nR$ 80\n\
- nFonte: https://becodasgarrafas.com.br/principal/events/\nTodos os Rios 
- — agenda cultural aberta do Rio
-URL:https://becodasgarrafas.com.br/principal/events/
-CATEGORIES:Música
-END:VEVENT
-BEGIN:VEVENT
-UID:f-f816fad6ae-3@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20261231T000000Z
-DTEND:20261231T020000Z
-SUMMARY:Dilma Oliveira
-LOCATION:Beco das Garrafas – Bottle's Bar\, Rua Duvivier\, 37 – Copac
- abana
-DESCRIPTION:Dilma Oliveira se apresenta às quartas no Bottle's Bar\, no 
- Beco das Garrafas\, em Copacabana. Cinco noites em dezembro.\n\nR$ 80\n\
- nFonte: https://becodasgarrafas.com.br/principal/events/\nTodos os Rios 
- — agenda cultural aberta do Rio
-URL:https://becodasgarrafas.com.br/principal/events/
-CATEGORIES:Música
-END:VEVENT
-BEGIN:VEVENT
 UID:f-103b3921eb-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261210T120000Z
 DTEND:20261210T140000Z
 SUMMARY:Caminhos de Ciata: a história da matriarca do samba – passeio
@@ -130,8 +24,24 @@ URL:https://www.sympla.com.br/evento/passeio-caminhos-de-ciata-a-historia
 CATEGORIES:Livros & Debates
 END:VEVENT
 BEGIN:VEVENT
+UID:f-09fb8bccf4-0@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20261210T220000Z
+DTEND:20261211T000000Z
+SUMMARY:Concurso da Corte Real do Carnaval 2027: eliminatórias
+LOCATION:Cidade do Samba\, R. Rivadávia Corrêa\, 60 – Gamboa
+DESCRIPTION:Eliminatórias do concurso que escolhe a Corte Real do Carnav
+ al 2027\, na Cidade do Samba: dia 9\, Corte Real LGBT+\; dias 10 e 11\, 
+ Corte Real Tradicional.\n\nPreço não informado\n\nFonte: https://riotu
+ r.rio/evento-calendario/elimatorias-concurso-corte-real-carnaval-2027/\n
+ Todos os Rios — agenda cultural aberta do Rio
+URL:https://riotur.rio/evento-calendario/elimatorias-concurso-corte-real-
+ carnaval-2027/
+CATEGORIES:Festas & Feiras
+END:VEVENT
+BEGIN:VEVENT
 UID:f-e7300b7d46-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:O Quebra-Nozes
@@ -146,7 +56,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e7300b7d46-4@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261216T220000Z
 DTEND:20261217T000000Z
 SUMMARY:O Quebra-Nozes
@@ -161,7 +71,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e7300b7d46-9@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261222T220000Z
 DTEND:20261223T000000Z
 SUMMARY:O Quebra-Nozes
@@ -176,7 +86,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e7300b7d46-10@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261223T220000Z
 DTEND:20261224T000000Z
 SUMMARY:O Quebra-Nozes
@@ -190,23 +100,8 @@ URL:https://feverup.com/m/637531
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:f-e7300b7d46-11@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20261226T220000Z
-DTEND:20261227T000000Z
-SUMMARY:O Quebra-Nozes
-LOCATION:Theatro Municipal do Rio de Janeiro\, Praça Floriano\, s/nº 
- – Centro (Cinelândia)
-DESCRIPTION:Temporada de dezembro do balé "O Quebra-Nozes" no Theatro Mu
- nicipal\, com sessões à noite e matinês aos domingos.\n\nA partir de 
- R$ 10\n\nFonte: https://feverup.com/m/637531\nTodos os Rios — agenda c
- ultural aberta do Rio
-URL:https://feverup.com/m/637531
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:f-e7300b7d46-12@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
 SUMMARY:O Quebra-Nozes
@@ -221,7 +116,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-50b9a79c90-4@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261213T210000Z
 DTEND:20261213T230000Z
 SUMMARY:Djavan – O Musical: Vidas pra contar
@@ -238,7 +133,7 @@ CATEGORIES:Teatro\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-628411cc66-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261226T000000Z
 DTEND:20261226T020000Z
 SUMMARY:Yumi Park – Alma de Artista
@@ -253,7 +148,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-74400b5b7e-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261210T230000Z
 DTEND:20261211T010000Z
 SUMMARY:Gilsons
@@ -267,7 +162,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cc466cac8b-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261211T210000Z
 DTEND:20261211T230000Z
 SUMMARY:Velha Guarda Musical da Mangueira: 70 anos
@@ -283,7 +178,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-19-143-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261211T223000Z
 DTEND:20261212T003000Z
 SUMMARY:Escola do Rock
@@ -299,7 +194,7 @@ CATEGORIES:Teatro\,Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-0405b8de0e-6@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261225T230000Z
 DTEND:20261226T010000Z
 SUMMARY:A Vida Passou por Aqui
@@ -314,7 +209,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-46ea0de5be-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261211T230000Z
 DTEND:20261212T010000Z
 SUMMARY:Gilsons
@@ -328,7 +223,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f5e92ecd72-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
 SUMMARY:Feijoada da Mangueira com Leci Brandão
@@ -344,7 +239,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e94937b79f-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Cidade do Encanto – Palco Praya CCBB
@@ -362,7 +257,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-8181911451-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:Bita em Festa dos Bichos
@@ -378,7 +273,7 @@ CATEGORIES:Infantil\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2642cfefce-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:Puro Suco do Samba
@@ -393,7 +288,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-ace70f183f-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270124T190000Z
 DTEND:20270124T210000Z
 SUMMARY:Candlelight: Vivaldi\, As Quatro Estações
@@ -407,7 +302,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-c0b45d18fe-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:Sandra de Sá e Jet Samba Black na Batuq
@@ -422,7 +317,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-aafcf39299-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261214T220000Z
 DTEND:20261215T000000Z
 SUMMARY:Quarteto Maogani convida Daniel Migliavacca – Festival Radamés
@@ -439,7 +334,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-153694e465-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261214T230000Z
 DTEND:20261215T010000Z
 SUMMARY:Carioquinha: Lu Oliveira e Rogério Guimarães
@@ -454,7 +349,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-153694e465-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261228T230000Z
 DTEND:20261229T010000Z
 SUMMARY:Carioquinha: Lu Oliveira e Rogério Guimarães
@@ -469,7 +364,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5353a763c7-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261215T210000Z
 DTEND:20261215T230000Z
 SUMMARY:Candlelight na Esplanada – Concertos na Enseada\, edição de N
@@ -484,8 +379,23 @@ URL:https://www.concerto.com.br/roteiros/2026-12-15
 CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-19-150-0@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20261215T230000Z
+DTEND:20261216T010000Z
+SUMMARY:Margaridas
+LOCATION:Teatro Poeira\, Rua São João Batista\, 104 – Botafogo
+DESCRIPTION:Com texto de Cecília Ripoll e direção de Natasha Corbelino
+ \, a peça percorre 200 anos de educação\, de 1916 a um futuro imagina
+ do em 2116.\n\nPreço não informado · 10 anos\n\nFonte: https://www.te
+ atropoeira.com.br/margaridas\nTodos os Rios — agenda cultural aberta d
+ o Rio
+URL:https://www.teatropoeira.com.br/margaridas
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:f-2407d306e6-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
 SUMMARY:Terças no Ipanema: Sandra Pêra
@@ -500,7 +410,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-368d6eb05e-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261222T230000Z
 DTEND:20261223T010000Z
 SUMMARY:Carioquinha: Flávia Dantas & Bernardo Dantas
@@ -515,7 +425,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-368d6eb05e-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261229T230000Z
 DTEND:20261230T010000Z
 SUMMARY:Carioquinha: Flávia Dantas & Bernardo Dantas
@@ -530,7 +440,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-a8d323e860-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261223T000000Z
 DTEND:20261223T020000Z
 SUMMARY:Marcos Ariel: "Rio Bossa Nova"
@@ -545,7 +455,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-a8d323e860-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261230T000000Z
 DTEND:20261230T020000Z
 SUMMARY:Marcos Ariel: "Rio Bossa Nova"
@@ -559,8 +469,42 @@ URL:https://becodasgarrafas.com.br/principal/events/
 CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
+UID:f-76daacf063-0@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20261216T210000Z
+DTEND:20261216T230000Z
+SUMMARY:Embarcação Perdue
+LOCATION:Teatro Gláucio Gill\, Praça Cardeal Arcoverde\, s/nº – Copa
+ cabana
+DESCRIPTION:Temporada de dezembro do espetáculo "Embarcação Perdue" no
+  Teatro Gláucio Gill\, em Copacabana\, às quartas-feiras\, com duas se
+ ssões por noite.\n\nPreço não informado\n\nFonte: https://riotur.rio/
+ evento-calendario/embarcacao-perdue-teatro-glaucio-gill/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://riotur.rio/evento-calendario/embarcacao-perdue-teatro-glaucio
+ -gill/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-76daacf063-1@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20261216T230000Z
+DTEND:20261217T010000Z
+SUMMARY:Embarcação Perdue
+LOCATION:Teatro Gláucio Gill\, Praça Cardeal Arcoverde\, s/nº – Copa
+ cabana
+DESCRIPTION:Temporada de dezembro do espetáculo "Embarcação Perdue" no
+  Teatro Gláucio Gill\, em Copacabana\, às quartas-feiras\, com duas se
+ ssões por noite.\n\nPreço não informado\n\nFonte: https://riotur.rio/
+ evento-calendario/embarcacao-perdue-teatro-glaucio-gill/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://riotur.rio/evento-calendario/embarcacao-perdue-teatro-glaucio
+ -gill/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:f-7396c5aa96-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261216T220000Z
 DTEND:20261217T000000Z
 SUMMARY:Leila Pinheiro – Viva Meu Samba
@@ -577,8 +521,38 @@ URL:https://www.bilheteriadigital.com/leila-pinheiro-viva-meu-samba-16-de
 CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
+UID:f-f816fad6ae-1@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20261224T000000Z
+DTEND:20261224T020000Z
+SUMMARY:Dilma Oliveira
+LOCATION:Beco das Garrafas – Bottle's Bar\, Rua Duvivier\, 37 – Copac
+ abana
+DESCRIPTION:Dilma Oliveira se apresenta às quartas no Bottle's Bar\, no 
+ Beco das Garrafas\, em Copacabana. Cinco noites em dezembro.\n\nR$ 80\n\
+ nFonte: https://becodasgarrafas.com.br/principal/events/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://becodasgarrafas.com.br/principal/events/
+CATEGORIES:Música
+END:VEVENT
+BEGIN:VEVENT
+UID:f-f816fad6ae-2@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20261231T000000Z
+DTEND:20261231T020000Z
+SUMMARY:Dilma Oliveira
+LOCATION:Beco das Garrafas – Bottle's Bar\, Rua Duvivier\, 37 – Copac
+ abana
+DESCRIPTION:Dilma Oliveira se apresenta às quartas no Bottle's Bar\, no 
+ Beco das Garrafas\, em Copacabana. Cinco noites em dezembro.\n\nR$ 80\n\
+ nFonte: https://becodasgarrafas.com.br/principal/events/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://becodasgarrafas.com.br/principal/events/
+CATEGORIES:Música
+END:VEVENT
+BEGIN:VEVENT
 UID:f-556068237b-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:Fábrica Mágica de Natal
@@ -594,7 +568,7 @@ CATEGORIES:Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-9b0ed0ac57-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261217T223000Z
 DTEND:20261218T003000Z
 SUMMARY:Vidal Assis: Emílio Santiago – 80 anos
@@ -609,7 +583,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f043ec01d6-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261217T230000Z
 DTEND:20261218T010000Z
 SUMMARY:OSB e OSB Jovem: encerramento da temporada
@@ -624,7 +598,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-c3ec0cdbd0-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261218T220000Z
 DTEND:20261219T000000Z
 SUMMARY:Cantos de Força – 10 anos de Afrotelúricos
@@ -639,7 +613,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-0267941c28-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261218T230000Z
 DTEND:20261219T010000Z
 SUMMARY:Lenine
@@ -654,7 +628,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-6d88fb718b-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261218T230000Z
 DTEND:20261219T010000Z
 SUMMARY:Murilo Couto – Novo Show
@@ -669,7 +643,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2e459d6746-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
 SUMMARY:Roda de conversa: Quintais do Samba como lugar de resistência é
@@ -685,7 +659,7 @@ CATEGORIES:Livros & Debates\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2c504191d5-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. 
@@ -704,7 +678,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-9ffbd2d5c8-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Noites de Verão: Delacruz\, Pagode do Adame e DJ Saddam
@@ -719,7 +693,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5aa91aa5df-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita
@@ -734,7 +708,7 @@ CATEGORIES:Música\,Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-09c39fc3aa-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Fabinho e Santo de Casa na Batuq
@@ -749,7 +723,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30448cd19b-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Awurê Veste Branco
@@ -763,7 +737,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-6f0af60fe5-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261221T223000Z
 DTEND:20261222T003000Z
 SUMMARY:Samba in Rio – Sons & Vozes das Damas do Samba
@@ -778,7 +752,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-029ea1fa36-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261221T230000Z
 DTEND:20261222T010000Z
 SUMMARY:Marcos Ariel Trio e convidados
@@ -793,7 +767,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-8704a639c4-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261221T230000Z
 DTEND:20261222T010000Z
 SUMMARY:Dois Irmões em: Aí Cê Me Quebra – Especial de Natal
@@ -810,7 +784,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-33ab9caca1-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261223T200000Z
 DTEND:20261223T220000Z
 SUMMARY:O Quebra-Nozes – versão de Thiago Soares
@@ -824,7 +798,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-33ab9caca1-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261223T230000Z
 DTEND:20261224T010000Z
 SUMMARY:O Quebra-Nozes – versão de Thiago Soares
@@ -838,7 +812,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-33ab9caca1-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261225T230000Z
 DTEND:20261226T010000Z
 SUMMARY:O Quebra-Nozes – versão de Thiago Soares
@@ -852,7 +826,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-33ab9caca1-7@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261228T200000Z
 DTEND:20261228T220000Z
 SUMMARY:O Quebra-Nozes – versão de Thiago Soares
@@ -866,7 +840,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-33ab9caca1-8@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261228T230000Z
 DTEND:20261229T010000Z
 SUMMARY:O Quebra-Nozes – versão de Thiago Soares
@@ -879,8 +853,26 @@ URL:https://www.concerto.com.br/roteiros/2026-12-23
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:f-26755276bf-0@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:Temporada de Encontros e Memórias: Luiz Antonio Simas
+LOCATION:Museu da Imagem e do Som (MIS) – Terraço\, Av. Atlântica\, 3
+ .432 – Copacabana
+DESCRIPTION:Palestra do historiador\, professor\, escritor e compositor L
+ uiz Antonio Simas no MIS de Copacabana\, pelo Projeto TEM\, com entrada 
+ gratuita.\n\nGrátis (sujeito à lotação)\n\nFonte: https://cultura.rj
+ .gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-ou
+ tras-atividades-culturais-no-mis-copacabana/\nTodos os Rios — agenda c
+ ultural aberta do Rio
+URL:https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-prog
+ ramacao-especial-e-outras-atividades-culturais-no-mis-copacabana/
+CATEGORIES:Livros & Debates
+END:VEVENT
+BEGIN:VEVENT
 UID:f-2feb9d5fbf-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261226T223000Z
 DTEND:20261227T003000Z
 SUMMARY:Jay Vaquer
@@ -894,7 +886,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2b386e182f-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
 SUMMARY:Baile Charme do Viaduto de Madureira: último do ano
@@ -910,7 +902,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-3f48af07d4-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:Elba Ramalho e Geraldo Azevedo
@@ -927,7 +919,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e05e6a72a2-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261228T223000Z
 DTEND:20261229T003000Z
 SUMMARY:Yayá do Cavaco: De Raiz em Flor
@@ -942,7 +934,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f0e8bb5026-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261231T000000Z
 DTEND:20261231T020000Z
 SUMMARY:Festival de Verão do Rio: Alok – Rave the World
@@ -957,7 +949,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-7d1099f28a-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20261231T230000Z
 DTEND:20270101T010000Z
 SUMMARY:João Gomes
@@ -972,7 +964,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2e3d620019-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270101T000000Z
 DTEND:20270101T020000Z
 SUMMARY:Festival de Verão do Rio: Réveillon Cheers\, com Pabllo Vittar 
@@ -989,7 +981,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-6233780e60-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270101T200000Z
 DTEND:20270101T220000Z
 SUMMARY:Fruta do Pé pra Oxalá na Batuq
@@ -1004,7 +996,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-b72825cc62-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270101T220000Z
 DTEND:20270102T000000Z
 SUMMARY:Festival de Verão do Rio: Festa RARO
@@ -1021,7 +1013,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d035932a07-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270102T180000Z
 DTEND:20270102T200000Z
 SUMMARY:Leandro Sapucahy: Que Nem Antigamente
@@ -1036,7 +1028,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-ee9fdd6c71-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270102T220000Z
 DTEND:20270103T000000Z
 SUMMARY:Festival de Verão do Rio: Rio Folia\, com Ivete Sangalo e Babado
@@ -1053,7 +1045,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-a9adb52cda-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270102T223000Z
 DTEND:20270103T003000Z
 SUMMARY:Deixa Clarear\, musical sobre Clara Nunes
@@ -1067,7 +1059,7 @@ CATEGORIES:Música\,Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-ff2363c326-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270103T190000Z
 DTEND:20270103T210000Z
 SUMMARY:Festival de Verão do Rio: Sound of Sunset\, com Mochakk
@@ -1083,7 +1075,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270106T220000Z
 DTEND:20270107T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1097,7 +1089,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270107T220000Z
 DTEND:20270108T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1111,7 +1103,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270108T220000Z
 DTEND:20270109T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1125,7 +1117,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-4@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270110T200000Z
 DTEND:20270110T220000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1139,7 +1131,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-5@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270113T220000Z
 DTEND:20270114T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1153,7 +1145,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-6@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270114T220000Z
 DTEND:20270115T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1167,7 +1159,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-10@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270120T220000Z
 DTEND:20270121T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1181,7 +1173,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-11@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270121T220000Z
 DTEND:20270122T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1195,7 +1187,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-15@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270127T220000Z
 DTEND:20270128T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -1209,7 +1201,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-ba91d53c2a-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270106T230000Z
 DTEND:20270107T010000Z
 SUMMARY:Abba Alive
@@ -1223,7 +1215,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cbf54625b4-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270108T220000Z
 DTEND:20270109T000000Z
 SUMMARY:Eles Não Usam Black Tie
@@ -1238,7 +1230,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cbf54625b4-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270109T220000Z
 DTEND:20270110T000000Z
 SUMMARY:Eles Não Usam Black Tie
@@ -1253,7 +1245,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cbf54625b4-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270110T220000Z
 DTEND:20270111T000000Z
 SUMMARY:Eles Não Usam Black Tie
@@ -1268,7 +1260,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cbf54625b4-3@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270115T220000Z
 DTEND:20270116T000000Z
 SUMMARY:Eles Não Usam Black Tie
@@ -1282,38 +1274,8 @@ URL:https://www.sympla.com.br/evento/eles-nao-usam-black-tie/3658868
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:f-cbf54625b4-5@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20270117T220000Z
-DTEND:20270118T000000Z
-SUMMARY:Eles Não Usam Black Tie
-LOCATION:Centro Cultural da Justiça Federal\, Avenida Rio Branco\, 241 
- – Centro
-DESCRIPTION:Montagem de "Eles Não Usam Black Tie" em temporada no Centro
-  Cultural da Justiça Federal\, de 8 a 31 de janeiro.\n\nPreço não inf
- ormado\n\nFonte: https://www.sympla.com.br/evento/eles-nao-usam-black-ti
- e/3658868\nTodos os Rios — agenda cultural aberta do Rio
-URL:https://www.sympla.com.br/evento/eles-nao-usam-black-tie/3658868
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:f-cbf54625b4-6@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20270122T220000Z
-DTEND:20270123T000000Z
-SUMMARY:Eles Não Usam Black Tie
-LOCATION:Centro Cultural da Justiça Federal\, Avenida Rio Branco\, 241 
- – Centro
-DESCRIPTION:Montagem de "Eles Não Usam Black Tie" em temporada no Centro
-  Cultural da Justiça Federal\, de 8 a 31 de janeiro.\n\nPreço não inf
- ormado\n\nFonte: https://www.sympla.com.br/evento/eles-nao-usam-black-ti
- e/3658868\nTodos os Rios — agenda cultural aberta do Rio
-URL:https://www.sympla.com.br/evento/eles-nao-usam-black-tie/3658868
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:f-cbf54625b4-7@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270123T220000Z
 DTEND:20270124T000000Z
 SUMMARY:Eles Não Usam Black Tie
@@ -1328,7 +1290,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cbf54625b4-8@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270124T220000Z
 DTEND:20270125T000000Z
 SUMMARY:Eles Não Usam Black Tie
@@ -1343,7 +1305,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cbf54625b4-11@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270131T220000Z
 DTEND:20270201T000000Z
 SUMMARY:Eles Não Usam Black Tie
@@ -1358,7 +1320,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-619ec2e94c-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270108T223000Z
 DTEND:20270109T003000Z
 SUMMARY:Elymar Santos: Estrela Luminosa
@@ -1372,7 +1334,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-3e2475e823-7@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270121T230000Z
 DTEND:20270122T010000Z
 SUMMARY:A Gente Mira no Amor e Acerta na Solidão
@@ -1389,7 +1351,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-18a1ba88c5-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270109T180000Z
 DTEND:20270109T200000Z
 SUMMARY:Samba da Volta no Cacique de Ramos
@@ -1404,7 +1366,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-fdea4298cb-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270109T220000Z
 DTEND:20270110T000000Z
 SUMMARY:Quintal da Quintão – Revive
@@ -1418,7 +1380,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-19c782114d-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270110T170000Z
 DTEND:20270110T190000Z
 SUMMARY:Prainha com Ferrugem
@@ -1433,7 +1395,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270111T220000Z
 DTEND:20270112T000000Z
 SUMMARY:O Formigueiro
@@ -1447,7 +1409,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270112T220000Z
 DTEND:20270113T000000Z
 SUMMARY:O Formigueiro
@@ -1461,7 +1423,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-2@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270118T220000Z
 DTEND:20270119T000000Z
 SUMMARY:O Formigueiro
@@ -1475,7 +1437,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-3@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270119T220000Z
 DTEND:20270120T000000Z
 SUMMARY:O Formigueiro
@@ -1489,7 +1451,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-4@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270125T220000Z
 DTEND:20270126T000000Z
 SUMMARY:O Formigueiro
@@ -1503,7 +1465,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-6@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270201T220000Z
 DTEND:20270202T000000Z
 SUMMARY:O Formigueiro
@@ -1517,7 +1479,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-7@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270202T220000Z
 DTEND:20270203T000000Z
 SUMMARY:O Formigueiro
@@ -1531,7 +1493,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5fdc8179d2-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270111T230000Z
 DTEND:20270112T010000Z
 SUMMARY:Nany (En)canta
@@ -1545,7 +1507,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-10fb0dcf98-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270113T230000Z
 DTEND:20270114T010000Z
 SUMMARY:Suzy Brasil em Massagem Tântrica
@@ -1562,7 +1524,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-75cdb431e3-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270114T223000Z
 DTEND:20270115T003000Z
 SUMMARY:Tributo a Tim Maia\, com André Marçal
@@ -1576,7 +1538,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-ea4cefe17f-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270114T233000Z
 DTEND:20270115T013000Z
 SUMMARY:Marcelo Duque: Sem Filtro
@@ -1590,8 +1552,110 @@ URL:https://bileto.sympla.com.br/event/129245
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:f-4370a4f1fe-0@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20270115T190000Z
+DTEND:20270115T210000Z
+SUMMARY:Miraculous – O Show Oficial da Ladybug
+LOCATION:Teatro Casa Grande (Teatro Axia Casa Grande)\, Av. Afrânio de M
+ elo Franco\, 290 – Leblon
+DESCRIPTION:Show musical com as personagens do desenho "Miraculous"\, a L
+ adybug\, em 15 apresentações no Teatro Casa Grande\, no Leblon.\n\nPre
+ ço não informado\n\nFonte: https://www.teatroaxiacasagrande.com.br/pro
+ gramacao/detalhes/miraculous-o-show-oficial-da-ladybug/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculo
+ us-o-show-oficial-da-ladybug/
+CATEGORIES:Infantil\,Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-4370a4f1fe-1@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20270116T140000Z
+DTEND:20270116T160000Z
+SUMMARY:Miraculous – O Show Oficial da Ladybug
+LOCATION:Teatro Casa Grande (Teatro Axia Casa Grande)\, Av. Afrânio de M
+ elo Franco\, 290 – Leblon
+DESCRIPTION:Show musical com as personagens do desenho "Miraculous"\, a L
+ adybug\, em 15 apresentações no Teatro Casa Grande\, no Leblon.\n\nPre
+ ço não informado\n\nFonte: https://www.teatroaxiacasagrande.com.br/pro
+ gramacao/detalhes/miraculous-o-show-oficial-da-ladybug/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculo
+ us-o-show-oficial-da-ladybug/
+CATEGORIES:Infantil\,Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-4370a4f1fe-2@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:Miraculous – O Show Oficial da Ladybug
+LOCATION:Teatro Casa Grande (Teatro Axia Casa Grande)\, Av. Afrânio de M
+ elo Franco\, 290 – Leblon
+DESCRIPTION:Show musical com as personagens do desenho "Miraculous"\, a L
+ adybug\, em 15 apresentações no Teatro Casa Grande\, no Leblon.\n\nPre
+ ço não informado\n\nFonte: https://www.teatroaxiacasagrande.com.br/pro
+ gramacao/detalhes/miraculous-o-show-oficial-da-ladybug/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculo
+ us-o-show-oficial-da-ladybug/
+CATEGORIES:Infantil\,Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-4370a4f1fe-3@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
+SUMMARY:Miraculous – O Show Oficial da Ladybug
+LOCATION:Teatro Casa Grande (Teatro Axia Casa Grande)\, Av. Afrânio de M
+ elo Franco\, 290 – Leblon
+DESCRIPTION:Show musical com as personagens do desenho "Miraculous"\, a L
+ adybug\, em 15 apresentações no Teatro Casa Grande\, no Leblon.\n\nPre
+ ço não informado\n\nFonte: https://www.teatroaxiacasagrande.com.br/pro
+ gramacao/detalhes/miraculous-o-show-oficial-da-ladybug/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculo
+ us-o-show-oficial-da-ladybug/
+CATEGORIES:Infantil\,Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-4370a4f1fe-4@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
+SUMMARY:Miraculous – O Show Oficial da Ladybug
+LOCATION:Teatro Casa Grande (Teatro Axia Casa Grande)\, Av. Afrânio de M
+ elo Franco\, 290 – Leblon
+DESCRIPTION:Show musical com as personagens do desenho "Miraculous"\, a L
+ adybug\, em 15 apresentações no Teatro Casa Grande\, no Leblon.\n\nPre
+ ço não informado\n\nFonte: https://www.teatroaxiacasagrande.com.br/pro
+ gramacao/detalhes/miraculous-o-show-oficial-da-ladybug/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculo
+ us-o-show-oficial-da-ladybug/
+CATEGORIES:Infantil\,Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-4370a4f1fe-5@todososrios.rio
+DTSTAMP:20261210T085142Z
+DTSTART:20270122T190000Z
+DTEND:20270122T210000Z
+SUMMARY:Miraculous – O Show Oficial da Ladybug
+LOCATION:Teatro Casa Grande (Teatro Axia Casa Grande)\, Av. Afrânio de M
+ elo Franco\, 290 – Leblon
+DESCRIPTION:Show musical com as personagens do desenho "Miraculous"\, a L
+ adybug\, em 15 apresentações no Teatro Casa Grande\, no Leblon.\n\nPre
+ ço não informado\n\nFonte: https://www.teatroaxiacasagrande.com.br/pro
+ gramacao/detalhes/miraculous-o-show-oficial-da-ladybug/\nTodos os Rios 
+ — agenda cultural aberta do Rio
+URL:https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculo
+ us-o-show-oficial-da-ladybug/
+CATEGORIES:Infantil\,Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-19-170-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270115T230000Z
 DTEND:20270116T010000Z
 SUMMARY:Muato – DERÊ: Concerto sobre o Pagode
@@ -1607,23 +1671,8 @@ URL:https://teatrobangushopping.com.br/evento/muato-concerto-sobre-o-pago
 CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
-UID:f-f16a9f483b-0@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20270115T233000Z
-DTEND:20270116T013000Z
-SUMMARY:Marcelo Duque: Sem Filtro
-LOCATION:Areninha Cultural Hermeto Pascoal\, Praça Primeiro de Maio\, s/
- nº – Bangu
-DESCRIPTION:Marcelo Duque apresenta o espetáculo de humor "Sem Filtro" n
- uma areninha cultural da prefeitura\, em Bangu.\n\nPreço não informado
- \n\nFonte: https://bileto.sympla.com.br/event/129080\nTodos os Rios — 
- agenda cultural aberta do Rio
-URL:https://bileto.sympla.com.br/event/129080
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:f-47a736f90a-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270116T233000Z
 DTEND:20270117T013000Z
 SUMMARY:Marcelo Duque: Sem Filtro
@@ -1638,7 +1687,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2fe5076eff-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
 SUMMARY:Péricles
@@ -1651,23 +1700,8 @@ URL:https://fundicaoprogresso.com.br/Imprensa
 CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
-UID:f-b32caf22f6-0@todososrios.rio
-DTSTAMP:20261209T070943Z
-DTSTART:20270117T000000Z
-DTEND:20270117T020000Z
-SUMMARY:Kwesny em Manual do Carioca
-LOCATION:Areninha Cultural Gilberto Gil\, Av. Marechal Fontenelle\, 5.000
-  – Realengo
-DESCRIPTION:Kwesny apresenta "Manual do Carioca" na Areninha Cultural Gil
- berto Gil\, em Realengo.\n\nPreço não informado\n\nFonte: https://bile
- to.sympla.com.br/event/130239\nTodos os Rios — agenda cultural aberta 
- do Rio
-URL:https://bileto.sympla.com.br/event/130239
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:f-70e211e793-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270117T200000Z
 DTEND:20270117T220000Z
 SUMMARY:The Jazz Room: Marvin Gaye em uma noite de soul
@@ -1681,7 +1715,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-70e211e793-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270117T223000Z
 DTEND:20270118T003000Z
 SUMMARY:The Jazz Room: Marvin Gaye em uma noite de soul
@@ -1695,7 +1729,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-96de8acade-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270117T220000Z
 DTEND:20270118T000000Z
 SUMMARY:Dr. Felipe Arthur: Nos Anais da Justiça
@@ -1710,7 +1744,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-8f0838eb43-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270120T010000Z
 DTEND:20270120T030000Z
 SUMMARY:Pablo
@@ -1724,7 +1758,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-48455faef8-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270120T230000Z
 DTEND:20270121T010000Z
 SUMMARY:Iron Maiden Symphonic – The Beast Experience
@@ -1739,7 +1773,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-60dff9236a-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270120T230000Z
 DTEND:20270121T010000Z
 SUMMARY:Nilze Carvalho: Nos Combates da Vida
@@ -1753,7 +1787,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-767a0fca3d-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270121T220000Z
 DTEND:20270122T000000Z
 SUMMARY:Theo Bial: da Bossa ao Samba
@@ -1767,7 +1801,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e76aa0e4f0-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270122T233000Z
 DTEND:20270123T013000Z
 SUMMARY:Diego Besou em Upa que Pariu
@@ -1782,7 +1816,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-3ba5c300bd-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270123T000000Z
 DTEND:20270123T020000Z
 SUMMARY:The Wailers e Pato Banton
@@ -1798,7 +1832,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-162e3eb0a9-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270124T000000Z
 DTEND:20270124T020000Z
 SUMMARY:Baco Exu do Blues
@@ -1815,7 +1849,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-7a37651211-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270124T010000Z
 DTEND:20270124T030000Z
 SUMMARY:Oswaldo Montenegro – A Dança dos Signos
@@ -1830,7 +1864,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-6dad32d7c9-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270124T150000Z
 DTEND:20270124T170000Z
 SUMMARY:Vila Anime – Edição Verão 2027
@@ -1844,7 +1878,7 @@ CATEGORIES:Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-95cab216ad-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270126T223000Z
 DTEND:20270127T003000Z
 SUMMARY:Bluchanga: um tributo a João Donato
@@ -1858,7 +1892,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5649c647c0-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270126T230000Z
 DTEND:20270127T010000Z
 SUMMARY:Tom Jobim: uma biografia orquestrada
@@ -1873,7 +1907,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-b953f68f34-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270126T230000Z
 DTEND:20270127T010000Z
 SUMMARY:Flávio Andrade: Sobrevivendo à Própria Família
@@ -1888,7 +1922,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-35a73f549f-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270127T223000Z
 DTEND:20270128T003000Z
 SUMMARY:Diogo Almeida: Volta às Aulas
@@ -1903,7 +1937,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-686ba32d28-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270127T230000Z
 DTEND:20270128T010000Z
 SUMMARY:U2 One Love & Orquestra
@@ -1918,7 +1952,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2f821a8c3d-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270128T223000Z
 DTEND:20270129T003000Z
 SUMMARY:Brasil Adentro – Viola na mão e pé na estrada
@@ -1933,7 +1967,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-0332d6f066-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270128T230000Z
 DTEND:20270129T010000Z
 SUMMARY:Flávio Andrade: Como Sobreviver à Própria Família?
@@ -1948,7 +1982,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d059749940-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270129T000000Z
 DTEND:20270129T020000Z
 SUMMARY:Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador)
@@ -1965,7 +1999,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-066e58ea3f-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270130T000000Z
 DTEND:20270130T020000Z
 SUMMARY:Candlelight: Tributo a Linkin Park
@@ -1980,7 +2014,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5492693305-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270130T000000Z
 DTEND:20270130T020000Z
 SUMMARY:Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá)
@@ -1997,7 +2031,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-3d0d4c402e-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270130T010000Z
 DTEND:20270130T030000Z
 SUMMARY:Fervo da Lud
@@ -2012,7 +2046,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-0f010d464c-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270130T140000Z
 DTEND:20270130T160000Z
 SUMMARY:Teatro para Bebês: Ninho Musical
@@ -2026,7 +2060,7 @@ CATEGORIES:Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-b30685889c-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270130T210000Z
 DTEND:20270130T230000Z
 SUMMARY:Tiãozinho da Mocidade convida
@@ -2041,7 +2075,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-16e50dce3a-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270131T010000Z
 DTEND:20270131T030000Z
 SUMMARY:Noites de Verão: Vanessa da Mata
@@ -2057,7 +2091,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-6a63990a1f-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270131T180000Z
 DTEND:20270131T200000Z
 SUMMARY:Top 10 da Galinha Pintadinha
@@ -2074,7 +2108,7 @@ CATEGORIES:Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f9cd9156d1-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270131T190000Z
 DTEND:20270131T210000Z
 SUMMARY:Candlelight: O Senhor dos Anéis
@@ -2089,7 +2123,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f9cd9156d1-1@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270131T210000Z
 DTEND:20270131T230000Z
 SUMMARY:Candlelight: O Senhor dos Anéis
@@ -2104,7 +2138,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-a92a19f25d-0@todososrios.rio
-DTSTAMP:20261209T070943Z
+DTSTAMP:20261210T085142Z
 DTSTART:20270204T223000Z
 DTEND:20270205T003000Z
 SUMMARY:Mulheres de Chico no baile "Noite dos Mascarados"
