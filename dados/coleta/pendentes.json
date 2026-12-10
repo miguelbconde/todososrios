@@ -1,6 +1,60 @@
 {
  "pendentes": [
   {
+   "fonte": "FAGENDA_riotur",
+   "titulo": "Neurótica, com Flávia Reis (Teatro PRIO)",
+   "data": "2026-12-11",
+   "motivo": "só a Riotur, e as datas (9 e 11/12?) não estão claras"
+  },
+  {
+   "fonte": "FAGENDA_riotur",
+   "titulo": "Inter Alia (Teatro Clara Nunes), 8 a 31/1, sex. e sáb. 20h, dom. 19h",
+   "data": "2027-01-08",
+   "motivo": "só a Riotur, sem texto sobre o espetáculo; confirmar na venda do teatro"
+  },
+  {
+   "fonte": "FAGENDA_riotur",
+   "titulo": "Rio Réveillon 2027: palcos de Copacabana e Madureira",
+   "data": "2026-12-31",
+   "motivo": "a fonte não dá horários nem atrações"
+  },
+  {
+   "fonte": "FAGENDA_allevents",
+   "titulo": "Hirax no Circo Voador, 29/1",
+   "data": "2027-01-29",
+   "motivo": "só o AllEvents; falta fonte oficial"
+  },
+  {
+   "fonte": "F037",
+   "titulo": "Desfiles do Grupo Especial na Sapucaí, 7 e 8/2",
+   "data": "2027-02-07",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "F034",
+   "titulo": "Fundição Progresso: Bloco Carioca da Gema (6/2)",
+   "data": "2027-02-06",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "F088",
+   "titulo": "Futuros: Ressonâncias – Revoltas Silenciosas (a partir de 7/2)",
+   "data": "2027-02-07",
+   "motivo": "a fonte não dá dias nem horários"
+  },
+  {
+   "fonte": "F101",
+   "titulo": "Mul.ti.plo: exposição de Cabelo",
+   "data": "2026-12-10",
+   "motivo": "a fonte dá duas datas de fim diferentes (5/1 e 5/2) e nenhum horário"
+  },
+  {
+   "fonte": "F013",
+   "titulo": "MIS Copacabana: Samba du Black (27/12)",
+   "data": "2026-12-27",
+   "motivo": "horário a definir na fonte"
+  },
+  {
    "fonte": "F034",
    "titulo": "Fundição Progresso: Bloco do Silva (9/1)",
    "data": "2027-01-09",
