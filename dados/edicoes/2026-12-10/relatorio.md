@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 8 de fevereiro de 2027
 
-- Eventos e exposições: **383** (325 eventos com 773 sessões; 58 em cartaz)
-- Grátis: **56** · preço popular (até R$ 40): **19**
-- Conferidos sem ressalva: **380** · a confirmar: **3**
+- Eventos e exposições: **389** (331 eventos com 779 sessões; 58 em cartaz)
+- Grátis: **57** · preço popular (até R$ 40): **19**
+- Conferidos sem ressalva: **386** · a confirmar: **3**
 
 ## Distribuição por região
 
-- Centro: 144
-- Zona Sul: 120
-- Zona Sudoeste: 35
+- Centro: 146
+- Zona Sul: 122
+- Zona Sudoeste: 36
 - Zona Norte: 65
-- Zona Oeste: 19
+- Zona Oeste: 20
 
 ## Conferente independente (IA)
 
@@ -115,6 +115,7 @@
 - [baixa] **Caminhos de Ciata: a história da matriarca do samba – passeio** (f-103b3921eb) — Preço não informado na fonte
 - [baixa] **XXI Encontro de Escritores e Artistas Indígenas** (f-19760d4ced) — Preço não informado na fonte
 - [baixa] **Patrulhinha de Natal** (f-836c624a59) — Preço não informado na fonte
+- [baixa] **Lançamento: Uakitingo-Tapogingo / Amor-Humor** (f-0de3408236) — Preço não informado na fonte
 - [baixa] **Quarteto Jequitibá – Série Vitrine Musical UNIRIO** (f-51fccee40a) — Preço não informado na fonte
 - [baixa] **Victor Giudice e a ficção: o insólito que habita o cotidiano – Quinta é Cultura** (f-c263ccf73d) — Preço não informado na fonte
 - [baixa] **Concurso da Corte Real do Carnaval 2027: eliminatórias** (f-09fb8bccf4) — Preço não informado na fonte
@@ -123,6 +124,7 @@
 - [baixa] **O Sonho de Ícaro** (f-38ba6a7f25) — Preço não informado na fonte
 - [baixa] **Hienas: Uma Comédia Tóxica** (f-4e91eb3d3d) — Preço não informado na fonte
 - [baixa] **Anselmo Mazzoni** (f-5240c910fe) — Preço não informado na fonte
+- [baixa] **Lançamento: Lula 4 – O Caminho da Vitória, de Liszt Vieira** (f-8d094e3bce) — Preço não informado na fonte
 - [baixa] **Brás Cubas (Armazém Companhia de Teatro)** (f-913b8130f3) — Preço não informado na fonte
 - [baixa] **Simplesmente Maysa: homenagem aos 90 anos** (f-b9f598d320) — Preço não informado na fonte
 - [baixa] **Lisa, Lesa & Louca** (f-ce2b9d48cf) — Preço não informado na fonte
@@ -189,11 +191,13 @@
 - [baixa] **Pé do Meu Samba, a Roda – 3ª edição** (f-0ed3bd071c) — Preço não informado na fonte
 - [baixa] **Adrian Cortês: Moonwalk Fest** (f-ad440effa4) — Preço não informado na fonte
 - [baixa] **Pagode de Verão: Diggo (Conexão Rio-Salvador)** (f-70e1e81da6) — Preço não informado na fonte
+- [baixa] **Lançamento: Desbravando Fronteiras, de Paulo Oliveira** (f-0a6ffa3ccf) — Preço não informado na fonte
 - [baixa] **Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120** (f-aafcf39299) — Preço não informado na fonte
 - [baixa] **"Meu Tio, o Iauaretê", por Cacá Carvalho – Teatro na ABL** (f-ebb3943ca3) — Preço não informado na fonte
 - [baixa] **Justiça em Cena: A Alma Imoral** (f-e97ba95fb6) — Preço não informado na fonte
 - [baixa] **Mafalda Minnozzi – Voci di Donne** (f-50f15bb931) — Preço não informado na fonte
 - [baixa] **Fausto Fawcett** (f-7bef1eafa6) — Preço não informado na fonte
+- [baixa] **Lançamento: Guerra – II, de Beatriz Bracher** (f-eb42943bec) — Preço não informado na fonte
 - [baixa] **Novo Quinteto: Radamés Gnattali e Oscar Bolão – Festival Radamés Gnattali 120 anos** (f-f9d32e3634) — Preço não informado na fonte
 - [baixa] **Margaridas** (2026-11-19-150) — Preço não informado na fonte
 - [baixa] **Terças no Ipanema: Sandra Pêra** (f-2407d306e6) — Preço não informado na fonte
@@ -333,10 +337,10 @@
 ## Destaques (A boa)
 
 - **10/12**: Gilsons; Caminhos de Ciata: a história da matriarca do samba – passeio; Concurso da Corte Real do Carnaval 2027: eliminatórias
-- **11/12**: Velha Guarda Musical da Mangueira: 70 anos; Escola do Rock; Gilsons
+- **11/12**: Escola do Rock; Gilsons; Fim de Tarde no MIS: Pedro Luís convida Luís Filipe de Lima
 - **12/12**: Feijoada da Mangueira com Leci Brandão; Cidade do Encanto – Palco Praya CCBB; O Quebra-Nozes
 - **13/12**: Sandra de Sá e Jet Samba Black na Batuq; Djavan – O Musical: Vidas pra contar; Bita em Festa dos Bichos
-- **14/12**: Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120; Carioquinha: Lu Oliveira e Rogério Guimarães
+- **14/12**: Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120; Carioquinha: Lu Oliveira e Rogério Guimarães; Lançamento: Desbravando Fronteiras, de Paulo Oliveira
 - **15/12**: Candlelight na Esplanada – Concertos na Enseada, edição de Natal; Terças no Ipanema: Sandra Pêra; Margaridas
 - **16/12**: Leila Pinheiro – Viva Meu Samba; O Quebra-Nozes; Embarcação Perdue
 - **17/12**: OSB e OSB Jovem: encerramento da temporada; Vidal Assis: Emílio Santiago – 80 anos; Fábrica Mágica de Natal
@@ -360,7 +364,7 @@
 - **07/01**: Aurora – O Despertar da Mulher Exausta
 - **08/01**: Elymar Santos: Estrela Luminosa; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
 - **09/01**: Samba da Volta no Cacique de Ramos; Eles Não Usam Black Tie; Quintal da Quintão – Revive
-- **10/01**: Prainha com Ferrugem; Eles Não Usam Black Tie; Aurora – O Despertar da Mulher Exausta
+- **10/01**: Prainha com Ferrugem; O Incrível Mago das Megabolhas; Eles Não Usam Black Tie
 - **11/01**: Nany (En)canta; O Formigueiro
 - **12/01**: O Formigueiro
 - **13/01**: Suzy Brasil em Massagem Tântrica; Aurora – O Despertar da Mulher Exausta
@@ -387,7 +391,7 @@
 - **04/02**: Mulheres de Chico no baile "Noite dos Mascarados"
 
 Regras de curadoria:
-- ⚠️ 11/12 — Falta um destaque na rua (o dia oferecia)
+- ⚠️ 15/12 — Falta a seção da vez: Livros & Debates
 - ⚠️ 15/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 19/12 — Falta a seção da vez: Cinema
 - ⚠️ 20/12 — Falta a seção da vez: Livros & Debates
@@ -431,7 +435,7 @@ Regras de curadoria:
 - **D. João VI, 200 anos no Real Gabinete** — A fonte não informa preço nem classificação. Horário: o de funcionamento da casa (segunda a sexta, 10h–17h); a página não dá um horário próprio da exposição. Não há página própria da exposição na ronda; o link é a página inicial da casa, onde ela aparece.
 - **Nova Maré 95** — A listagem da Sympla só dá o período (1 a 31/12) e o título; horário de visitação, preço e conteúdo da mostra não informados. Organizador: órgão público (Município do Rio).
 - **Puro torpor de um transe de sol** — Período e link da página da exposição no site da galeria; endereço e descrição das obras do Arte que Acontece. Horário de visitação e preço não informados.
-- **Festas, Sambas e Outros Carnavais** — Exposição de longa duração, sem data de fim (fim vazio, aparece como "Em cartaz"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu.
+- **Festas, Sambas e Outros Carnavais** — Exposição de longa duração, sem data de fim (fim vazio, aparece como "Em cartaz"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).
 - **Sussurro da Terra, de Esther Bonder** — Fatos da agenda da ArtRio; o site do Museu da República não está na ronda. O texto da ArtRio grafa o título ora "Sussurro da terra", ora "Sussurros da terra"; ficou o do serviço. Classificação não informada.
 - **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** — Nenhuma fonte oficial do MAR na ronda; fatos do portal Arte que Acontece. Horário de visitação e preço não informados pela fonte (o MAR costuma abrir de quinta a terça; conferir).
 - **Picasso – A Construção de um Gênio** — Pedido da coordenação editorial (30/11). Link provisório: a notícia do Sesc; trocar pela página do evento (Sesc ou Ingresso.com) quando sair. Exposição nas boas do mês por exceção aberta em 30/11 (período e horário confirmados).
@@ -439,7 +443,7 @@ Regras de curadoria:
 - **Hipertelia – Marés de Mudanças** — O fim em 13/12 vem do texto da página da Riotur (o site do museu não dá o encerramento). A ronda não trouxe página própria da exposição no site do museu: link para a página inicial. Endereço igual ao da outra ficha da casa na base (a Riotur dá a entrada pela Praça Benedito Cerqueira). Entrada gratuita só pela Riotur; o museu fala em visitas mediadas gratuitas. Preço deixado vazio.
 - **Rio Carnaval Expo** — Achado pelo AllEvents (que dava fim em 25/12); período, horário e endereço da Riotur, confirmados em parte pela LIESA (F037, só a manchete da estreia). Riotur dá ingressos de R$ 25 (terça a sexta) a R$ 40 (sábado e domingo), meia para carioca; pela regra, preço da Riotur só com confirmação, então ficou sem preço. Não achei na ronda a página própria da exposição (site oficial citado: riocarnavalexpo.com); link é o da Riotur. Fim do ano: a Riotur não diz se abre em 24, 25 e 31/12 e 1º/1. Ano do fim (2027) presumido pela janela. Nenhuma outra ficha da Cidade do Samba na base para copiar o endereço.
 - **Adrianna Eu: Trago um mar de incertezas** — O site da própria galeria não está na ronda: fonte é a agenda da ArtRio. Horário de sábado diverge na ArtRio: a página da exposição diz 11h–14h, a listagem diz 11h–15h; ficou o da página. Fim (21.JAN) sem ano na fonte: 2027. Classificação não informada. Primeira ficha da galeria na base.
-- **Novos ares: Pontal reinventado** — Exposição de longa duração, sem data de início ou fim na fonte (a Sympla só abre reservas por períodos). Entrada gratuita com retirada antecipada pela Sympla ou na bilheteria. Classificação não informada.
+- **Novos ares: Pontal reinventado** — Exposição de longa duração, sem data de início ou fim na fonte (a Sympla só abre reservas por períodos). Entrada gratuita com retirada antecipada pela Sympla ou na bilheteria. Classificação não informada. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).
 - **Cidade Batucada** — Só a Riotur traz a mostra na ronda. O fim em 6/1 vem do texto da página da Riotur; a data de abertura não aparece (a Riotur tem 10 páginas do evento, sinal de que já está aberta): pus início hoje. Sem página própria da exposição na ronda. A Riotur não diz o tema além do título. Preço não confirmado fora da Riotur (que diz entrada gratuita).
 - **Renato Bezerra de Mello: Gestos Cotidianos** — A agenda oficial do Sesc na ronda não traz esta exposição; usei os fatos do Arte que Acontece. Sem horário de visitação e sem preço na fonte.
 - **Priscila Rooxo: De onde venho** — Fora da lista de candidatas, mas está na mesma fonte (F088), em cartaz e ausente da base. Datas da listagem de exposições do site; horário do rodapé do site. Preço e classificação não informados (a outra exposição do espaço na base está como grátis, mas esta página não diz). A programação do dia 5/12 (oficina, mesa, DJ) não virou ficha própria.
@@ -457,6 +461,7 @@ Regras de curadoria:
 - **O Menino e o Vento – Cultura Zona Oeste (Uerj Sem Muros)** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Divisão de Teatro da UERJ. Endereço completo do campus (nº 524) não vem da listagem.
 - **Patrulhinha de Natal** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 15h como fim no dia 26. Gênero não informado; Teatro presumido pelo espaço. Não marcado Infantil: a fonte não dá classificação nem público. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). A Sympla dá o fim da temporada em 26/12 às 15:00; a última sessão foi ajustada para essa hora. A hora das outras sessões do mesmo dia da semana pode ser a mesma.
 - **O Auto da Compadecida 2 (sessão na biblioteca, Botafogo)** — Endereço da Biblioteca Machado de Assis (Rua Farani, 53) conferido em matéria do Correio da Manhã de 2024, não na fonte do Sesc. Sessão especial gratuita fora da grade comercial. A fonte cita acessibilidade estrutural só na sessão das 20h.
+- **Lançamento: Uakitingo-Tapogingo / Amor-Humor** — A fonte não informa preço.
 - **Quarteto Jequitibá – Série Vitrine Musical UNIRIO** — A listagem da Sympla não informa preço nem classificação. organizador: Sérgio Barrenechea. Organizador: pessoa física ligada à série, não órgão público.
 - **Victor Giudice e a ficção: o insólito que habita o cotidiano – Quinta é Cultura** — A fonte não informa preço nem classificação. Pede inscrição pelo site.
 - **Concurso da Corte Real do Carnaval 2027: eliminatórias** — Só a Riotur traz o evento na ronda. Não informa preço nem classificação; atrações 'em breve'. A Riotur escreve 'LBT+' aqui e 'LGBT+' na página das finais; usei LGBT+.
@@ -467,6 +472,7 @@ Regras de curadoria:
 - **Madureira** — Link da página de ingressos na Sympla (Município do Rio). Elenco e direção não informados.
 - **Hienas: Uma Comédia Tóxica** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Anselmo Mazzoni** — A fonte só dá o nome; não informa o repertório nem o preço. Organizador: órgão público (Município do Rio).
+- **Lançamento: Lula 4 – O Caminho da Vitória, de Liszt Vieira** — Data pela ordem da listagem (bloco de 10/12, quinta). A fonte não informa preço.
 - **Brás Cubas (Armazém Companhia de Teatro)** — A listagem da Sympla não informa preço nem classificação. organizador: Espaço Armazém - Fundição Progresso. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
 - **Simplesmente Maysa: homenagem aos 90 anos** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço nem quem canta. Correção de 26/11: no mesmo link, a Sympla passou a dar 10/12, 19h, no lugar de 25/11; tratado como mudança de data (adiamento ou nova data), não como segunda sessão.
 - **PT-BR Mostra de Teatro Brasil** — Uma ficha para a mostra; o espetáculo de cada dia e a classificação de cada um estão no link. Sessões de quarta a domingo, como diz a fonte.
@@ -517,6 +523,7 @@ Regras de curadoria:
 - **Matheus Ceará** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero.
 - **Candlelight: Tributo ao Oasis** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Olhar para Dentro** — A agenda dá só o horário de início (9h) aos sábados listados; não diz até que horas. Endereço do Sesc Madureira completado pela redação.
+- **Ensaio aberto da Orquestra Caipirando – Alma Carioca de Viola** — Grátis: a entrada no museu é gratuita para todos (como nas outras fichas do museu). Classificação não informada. O resto da programação de 12 e 13/12 veio cortado na ronda.
 - **Uma Árvore para o Natal** — A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). A fonte não diz o formato (contação ou teatro); área Infantil pelo horário e pela classificação livre.
 - **Dingo Béu e o Elfo Maluco** — Preço não informado. Link: página do evento na venda oficial (Ingresso.com).
 - **Festival Contarolando Histórias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
@@ -569,6 +576,7 @@ Regras de curadoria:
 - **Temporada de Encontros e Memórias: Grupo Choro na Rua** — Classificação não informada.
 - **Pagode de Verão: Diggo (Conexão Rio-Salvador)** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
 - **Candlelight: Coldplay & Imagine Dragons** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de 2027 fora da janela de 60 dias.
+- **Lançamento: Desbravando Fronteiras, de Paulo Oliveira** — A fonte não informa preço.
 - **Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria Casa do Choro.
 - **Carioquinha: Lu Oliveira e Rogério Guimarães** — A fonte não explica as condições da "meia carioca". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Leandro Freixo Trio** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
@@ -578,6 +586,7 @@ Regras de curadoria:
 - **Justiça em Cena: A Alma Imoral** — A listagem da Sympla não dá número no endereço, preço nem classificação. Organizador: órgão público (Centro Cultural do Poder Judiciário). Elenco não informado. A Sympla tem uma página por sessão; usei a de 15/12 (a de 16/12 é sympla.com.br/evento/.../3673753).
 - **Mafalda Minnozzi – Voci di Donne** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: IICRio (o próprio instituto).
 - **Fausto Fawcett** — A Ingresso.com dá uma única data (15/12, 19h) dentro do período; a agenda do Sesc na ronda ainda não traz o show. Preço não informado.
+- **Lançamento: Guerra – II, de Beatriz Bracher** — O trecho coletado diz "Guerra" sem completar; a trilogia começa com "Ofensiva paraguaia e reação aliada", o que aponta para a Guerra do Paraguai. A fonte não informa preço.
 - **Novo Quinteto: Radamés Gnattali e Oscar Bolão – Festival Radamés Gnattali 120 anos** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria Casa do Choro.
 - **Margaridas** — A coleta não trouxe o preço. Correção de 26/11: acrescentadas as terças e quartas até 16/12, segundo a página da peça no site do Teatro Poeira (a Sympla também lista a temporada até 16/12); link trocado pela página da peça.
 - **Terças no Ipanema: Sandra Pêra** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; classifiquei como Música pela série.
@@ -704,6 +713,7 @@ Regras de curadoria:
 - **Josephine Baker – A Vênus Negra** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (9/1, 21h, a 31/1, 20h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 21h e domingo às 20h.
 - **Zé Renato e Conexão Rio: NewTom** — A listagem da Sympla não informa preço nem classificação.
 - **Prainha com Ferrugem** — Só a Riotur dá os fatos na ronda. Hora = abertura dos portões. A Riotur diz 'a partir de R$95', mas o protocolo pede confirmação do preço da Riotur: deixei sem preço. Classificação não informada.
+- **O Incrível Mago das Megabolhas** — A faixa de preço da Uhuu pode começar na meia-entrada; a inteira não está separada na ronda. Não é permitida a entrada após o início.
 - **O Formigueiro** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período (11/1 a 2/2, 19h); o período começa numa segunda e acaba numa terça, então as sessões podem ser no começo da semana. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Nany (En)canta** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A página fala em apresentações mensais; a fonte dá 11/1 e 15/2 (esta fora da janela de 60 dias). Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa.
 - **Suzy Brasil em Massagem Tântrica** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.

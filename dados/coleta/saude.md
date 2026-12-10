@@ -20,20 +20,20 @@
 ## Redação (tarefa do Claude, segundas e quintas)
 
 - Última entrega: 2026-12-10
-  - 2026-12-03: 11 novas, 2 corrigidas, 0 recusadas — Lote 3 de 03/12: CCBB (adiamento e Música no Museu), Festival Radamés Gnattali, Travessa, Carioca da Gema, Museu do Pontal, UERJ
-  - 2026-12-03: 13 novas, 1 corrigidas, 0 recusadas — Lote 4 de 03/12: Sympla (samba, choro, cineclube, teatros comerciais de janeiro)
   - 2026-12-03: 0 novas, 0 corrigidas, 0 recusadas — Boas do mês: sai Leo Gandelman (3/12, já passa hoje), entra Ana Carolina no Espaço Hall (30/1)
   - 2026-12-07: 20 novas, 0 corrigidas, 0 recusadas — Lote 1 de 07/12: 20 fichas novas (exposições, rede municipal na Sympla, Circo Voador, Bilheteria Digital, Fever, Uhuu); boas do mês revistas (saíram Ferrugem e Clássicos do Brasil, já passados).
   - 2026-12-07: 20 novas, 0 corrigidas, 0 recusadas — Lote 2 de 07/12: 20 fichas novas da Sympla (rodas, teatros comerciais, Manouche, Dolores Club); 7 temporadas com dias presumidos.
   - 2026-12-07: 3 novas, 1 corrigidas, 0 recusadas — PDF PROGRAMACAO-SEMANAL-DE-03-a-09_12.pdf (enviado em 07/12 à noite): 3 fichas novas, 1 corrigida, 1 removida; o resto do PDF já estava na base, já passou ou é apresentação de alunos.
   - 2026-12-10: 18 novas, 1 corrigidas, 0 recusadas — Lote 1 de 10/12: 19 fichas novas (Paço Imperial, Museu da República, Real Gabinete, MIS Copacabana, ABL, Forte, Theatro Municipal, Rival, Qualistage, Clara Nunes, Casa Grande, Riachuelo, Espaço Hall) e Embarcação Perdue corrigida (nova temporada).
+  - 2026-12-10: 6 novas, 2 corrigidas, 0 recusadas — Lote 2 de 10/12: 6 fichas novas (Travessa, Teatro Bangu Shopping, Museu do Pontal) e 2 exposições do Pontal corrigidas (recesso de 21/12 a 6/1); A boa de 11/12 ganha um destaque na rua.
+  - 2026-12-10: 0 novas, 0 corrigidas, 0 recusadas — Lote 3 de 10/12: A boa de 14/12 completa (Livros & Debates); 9 itens novos em pendentes; vistos atualizados.
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-02-08: **383**
-- Por região: Centro 144, Zona Sul 120, Zona Norte 65, Zona Sudoeste 35, Zona Oeste 19
+- Fichas da redação de hoje até 2027-02-08: **389**
+- Por região: Centro 146, Zona Sul 122, Zona Norte 65, Zona Sudoeste 36, Zona Oeste 20
 - Fora da Zona Sul: 69%
-- Grátis: 56
+- Grátis: 57
 
 ## Alarmes
 

@@ -1220,7 +1220,7 @@
    "cartaz": {
     "inicio": "2026-11-08",
     "fim": null,
-    "horario": "Quinta a domingo, 10h–18h (acesso às exposições até 17h30)"
+    "horario": "Quinta a domingo, 10h–18h (acesso às exposições até 17h30); fechado de 21/12 a 6/1"
    },
    "sessoes": [],
    "preco_texto": "Grátis (contribuição sugerida de R$ 20)",
@@ -1230,7 +1230,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Exposição de longa duração, sem data de fim (fim vazio, aparece como \"Em cartaz\"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu.",
+   "nota_redacao": "Exposição de longa duração, sem data de fim (fim vazio, aparece como \"Em cartaz\"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).",
    "aviso": "",
    "titulo": "Festas, Sambas e Outros Carnavais",
    "areas": [
@@ -1244,9 +1244,10 @@
    "sinopse": "Coletiva de longa duração que ocupa cerca de 70% das galerias do museu, com maracatus, folias, reisados, jongos, bois-bumbá, carimbós, sambas e carnavais. Curadoria de Angela Mascelani e Lucas Van de Beuque.",
    "fonte": "Site do Museu do Pontal",
    "link": "https://museudopontal.org.br/exposicao/festas-sambas-e-outros-carnavais/",
-   "trecho_fonte": "Exposições de longa duração Festas, Sambas e Outros Carnavais Festas, Sambas e Outros Carnavais é a maior exposição já realizada na nova sede do Museu do Pontal, ocupando cerca de 70% do espaço expositivo. A coletiva celebra a riqueza e diversidade das manifestações populares brasileiras, reunindo maracatus, folias, reisados, jongos, bois-bumbá, carimbós, sambas e carnavais [...] Com curadoria de Angela Mascelani e Lucas Van de Beuque || No dia 8 de novembro, três mostras foram inauguradas [...]: Festas, sambas e outros carnavais, coletiva de longa duração || Aberto de quinta a domingo, das 10h às 18h*. * O acesso às exposições se encerra às 17h30 [...] A entrada no Museu do Pontal é gratuita para todos . Entretanto, sugerimos uma contribuição mínima de R$ 20",
+   "trecho_fonte": "Exposições de longa duração Festas, Sambas e Outros Carnavais Festas, Sambas e Outros Carnavais é a maior exposição já realizada na nova sede do Museu do Pontal, ocupando cerca de 70% do espaço expositivo. A coletiva celebra a riqueza e diversidade das manifestações populares brasileiras, reunindo maracatus, folias, reisados, jongos, bois-bumbá, carimbós, sambas e carnavais [...] Com curadoria de Angela Mascelani e Lucas Van de Beuque || No dia 8 de novembro, três mostras foram inauguradas [...]: Festas, sambas e outros carnavais, coletiva de longa duração || Aberto de quinta a domingo, das 10h às 18h*. * O acesso às exposições se encerra às 17h30 [...] A entrada no Museu do Pontal é gratuita para todos . Entretanto, sugerimos uma contribuição mínima de R$ 20 || Comunicado: 20 de dezembro é o último dia do ano para visitar o Museu do Pontal [...] 03 a 20 de dezembro : museu abre normalmente de quinta a domingo, das 10h às 18h. 21 de dezembro a 6 de janeiro : museu fechado ao público. 07 de janeiro : museu reabre",
    "id": "f-7f54b7b0b2",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-10"
   },
   {
    "cartaz": {
@@ -1477,7 +1478,7 @@
    "cartaz": {
     "inicio": null,
     "fim": null,
-    "horario": "Quinta a domingo, 10h–18h"
+    "horario": "Quinta a domingo, 10h–18h (acesso às exposições até 17h30); fechado de 21/12 a 6/1"
    },
    "sessoes": [],
    "preco_texto": "Grátis",
@@ -1487,7 +1488,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Exposição de longa duração, sem data de início ou fim na fonte (a Sympla só abre reservas por períodos). Entrada gratuita com retirada antecipada pela Sympla ou na bilheteria. Classificação não informada.",
+   "nota_redacao": "Exposição de longa duração, sem data de início ou fim na fonte (a Sympla só abre reservas por períodos). Entrada gratuita com retirada antecipada pela Sympla ou na bilheteria. Classificação não informada. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).",
    "aviso": "",
    "tipo": "cartaz",
    "fonte": "Site do Museu do Pontal",
@@ -1501,9 +1502,10 @@
    "regiao": "Zona Sudoeste",
    "link": "https://museudopontal.org.br/exposicao/novos-ares-pontal-reinventado/",
    "sinopse": "Exposição central e de longa duração do Museu do Pontal, uma homenagem à proposta original de apresentação do acervo de arte popular brasileira criada pelo fundador, Jacques Van de Beuque. Entrada gratuita.",
-   "trecho_fonte": "“Novos ares: Pontal reinventado” é a exposição central, de longa duração, uma homenagem à proposta original de apresentação das obras do Museu do Pontal criada por seu idealizador e fundador, Jacques Van de Beuque (1922-2000) [...] || O Museu do Pontal funciona de quinta-feira a domingo, das 10h às 18h. || A entrada no Museu do Pontal é gratuita para todos . || 2026-11-20 18:00 até 2026-12-03 18:00 | Exposição Novos ares: Pontal reinventado | Museu do Pontal, Avenida Celia Ribeiro da Silva Mendes, 3300  | organizador: Museu do Pontal | https://bileto.sympla.com.br/event/96510",
+   "trecho_fonte": "“Novos ares: Pontal reinventado” é a exposição central, de longa duração, uma homenagem à proposta original de apresentação das obras do Museu do Pontal criada por seu idealizador e fundador, Jacques Van de Beuque (1922-2000) [...] || O Museu do Pontal funciona de quinta-feira a domingo, das 10h às 18h. || A entrada no Museu do Pontal é gratuita para todos . || 2026-11-20 18:00 até 2026-12-03 18:00 | Exposição Novos ares: Pontal reinventado | Museu do Pontal, Avenida Celia Ribeiro da Silva Mendes, 3300  | organizador: Museu do Pontal | https://bileto.sympla.com.br/event/96510 || Comunicado: 20 de dezembro é o último dia do ano para visitar o Museu do Pontal [...] 03 a 20 de dezembro : museu abre normalmente de quinta a domingo, das 10h às 18h. 21 de dezembro a 6 de janeiro : museu fechado ao público. 07 de janeiro : museu reabre",
    "id": "f-b4f6e88fed",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-10"
   },
   {
    "cartaz": {
@@ -2108,6 +2110,39 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
+   "nota_redacao": "A fonte não informa preço.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Lançamento: Uakitingo-Tapogingo / Amor-Humor",
+   "local": "Livraria da Travessa – Centro",
+   "endereco": "Rua Graça Aranha, 296",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Site da Livraria da Travessa (ronda de 09/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "sinopse": "Autógrafos da plaquete de Daniel Massa e Yamalui Kuikuro Mehinaku, com quarenta poemas, metade em português e metade em kuikuro, que funcionam como espelhos livres uns dos outros.",
+   "trecho_fonte": "10/12 . QUINTA Mais Detalhes Centro - Graça Aranha - RJ | 17:30 UAKITINGO-TAPOGINGO / AMOR-HUMOR Autor(a): Daniel Massa , Yamalui Kuikuro Mehinaku AUTÓGRAFOS [...] Em quarenta poemas (metade em português, metade em kuikuro, porque não são exatamente traduções, mas espelhos livres uns dos outros)",
+   "id": "f-0de3408236",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-10",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
    "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: Sérgio Barrenechea. Organizador: pessoa física ligada à série, não órgão público.",
    "aviso": "",
    "titulo": "Quarteto Jequitibá – Série Vitrine Musical UNIRIO",
@@ -2549,6 +2584,39 @@
    "trecho_fonte": "2026-12-10 19:00 até 2026-12-10 19:00 | Anselmo Mazzoni | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola",
    "id": "f-5240c910fe",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-10",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Data pela ordem da listagem (bloco de 10/12, quinta). A fonte não informa preço.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Lançamento: Lula 4 – O Caminho da Vitória, de Liszt Vieira",
+   "local": "Livraria da Travessa – Shopping Leblon",
+   "endereco": "Av. Afrânio de Melo Franco, 290",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "fonte": "Site da Livraria da Travessa (ronda de 09/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "sinopse": "Liszt Vieira autografa seu novo livro, sobre a disputa política no Brasil, a desinformação e a conjuntura internacional, em bate-papo com Carlos Minc e Marcelo Freixo.",
+   "trecho_fonte": "Shopping Leblon | 19:00 LULA 4: O CAMINHO DA VITÓRIA AUTÓGRAFOS + BATE-PAPO COM AUTOR, CARLOS MINC E MARCELO FREIXO A trajetória de Liszt Vieira [...] Em seu novo livro, articula três dimensões fundamentais: a disputa política e ideológica no Brasil, marcada pela desinformação e pelas fake news; a conjuntura internacio",
+   "id": "f-8d094e3bce",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -4731,6 +4799,39 @@
    "sessoes": [
     {
      "data": "2026-12-12",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Grátis: a entrada no museu é gratuita para todos (como nas outras fichas do museu). Classificação não informada. O resto da programação de 12 e 13/12 veio cortado na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ensaio aberto da Orquestra Caipirando – Alma Carioca de Viola",
+   "areas": [
+    "Música"
+   ],
+   "local": "Museu do Pontal",
+   "endereco": "Av. Célia Ribeiro da Silva Mendes, s/nº",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Ensaio aberto da orquestra regida por Henrique Bonna, com o repertório que prepara para tocar com a Folia de Reis do Sertão Carioca no museu em janeiro. Parte do fim de semana da Rede Carioca de Arte e Cultura.",
+   "fonte": "Museu do Pontal (programação oficial)",
+   "link": "https://museudopontal.org.br/programacao/rede-carioca-de-arte-e-cultura-confira-a-programacao-de-12-e-13-de-dezembro/",
+   "trecho_fonte": "A diversão começa no sábado (12) de manhã, com o e nsaio aberto da Orquestra Caipirando – Alma Carioca de Viola (10h). Sob a regência do maestro Henrique Bonna, os músicos vão executar o repertório que estão preparando para a apresentação com a Folia de Reis do Sertão Carioca que acontecerá no museu em janeiro.",
+   "id": "f-04dfab748d",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-12",
      "hora": "10:30"
     }
    ],
@@ -6520,6 +6621,39 @@
    "sessoes": [
     {
      "data": "2026-12-14",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não informa preço.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Lançamento: Desbravando Fronteiras, de Paulo Oliveira",
+   "local": "Livraria da Travessa – Centro",
+   "endereco": "Rua Graça Aranha, 296",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Site da Livraria da Travessa (ronda de 09/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "sinopse": "Autógrafos do livro em que Paulo Oliveira conta a própria trajetória, de quem nasceu e cresceu em comunidades da Zona Oeste.",
+   "trecho_fonte": "14/12 . SEGUNDA Mais Detalhes Centro - Graça Aranha - RJ | 17:00 DESBRAVANDO FRONTEIRAS Autor(a): Paulo Oliveira AUTÓGRAFOS Desbravando Fronteiras conta a trajetória de Paulo Oliveira, nascido e criado em comunidades na Zona Oeste",
+   "id": "f-0a6ffa3ccf",
+   "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-14",
      "hora": "19:00"
     }
    ],
@@ -6831,6 +6965,39 @@
    "trecho_fonte": "2026-12-02 até 2026-12-16 | Fausto Fawcett | Sesc Tijuca (Tijuca), Rua Barão de Mesquita, 539 , Tijuca, 20540-001 - Rio de Janeiro/RJ | Shows | quando: 15/12/2026 19h00 | classificação: Não recomendado para menores de 16 anos | TEMPORADA: conferir os dias na página | https://www.ingresso.com/espetaculos/fausto-fawcett | texto da página: Espetáculo musical e visual combinando sucessos como Santa Clara Poltergeist, Rio 40 Graus e Katia Flávia com músicas inéditas do álbum Favelost.",
    "id": "f-7bef1eafa6",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-15",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O trecho coletado diz \"Guerra\" sem completar; a trilogia começa com \"Ofensiva paraguaia e reação aliada\", o que aponta para a Guerra do Paraguai. A fonte não informa preço.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Lançamento: Guerra – II, de Beatriz Bracher",
+   "local": "Livraria da Travessa – Ipanema",
+   "endereco": "Rua Visconde de Pirajá, 572",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "fonte": "Site da Livraria da Travessa (ronda de 09/12)",
+   "link": "https://www.travessa.com.br/eventos",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "sinopse": "Beatriz Bracher autografa \"Guerra – II: Ofensiva aliada, março de 1866 a janeiro de 1869\", segundo romance de uma trilogia cujo primeiro volume vai da ofensiva paraguaia de 1864 à reação aliada.",
+   "trecho_fonte": "15/12 . TERÇA Mais Detalhes Ipanema | 19:00 GUERRA - II: OFENSIVA ALIADA MARÇO DE 1866 A JANEIRO DE 1869 Autor(a): Beatriz Bracher [...] AUTÓGRAFOS Guerra — II é o segundo romance de uma trilogia que se passa durante a Guerra",
+   "id": "f-eb42943bec",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
@@ -11853,6 +12020,39 @@
    "trecho_fonte": "datas citadas: 2027-01-10 | Prainha com Ferrugem no Riocentro | serviço segundo a Riotur: Local: Riocentro Endereço: Avenida Salvador Allende, 6555 – Barra Olímpica Abertura dos portões: 14h",
    "id": "f-19c782114d",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "de R$ 45 a R$ 100",
+   "preco_min": 45,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A faixa de preço da Uhuu pode começar na meia-entrada; a inteira não está separada na ronda. Não é permitida a entrada após o início.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "O Incrível Mago das Megabolhas",
+   "areas": [
+    "Infantil"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Espetáculo do artista circense Marcelo de Lima, o Marcelo Mago, que junta teatro, circo e humor com bolhas de sabão de todos os tamanhos, algumas cheias de fumaça e outras grandes o bastante para pôr uma pessoa dentro. Sessão única.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/o-mago-das-megabolhas-17224",
+   "trecho_fonte": "2027-01-10 15:00 | O Mago das Megabolhas | Teatro Bangu Shopping | Família / Infantil | de R$ 45,00 a R$ 100,00 (o menor pode ser meia) | classificação: Livre | [...] O Teatro Bangu Shopping recebe, no domingo, 10 de janeiro de 2027, às 15h, O Incrível Mago das Megabolhas, espetáculo que transforma água, sabão e ar em imagens que parecem impossíveis. Criado e protagonizado pelo artista circense Marcelo de Lima, o Marcelo Mago, o show reúne teatro, circo, comicidade e poesia visual [...] O público vê bolhas cheias de fumaça, malabarismo com bolhas, estruturas enormes que ganham vida e cenas que costumam arrancar o mesmo grito da plateia: uma pessoa inteira dentro",
+   "id": "f-2bc826b5f8",
+   "entrou_em": "2026-12-10"
   },
   {
    "cartaz": null,
