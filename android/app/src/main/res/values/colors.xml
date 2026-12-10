@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mesmas cores do site: branco no modo claro, noite azulada no escuro. -->
+    <color name="fundo">#FFFFFF</color>
+    <color name="fundoEscuro">#111820</color>
+</resources>

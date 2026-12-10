@@ -1,0 +1,30 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "br.com.todososrios.app"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "br.com.todososrios.app"
+        minSdk 23
+        targetSdk 36
+        // Suba os dois números a cada nova versão enviada à loja.
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // O pacote sai sem assinatura; a chave de envio fica fora do repositório.
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation "com.google.androidbrowserhelper:androidbrowserhelper:2.5.0"
+}

@@ -1,0 +1,45 @@
+name: App Android (compilar pacote)
+# Compila o pacote do app Android (sem assinatura) e o guarda no ramo "app-android-pacote".
+# A assinatura é feita fora do GitHub, com a chave de envio que não fica no repositório.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "android/**"
+      - ".github/workflows/app-android.yml"
+permissions:
+  contents: write
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"
+      - name: Compilar
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          gradle -p android --no-daemon bundleRelease 2>&1 | tee compilacao.log
+          test "${PIPESTATUS[0]}" -eq 0
+      - name: Guardar o pacote
+        if: always()
+        run: |
+          mkdir -p /tmp/pacote
+          cp android/app/build/outputs/bundle/release/app-release.aab /tmp/pacote/todososrios-sem-assinatura.aab 2>/dev/null || true
+          cp compilacao.log /tmp/pacote/
+          echo "${GITHUB_SHA}" > /tmp/pacote/versao-do-codigo.txt
+          git config user.name "todososrios-robo"
+          git config user.email "todososrios-robo@users.noreply.github.com"
+          git checkout --orphan app-android-pacote
+          git rm -rfq .
+          cp /tmp/pacote/* .
+          git add -A
+          git commit -qm "Pacote do app Android (automático)"
+          git push -qf origin app-android-pacote

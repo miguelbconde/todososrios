@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appName">Todos os Rios</string>
+    <string name="launchUrl">https://todososrios.com.br/</string>
+    <string name="providerAuthority">br.com.todososrios.app.fileprovider</string>
+    <string name="assetStatements" translatable="false">
+        [{ \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+           \"target\": {\"namespace\": \"web\", \"site\": \"https://todososrios.com.br\"} }]
+    </string>
+</resources>

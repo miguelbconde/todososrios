@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "br.com.todososrios.app",
+    "sha256_cert_fingerprints": [
+      "B1:7F:9D:53:62:D7:E7:36:A0:E8:F9:60:2A:C0:5D:AB:14:8F:FC:6A:34:7B:F9:8D:12:51:DF:01:A8:B8:4B:B0"
+    ]
+  }
+}]
