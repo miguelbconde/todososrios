@@ -26,8 +26,12 @@ jobs:
       - name: Compilar
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
-          gradle -p android --no-daemon bundleRelease 2>&1 | tee compilacao.log
-          test "${PIPESTATUS[0]}" -eq 0
+          # Tenta até 3 vezes: o repositório público de bibliotecas às vezes recusa por excesso de pedidos.
+          for t in 1 2 3; do
+            if gradle -p android --no-daemon bundleRelease > compilacao.log 2>&1; then exit 0; fi
+            echo "tentativa $t falhou"; tail -20 compilacao.log; sleep 60
+          done
+          exit 1
       - name: Guardar o pacote
         if: always()
         run: |
@@ -39,6 +43,7 @@ jobs:
           git config user.email "todososrios-robo@users.noreply.github.com"
           git checkout --orphan app-android-pacote
           git rm -rfq .
+          git clean -fdxq
           cp /tmp/pacote/* .
           git add -A
           git commit -qm "Pacote do app Android (automático)"
