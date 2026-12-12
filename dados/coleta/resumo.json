@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-11 21:53 UTC",
- "segundos": 170,
+ "feito_em": "2026-12-12 20:35 UTC",
+ "segundos": 174,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30385,
+   "caracteres": 30379,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -168,7 +168,7 @@
     "feed (20 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 8239,
+   "caracteres": 8287,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -203,7 +203,7 @@
    "degraus": [
     "texto de 21 página(s)"
    ],
-   "caracteres": 61694,
+   "caracteres": 61761,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -228,7 +228,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 198,
+   "mencoes_de_data": 199,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -435,7 +435,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28611,
+   "caracteres": 28587,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -453,7 +453,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 223,
+   "mencoes_de_data": 221,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -593,28 +593,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 31930,
-   "url_final": "https://www.realgabinete.com.br",
-   "paginas": [
-    "https://www.realgabinete.com.br",
-    "https://www.realgabinete.com.br/Agenda",
-    "https://www.realgabinete.com.br/O-RGPL/Associe-se",
-    "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Sobre-o-Real-Gabinete/Historia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Breve-Cronologia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Presidentes",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Cooperadores",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Estatuto-Social",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
-   ],
-   "mencoes_de_data": 11,
-   "situacao": "coletada",
-   "arquivo": "F049.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -650,7 +631,7 @@
    "degraus": [
     "texto de 11 página(s)"
    ],
-   "caracteres": 25492,
+   "caracteres": 23594,
    "url_final": "https://salaceciliameireles.rj.gov.br",
    "paginas": [
     "https://salaceciliameireles.rj.gov.br",
@@ -665,7 +646,7 @@
     "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/",
     "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos-3/"
    ],
-   "mencoes_de_data": 216,
+   "mencoes_de_data": 156,
    "situacao": "coletada",
    "arquivo": "F051.txt"
   },
@@ -703,13 +684,13 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 13223,
+   "caracteres": 13687,
    "url_final": "https://teatroriachuelorio.com.br",
    "paginas": [
     "https://teatroriachuelorio.com.br",
     "https://teatroriachuelorio.com.br/realize-seu-evento/"
    ],
-   "mencoes_de_data": 25,
+   "mencoes_de_data": 28,
    "situacao": "coletada",
    "arquivo": "F061.txt"
   },
@@ -723,19 +704,18 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 6 página(s)"
+    "texto de 5 página(s)"
    ],
-   "caracteres": 8238,
+   "caracteres": 7402,
    "url_final": "https://teatrorivalrefit.com.br",
    "paginas": [
     "https://teatrorivalrefit.com.br",
     "https://teatrorivalrefit.com.br/eventos/",
     "https://teatrorivalrefit.com.br/",
     "https://teatrorivalrefit.com.br/page/2/",
-    "https://teatrorivalrefit.com.br/page/3/",
-    "https://teatrorivalrefit.com.br/page/60/"
+    "https://teatrorivalrefit.com.br/page/3/"
    ],
-   "mencoes_de_data": 43,
+   "mencoes_de_data": 40,
    "situacao": "coletada",
    "arquivo": "F062.txt"
   },
@@ -822,7 +802,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 49832,
+   "caracteres": 49424,
    "url_final": "https://artrio.com",
    "paginas": [
     "https://artrio.com",
@@ -838,7 +818,7 @@
     "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-xxxv-silviano-santiago-por-helio-oiticica",
     "https://artrio.com/agenda-cultural/luisa-strina-juliana-santos"
    ],
-   "mencoes_de_data": 570,
+   "mencoes_de_data": 558,
    "situacao": "coletada",
    "arquivo": "F066.txt"
   },
@@ -854,12 +834,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 2787,
+   "caracteres": 2664,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 58,
+   "mencoes_de_data": 54,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -1228,7 +1208,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 38353,
+   "caracteres": 37941,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1246,7 +1226,7 @@
     "https://grupoestacao.com.br/filme/a-ultima-praia/",
     "https://grupoestacao.com.br/filme/godzilla-minus-zero-c/"
    ],
-   "mencoes_de_data": 167,
+   "mencoes_de_data": 148,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1264,7 +1244,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 69994,
+   "caracteres": 69991,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1753,7 +1733,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 30236,
+   "caracteres": 30230,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1820,7 +1800,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 25754,
+   "caracteres": 25985,
    "url_final": "https://farmasiarena.com.br",
    "paginas": [
     "https://farmasiarena.com.br",
@@ -1829,7 +1809,7 @@
     "https://farmasiarena.com.br/eventos-esportivos/",
     "https://farmasiarena.com.br/proximos-eventos/"
    ],
-   "mencoes_de_data": 10,
+   "mencoes_de_data": 13,
    "situacao": "coletada",
    "arquivo": "F134.txt"
   },
@@ -1874,7 +1854,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 19000,
+   "caracteres": 19058,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -1965,30 +1945,9 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [
-    "feed (10 itens)",
-    "feed (10 itens)",
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 56613,
-   "url_final": "https://www.uerj.br",
-   "paginas": [
-    "https://www.uerj.br",
-    "https://www.uerj.br/toda-agenda/",
-    "https://www.uerj.br/a-uerj/a-universidade/",
-    "https://www.uerj.br/a-uerj/institucional/",
-    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
-    "https://www.uerj.br/ensino/ensino-na-uerj/",
-    "https://www.uerj.br/ensino/cursos-de-graduacao/",
-    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
-    "https://www.uerj.br/ensino/educacao-basica/",
-    "https://www.uerj.br/ensino/ensino-a-distancia/",
-    "https://www.uerj.br/ensino/estude-na-uerj/",
-    "https://www.uerj.br/ensino/departamentos/"
-   ],
-   "mencoes_de_data": 45,
-   "situacao": "coletada",
-   "arquivo": "F152.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "ids": [
@@ -2117,7 +2076,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 40826,
+   "caracteres": 40823,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2352,12 +2311,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 13015,
+   "caracteres": 11324,
    "url_final": "https://www.galeriamovimento.com.br/exposicoes",
    "paginas": [
     "https://www.galeriamovimento.com.br/exposicoes"
    ],
-   "mencoes_de_data": 3,
+   "mencoes_de_data": 2,
    "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
    "arquivo": "F280.txt"
   },
@@ -2400,7 +2359,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5258,
+   "caracteres": 5275,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2423,7 +2382,7 @@
     "feed (20 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 20811,
+   "caracteres": 18253,
    "url_final": "https://www.arturfidalgo.com.br/",
    "paginas": [
     "https://www.arturfidalgo.com.br/",
@@ -2432,7 +2391,7 @@
     "https://www.arturfidalgo.com.br/blog/categories/feiras",
     "https://www.arturfidalgo.com.br/post/o-engano-do-olhar"
    ],
-   "mencoes_de_data": 46,
+   "mencoes_de_data": 42,
    "situacao": "coletada",
    "arquivo": "F286.txt"
   }

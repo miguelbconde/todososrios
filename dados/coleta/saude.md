@@ -1,16 +1,16 @@
-# Boletim de saúde — 2026-12-11
+# Boletim de saúde — 2026-12-12
 
 ## Ronda das fontes
 
-- Feita em: 2026-12-11 21:53 UTC
-- Lidas com datas: **67** de 97 visitadas
-- não respondeu: 13
+- Feita em: 2026-12-12 20:35 UTC
+- Lidas com datas: **65** de 97 visitadas
+- não respondeu: 15
 - coletada, mas sem datas à vista: 10
 - recusou a visita: 7
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 8473 sessões de cinema
+- Ingresso.com: 7836 sessões de cinema
 - Sympla: 0 eventos no Rio
 - Fever: 58 eventos no Rio
 
@@ -32,10 +32,10 @@
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-02-09: **370**
-- Por região: Centro 137, Zona Sul 118, Zona Norte 61, Zona Sudoeste 35, Zona Oeste 19
+- Fichas da redação de hoje até 2027-02-10: **350**
+- Por região: Centro 129, Zona Sul 112, Zona Norte 57, Zona Sudoeste 34, Zona Oeste 18
 - Fora da Zona Sul: 68%
-- Grátis: 53
+- Grátis: 50
 
 ## Alarmes
 

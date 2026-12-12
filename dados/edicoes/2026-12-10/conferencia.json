@@ -137,14 +137,6 @@
    "resolucao": "Corrigido: sinopse e classificação conforme a fonte."
   },
   {
-   "id": "f-b36c446b0c",
-   "titulo": "Candlelight: Tributo ao Oasis",
-   "campo": "local",
-   "veredito": "duvida",
-   "detalhe": "A Fever escreve 'Solar de Botafogo'; Teatro Rival e Teatro dos Quatro sem 'subsolo'/'Shopping da Gávea'.",
-   "resolucao": "Mantido: nome e endereço iguais aos das fichas já na base para o mesmo espaço."
-  },
-  {
    "id": "f-dfa1349655",
    "titulo": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho",
    "campo": "sinopse",
@@ -167,30 +159,6 @@
    "veredito": "diverge",
    "detalhe": "A sinopse afirmava algo que a fonte não diz.",
    "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
-   "id": "f-02f112b40f",
-   "titulo": "Samba da Constituição canta Djavan",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
-   "id": "f-02f112b40f",
-   "titulo": "Samba da Constituição canta Djavan",
-   "campo": "bairro",
-   "veredito": "nao_encontrado",
-   "detalhe": "A Sympla não dava o bairro do Mocamba Livre.",
-   "resolucao": "Corrigido: Rua do Livramento, 98, Gamboa (informado pela coordenação editorial)."
-  },
-  {
-   "id": "f-7732c10a1e",
-   "titulo": "Orquestra Sinfônica da UFRJ e coros: música de Natal (Sala Cecília)",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A fonte não dá o número ou a filiação dos grupos.",
-   "resolucao": "Corrigido: sinopse com os nomes dos grupos da fonte."
   },
   {
    "id": "f-07e33c6932",
@@ -271,14 +239,6 @@
    "veredito": "diverge",
    "detalhe": "Rótulo fora da fonte no trecho.",
    "resolucao": "Corrigido: rótulo retirado."
-  },
-  {
-   "id": "f-3d33915b69",
-   "titulo": "Baile Charme Essência Black",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Afirmação além da fonte.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
   },
   {
    "id": "f-59e1d0e722",
@@ -513,14 +473,6 @@
    "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
   },
   {
-   "id": "f-2976c8c581",
-   "titulo": "Encontro de Corais (Ilha do Governador)",
-   "campo": "endereco",
-   "veredito": "nao_encontrado",
-   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
-   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
-  },
-  {
    "id": "f-03a8f6749b",
    "titulo": "Uma Árvore para o Natal",
    "campo": "endereco",
@@ -535,14 +487,6 @@
    "veredito": "nao_encontrado",
    "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
    "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
-  },
-  {
-   "id": "f-e9f2b5a827",
-   "titulo": "Totó Salva o Natal",
-   "campo": "sinopse/trecho",
-   "veredito": "diverge",
-   "detalhe": "sinopse atribuía a descoberta às crianças",
-   "resolucao": "Corrigido: texto ajustado à fonte."
   },
   {
    "id": "f-3efac883d1",
