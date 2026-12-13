@@ -129,44 +129,12 @@
    "id": "f-870b74aa68"
   },
   {
-   "id": "f-316f8e3cdb",
-   "titulo": "Candlelight: O Melhor de Outlander",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Dizia ser concerto tributo sem ligação com os artistas; a página não diz isso. Faltava a classificação (a partir de 8 anos).",
-   "resolucao": "Corrigido: sinopse e classificação conforme a fonte."
-  },
-  {
    "id": "f-dfa1349655",
    "titulo": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho",
    "campo": "sinopse",
    "veredito": "diverge",
    "detalhe": "A sinopse afirmava algo que a fonte não diz.",
    "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
-   "id": "f-f5e92ecd72",
-   "titulo": "Feijoada da Mangueira com Leci Brandão",
-   "campo": "local",
-   "veredito": "duvida",
-   "detalhe": "A Sympla dá só o endereço (R. Visc. de Niterói, 1072) e o organizador 'Mangueira'.",
-   "resolucao": "Mantido: é o endereço da quadra da escola, já usado em outras fichas."
-  },
-  {
-   "id": "f-74efc97d70",
-   "titulo": "Canela de Velho no Quintal de Benfica: homenagem a Oxum",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
-   "id": "f-07e33c6932",
-   "titulo": "Canta Navidad – Coro Intercantus e convidados (Tijuca)",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A fonte não dá o número ou a filiação dos grupos.",
-   "resolucao": "Corrigido: sinopse com os nomes dos grupos da fonte."
   },
   {
    "id": "f-3172bb4187",
@@ -239,14 +207,6 @@
    "veredito": "diverge",
    "detalhe": "Rótulo fora da fonte no trecho.",
    "resolucao": "Corrigido: rótulo retirado."
-  },
-  {
-   "id": "f-59e1d0e722",
-   "titulo": "Já Quero Esse Pagode – FM O Dia no Renascença",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Afirmação além da fonte.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
   },
   {
    "id": "f-70e1e81da6",
@@ -425,14 +385,6 @@
    "id": "f-71c3c5adb8"
   },
   {
-   "titulo": "Kiloucura e Billy SP no Terraço da Vila",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Sinopse com dado fora da fonte (conferência).",
-   "resolucao": "Corrigido: sinopse restrita ao que a fonte diz.",
-   "id": "f-4bab3dec04"
-  },
-  {
    "titulo": "Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)",
    "campo": "acessibilidade",
    "veredito": "nao_encontrado",
@@ -449,14 +401,6 @@
    "id": "f-b954da38f8"
   },
   {
-   "titulo": "Cidade do Encanto – Palco Praya CCBB",
-   "campo": "classificacao",
-   "veredito": "diverge",
-   "detalhe": "Resumo da página diz Livre; bloco de serviço diz 18 anos.",
-   "resolucao": "Mantido: 18 anos, do bloco de serviço.",
-   "id": "f-e94937b79f"
-  },
-  {
    "id": "f-3172bb4187",
    "titulo": "Música no Museu: Coral do Sisejufe",
    "campo": "titulo",
@@ -467,14 +411,6 @@
   {
    "id": "f-0ce455af49",
    "titulo": "O Auto da Compadecida 2 (sessão na biblioteca, Ilha do Governador)",
-   "campo": "endereco",
-   "veredito": "nao_encontrado",
-   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
-   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
-  },
-  {
-   "id": "f-03a8f6749b",
-   "titulo": "Uma Árvore para o Natal",
    "campo": "endereco",
    "veredito": "nao_encontrado",
    "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
@@ -503,14 +439,6 @@
    "veredito": "duvida",
    "detalhe": "20h é a abertura da casa; show previsto para 23h.",
    "resolucao": "Corrigido: hora do show (23h), abertura na nota."
-  },
-  {
-   "id": "f-a90e853685",
-   "titulo": "Temporada de Encontros e Memórias: Rodrigo Santos",
-   "campo": "local",
-   "veredito": "diverge",
-   "detalhe": "\"Terraço\" não está no serviço desta data.",
-   "resolucao": "Corrigido: local sem o terraço."
   }
  ]
 }

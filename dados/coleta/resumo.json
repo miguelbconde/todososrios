@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-12 20:35 UTC",
- "segundos": 174,
+ "feito_em": "2026-12-13 19:52 UTC",
+ "segundos": 198,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30379,
+   "caracteres": 30402,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -168,7 +168,7 @@
     "feed (20 itens)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 8287,
+   "caracteres": 7762,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -201,9 +201,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 21 página(s)"
+    "texto de 20 página(s)"
    ],
-   "caracteres": 61761,
+   "caracteres": 55474,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -217,7 +217,6 @@
     "https://ccbb.com.br/rio-de-janeiro/programacao/erico-solo-de-clarineta/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/cidade-do-encanto/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/junta-local/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/feira-das-yabas/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/do-sal-ao-digital-o-dinheiro-na-colecao-banco-do-brasil/",
@@ -228,7 +227,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 199,
+   "mencoes_de_data": 177,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -246,7 +245,7 @@
     "feed (15 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 71912,
+   "caracteres": 71918,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
@@ -263,7 +262,7 @@
     "https://www.correios.com.br/enviar/precisa-de-ajuda/guia-de-enderecamento/guia-de-enderecamento",
     "https://www.correios.com.br/enviar/precisa-de-ajuda/correios-de-a-a-z"
    ],
-   "mencoes_de_data": 55,
+   "mencoes_de_data": 56,
    "situacao": "coletada",
    "arquivo": "F020.txt"
   },
@@ -276,9 +275,29 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "recusou a visita (código 503)"
+   "degraus": [
+    "texto de 13 página(s)"
+   ],
+   "caracteres": 28888,
+   "url_final": "https://ccjf.trf2.jus.br",
+   "paginas": [
+    "https://ccjf.trf2.jus.br",
+    "https://ccjf.trf2.jus.br/programacao",
+    "https://ccjf.trf2.jus.br/sobre-o-ccjf/noticias/em-cerimonia-especial-na-sala-de-sessoes-centro-cultural-justica-federal",
+    "https://ccjf.trf2.jus.br/visitas/biblioteca-do-ccjf",
+    "https://ccjf.trf2.jus.br/visitas/educativo",
+    "https://ccjf.trf2.jus.br/visitas/cafeteria",
+    "https://ccjf.trf2.jus.br/visitas/faqs",
+    "https://ccjf.trf2.jus.br/sobre-o-ccjf/o-ccjf",
+    "https://ccjf.trf2.jus.br/sobre-o-ccjf/arquitetura-e-espacos",
+    "https://ccjf.trf2.jus.br/sobre-o-ccjf/audioguia",
+    "https://ccjf.trf2.jus.br/sobre-o-ccjf/projetos",
+    "https://ccjf.trf2.jus.br/sobre-o-ccjf/noticias",
+    "https://ccjf.trf2.jus.br/sobre-o-ccjf/informacoes-tecnicas"
+   ],
+   "mencoes_de_data": 60,
+   "situacao": "coletada",
+   "arquivo": "F021.txt"
   },
   {
    "ids": [
@@ -319,7 +338,7 @@
     "feed (10 itens)",
     "texto de 12 página(s)"
    ],
-   "caracteres": 35785,
+   "caracteres": 36101,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -335,7 +354,7 @@
     "http://www.abi.org.br/institucional/direcao/conselho-fiscal/",
     "http://www.abi.org.br/institucional/direcao/comissoes/"
    ],
-   "mencoes_de_data": 7,
+   "mencoes_de_data": 10,
    "situacao": "coletada",
    "arquivo": "F028.txt"
   },
@@ -435,7 +454,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28587,
+   "caracteres": 28077,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -453,7 +472,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 221,
+   "mencoes_de_data": 213,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -593,9 +612,28 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error timed out>"
+   "degraus": [
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 31493,
+   "url_final": "https://www.realgabinete.com.br",
+   "paginas": [
+    "https://www.realgabinete.com.br",
+    "https://www.realgabinete.com.br/Agenda",
+    "https://www.realgabinete.com.br/O-RGPL/Associe-se",
+    "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Sobre-o-Real-Gabinete/Historia",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Breve-Cronologia",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Presidentes",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Cooperadores",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Estatuto-Social",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
+   ],
+   "mencoes_de_data": 9,
+   "situacao": "coletada",
+   "arquivo": "F049.txt"
   },
   {
    "ids": [
@@ -629,24 +667,23 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 11 página(s)"
+    "texto de 10 página(s)"
    ],
-   "caracteres": 23594,
+   "caracteres": 19094,
    "url_final": "https://salaceciliameireles.rj.gov.br",
    "paginas": [
     "https://salaceciliameireles.rj.gov.br",
     "https://salaceciliameireles.rj.gov.br/programacao-2/",
-    "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos-2/",
+    "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos-3/",
     "https://salaceciliameireles.rj.gov.br/programacao/teste-1-en/",
     "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versailles/",
     "https://salaceciliameireles.rj.gov.br/salas/sala-cecilia-meireles/",
     "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-ufrj-xxix-panorama-da-musica-brasileira-atual/",
     "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versaille-a-lopera/",
     "https://salaceciliameireles.rj.gov.br/programacao/30-anos-da-academia-brasileira-de-literatura-de-cordel/",
-    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/",
-    "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos-3/"
+    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/"
    ],
-   "mencoes_de_data": 156,
+   "mencoes_de_data": 90,
    "situacao": "coletada",
    "arquivo": "F051.txt"
   },
@@ -704,18 +741,19 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 5 página(s)"
+    "texto de 6 página(s)"
    ],
-   "caracteres": 7402,
+   "caracteres": 8238,
    "url_final": "https://teatrorivalrefit.com.br",
    "paginas": [
     "https://teatrorivalrefit.com.br",
     "https://teatrorivalrefit.com.br/eventos/",
     "https://teatrorivalrefit.com.br/",
     "https://teatrorivalrefit.com.br/page/2/",
-    "https://teatrorivalrefit.com.br/page/3/"
+    "https://teatrorivalrefit.com.br/page/3/",
+    "https://teatrorivalrefit.com.br/page/60/"
    ],
-   "mencoes_de_data": 40,
+   "mencoes_de_data": 43,
    "situacao": "coletada",
    "arquivo": "F062.txt"
   },
@@ -802,7 +840,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 49424,
+   "caracteres": 49933,
    "url_final": "https://artrio.com",
    "paginas": [
     "https://artrio.com",
@@ -810,15 +848,15 @@
     "https://artrio.com/",
     "https://artrio.com/agenda-cultural/casa-de-cultura-laura-alvim-marina-ryfer",
     "https://artrio.com/agenda-cultural/galeria-do-lago-sussurro-da-terra-de-esther-bonder",
+    "https://artrio.com/agenda-cultural/galerias-hugo-franca-e-nara-roesler-sul-da-bahia-de-cassio-vasconcellos-2-2",
     "https://artrio.com/agenda-cultural/irmas-gelli-2",
     "https://artrio.com/agenda-cultural/helena-trindade",
     "https://artrio.com/agenda-cultural/irmas-gelli",
     "https://artrio.com/agenda-cultural/lenora-de-barros-quem-e-quem",
     "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-revolta-em-preto-e-branco",
-    "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-xxxv-silviano-santiago-por-helio-oiticica",
-    "https://artrio.com/agenda-cultural/luisa-strina-juliana-santos"
+    "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-xxxv-silviano-santiago-por-helio-oiticica"
    ],
-   "mencoes_de_data": 558,
+   "mencoes_de_data": 548,
    "situacao": "coletada",
    "arquivo": "F066.txt"
   },
@@ -834,12 +872,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 2664,
+   "caracteres": 2527,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 54,
+   "mencoes_de_data": 50,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -963,7 +1001,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 29807,
+   "caracteres": 29531,
    "url_final": "https://www.evaklabin.org.br/pt",
    "paginas": [
     "https://www.evaklabin.org.br/pt",
@@ -980,7 +1018,7 @@
     "https://www.evaklabin.org.br/pt/explore/educacao",
     "https://www.evaklabin.org.br/pt/explore/musica"
    ],
-   "mencoes_de_data": 58,
+   "mencoes_de_data": 57,
    "situacao": "coletada",
    "arquivo": "F075.txt"
   },
@@ -996,13 +1034,12 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 52165,
+   "caracteres": 52083,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/641?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/640?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/638?locale=pt-BR",
@@ -1010,9 +1047,10 @@
     "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/635?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/634?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/633?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/633?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/632?locale=pt-BR"
    ],
-   "mencoes_de_data": 708,
+   "mencoes_de_data": 707,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1084,14 +1122,14 @@
    "degraus": [
     "texto de 3 página(s)"
    ],
-   "caracteres": 12174,
+   "caracteres": 10731,
    "url_final": "https://ecovillarihappy.com.br",
    "paginas": [
     "https://ecovillarihappy.com.br",
     "https://ecovillarihappy.com.br/programacao/",
     "https://ecovillarihappy.com.br/realize-seu-evento/"
    ],
-   "mencoes_de_data": 55,
+   "mencoes_de_data": 53,
    "situacao": "coletada",
    "arquivo": "F084.txt"
   },
@@ -1208,7 +1246,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 37941,
+   "caracteres": 37335,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1226,7 +1264,7 @@
     "https://grupoestacao.com.br/filme/a-ultima-praia/",
     "https://grupoestacao.com.br/filme/godzilla-minus-zero-c/"
    ],
-   "mencoes_de_data": 148,
+   "mencoes_de_data": 128,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1244,7 +1282,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 69991,
+   "caracteres": 70044,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1800,7 +1838,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 25985,
+   "caracteres": 25821,
    "url_final": "https://farmasiarena.com.br",
    "paginas": [
     "https://farmasiarena.com.br",
@@ -1809,7 +1847,7 @@
     "https://farmasiarena.com.br/eventos-esportivos/",
     "https://farmasiarena.com.br/proximos-eventos/"
    ],
-   "mencoes_de_data": 13,
+   "mencoes_de_data": 10,
    "situacao": "coletada",
    "arquivo": "F134.txt"
   },
@@ -1887,12 +1925,11 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 87276,
+   "caracteres": 87807,
    "url_final": "https://qualistage.com.br",
    "paginas": [
     "https://qualistage.com.br",
     "https://qualistage.com.br/eventos",
-    "https://qualistage.com.br/evento/423/mauricio-manieri",
     "https://qualistage.com.br/evento/443/di-ferrero-e-thiago-castanho-e-marcao-britto-charlie-brown-jr",
     "https://qualistage.com.br/evento/424/rodrigo-teaser-data-extra-2",
     "https://qualistage.com.br/evento/426/jack-johnson",
@@ -1901,9 +1938,10 @@
     "https://qualistage.com.br/evento/451/festival-humor-contraataca-bruna-louise",
     "https://qualistage.com.br/evento/447/emicida",
     "https://qualistage.com.br/evento/442/viceversa",
-    "https://qualistage.com.br/evento/452/festival-humor-contraataca-comedia-em-pe"
+    "https://qualistage.com.br/evento/452/festival-humor-contraataca-comedia-em-pe",
+    "https://qualistage.com.br/evento/459/flavio-venturini-participacao-especial-beto-guedes"
    ],
-   "mencoes_de_data": 52,
+   "mencoes_de_data": 74,
    "situacao": "coletada",
    "arquivo": "F137.txt"
   },
@@ -2009,15 +2047,14 @@
     "Zona Oeste"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 11 página(s)"
    ],
-   "caracteres": 24795,
+   "caracteres": 22527,
    "url_final": "https://teatrobangushopping.com.br",
    "paginas": [
     "https://teatrobangushopping.com.br",
     "https://teatrobangushopping.com.br/eventos",
     "https://teatrobangushopping.com.br/programacao",
-    "https://teatrobangushopping.com.br/evento/rodrigo-santanna-mulheres-em-turbulencia",
     "https://teatrobangushopping.com.br/evento/bita-em-festa-dos-bichos",
     "https://teatrobangushopping.com.br/evento/murilo-couto-novo-show",
     "https://teatrobangushopping.com.br/evento/cacau-protasio-e-romulo-bellotti-em-durval-e-valcylange",
@@ -2027,7 +2064,7 @@
     "https://teatrobangushopping.com.br/evento/evy-baddie-vai-tour",
     "https://teatrobangushopping.com.br/evento/show-da-jessica"
    ],
-   "mencoes_de_data": 130,
+   "mencoes_de_data": 119,
    "situacao": "coletada",
    "arquivo": "F181.txt"
   },
@@ -2076,7 +2113,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 40823,
+   "caracteres": 40854,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2130,7 +2167,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "ids": [
@@ -2311,7 +2348,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 11324,
+   "caracteres": 11591,
    "url_final": "https://www.galeriamovimento.com.br/exposicoes",
    "paginas": [
     "https://www.galeriamovimento.com.br/exposicoes"
@@ -2359,7 +2396,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5275,
+   "caracteres": 5280,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
