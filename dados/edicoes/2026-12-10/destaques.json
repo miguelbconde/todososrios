@@ -1,20 +1,6 @@
 {
  "criterios_versao": "2026-11-15",
  "dias": {
-  "2026-12-13": [
-   {
-    "id": "f-c0b45d18fe",
-    "porque": "Sandra de Sá e o Jet Samba Black numa tarde de samba e soul na Penha."
-   },
-   {
-    "id": "f-50b9a79c90",
-    "porque": "O musical que conta a trajetória de Djavan volta ao Rio para poucas sessões."
-   },
-   {
-    "id": "f-8181911451",
-    "porque": "O Mundo Bita apresenta seu show novo, dedicado aos bichos, em Bangu."
-   }
-  ],
   "2026-12-14": [
    {
     "id": "f-aafcf39299",
@@ -120,13 +106,13 @@
     "automatico": true
    },
    {
-    "id": "f-8704a639c4",
-    "porque": "Em Copacabana.",
+    "id": "f-263eacb3f2",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {
-    "id": "f-029ea1fa36",
-    "porque": "Em Ipanema.",
+    "id": "f-8704a639c4",
+    "porque": "Em Copacabana.",
     "automatico": true
    }
   ],
@@ -142,8 +128,8 @@
     "automatico": true
    },
    {
-    "id": "f-a8d323e860",
-    "porque": "Em Copacabana.",
+    "id": "f-783a4cae0e",
+    "porque": "Em Tijuca.",
     "automatico": true
    }
   ],
@@ -246,6 +232,11 @@
   ],
   "2026-12-30": [
    {
+    "id": "f-a31e00ff09",
+    "porque": "Em Jardim Botânico.",
+    "automatico": true
+   },
+   {
     "id": "f-f0e8bb5026",
     "porque": "Em Centro.",
     "automatico": true
@@ -335,8 +326,8 @@
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
+    "id": "2026-11-19-142",
+    "porque": "Em Jardim Botânico.",
     "automatico": true
    }
   ],
@@ -562,8 +553,8 @@
   ],
   "2027-01-24": [
    {
-    "id": "f-ace70f183f",
-    "porque": "Em Centro.",
+    "id": "f-33351f4ec3",
+    "porque": "Em Barra Olímpica.",
     "automatico": true
    },
    {
@@ -706,6 +697,13 @@
     "porque": "Em Cinelândia.",
     "automatico": true
    }
+  ],
+  "2027-02-12": [
+   {
+    "id": "f-cc466cac8b",
+    "porque": "Em Cidade Nova.",
+    "automatico": true
+   }
   ]
  },
  "mes": [
@@ -784,6 +782,7 @@
   "2027-01-31",
   "2027-02-01",
   "2027-02-02",
-  "2027-02-04"
+  "2027-02-04",
+  "2027-02-12"
  ]
 }

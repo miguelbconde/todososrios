@@ -129,6 +129,14 @@
    "id": "f-870b74aa68"
   },
   {
+   "titulo": "Samba d'Jorge, de Jorge Barbosa",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
+   "id": "f-ab15d40606"
+  },
+  {
    "id": "f-dfa1349655",
    "titulo": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho",
    "campo": "sinopse",
@@ -209,14 +217,6 @@
    "resolucao": "Corrigido: rótulo retirado."
   },
   {
-   "id": "f-70e1e81da6",
-   "titulo": "Pagode de Verão: Diggo (Conexão Rio-Salvador)",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "Afirmação além da fonte.",
-   "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
    "id": "f-9e04c91b88",
    "titulo": "Baile da Didi no Rio Scenarium",
    "campo": "nota_redacao",
@@ -247,14 +247,6 @@
    "veredito": "diverge",
    "detalhe": "Afirmação além da fonte.",
    "resolucao": "Corrigido: sinopse só com o que a fonte diz."
-  },
-  {
-   "id": "f-811784c086",
-   "titulo": "Cadê o Sobrevento?",
-   "campo": "preco",
-   "veredito": "duvida",
-   "detalhe": "agenda do Sesc diz \"preço não informado\" nas sessões de dezembro",
-   "resolucao": "Mantido: preço de novembro, com aviso na nota"
   },
   {
    "titulo": "Gordon Parks: A América Sou Eu",
@@ -337,36 +329,12 @@
    "id": "f-91e8f08be9"
   },
   {
-   "titulo": "Hipertelia – Marés de Mudanças",
-   "campo": "preco",
-   "veredito": "duvida",
-   "detalhe": "gratuidade só pela Riotur",
-   "resolucao": "Corrigido: preço vazio, na nota",
-   "id": "f-8fafc9a14f"
-  },
-  {
    "titulo": "Cidade Batucada",
    "campo": "preco",
    "veredito": "diverge",
    "detalhe": "gratuidade só pela Riotur",
    "resolucao": "Corrigido: preço vazio, na nota",
    "id": "f-bcc6780966"
-  },
-  {
-   "id": "f-a8b365287d",
-   "titulo": "Minha Vó Ri",
-   "campo": "sessoes",
-   "veredito": "diverge",
-   "detalhe": "o PDF diz sábados e domingos às 11h; a Sympla, sexta e sábado às 20h e domingo às 19h",
-   "resolucao": "Mantido: horário da Sympla (decisão da coordenação editorial de 26/11: em conflito de horário, vale a Sympla, salvo hora padrão)"
-  },
-  {
-   "id": "2026-11-19-143",
-   "titulo": "Escola do Rock",
-   "campo": "criterios",
-   "veredito": "duvida",
-   "detalhe": "o site chama \"Escola do Rock - CEFTEM\"",
-   "resolucao": "Mantido: a programação da EcoVilla Ri Happy entra sempre (decisão editorial de 26/11)"
   },
   {
    "titulo": "Canto de Rainha – Homenagem à Dona Ivone Lara",
@@ -439,6 +407,46 @@
    "veredito": "duvida",
    "detalhe": "20h é a abertura da casa; show previsto para 23h.",
    "resolucao": "Corrigido: hora do show (23h), abertura na nota."
+  },
+  {
+   "id": "f-176da8f5f3",
+   "titulo": "Dia de Jogo",
+   "campo": "sessoes",
+   "veredito": "duvida",
+   "detalhe": "O site do CCJF anuncia recesso de 20/12 a 6/1; a ficha tem sessão em 20/12 (Sympla).",
+   "resolucao": "Mantido: a página do espetáculo na Sympla dava sessões até 20/12; o aviso de recesso do CCJF fala sobretudo da biblioteca. Conferir na próxima ronda."
+  },
+  {
+   "id": "f-50b9a79c90",
+   "titulo": "Djavan – O Musical: Vidas pra contar",
+   "campo": "sessoes/preco_min",
+   "veredito": "diverge",
+   "detalhe": "Sessão de 20/12 às 18h (Riotur) contra 19h (Uhuu); preço mínimo de R$ 25 pode ser meia.",
+   "resolucao": "Corrigido: fica 20/12 às 19h (Uhuu, venda oficial) e sem preço mínimo."
+  },
+  {
+   "id": "f-5b76e192bb",
+   "titulo": "Esther Bonder: Sussurros da Terra",
+   "campo": "cartaz.horario",
+   "veredito": "nao_encontrado",
+   "detalhe": "Horário e gratuidade vinham de outra ficha do museu, sem confirmação na fonte.",
+   "resolucao": "Corrigido: horário e preço deixados em branco."
+  },
+  {
+   "id": "f-6eef315109",
+   "titulo": "Feira das Yabás",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A página do CCBB traz as atrações (Marquinhos de Oswaldo Cruz, Grupo Arruda, João Bosco).",
+   "resolucao": "Corrigido: atrações na sinopse."
+  },
+  {
+   "id": "f-33351f4ec3",
+   "titulo": "Ensaios da Anitta 2027",
+   "campo": "sinopse/classificacao",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com fato fora da fonte; classificação estava vazia.",
+   "resolucao": "Corrigido: sinopse pelo texto da Riotur e classificação 16 anos (Open Bar 18)."
   }
  ]
 }
