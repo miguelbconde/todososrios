@@ -311,6 +311,31 @@ def escrever_mapa_do_site(out):
     open(os.path.join(out, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
 
 
+def destaques_en(out, eventos, destaques, preco_legivel):
+    """Arquivo pequeno com os destaques (A boa) dos próximos 14 dias em inglês, para outros sites mostrarem.
+    Usado pelo quadro "This week in Rio" do Rio Getaways (decisão de 14/12/2026). Só entram destaques com tradução."""
+    agora = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
+    hoje, fim = agora.date().isoformat(), (agora.date() + dt.timedelta(days=13)).isoformat()
+    por_id = {e["id"]: e for e in eventos}
+    itens = []
+    for dia in sorted(destaques["dias"]):
+        if not (hoje <= dia <= fim):
+            continue
+        for d in destaques["dias"][dia]:
+            e = por_id.get(d["id"])
+            if not e or not d.get("porque_en"):
+                continue
+            horas = sorted(s["hora"] for s in e.get("sessoes", []) if s.get("data") == dia and s.get("hora"))
+            itens.append({"data": dia, "hora": horas[0] if horas else None, "titulo": e["titulo"], "local": e["local"],
+                          "bairro": e["bairro"], "porque": d["porque_en"], "gratis": bool(e.get("gratis")),
+                          "na_rua": bool(e.get("na_rua")), "areas": e.get("areas", []),
+                          "pagina": f"https://todososrios.com.br/en/#evento={e['id']}&dia={dia}"})
+    itens.sort(key=lambda i: (i["data"], i["hora"] or "99:99"))
+    json.dump({"atualizado_em": agora.isoformat(timespec="minutes"), "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
+               "credito": "Todos os Rios (todososrios.com.br)", "site": "https://todososrios.com.br/en/", "destaques": itens},
+              open(os.path.join(out, "dados", "destaques-en.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 # ---------------------------------------------------------------- principal
 def main(edicao_id):
     pasta = os.path.join(RAIZ, "dados", "edicoes", edicao_id)
@@ -374,6 +399,7 @@ def main(edicao_id):
 
     # dados abertos (página, CSV, JSON e descrição padrão: ferramentas/dados_abertos.py, decisão de 25/11/2026)
     dados_abertos.escrever(out, ed, eventos, preco_legivel)
+    destaques_en(out, eventos, destaques, preco_legivel)
     publicos = [{k: v for k, v in e.items() if k != "nota_redacao"} for e in eventos]
 
     # site
