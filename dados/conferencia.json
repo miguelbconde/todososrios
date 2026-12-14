@@ -1600,6 +1600,46 @@
    "veredito": "diverge",
    "detalhe": "A Sympla dava 10h às 19h, sem preço; o PDF da Secretaria dá 10h às 21h30, grátis, livre, e descreve a programação.",
    "resolucao": "Corrigido: preço, classificação, horário de término e sinopse pelo PDF."
+  },
+  {
+   "id": "f-176da8f5f3",
+   "titulo": "Dia de Jogo",
+   "campo": "sessoes",
+   "veredito": "duvida",
+   "detalhe": "O site do CCJF anuncia recesso de 20/12 a 6/1; a ficha tem sessão em 20/12 (Sympla).",
+   "resolucao": "Mantido: a página do espetáculo na Sympla dava sessões até 20/12; o aviso de recesso do CCJF fala sobretudo da biblioteca. Conferir na próxima ronda."
+  },
+  {
+   "id": "f-50b9a79c90",
+   "titulo": "Djavan – O Musical: Vidas pra contar",
+   "campo": "sessoes/preco_min",
+   "veredito": "diverge",
+   "detalhe": "Sessão de 20/12 às 18h (Riotur) contra 19h (Uhuu); preço mínimo de R$ 25 pode ser meia.",
+   "resolucao": "Corrigido: fica 20/12 às 19h (Uhuu, venda oficial) e sem preço mínimo."
+  },
+  {
+   "id": "f-5b76e192bb",
+   "titulo": "Esther Bonder: Sussurros da Terra",
+   "campo": "cartaz.horario",
+   "veredito": "nao_encontrado",
+   "detalhe": "Horário e gratuidade vinham de outra ficha do museu, sem confirmação na fonte.",
+   "resolucao": "Corrigido: horário e preço deixados em branco."
+  },
+  {
+   "id": "f-6eef315109",
+   "titulo": "Feira das Yabás",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A página do CCBB traz as atrações (Marquinhos de Oswaldo Cruz, Grupo Arruda, João Bosco).",
+   "resolucao": "Corrigido: atrações na sinopse."
+  },
+  {
+   "id": "f-33351f4ec3",
+   "titulo": "Ensaios da Anitta 2027",
+   "campo": "sinopse/classificacao",
+   "veredito": "diverge",
+   "detalhe": "Sinopse com fato fora da fonte; classificação estava vazia.",
+   "resolucao": "Corrigido: sinopse pelo texto da Riotur e classificação 16 anos (Open Bar 18)."
   }
  ]
 }
