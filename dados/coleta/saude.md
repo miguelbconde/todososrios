@@ -2,15 +2,17 @@
 
 ## Ronda das fontes
 
-- Feita em: 2026-12-13 19:52 UTC
-- Lidas com datas: **67** de 97 visitadas
-- não respondeu: 14
+- Feita em: 2026-12-14 22:15 UTC
+- Lidas com datas: **64** de 98 visitadas
+- não respondeu: 17
 - coletada, mas sem datas à vista: 10
-- recusou a visita: 6
+- recusou a visita: 7
 
 ## Plataformas de ingresso
 
-- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`.
+- Ingresso.com: 6287 sessões de cinema
+- Sympla: 0 eventos no Rio
+- Fever: 57 eventos no Rio
 
 ## Fichas automáticas (sem IA)
 
@@ -37,4 +39,4 @@
 
 ## Alarmes
 
-- a ronda das fontes não rodou hoje (a última é de 2026-12-13 19:52 UTC)
+- a extração da Sympla veio vazia
