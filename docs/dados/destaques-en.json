@@ -1,0 +1,558 @@
+{
+ "atualizado_em": "2026-12-14T13:50-03:00",
+ "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
+ "credito": "Todos os Rios (todososrios.com.br)",
+ "site": "https://todososrios.com.br/en/",
+ "destaques": [
+  {
+   "data": "2026-12-14",
+   "hora": "17:00",
+   "titulo": "Lançamento: Desbravando Fronteiras, de Paulo Oliveira",
+   "local": "Livraria da Travessa – Centro",
+   "bairro": "Centro",
+   "porque": "Paulo Oliveira launches the book in which he tells his story, growing up in communities of the West Zone.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Livros & Debates"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-0a6ffa3ccf&dia=2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "19:00",
+   "titulo": "Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120",
+   "local": "Casa do Choro",
+   "bairro": "Centro",
+   "porque": "Quarteto Maogani welcomes Daniel Migliavacca at the festival for Radamés Gnattali's 120th anniversary.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-aafcf39299&dia=2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "20:00",
+   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
+   "local": "Beco das Garrafas – Little Club",
+   "bairro": "Copacabana",
+   "porque": "Lu Oliveira and Rogério Guimarães in the Monday series at Beco das Garrafas, the cradle of bossa nova.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-153694e465&dia=2026-12-14"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "18:00",
+   "titulo": "Candlelight na Esplanada – Concertos na Enseada, edição de Natal",
+   "local": "Centro Cultural FGV",
+   "bairro": "Botafogo",
+   "porque": "A free, open-air candlelight concert on the FGV esplanade in Botafogo.",
+   "gratis": true,
+   "na_rua": true,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-5353a763c7&dia=2026-12-15"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "20:00",
+   "titulo": "Terças no Ipanema: Sandra Pêra",
+   "local": "Teatro Municipal Ipanema Rubens Corrêa",
+   "bairro": "Ipanema",
+   "porque": "Sandra Pêra on a municipal stage in Ipanema, in the Tuesday series.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2407d306e6&dia=2026-12-15"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "20:00",
+   "titulo": "Margaridas",
+   "local": "Teatro Poeira",
+   "bairro": "Botafogo",
+   "porque": "A play by Cecília Ripoll that spans 200 years of education, from 1916 to 2116.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=2026-11-19-150&dia=2026-12-15"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "18:00",
+   "titulo": "Embarcação Perdue",
+   "local": "Teatro Gláucio Gill",
+   "bairro": "Copacabana",
+   "porque": "A short run, only on Wednesdays in December, at a public theatre in Copacabana.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-76daacf063&dia=2026-12-16"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "19:00",
+   "titulo": "Leila Pinheiro – Viva Meu Samba",
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "bairro": "Centro",
+   "porque": "Leila Pinheiro marks 45 years of career with a show devoted to samba.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-7396c5aa96&dia=2026-12-16"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "19:00",
+   "titulo": "O Quebra-Nozes",
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "bairro": "Centro (Cinelândia)",
+   "porque": "The Theatro Municipal's Christmas ballet, with tickets from R$ 10.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-16"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "15:00",
+   "titulo": "Fábrica Mágica de Natal",
+   "local": "EcoVilla Ri Happy",
+   "bairro": "Jardim Botânico",
+   "porque": "The EcoVilla theater turns into a Christmas factory, with workshops and letters to Santa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Infantil"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-556068237b&dia=2026-12-17"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "19:30",
+   "titulo": "Vidal Assis: Emílio Santiago – 80 anos",
+   "local": "Teatro Rival Petrobras",
+   "bairro": "Cinelândia",
+   "porque": "Vidal Assis sings Emílio Santiago in the year he would have turned 80.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-9b0ed0ac57&dia=2026-12-17"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "20:00",
+   "titulo": "OSB e OSB Jovem: encerramento da temporada",
+   "local": "Cidade das Artes",
+   "bairro": "Barra da Tijuca",
+   "porque": "The OSB and OSB Jovem close the season with Brahms, Radamés Gnattali and Strauss.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-f043ec01d6&dia=2026-12-17"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "19:00",
+   "titulo": "Cantos de Força – 10 anos de Afrotelúricos",
+   "local": "Teatro Municipal Ruth de Souza",
+   "bairro": "Santa Teresa",
+   "porque": "Afrotelúricos celebrate 10 years at a municipal theater in Santa Teresa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-c3ec0cdbd0&dia=2026-12-18"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "20:00",
+   "titulo": "Lenine",
+   "local": "Brava Arena Jockey",
+   "bairro": "Gávea",
+   "porque": "Lenine in a Friday show at Brava Arena, at the Jockey Club.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-0267941c28&dia=2026-12-18"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "20:00",
+   "titulo": "Murilo Couto – Novo Show",
+   "local": "Teatro Bangu Shopping",
+   "bairro": "Bangu",
+   "porque": "Murilo Couto tries out new material for his next stand-up special in Bangu.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-6d88fb718b&dia=2026-12-18"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "13:00",
+   "titulo": "Feira das Yabás",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "bairro": "Centro",
+   "porque": "Marquinhos de Oswaldo Cruz's samba circle with João Bosco and Grupo Arruda, free and outdoors downtown.",
+   "gratis": true,
+   "na_rua": true,
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-6eef315109&dia=2026-12-19"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "22:00",
+   "titulo": "Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico",
+   "local": "Qualistage",
+   "bairro": "Barra da Tijuca",
+   "porque": "A double bill in Barra: Charlie Brown Jr. unplugged and Di Ferrero with NX Zero classics.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2c504191d5&dia=2026-12-19"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "22:00",
+   "titulo": "Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam",
+   "local": "Morro da Urca (Parque Bondinho Pão de Açúcar)",
+   "bairro": "Urca",
+   "porque": "Delacruz and Pagode do Adame atop Morro da Urca on a summer night.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-9ffbd2d5c8&dia=2026-12-19"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "15:00",
+   "titulo": "Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita",
+   "local": "Vivo Rio",
+   "bairro": "Glória (Aterro do Flamengo)",
+   "porque": "Petrobras Sinfônica and Mundo Bita in a Christmas concert for children.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Infantil"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-5aa91aa5df&dia=2026-12-20"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "16:00",
+   "titulo": "Fabinho e Santo de Casa na Batuq",
+   "local": "Batuq Casa de Samba",
+   "bairro": "Penha",
+   "porque": "Fabinho and Santo de Casa for an afternoon of samba in Penha.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-09c39fc3aa&dia=2026-12-20"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "16:00",
+   "titulo": "Awurê Veste Branco",
+   "local": "Fundição Progresso",
+   "bairro": "Lapa",
+   "porque": "The Awurê party holds its \"Veste Branco\" edition at Fundição Progresso.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-30448cd19b&dia=2026-12-20"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "19:00",
+   "titulo": "Como sobrevivem as democracias? Os impactos globais das eleições no Brasil",
+   "local": "Sala Funarte Sidney Miller",
+   "bairro": "Centro",
+   "porque": "Marcelo Freixo, Jamil Chade and Renata Souza discuss democracy and elections in a debate downtown.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Livros & Debates"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-263eacb3f2&dia=2026-12-21"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "19:30",
+   "titulo": "Samba in Rio – Sons & Vozes das Damas do Samba",
+   "local": "Teatro Rival Petrobras",
+   "bairro": "Cinelândia",
+   "porque": "Ten great ladies of samba share the Rival stage on a Monday night.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-6f0af60fe5&dia=2026-12-21"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "20:00",
+   "titulo": "Dois Irmões em: Aí Cê Me Quebra – Especial de Natal",
+   "local": "Teatro Claro MAIS RJ",
+   "bairro": "Copacabana",
+   "porque": "The duo who went viral with \"Aí Cê Me Quebra\" brings a Christmas edition of their comedy show to the stage.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-8704a639c4&dia=2026-12-21"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "19:00",
+   "titulo": "O Quebra-Nozes",
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "bairro": "Centro (Cinelândia)",
+   "porque": "Low-priced, in Centro (Cinelândia).",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-22"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "19:00",
+   "titulo": "Vozerê: Que tal o impossível",
+   "local": "Sesc Tijuca",
+   "bairro": "Tijuca",
+   "porque": "In Tijuca.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-783a4cae0e&dia=2026-12-22"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "20:00",
+   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
+   "local": "Beco das Garrafas – Little Club",
+   "bairro": "Copacabana",
+   "porque": "In Copacabana.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-368d6eb05e&dia=2026-12-22"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "17:00",
+   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
+   "local": "Teatro Multiplan",
+   "bairro": "Barra da Tijuca",
+   "porque": "In Barra da Tijuca.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-23"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "19:00",
+   "titulo": "O Quebra-Nozes",
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "bairro": "Centro (Cinelândia)",
+   "porque": "Low-priced, in Centro (Cinelândia).",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-23"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "21:00",
+   "titulo": "Dilma Oliveira",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "bairro": "Copacabana",
+   "porque": "In Copacabana.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-f816fad6ae&dia=2026-12-23"
+  },
+  {
+   "data": "2026-12-25",
+   "hora": "20:00",
+   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
+   "local": "Teatro Multiplan",
+   "bairro": "Barra da Tijuca",
+   "porque": "In Barra da Tijuca.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-25"
+  },
+  {
+   "data": "2026-12-25",
+   "hora": "20:00",
+   "titulo": "A Vida Passou por Aqui",
+   "local": "Teatro Fashion Mall",
+   "bairro": "São Conrado",
+   "porque": "In São Conrado.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-0405b8de0e&dia=2026-12-25"
+  },
+  {
+   "data": "2026-12-25",
+   "hora": "21:00",
+   "titulo": "Yumi Park – Alma de Artista",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "bairro": "Copacabana",
+   "porque": "In Copacabana.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-628411cc66&dia=2026-12-25"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "16:00",
+   "titulo": "Temporada de Encontros e Memórias: Luiz Antonio Simas",
+   "local": "Museu da Imagem e do Som (MIS) – Terraço",
+   "bairro": "Copacabana",
+   "porque": "Free, in Copacabana.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Livros & Debates"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-26755276bf&dia=2026-12-26"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "19:30",
+   "titulo": "Jay Vaquer",
+   "local": "Teatro Rival Petrobras",
+   "bairro": "Cinelândia",
+   "porque": "In Cinelândia.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2feb9d5fbf&dia=2026-12-26"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "22:00",
+   "titulo": "Baile Charme do Viaduto de Madureira: último do ano",
+   "local": "Viaduto de Madureira",
+   "bairro": "Madureira",
+   "porque": "In Madureira.",
+   "gratis": false,
+   "na_rua": true,
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2b386e182f&dia=2026-12-26"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "15:00",
+   "titulo": "Puro Suco do Samba",
+   "local": "Badalado Isla Club",
+   "bairro": "Barra da Tijuca",
+   "porque": "In Barra da Tijuca.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2642cfefce&dia=2026-12-27"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "17:00",
+   "titulo": "O Quebra-Nozes",
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "bairro": "Centro (Cinelândia)",
+   "porque": "Low-priced, in Centro (Cinelândia).",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-27"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "20:00",
+   "titulo": "Elba Ramalho e Geraldo Azevedo",
+   "local": "Brava Arena Jockey",
+   "bairro": "Gávea",
+   "porque": "In Gávea.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-3f48af07d4&dia=2026-12-27"
+  }
+ ]
+}
