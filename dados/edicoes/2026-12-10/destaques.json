@@ -81,8 +81,8 @@
     "porque": "Delacruz e o Pagode do Adame no alto do Morro da Urca, numa noite de verão."
    },
    {
-    "id": "f-2e459d6746",
-    "porque": "Conversa sobre os quintais do samba como lugares de resistência étnico-racial no Rio."
+    "id": "f-6eef315109",
+    "porque": "Roda de samba de Marquinhos de Oswaldo Cruz com João Bosco e o Grupo Arruda, de graça e ao ar livre no Centro."
    }
   ],
   "2026-12-20": [
@@ -102,18 +102,15 @@
   "2026-12-21": [
    {
     "id": "f-6f0af60fe5",
-    "porque": "Em Cinelândia.",
-    "automatico": true
+    "porque": "Dez damas do samba dividem o palco do Rival numa noite de segunda."
    },
    {
     "id": "f-263eacb3f2",
-    "porque": "Em Centro.",
-    "automatico": true
+    "porque": "Marcelo Freixo, Jamil Chade e Renata Souza discutem democracia e eleições num debate no Centro."
    },
    {
     "id": "f-8704a639c4",
-    "porque": "Em Copacabana.",
-    "automatico": true
+    "porque": "A dupla que viralizou com \"Aí Cê Me Quebra\" leva ao palco uma edição de Natal do show de comédia."
    }
   ],
   "2026-12-22": [
@@ -741,7 +738,6 @@
   }
  ],
  "automaticos": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-25",

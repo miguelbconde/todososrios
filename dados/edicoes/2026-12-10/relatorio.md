@@ -342,7 +342,7 @@
 - **16/12**: Leila Pinheiro – Viva Meu Samba; O Quebra-Nozes; Embarcação Perdue
 - **17/12**: OSB e OSB Jovem: encerramento da temporada; Vidal Assis: Emílio Santiago – 80 anos; Fábrica Mágica de Natal
 - **18/12**: Lenine; Cantos de Força – 10 anos de Afrotelúricos; Murilo Couto – Novo Show
-- **19/12**: Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico; Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam; Roda de conversa: Quintais do Samba como lugar de resistência étnico-racial
+- **19/12**: Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico; Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam; Feira das Yabás
 - **20/12**: Fabinho e Santo de Casa na Batuq; Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita; Awurê Veste Branco
 - **21/12**: Samba in Rio – Sons & Vozes das Damas do Samba; Como sobrevivem as democracias? Os impactos globais das eleições no Brasil; Dois Irmões em: Aí Cê Me Quebra – Especial de Natal
 - **22/12**: Carioquinha: Flávia Dantas & Bernardo Dantas; O Quebra-Nozes; Vozerê: Que tal o impossível
@@ -392,7 +392,6 @@ Regras de curadoria:
 - ⚠️ 15/12 — Falta a seção da vez: Livros & Debates
 - ⚠️ 15/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 17/12 — Falta um destaque na rua (o dia oferecia)
-- ⚠️ 19/12 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 19/12 — Falta a seção da vez: Cinema
 - ⚠️ 20/12 — Falta a seção da vez: Livros & Debates
 
