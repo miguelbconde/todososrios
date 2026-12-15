@@ -2,6 +2,8 @@
 
 **Agenda cultural aberta do Rio de Janeiro** · [todososrios.com.br](https://todososrios.com.br)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25217165.svg)](https://doi.org/10.5281/zenodo.25217165)
+
 Shows, rodas de samba, teatro, exposições, cinema, livros e debates, festas, feiras e programação infantil em todas as regiões da cidade, de hoje até dois meses à frente. Atualizada todos os dias. Grátis e preço popular sempre sinalizados. Sem cadastro, sem anúncio, sem rastreador.
 
 O projeto parte do direito à cidade: a informação sobre a vida cultural do Rio é um bem comum e deve circular livre, ao alcance de quem mora na cidade e de quem está de passagem.
@@ -24,6 +26,8 @@ Campos principais: data, hora, título, seção, local, endereço, bairro, regi�
 Para usar numa planilha do Google: `=IMPORTDATA("https://todososrios.com.br/dados/sessoes.csv"; ";")`
 
 **Como dar o crédito:** "Dados: Todos os Rios (todososrios.com.br), ODbL 1.0", com link.
+
+**Para citar em pesquisa:** Conde, Miguel. *Todos os Rios: agenda cultural aberta do Rio de Janeiro*. Zenodo, 2026. [doi.org/10.5281/zenodo.25217165](https://doi.org/10.5281/zenodo.25217165). Cópias mensais da base ficam arquivadas no Zenodo.
 
 Usou os dados em alguma reportagem, pesquisa, mapa ou aplicativo? Conte para a gente: abreterio@gmail.com.
 

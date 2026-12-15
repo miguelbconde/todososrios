@@ -136,6 +136,9 @@ def _tabela(campos):
     return "".join(f"<tr><th scope=row><code>{c}</code></th><td>{html.escape(d)}</td></tr>" for c, _, d in campos)
 
 
+DOI = "10.5281/zenodo.25217165"  # arquivo no Zenodo (versão 2026.12)
+
+
 def _jsonld_dataset(ed, agora, u):
     """Descrição schema.org Dataset, lida pelo Google Dataset Search e por outros catálogos."""
     def arquivo(nome, fmt, desc):
@@ -152,7 +155,8 @@ def _jsonld_dataset(ed, agora, u):
                         "endereço, bairro, região, preço, gratuidade, classificação indicativa, link oficial e "
                         "sinopse própria em português, inglês e espanhol. Atualizada todos os dias, sem cadastro."),
         "url": u,
-        "sameAs": "https://github.com/miguelbconde/todososrios",
+        "sameAs": ["https://github.com/miguelbconde/todososrios", "https://doi.org/" + DOI],
+        "identifier": "https://doi.org/" + DOI,
         "inLanguage": ["pt-BR", "en", "es"],
         "keywords": ["agenda cultural", "Rio de Janeiro", "eventos culturais", "cultura", "dados abertos",
                      "direito à cidade", "open data", "cultural events", "Brazil"],
@@ -278,6 +282,7 @@ sessoes = pd.read_csv("{u}sessoes.csv", sep=";", encoding="utf-8-sig")</pre>
 <li>mantenha aberto, sob a mesma licença, o que fizer a partir destes dados.</li>
 </ul>
 <p>Cada atividade traz o link da fonte original. Preços e horários podem mudar: confira no link antes de sair de casa.</p>
+<p><strong>Para citar em pesquisa:</strong> Conde, Miguel. <em>Todos os Rios: agenda cultural aberta do Rio de Janeiro</em>. Zenodo, 2026. DOI <a href="https://doi.org/{DOI}">{DOI}</a>. Cópias mensais da base ficam arquivadas no <a href="https://doi.org/{DOI}">Zenodo</a>.</p>
 
 <h2>Campos</h2>
 <details><summary>sessoes.csv</summary><table>{_tabela(CAMPOS_SESSOES)}</table></details>
