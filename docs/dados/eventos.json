@@ -5,7 +5,7 @@
   "fim": "2027-02-12",
   "titulo": "Programação de hoje até 12 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-14T21:32-03:00",
+ "atualizado_em": "2026-12-14T21:54-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -12861,42 +12861,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "A Paixão De Cristo (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "CineCarioca Méier",
-   "endereco": "Rua Dias da Cruz 170",
-   "bairro": "Méier",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925480"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 46,40 (preço da plataforma)",
-   "preco_min": 46.4,
-   "preco_max": 46.4,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Passion of the Christ. Direção de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "sinopse_en": "Original title: The Passion of the Christ. Directed by Mel Gibson. United States, 2004, 133 min.",
-   "sinopse_es": "Título original: The Passion of the Christ. Dirección de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1046-33644",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Camisas Negras",
    "areas": [
     "Cinema"
@@ -13119,11 +13083,6 @@
    "bairro": "Méier",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87926070"
-    },
     {
      "data": "2026-12-15",
      "hora": "16:30",
@@ -13351,11 +13310,6 @@
    "bairro": "Méier",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87926148"
-    },
     {
      "data": "2026-12-15",
      "hora": "19:45",
@@ -14348,11 +14302,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936308"
-    },
-    {
      "data": "2026-12-15",
      "hora": "21:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87936203"
@@ -14389,11 +14338,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936216"
-    },
-    {
      "data": "2026-12-15",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87936149"
@@ -14429,11 +14373,6 @@
    "bairro": "Taquara",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936062"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:10",
@@ -14625,42 +14564,6 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-1681-33422",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Verão Da Lata",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cineflix Taquara Plaza (TAQ)",
-   "endereco": "Estrada Rodrigues Caldas 127",
-   "bairro": "Taquara",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936047"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 43,32 (preço da plataforma)",
-   "preco_min": 43.32,
-   "preco_max": 43.32,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Santiago Dellape. Brasil, 2026, 85 min.",
-   "sinopse_en": "Directed by Santiago Dellape. Brazil, 2026, 85 min.",
-   "sinopse_es": "Dirección de Santiago Dellape. Brasil, 2026, 85 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1681-33717",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -14974,11 +14877,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936846"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87936662"
@@ -14990,9 +14888,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 41.04,
+   "preco_max": 38.76,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -15005,7 +14903,7 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-4-33218",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -15210,11 +15108,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936587"
-    },
     {
      "data": "2026-12-14",
      "hora": "22:30",
@@ -15430,20 +15323,15 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936556"
-    },
-    {
      "data": "2026-12-15",
      "hora": "15:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87936563"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 41.04,
+   "preco_max": 38.76,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -15456,7 +15344,7 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-4-31958",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -15471,20 +15359,15 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87805701"
-    },
-    {
      "data": "2026-12-16",
      "hora": "23:55",
      "compra": "https://checkout.ingresso.com/?sessionId=87936714"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 61,55 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 61.55,
+   "preco_max": 34.2,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -15497,7 +15380,7 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-4-33422",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16523,42 +16406,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "A Paixão De Cristo (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Carioca Shopping",
-   "endereco": "Estrada Vicente de Carvalho 909",
-   "bairro": "Vila Kosmos",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87735783"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 34,20 (preço da plataforma)",
-   "preco_min": 34.2,
-   "preco_max": 34.2,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Passion of the Christ. Direção de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "sinopse_en": "Original title: The Passion of the Christ. Directed by Mel Gibson. United States, 2004, 133 min.",
-   "sinopse_es": "Título original: The Passion of the Christ. Dirección de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-354-33644",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "BTS World Tour 'Arirang' In Jakarta: Live Viewing",
    "areas": [
     "Cinema"
@@ -16901,11 +16748,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916783"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87916799"
     },
@@ -17062,42 +16904,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "O Amor Não Tira Férias (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Carioca Shopping",
-   "endereco": "Estrada Vicente de Carvalho 909",
-   "bairro": "Vila Kosmos",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916828"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 39,90 (preço da plataforma)",
-   "preco_min": 39.9,
-   "preco_max": 39.9,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Holiday. Direção de Nancy Meyers. Estados Unidos, 2006, 138 min.",
-   "sinopse_en": "Original title: The Holiday. Directed by Nancy Meyers. United States, 2006, 138 min.",
-   "sinopse_es": "Título original: The Holiday. Dirección de Nancy Meyers. Estados Unidos, 2006, 138 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/o-amor-nao-tira-ferias-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-354-34530",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "O Nascimento De Cristo: Zero D.C",
    "areas": [
     "Cinema"
@@ -17180,11 +16986,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87806170"
-    },
     {
      "data": "2026-12-16",
      "hora": "23:55",
@@ -18292,42 +18093,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "A Paixão De Cristo (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Downtown",
-   "endereco": "Av. das Américas 500",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87735801"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 34,20 (preço da plataforma)",
-   "preco_min": 34.2,
-   "preco_max": 34.2,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Passion of the Christ. Direção de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "sinopse_en": "Original title: The Passion of the Christ. Directed by Mel Gibson. United States, 2004, 133 min.",
-   "sinopse_es": "Título original: The Passion of the Christ. Dirección de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-3-33644",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "Antes Do Amanhecer (Relançamento)",
    "areas": [
     "Cinema"
@@ -18411,11 +18176,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932494"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87932590"
@@ -18447,42 +18207,6 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-3-33218",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Diário De Uma Paixão (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Downtown",
-   "endereco": "Av. das Américas 500",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932560"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 36.48,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Notebook. Direção de Nick Cassavetes. Estados Unidos, 2004, 124 min.",
-   "sinopse_en": "Original title: The Notebook. Directed by Nick Cassavetes. United States, 2004, 124 min.",
-   "sinopse_es": "Título original: The Notebook. Dirección de Nick Cassavetes. Estados Unidos, 2004, 124 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/diario-de-uma-paixao-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-3-34528",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -18749,11 +18473,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932586"
-    },
-    {
      "data": "2026-12-15",
      "hora": "15:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87932578"
@@ -18794,11 +18513,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932461"
-    },
     {
      "data": "2026-12-14",
      "hora": "22:10",
@@ -18955,11 +18669,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "20:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932451"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "21:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87932539"
     },
@@ -19014,11 +18723,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932550"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:50",
@@ -19121,42 +18825,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "O Amor Não Tira Férias (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Downtown",
-   "endereco": "Av. das Américas 500",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87943378"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 36.48,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Holiday. Direção de Nancy Meyers. Estados Unidos, 2006, 138 min.",
-   "sinopse_en": "Original title: The Holiday. Directed by Nancy Meyers. United States, 2006, 138 min.",
-   "sinopse_es": "Título original: The Holiday. Dirección de Nancy Meyers. Estados Unidos, 2006, 138 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/o-amor-nao-tira-ferias-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-3-34530",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "O Nascimento De Cristo: Zero D.C",
    "areas": [
     "Cinema"
@@ -19203,11 +18871,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87805736"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:10",
@@ -19259,11 +18922,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932555"
-    },
     {
      "data": "2026-12-15",
      "hora": "15:10",
@@ -21438,11 +21096,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "19:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931886"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "22:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87931914"
     },
@@ -21487,11 +21140,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931695"
-    },
     {
      "data": "2026-12-14",
      "hora": "22:00",
@@ -21660,42 +21308,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "O Amor Não Tira Férias (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Metropolitano Barra",
-   "endereco": "Av. Abelardo Bueno 1300",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931879"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 36.48,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Holiday. Direção de Nancy Meyers. Estados Unidos, 2006, 138 min.",
-   "sinopse_en": "Original title: The Holiday. Directed by Nancy Meyers. United States, 2006, 138 min.",
-   "sinopse_es": "Título original: The Holiday. Dirección de Nancy Meyers. Estados Unidos, 2006, 138 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/o-amor-nao-tira-ferias-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1210-34530",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "O Nascimento De Cristo: Zero D.C",
    "areas": [
     "Cinema"
@@ -21706,11 +21318,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931704"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:00",
@@ -21753,19 +21360,14 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87806653"
-    },
-    {
      "data": "2026-12-16",
      "hora": "23:55",
      "compra": "https://checkout.ingresso.com/?sessionId=87931700"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 45,60 (preço da plataforma)",
-   "preco_min": 34.2,
+   "preco_texto": "R$ 45,60 (preço da plataforma)",
+   "preco_min": 45.6,
    "preco_max": 45.6,
    "gratis": false,
    "classificacao": "10 anos",
@@ -23020,42 +22622,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Behemoth! Uma Vida Composta Em Peças",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Village Mall",
-   "endereco": "Av. das Américas 3900",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87935014"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 86,63 (preço da plataforma)",
-   "preco_min": 86.63,
-   "preco_max": 86.63,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Behemoth!. Direção de Tony Gilroy. 2026, 127 min.",
-   "sinopse_en": "Original title: Behemoth!. Directed by Tony Gilroy. 2026, 127 min.",
-   "sinopse_es": "Título original: Behemoth!. Dirección de Tony Gilroy. 2026, 127 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/behemoth-uma-vida-composta-em-pecas?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1055-33218",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Duna - Parte 3",
    "areas": [
     "Cinema"
@@ -23478,11 +23044,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87806557"
-    },
-    {
      "data": "2026-12-16",
      "hora": "23:55",
      "compra": "https://checkout.ingresso.com/?sessionId=87935032"
@@ -23504,42 +23065,6 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-1055-33422",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Tudo Pode Ser Visto",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Village Mall",
-   "endereco": "Av. das Américas 3900",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87935012"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 86,63 (preço da plataforma)",
-   "preco_min": 86.63,
-   "preco_max": 86.63,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: You Can See Everything. Direção de Nathan Fielder, Lance Oppenheim. Estados Unidos, 2026, 174 min.",
-   "sinopse_en": "Original title: You Can See Everything. Directed by Nathan Fielder, Lance Oppenheim. United States, 2026, 174 min.",
-   "sinopse_es": "Título original: You Can See Everything. Dirección de Nathan Fielder, Lance Oppenheim. Estados Unidos, 2026, 174 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1055-34336",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -24776,19 +24301,14 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903735"
-    },
-    {
      "data": "2026-12-15",
      "hora": "20:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87903715"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
@@ -24816,16 +24336,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903685"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903748"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:00",
@@ -24863,8 +24373,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 59,27 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 41,04 a R$ 59,27 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 59.27,
    "gratis": false,
    "classificacao": "16 anos",
@@ -25077,19 +24587,14 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87904170"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87904062"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
@@ -25118,19 +24623,14 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903710"
-    },
-    {
      "data": "2026-12-15",
      "hora": "19:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87903812"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
@@ -25972,42 +25472,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "A Paixão De Cristo (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Bangu - Rio de Janeiro",
-   "endereco": "R. Fonseca 240",
-   "bairro": "Bangu",
-   "regiao": "Zona Oeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903455"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 38,76 (preço da plataforma)",
-   "preco_min": 38.76,
-   "preco_max": 38.76,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Passion of the Christ. Direção de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "sinopse_en": "Original title: The Passion of the Christ. Directed by Mel Gibson. United States, 2004, 133 min.",
-   "sinopse_es": "Título original: The Passion of the Christ. Dirección de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-502-33644",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "Camisas Negras",
    "areas": [
     "Cinema"
@@ -26193,11 +25657,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903474"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87903413"
@@ -26238,11 +25697,6 @@
    "bairro": "Bangu",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903740"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:00",
@@ -26289,11 +25743,6 @@
    "bairro": "Bangu",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903757"
-    },
     {
      "data": "2026-12-15",
      "hora": "21:00",
@@ -26439,11 +25888,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903716"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87903365"
     },
@@ -26571,11 +26015,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903714"
-    },
-    {
      "data": "2026-12-15",
      "hora": "21:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87903719"
@@ -26611,11 +26050,6 @@
    "bairro": "Bangu",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903464"
-    },
     {
      "data": "2026-12-15",
      "hora": "17:15",
@@ -27477,11 +26911,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906522"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87906584"
@@ -27503,8 +26932,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
@@ -27702,19 +27131,14 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906607"
-    },
-    {
      "data": "2026-12-15",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87906465"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "16 anos",
@@ -27743,11 +27167,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87944392"
-    },
-    {
      "data": "2026-12-15",
      "hora": "20:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87906641"
@@ -27759,8 +27178,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
@@ -28173,42 +27592,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "A Paixão De Cristo (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Ilha do Governador",
-   "endereco": "Avenida Maestro Paulo E Silva 400",
-   "bairro": "Ilha do Governador",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903851"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 34,20 (preço da plataforma)",
-   "preco_min": 34.2,
-   "preco_max": 34.2,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Passion of the Christ. Direção de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "sinopse_en": "Original title: The Passion of the Christ. Directed by Mel Gibson. United States, 2004, 133 min.",
-   "sinopse_es": "Título original: The Passion of the Christ. Dirección de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-830-33644",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "BTS World Tour 'Arirang' In Jakarta: Live Viewing",
    "areas": [
     "Cinema"
@@ -28470,11 +27853,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903253"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87903276"
@@ -28491,8 +27869,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 34.2,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "16 anos",
@@ -28592,19 +27970,14 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903370"
-    },
-    {
      "data": "2026-12-15",
      "hora": "20:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87903783"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 34.2,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
@@ -29447,11 +28820,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87905488"
-    },
-    {
      "data": "2026-12-15",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87905531"
@@ -29493,11 +28861,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87905510"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87905564"
@@ -29534,9 +28897,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 45,60 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 a R$ 43,32 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 45.6,
+   "preco_max": 43.32,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -29549,42 +28912,6 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-1281-29919",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Noite Ainda Mais Infeliz",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Parque Shopping Sulacap",
-   "endereco": "Av Marechal Fontenelle 3545",
-   "bairro": "Campo Dos Afonsos",
-   "regiao": "Zona Oeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87905532"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Violent Night 2. Direção de Tommy Wirkola. Estados Unidos, 2026, 110 min.",
-   "sinopse_en": "Original title: Violent Night 2. Directed by Tommy Wirkola. United States, 2026, 110 min.",
-   "sinopse_es": "Título original: Violent Night 2. Dirección de Tommy Wirkola. Estados Unidos, 2026, 110 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/noite-ainda-mais-infeliz?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1281-31536",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -29708,11 +29035,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87905464"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87905509"
     },
@@ -29809,11 +29131,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87905861"
-    },
-    {
      "data": "2026-12-15",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87905853"
@@ -29849,11 +29166,6 @@
    "bairro": "Campo Dos Afonsos",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87905490"
-    },
     {
      "data": "2026-12-15",
      "hora": "18:45",
@@ -30799,42 +30111,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Entrando Numa Grande Fria",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Recreio",
-   "endereco": "Av. das Américas 19019",
-   "bairro": "Recreio",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87907353"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 36.48,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Focker In-Law. Direção de John Hamburg. Estados Unidos, 2026, 105 min.",
-   "sinopse_en": "Original title: Focker In-Law. Directed by John Hamburg. United States, 2026, 105 min.",
-   "sinopse_es": "Título original: Focker In-Law. Dirección de John Hamburg. Estados Unidos, 2026, 105 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-398-30651",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -30845,11 +30121,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87907305"
-    },
     {
      "data": "2026-12-15",
      "hora": "16:00",
@@ -30862,8 +30133,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "16 anos",
@@ -31260,11 +30531,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87907429"
-    },
-    {
      "data": "2026-12-15",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87907471"
@@ -31515,16 +30781,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87907463"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87907454"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87907483"
@@ -31580,11 +30836,6 @@
    "bairro": "Irajá",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87907438"
-    },
     {
      "data": "2026-12-15",
      "hora": "20:30",
@@ -31657,11 +30908,6 @@
    "bairro": "Irajá",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87907479"
-    },
     {
      "data": "2026-12-15",
      "hora": "13:15",
@@ -31771,42 +31017,6 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-901-31318",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Psicopata Vitoriana",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Via Brasil",
-   "endereco": "Rua Itapera 500",
-   "bairro": "Irajá",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87907451"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Victorian Psycho. Direção de Zachary Wigon. Estados Unidos, Reino Unido, 2026, 90 min.",
-   "sinopse_en": "Original title: Victorian Psycho. Directed by Zachary Wigon. United States, United Kingdom, 2026, 90 min.",
-   "sinopse_es": "Título original: Victorian Psycho. Dirección de Zachary Wigon. Estados Unidos, Reino Unido, 2026, 90 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/psicopata-vitoriana?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-901-32252",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -32746,11 +31956,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87899493"
-    },
-    {
      "data": "2026-12-15",
      "hora": "19:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87899413"
@@ -32772,42 +31977,6 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-1493-30651",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinépolis Rio Design Barra",
-   "endereco": "Avenida das Américas 7777",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87899412"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 88,91 (preço da plataforma)",
-   "preco_min": 88.91,
-   "preco_max": 88.91,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Spider-Man: A New Brand New Day. Direção de Destin Daniel Cretton. Estados Unidos, 2025, 151 min.",
-   "sinopse_en": "Original title: Spider-Man: A New Brand New Day. Directed by Destin Daniel Cretton. United States, 2025, 151 min.",
-   "sinopse_es": "Título original: Spider-Man: A New Brand New Day. Dirección de Destin Daniel Cretton. Estados Unidos, 2025, 151 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/homem-aranha-um-novo-novo-dia-versao-estendida?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1493-34541",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -33337,11 +32506,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:55",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929367"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87929374"
@@ -33475,11 +32639,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929372"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87929376"
@@ -33501,8 +32660,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 60,41 (preço da plataforma)",
-   "preco_min": 19.38,
+   "preco_texto": "R$ 60,41 (preço da plataforma)",
+   "preco_min": 60.41,
    "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
@@ -33944,11 +33103,6 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87929375"
     },
     {
-     "data": "2026-12-15",
-     "hora": "18:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929397"
-    },
-    {
      "data": "2026-12-16",
      "hora": "15:55",
      "compra": "https://checkout.ingresso.com/?sessionId=87929390"
@@ -33990,11 +33144,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929368"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87929371"
@@ -34011,8 +33160,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 60,41 (preço da plataforma)",
-   "preco_min": 19.38,
+   "preco_texto": "R$ 60,41 (preço da plataforma)",
+   "preco_min": 60.41,
    "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
@@ -34112,11 +33261,6 @@
    "bairro": "Gávea",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929365"
-    },
     {
      "data": "2026-12-15",
      "hora": "20:30",
@@ -34567,11 +33711,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87913997"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87914175"
@@ -34583,8 +33722,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 39,90 (preço da plataforma)",
-   "preco_min": 19.38,
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
+   "preco_min": 39.9,
    "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
@@ -34990,11 +34129,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87911680"
-    },
-    {
      "data": "2026-12-15",
      "hora": "21:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87911705"
@@ -35076,11 +34210,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87911679"
-    },
     {
      "data": "2026-12-15",
      "hora": "19:20",
@@ -35281,78 +34410,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Mulheres Diabólicas",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Estação Claro Rio",
-   "endereco": "R. Voluntários da Pátria 35",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87888406"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 19,38 (preço da plataforma)",
-   "preco_min": 19.38,
-   "preco_max": 19.38,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: La cérémonie. Direção de Claude Chabrol. França, 1995, 111 min.",
-   "sinopse_en": "Original title: La cérémonie. Directed by Claude Chabrol. France, 1995, 111 min.",
-   "sinopse_es": "Título original: La cérémonie. Dirección de Claude Chabrol. Francia, 1995, 111 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/mulheres-diabolicas?city=rio-de-janeiro",
-   "link_espaco": "https://www.grupoestacao.com.br/",
-   "automatica": true,
-   "id": "2026-12-10-cine-34-19160",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Natal Sangrento",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Estação Claro Rio",
-   "endereco": "R. Voluntários da Pátria 35",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "23:59",
-     "compra": "https://checkout.ingresso.com/?sessionId=87804337"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 22,80 (preço da plataforma)",
-   "preco_min": 22.8,
-   "preco_max": 22.8,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Deadly Night. Direção de Charles E. Sellier Jr.. Estados Unidos, 1984, 95 min.",
-   "sinopse_en": "Original title: Deadly Night. Directed by Charles E. Sellier Jr.. United States, 1984, 95 min.",
-   "sinopse_es": "Título original: Deadly Night. Dirección de Charles E. Sellier Jr.. Estados Unidos, 1984, 95 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/natal-sangrento?city=rio-de-janeiro",
-   "link_espaco": "https://www.grupoestacao.com.br/",
-   "automatica": true,
-   "id": "2026-12-10-cine-34-34425",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "O Ser Querido",
    "areas": [
     "Cinema"
@@ -35363,11 +34420,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87911681"
-    },
     {
      "data": "2026-12-15",
      "hora": "15:10",
@@ -35615,11 +34667,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87911694"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87911682"
@@ -35863,11 +34910,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924436"
-    },
-    {
      "data": "2026-12-15",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87924427"
@@ -36054,42 +35096,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Eu Sou O Rocky",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Fashion Mall",
-   "endereco": "Estrada da Gávea 899",
-   "bairro": "São Conrado",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924435"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 82,07 (preço da plataforma)",
-   "preco_min": 82.07,
-   "preco_max": 82.07,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: I Play Rocky. Direção de Peter Farrelly. Estados Unidos, 2026, 128 min.",
-   "sinopse_en": "Original title: I Play Rocky. Directed by Peter Farrelly. United States, 2026, 128 min.",
-   "sinopse_es": "Título original: I Play Rocky. Dirección de Peter Farrelly. Estados Unidos, 2026, 128 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-505-32254",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -36248,11 +35254,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87946572"
-    },
-    {
      "data": "2026-12-15",
      "hora": "16:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87946571"
@@ -36366,20 +35367,15 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924492"
-    },
-    {
      "data": "2026-12-15",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87924458"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 82,07 a R$ 84,35 (preço da plataforma)",
+   "preco_texto": "R$ 82,07 (preço da plataforma)",
    "preco_min": 82.07,
-   "preco_max": 84.35,
+   "preco_max": 82.07,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -36980,42 +35976,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "O Ser Querido",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Leblon (rua)",
-   "endereco": "Avenida Ataulfo de Paiva 391",
-   "bairro": "Leblon",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87945524"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 93,47 (preço da plataforma)",
-   "preco_min": 93.47,
-   "preco_max": 93.47,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: El ser querido. Direção de Rodrigo Sorogoyen. Espanha, França, 2026, 135 min.",
-   "sinopse_en": "Original title: El ser querido. Directed by Rodrigo Sorogoyen. Spain, France, 2026, 135 min.",
-   "sinopse_es": "Título original: El ser querido. Dirección de Rodrigo Sorogoyen. España, Francia, 2026, 135 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/o-ser-querido?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1575-34395",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Tudo Pode Ser Visto",
    "areas": [
     "Cinema"
@@ -37026,16 +35986,6 @@
    "bairro": "Leblon",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924838"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "20:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925753"
-    },
     {
      "data": "2026-12-15",
      "hora": "16:35",
@@ -37677,42 +36627,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Madureira",
-   "endereco": "Estrada do Portela 222",
-   "bairro": "Madureira",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87927464"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 45,60 (preço da plataforma)",
-   "preco_min": 45.6,
-   "preco_max": 45.6,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Spider-Man: A New Brand New Day. Direção de Destin Daniel Cretton. Estados Unidos, 2025, 151 min.",
-   "sinopse_en": "Original title: Spider-Man: A New Brand New Day. Directed by Destin Daniel Cretton. United States, 2025, 151 min.",
-   "sinopse_es": "Título original: Spider-Man: A New Brand New Day. Dirección de Destin Daniel Cretton. Estados Unidos, 2025, 151 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/homem-aranha-um-novo-novo-dia-versao-estendida?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1100-34541",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -37723,11 +36637,6 @@
    "bairro": "Madureira",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87927340"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:00",
@@ -37931,11 +36840,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87927647"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87927793"
@@ -37987,20 +36891,15 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87804835"
-    },
-    {
      "data": "2026-12-19",
      "hora": "11:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87878318"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 47.88,
+   "preco_max": 38.76,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -38013,7 +36912,7 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-1100-33422",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -38027,11 +36926,6 @@
    "bairro": "Madureira",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87927345"
-    },
     {
      "data": "2026-12-15",
      "hora": "21:20",
@@ -39159,11 +38053,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87930622"
-    },
-    {
      "data": "2026-12-15",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87930603"
@@ -39189,42 +38078,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Nova América",
-   "endereco": "Av.Pastor Martin Luther King Jr 126",
-   "bairro": "Del Castilho",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924876"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 59,27 (preço da plataforma)",
-   "preco_min": 59.27,
-   "preco_max": 59.27,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Spider-Man: A New Brand New Day. Direção de Destin Daniel Cretton. Estados Unidos, 2025, 151 min.",
-   "sinopse_en": "Original title: Spider-Man: A New Brand New Day. Directed by Destin Daniel Cretton. United States, 2025, 151 min.",
-   "sinopse_es": "Título original: Spider-Man: A New Brand New Day. Dirección de Destin Daniel Cretton. Estados Unidos, 2025, 151 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/homem-aranha-um-novo-novo-dia-versao-estendida?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-14-34541",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -39235,16 +38088,6 @@
    "bairro": "Del Castilho",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924909"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "20:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924870"
-    },
     {
      "data": "2026-12-15",
      "hora": "13:30",
@@ -39498,11 +38341,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924880"
-    },
-    {
      "data": "2026-12-15",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87926540"
@@ -39548,11 +38386,6 @@
    "bairro": "Del Castilho",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87805246"
-    },
     {
      "data": "2026-12-15",
      "hora": "13:30",
@@ -39625,16 +38458,6 @@
    "bairro": "Del Castilho",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924910"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924904"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:40",
@@ -40911,20 +39734,15 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928385"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87935614"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 72,95 a R$ 88,91 (preço da plataforma)",
+   "preco_texto": "R$ 72,95 (preço da plataforma)",
    "preco_min": 72.95,
-   "preco_max": 88.91,
+   "preco_max": 72.95,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -40937,43 +39755,7 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-2-30651",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Eu Sou O Rocky",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex RioSul",
-   "endereco": "Av. Lauro Sodré 445",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928401"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 88,91 (preço da plataforma)",
-   "preco_min": 88.91,
-   "preco_max": 88.91,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: I Play Rocky. Direção de Peter Farrelly. Estados Unidos, 2026, 128 min.",
-   "sinopse_en": "Original title: I Play Rocky. Directed by Peter Farrelly. United States, 2026, 128 min.",
-   "sinopse_es": "Título original: I Play Rocky. Dirección de Peter Farrelly. Estados Unidos, 2026, 128 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-2-32254",
-   "faixa": "acima80",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -40988,24 +39770,14 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928379"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928409"
-    },
-    {
      "data": "2026-12-15",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87928398"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 72,95 a R$ 88,91 (preço da plataforma)",
-   "preco_min": 72.95,
+   "preco_texto": "R$ 88,91 (preço da plataforma)",
+   "preco_min": 88.91,
    "preco_max": 88.91,
    "gratis": false,
    "classificacao": "16 anos",
@@ -41020,42 +39792,6 @@
    "automatica": true,
    "id": "2026-12-10-cine-2-29919",
    "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "LINKIN PARK: UNSHATTER",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex RioSul",
-   "endereco": "Av. Lauro Sodré 445",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936711"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 72,95 (preço da plataforma)",
-   "preco_min": 72.95,
-   "preco_max": 72.95,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Joe Hahn. Estados Unidos, 2026, 110 min.",
-   "sinopse_en": "Directed by Joe Hahn. United States, 2026, 110 min.",
-   "sinopse_es": "Dirección de Joe Hahn. Estados Unidos, 2026, 110 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/linkin-park-unshatter?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-2-33361",
-   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -41220,11 +39956,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928381"
-    },
     {
      "data": "2026-12-15",
      "hora": "13:15",
@@ -42255,11 +40986,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923743"
-    },
-    {
      "data": "2026-12-15",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87923368"
@@ -42281,42 +41007,6 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-9-34268",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Diário De Uma Paixão (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Shopping Boulevard RJ",
-   "endereco": "R. Barao de Sao Francisco 236",
-   "bairro": "Vila Isabel",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87807341"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 57 (preço da plataforma)",
-   "preco_min": 57.0,
-   "preco_max": 57.0,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Notebook. Direção de Nick Cassavetes. Estados Unidos, 2004, 124 min.",
-   "sinopse_en": "Original title: The Notebook. Directed by Nick Cassavetes. United States, 2004, 124 min.",
-   "sinopse_es": "Título original: The Notebook. Dirección de Nick Cassavetes. Estados Unidos, 2004, 124 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/diario-de-uma-paixao-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-9-34528",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -42513,11 +41203,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923339"
-    },
-    {
      "data": "2026-12-15",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87923441"
@@ -42666,11 +41351,6 @@
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923357"
-    },
     {
      "data": "2026-12-15",
      "hora": "16:30",
@@ -42977,11 +41657,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923710"
-    },
-    {
      "data": "2026-12-15",
      "hora": "19:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87942593"
@@ -43018,20 +41693,15 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87805152"
-    },
-    {
      "data": "2026-12-19",
      "hora": "11:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87877346"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 47,88 a R$ 57 (preço da plataforma)",
+   "preco_texto": "R$ 47,88 (preço da plataforma)",
    "preco_min": 47.88,
-   "preco_max": 57.0,
+   "preco_max": 47.88,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -43058,11 +41728,6 @@
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923758"
-    },
     {
      "data": "2026-12-15",
      "hora": "13:45",
@@ -44102,19 +42767,14 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87930675"
-    },
-    {
      "data": "2026-12-15",
      "hora": "17:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87930761"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 93,47 a R$ 109,43 (preço da plataforma)",
-   "preco_min": 93.47,
+   "preco_texto": "R$ 109,43 (preço da plataforma)",
+   "preco_min": 109.43,
    "preco_max": 109.43,
    "gratis": false,
    "classificacao": "14 anos",
@@ -44283,42 +42943,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Eu Sou O Rocky",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Shopping Leblon",
-   "endereco": "Av. Afrânio de Melo Franco 290",
-   "bairro": "Leblon",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87930077"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 109,43 (preço da plataforma)",
-   "preco_min": 109.43,
-   "preco_max": 109.43,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: I Play Rocky. Direção de Peter Farrelly. Estados Unidos, 2026, 128 min.",
-   "sinopse_en": "Original title: I Play Rocky. Directed by Peter Farrelly. United States, 2026, 128 min.",
-   "sinopse_es": "Título original: I Play Rocky. Dirección de Peter Farrelly. Estados Unidos, 2026, 128 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-423-32254",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -44329,11 +42953,6 @@
    "bairro": "Leblon",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87930054"
-    },
     {
      "data": "2026-12-15",
      "hora": "20:30",
@@ -44451,11 +43070,6 @@
    "bairro": "Leblon",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87930061"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:20",
@@ -45116,42 +43730,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Eu Sou O Rocky",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex São Luiz",
-   "endereco": "R. do Catete 311",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87926693"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 63,83 (preço da plataforma)",
-   "preco_min": 63.83,
-   "preco_max": 63.83,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: I Play Rocky. Direção de Peter Farrelly. Estados Unidos, 2026, 128 min.",
-   "sinopse_en": "Original title: I Play Rocky. Directed by Peter Farrelly. United States, 2026, 128 min.",
-   "sinopse_es": "Título original: I Play Rocky. Dirección de Peter Farrelly. Estados Unidos, 2026, 128 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-18-32254",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Feito Pipa",
    "areas": [
     "Cinema"
@@ -45198,11 +43776,6 @@
    "bairro": "Catete",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87926667"
-    },
     {
      "data": "2026-12-15",
      "hora": "15:30",
@@ -45463,11 +44036,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87926582"
-    },
-    {
      "data": "2026-12-15",
      "hora": "16:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87926583"
@@ -45503,11 +44071,6 @@
    "bairro": "Catete",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87926759"
-    },
     {
      "data": "2026-12-15",
      "hora": "21:20",
@@ -46128,11 +44691,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87930764"
-    },
-    {
      "data": "2026-12-15",
      "hora": "18:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87930626"
@@ -46411,16 +44969,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925074"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925502"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87925487"
@@ -46652,42 +45200,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Shrek (25º Aniversário)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Tijuca",
-   "endereco": "Av Maracanã 987",
-   "bairro": "Tijuca",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87804609"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 63,83 (preço da plataforma)",
-   "preco_min": 63.83,
-   "preco_max": 63.83,
-   "gratis": false,
-   "classificacao": "10 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Shrek (25th Anniversary). Direção de Andrew Adamson, Vicky Jenson. Estados Unidos, 2001, 90 min.",
-   "sinopse_en": "Original title: Shrek (25th Anniversary). Directed by Andrew Adamson, Vicky Jenson. United States, 2001, 90 min.",
-   "sinopse_es": "Título original: Shrek (25th Anniversary). Dirección de Andrew Adamson, Vicky Jenson. Estados Unidos, 2001, 90 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-512-33422",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Tudo Pode Ser Visto",
    "areas": [
     "Cinema"
@@ -46698,11 +45210,6 @@
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925476"
-    },
     {
      "data": "2026-12-15",
      "hora": "13:35",
@@ -46739,16 +45246,6 @@
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925436"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925084"
-    },
     {
      "data": "2026-12-15",
      "hora": "21:20",
@@ -47742,11 +46239,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924356"
-    },
-    {
      "data": "2026-12-15",
      "hora": "17:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87924408"
@@ -47804,78 +46296,6 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-1273-34380",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Behemoth! Uma Vida Composta Em Peças",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Via Parque",
-   "endereco": "Avenida Ayrton Senna 3000",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87930653"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 54,72 (preço da plataforma)",
-   "preco_min": 54.72,
-   "preco_max": 54.72,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Behemoth!. Direção de Tony Gilroy. 2026, 127 min.",
-   "sinopse_en": "Original title: Behemoth!. Directed by Tony Gilroy. 2026, 127 min.",
-   "sinopse_es": "Título original: Behemoth!. Dirección de Tony Gilroy. 2026, 127 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/behemoth-uma-vida-composta-em-pecas?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1273-33218",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Diário De Uma Paixão (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Via Parque",
-   "endereco": "Avenida Ayrton Senna 3000",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87807688"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 45,60 (preço da plataforma)",
-   "preco_min": 45.6,
-   "preco_max": 45.6,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Notebook. Direção de Nick Cassavetes. Estados Unidos, 2004, 124 min.",
-   "sinopse_en": "Original title: The Notebook. Directed by Nick Cassavetes. United States, 2004, 124 min.",
-   "sinopse_es": "Título original: The Notebook. Dirección de Nick Cassavetes. Estados Unidos, 2004, 124 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/diario-de-uma-paixao-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1273-34528",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -48128,11 +46548,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924364"
-    },
-    {
      "data": "2026-12-15",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87924506"
@@ -48169,11 +46584,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924494"
-    },
-    {
      "data": "2026-12-15",
      "hora": "17:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87924407"
@@ -48185,8 +46595,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 a R$ 52,44 (preço da plataforma)",
-   "preco_min": 45.6,
+   "preco_texto": "R$ 52,44 (preço da plataforma)",
+   "preco_min": 52.44,
    "preco_max": 52.44,
    "gratis": false,
    "classificacao": "16 anos",
@@ -48405,11 +46815,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924398"
-    },
     {
      "data": "2026-12-15",
      "hora": "20:20",
@@ -49728,11 +48133,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923572"
-    },
-    {
      "data": "2026-12-15",
      "hora": "17:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87923634"
@@ -49773,11 +48173,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923793"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:20",
@@ -49981,11 +48376,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923561"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87923568"
@@ -50032,11 +48422,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87804704"
-    },
-    {
      "data": "2026-12-15",
      "hora": "13:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87923093"
@@ -50072,11 +48457,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923625"
-    },
     {
      "data": "2026-12-15",
      "hora": "15:10",
@@ -51138,11 +49518,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "20:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87897503"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "22:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87897758"
     },
@@ -51275,11 +49650,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892067"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87891951"
@@ -51291,8 +49661,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 28,50 a R$ 38,76 (preço da plataforma)",
-   "preco_min": 28.5,
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
+   "preco_min": 38.76,
    "preco_max": 38.76,
    "gratis": false,
    "classificacao": "12 anos",
@@ -51320,16 +49690,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87891956"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87891967"
-    },
     {
      "data": "2026-12-14",
      "hora": "22:05",
@@ -51544,11 +49904,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87897562"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87897839"
@@ -51565,8 +49920,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 28,50 a R$ 38,76 (preço da plataforma)",
-   "preco_min": 28.5,
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
+   "preco_min": 38.76,
    "preco_max": 38.76,
    "gratis": false,
    "classificacao": "14 anos",
@@ -51594,11 +49949,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892071"
-    },
     {
      "data": "2026-12-14",
      "hora": "22:00",
@@ -51660,11 +50010,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892104"
-    },
     {
      "data": "2026-12-14",
      "hora": "21:30",
@@ -51763,19 +50108,14 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87897604"
-    },
-    {
      "data": "2026-12-15",
      "hora": "15:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87897780"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 28,50 a R$ 38,76 (preço da plataforma)",
-   "preco_min": 28.5,
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
+   "preco_min": 38.76,
    "preco_max": 38.76,
    "gratis": false,
    "classificacao": "10 anos",
@@ -51804,16 +50144,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892069"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892079"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87891929"
@@ -51830,8 +50160,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 28,50 a R$ 38,76 (preço da plataforma)",
-   "preco_min": 28.5,
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
+   "preco_min": 38.76,
    "preco_max": 38.76,
    "gratis": false,
    "classificacao": "18 anos",
@@ -52657,42 +50987,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Behemoth! Uma Vida Composta Em Peças",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI New York City Center",
-   "endereco": "Av. das Américas 5000",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87897520"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 75,23 (preço da plataforma)",
-   "preco_min": 75.23,
-   "preco_max": 75.23,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Behemoth!. Direção de Tony Gilroy. 2026, 127 min.",
-   "sinopse_en": "Original title: Behemoth!. Directed by Tony Gilroy. 2026, 127 min.",
-   "sinopse_es": "Título original: Behemoth!. Dirección de Tony Gilroy. 2026, 127 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/behemoth-uma-vida-composta-em-pecas?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-25-33218",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Duna - Parte 3",
    "areas": [
     "Cinema"
@@ -53021,11 +51315,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895840"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87895316"
     },
@@ -53075,11 +51364,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895190"
-    },
     {
      "data": "2026-12-14",
      "hora": "22:00",
@@ -53152,11 +51436,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895526"
-    },
-    {
      "data": "2026-12-15",
      "hora": "21:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87895514"
@@ -53228,16 +51507,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87949370"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895882"
-    },
     {
      "data": "2026-12-14",
      "hora": "21:40",
@@ -53340,19 +51609,14 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87949360"
-    },
-    {
      "data": "2026-12-15",
      "hora": "19:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87949378"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 33,06 a R$ 43,32 (preço da plataforma)",
-   "preco_min": 33.06,
+   "preco_texto": "R$ 43,32 (preço da plataforma)",
+   "preco_min": 43.32,
    "preco_max": 43.32,
    "gratis": false,
    "classificacao": "16 anos",
@@ -53565,11 +51829,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87897833"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87897453"
     },
@@ -53619,16 +51878,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895879"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895872"
-    },
     {
      "data": "2026-12-14",
      "hora": "21:30",
@@ -55020,11 +53269,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "20:55",
-     "compra": "https://checkout.ingresso.com/?sessionId=87921058"
-    },
-    {
      "data": "2026-12-15",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87920980"
@@ -55038,16 +53282,11 @@
      "data": "2026-12-16",
      "hora": "18:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87920981"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87921079"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 31,92 a R$ 34,20 (preço da plataforma)",
-   "preco_min": 31.92,
+   "preco_texto": "R$ 34,20 (preço da plataforma)",
+   "preco_min": 34.2,
    "preco_max": 34.2,
    "gratis": false,
    "classificacao": "16 anos",
@@ -55228,11 +53467,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87921478"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87920994"
@@ -55254,8 +53488,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 28,50 a R$ 34,20 (preço da plataforma)",
-   "preco_min": 28.5,
+   "preco_texto": "R$ 34,20 (preço da plataforma)",
+   "preco_min": 34.2,
    "preco_max": 34.2,
    "gratis": false,
    "classificacao": "14 anos",
@@ -55329,42 +53563,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Pecadora",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI Park Campo Grande",
-   "endereco": "Estrada do Monteiro 1200",
-   "bairro": "Campo Grande",
-   "regiao": "Zona Oeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87921367"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 28,50 (preço da plataforma)",
-   "preco_min": 28.5,
-   "preco_max": 28.5,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Dainara Toffoli. Brasil, 2026, 113 min.",
-   "sinopse_en": "Directed by Dainara Toffoli. Brazil, 2026, 113 min.",
-   "sinopse_es": "Dirección de Dainara Toffoli. Brasil, 2026, 113 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/pecadora?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1062-31318",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "Verão Da Lata",
    "areas": [
     "Cinema"
@@ -55375,11 +53573,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87920974"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:15",
@@ -55402,8 +53595,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 28,50 a R$ 34,20 (preço da plataforma)",
-   "preco_min": 28.5,
+   "preco_texto": "R$ 34,20 (preço da plataforma)",
+   "preco_min": 34.2,
    "preco_max": 34.2,
    "gratis": false,
    "classificacao": "18 anos",
@@ -56032,47 +54225,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI Park Jacarepagua",
-   "endereco": "Estrada de Jacarepagua 6069",
-   "bairro": "Jacarepaguá",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87891781"
-    },
-    {
-     "data": "2026-12-14",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87891051"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 51,30 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 51.3,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
-   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1563-29919",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Noite Ainda Mais Infeliz",
    "areas": [
     "Cinema"
@@ -56228,11 +54380,6 @@
    "sessoes": [
     {
      "data": "2026-12-14",
-     "hora": "19:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87891308"
-    },
-    {
-     "data": "2026-12-14",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87891311"
     },
@@ -56308,11 +54455,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-14",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87949100"
-    },
-    {
      "data": "2026-12-15",
      "hora": "14:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87949099"
@@ -56324,8 +54466,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 51,30 a R$ 52,44 (preço da plataforma)",
-   "preco_min": 51.3,
+   "preco_texto": "R$ 52,44 (preço da plataforma)",
+   "preco_min": 52.44,
    "preco_max": 52.44,
    "gratis": false,
    "classificacao": "10 anos",
@@ -56353,11 +54495,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-14",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87891758"
-    },
     {
      "data": "2026-12-14",
      "hora": "22:15",

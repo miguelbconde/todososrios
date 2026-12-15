@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-14 22:15 UTC",
- "segundos": 197,
+ "feito_em": "2026-12-15 00:29 UTC",
+ "segundos": 202,
  "fontes": [
   {
    "ids": [
@@ -78,9 +78,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 11 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 45103,
+   "caracteres": 51020,
    "url_final": "https://www.gov.br/arquivonacional/pt-br",
    "paginas": [
     "https://www.gov.br/arquivonacional/pt-br",
@@ -88,6 +88,7 @@
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/atendimento-1",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/bases-de-dados-e-instrumentos-de-pesquisa",
+    "https://www.gov.br/arquivonacional/pt-br/acesso-a-informacao/institucional/acervo",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/satisfacao",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/reproducao-de-documentos-e-emissao-de-certidoes",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos",
@@ -95,7 +96,7 @@
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/orientacao-tecnica-1",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/legislacao"
    ],
-   "mencoes_de_data": 72,
+   "mencoes_de_data": 77,
    "situacao": "coletada",
    "arquivo": "F005.txt"
   },
@@ -129,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30426,
+   "caracteres": 30400,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -202,7 +203,7 @@
    "degraus": [
     "texto de 19 página(s)"
    ],
-   "caracteres": 49252,
+   "caracteres": 49362,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -225,7 +226,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 153,
+   "mencoes_de_data": 162,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -243,7 +244,7 @@
     "feed (15 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 71373,
+   "caracteres": 71352,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
@@ -260,7 +261,7 @@
     "https://www.correios.com.br/enviar/precisa-de-ajuda/guia-de-enderecamento/guia-de-enderecamento",
     "https://www.correios.com.br/enviar/precisa-de-ajuda/correios-de-a-a-z"
    ],
-   "mencoes_de_data": 56,
+   "mencoes_de_data": 55,
    "situacao": "coletada",
    "arquivo": "F020.txt"
   },
@@ -336,7 +337,7 @@
     "feed (10 itens)",
     "texto de 12 página(s)"
    ],
-   "caracteres": 36065,
+   "caracteres": 35993,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -554,9 +555,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 10 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 27661,
+   "caracteres": 29543,
    "url_final": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
    "paginas": [
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
@@ -565,12 +566,14 @@
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/programa-de-gestao-e-desempenho-do-ibram",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades",
+    "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-ao-cidadao.pdf/view",
+    "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/concessoes-de-recursos-financeiros-ou-renuncias-de-receitas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/governanca",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/receitas-e-despesas/quadro-de-detalhamento-de-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/museu-regional-de-caete/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias/escultura-de-auguste-rodin-volta-a-ser-exibida-no-museu-nacional-de-belas-artes"
    ],
-   "mencoes_de_data": 51,
+   "mencoes_de_data": 61,
    "situacao": "coletada",
    "arquivo": "F045.txt"
   },
@@ -583,9 +586,21 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 5 página(s)"
+   ],
+   "caracteres": 15728,
+   "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
+   "paginas": [
+    "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
+    "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial",
+    "https://www.gov.br/iphan/pt-br/assuntos/programa-conviver",
+    "https://www.gov.br/iphan/pt-br/acesso-a-informacao/acoes-e-programas",
+    "https://www.gov.br/iphan/pt-br/composicao"
+   ],
+   "mencoes_de_data": 19,
+   "situacao": "coletada",
+   "arquivo": "F046.txt"
   },
   {
    "ids": [
@@ -596,9 +611,28 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error timed out>"
+   "degraus": [
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 31893,
+   "url_final": "https://www.realgabinete.com.br",
+   "paginas": [
+    "https://www.realgabinete.com.br",
+    "https://www.realgabinete.com.br/Agenda",
+    "https://www.realgabinete.com.br/O-RGPL/Associe-se",
+    "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Sobre-o-Real-Gabinete/Historia",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Breve-Cronologia",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Presidentes",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Cooperadores",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Estatuto-Social",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
+   ],
+   "mencoes_de_data": 17,
+   "situacao": "coletada",
+   "arquivo": "F049.txt"
   },
   {
    "ids": [
@@ -836,12 +870,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 3255,
+   "caracteres": 3081,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 70,
+   "mencoes_de_data": 66,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -1209,7 +1243,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 37515,
+   "caracteres": 37434,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1227,7 +1261,7 @@
     "https://grupoestacao.com.br/filme/shrek-25o-aniversario/",
     "https://grupoestacao.com.br/filme/a-ultima-praia/"
    ],
-   "mencoes_de_data": 134,
+   "mencoes_de_data": 131,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1276,9 +1310,20 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 4 página(s)"
+   ],
+   "caracteres": 6187,
+   "url_final": "https://www.gov.br/jbrj/pt-br",
+   "paginas": [
+    "https://www.gov.br/jbrj/pt-br",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
+    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
+   ],
+   "mencoes_de_data": 16,
+   "situacao": "coletada",
+   "arquivo": "F093.txt"
   },
   {
    "ids": [
@@ -1790,7 +1835,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 25821,
+   "caracteres": 25982,
    "url_final": "https://farmasiarena.com.br",
    "paginas": [
     "https://farmasiarena.com.br",
@@ -1799,7 +1844,7 @@
     "https://farmasiarena.com.br/eventos-esportivos/",
     "https://farmasiarena.com.br/proximos-eventos/"
    ],
-   "mencoes_de_data": 10,
+   "mencoes_de_data": 13,
    "situacao": "coletada",
    "arquivo": "F134.txt"
   },
@@ -1817,7 +1862,7 @@
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 16333,
+   "caracteres": 16034,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -1844,7 +1889,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 19000,
+   "caracteres": 19058,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -2064,7 +2109,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 44953,
+   "caracteres": 45007,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2334,7 +2379,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5294,
+   "caracteres": 5279,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
