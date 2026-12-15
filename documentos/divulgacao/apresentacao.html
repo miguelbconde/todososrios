@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Todos os Rios — apresentação</title>
+<style>
+@font-face{font-family:'Gabarito';font-weight:400 900;src:url(Gabarito.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:100 900;src:url(Inter.woff2) format('woff2')}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff;color:#111}
+body{font-family:Inter,system-ui,sans-serif;font-size:14.5px;line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:22mm 20mm 18mm;position:relative;overflow:hidden;page-break-after:always;display:flex;flex-direction:column}
+.page:last-child{page-break-after:auto}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#5c5c5c;margin-bottom:14mm}
+.mini{font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:17px;letter-spacing:-.045em;color:#111;display:flex;gap:4px;line-height:1}
+.mini .r{color:#d97706;display:inline-flex;flex-direction:column}
+.mini svg{width:26px;height:5px;margin-top:2px}
+.foot{margin-top:auto;display:flex;justify-content:space-between;font-size:11px;color:#5c5c5c;border-top:1px solid #dcdcdc;padding-top:8px}
+h1,h2,h3{font-family:Gabarito,Inter,sans-serif;font-weight:800;letter-spacing:-.03em;margin:0}
+h2{font-size:40px;line-height:1.02;margin-bottom:8mm}
+h3{font-size:18px;letter-spacing:-.015em;margin-bottom:4px}
+.kicker{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#5c5c5c;margin-bottom:3mm}
+p{margin:0 0 3.2mm}
+.lead{font-size:17px;line-height:1.5}
+.bar{display:inline-block;width:46px;height:6px;background:#ffc83d;border-radius:3px;margin-bottom:5mm}
+.small{font-size:12px;color:#5c5c5c;line-height:1.45}
+/* capa */
+.capa{padding:0}
+.capa .inner{padding:24mm 20mm 18mm;display:flex;flex-direction:column;height:100%}
+.marca{font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:92px;letter-spacing:-.05em;line-height:.9}
+.marca .r{color:#d97706;display:inline-block}
+.marca svg{display:block;width:176px;height:26px;margin-top:6px}
+.capa .sub{font-family:Gabarito,Inter,sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;margin-top:9mm}
+.amarelo{background:#ffc83d;border-radius:26px;padding:12mm 12mm 11mm;margin-top:auto}
+.amarelo .big{font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:40px;line-height:1.02;letter-spacing:-.035em}
+.amarelo p{font-size:16px;margin:5mm 0 0;max-width:120mm}
+.capa .base{display:flex;justify-content:space-between;align-items:flex-end;margin-top:10mm}
+.qr{width:34mm;height:34mm;padding:3.5mm;border:2px solid #111;border-radius:14px}
+.qr img{width:100%;height:100%;display:block}
+/* números */
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:2px solid #111;margin-top:4mm}
+.num{padding:5mm 0 4.5mm;border-bottom:1px solid #dcdcdc}
+.num:nth-child(odd){padding-right:8mm;border-right:1px solid #dcdcdc}
+.num:nth-child(even){padding-left:8mm}
+.num b{display:block;font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:44px;line-height:1;letter-spacing:-.04em}
+.num span{font-size:13.5px;color:#333}
+/* princípios */
+.princ{display:flex;flex-direction:column;gap:7mm}
+.pr{display:grid;grid-template-columns:16mm 1fr;gap:4mm}
+.pr .n{font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:40px;line-height:.95;color:#111}
+.nome{background:#f5f5f5;border-radius:18px;padding:7mm 8mm;margin-top:auto;margin-bottom:6mm}
+.nome p:last-child{margin:0}
+/* território */
+.chart{margin:3mm 0 6mm}
+.row{display:grid;grid-template-columns:32mm 1fr 14mm;align-items:center;gap:4mm;margin:2.6mm 0}
+.row .lab{font-size:13.5px;font-weight:600}
+.row .track{height:9mm;background:#f5f5f5;border-radius:5px;overflow:hidden}
+.row .fill{height:100%;background:#ffc83d;border-radius:5px}
+.row .v{font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:18px;text-align:right}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9mm}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl td{padding:1.8mm 0;border-bottom:1px solid #dcdcdc}
+.tbl td:last-child{text-align:right;font-weight:700}
+/* como funciona */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6mm 9mm;margin-bottom:8mm}
+.step{border-top:2px solid #111;padding-top:3mm}
+.step .k{font-size:11px;font-weight:700;letter-spacing:.08em;color:#5c5c5c}
+.formatos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3mm 9mm;font-size:13.5px}
+.fmt{display:flex;gap:3mm}
+.fmt b{white-space:nowrap}
+.pill{display:inline-block;background:#111;color:#fff;font-weight:700;font-size:11.5px;padding:1.2mm 3mm;border-radius:99px;margin:0 1.5mm 1.5mm 0}
+.pill.o{background:#fff;color:#111;border:1.5px solid #111}
+/* ideias */
+.ideias{display:flex;flex-direction:column;gap:4.2mm}
+.ideia{display:grid;grid-template-columns:44mm 1fr;gap:5mm;border-top:1px solid #dcdcdc;padding-top:3mm}
+.ideia .q{font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:16px;line-height:1.15;letter-spacing:-.015em}
+.ideia p{margin:0;font-size:13.2px;line-height:1.48}
+.ideia .ref{font-size:11.5px;color:#5c5c5c;margin-top:1mm}
+.contato{background:#111;color:#fff;border-radius:18px;padding:7mm 8mm;margin-top:auto;display:grid;grid-template-columns:1fr auto;gap:6mm;align-items:center}
+.contato h3{color:#fff;font-size:20px}
+.contato p{margin:0;font-size:13px;line-height:1.55;color:#e8eaed}
+.contato .qr{border-color:#fff;background:#fff;width:28mm;height:28mm;padding:2.8mm}
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="page capa"><div class="inner">
+<div class="marca">todos os<br><span class="r">rios<svg viewBox="0 0 120 18" aria-hidden="true"><path d="M5 9 C23 2, 41 16, 60 9 S98 2, 115 9" fill="none" stroke="#2a8bd8" stroke-width="7" stroke-linecap="round"/></svg></span></div>
+<div class="sub">Agenda cultural aberta do Rio de Janeiro</div>
+<div class="amarelo">
+<div class="big">Tudo o que acontece na cidade, todo dia, num lugar só.</div>
+<p>Shows, rodas de samba, teatro, exposições, cinema, festas de rua e programação infantil, de Santa Cruz ao Leblon. De graça, sem cadastro e sem anúncio.</p>
+</div>
+<div class="base">
+<div>
+<div style="font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.03em">todososrios.com.br</div>
+<div class="small" style="margin-top:2mm">Apresentação · dezembro de 2026</div>
+</div>
+<div class="qr"><img src="qr-pt.svg" alt="QR code para todososrios.com.br"></div>
+</div>
+</div></section>
+
+<!-- 2 · O QUE É -->
+<section class="page">
+<div class="top"><div class="mini">todos os <span class="r">rios<svg viewBox="0 0 120 18"><path d="M5 9 C23 2, 41 16, 60 9 S98 2, 115 9" fill="none" stroke="#2a8bd8" stroke-width="9" stroke-linecap="round"/></svg></span></div><div>O que é</div></div>
+<span class="bar"></span>
+<h2>Uma agenda da cidade inteira, aberta a qualquer pessoa</h2>
+<p class="lead">Para aproveitar a cidade, é preciso saber o que acontece nela: onde, quando e por quanto. Hoje essa informação anda espalhada por redes sociais, sites de venda de ingresso e arquivos difíceis de achar, mesmo quando vem de teatros, bibliotecas e arenas públicas.</p>
+<p>O Todos os Rios reúne essa programação todos os dias, confere cada informação, escreve textos próprios e publica tudo de graça, em português, inglês e espanhol, para quem mora no Rio e para quem está de passagem. A agenda cobre dois meses à frente, para que dê tempo de se planejar.</p>
+<div class="nums">
+<div class="num"><b>766</b><span>atividades na agenda</span></div>
+<div class="num"><b>6.700</b><span>sessões com dia e hora marcados</span></div>
+<div class="num"><b>179</b><span>espaços culturais, de lonas e areninhas a grandes teatros</span></div>
+<div class="num"><b>58</b><span>bairros, nas cinco regiões da cidade</span></div>
+<div class="num"><b>291</b><span>fontes de programação mapeadas</span></div>
+<div class="num"><b>175</b><span>atividades grátis ou com inteira até R$ 40</span></div>
+</div>
+<p class="small" style="margin-top:4mm">Números de 14 de dezembro de 2026, para a programação de hoje até 12 de fevereiro de 2027. Eles mudam a cada dia.</p>
+<div class="foot"><span>todososrios.com.br</span><span>2</span></div>
+</section>
+
+<!-- 3 · PRINCÍPIOS -->
+<section class="page">
+<div class="top"><div class="mini">todos os <span class="r">rios<svg viewBox="0 0 120 18"><path d="M5 9 C23 2, 41 16, 60 9 S98 2, 115 9" fill="none" stroke="#2a8bd8" stroke-width="9" stroke-linecap="round"/></svg></span></div><div>Princípios</div></div>
+<span class="bar"></span>
+<h2>Uma ferramenta cívica, não um catálogo comercial</h2>
+<div class="princ">
+<div class="pr"><div class="n">1</div><div><h3>Informação aberta, sem catraca</h3><p>A programação cultural de uma cidade é um bem comum. Por isso não há cadastro, aplicativo obrigatório, rastreador nem anúncio. Tudo o que publicamos sai também em dados abertos, que qualquer pessoa ou instituição pode copiar e reaproveitar. Ninguém precisa de rede social para saber o que acontece.</p></div></div>
+<div class="pr"><div class="n">2</div><div><h3>A cidade inteira, com o mesmo peso</h3><p>Uma areninha em Santa Cruz tem o mesmo espaço que uma casa de shows no Leblon. Equipamentos públicos e espaços independentes aparecem ao lado das grandes casas. Bairro e região estão sempre visíveis, e o que é grátis ou tem preço popular vem sempre sinalizado.</p></div></div>
+<div class="pr"><div class="n">3</div><div><h3>Curadoria de caderno cultural</h3><p>Sem venda, sem destaque pago, sem duplicata. Cada atividade tem texto próprio e guarda a fonte de cada informação. Os destaques do dia, chamados de "A boa", seguem critérios públicos. Usamos inteligência artificial para reunir e conferir a programação, e dizemos isso. Cada evento tem um link para corrigir.</p></div></div>
+</div>
+<div class="nome">
+<div class="kicker">Por que "Todos os Rios"</div>
+<p>A cidade é um grande rio feito de muitos afluentes. Cada areninha, roda, cineclube, teatro e museu é um desses rios, e aqui todos correm para o mesmo lugar, venham de onde vierem.</p>
+<p class="small">O nome é uma homenagem ao livro <em>Todas as cidades, a cidade</em>, de Renato Cordeiro Gomes.</p>
+</div>
+<div class="foot"><span>todososrios.com.br</span><span>3</span></div>
+</section>
+
+<!-- 4 · TERRITÓRIO -->
+<section class="page">
+<div class="top"><div class="mini">todos os <span class="r">rios<svg viewBox="0 0 120 18"><path d="M5 9 C23 2, 41 16, 60 9 S98 2, 115 9" fill="none" stroke="#2a8bd8" stroke-width="9" stroke-linecap="round"/></svg></span></div><div>A cidade na agenda</div></div>
+<span class="bar"></span>
+<h2>Onde está a programação</h2>
+<p>Contando todas as atividades, inclusive as salas de cinema de Campo Grande, Madureira e Barra, a agenda já cobre as cinco regiões da cidade:</p>
+<div class="chart">
+<div class="row"><div class="lab">Zona Sul</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="v">244</div></div>
+<div class="row"><div class="lab">Zona Sudoeste</div><div class="track"><div class="fill" style="width:70.5%"></div></div><div class="v">172</div></div>
+<div class="row"><div class="lab">Zona Norte</div><div class="track"><div class="fill" style="width:63.9%"></div></div><div class="v">156</div></div>
+<div class="row"><div class="lab">Centro</div><div class="track"><div class="fill" style="width:50%"></div></div><div class="v">122</div></div>
+<div class="row"><div class="lab">Zona Oeste</div><div class="track"><div class="fill" style="width:29.5%"></div></div><div class="v">72</div></div>
+</div>
+<div class="cols2">
+<div>
+<h3>Sem contar o cinema, o retrato muda</h3>
+<p>Das 309 atividades de música, teatro, artes visuais, festas, livros e programação infantil, 227 estão no Centro e na Zona Sul. É aí que a agenda ainda falha, e é onde mais trabalhamos: a meta é ter pelo menos 40% das fontes fora desse eixo. Esse número é acompanhado a cada edição.</p>
+</div>
+<div>
+<h3>Por seção</h3>
+<table class="tbl">
+<tr><td>Cinema</td><td>457</td></tr>
+<tr><td>Música</td><td>154</td></tr>
+<tr><td>Teatro</td><td>87</td></tr>
+<tr><td>Artes visuais</td><td>53</td></tr>
+<tr><td>Festas e feiras</td><td>18</td></tr>
+<tr><td>Infantil</td><td>16</td></tr>
+<tr><td>Livros e debates</td><td>11</td></tr>
+</table>
+<p class="small" style="margin-top:2mm">Uma atividade pode estar em mais de uma seção.</p>
+</div>
+</div>
+<div class="foot"><span>todososrios.com.br</span><span>4</span></div>
+</section>
+
+<!-- 5 · COMO FUNCIONA -->
+<section class="page">
+<div class="top"><div class="mini">todos os <span class="r">rios<svg viewBox="0 0 120 18"><path d="M5 9 C23 2, 41 16, 60 9 S98 2, 115 9" fill="none" stroke="#2a8bd8" stroke-width="9" stroke-linecap="round"/></svg></span></div><div>Como funciona</div></div>
+<span class="bar"></span>
+<h2>Feita todo dia, conferida duas vezes</h2>
+<div class="steps">
+<div class="step"><div class="k">1 · COLETA</div><h3>Todas as fontes, todo dia</h3><p>Sites de teatros, museus e espaços independentes, a programação semanal da Secretaria Municipal de Cultura, plataformas de ingresso e o que chega direto dos espaços.</p></div>
+<div class="step"><div class="k">2 · REDAÇÃO</div><h3>Texto próprio, fonte guardada</h3><p>Cada ficha traz dia, hora, lugar, bairro, preço e classificação, uma sinopse escrita para a agenda e o trecho exato da fonte de cada informação.</p></div>
+<div class="step"><div class="k">3 · CONFERÊNCIA</div><h3>Dupla checagem</h3><p>Como nas redações: uma segunda leitura independente confere cada campo contra a fonte, e regras automáticas pegam datas e preços impossíveis.</p></div>
+<div class="step"><div class="k">4 · DESTAQUES</div><h3>"A boa" de cada dia</h3><p>Uma seleção diária com regras públicas: sempre algo na rua, sempre um bom show, sempre uma seção diferente. Nenhum destaque é pago.</p></div>
+</div>
+<div class="kicker">Onde a agenda chega</div>
+<div class="formatos">
+<div class="fmt"><div><b>Site.</b> Feito primeiro para o celular, leve mesmo com sinal fraco, e instalável na tela de início.</div></div>
+<div class="fmt"><div><b>Calendários.</b> Assinados uma vez no iPhone, no Android ou no computador, atualizam sozinhos.</div></div>
+<div class="fmt"><div><b>Dados abertos.</b> Toda a agenda em CSV e JSON, atualizada todo dia, sem cadastro nem chave, com arquivo permanente no Zenodo.</div></div>
+<div class="fmt"><div><b>Compartilhar.</b> Cada evento vai por WhatsApp com um toque, já com dia, hora, lugar e preço.</div></div>
+</div>
+<div style="margin-top:7mm">
+<span class="pill">Sem cadastro</span><span class="pill">Sem rastreador</span><span class="pill">Sem anúncio</span><span class="pill o">Textos CC BY-SA 4.0</span><span class="pill o">Dados ODbL</span><span class="pill o">Código aberto</span>
+</div>
+<p class="small" style="margin-top:3mm">Sem rastreador, não sabemos quem nos lê. Medimos o que oferecemos, não as pessoas.</p>
+<div class="foot"><span>todososrios.com.br</span><span>5</span></div>
+</section>
+
+<!-- 6 · IDEIAS E CONTATO -->
+<section class="page">
+<div class="top"><div class="mini">todos os <span class="r">rios<svg viewBox="0 0 120 18"><path d="M5 9 C23 2, 41 16, 60 9 S98 2, 115 9" fill="none" stroke="#2a8bd8" stroke-width="9" stroke-linecap="round"/></svg></span></div><div>De onde vêm as ideias</div></div>
+<span class="bar"></span>
+<h2>Inspirado no direito à cidade</h2>
+<div class="ideias">
+<div class="ideia"><div class="q">A cidade é obra de quem a vive</div><div><p>Para Henri Lefebvre, o direito à cidade é o direito de participar dela e de usá-la. Por isso a agenda inclui a roda, o sarau, o cineclube e o cortejo, ao lado do teatro e do museu.</p><div class="ref">Chris Butler, <em>Henri Lefebvre</em> (2012)</div></div></div>
+<div class="ideia"><div class="q">A informação sobre a cidade faz parte da cidade</div><div><p>Quem organiza a informação decide o que aparece e o que some. A resposta são iniciativas pequenas, com dados liberados e regras à vista.</p><div class="ref">Joe Shaw e Mark Graham, em <em>The Right to the City</em> (Verso, 2017)</div></div></div>
+<div class="ideia"><div class="q">O bairro de cada um é um centro</div><div><p>Menos o direito de ir ao centro, mais o de ter no próprio bairro o centro da própria vida. Daí o peso igual para todas as regiões.</p><div class="ref">Andy Merrifield, em <em>The Right to the City</em> (2017)</div></div></div>
+<div class="ideia"><div class="q">Nem tudo precisa estar à venda</div><div><p>Quando quase tudo vira mercadoria, pesa mais não ter dinheiro. Por isso gratuidade e preço popular aparecem sempre, e nenhum destaque se compra.</p><div class="ref">Michael Sandel, <em>O que o dinheiro não compra</em> (2012); Margaret Kohn, <em>Brave New Neighborhoods</em> (2004)</div></div></div>
+<div class="ideia"><div class="q">Privacidade e regras à vista</div><div><p>Ler a agenda não deve custar dados de ninguém, e decisão automática só vale com critério público.</p><div class="ref">Shoshana Zuboff, <em>A era do capitalismo de vigilância</em> (2019); Cathy O'Neil, <em>Algoritmos de destruição em massa</em> (2016)</div></div></div>
+</div>
+<div class="contato">
+<div>
+<h3>Quem faz</h3>
+<p>Miguel Conde, jornalista · Palavra Comunicação<br>abreterio@gmail.com · todososrios.com.br<br>Dados abertos: todososrios.com.br/dados · DOI 10.5281/zenodo.25217165<br>Tem programação para divulgar? Mande para o e-mail acima.</p>
+</div>
+<div class="qr"><img src="qr-pt.svg" alt="QR code para todososrios.com.br"></div>
+</div>
+<div class="foot"><span>Todos os Rios · sem vínculo com governos ou partidos</span><span>6</span></div>
+</section>
+
+</body>
+</html>
