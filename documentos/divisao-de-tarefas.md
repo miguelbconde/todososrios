@@ -51,7 +51,7 @@ Meta de longo prazo: cada fonte que o robô aprende a ler sozinho sai da fila do
 ### 4. Coordenação editorial (Miguel)
 
 **Toda semana**
-- Até quarta à noite, subir o PDF da Secretaria Municipal de Cultura na pasta `entrada/` do repositório: no site do GitHub, Add file → Upload files → Commit changes. Ou anexar numa conversa.
+- Deixar o PC ligado com o Chrome aberto (e a extensão do Claude conectada): às quintas, 4h37 e 14h37, uma tarefa agendada do Claude abre a agenda da Secretaria no Chrome e grava o texto do PDF novo em `entrada/`. Só se o relatório avisar que falhou: subir o PDF na pasta `entrada/` (Add file → Upload files → Commit changes) ou anexar numa conversa.
 
 **Quando acontecer**
 - Repassar, numa conversa, programação recebida diretamente que seja importante e não possa ser coletada no automático.
@@ -73,7 +73,7 @@ Meta de longo prazo: cada fonte que o robô aprende a ler sozinho sai da fila do
 | Todo dia, 2h07 (o GitHub costuma atrasar até 1h30) | Coleta, montagem da edição, publicação, boletim, alarme | Robô |
 | Todo dia, 5h43 | Fichas de texto corrido, conferência, "A boa", relatório | Claude (tarefa) |
 | Logo depois da entrega | Nova publicação, já com as fichas do Claude | Robô |
-| Quarta à noite | PDF da Secretaria em `entrada/` | Coordenação |
+| Quinta, 4h37 e 14h37 | Texto do PDF da Secretaria em `entrada/`, pelo Chrome da coordenação | Claude (tarefa agendada) |
 | Quinta | A edição nova abre sozinha; a tarefa do Claude incorpora o PDF | Robô e Claude |
 | Uma vez por semana | Revisão da saúde das fontes e melhoria do robô | Claude e coordenação, em conversa |
 
