@@ -1,0 +1,14 @@
+{
+  "title": "Todos os Rios: agenda cultural aberta do Rio de Janeiro",
+  "upload_type": "dataset",
+  "description": "<p>Programação cultural do município do Rio de Janeiro em dados abertos (CSV, JSON e iCalendar), de hoje até dois meses à frente, atualizada todos os dias: shows, teatro, exposições, cinema, livros e debates, festas, feiras e programação infantil, em todas as regiões da cidade. Cada versão arquivada aqui é um retrato da agenda na data da publicação; a versão viva fica em <a href=\"https://todososrios.com.br/dados/\">todososrios.com.br/dados</a>.</p><p>Open cultural agenda of Rio de Janeiro, Brazil, as open data (CSV, JSON, iCalendar), updated daily. Each archived version is a snapshot of the agenda on its release date.</p>",
+  "creators": [
+    {"name": "Conde, Miguel", "affiliation": "Palavra Comunicação"}
+  ],
+  "license": "odbl-1.0",
+  "language": "por",
+  "keywords": ["agenda cultural", "Rio de Janeiro", "dados abertos", "open data", "cultural events", "direito à cidade", "Brasil"],
+  "related_identifiers": [
+    {"identifier": "https://todososrios.com.br/dados/", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

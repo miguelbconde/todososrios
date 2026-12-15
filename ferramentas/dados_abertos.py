@@ -136,6 +136,44 @@ def _tabela(campos):
     return "".join(f"<tr><th scope=row><code>{c}</code></th><td>{html.escape(d)}</td></tr>" for c, _, d in campos)
 
 
+def _jsonld_dataset(ed, agora, u):
+    """Descrição schema.org Dataset, lida pelo Google Dataset Search e por outros catálogos."""
+    def arquivo(nome, fmt, desc):
+        return {"@type": "DataDownload", "name": nome, "encodingFormat": fmt, "contentUrl": u + nome,
+                "description": desc}
+    d = {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Todos os Rios · Agenda cultural do Rio de Janeiro",
+        "alternateName": ["Agenda cultural aberta do Rio de Janeiro", "Rio de Janeiro cultural events open data"],
+        "description": ("Programação cultural do município do Rio de Janeiro em dados abertos: shows, teatro, "
+                        "exposições, cinema, livros e debates, festas, feiras e programação infantil, em todas as "
+                        "regiões da cidade, de hoje até dois meses à frente. Cada atividade traz data, hora, local, "
+                        "endereço, bairro, região, preço, gratuidade, classificação indicativa, link oficial e "
+                        "sinopse própria em português, inglês e espanhol. Atualizada todos os dias, sem cadastro."),
+        "url": u,
+        "sameAs": "https://github.com/miguelbconde/todososrios",
+        "inLanguage": ["pt-BR", "en", "es"],
+        "keywords": ["agenda cultural", "Rio de Janeiro", "eventos culturais", "cultura", "dados abertos",
+                     "direito à cidade", "open data", "cultural events", "Brazil"],
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "isAccessibleForFree": True,
+        "creator": {"@type": "Organization", "name": "Todos os Rios · Palavra Comunicação",
+                    "url": SITE, "email": "abreterio@gmail.com"},
+        "publisher": {"@type": "Organization", "name": "Palavra Comunicação"},
+        "spatialCoverage": {"@type": "Place", "name": "Rio de Janeiro, RJ, Brasil",
+                            "geo": {"@type": "GeoShape", "box": "-23.08 -43.80 -22.74 -43.10"}},
+        "temporalCoverage": f"{agora.date().isoformat()}/{ed['fim']}",
+        "dateModified": agora.isoformat(timespec="minutes"),
+        "distribution": [
+            arquivo("sessoes.csv", "text/csv", "Uma linha por dia e hora de cada evento (separador ponto e vírgula)"),
+            arquivo("eventos.csv", "text/csv", "Uma linha por atividade (separador ponto e vírgula)"),
+            arquivo("eventos.json", "application/json", "Base completa, uma ficha por atividade"),
+        ],
+    }
+    return json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
+
+
 def pagina(ed, agora, n_ev, n_sessoes, tam_sessoes):
     meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro",
              "outubro", "novembro", "dezembro"]
@@ -155,6 +193,7 @@ def pagina(ed, agora, n_ev, n_sessoes, tam_sessoes):
 <link rel="alternate" type="text/csv" href="{u}sessoes.csv" title="Sessões (CSV)">
 <link rel="alternate" type="application/json" href="{u}eventos.json" title="Eventos (JSON)">
 <link rel="describedby" type="application/json" href="{u}datapackage.json">
+<script type="application/ld+json">{_jsonld_dataset(ed, agora, u)}</script>
 <style>
 :root{{--papel:#f8f4ec;--papel2:#eee7d9;--tinta:#2a2623;--tinta2:#5f574e;--linha:#dbd2c1;--acento:#1b4e8f}}
 @media (prefers-color-scheme:dark){{:root{{--papel:#143b70;--papel2:#0f2e59;--tinta:#fbf7ee;--tinta2:#c9d6ea;--linha:#3a629e;--acento:#ffb469}}}}
