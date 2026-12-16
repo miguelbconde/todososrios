@@ -15,8 +15,7 @@ AGENTE = "Mozilla/5.0 (compatible; TodosOsRiosBot/0.3; agenda cultural aberta do
 SAIDA = os.environ.get("SAIDA", "saida-plataformas")
 PAUSA = 3
 
-ALVOS = {  # décima oitava rodada (16/12/2026): como o Tá Sendo pagina a busca
-    "tasendo": ["https://tasendo.com.br/eventos/busca?date=2026-12-19"],
+ALVOS = {  # décima nona rodada (16/12/2026): Tá Sendo completo, com "Carregar mais"
 }
 
 
@@ -68,6 +67,11 @@ def main():
             resumo.append(item)
             print(plataforma, st, len(corpo), url, flush=True)
             time.sleep(PAUSA)
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import agendas
+    with open(os.path.join(SAIDA, "tasendo.json"), "w", encoding="utf-8") as f:
+        json.dump(agendas.tasendo(SAIDA), f, ensure_ascii=False)
     with open(os.path.join(SAIDA, "resumo.json"), "w", encoding="utf-8") as f:
         json.dump(resumo, f, ensure_ascii=False, indent=1)
 

@@ -668,12 +668,12 @@ def tasendo(pasta):
     falhas, linhas, vistos = [], [], set()
     for n in range(TASENDO_DIAS):
         dia = HOJE + dt.timedelta(days=n)
-        for pag in range(1, 16):   # 16 eventos por página
-            st, pagina = baixar(f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}" + (f"&page={pag}" if pag > 1 else ""))
+        url = f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}"
+        for pag in range(1, 30):   # 16 eventos por página; a seguinte vem no link "Carregar mais eventos"
+            st, pagina = baixar(url)
             time.sleep(PAUSA)
             if st != 200:
-                if pag == 1:
-                    falhas.append(f"{dia}: código {st}")
+                falhas.append(f"{dia}: página {pag}, código {st}")
                 break
             novos = 0
             for c in _tasendo_cartoes(pagina):
@@ -685,8 +685,10 @@ def tasendo(pasta):
                               f"{c['preco'] or 'preço não informado'} | {c['link']}")
             if pag == 1 and not novos:
                 falhas.append(f"{dia}: nenhum evento lido")
-            if novos < 16:
+            seguinte = re.search(r'/eventos/busca\?date=' + dia.isoformat() + r'&(?:amp;)?page=([\w=-]+)', pagina)
+            if not seguinte or not novos:
                 break
+            url = f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}&page={seguinte.group(1)}"
     with open(os.path.join(pasta, "FAGENDA_tasendo.txt"), "w", encoding="utf-8") as f:
         f.write("FAGENDA_tasendo | Tá Sendo — agenda da noite e das rodas do Rio (radar de fatos: confirme na fonte do espaço, "
                 "da produção ou da venda oficial; rodas de rua gratuitas e ensaios podem entrar com esta fonte) | https://tasendo.com.br\n")
