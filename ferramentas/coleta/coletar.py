@@ -52,6 +52,12 @@ MAX_DETALHES = 10        # páginas de eventos individuais seguidas a partir das
 # fontes cuja listagem só dá o período e deixa a hora para a página de cada evento: abrir mais páginas
 MAX_DETALHES_FONTE = {"F019": 45}   # CCBB Rio (30/11/2026): ~40 itens por mês na listagem
 MAX_DETALHE = 6_000      # caracteres guardados por página de evento
+# Páginas de venda oficial que a própria casa liga na sua programação (16/12/2026: casas da noite).
+# A venda traz dia, hora, lugar e preço em dados estruturados (a Zig, por exemplo), quando o site da casa só dá o dia.
+# São páginas públicas de evento, as mesmas que o leitor abre; vale a regra das plataformas (plano diretor, seção 5).
+VENDA = re.compile(r"^https?://(?:www\.)?(?:zig\.tickets/eventos?/|sympla\.com\.br/evento/|bileto\.sympla\.com\.br/event/|"
+                   r"(?:www\.)?ingresse\.com/|feverup\.com/m/|(?:www\.)?uhuu\.com/evento/|(?:www\.)?bilheteriadigital\.com/)", re.I)
+MAX_VENDAS = 30          # páginas de venda seguidas por fonte
 MAX_ITENS = 40           # itens por feed ou por calendário
 DIAS_FEED = 45           # itens de feed mais antigos que isso ficam de fora
 PAUSA = 1.0              # segundos entre visitas ao mesmo site
@@ -252,6 +258,18 @@ def itens_do_feed(xml):
     return itens
 
 
+def _preco(oferta):
+    """Preço da oferta; numa oferta agregada (Zig), lista os setores com nome e valor."""
+    if oferta.get("price") is not None:
+        return "preço " + str(oferta.get("price"))
+    itens = [o for o in (oferta.get("offers") or []) if isinstance(o, dict)]
+    if itens:
+        return "preços: " + "; ".join(f"{(o.get('name') or '').strip()} R$ {o.get('price')}" for o in itens[:8])
+    if oferta.get("lowPrice") is not None:
+        return f"preço de R$ {oferta.get('lowPrice')} a R$ {oferta.get('highPrice')}"
+    return "preço ?"
+
+
 def eventos_estruturados(h):
     achados = []
     def andar(x):
@@ -268,7 +286,7 @@ def eventos_estruturados(h):
                 achados.append(" | ".join(str(v) for v in [
                     x.get("name", ""), "início " + str(x.get("startDate", "?")), "fim " + str(x.get("endDate", "?")),
                     (local.get("name", "") if isinstance(local, dict) else str(local)),
-                    ("preço " + str(oferta.get("price", "?")) if isinstance(oferta, dict) else ""),
+                    (_preco(oferta) if isinstance(oferta, dict) else ""),
                     x.get("url", ""), texto_limpo(str(x.get("description", "")), 400).replace("\n", " ")] if v))
             for v in x.values():
                 andar(v)
@@ -384,6 +402,23 @@ def coletar(grupo):
         if s4 == 200 and "html" in (t4 or "html").lower():
             paginas.append((f4, "evento", h4, MAX_DETALHE))
             ev += eventos_estruturados(h4)
+    # degrau 5: páginas de venda oficial ligadas pela própria casa (16/12/2026)
+    vendas = []
+    for _, _, hh, _ in list(paginas):
+        for m in re.finditer(r'href=["\']([^"\']+)["\']', hh, re.I):
+            link = html.unescape(m.group(1)).strip().split("#")[0]
+            if VENDA.match(link) and link not in vendas:
+                vendas.append(link)
+    lidas = 0
+    for link in vendas[:MAX_VENDAS]:
+        time.sleep(PAUSA)
+        s5, f5, t5, h5 = baixar(link, 1_500_000)
+        if s5 == 200 and "html" in (t5 or "html").lower():
+            lidas += 1
+            paginas.append((f5, "venda oficial ligada pela casa", h5, MAX_DETALHE))
+            ev += eventos_estruturados(h5)
+    if lidas:
+        r["degraus"].append(f"venda oficial ({lidas} páginas)")
     ev = list(dict.fromkeys(ev))[:MAX_ITENS]
     if ev:
         r["degraus"].append(f"dados estruturados ({len(ev)} eventos)")
