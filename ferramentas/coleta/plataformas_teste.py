@@ -15,25 +15,17 @@ AGENTE = "Mozilla/5.0 (compatible; TodosOsRiosBot/0.3; agenda cultural aberta do
 SAIDA = os.environ.get("SAIDA", "saida-plataformas")
 PAUSA = 3
 
-ALVOS = {  # décima primeira rodada (16/12/2026): a lista da Sympla voltou vazia desde 9/12; fontes da noite
-    "sympla-lista": [
-        "https://www.sympla.com.br/eventos/rio-de-janeiro-rj",
-        "https://www.sympla.com.br/eventos/rio-de-janeiro-rj?page=2",
-        "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/show-musica-festa",
-        "https://www.sympla.com.br/pesquisar?s=samba&c=rio-de-janeiro-rj",
+ALVOS = {  # décima segunda rodada (16/12/2026): páginas públicas de produtor da Sympla (casas da noite) e venda da Zig
+    "sympla-produtor": [
+        "https://www.sympla.com.br/produtor/obardalapa",
+        "https://www.sympla.com.br/produtor/bar",
+        "https://www.sympla.com.br/produtor/portalrio",
     ],
-    "noite": [
-        "https://site.bileto.sympla.com.br/rioscenarium",
-        "https://www.barcariocadagema.com.br/shows",
-        "https://zig.tickets/pt-BR/eventos?search=carioca%20da%20gema",
-        "https://becodorato.com.br",
-        "https://www.becodorato.com.br/agenda",
-        "https://trapichegamboa.com",
-        "https://diariodorio.com/agenda/feed/",
-        "https://diariodorio.com/feed/",
-        "https://www.riotimesonline.com/feed/",
-        "https://sopacultural.com/feed/",
-        "https://www.bandsintown.com/c/rio-de-janeiro-brazil",
+    "sympla-evento": [
+        "https://www.sympla.com.br/evento/x/3670997",
+    ],
+    "zig-evento": [
+        "https://zig.tickets/eventos/samba-de-lei-1712",
     ],
 }
 
