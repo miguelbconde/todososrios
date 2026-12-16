@@ -15,7 +15,7 @@ AGENTE = "Mozilla/5.0 (compatible; TodosOsRiosBot/0.3; agenda cultural aberta do
 SAIDA = os.environ.get("SAIDA", "saida-plataformas")
 PAUSA = 3
 
-ALVOS = {  # vigésima rodada (16/12/2026): Tá Sendo completo, com "Carregar mais"
+ALVOS = {  # vigésima primeira rodada (16/12/2026): Tá Sendo completo, com "Carregar mais"
 }
 
 

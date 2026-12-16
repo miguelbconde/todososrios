@@ -661,7 +661,13 @@ def _tasendo_cartoes(pagina):
                 break
         link = next((u for n, u in links if n.strip() == titulo.strip()), "")
         cartoes.append({"titulo": titulo, "lugar": lugar, "tags": ", ".join(reversed(tags)), "hora": m.group(3),
+                        "dia": int(m.group(1)), "mes": m.group(2).lower()[:3],
                         "preco": preco, "link": link})
+    # fora da primeira página não há lista estruturada: casar os cartões com os links de evento, na ordem
+    hrefs = list(dict.fromkeys(re.findall(r'href="(/rio-de-janeiro/(?:festas|eventos)/[^"?#]+)"', pagina)))
+    if len(hrefs) == len(cartoes):
+        for c, h in zip(cartoes, hrefs):
+            c["link"] = c["link"] or "https://tasendo.com.br" + h
     return cartoes
 
 
@@ -677,8 +683,13 @@ def tasendo(pasta):
             if st != 200:
                 falhas.append(f"{dia}: página {pag}, código {st}")
                 break
-            novos = 0
+            novos, passou = 0, False
+            MES = {m: i for i, m in enumerate("jan fev mar abr mai jun jul ago set out nov dez".split(), 1)}
             for c in _tasendo_cartoes(pagina):
+                if (MES.get(c["mes"]), c["dia"]) != (dia.month, dia.day):
+                    # a lista "carregar mais" segue para os dias seguintes: parar ao sair do dia
+                    passou = passou or (MES.get(c["mes"], 0), c["dia"]) != (dia.month, dia.day)
+                    continue
                 chave = (dia, c["titulo"], c["hora"])
                 if chave in vistos:
                     continue
@@ -688,7 +699,7 @@ def tasendo(pasta):
             if pag == 1 and not novos:
                 falhas.append(f"{dia}: nenhum evento lido")
             seguinte = re.search(r'/eventos/busca\?date=' + dia.isoformat() + r'&(?:amp;)?page=([\w=-]+)', pagina)
-            if not seguinte or not novos:
+            if not seguinte or not novos or passou:
                 break
             url = f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}&page={seguinte.group(1)}"
     with open(os.path.join(pasta, "FAGENDA_tasendo.txt"), "w", encoding="utf-8") as f:
