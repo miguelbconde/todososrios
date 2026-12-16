@@ -629,46 +629,53 @@ TASENDO_PAUSA = 1
 
 
 def _tasendo_cartoes(pagina):
-    links = []
+    """Cartões de evento de uma página de busca do Tá Sendo: título, link, lugar · bairro, estilos, dia, hora e preço."""
+    cartoes = []
+    for bloco in re.split(r'<div class="card card-sm', pagina)[1:]:
+        lk = re.search(r'card-title">\s*<a[^>]*href="([^"]+)"', bloco)
+        tit = re.search(r'<span class="line-clamp-4">(.*?)</span>', bloco, re.S)
+        lugar = re.search(r'<p class="flex min-w-0 text-xs[^"]*">\s*<span title="([^"]*)"', bloco)
+        quando = re.search(r'>\s*\w{3}\.,? (\d{1,2}) (\w{3})\.?\s*✦\s*(\d{1,2}:\d{2})\s*<', bloco)
+        if not (lk and tit and quando):
+            continue
+        tags = [html.unescape(x).strip() for x in re.findall(r'class="badge badge-ghost[^"]*"[^>]*>([^<]+)</a>', bloco)]
+        precos = [html.unescape(re.sub(r"<[^>]+>", " ", x)).strip()
+                  for x in re.findall(r'<div class="leading-none text-left">(.*?)</div>\s*</div>', bloco, re.S)]
+        preco = re.sub(r"\s+", " ", precos[0]) if precos else ""
+        cartoes.append({"titulo": html.unescape(re.sub(r"\s+", " ", tit.group(1))).strip(),
+                        "link": "https://tasendo.com.br" + lk.group(1) if lk.group(1).startswith("/") else lk.group(1),
+                        "lugar": html.unescape(lugar.group(1)).strip() if lugar else "", "tags": ", ".join(tags),
+                        "dia": int(quando.group(1)), "mes": quando.group(2).lower()[:3], "hora": quando.group(3),
+                        "preco": preco.replace("a partir ", "a partir de ").replace("de de", "de")})
+    return cartoes
+
+
+TASENDO_CACHE = "tasendo-cache.json"
+TASENDO_DETALHES = 400     # páginas de evento novas lidas por ronda
+TASENDO_FORA = re.compile(r"open bar|eletr[oô]nica|karaok|r[ée]veillon|ceia|camarote|pool party|day ?use", re.I)
+
+
+def _tasendo_detalhe(pagina):
     for bloco in re.findall(r'<script type="application/ld\+json">(.*?)</script>', pagina, re.S):
         try:
             d = json.loads(bloco)
         except ValueError:
             continue
-        for it in ((d.get("mainEntity") or {}).get("itemListElement") or []) if isinstance(d, dict) else []:
-            links.append((it.get("name", ""), it.get("url", "")))
-    t = re.sub(r"<(script|style|svg|noscript)\b.*?</\1>", " ", pagina, flags=re.S | re.I)
-    t = re.sub(r"<!--.*?-->", " ", t, flags=re.S)
-    t = re.sub(r"<(br|/p|/div|/h\d|/li|/a|/span)[^>]*>", "\n", t, flags=re.I)
-    linhas = [l.strip() for l in html.unescape(re.sub(r"<[^>]+>", " ", t)).split("\n")]
-    linhas = [l for l in linhas if l and l not in ("ESGOTADO", "-->")]
-    cartoes = []
-    for i, l in enumerate(linhas):
-        m = re.match(r"^\w{3}\.,? (\d{1,2}) (\w{3})\.?\s*✦\s*(\d{1,2}:\d{2})", l)
-        if not m:
-            continue
-        j = i - 1
-        tags = []
-        while j > 0 and " · " not in linhas[j]:
-            tags.append(linhas[j]); j -= 1
-        if j <= 0:
-            continue
-        lugar, titulo = linhas[j], linhas[j - 1]
-        preco = ""
-        for k in range(i + 1, min(i + 4, len(linhas))):
-            if linhas[k] == "GRÁTIS" or linhas[k].startswith("R$"):
-                preco = ("a partir de " if linhas[k - 1] == "a partir" else "") + linhas[k]
-                break
-        link = next((u for n, u in links if n.strip() == titulo.strip()), "")
-        cartoes.append({"titulo": titulo, "lugar": lugar, "tags": ", ".join(reversed(tags)), "hora": m.group(3),
-                        "dia": int(m.group(1)), "mes": m.group(2).lower()[:3],
-                        "preco": preco, "link": link})
-    # fora da primeira página não há lista estruturada: casar os cartões com os links de evento, na ordem
-    hrefs = list(dict.fromkeys(re.findall(r'href="(/rio-de-janeiro/(?:festas|eventos)/[^"?#]+)"', pagina)))
-    if len(hrefs) == len(cartoes):
-        for c, h in zip(cartoes, hrefs):
-            c["link"] = c["link"] or "https://tasendo.com.br" + h
-    return cartoes
+        if isinstance(d, dict) and str(d.get("@type", "")).endswith("Event"):
+            loc = d.get("location") or {}
+            end = (loc.get("address") or {}) if isinstance(loc, dict) else {}
+            org = d.get("organizer") or {}
+            art = [p.get("name", "") for p in (d.get("performer") or []) if isinstance(p, dict)]
+            of = d.get("offers") or {}
+            of = of[0] if isinstance(of, list) and of else of
+            return {"inicio": d.get("startDate", ""), "fim": d.get("endDate", ""),
+                    "local": (loc.get("name") or "") if isinstance(loc, dict) else "",
+                    "endereco": ", ".join(x for x in [end.get("streetAddress", "")] if x),
+                    "organizador": org.get("name", "") if isinstance(org, dict) else "",
+                    "atracoes": ", ".join(a for a in art if a)[:200],
+                    "preco": str(of.get("price", "")) if isinstance(of, dict) else "",
+                    "venda": (of.get("url", "") if isinstance(of, dict) else "")}
+    return {}
 
 
 def tasendo(pasta):
@@ -702,6 +709,37 @@ def tasendo(pasta):
             if not seguinte or not novos or passou:
                 break
             url = f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}&page={seguinte.group(1)}"
+    # páginas de evento (endereço, organizador, atrações), uma vez só por evento, com cache no ramo coleta-bruta
+    cache = {}
+    try:
+        cache = json.load(open(os.path.join(pasta, TASENDO_CACHE), encoding="utf-8"))
+    except Exception:
+        import subprocess
+        try:
+            subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "coleta-bruta"], check=True, timeout=120, capture_output=True)
+            cache = json.loads(subprocess.run(["git", "show", f"FETCH_HEAD:{TASENDO_CACHE}"], check=True, capture_output=True,
+                                              timeout=120).stdout.decode("utf-8"))
+        except Exception:
+            cache = {}
+    novo_cache, lidas, saida = {}, 0, []
+    for l in linhas:
+        link = l.rsplit(" | ", 1)[-1].strip()
+        det = cache.get(link)
+        if det is None and link and not TASENDO_FORA.search(l) and lidas < TASENDO_DETALHES:
+            st, pg = baixar(link)
+            time.sleep(TASENDO_PAUSA)
+            lidas += 1
+            det = _tasendo_detalhe(pg) if st == 200 else None
+        if det is not None:
+            novo_cache[link] = det
+        extra = ""
+        if det:
+            extra = (f" | endereço: {det.get('endereco') or '?'} | organizador: {det.get('organizador') or '?'}"
+                     f"{' | atrações: ' + det['atracoes'] if det.get('atracoes') else ''}"
+                     f"{' | venda: ' + det['venda'] if det.get('venda') and 'tasendo.com.br' not in det['venda'] else ''}")
+        saida.append(l + extra)
+    linhas = saida
+    json.dump(novo_cache, open(os.path.join(pasta, TASENDO_CACHE), "w", encoding="utf-8"), ensure_ascii=False)
     with open(os.path.join(pasta, "FAGENDA_tasendo.txt"), "w", encoding="utf-8") as f:
         f.write("FAGENDA_tasendo | Tá Sendo — agenda da noite e das rodas do Rio (radar de fatos: confirme na fonte do espaço, "
                 "da produção ou da venda oficial; rodas de rua gratuitas e ensaios podem entrar com esta fonte) | https://tasendo.com.br\n")
@@ -709,7 +747,7 @@ def tasendo(pasta):
             f.write(l + "\n")
     if not linhas:
         falhas.append("nenhum evento lido (o formato do site pode ter mudado)")
-    return {"eventos": len(linhas), "falhas": falhas, "segundos": round(time.time() - inicio)}
+    return {"eventos": len(linhas), "falhas": falhas, "detalhes_lidos": lidas, "segundos": round(time.time() - inicio)}
 
 
 def main(pasta):
