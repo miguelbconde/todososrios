@@ -620,11 +620,80 @@ def visitrio(pasta):
     return {"materias_lidas": len(itens), "com_datas_a_frente": len(escopo), "falhas": falhas[:20]}
 
 
+# ------------------------------------------------------------------ Tá Sendo (desde 16/12/2026)
+# Agenda carioca da noite e das rodas (tasendo.com.br), que junta plataformas de ingresso e agendas de produtores
+# e traz também as rodas de rua gratuitas, os ensaios de escola de samba e as festas que vendem pela Shotgun.
+# Radar de fatos: a página de cada dia lista os eventos com hora, lugar, bairro e preço (ou "GRÁTIS").
+TASENDO_DIAS = 21
+
+
+def _tasendo_cartoes(pagina):
+    links = []
+    for bloco in re.findall(r'<script type="application/ld\+json">(.*?)</script>', pagina, re.S):
+        try:
+            d = json.loads(bloco)
+        except ValueError:
+            continue
+        for it in ((d.get("mainEntity") or {}).get("itemListElement") or []) if isinstance(d, dict) else []:
+            links.append((it.get("name", ""), it.get("url", "")))
+    t = re.sub(r"<(script|style|svg|noscript)\b.*?</\1>", " ", pagina, flags=re.S | re.I)
+    t = re.sub(r"<!--.*?-->", " ", t, flags=re.S)
+    t = re.sub(r"<(br|/p|/div|/h\d|/li|/a|/span)[^>]*>", "\n", t, flags=re.I)
+    linhas = [l.strip() for l in html.unescape(re.sub(r"<[^>]+>", " ", t)).split("\n")]
+    linhas = [l for l in linhas if l and l not in ("ESGOTADO", "-->")]
+    cartoes = []
+    for i, l in enumerate(linhas):
+        m = re.match(r"^[a-zç]{3}\., (\d{1,2}) ([a-zç]{3})\s*✦\s*(\d{1,2}:\d{2})", l)
+        if not m:
+            continue
+        j = i - 1
+        tags = []
+        while j > 0 and " · " not in linhas[j]:
+            tags.append(linhas[j]); j -= 1
+        if j <= 0:
+            continue
+        lugar, titulo = linhas[j], linhas[j - 1]
+        preco = ""
+        for k in range(i + 1, min(i + 4, len(linhas))):
+            if linhas[k] == "GRÁTIS" or linhas[k].startswith("R$"):
+                preco = ("a partir de " if linhas[k - 1] == "a partir" else "") + linhas[k]
+                break
+        link = next((u for n, u in links if n.strip() == titulo.strip()), "")
+        cartoes.append({"titulo": titulo, "lugar": lugar, "tags": ", ".join(reversed(tags)), "hora": m.group(3),
+                        "preco": preco, "link": link})
+    return cartoes
+
+
+def tasendo(pasta):
+    falhas, linhas, vistos = [], [], set()
+    for n in range(TASENDO_DIAS):
+        dia = HOJE + dt.timedelta(days=n)
+        st, pagina = baixar(f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}")
+        time.sleep(PAUSA)
+        if st != 200:
+            falhas.append(f"{dia}: código {st}"); continue
+        for c in _tasendo_cartoes(pagina):
+            chave = (dia, c["titulo"], c["hora"])
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            linhas.append(f"{dia.isoformat()} {c['hora']} | {c['titulo']} | {c['lugar']} | {c['tags']} | "
+                          f"{c['preco'] or 'preço não informado'} | {c['link']}")
+    with open(os.path.join(pasta, "FAGENDA_tasendo.txt"), "w", encoding="utf-8") as f:
+        f.write("FAGENDA_tasendo | Tá Sendo — agenda da noite e das rodas do Rio (radar de fatos: confirme na fonte do espaço, "
+                "da produção ou da venda oficial; rodas de rua gratuitas e ensaios podem entrar com esta fonte) | https://tasendo.com.br\n")
+        for l in linhas:
+            f.write(l + "\n")
+    if not linhas:
+        falhas.append("nenhum evento lido (o formato do site pode ter mudado)")
+    return {"eventos": len(linhas), "falhas": falhas}
+
+
 def main(pasta):
     os.makedirs(pasta, exist_ok=True)
     resumo = {"feito_em": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     for nome, func in (("sesc", sesc), ("arte_que_acontece", arte_que_acontece), ("concerto", concerto), ("riotur", riotur),
-                       ("bilheteria_digital", bilheteria_digital), ("allevents", allevents), ("visitrio", visitrio)):
+                       ("bilheteria_digital", bilheteria_digital), ("allevents", allevents), ("visitrio", visitrio), ("tasendo", tasendo)):
         try:
             resumo[nome] = func(pasta)
         except Exception as erro:  # uma agenda nunca derruba a ronda
