@@ -11,7 +11,7 @@ guarda=$(mktemp -d)
 # Só a ronda (que passa o arquivo das plataformas) traz resumo novo para preservar. A publicação de fichas
 # parte de um retrato antigo do repositório e não pode sobrescrever o resumo da ronda que veio depois.
 if [ -n "$plat" ]; then
-  cp dados/coleta/resumo.json dados/coleta/resumo.md dados/coleta/plataformas.md "$guarda"/ 2>/dev/null || true
+  cp dados/coleta/resumo.json dados/coleta/resumo.md dados/coleta/plataformas.md dados/coleta/cinematecas.md "$guarda"/ 2>/dev/null || true
 fi
 for tentativa in 1 2 3; do
   git fetch -q origin main && git reset -q --hard origin/main

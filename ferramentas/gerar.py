@@ -37,6 +37,46 @@ def faixa(e):
     return "ate80" if inteira <= 80 else "acima80"
 
 
+
+def _casa(local):
+    """Lugar de uma ficha, para cruzar a redação com a grade das casas: 'ccbb', 'mam' ou ''."""
+    if "CCBB" in local or "Banco do Brasil" in local:
+        return "ccbb"
+    if "MAM" in local or "Cinemateca" in local:
+        return "mam"
+    return ""
+
+
+def juntar_grade_da_casa(eventos, grade, cobertas):
+    """Junta as fichas da grade da Cinemateca do MAM e do CCBB às da redação, sem repetir nada (16/12/2026).
+    - A ficha única "em cartaz" de uma mostra de cinema cuja grade foi lida sai (a grade a substitui).
+    - Ficha de cinema da redação no mesmo lugar cujas sessões já estão todas na grade sai (a grade é mais detalhada).
+    - Qualquer outra ficha da redação no mesmo lugar, dia e hora vale mais: a sessão da grade sai."""
+    log = []
+    links = {c["link"].rstrip("/") for c in cobertas}
+    na_grade = {(_casa(g["local"]), s["data"], s["hora"]) for g in grade for s in g["sessoes"]}
+    ficam = []
+    for e in eventos:
+        if e.get("automatica") or "Cinema" not in e.get("areas", []) or not _casa(e.get("local", "")):
+            ficam.append(e)
+            continue
+        if e["tipo"] == "cartaz" and (e.get("link") or "").rstrip("/") in links:
+            log.append(f"Grade das casas: “{e['titulo']}” (em cartaz) substituída pelas sessões da grade.")
+            continue
+        if e["tipo"] == "evento" and e["sessoes"] and all((_casa(e["local"]), s["data"], s["hora"]) in na_grade for s in e["sessoes"]):
+            log.append(f"Grade das casas: “{e['titulo']}” já está na grade, sessão por sessão; sai a ficha da redação.")
+            continue
+        ficam.append(e)
+    ocupados = {(_casa(e["local"]), s["data"], s["hora"]) for e in ficam if not e.get("automatica") and _casa(e.get("local", ""))
+                for s in e.get("sessoes", [])}
+    for g in grade:
+        g = dict(g, sessoes=[s for s in g["sessoes"] if (_casa(g["local"]), s["data"], s["hora"]) not in ocupados])
+        if g["sessoes"]:
+            ficam.append(g)
+        else:
+            log.append(f"Grade das casas: “{g['titulo']}” já tem ficha da redação no mesmo dia e hora.")
+    return ficam, log
+
 def conferencia_mecanica(ed, eventos):
     """Regras sem IA. Devolve lista de (id, problema, gravidade)."""
     ini, fim = ed["inicio"], ed["fim"]
@@ -354,6 +394,12 @@ def main(edicao_id):
     cine_path = os.path.join(pasta, "cinema.json")  # fichas automáticas da Ingresso.com (ferramentas/redacao/cinema.py)
     if os.path.exists(cine_path):
         eventos = eventos + json.load(open(cine_path, encoding="utf-8"))["fichas"]
+    casas_path = os.path.join(pasta, "cinematecas.json")  # grade da Cinemateca do MAM e do CCBB (redacao/cinematecas.py)
+    if os.path.exists(casas_path):
+        casas = json.load(open(casas_path, encoding="utf-8"))
+        eventos, log_casas = juntar_grade_da_casa(eventos, casas["fichas"], casas.get("mostras_cobertas", []))
+        for linha in log_casas:
+            print(linha)
 
     conf_path = os.path.join(pasta, "conferencia.json")
     conf = json.load(open(conf_path, encoding="utf-8")) if os.path.exists(conf_path) else {"resultado": []}

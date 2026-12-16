@@ -6,7 +6,8 @@ Roda todo dia no GitHub, depois da ronda das fontes, e de novo sempre que chegam
 2. Tira da base (dados/fichas.json) tudo o que cai na edição, de hoje em diante: sessões que já
    passaram saem e exposições encerradas somem.
 3. Lê da Sympla os eventos de data única da rede municipal que reconhece com segurança (robo_sympla.py).
-4. Refaz a grade de cinema a partir da extração da Ingresso.com, quando ela vem junto.
+4. Refaz a grade de cinema a partir da extração da Ingresso.com, quando ela vem junto, e a grade da
+   Cinemateca do MAM e das mostras do CCBB (ferramentas/coleta/cinematecas.py).
 5. Completa "A boa" dos dias sem destaque escolhido pela redação, com uma regra fixa e pública
    (o show do dia, um na rua e um da seção da vez).
 6. Gera o site, os calendários, os dados abertos e o relatório (ferramentas/gerar.py).
@@ -73,6 +74,10 @@ def escolher_destaques(eventos, dia, n=3):
     def nota(e):
         return (e["faixa"] in ("gratis", "popular")) * 4 + any(k in e["local"] for k in PUBLICOS) * 2
     pool.sort(key=lambda e: (-nota(e), e["id"]))
+    # a grade da Cinemateca do MAM e do CCBB (fichas automáticas, sem redação) só entra na vaga da seção da vez
+    # quando ela é Cinema; nas outras vagas a regra fixa continua escolhendo só fichas da redação
+    grade = [e for e in pool if e.get("origem") == "grade da casa"]
+    pool = [e for e in pool if e.get("origem") != "grade da casa"]
     esc, locais = [], set()
 
     def pega(cands, territorio=True):
@@ -87,9 +92,9 @@ def escolher_destaques(eventos, dia, n=3):
     musica.sort(key=lambda e: (not any(k in e["local"] for k in CASAS_GRANDES), e["id"]))
     pega(musica, territorio=False)
     pega([e for e in pool if e.get("na_rua")])
-    vez = gerar.secao_da_vez(dia, pool)
+    vez = gerar.secao_da_vez(dia, pool + grade)
     if vez:
-        pega([e for e in pool if vez in e["areas"]])
+        pega([e for e in pool if vez in e["areas"]] or [e for e in grade if vez in e["areas"]])
     if len(esc) < n and all(x["regiao"] in gerar.EIXO for x in esc):  # território: um fora do eixo, se houver
         pega([e for e in pool if e["regiao"] not in gerar.EIXO])
     while len(esc) < n and pega([e for e in pool if not set(e["areas"]) <= {a for x in esc for a in x["areas"]}] or pool):
@@ -135,7 +140,25 @@ def main(plataformas=None):
         c["fichas"] = [x for x in (da_edicao(f, ed, dia) for f in c["fichas"]) if x]
         base.gravar(cine, c)
 
+    # grade da Cinemateca do MAM e das mostras do CCBB (desde 16/12/2026): mesma lógica do cinema
+    casas = os.path.join(pasta, "cinematecas.json")
+    leitura = os.path.join(os.path.dirname(plataformas), "cinematecas.json") if plataformas else ""
+    if leitura and os.path.exists(leitura):
+        try:
+            subprocess.run([sys.executable, "-I", os.path.join(base.RAIZ, "ferramentas", "redacao", "cinematecas.py"),
+                            ed["id"], leitura], check=True)
+        except Exception as erro:   # a grade das casas nunca impede a publicação
+            print("ALARME: as fichas da grade da Cinemateca do MAM e do CCBB falharam:", erro)
+    elif os.path.exists(casas):
+        c = base.ler(casas, {"fichas": []})
+        c["fichas"] = [x for x in (da_edicao(f, ed, dia) for f in c["fichas"]) if x]
+        base.gravar(casas, c)
+
     # "A boa": a escolha da redação vale; dia sem escolha recebe a regra fixa
+    # a grade da Cinemateca do MAM e do CCBB também concorre à "A boa" (é programação de curadoria, não multiplex)
+    casas = base.ler(os.path.join(pasta, "cinematecas.json"), {"fichas": [], "mostras_cobertas": []})
+    n_redacao = len(eventos)
+    eventos, _ = gerar.juntar_grade_da_casa(eventos, casas["fichas"], casas.get("mostras_cobertas", []))
     graves = {i for i, _, g in gerar.conferencia_mecanica(ed, eventos) if g == "alta"}
     for e in eventos:
         e["status"] = status(e, conf, graves)
@@ -183,8 +206,9 @@ def main(plataformas=None):
                 {"criterios_versao": dest_base.get("criterios_versao", "2026-11-15"), "dias": dias, "mes": mes, "automaticos": auto})
 
     gerar.main(ed["id"])
-    print(f"Edição {ed['id']} montada para {dia}: {len(eventos)} fichas da redação"
+    print(f"Edição {ed['id']} montada para {dia}: {n_redacao} fichas da redação"
           + f" (das quais {len([e for e in eventos if e.get('robo')])} automáticas da Sympla)"
+          + f"; {len(casas['fichas'])} da grade da Cinemateca do MAM e do CCBB"
           + (f"; A boa pela regra fixa em {', '.join(auto)}" if auto else ""))
 
 

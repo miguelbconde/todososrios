@@ -97,7 +97,7 @@ def main(edicao, caminho):
             link=f.get("link") or c.get("site") or "", link_espaco=c.get("site", ""),
             trecho_fonte=trecho[:600],
             nota_redacao="Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-            automatica=True, id=f"{edicao}-cine-{cid}-{fid}"))
+            automatica=True, origem="grade de multiplex", id=f"{edicao}-cine-{cid}-{fid}"))
     json.dump({"feito_em": p.get("feito_em"), "fichas": fichas},
               open(os.path.join(pasta, "cinema.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(fichas), "fichas de cinema,", sum(len(x["sessoes"]) for x in fichas), "sessões")

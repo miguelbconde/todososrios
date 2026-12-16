@@ -52,6 +52,11 @@ MAX_DETALHES = 10        # páginas de eventos individuais seguidas a partir das
 # fontes cuja listagem só dá o período e deixa a hora para a página de cada evento: abrir mais páginas
 MAX_DETALHES_FONTE = {"F019": 45}   # CCBB Rio (30/11/2026): ~40 itens por mês na listagem
 MAX_DETALHE = 6_000      # caracteres guardados por página de evento
+# Páginas de grade de cinema que trazem as descrições das mostras antes da lista de sessões: o corte comum
+# caía antes das sessões (16/12/2026, pedido do MigShow). Essas são guardadas inteiras, até este teto.
+# (As fichas dessas sessões saem do leitor próprio, cinematecas.py; o texto aqui serve à redação e à conferência.)
+TETO_GRADE = 80_000
+PAGINAS_DE_GRADE = re.compile(r"mam\.rio/cinemateca/(agenda/|cinemateca-no-ccbb)", re.I)
 # Páginas de venda oficial que a própria casa liga na sua programação (16/12/2026: casas da noite).
 # A venda traz dia, hora, lugar e preço em dados estruturados (a Zig, por exemplo), quando o site da casa só dá o dia.
 # São páginas públicas de evento, as mesmas que o leitor abre; vale a regra das plataformas (plano diretor, seção 5).
@@ -437,6 +442,9 @@ def coletar(grupo):
         primeira = endereco == paginas[0][0]
         novas = linhas if primeira else [l for l in linhas if l not in repetidas]
         t = "\n".join(novas)
+        # grade de cinema: a Cinemateca do MAM, e as páginas de mostra do CCBB com muitas linhas "15h, Filme, de ... |"
+        if PAGINAS_DE_GRADE.search(endereco) or len(re.findall(r"(?m)^\d{1,2}h\d{0,2}\s*,\s*.+\|", t)) >= 5:
+            teto = max(teto, TETO_GRADE)
         if len(t) > teto:
             t = t[:teto].rsplit("\n", 1)[0] + "\n[… cortado]"
         com_datas += len(DATA_OU_HORA.findall(t))
