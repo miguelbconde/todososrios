@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-12-16T12:20:43Z",
+ "feito_em": "2026-12-16T15:57:46Z",
  "fichas": [
   {
    "titulo": "Duna - Parte 3",
@@ -2693,11 +2693,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "11:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936624"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=86901225"
     },
@@ -2836,7 +2831,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Duna - Parte 3 · 2026-12-16 11:40 Sala 1 R$ 58,13; 2026-12-16 13:00 Sala 5 R$ 87,77; 2026-12-16 16:40 Sala 5 R$ 87,77; 2026-12-16 19:00 Sala 1 R$ 58,13; 2026-12-16 20:20 Sala 5 R$ 87,77; 2026-12-17 13:00 Sala 5 R$ 80,93; 2026-12-17 16:40 Sala 5 R$ 80,93; 2026-12-17 20:20 Sala 5 R$ 80,93; 2026-12-18 13:00 Sala 5 R$ 87,77; 2026-12-18 16:40 Sala 5 R$ 87,77; 2026-12-18 20:20 Sala 5 R$ 87,77; 2026-12-19 13:00 Sala 5 R$ 87,77; 2026-12-19 16:40 Sala 5 R$ 87,77; 2026-12-19 20:20 Sala 5 R$ 87,77; 2026-12-20 13:00 Sala 5 R$ 87,77; 2026-12-20 16:40 Sala 5 R$ 87,77; 2026",
+   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Duna - Parte 3 · 2026-12-16 13:00 Sala 5 R$ 87,77; 2026-12-16 16:40 Sala 5 R$ 87,77; 2026-12-16 19:00 Sala 1 R$ 58,13; 2026-12-16 20:20 Sala 5 R$ 87,77; 2026-12-17 13:00 Sala 5 R$ 80,93; 2026-12-17 16:40 Sala 5 R$ 80,93; 2026-12-17 20:20 Sala 5 R$ 80,93; 2026-12-18 13:00 Sala 5 R$ 87,77; 2026-12-18 16:40 Sala 5 R$ 87,77; 2026-12-18 20:20 Sala 5 R$ 87,77; 2026-12-19 13:00 Sala 5 R$ 87,77; 2026-12-19 16:40 Sala 5 R$ 87,77; 2026-12-19 20:20 Sala 5 R$ 87,77; 2026-12-20 13:00 Sala 5 R$ 87,77; 2026-12-20 16:40 Sala 5 R$ 87,77; 2026-12-20 20:20 Sala 5 R$ 87,77; 2026",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-4-31537"
@@ -2995,21 +2990,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87164466"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87236024"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936670"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:50",
@@ -3955,7 +3935,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Vingadores: Doutor Destino · 2026-12-16 10:15 Sala 6 R$ 116,27; 2026-12-16 11:00 Sala 4 R$ 68,39; 2026-12-16 11:40 Sala 2 R$ 57; 2026-12-16 12:50 Sala 3 R$ 68,39; 2026-12-16 13:45 Sala 6 R$ 116,27; 2026-12-16 14:30 Sala 4 R$ 68,39; 2026-12-16 15:10 Sala 2 R$ 57; 2026-12-16 16:20 Sala 3 R$ 68,39; 2026-12-16 17:15 Sala 6 R$ 98,03; 2026-12-16 18:00 Sala 4 R$ 68,39; 2026-12-16 18:40 Sala 2 R$ 57; 2026-12-16 19:50 Sala 3 R$ 68,39; 2026-12-16 20:45 Sala 6 R$ 116,27; 2026-12-16 21:30 Sala 4 R$ 68,39; 2026-12-16 22:10 Sala 2 R$ 57; 2026-12-16 22:40 Sala 1 R$ 57; 2026",
+   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Vingadores: Doutor Destino · 2026-12-16 12:50 Sala 3 R$ 68,39; 2026-12-16 13:45 Sala 6 R$ 116,27; 2026-12-16 14:30 Sala 4 R$ 68,39; 2026-12-16 15:10 Sala 2 R$ 57; 2026-12-16 16:20 Sala 3 R$ 68,39; 2026-12-16 17:15 Sala 6 R$ 98,03; 2026-12-16 18:00 Sala 4 R$ 68,39; 2026-12-16 18:40 Sala 2 R$ 57; 2026-12-16 19:50 Sala 3 R$ 68,39; 2026-12-16 20:45 Sala 6 R$ 116,27; 2026-12-16 21:30 Sala 4 R$ 68,39; 2026-12-16 22:10 Sala 2 R$ 57; 2026-12-16 22:40 Sala 1 R$ 57; 2026-12-16 23:20 Sala 3 R$ 68,39; 2026-12-17 10:15 Sala 6 R$ 110,57; 2026-12-17 11:00 Sala 4 R$ 63,83; 2",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-4-25347"
@@ -4007,16 +3987,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916807"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916875"
-    },
     {
      "data": "2026-12-16",
      "hora": "15:30",
@@ -4217,7 +4187,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Carioca Shopping · Duna - Parte 3 · 2026-12-16 11:30 Sala 2 R$ 44,46; 2026-12-16 12:20 Sala 4 R$ 44,46; 2026-12-16 15:30 Sala 2 R$ 44,46; 2026-12-16 22:30 Sala 2 R$ 44,46; 2026-12-17 12:10 Sala 2 R$ 44,46; 2026-12-17 13:00 Sala 4 R$ 44,46; 2026-12-17 16:40 Sala 4 R$ 44,46; 2026-12-17 20:20 Sala 4 R$ 44,46; 2026-12-17 23:50 Sala 4 R$ 44,46; 2026-12-18 12:10 Sala 2 R$ 44,46; 2026-12-18 13:00 Sala 4 R$ 44,46; 2026-12-18 16:40 Sala 4 R$ 44,46; 2026-12-18 20:20 Sala 4 R$ 44,46; 2026-12-18 23:50 Sala 4 R$ 44,46; 2026-12-19 12:10 Sala 2 R$ 44,46; 2026-12-19 13:00 Sala 4 R$ 44,",
+   "trecho_fonte": "Ingresso.com · Cinemark Carioca Shopping · Duna - Parte 3 · 2026-12-16 15:30 Sala 2 R$ 44,46; 2026-12-16 22:30 Sala 2 R$ 44,46; 2026-12-17 12:10 Sala 2 R$ 44,46; 2026-12-17 13:00 Sala 4 R$ 44,46; 2026-12-17 16:40 Sala 4 R$ 44,46; 2026-12-17 20:20 Sala 4 R$ 44,46; 2026-12-17 23:50 Sala 4 R$ 44,46; 2026-12-18 12:10 Sala 2 R$ 44,46; 2026-12-18 13:00 Sala 4 R$ 44,46; 2026-12-18 16:40 Sala 4 R$ 44,46; 2026-12-18 20:20 Sala 4 R$ 44,46; 2026-12-18 23:50 Sala 4 R$ 44,46; 2026-12-19 12:10 Sala 2 R$ 44,46; 2026-12-19 13:00 Sala 4 R$ 44,46; 2026-12-19 16:40 Sala 4 R$ 44,46; 2026-12-19 20:20 Sala 4 R$ 44,",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-354-31537"
@@ -4467,21 +4437,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87166699"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244662"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916872"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:50",
@@ -5627,7 +5582,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Carioca Shopping · Vingadores: Doutor Destino · 2026-12-16 10:15 Sala 3 R$ 60,41; 2026-12-16 11:00 Sala 5 R$ 52,44; 2026-12-16 11:50 Sala 1 R$ 60,41; 2026-12-16 12:50 Sala 6 R$ 50,16; 2026-12-16 13:45 Sala 3 R$ 60,41; 2026-12-16 14:30 Sala 5 R$ 52,44; 2026-12-16 15:10 Sala 1 R$ 60,41; 2026-12-16 15:50 Sala 4 R$ 43,32; 2026-12-16 16:20 Sala 6 R$ 50,16; 2026-12-16 17:15 Sala 3 R$ 50,16; 2026-12-16 18:00 Sala 5 R$ 52,44; 2026-12-16 18:40 Sala 1 R$ 60,41; 2026-12-16 19:00 Sala 2 R$ 52,44; 2026-12-16 19:20 Sala 4 R$ 43,32; 2026-12-16 19:50 Sala 6 R$ 50,16; 2026-12-16 20:45 S",
+   "trecho_fonte": "Ingresso.com · Cinemark Carioca Shopping · Vingadores: Doutor Destino · 2026-12-16 12:50 Sala 6 R$ 50,16; 2026-12-16 13:45 Sala 3 R$ 60,41; 2026-12-16 14:30 Sala 5 R$ 52,44; 2026-12-16 15:10 Sala 1 R$ 60,41; 2026-12-16 15:50 Sala 4 R$ 43,32; 2026-12-16 16:20 Sala 6 R$ 50,16; 2026-12-16 17:15 Sala 3 R$ 50,16; 2026-12-16 18:00 Sala 5 R$ 52,44; 2026-12-16 18:40 Sala 1 R$ 60,41; 2026-12-16 19:00 Sala 2 R$ 52,44; 2026-12-16 19:20 Sala 4 R$ 43,32; 2026-12-16 19:50 Sala 6 R$ 50,16; 2026-12-16 20:45 Sala 3 R$ 60,41; 2026-12-16 21:30 Sala 5 R$ 52,44; 2026-12-16 22:10 Sala 1 R$ 60,41; 2026-12-16 22:50 S",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-354-25347"
@@ -5681,21 +5636,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "10:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932559"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932517"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932554"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "13:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87932468"
     },
@@ -5736,8 +5676,28 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966776"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87417111"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966772"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966731"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966644"
     },
     {
      "data": "2026-12-17",
@@ -5746,8 +5706,43 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966647"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966693"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966684"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417010"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966734"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966655"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966771"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966765"
     },
     {
      "data": "2026-12-18",
@@ -5756,13 +5751,63 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966659"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966656"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966710"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417127"
     },
     {
      "data": "2026-12-18",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966755"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966662"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966750"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417750"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966657"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966717"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966666"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966768"
     },
     {
      "data": "2026-12-19",
@@ -5771,13 +5816,63 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966748"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966651"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966762"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417019"
     },
     {
      "data": "2026-12-19",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966769"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966720"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966737"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417742"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966718"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966749"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966770"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966709"
     },
     {
      "data": "2026-12-20",
@@ -5786,13 +5881,63 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966742"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966774"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966672"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417793"
     },
     {
      "data": "2026-12-20",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966744"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966678"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966757"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417008"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966719"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966773"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966661"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966713"
     },
     {
      "data": "2026-12-21",
@@ -5801,13 +5946,63 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966685"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966740"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966721"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417042"
     },
     {
      "data": "2026-12-21",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966677"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966764"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966674"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417752"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966756"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966679"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966665"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966789"
     },
     {
      "data": "2026-12-22",
@@ -5816,13 +6011,63 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966702"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966782"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966739"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417115"
     },
     {
      "data": "2026-12-22",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966743"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966760"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966667"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417802"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966696"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966700"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966673"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966670"
     },
     {
      "data": "2026-12-23",
@@ -5831,13 +6076,58 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966676"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966708"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966723"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417126"
     },
     {
      "data": "2026-12-23",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966705"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966699"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966788"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417012"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966724"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966683"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966727"
     }
    ],
    "cartaz": null,
@@ -5854,10 +6144,142 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Duna - Parte 3 · 2026-12-16 10:20 Sala 2 R$ 46,74; 2026-12-16 11:10 Sala 1 R$ 46,74; 2026-12-16 12:00 Sala 9 R$ 46,74; 2026-12-16 13:50 Sala 2 R$ 46,74; 2026-12-16 14:40 Sala 1 R$ 46,74; 2026-12-16 15:30 Sala 9 R$ 46,74; 2026-12-16 17:20 Sala 2 R$ 46,74; 2026-12-16 18:30 Sala 4 R$ 70,67; 2026-12-16 19:00 Sala 9 R$ 46,74; 2026-12-16 21:40 Sala 1 R$ 46,74; 2026-12-16 22:30 Sala 9 R$ 46,74; 2026-12-17 13:00 Sala 7 R$ 46,74; 2026-12-17 16:40 Sala 7 R$ 46,74; 2026-12-17 20:20 Sala 7 R$ 46,74; 2026-12-18 13:00 Sala 7 R$ 46,74; 2026-12-18 16:40 Sala 7 R$ 46,74; 2026",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Duna - Parte 3 · 2026-12-16 13:50 Sala 2 R$ 46,74; 2026-12-16 14:40 Sala 1 R$ 46,74; 2026-12-16 15:30 Sala 9 R$ 46,74; 2026-12-16 17:20 Sala 2 R$ 46,74; 2026-12-16 18:30 Sala 4 R$ 70,67; 2026-12-16 19:00 Sala 9 R$ 46,74; 2026-12-16 21:40 Sala 1 R$ 46,74; 2026-12-16 22:30 Sala 9 R$ 46,74; 2026-12-17 10:50 Sala 2 R$ 46,74; 2026-12-17 13:00 Sala 7 R$ 46,74; 2026-12-17 13:30 Sala 5 R$ 46,74; 2026-12-17 14:20 Sala 2 R$ 46,74; 2026-12-17 16:10 Sala 11 R$ 46,74; 2026-12-17 16:40 Sala 7 R$ 46,74; 2026-12-17 17:50 Sala 2 R$ 46,74; 2026-12-17 18:20 Sala 4 R$ 70,67; 202",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-3-31537"
+  },
+  {
+   "titulo": "Enfeitiçadas: Bem-Vindos A Hexe",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Downtown",
+   "endereco": "Av. das Américas 500",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966761"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966643"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966751"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966689"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966701"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966694"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966682"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 36,48 a R$ 45,60 (preço da plataforma)",
+   "preco_min": 36.48,
+   "preco_max": 45.6,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Hexed. Direção de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "sinopse_en": "Original title: Hexed. Directed by Josie Trinidad, Jason Hand, Fawn Veerasunthorn. United States, 2026, 103 min.",
+   "sinopse_es": "Título original: Hexed. Dirección de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
+   "link_espaco": "",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Enfeitiçadas: Bem-Vindos A Hexe · 2026-12-17 10:30 Sala 7 R$ 45,60; 2026-12-18 10:30 Sala 7 R$ 45,60; 2026-12-19 10:30 Sala 7 R$ 45,60; 2026-12-20 10:30 Sala 7 R$ 45,60; 2026-12-21 10:30 Sala 7 R$ 36,48; 2026-12-22 10:30 Sala 7 R$ 36,48; 2026-12-23 10:30 Sala 7 R$ 36,48",
+   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
+   "automatica": true,
+   "id": "2026-12-10-cine-3-32983"
+  },
+  {
+   "titulo": "Eu Sou O Rocky",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Downtown",
+   "endereco": "Av. das Américas 500",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966733"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966766"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966767"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966712"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966787"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966669"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966775"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 54,72 a R$ 57 (preço da plataforma)",
+   "preco_min": 54.72,
+   "preco_max": 57.0,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: I Play Rocky. Direção de Peter Farrelly. Estados Unidos, 2026, 128 min.",
+   "sinopse_en": "Original title: I Play Rocky. Directed by Peter Farrelly. United States, 2026, 128 min.",
+   "sinopse_es": "Título original: I Play Rocky. Dirección de Peter Farrelly. Estados Unidos, 2026, 128 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=rio-de-janeiro",
+   "link_espaco": "",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Eu Sou O Rocky · 2026-12-17 23:55 Sala 8 R$ 57; 2026-12-18 23:55 Sala 8 R$ 57; 2026-12-19 23:55 Sala 8 R$ 57; 2026-12-20 23:55 Sala 8 R$ 57; 2026-12-21 23:55 Sala 8 R$ 54,72; 2026-12-22 23:55 Sala 8 R$ 54,72; 2026-12-23 23:55 Sala 8 R$ 54,72",
+   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
+   "automatica": true,
+   "id": "2026-12-10-cine-3-32254"
   },
   {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -5874,12 +6296,47 @@
      "data": "2026-12-16",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87932513"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966687"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966645"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966664"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966663"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966780"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966779"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966781"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 45,60 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 36.48,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -5890,7 +6347,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Jogos Vorazes: Amanhecer Na Colheita · 2026-12-16 20:50 Sala 2 R$ 36,48",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Jogos Vorazes: Amanhecer Na Colheita · 2026-12-16 20:50 Sala 2 R$ 36,48; 2026-12-17 23:40 Sala 5 R$ 45,60; 2026-12-18 23:40 Sala 5 R$ 45,60; 2026-12-19 23:40 Sala 5 R$ 45,60; 2026-12-20 23:40 Sala 5 R$ 45,60; 2026-12-21 23:40 Sala 5 R$ 36,48; 2026-12-22 23:40 Sala 5 R$ 36,48; 2026-12-23 23:40 Sala 5 R$ 36,48",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-3-29919"
@@ -5979,11 +6436,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932601"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "23:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87932576"
     },
@@ -6007,46 +6459,10 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Shrek (25º Aniversário) · 2026-12-16 11:20 Sala 7 R$ 34,20; 2026-12-16 23:40 Sala 7 R$ 34,20; 2026-12-16 23:55 Sala 8 R$ 45,60",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Shrek (25º Aniversário) · 2026-12-16 23:40 Sala 7 R$ 34,20; 2026-12-16 23:55 Sala 8 R$ 45,60",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-3-33422"
-  },
-  {
-   "titulo": "Verão Da Lata",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Downtown",
-   "endereco": "Av. das Américas 500",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932516"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 36.48,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Santiago Dellape. Brasil, 2026, 85 min.",
-   "sinopse_en": "Directed by Santiago Dellape. Brazil, 2026, 85 min.",
-   "sinopse_es": "Dirección de Santiago Dellape. Brasil, 2026, 85 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Verão Da Lata · 2026-12-16 10:30 Sala 5 R$ 36,48",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "id": "2026-12-10-cine-3-33717"
   },
   {
    "titulo": "Vingadores: Doutor Destino",
@@ -6059,41 +6475,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87168276"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "10:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932498"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87236078"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87165887"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932600"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238926"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932438"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:50",
@@ -6251,13 +6632,28 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966791"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165959"
     },
     {
      "data": "2026-12-17",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966650"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87239181"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966741"
     },
     {
      "data": "2026-12-17",
@@ -6296,6 +6692,11 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966671"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87238738"
     },
@@ -6328,6 +6729,11 @@
      "data": "2026-12-17",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238737"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966728"
     },
     {
      "data": "2026-12-17",
@@ -6371,6 +6777,11 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966653"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87239217"
     },
@@ -6391,13 +6802,28 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966746"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165919"
     },
     {
      "data": "2026-12-18",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966658"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87239383"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966654"
     },
     {
      "data": "2026-12-18",
@@ -6436,6 +6862,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966732"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87239238"
     },
@@ -6468,6 +6899,11 @@
      "data": "2026-12-18",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238928"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966759"
     },
     {
      "data": "2026-12-18",
@@ -6511,6 +6947,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966754"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87239396"
     },
@@ -6531,13 +6972,28 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966711"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165912"
     },
     {
      "data": "2026-12-19",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966691"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238761"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966736"
     },
     {
      "data": "2026-12-19",
@@ -6576,6 +7032,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966648"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87238743"
     },
@@ -6608,6 +7069,11 @@
      "data": "2026-12-19",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238932"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966752"
     },
     {
      "data": "2026-12-19",
@@ -6651,6 +7117,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966690"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87238740"
     },
@@ -6671,13 +7142,28 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966660"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165881"
     },
     {
      "data": "2026-12-20",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966777"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87244369"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966692"
     },
     {
      "data": "2026-12-20",
@@ -6716,6 +7202,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966730"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244373"
     },
@@ -6748,6 +7239,11 @@
      "data": "2026-12-20",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238921"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966668"
     },
     {
      "data": "2026-12-20",
@@ -6791,6 +7287,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966703"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87238802"
     },
@@ -6811,13 +7312,28 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966735"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165838"
     },
     {
      "data": "2026-12-21",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966686"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87244370"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966786"
     },
     {
      "data": "2026-12-21",
@@ -6856,6 +7372,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966695"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244388"
     },
@@ -6888,6 +7409,11 @@
      "data": "2026-12-21",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87239388"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966688"
     },
     {
      "data": "2026-12-21",
@@ -6931,6 +7457,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966714"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87239184"
     },
@@ -6951,13 +7482,28 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966753"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165874"
     },
     {
      "data": "2026-12-22",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966778"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238834"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966675"
     },
     {
      "data": "2026-12-22",
@@ -6996,6 +7542,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966706"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244396"
     },
@@ -7028,6 +7579,11 @@
      "data": "2026-12-22",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87244395"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966707"
     },
     {
      "data": "2026-12-22",
@@ -7071,6 +7627,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966722"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244381"
     },
@@ -7091,13 +7652,28 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966716"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165909"
     },
     {
      "data": "2026-12-23",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966680"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87244385"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966704"
     },
     {
      "data": "2026-12-23",
@@ -7136,6 +7712,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966725"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244386"
     },
@@ -7168,6 +7749,11 @@
      "data": "2026-12-23",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87239372"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966715"
     },
     {
      "data": "2026-12-23",
@@ -7208,6 +7794,11 @@
      "data": "2026-12-23",
      "hora": "22:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87238844"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966783"
     },
     {
      "data": "2026-12-23",
@@ -7814,7 +8405,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Vingadores: Doutor Destino · 2026-12-16 10:15 Sala 8 R$ 98,03; 2026-12-16 10:40 Sala 11 R$ 45,60; 2026-12-16 11:00 Sala 3 R$ 55,86; 2026-12-16 11:30 Sala 4 R$ 94,61; 2026-12-16 11:50 Sala 12 R$ 55,86; 2026-12-16 12:10 Sala 6 R$ 55,86; 2026-12-16 12:30 Sala 10 R$ 45,60; 2026-12-16 12:50 Sala 5 R$ 45,60; 2026-12-16 13:30 Sala 7 R$ 45,60; 2026-12-16 13:45 Sala 8 R$ 98,03; 2026-12-16 14:10 Sala 11 R$ 45,60; 2026-12-16 14:30 Sala 3 R$ 55,86; 2026-12-16 15:00 Sala 4 R$ 94,61; 2026-12-16 15:20 Sala 12 R$ 55,86; 2026-12-16 15:40 Sala 6 R$ 55,86; 2026-12-16 16:00 Sala",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Vingadores: Doutor Destino · 2026-12-16 12:50 Sala 5 R$ 45,60; 2026-12-16 13:30 Sala 7 R$ 45,60; 2026-12-16 13:45 Sala 8 R$ 98,03; 2026-12-16 14:10 Sala 11 R$ 45,60; 2026-12-16 14:30 Sala 3 R$ 55,86; 2026-12-16 15:00 Sala 4 R$ 94,61; 2026-12-16 15:20 Sala 12 R$ 55,86; 2026-12-16 15:40 Sala 6 R$ 55,86; 2026-12-16 16:00 Sala 10 R$ 45,60; 2026-12-16 16:20 Sala 5 R$ 45,60; 2026-12-16 17:00 Sala 7 R$ 45,60; 2026-12-16 17:15 Sala 8 R$ 90,05; 2026-12-16 17:40 Sala 11 R$ 45,60; 2026-12-16 18:00 Sala 3 R$ 55,86; 2026-12-16 18:10 Sala 1 R$ 45,60; 2026-12-16 18:50 Sala ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-3-25347"
@@ -7866,16 +8457,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "11:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931771"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931692"
-    },
     {
      "data": "2026-12-16",
      "hora": "14:40",
@@ -8121,7 +8702,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Duna - Parte 3 · 2026-12-16 11:10 Sala 6 R$ 49,02; 2026-12-16 12:10 Sala 3 R$ 49,02; 2026-12-16 14:40 Sala 6 R$ 49,02; 2026-12-16 15:40 Sala 3 R$ 49,02; 2026-12-16 21:40 Sala 6 R$ 49,02; 2026-12-16 22:40 Sala 3 R$ 49,02; 2026-12-17 13:00 Sala 1 R$ 44,46; 2026-12-17 15:00 Sala 6 R$ 44,46; 2026-12-17 16:40 Sala 1 R$ 44,46; 2026-12-17 20:20 Sala 1 R$ 44,46; 2026-12-17 22:40 Sala 6 R$ 44,46; 2026-12-17 23:50 Sala 1 R$ 44,46; 2026-12-18 13:00 Sala 1 R$ 49,02; 2026-12-18 15:00 Sala 6 R$ 49,02; 2026-12-18 16:40 Sala 1 R$ 49,02; 2026-12-18 20:20 Sala 1 R$ ",
+   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Duna - Parte 3 · 2026-12-16 14:40 Sala 6 R$ 49,02; 2026-12-16 15:40 Sala 3 R$ 49,02; 2026-12-16 21:40 Sala 6 R$ 49,02; 2026-12-16 22:40 Sala 3 R$ 49,02; 2026-12-17 13:00 Sala 1 R$ 44,46; 2026-12-17 15:00 Sala 6 R$ 44,46; 2026-12-17 16:40 Sala 1 R$ 44,46; 2026-12-17 20:20 Sala 1 R$ 44,46; 2026-12-17 22:40 Sala 6 R$ 44,46; 2026-12-17 23:50 Sala 1 R$ 44,46; 2026-12-18 13:00 Sala 1 R$ 49,02; 2026-12-18 15:00 Sala 6 R$ 49,02; 2026-12-18 16:40 Sala 1 R$ 49,02; 2026-12-18 20:20 Sala 1 R$ 49,02; 2026-12-18 22:40 Sala 6 R$ 49,02; 2026-12-18 23:50 Sala 1 R$ ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1210-31537"
@@ -8376,26 +8957,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87165624"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931755"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931731"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931742"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:50",
@@ -9656,7 +10217,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Vingadores: Doutor Destino · 2026-12-16 10:15 Sala 7 R$ 82,07; 2026-12-16 11:00 Sala 2 R$ 58,13; 2026-12-16 12:00 Sala 4 R$ 58,13; 2026-12-16 12:30 Sala 5 R$ 58,13; 2026-12-16 12:50 Sala 1 R$ 47,88; 2026-12-16 13:45 Sala 7 R$ 82,07; 2026-12-16 14:30 Sala 2 R$ 58,13; 2026-12-16 15:30 Sala 4 R$ 58,13; 2026-12-16 16:00 Sala 5 R$ 58,13; 2026-12-16 16:30 Sala 1 R$ 47,88; 2026-12-16 17:15 Sala 7 R$ 71,81; 2026-12-16 18:00 Sala 2 R$ 58,13; 2026-12-16 18:10 Sala 6 R$ 47,88; 2026-12-16 19:00 Sala 4 R$ 58,13; 2026-12-16 19:10 Sala 3 R$ 47,88; 2026-12-16 19:3",
+   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Vingadores: Doutor Destino · 2026-12-16 12:50 Sala 1 R$ 47,88; 2026-12-16 13:45 Sala 7 R$ 82,07; 2026-12-16 14:30 Sala 2 R$ 58,13; 2026-12-16 15:30 Sala 4 R$ 58,13; 2026-12-16 16:00 Sala 5 R$ 58,13; 2026-12-16 16:30 Sala 1 R$ 47,88; 2026-12-16 17:15 Sala 7 R$ 71,81; 2026-12-16 18:00 Sala 2 R$ 58,13; 2026-12-16 18:10 Sala 6 R$ 47,88; 2026-12-16 19:00 Sala 4 R$ 58,13; 2026-12-16 19:10 Sala 3 R$ 47,88; 2026-12-16 19:30 Sala 5 R$ 58,13; 2026-12-16 20:00 Sala 1 R$ 47,88; 2026-12-16 20:45 Sala 7 R$ 82,07; 2026-12-16 21:30 Sala 2 R$ 58,13; 2026-12-16 22:3",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1210-25347"
@@ -9710,11 +10271,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87935018"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87935023"
     },
@@ -9744,6 +10300,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416603"
     },
     {
+     "data": "2026-12-17",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966785"
+    },
+    {
      "data": "2026-12-18",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416608"
@@ -9757,6 +10318,11 @@
      "data": "2026-12-18",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87416607"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966784"
     },
     {
      "data": "2026-12-19",
@@ -9774,6 +10340,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416609"
     },
     {
+     "data": "2026-12-19",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966697"
+    },
+    {
      "data": "2026-12-20",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416612"
@@ -9787,6 +10358,11 @@
      "data": "2026-12-20",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87416613"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966799"
     },
     {
      "data": "2026-12-21",
@@ -9804,6 +10380,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416617"
     },
     {
+     "data": "2026-12-21",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966797"
+    },
+    {
      "data": "2026-12-22",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416620"
@@ -9819,6 +10400,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416619"
     },
     {
+     "data": "2026-12-22",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966808"
+    },
+    {
      "data": "2026-12-23",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416618"
@@ -9832,6 +10418,11 @@
      "data": "2026-12-23",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87416622"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966796"
     }
    ],
    "cartaz": null,
@@ -9848,7 +10439,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Duna - Parte 3 · 2026-12-16 11:20 Prime 1 R$ 95,75; 2026-12-16 14:50 Prime 1 R$ 95,75; 2026-12-16 18:30 Prime 1 R$ 95,75; 2026-12-16 22:00 Prime 1 R$ 95,75; 2026-12-17 13:00 Prime 2 R$ 95,75; 2026-12-17 16:40 Prime 2 R$ 95,75; 2026-12-17 20:20 Prime 2 R$ 95,75; 2026-12-18 13:00 Prime 2 R$ 99,17; 2026-12-18 16:40 Prime 2 R$ 99,17; 2026-12-18 20:20 Prime 2 R$ 99,17; 2026-12-19 13:00 Prime 2 R$ 99,17; 2026-12-19 16:40 Prime 2 R$ 99,17; 2026-12-19 20:20 Prime 2 R$ 99,17; 2026-12-20 13:00 Prime 2 R$ 99,17; 2026-12-20 16:40 Prime 2 R$ 99,17; 2026-12-20 20:20 Pr",
+   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Duna - Parte 3 · 2026-12-16 14:50 Prime 1 R$ 95,75; 2026-12-16 18:30 Prime 1 R$ 95,75; 2026-12-16 22:00 Prime 1 R$ 95,75; 2026-12-17 13:00 Prime 2 R$ 95,75; 2026-12-17 16:40 Prime 2 R$ 95,75; 2026-12-17 20:20 Prime 2 R$ 95,75; 2026-12-17 23:50 Prime 2 R$ 92,33; 2026-12-18 13:00 Prime 2 R$ 99,17; 2026-12-18 16:40 Prime 2 R$ 99,17; 2026-12-18 20:20 Prime 2 R$ 99,17; 2026-12-18 23:50 Prime 2 R$ 95,75; 2026-12-19 13:00 Prime 2 R$ 99,17; 2026-12-19 16:40 Prime 2 R$ 99,17; 2026-12-19 20:20 Prime 2 R$ 99,17; 2026-12-19 23:50 Prime 2 R$ 95,75; 2026-12-20 13:00 Pr",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1055-31537"
@@ -9939,12 +10530,47 @@
      "data": "2026-12-16",
      "hora": "23:55",
      "compra": "https://checkout.ingresso.com/?sessionId=87935032"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966729"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966738"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966726"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966801"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966804"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966792"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966794"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 86,63 (preço da plataforma)",
+   "preco_texto": "R$ 86,63 a R$ 98,03 (preço da plataforma)",
    "preco_min": 86.63,
-   "preco_max": 86.63,
+   "preco_max": 98.03,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -9955,7 +10581,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Shrek (25º Aniversário) · 2026-12-16 23:55 Prime 2 R$ 86,63",
+   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Shrek (25º Aniversário) · 2026-12-16 23:55 Prime 2 R$ 86,63; 2026-12-17 10:40 Prime 2 R$ 94,61; 2026-12-18 10:40 Prime 2 R$ 98,03; 2026-12-19 10:40 Prime 2 R$ 98,03; 2026-12-20 10:40 Prime 2 R$ 98,03; 2026-12-21 10:40 Prime 2 R$ 86,63; 2026-12-22 10:40 Prime 2 R$ 86,63; 2026-12-23 10:40 Prime 2 R$ 86,63",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1055-33422"
@@ -9971,21 +10597,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242514"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87241992"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87935021"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:45",
@@ -10040,6 +10651,11 @@
      "data": "2026-12-17",
      "hora": "11:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87242601"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966698"
     },
     {
      "data": "2026-12-17",
@@ -10098,6 +10714,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966681"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "13:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87242276"
     },
@@ -10150,6 +10771,11 @@
      "data": "2026-12-19",
      "hora": "11:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87242724"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966790"
     },
     {
      "data": "2026-12-19",
@@ -10208,6 +10834,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966803"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "13:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87242042"
     },
@@ -10260,6 +10891,11 @@
      "data": "2026-12-21",
      "hora": "11:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87242348"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966807"
     },
     {
      "data": "2026-12-21",
@@ -10318,6 +10954,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966802"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "13:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87242152"
     },
@@ -10370,6 +11011,11 @@
      "data": "2026-12-23",
      "hora": "11:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87242226"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966798"
     },
     {
      "data": "2026-12-23",
@@ -10656,7 +11302,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Vingadores: Doutor Destino · 2026-12-16 10:15 Prime 2 R$ 109,43; 2026-12-16 11:00 Prime 4 R$ 109,43; 2026-12-16 12:40 Prime 3 R$ 109,43; 2026-12-16 13:45 Prime 2 R$ 109,43; 2026-12-16 14:30 Prime 4 R$ 109,43; 2026-12-16 16:20 Prime 3 R$ 109,43; 2026-12-16 17:15 Prime 2 R$ 98,03; 2026-12-16 18:00 Prime 4 R$ 109,43; 2026-12-16 19:40 Prime 3 R$ 109,43; 2026-12-16 20:45 Prime 2 R$ 109,43; 2026-12-16 21:40 Prime 4 R$ 98,03; 2026-12-16 23:10 Prime 3 R$ 109,43; 2026-12-17 10:15 Prime 1 R$ 107,15; 2026-12-17 11:10 Prime 3 R$ 107,15; 2026-12-17 13:45 Prime 1 R$ 10",
+   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Vingadores: Doutor Destino · 2026-12-16 13:45 Prime 2 R$ 109,43; 2026-12-16 14:30 Prime 4 R$ 109,43; 2026-12-16 16:20 Prime 3 R$ 109,43; 2026-12-16 17:15 Prime 2 R$ 98,03; 2026-12-16 18:00 Prime 4 R$ 109,43; 2026-12-16 19:40 Prime 3 R$ 109,43; 2026-12-16 20:45 Prime 2 R$ 109,43; 2026-12-16 21:40 Prime 4 R$ 98,03; 2026-12-16 23:10 Prime 3 R$ 109,43; 2026-12-17 10:15 Prime 1 R$ 107,15; 2026-12-17 11:10 Prime 3 R$ 107,15; 2026-12-17 12:40 Prime 4 R$ 95,75; 2026-12-17 13:45 Prime 1 R$ 107,15; 2026-12-17 14:40 Prime 3 R$ 107,15; 2026-12-17 16:20 Prime 4 R$ 95,",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1055-25347"
@@ -10949,42 +11595,6 @@
    "id": "2026-12-10-cine-1280-31537"
   },
   {
-   "titulo": "Escola da Magia - Escape Route",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Américas",
-   "endereco": "Av. das Américas 15500",
-   "bairro": "Recreio",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "17:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936385"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 37,45 (preço da plataforma)",
-   "preco_min": 37.45,
-   "preco_max": 37.45,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Brasil, 2019, 60 min.",
-   "sinopse_en": "Brazil, 2019, 60 min.",
-   "sinopse_es": "Brasil, 2019, 60 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/escola-da-magia-escape-route?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Américas · Escola da Magia - Escape Route · 2026-12-16 17:50 Escape - Sala 05 R$ 37,45",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "id": "2026-12-10-cine-1280-22914"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -11177,21 +11787,6 @@
      "data": "2026-12-16",
      "hora": "16:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87936236"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "17:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936363"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "18:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936380"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936402"
     }
    ],
    "cartaz": null,
@@ -11208,51 +11803,10 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/panico-do-expresso-do-oriente-escape-route?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Américas · Pânico Do Expresso Do Oriente - Escape Route · 2026-12-16 16:30 Escape - Sala 03 R$ 17,65; 2026-12-16 17:40 Escape - Sala 03 R$ 17,65; 2026-12-16 18:30 Escape - Sala 03 R$ 17,65; 2026-12-16 19:20 Escape - Sala 03 R$ 17,65",
+   "trecho_fonte": "Ingresso.com · Cinesystem Américas · Pânico Do Expresso Do Oriente - Escape Route · 2026-12-16 16:30 Escape - Sala 03 R$ 17,65",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1280-22788"
-  },
-  {
-   "titulo": "Quarto 66 E Os Segredos Templários - Escape Route",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Américas",
-   "endereco": "Av. das Américas 15500",
-   "bairro": "Recreio",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936398"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "18:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936395"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 37,45 (preço da plataforma)",
-   "preco_min": 37.45,
-   "preco_max": 37.45,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "0 min.",
-   "sinopse_en": "0 min.",
-   "sinopse_es": "0 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/quarto-66-e-os-segredos-templarios-escape-route?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Américas · Quarto 66 E Os Segredos Templários - Escape Route · 2026-12-16 17:30 Escape - Sala 04 R$ 37,45; 2026-12-16 18:50 Escape - Sala 04 R$ 37,45",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "id": "2026-12-10-cine-1280-22791"
   },
   {
    "titulo": "Vingadores: Doutor Destino",
@@ -11265,11 +11819,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252448"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -11925,7 +12474,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Américas · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 6 R$ 61,55; 2026-12-16 13:30 Sala 3 R$ 59,27; 2026-12-16 14:00 Sala 5 R$ 59,27; 2026-12-16 14:15 Sala 4 R$ 59,27; 2026-12-16 14:30 Sala 2 R$ 45,60; 2026-12-16 14:45 Sala 7 R$ 59,27; 2026-12-16 15:30 Sala 6 R$ 61,55; 2026-12-16 16:45 Sala 3 R$ 59,27; 2026-12-16 17:15 Sala 1  R$ 45,60; 2026-12-16 17:15 Sala 5 R$ 59,27; 2026-12-16 17:30 Sala 4 R$ 59,27; 2026-12-16 18:00 Sala 7 R$ 59,27; 2026-12-16 18:45 Sala 6 R$ 61,55; 2026-12-16 20:00 Sala 3 R$ 59,27; 2026-12-16 20:30 Sala 5 R$ 59,27; 2026-12-16 20:45 Sala 4",
+   "trecho_fonte": "Ingresso.com · Cinesystem Américas · Vingadores: Doutor Destino · 2026-12-16 13:30 Sala 3 R$ 59,27; 2026-12-16 14:00 Sala 5 R$ 59,27; 2026-12-16 14:15 Sala 4 R$ 59,27; 2026-12-16 14:30 Sala 2 R$ 45,60; 2026-12-16 14:45 Sala 7 R$ 59,27; 2026-12-16 15:30 Sala 6 R$ 61,55; 2026-12-16 16:45 Sala 3 R$ 59,27; 2026-12-16 17:15 Sala 1  R$ 45,60; 2026-12-16 17:15 Sala 5 R$ 59,27; 2026-12-16 17:30 Sala 4 R$ 59,27; 2026-12-16 18:00 Sala 7 R$ 59,27; 2026-12-16 18:45 Sala 6 R$ 61,55; 2026-12-16 20:00 Sala 3 R$ 59,27; 2026-12-16 20:30 Sala 5 R$ 59,27; 2026-12-16 20:45 Sala 4 R$ 59,27; 2026-12-16 21:15 Sala 7",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1280-25347"
@@ -12229,11 +12778,6 @@
    "bairro": "Bangu",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163706"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -12879,7 +13423,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Bangu - Rio de Janeiro · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 2 R$ 50,16; 2026-12-16 13:30 Sala 5 R$ 50,16; 2026-12-16 14:00 Sala 4 R$ 50,16; 2026-12-16 14:45 Sala 1 R$ 50,16; 2026-12-16 15:00 Sala 6 R$ 50,16; 2026-12-16 15:30 Sala 2 R$ 50,16; 2026-12-16 16:45 Sala 5 R$ 52,44; 2026-12-16 17:15 Sala 4 R$ 50,16; 2026-12-16 18:00 Sala 1 R$ 50,16; 2026-12-16 18:15 Sala 6 R$ 50,16; 2026-12-16 18:45 Sala 2 R$ 50,16; 2026-12-16 20:00 Sala 5 R$ 50,16; 2026-12-16 20:30 Sala 4 R$ 50,16; 2026-12-16 21:15 Sala 1 R$ 50,16; 2026-12-16 21:30 Sala 6 R$ 50,16; 2026-12-16",
+   "trecho_fonte": "Ingresso.com · Cinesystem Bangu - Rio de Janeiro · Vingadores: Doutor Destino · 2026-12-16 13:30 Sala 5 R$ 50,16; 2026-12-16 14:00 Sala 4 R$ 50,16; 2026-12-16 14:45 Sala 1 R$ 50,16; 2026-12-16 15:00 Sala 6 R$ 50,16; 2026-12-16 15:30 Sala 2 R$ 50,16; 2026-12-16 16:45 Sala 5 R$ 52,44; 2026-12-16 17:15 Sala 4 R$ 50,16; 2026-12-16 18:00 Sala 1 R$ 50,16; 2026-12-16 18:15 Sala 6 R$ 50,16; 2026-12-16 18:45 Sala 2 R$ 50,16; 2026-12-16 20:00 Sala 5 R$ 50,16; 2026-12-16 20:30 Sala 4 R$ 50,16; 2026-12-16 21:15 Sala 1 R$ 50,16; 2026-12-16 21:30 Sala 6 R$ 50,16; 2026-12-16 22:00 Sala 2 R$ 50,16; 2026-12-17",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-502-25347"
@@ -13280,42 +13824,6 @@
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1606-34141"
-  },
-  {
-   "titulo": "Deixe-me Viver",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Belas Artes Botafogo",
-   "endereco": "Praia de Botafogo 316",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906569"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Walther Neto. Brasil, 2025, 103 min.",
-   "sinopse_en": "Directed by Walther Neto. Brazil, 2025, 103 min.",
-   "sinopse_es": "Dirección de Walther Neto. Brasil, 2025, 103 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/deixe-me-viver?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Belas Artes Botafogo · Deixe-me Viver · 2026-12-16 12:40 Sala 2 R$ 41,04",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "id": "2026-12-10-cine-1606-34313"
   },
   {
    "titulo": "Duna - Parte 3",
@@ -13946,11 +14454,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87235634"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87235632"
     },
@@ -14224,7 +14727,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Belas Artes Botafogo · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 6 R$ 54,72; 2026-12-16 15:30 Sala 6 R$ 54,72; 2026-12-16 18:45 Sala 6 R$ 54,72; 2026-12-16 22:00 Sala 6 R$ 54,72; 2026-12-17 12:15 Sala 6 R$ 54,72; 2026-12-17 14:00 Sala 1 R$ 54,72; 2026-12-17 15:30 Sala 6 R$ 54,72; 2026-12-17 17:15 Sala 1 R$ 54,72; 2026-12-17 18:45 Sala 6 R$ 54,72; 2026-12-17 20:30 Sala 1 R$ 54,72; 2026-12-17 22:00 Sala 6 R$ 54,72; 2026-12-18 12:15 Sala 6 R$ 54,72; 2026-12-18 14:00 Sala 1 R$ 54,72; 2026-12-18 15:30 Sala 6 R$ 54,72; 2026-12-18 17:15 Sala 1 R$ 54,72; 2026-12-18 1",
+   "trecho_fonte": "Ingresso.com · Cinesystem Belas Artes Botafogo · Vingadores: Doutor Destino · 2026-12-16 15:30 Sala 6 R$ 54,72; 2026-12-16 18:45 Sala 6 R$ 54,72; 2026-12-16 22:00 Sala 6 R$ 54,72; 2026-12-17 12:15 Sala 6 R$ 54,72; 2026-12-17 14:00 Sala 1 R$ 54,72; 2026-12-17 15:30 Sala 6 R$ 54,72; 2026-12-17 17:15 Sala 1 R$ 54,72; 2026-12-17 18:45 Sala 6 R$ 54,72; 2026-12-17 20:30 Sala 1 R$ 54,72; 2026-12-17 22:00 Sala 6 R$ 54,72; 2026-12-18 12:15 Sala 6 R$ 54,72; 2026-12-18 14:00 Sala 1 R$ 54,72; 2026-12-18 15:30 Sala 6 R$ 54,72; 2026-12-18 17:15 Sala 1 R$ 54,72; 2026-12-18 18:45 Sala 6 R$ 54,72; 2026-12-18 2",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1606-25347"
@@ -14498,11 +15001,6 @@
    "bairro": "Ilha do Governador",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87172451"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -14913,7 +15411,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Ilha do Governador · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 1 R$ 54,72; 2026-12-16 13:30 Sala 2 R$ 54,72; 2026-12-16 14:45 Sala 4 R$ 54,72; 2026-12-16 15:30 Sala 1 R$ 54,72; 2026-12-16 16:45 Sala 2 R$ 54,72; 2026-12-16 18:00 Sala 4 R$ 54,72; 2026-12-16 18:45 Sala 1 R$ 54,72; 2026-12-16 20:00 Sala 2 R$ 54,72; 2026-12-16 21:15 Sala 4 R$ 54,72; 2026-12-16 22:00 Sala 1 R$ 54,72; 2026-12-17 12:15 Sala 1 R$ 54,72; 2026-12-17 13:30 Sala 3 R$ 54,72; 2026-12-17 14:45 Sala 4 R$ 54,72; 2026-12-17 15:30 Sala 1 R$ 57; 2026-12-17 16:45 Sala 3 R$ 54,72; 2026-12-17 18:00 ",
+   "trecho_fonte": "Ingresso.com · Cinesystem Ilha do Governador · Vingadores: Doutor Destino · 2026-12-16 13:30 Sala 2 R$ 54,72; 2026-12-16 14:45 Sala 4 R$ 54,72; 2026-12-16 15:30 Sala 1 R$ 54,72; 2026-12-16 16:45 Sala 2 R$ 54,72; 2026-12-16 18:00 Sala 4 R$ 54,72; 2026-12-16 18:45 Sala 1 R$ 54,72; 2026-12-16 20:00 Sala 2 R$ 54,72; 2026-12-16 21:15 Sala 4 R$ 54,72; 2026-12-16 22:00 Sala 1 R$ 54,72; 2026-12-17 12:15 Sala 1 R$ 54,72; 2026-12-17 13:30 Sala 3 R$ 54,72; 2026-12-17 14:45 Sala 4 R$ 54,72; 2026-12-17 15:30 Sala 1 R$ 57; 2026-12-17 16:45 Sala 3 R$ 54,72; 2026-12-17 18:00 Sala 4 R$ 54,72; 2026-12-17 18:45 ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-830-25347"
@@ -15355,11 +15853,6 @@
    "bairro": "Campo Dos Afonsos",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163490"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -16125,7 +16618,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Parque Shopping Sulacap · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 1 R$ 57; 2026-12-16 13:30 Sala 3 R$ 52,44; 2026-12-16 14:00 Sala 6 R$ 41,04; 2026-12-16 14:15 Sala 4 R$ 41,04; 2026-12-16 14:45 Sala 2 R$ 52,44; 2026-12-16 15:00 Sala 5 R$ 41,04; 2026-12-16 15:30 Sala 1 R$ 57; 2026-12-16 16:45 Sala 3 R$ 52,44; 2026-12-16 17:30 Sala 4 R$ 41,04; 2026-12-16 18:00 Sala 2 R$ 52,44; 2026-12-16 18:15 Sala 5 R$ 41,04; 2026-12-16 18:45 Sala 1 R$ 57; 2026-12-16 20:00 Sala 3 R$ 52,44; 2026-12-16 20:30 Sala 6 R$ 41,04; 2026-12-16 20:45 Sala 4 R$ 41,04; 2026-12-16 21:15 S",
+   "trecho_fonte": "Ingresso.com · Cinesystem Parque Shopping Sulacap · Vingadores: Doutor Destino · 2026-12-16 13:30 Sala 3 R$ 52,44; 2026-12-16 14:00 Sala 6 R$ 41,04; 2026-12-16 14:15 Sala 4 R$ 41,04; 2026-12-16 14:45 Sala 2 R$ 52,44; 2026-12-16 15:00 Sala 5 R$ 41,04; 2026-12-16 15:30 Sala 1 R$ 57; 2026-12-16 16:45 Sala 3 R$ 52,44; 2026-12-16 17:30 Sala 4 R$ 41,04; 2026-12-16 18:00 Sala 2 R$ 52,44; 2026-12-16 18:15 Sala 5 R$ 41,04; 2026-12-16 18:45 Sala 1 R$ 57; 2026-12-16 20:00 Sala 3 R$ 52,44; 2026-12-16 20:30 Sala 6 R$ 41,04; 2026-12-16 20:45 Sala 4 R$ 41,04; 2026-12-16 21:15 Sala 2 R$ 52,44; 2026-12-16 21:3",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1281-25347"
@@ -16141,11 +16634,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "19:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886948"
-    },
     {
      "data": "2026-12-17",
      "hora": "16:45",
@@ -16231,7 +16719,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Recreio · Duna - Parte 3 · 2026-12-16 19:30 Sala 4 R$ 57; 2026-12-17 16:45 Sala 4 R$ 57; 2026-12-17 20:00 Sala 4 R$ 57; 2026-12-18 16:45 Sala 4 R$ 57; 2026-12-18 20:00 Sala 4 R$ 57; 2026-12-19 16:45 Sala 4 R$ 57; 2026-12-19 20:00 Sala 4 R$ 57; 2026-12-20 16:45 Sala 4 R$ 57; 2026-12-20 20:00 Sala 4 R$ 57; 2026-12-21 16:45 Sala 4 R$ 43,32; 2026-12-21 20:00 Sala 4 R$ 43,32; 2026-12-22 16:45 Sala 4 R$ 43,32; 2026-12-22 20:00 Sala 4 R$ 43,32; 2026-12-23 16:45 Sala 4 R$ 43,32; 2026-12-23 20:00 Sala 4 R$ 43,32",
+   "trecho_fonte": "Ingresso.com · Cinesystem Recreio · Duna - Parte 3 · 2026-12-17 16:45 Sala 4 R$ 57; 2026-12-17 20:00 Sala 4 R$ 57; 2026-12-18 16:45 Sala 4 R$ 57; 2026-12-18 20:00 Sala 4 R$ 57; 2026-12-19 16:45 Sala 4 R$ 57; 2026-12-19 20:00 Sala 4 R$ 57; 2026-12-20 16:45 Sala 4 R$ 57; 2026-12-20 20:00 Sala 4 R$ 57; 2026-12-21 16:45 Sala 4 R$ 43,32; 2026-12-21 20:00 Sala 4 R$ 43,32; 2026-12-22 16:45 Sala 4 R$ 43,32; 2026-12-22 20:00 Sala 4 R$ 43,32; 2026-12-23 16:45 Sala 4 R$ 43,32; 2026-12-23 20:00 Sala 4 R$ 43,32",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-398-31537"
@@ -16254,11 +16742,6 @@
     },
     {
      "data": "2026-12-16",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244135"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87886949"
     },
@@ -16274,11 +16757,6 @@
     },
     {
      "data": "2026-12-16",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244321"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87244299"
     },
@@ -16286,11 +16764,6 @@
      "data": "2026-12-17",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87944928"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247778"
     },
     {
      "data": "2026-12-17",
@@ -16304,11 +16777,6 @@
     },
     {
      "data": "2026-12-17",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87248237"
-    },
-    {
-     "data": "2026-12-17",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87247928"
     },
@@ -16316,11 +16784,6 @@
      "data": "2026-12-18",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87944893"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247704"
     },
     {
      "data": "2026-12-18",
@@ -16334,11 +16797,6 @@
     },
     {
      "data": "2026-12-18",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87248240"
-    },
-    {
-     "data": "2026-12-18",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87247836"
     },
@@ -16349,11 +16807,6 @@
     },
     {
      "data": "2026-12-19",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247739"
-    },
-    {
-     "data": "2026-12-19",
      "hora": "16:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87247833"
     },
@@ -16361,11 +16814,6 @@
      "data": "2026-12-19",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87944673"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247767"
     },
     {
      "data": "2026-12-19",
@@ -16507,7 +16955,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Recreio · Vingadores: Doutor Destino · 2026-12-16 15:00 Sala 3 R$ 57; 2026-12-16 16:00 Sala 2 R$ 57; 2026-12-16 16:15 Sala 4 R$ 57; 2026-12-16 16:45 Sala 1 R$ 57; 2026-12-16 18:15 Sala 3 R$ 57; 2026-12-16 19:15 Sala 2 R$ 57; 2026-12-16 20:00 Sala 1 R$ 57; 2026-12-17 15:30 Sala 3 R$ 57; 2026-12-17 16:00 Sala 2 R$ 57; 2026-12-17 16:45 Sala 1 R$ 57; 2026-12-17 18:45 Sala 3 R$ 57; 2026-12-17 19:15 Sala 2 R$ 57; 2026-12-17 20:00 Sala 1 R$ 57; 2026-12-18 15:30 Sala 3 R$ 57; 2026-12-18 16:00 Sala 2 R$ 57; 2026-12-18 16:45 Sala 1 R$ 57; 2026-12-18 18:45 Sala 3 R$ 57; 2026-12-",
+   "trecho_fonte": "Ingresso.com · Cinesystem Recreio · Vingadores: Doutor Destino · 2026-12-16 15:00 Sala 3 R$ 57; 2026-12-16 16:15 Sala 4 R$ 57; 2026-12-16 16:45 Sala 1 R$ 57; 2026-12-16 18:15 Sala 3 R$ 57; 2026-12-16 20:00 Sala 1 R$ 57; 2026-12-17 15:30 Sala 3 R$ 57; 2026-12-17 16:45 Sala 1 R$ 57; 2026-12-17 18:45 Sala 3 R$ 57; 2026-12-17 20:00 Sala 1 R$ 57; 2026-12-18 15:30 Sala 3 R$ 57; 2026-12-18 16:45 Sala 1 R$ 57; 2026-12-18 18:45 Sala 3 R$ 57; 2026-12-18 20:00 Sala 1 R$ 57; 2026-12-19 15:30 Sala 3 R$ 57; 2026-12-19 16:45 Sala 1 R$ 57; 2026-12-19 18:45 Sala 3 R$ 57; 2026-12-19 20:00 Sala 1 R$ 57; 2026-12-",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-398-25347"
@@ -16694,7 +17142,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Via Brasil · Duna - Parte 3 · 2026-12-16 14:15 Sala 1 R$ 41,04; 2026-12-16 17:30 Sala 1 R$ 41,04; 2026-12-16 20:45 Sala 1 R$ 41,04; 2026-12-17 14:15 Sala 3 R$ 50,16; 2026-12-17 17:30 Sala 3 R$ 50,16; 2026-12-17 20:45 Sala 3 R$ 50,16; 2026-12-18 14:15 Sala 3 R$ 50,16; 2026-12-18 17:30 Sala 3 R$ 50,16; 2026-12-18 20:45 Sala 3 R$ 50,16; 2026-12-19 14:15 Sala 3 R$ 50,16; 2026-12-19 17:30 Sala 3 R$ 50,16; 2026-12-19 20:45 Sala 3 R$ 50,16; 2026-12-20 14:15 Sala 3 R$ 50,16; 2026-12-20 17:30 Sala 3 R$ 50,16; 2026-12-20 20:45 Sala 3 R$ 50,16; 2026-12-21 14:15 Sala 3 R$ 38,76; ",
+   "trecho_fonte": "Ingresso.com · Cinesystem Via Brasil · Duna - Parte 3 · 2026-12-16 14:15 Sala 1 R$ 50,16; 2026-12-16 17:30 Sala 1 R$ 50,16; 2026-12-16 20:45 Sala 1 R$ 50,16; 2026-12-17 14:15 Sala 3 R$ 50,16; 2026-12-17 17:30 Sala 3 R$ 50,16; 2026-12-17 20:45 Sala 3 R$ 50,16; 2026-12-18 14:15 Sala 3 R$ 50,16; 2026-12-18 17:30 Sala 3 R$ 50,16; 2026-12-18 20:45 Sala 3 R$ 50,16; 2026-12-19 14:15 Sala 3 R$ 50,16; 2026-12-19 17:30 Sala 3 R$ 50,16; 2026-12-19 20:45 Sala 3 R$ 50,16; 2026-12-20 14:15 Sala 3 R$ 50,16; 2026-12-20 17:30 Sala 3 R$ 50,16; 2026-12-20 20:45 Sala 3 R$ 50,16; 2026-12-21 14:15 Sala 3 R$ 38,76; ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-901-31537"
@@ -16776,11 +17224,6 @@
    "bairro": "Irajá",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163329"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -17431,7 +17874,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinesystem Via Brasil · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 4 R$ 50,16; 2026-12-16 13:30 Sala 2 R$ 50,16; 2026-12-16 14:00 Sala 3 R$ 50,16; 2026-12-16 14:15 Sala 6 R$ 50,16; 2026-12-16 14:45 Sala 5 R$ 50,16; 2026-12-16 15:30 Sala 4 R$ 50,16; 2026-12-16 16:45 Sala 2 R$ 50,16; 2026-12-16 17:15 Sala 3 R$ 50,16; 2026-12-16 17:30 Sala 6 R$ 50,16; 2026-12-16 18:00 Sala 5 R$ 50,16; 2026-12-16 18:45 Sala 4 R$ 50,16; 2026-12-16 20:00 Sala 2 R$ 50,16; 2026-12-16 20:30 Sala 3 R$ 50,16; 2026-12-16 20:45 Sala 6 R$ 50,16; 2026-12-16 21:15 Sala 5 R$ 50,16; 2026-12-16 22:00 Sala ",
+   "trecho_fonte": "Ingresso.com · Cinesystem Via Brasil · Vingadores: Doutor Destino · 2026-12-16 13:30 Sala 2 R$ 50,16; 2026-12-16 14:00 Sala 3 R$ 50,16; 2026-12-16 14:15 Sala 6 R$ 50,16; 2026-12-16 14:45 Sala 5 R$ 50,16; 2026-12-16 15:30 Sala 4 R$ 50,16; 2026-12-16 16:45 Sala 2 R$ 50,16; 2026-12-16 17:15 Sala 3 R$ 50,16; 2026-12-16 17:30 Sala 6 R$ 50,16; 2026-12-16 18:00 Sala 5 R$ 50,16; 2026-12-16 18:45 Sala 4 R$ 50,16; 2026-12-16 20:00 Sala 2 R$ 50,16; 2026-12-16 20:30 Sala 3 R$ 50,16; 2026-12-16 20:45 Sala 6 R$ 50,16; 2026-12-16 21:15 Sala 5 R$ 50,16; 2026-12-16 22:00 Sala 4 R$ 50,16; 2026-12-17 12:15 Sala ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-901-25347"
@@ -19969,6 +20412,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87964095"
     },
     {
+     "data": "2026-12-21",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966806"
+    },
+    {
      "data": "2026-12-22",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87964068"
@@ -19998,7 +20446,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/cavalo-selvagem-nove?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
-   "trecho_fonte": "Ingresso.com · Estação Claro Rio · Cavalo Selvagem Nove · 2026-12-17 13:30 Sala 1 R$ 53,58; 2026-12-17 21:10 Sala 1 R$ 53,58; 2026-12-18 13:30 Sala 1 R$ 53,58; 2026-12-19 13:30 Sala 1 R$ 53,58; 2026-12-20 13:30 Sala 1 R$ 53,58; 2026-12-21 13:30 Sala 1 R$ 39,90; 2026-12-22 13:30 Sala 1 R$ 39,90; 2026-12-22 21:10 Sala 1 R$ 19,38; 2026-12-23 13:30 Sala 1 R$ 39,90",
+   "trecho_fonte": "Ingresso.com · Estação Claro Rio · Cavalo Selvagem Nove · 2026-12-17 13:30 Sala 1 R$ 53,58; 2026-12-17 21:10 Sala 1 R$ 53,58; 2026-12-18 13:30 Sala 1 R$ 53,58; 2026-12-19 13:30 Sala 1 R$ 53,58; 2026-12-20 13:30 Sala 1 R$ 53,58; 2026-12-21 13:30 Sala 1 R$ 39,90; 2026-12-21 21:00 Sala 2 R$ 19,38; 2026-12-22 13:30 Sala 1 R$ 39,90; 2026-12-22 21:10 Sala 1 R$ 19,38; 2026-12-23 13:30 Sala 1 R$ 39,90",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-34-32597"
@@ -22301,11 +22749,6 @@
     },
     {
      "data": "2026-12-16",
-     "hora": "17:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=86892196"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "20:45",
      "compra": "https://checkout.ingresso.com/?sessionId=86892372"
     },
@@ -22429,7 +22872,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Leblon (rua) · Duna - Parte 3 · 2026-12-16 13:40 Sala 3 - Projeção Laser R$ 116,27; 2026-12-16 17:10 Sala 3 - Projeção Laser R$ 116,27; 2026-12-16 20:45 Sala 3 - Projeção Laser R$ 116,27; 2026-12-17 14:30 Sala 1 R$ 116,27; 2026-12-17 17:40 Sala 1 R$ 116,27; 2026-12-17 20:50 Sala 1 R$ 116,27; 2026-12-18 14:30 Sala 1 R$ 116,27; 2026-12-18 17:40 Sala 1 R$ 116,27; 2026-12-18 20:50 Sala 1 R$ 116,27; 2026-12-19 14:30 Sala 1 R$ 116,27; 2026-12-19 17:40 Sala 1 R$ 116,27; 2026-12-19 20:50 Sala 1 R$ 116,27; 2026-12-20 14:30 Sala 1 R$ 116,27; 2026-12-20 17:40 Sala 1 R$ 116,27; 202",
+   "trecho_fonte": "Ingresso.com · Kinoplex Leblon (rua) · Duna - Parte 3 · 2026-12-16 13:40 Sala 3 - Projeção Laser R$ 116,27; 2026-12-16 20:45 Sala 3 - Projeção Laser R$ 116,27; 2026-12-17 14:30 Sala 1 R$ 116,27; 2026-12-17 17:40 Sala 1 R$ 116,27; 2026-12-17 20:50 Sala 1 R$ 116,27; 2026-12-18 14:30 Sala 1 R$ 116,27; 2026-12-18 17:40 Sala 1 R$ 116,27; 2026-12-18 20:50 Sala 1 R$ 116,27; 2026-12-19 14:30 Sala 1 R$ 116,27; 2026-12-19 17:40 Sala 1 R$ 116,27; 2026-12-19 20:50 Sala 1 R$ 116,27; 2026-12-20 14:30 Sala 1 R$ 116,27; 2026-12-20 17:40 Sala 1 R$ 116,27; 2026-12-20 20:50 Sala 1 R$ 116,27; 2026-12-21 14:30 Sal",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1575-31537"
@@ -22454,6 +22897,11 @@
      "data": "2026-12-16",
      "hora": "14:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87876967"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966814"
     },
     {
      "data": "2026-12-16",
@@ -22780,7 +23228,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Leblon (rua) · Vingadores: Doutor Destino · 2026-12-16 13:50 Sala 2 R$ 123,11; 2026-12-16 14:40 Sala 1 R$ 116,27; 2026-12-16 17:15 Sala 2 R$ 123,11; 2026-12-16 17:50 Sala 1 R$ 116,27; 2026-12-16 20:40 Sala 2 R$ 123,11; 2026-12-16 21:00 Sala 1 R$ 116,27; 2026-12-16 23:50 Sala 2 R$ 100,31; 2026-12-16 23:50 Sala 3 - Projeção Laser R$ 93,47; 2026-12-16 23:55 Sala 1 R$ 93,47; 2026-12-17 14:00 Sala 2 R$ 123,11; 2026-12-17 14:40 Sala 3 - Projeção Laser R$ 116,27; 2026-12-17 17:20 Sala 2 R$ 123,11; 2026-12-17 17:50 Sala 3 - Projeção Laser R$ 116,27; 2026-12-17 20:40 Sala 2 R$ 1",
+   "trecho_fonte": "Ingresso.com · Kinoplex Leblon (rua) · Vingadores: Doutor Destino · 2026-12-16 13:50 Sala 2 R$ 123,11; 2026-12-16 14:40 Sala 1 R$ 116,27; 2026-12-16 17:10 Sala 3 - Projeção Laser R$ 116,27; 2026-12-16 17:15 Sala 2 R$ 123,11; 2026-12-16 17:50 Sala 1 R$ 116,27; 2026-12-16 20:40 Sala 2 R$ 123,11; 2026-12-16 21:00 Sala 1 R$ 116,27; 2026-12-16 23:50 Sala 2 R$ 100,31; 2026-12-16 23:50 Sala 3 - Projeção Laser R$ 93,47; 2026-12-16 23:55 Sala 1 R$ 93,47; 2026-12-17 14:00 Sala 2 R$ 123,11; 2026-12-17 14:40 Sala 3 - Projeção Laser R$ 116,27; 2026-12-17 17:20 Sala 2 R$ 123,11; 2026-12-17 17:50 Sala 3 - Pr",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1575-25347"
@@ -22935,42 +23383,6 @@
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1100-31537"
-  },
-  {
-   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Madureira",
-   "endereco": "Estrada do Portela 222",
-   "bairro": "Madureira",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87941379"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 45,60 (preço da plataforma)",
-   "preco_min": 45.6,
-   "preco_max": 45.6,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
-   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Madureira · Jogos Vorazes: Amanhecer Na Colheita · 2026-12-16 10:30 Sala 3 R$ 45,60",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "id": "2026-12-10-cine-1100-29919"
   },
   {
    "titulo": "Nosso Lar 3 - Vida Eterna",
@@ -23170,16 +23582,6 @@
    "bairro": "Madureira",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87174651"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87927790"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:40",
@@ -23970,7 +24372,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Madureira · Vingadores: Doutor Destino · 2026-12-16 10:45 Sala 5 R$ 50,16; 2026-12-16 11:20 Sala 4 R$ 45,60; 2026-12-16 13:40 Sala 3 R$ 45,60; 2026-12-16 14:00 Sala 2 R$ 47,88; 2026-12-16 14:00 Sala 5 R$ 50,16; 2026-12-16 14:20 Sala 4 R$ 45,60; 2026-12-16 16:40 Sala 3 R$ 45,60; 2026-12-16 17:00 Sala 2 R$ 47,88; 2026-12-16 17:20 Sala 4 R$ 45,60; 2026-12-16 17:20 Sala 5 R$ 50,16; 2026-12-16 19:40 Sala 3 R$ 45,60; 2026-12-16 20:20 Sala 2 R$ 47,88; 2026-12-16 20:20 Sala 4 R$ 45,60; 2026-12-16 20:40 Sala 5 R$ 50,16; 2026-12-16 22:40 Sala 3 R$ 45,60; 2026-12-16 23:20 Sala 4 R",
+   "trecho_fonte": "Ingresso.com · Kinoplex Madureira · Vingadores: Doutor Destino · 2026-12-16 13:40 Sala 3 R$ 45,60; 2026-12-16 14:00 Sala 2 R$ 47,88; 2026-12-16 14:00 Sala 5 R$ 50,16; 2026-12-16 14:20 Sala 4 R$ 45,60; 2026-12-16 16:40 Sala 3 R$ 45,60; 2026-12-16 17:00 Sala 2 R$ 47,88; 2026-12-16 17:20 Sala 4 R$ 45,60; 2026-12-16 17:20 Sala 5 R$ 50,16; 2026-12-16 19:40 Sala 3 R$ 45,60; 2026-12-16 20:20 Sala 2 R$ 47,88; 2026-12-16 20:20 Sala 4 R$ 45,60; 2026-12-16 20:40 Sala 5 R$ 50,16; 2026-12-16 22:40 Sala 3 R$ 45,60; 2026-12-16 23:20 Sala 4 R$ 45,60; 2026-12-16 23:40 Sala 2 R$ 47,88; 2026-12-16 23:45 Sala 1 R",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1100-25347"
@@ -24174,11 +24576,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87926545"
-    },
-    {
      "data": "2026-12-17",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87961245"
@@ -24215,9 +24612,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 30,78 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 30,78 a R$ 50,16 (preço da plataforma)",
    "preco_min": 30.78,
-   "preco_max": 59.27,
+   "preco_max": 50.16,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -24228,7 +24625,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Nova América · Jogos Vorazes: Amanhecer Na Colheita · 2026-12-16 11:00 Sala 4 R$ 59,27; 2026-12-17 13:30 Sala 4 R$ 50,16; 2026-12-18 13:30 Sala 4 R$ 50,16; 2026-12-19 13:30 Sala 4 R$ 50,16; 2026-12-20 13:30 Sala 4 R$ 50,16; 2026-12-21 13:30 Sala 4 R$ 30,78; 2026-12-22 13:30 Sala 4 R$ 41,04; 2026-12-23 13:30 Sala 4 R$ 41,04",
+   "trecho_fonte": "Ingresso.com · Kinoplex Nova América · Jogos Vorazes: Amanhecer Na Colheita · 2026-12-17 13:30 Sala 4 R$ 50,16; 2026-12-18 13:30 Sala 4 R$ 50,16; 2026-12-19 13:30 Sala 4 R$ 50,16; 2026-12-20 13:30 Sala 4 R$ 50,16; 2026-12-21 13:30 Sala 4 R$ 30,78; 2026-12-22 13:30 Sala 4 R$ 41,04; 2026-12-23 13:30 Sala 4 R$ 41,04",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-14-29919"
@@ -24501,21 +24898,6 @@
    "bairro": "Del Castilho",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87173543"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880259"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880289"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:00",
@@ -25461,7 +25843,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Nova América · Vingadores: Doutor Destino · 2026-12-16 10:45 Sala 6 R$ 50,16; 2026-12-16 11:20 Sala 2 R$ 50,16; 2026-12-16 12:00 Sala 3 R$ 50,16; 2026-12-16 13:00 Sala 1 R$ 54,72; 2026-12-16 13:40 Sala 7 R$ 54,72; 2026-12-16 14:00 Sala 6 R$ 50,16; 2026-12-16 14:15 Sala 5 R$ 50,16; 2026-12-16 14:30 Sala 2 R$ 50,16; 2026-12-16 15:00 Sala 3 R$ 50,16; 2026-12-16 16:40 Sala 1 R$ 54,72; 2026-12-16 17:00 Sala 7 R$ 54,72; 2026-12-16 17:20 Sala 6 R$ 50,16; 2026-12-16 17:30 Sala 5 R$ 50,16; 2026-12-16 17:50 Sala 2 R$ 50,16; 2026-12-16 18:00 Sala 3 R$ 50,16; 2026-12-16 20:00 Sala ",
+   "trecho_fonte": "Ingresso.com · Kinoplex Nova América · Vingadores: Doutor Destino · 2026-12-16 13:00 Sala 1 R$ 54,72; 2026-12-16 13:40 Sala 7 R$ 54,72; 2026-12-16 14:00 Sala 6 R$ 50,16; 2026-12-16 14:15 Sala 5 R$ 50,16; 2026-12-16 14:30 Sala 2 R$ 50,16; 2026-12-16 15:00 Sala 3 R$ 50,16; 2026-12-16 16:40 Sala 1 R$ 54,72; 2026-12-16 17:00 Sala 7 R$ 54,72; 2026-12-16 17:20 Sala 6 R$ 50,16; 2026-12-16 17:30 Sala 5 R$ 50,16; 2026-12-16 17:50 Sala 2 R$ 50,16; 2026-12-16 18:00 Sala 3 R$ 50,16; 2026-12-16 20:00 Sala 1 R$ 54,72; 2026-12-16 20:20 Sala 7 R$ 54,72; 2026-12-16 20:30 Sala 5 R$ 50,16; 2026-12-16 20:40 Sala ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-14-25347"
@@ -25871,26 +26253,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=87174732"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87174730"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928328"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928322"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:40",
@@ -26766,7 +27128,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex RioSul · Vingadores: Doutor Destino · 2026-12-16 10:35 Sala 3 R$ 109,43; 2026-12-16 10:45 Sala 2 R$ 61,55; 2026-12-16 11:00 Sala 1 R$ 72,95; 2026-12-16 11:30 Sala 6 R$ 88,91; 2026-12-16 13:40 Sala 4 R$ 109,43; 2026-12-16 13:45 Sala 5 R$ 102,59; 2026-12-16 13:50 Sala 3 R$ 109,43; 2026-12-16 14:00 Sala 2 R$ 61,55; 2026-12-16 14:40 Sala 6 R$ 102,59; 2026-12-16 16:50 Sala 5 R$ 102,59; 2026-12-16 17:00 Sala 4 R$ 109,43; 2026-12-16 17:10 Sala 3 R$ 109,43; 2026-12-16 17:20 Sala 2 R$ 61,55; 2026-12-16 17:50 Sala 6 R$ 102,59; 2026-12-16 20:00 Sala 5 R$ 102,59; 2026-12-16 20:20 S",
+   "trecho_fonte": "Ingresso.com · Kinoplex RioSul · Vingadores: Doutor Destino · 2026-12-16 13:40 Sala 4 R$ 109,43; 2026-12-16 13:45 Sala 5 R$ 102,59; 2026-12-16 13:50 Sala 3 R$ 109,43; 2026-12-16 14:00 Sala 2 R$ 61,55; 2026-12-16 14:40 Sala 6 R$ 102,59; 2026-12-16 16:50 Sala 5 R$ 102,59; 2026-12-16 17:00 Sala 4 R$ 109,43; 2026-12-16 17:10 Sala 3 R$ 109,43; 2026-12-16 17:20 Sala 2 R$ 61,55; 2026-12-16 17:50 Sala 6 R$ 102,59; 2026-12-16 20:00 Sala 5 R$ 102,59; 2026-12-16 20:20 Sala 4 R$ 109,43; 2026-12-16 20:30 Sala 3 R$ 109,43; 2026-12-16 20:40 Sala 2 R$ 61,55; 2026-12-16 21:00 Sala 6 R$ 102,59; 2026-12-16 23:20",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-2-25347"
@@ -27344,11 +27706,6 @@
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87937385"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:45",
@@ -28329,7 +28686,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Shopping Boulevard RJ · Vingadores: Doutor Destino · 2026-12-16 12:20 Sala 6 R$ 47,88; 2026-12-16 12:45 Sala 7 R$ 47,88; 2026-12-16 13:00 Sala 4 R$ 52,44; 2026-12-16 13:10 Sala 5 R$ 52,44; 2026-12-16 13:20 Sala 1 R$ 52,44; 2026-12-16 13:35 Sala 3 R$ 47,88; 2026-12-16 15:25 Sala 6 R$ 47,88; 2026-12-16 15:45 Sala 7 R$ 47,88; 2026-12-16 16:00 Sala 4 R$ 52,44; 2026-12-16 16:20 Sala 5 R$ 52,44; 2026-12-16 16:35 Sala 1 R$ 52,44; 2026-12-16 16:35 Sala 3 R$ 47,88; 2026-12-16 18:50 Sala 7 R$ 47,88; 2026-12-16 19:10 Sala 6 R$ 47,88; 2026-12-16 19:20 Sala 4 R$ 52,44; 2026-12-16 19",
+   "trecho_fonte": "Ingresso.com · Kinoplex Shopping Boulevard RJ · Vingadores: Doutor Destino · 2026-12-16 12:45 Sala 7 R$ 47,88; 2026-12-16 13:00 Sala 4 R$ 52,44; 2026-12-16 13:10 Sala 5 R$ 52,44; 2026-12-16 13:20 Sala 1 R$ 52,44; 2026-12-16 13:35 Sala 3 R$ 47,88; 2026-12-16 15:25 Sala 6 R$ 47,88; 2026-12-16 15:45 Sala 7 R$ 47,88; 2026-12-16 16:00 Sala 4 R$ 52,44; 2026-12-16 16:20 Sala 5 R$ 52,44; 2026-12-16 16:35 Sala 1 R$ 52,44; 2026-12-16 16:35 Sala 3 R$ 47,88; 2026-12-16 18:50 Sala 7 R$ 47,88; 2026-12-16 19:10 Sala 6 R$ 47,88; 2026-12-16 19:20 Sala 4 R$ 52,44; 2026-12-16 19:35 Sala 3 R$ 47,88; 2026-12-16 19",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-9-25347"
@@ -30400,11 +30757,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "10:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87948515"
-    },
-    {
      "data": "2026-12-17",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87962893"
@@ -30441,9 +30793,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 63,83 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 a R$ 61,55 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 63.83,
+   "preco_max": 61.55,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -30454,7 +30806,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Tijuca · Jogos Vorazes: Amanhecer Na Colheita · 2026-12-16 10:50 Sala 01 R$ 63,83; 2026-12-17 13:00 Sala 04 R$ 59,27; 2026-12-18 13:00 Sala 04 R$ 61,55; 2026-12-19 13:00 Sala 04 R$ 61,55; 2026-12-20 13:00 Sala 04 R$ 61,55; 2026-12-21 13:00 Sala 04 R$ 41,04; 2026-12-22 13:00 Sala 04 R$ 41,04; 2026-12-23 13:00 Sala 04 R$ 41,04",
+   "trecho_fonte": "Ingresso.com · Kinoplex Tijuca · Jogos Vorazes: Amanhecer Na Colheita · 2026-12-17 13:00 Sala 04 R$ 59,27; 2026-12-18 13:00 Sala 04 R$ 61,55; 2026-12-19 13:00 Sala 04 R$ 61,55; 2026-12-20 13:00 Sala 04 R$ 61,55; 2026-12-21 13:00 Sala 04 R$ 41,04; 2026-12-22 13:00 Sala 04 R$ 41,04; 2026-12-23 13:00 Sala 04 R$ 41,04",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-512-29919"
@@ -30661,26 +31013,6 @@
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87173800"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87173801"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87948522"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925192"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:20",
@@ -31726,7 +32058,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Tijuca · Vingadores: Doutor Destino · 2026-12-16 10:20 Sala 05 R$ 61,55; 2026-12-16 10:45 Sala 06 R$ 66,11; 2026-12-16 11:30 Sala 03 R$ 61,55; 2026-12-16 12:00 Sala 04 R$ 63,83; 2026-12-16 13:20 Sala 02 R$ 61,55; 2026-12-16 13:40 Sala 05 R$ 61,55; 2026-12-16 14:00 Sala 06 R$ 66,11; 2026-12-16 14:50 Sala 03 R$ 61,55; 2026-12-16 15:00 Sala 04 R$ 61,55; 2026-12-16 16:40 Sala 02 R$ 61,55; 2026-12-16 17:00 Sala 05 R$ 61,55; 2026-12-16 17:20 Sala 06 R$ 66,11; 2026-12-16 17:50 Sala 03 R$ 61,55; 2026-12-16 18:00 Sala 04 R$ 61,55; 2026-12-16 20:00 Sala 02 R$ 61,55; 2026-12-16 20",
+   "trecho_fonte": "Ingresso.com · Kinoplex Tijuca · Vingadores: Doutor Destino · 2026-12-16 13:20 Sala 02 R$ 61,55; 2026-12-16 13:40 Sala 05 R$ 61,55; 2026-12-16 14:00 Sala 06 R$ 66,11; 2026-12-16 14:50 Sala 03 R$ 61,55; 2026-12-16 15:00 Sala 04 R$ 61,55; 2026-12-16 16:40 Sala 02 R$ 61,55; 2026-12-16 17:00 Sala 05 R$ 61,55; 2026-12-16 17:20 Sala 06 R$ 66,11; 2026-12-16 17:50 Sala 03 R$ 61,55; 2026-12-16 18:00 Sala 04 R$ 61,55; 2026-12-16 20:00 Sala 02 R$ 61,55; 2026-12-16 20:20 Sala 05 R$ 61,55; 2026-12-16 20:40 Sala 06 R$ 66,11; 2026-12-16 20:50 Sala 03 R$ 61,55; 2026-12-16 21:00 Sala 04 R$ 61,55; 2026-12-16 23",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-512-25347"
@@ -31778,11 +32110,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=86890522"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:00",
@@ -31913,7 +32240,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex Via Parque · Duna - Parte 3 · 2026-12-16 13:40 Sala 1 R$ 41,04; 2026-12-16 17:00 Sala 1 R$ 41,04; 2026-12-16 20:20 Sala 1 R$ 41,04; 2026-12-17 15:00 Sala 2 R$ 38,76; 2026-12-17 18:00 Sala 2 R$ 38,76; 2026-12-17 21:00 Sala 2 R$ 38,76; 2026-12-18 15:00 Sala 2 R$ 41,04; 2026-12-18 18:00 Sala 2 R$ 41,04; 2026-12-18 21:00 Sala 2 R$ 41,04; 2026-12-19 15:00 Sala 2 R$ 41,04; 2026-12-19 18:00 Sala 2 R$ 41,04; 2026-12-19 21:00 Sala 2 R$ 41,04; 2026-12-20 15:00 Sala 2 R$ 41,04; 2026-12-20 18:00 Sala 2 R$ 41,04; 2026-12-20 21:00 Sala 2 R$ 41,04; 2026-12-21 15:00 Sala 2 R$ 25,08; 20",
+   "trecho_fonte": "Ingresso.com · Kinoplex Via Parque · Duna - Parte 3 · 2026-12-16 17:00 Sala 1 R$ 41,04; 2026-12-16 20:20 Sala 1 R$ 41,04; 2026-12-17 15:00 Sala 2 R$ 38,76; 2026-12-17 18:00 Sala 2 R$ 38,76; 2026-12-17 21:00 Sala 2 R$ 38,76; 2026-12-18 15:00 Sala 2 R$ 41,04; 2026-12-18 18:00 Sala 2 R$ 41,04; 2026-12-18 21:00 Sala 2 R$ 41,04; 2026-12-19 15:00 Sala 2 R$ 41,04; 2026-12-19 18:00 Sala 2 R$ 41,04; 2026-12-19 21:00 Sala 2 R$ 41,04; 2026-12-20 15:00 Sala 2 R$ 41,04; 2026-12-20 18:00 Sala 2 R$ 41,04; 2026-12-20 21:00 Sala 2 R$ 41,04; 2026-12-21 15:00 Sala 2 R$ 25,08; 2026-12-21 18:00 Sala 2 R$ 25,08; 20",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1273-31537"
@@ -33313,42 +33640,6 @@
    "id": "2026-12-10-cine-855-31537"
   },
   {
-   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex West Shopping",
-   "endereco": "Estrada do Mendanha 550",
-   "bairro": "Campo Grande",
-   "regiao": "Zona Oeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923570"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 50,16 (preço da plataforma)",
-   "preco_min": 50.16,
-   "preco_max": 50.16,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
-   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex West Shopping · Jogos Vorazes: Amanhecer Na Colheita · 2026-12-16 11:00 Sala 4 R$ 50,16",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "id": "2026-12-10-cine-855-29919"
-  },
-  {
    "titulo": "Nosso Lar 3 - Vida Eterna",
    "areas": [
     "Cinema"
@@ -33510,21 +33801,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87173535"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87879728"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87879886"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:40",
@@ -34500,7 +34776,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Kinoplex West Shopping · Vingadores: Doutor Destino · 2026-12-16 10:45 Sala 5 R$ 50,16; 2026-12-16 11:20 Sala 3 R$ 45,60; 2026-12-16 12:00 Sala 2 R$ 45,60; 2026-12-16 13:40 Sala 1 R$ 50,16; 2026-12-16 14:00 Sala 5 R$ 45,60; 2026-12-16 14:30 Sala 3 R$ 45,60; 2026-12-16 15:00 Sala 2 R$ 45,60; 2026-12-16 17:00 Sala 1 R$ 50,16; 2026-12-16 17:20 Sala 5 R$ 45,60; 2026-12-16 17:30 Sala 3 R$ 45,60; 2026-12-16 18:00 Sala 2 R$ 45,60; 2026-12-16 20:20 Sala 1 R$ 50,16; 2026-12-16 20:30 Sala 3 R$ 45,60; 2026-12-16 20:40 Sala 5 R$ 45,60; 2026-12-16 21:00 Sala 2 R$ 45,60; 2026-12-16 23:30 Sala",
+   "trecho_fonte": "Ingresso.com · Kinoplex West Shopping · Vingadores: Doutor Destino · 2026-12-16 13:40 Sala 1 R$ 50,16; 2026-12-16 14:00 Sala 5 R$ 45,60; 2026-12-16 14:30 Sala 3 R$ 45,60; 2026-12-16 15:00 Sala 2 R$ 45,60; 2026-12-16 17:00 Sala 1 R$ 50,16; 2026-12-16 17:20 Sala 5 R$ 45,60; 2026-12-16 17:30 Sala 3 R$ 45,60; 2026-12-16 18:00 Sala 2 R$ 45,60; 2026-12-16 20:20 Sala 1 R$ 50,16; 2026-12-16 20:30 Sala 3 R$ 45,60; 2026-12-16 20:40 Sala 5 R$ 45,60; 2026-12-16 21:00 Sala 2 R$ 45,60; 2026-12-16 23:30 Sala 3 R$ 45,60; 2026-12-16 23:40 Sala 1 R$ 50,16; 2026-12-16 23:45 Sala 4 R$ 45,60; 2026-12-16 23:50 Sala",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-855-25347"
@@ -34763,6 +35039,26 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
+     "data": "2026-12-16",
+     "hora": "13:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87892211"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87892214"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966612"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87892209"
+    },
+    {
      "data": "2026-12-17",
      "hora": "14:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87951481"
@@ -34817,7 +35113,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Duna - Parte 3 · 2026-12-17 14:20 Sala 8 R$ 50,16; 2026-12-17 20:40 Sala 4 R$ 47,88; 2026-12-18 20:40 Sala 4 R$ 47,88; 2026-12-19 20:40 Sala 4 R$ 47,88; 2026-12-20 20:40 Sala 4 R$ 47,88; 2026-12-21 20:40 Sala 4 R$ 28,50; 2026-12-22 20:40 Sala 4 R$ 38,76; 2026-12-23 20:40 Sala 4 R$ 38,76",
+   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Duna - Parte 3 · 2026-12-16 13:50 Sala 4 R$ 41,04; 2026-12-16 17:10 Sala 4 R$ 41,04; 2026-12-16 18:20 Sala 9 R$ 41,04; 2026-12-16 20:40 Sala 4 R$ 41,04; 2026-12-17 14:20 Sala 8 R$ 50,16; 2026-12-17 20:40 Sala 4 R$ 47,88; 2026-12-18 20:40 Sala 4 R$ 47,88; 2026-12-19 20:40 Sala 4 R$ 47,88; 2026-12-20 20:40 Sala 4 R$ 47,88; 2026-12-21 20:40 Sala 4 R$ 28,50; 2026-12-22 20:40 Sala 4 R$ 38,76; 2026-12-23 20:40 Sala 4 R$ 38,76",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-433-31537"
@@ -35117,11 +35413,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892215"
-    },
-    {
      "data": "2026-12-17",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87951710"
@@ -35206,7 +35497,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Os Farofeiros 3 · 2026-12-16 12:30 Sala 6 R$ 41,04; 2026-12-17 16:15 Sala 9 R$ 50,16; 2026-12-17 21:45 Sala 9 R$ 50,16; 2026-12-18 16:15 Sala 9 R$ 50,16; 2026-12-18 21:45 Sala 9 R$ 50,16; 2026-12-19 16:15 Sala 9 R$ 50,16; 2026-12-19 21:45 Sala 9 R$ 50,16; 2026-12-20 16:15 Sala 9 R$ 50,16; 2026-12-20 21:45 Sala 9 R$ 50,16; 2026-12-21 16:15 Sala 9 R$ 29,64; 2026-12-21 21:45 Sala 9 R$ 29,64; 2026-12-22 16:15 Sala 9 R$ 41,04; 2026-12-22 21:45 Sala 9 R$ 41,04; 2026-12-23 16:15 Sala 9 R$ 41,04; 2026-12-23 21:45 Sala 9 R$ 41,04",
+   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Os Farofeiros 3 · 2026-12-17 16:15 Sala 9 R$ 50,16; 2026-12-17 21:45 Sala 9 R$ 50,16; 2026-12-18 16:15 Sala 9 R$ 50,16; 2026-12-18 21:45 Sala 9 R$ 50,16; 2026-12-19 16:15 Sala 9 R$ 50,16; 2026-12-19 21:45 Sala 9 R$ 50,16; 2026-12-20 16:15 Sala 9 R$ 50,16; 2026-12-20 21:45 Sala 9 R$ 50,16; 2026-12-21 16:15 Sala 9 R$ 29,64; 2026-12-21 21:45 Sala 9 R$ 29,64; 2026-12-22 16:15 Sala 9 R$ 41,04; 2026-12-22 21:45 Sala 9 R$ 41,04; 2026-12-23 16:15 Sala 9 R$ 41,04; 2026-12-23 21:45 Sala 9 R$ 41,04",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-433-30202"
@@ -35288,11 +35579,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87170663"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -36183,7 +36469,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 5 R$ 50,16; 2026-12-16 13:30 Sala 3 R$ 41,04; 2026-12-16 13:45 Sala 8 R$ 41,04; 2026-12-16 14:00 Sala 7 R$ 50,16; 2026-12-16 14:20 Sala 1 R$ 50,16; 2026-12-16 14:40 Sala 6 R$ 50,16; 2026-12-16 15:10 Sala 10 R$ 54,72; 2026-12-16 15:40 Sala 5 R$ 50,16; 2026-12-16 16:30 Sala 3 R$ 41,04; 2026-12-16 17:00 Sala 8 R$ 41,04; 2026-12-16 17:25 Sala 7 R$ 50,16; 2026-12-16 17:45 Sala 1 R$ 50,16; 2026-12-16 18:05 Sala 6 R$ 50,16; 2026-12-16 18:35 Sala 10 R$ 54,72; 2026-12-16 19:05 Sala 5 R$ 50,16; 2026-12-16 20:",
+   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Vingadores: Doutor Destino · 2026-12-16 13:30 Sala 3 R$ 41,04; 2026-12-16 13:45 Sala 8 R$ 41,04; 2026-12-16 14:00 Sala 7 R$ 50,16; 2026-12-16 14:20 Sala 1 R$ 50,16; 2026-12-16 14:40 Sala 6 R$ 50,16; 2026-12-16 15:10 Sala 10 R$ 54,72; 2026-12-16 15:40 Sala 5 R$ 50,16; 2026-12-16 16:30 Sala 3 R$ 41,04; 2026-12-16 17:00 Sala 8 R$ 41,04; 2026-12-16 17:25 Sala 7 R$ 50,16; 2026-12-16 17:45 Sala 1 R$ 50,16; 2026-12-16 18:05 Sala 6 R$ 50,16; 2026-12-16 18:35 Sala 10 R$ 54,72; 2026-12-16 19:05 Sala 5 R$ 50,16; 2026-12-16 20:00 Sala 3 R$ 41,04; 2026-12-16 20:",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-433-25347"
@@ -37375,21 +37661,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87336489"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87920360"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87336507"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:00",
@@ -38960,7 +39231,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 11 R$ 100,31; 2026-12-16 12:15 Sala 3 R$ 59,27; 2026-12-16 12:30 Sala 14 R$ 59,27; 2026-12-16 12:40 Sala 10 R$ 59,27; 2026-12-16 13:00 Sala 12 R$ 59,27; 2026-12-16 13:00 Sala 18 R$ 59,27; 2026-12-16 13:20 Sala 1 R$ 59,27; 2026-12-16 14:00 Sala 8 R$ 91,19; 2026-12-16 14:20 Sala 7 R$ 59,27; 2026-12-16 14:40 Sala 13 R$ 66,11; 2026-12-16 14:40 Sala 5 R$ 59,27; 2026-12-16 15:00 Sala 17 R$ 59,27; 2026-12-16 15:35 Sala 14 R$ 59,27; 2026-12-16 15:40 Sala 11 R$ 100,31; 2026-12-16 15:40 Sala 3 R$ 59,27; 2026-12-",
+   "trecho_fonte": "Ingresso.com · UCI New York City Center · Vingadores: Doutor Destino · 2026-12-16 13:00 Sala 12 R$ 59,27; 2026-12-16 13:00 Sala 18 R$ 59,27; 2026-12-16 13:20 Sala 1 R$ 59,27; 2026-12-16 14:00 Sala 8 R$ 91,19; 2026-12-16 14:20 Sala 7 R$ 59,27; 2026-12-16 14:40 Sala 13 R$ 66,11; 2026-12-16 14:40 Sala 5 R$ 59,27; 2026-12-16 15:00 Sala 17 R$ 59,27; 2026-12-16 15:35 Sala 14 R$ 59,27; 2026-12-16 15:40 Sala 11 R$ 100,31; 2026-12-16 15:40 Sala 3 R$ 59,27; 2026-12-16 16:05 Sala 10 R$ 59,27; 2026-12-16 16:05 Sala 12 R$ 59,27; 2026-12-16 16:25 Sala 18 R$ 59,27; 2026-12-16 16:45 Sala 1 R$ 59,27; 2026-12-1",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-25-25347"
@@ -39692,8 +39963,8 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "15:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246108"
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966881"
     },
     {
      "data": "2026-12-16",
@@ -39707,11 +39978,6 @@
     },
     {
      "data": "2026-12-16",
-     "hora": "18:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245773"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "19:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87426364"
     },
@@ -39719,11 +39985,6 @@
      "data": "2026-12-16",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87248449"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "22:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245917"
     },
     {
      "data": "2026-12-16",
@@ -40237,8 +40498,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 60,41 (preço da plataforma)",
-   "preco_min": 29.64,
+   "preco_texto": "R$ 26,22 a R$ 60,41 (preço da plataforma)",
+   "preco_min": 26.22,
    "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
@@ -40250,7 +40511,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Park Campo Grande · Vingadores: Doutor Destino · 2026-12-16 15:10 Sala 7 R$ 47,88; 2026-12-16 15:40 Sala 1 R$ 60,41; 2026-12-16 16:35 Sala 3 R$ 47,88; 2026-12-16 18:35 Sala 7 R$ 47,88; 2026-12-16 19:05 Sala 1 R$ 60,41; 2026-12-16 20:00 Sala 3 R$ 47,88; 2026-12-16 22:00 Sala 7 R$ 47,88; 2026-12-16 22:30 Sala 1 R$ 60,41; 2026-12-17 12:15 Sala 1 R$ 60,41; 2026-12-17 13:25 Sala 3 R$ 47,88; 2026-12-17 15:40 Sala 1 R$ 60,41; 2026-12-17 16:35 Sala 3 R$ 47,88; 2026-12-17 19:05 Sala 1 R$ 60,41; 2026-12-17 19:30 Sala 2 R$ 47,88; 2026-12-17 20:00 Sala 3 R$ 47,88; 2026-12-17 22:30 Sala ",
+   "trecho_fonte": "Ingresso.com · UCI Park Campo Grande · Vingadores: Doutor Destino · 2026-12-16 13:00 Sala 3 R$ 26,22; 2026-12-16 15:40 Sala 1 R$ 60,41; 2026-12-16 16:35 Sala 3 R$ 47,88; 2026-12-16 19:05 Sala 1 R$ 60,41; 2026-12-16 20:00 Sala 3 R$ 47,88; 2026-12-16 22:30 Sala 1 R$ 60,41; 2026-12-17 12:15 Sala 1 R$ 60,41; 2026-12-17 13:25 Sala 3 R$ 47,88; 2026-12-17 15:40 Sala 1 R$ 60,41; 2026-12-17 16:35 Sala 3 R$ 47,88; 2026-12-17 19:05 Sala 1 R$ 60,41; 2026-12-17 19:30 Sala 2 R$ 47,88; 2026-12-17 20:00 Sala 3 R$ 47,88; 2026-12-17 22:30 Sala 1 R$ 60,41; 2026-12-18 12:15 Sala 1 R$ 60,41; 2026-12-18 13:25 Sala ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1062-25347"
@@ -40713,13 +40974,13 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87410564"
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87402346"
     },
     {
      "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87402346"
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966866"
     },
     {
      "data": "2026-12-16",
@@ -40735,6 +40996,11 @@
      "data": "2026-12-16",
      "hora": "17:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87402369"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966816"
     },
     {
      "data": "2026-12-16",
@@ -40755,6 +41021,11 @@
      "data": "2026-12-16",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87402372"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966851"
     },
     {
      "data": "2026-12-16",
@@ -41161,7 +41432,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Vingadores: Doutor Destino · 2026-12-16 12:15 Sala 5 R$ 66,11; 2026-12-16 14:00 Sala 4 R$ 66,11; 2026-12-16 14:40 Sala 1 R$ 66,11; 2026-12-16 15:40 Sala 5 R$ 66,11; 2026-12-16 17:25 Sala 4 R$ 66,11; 2026-12-16 18:05 Sala 1 R$ 66,11; 2026-12-16 19:05 Sala 5 R$ 66,11; 2026-12-16 20:50 Sala 4 R$ 66,11; 2026-12-16 21:30 Sala 1 R$ 66,11; 2026-12-16 22:30 Sala 5 R$ 66,11; 2026-12-17 12:15 Sala 5 R$ 66,11; 2026-12-17 14:00 Sala 4 R$ 66,11; 2026-12-17 14:40 Sala 1 R$ 66,11; 2026-12-17 15:40 Sala 5 R$ 66,11; 2026-12-17 16:40 Sala 2 R$ 66,11; 2026-12-17 17:25 Sala 4",
+   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Vingadores: Doutor Destino · 2026-12-16 14:00 Sala 4 R$ 66,11; 2026-12-16 14:20 Sala 6 R$ 66,11; 2026-12-16 14:40 Sala 1 R$ 66,11; 2026-12-16 15:40 Sala 5 R$ 66,11; 2026-12-16 17:25 Sala 4 R$ 66,11; 2026-12-16 17:40 Sala 6 R$ 66,11; 2026-12-16 18:05 Sala 1 R$ 66,11; 2026-12-16 19:05 Sala 5 R$ 66,11; 2026-12-16 20:50 Sala 4 R$ 66,11; 2026-12-16 21:30 Sala 1 R$ 66,11; 2026-12-16 22:00 Sala 6 R$ 66,11; 2026-12-16 22:30 Sala 5 R$ 66,11; 2026-12-17 12:15 Sala 5 R$ 66,11; 2026-12-17 14:00 Sala 4 R$ 66,11; 2026-12-17 14:40 Sala 1 R$ 66,11; 2026-12-17 15:40 Sala 5",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1563-25347"

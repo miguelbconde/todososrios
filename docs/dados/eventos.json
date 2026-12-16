@@ -5,7 +5,7 @@
   "fim": "2027-02-14",
   "titulo": "Programação de hoje até 14 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-16T09:55-03:00",
+ "atualizado_em": "2026-12-16T13:33-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -21835,11 +21835,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "11:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936624"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=86901225"
     },
@@ -22137,21 +22132,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87164466"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87236024"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936670"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:50",
@@ -23151,16 +23131,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916807"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916875"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87916868"
     },
@@ -23609,21 +23579,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87166699"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244662"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916872"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:50",
@@ -24823,21 +24778,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "10:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932559"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932517"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932554"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "13:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87932468"
     },
@@ -24878,8 +24818,28 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966776"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87417111"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966772"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966731"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966644"
     },
     {
      "data": "2026-12-17",
@@ -24888,8 +24848,43 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966647"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966693"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966684"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417010"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966734"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966655"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966771"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966765"
     },
     {
      "data": "2026-12-18",
@@ -24898,13 +24893,63 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966659"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966656"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966710"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417127"
     },
     {
      "data": "2026-12-18",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966755"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966662"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966750"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417750"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966657"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966717"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966666"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966768"
     },
     {
      "data": "2026-12-19",
@@ -24913,13 +24958,63 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966748"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966651"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966762"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417019"
     },
     {
      "data": "2026-12-19",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966769"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966720"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966737"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417742"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966718"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966749"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966770"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966709"
     },
     {
      "data": "2026-12-20",
@@ -24928,13 +25023,63 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966742"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966774"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966672"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417793"
     },
     {
      "data": "2026-12-20",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966744"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966678"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966757"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417008"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966719"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966773"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966661"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966713"
     },
     {
      "data": "2026-12-21",
@@ -24943,13 +25088,63 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966685"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966740"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966721"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417042"
     },
     {
      "data": "2026-12-21",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966677"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966764"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966674"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417752"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966756"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966679"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966665"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966789"
     },
     {
      "data": "2026-12-22",
@@ -24958,13 +25153,63 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966702"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966782"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966739"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417115"
     },
     {
      "data": "2026-12-22",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966743"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966760"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966667"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417802"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966696"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966700"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966673"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "10:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966670"
     },
     {
      "data": "2026-12-23",
@@ -24973,13 +25218,58 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966676"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966708"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "16:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966723"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87417126"
     },
     {
      "data": "2026-12-23",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966705"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966699"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966788"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87417012"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966724"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966683"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966727"
     }
    ],
    "cartaz": null,
@@ -25002,6 +25292,138 @@
    "status": "conferido"
   },
   {
+   "titulo": "Enfeitiçadas: Bem-Vindos A Hexe",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Downtown",
+   "endereco": "Av. das Américas 500",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966761"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966643"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966751"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966689"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966701"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966694"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966682"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 36,48 a R$ 45,60 (preço da plataforma)",
+   "preco_min": 36.48,
+   "preco_max": 45.6,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Hexed. Direção de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "sinopse_en": "Original title: Hexed. Directed by Josie Trinidad, Jason Hand, Fawn Veerasunthorn. United States, 2026, 103 min.",
+   "sinopse_es": "Título original: Hexed. Dirección de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "id": "2026-12-10-cine-3-32983",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Eu Sou O Rocky",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Downtown",
+   "endereco": "Av. das Américas 500",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966733"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966766"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966767"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966712"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966787"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966669"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966775"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 54,72 a R$ 57 (preço da plataforma)",
+   "preco_min": 54.72,
+   "preco_max": 57.0,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: I Play Rocky. Direção de Peter Farrelly. Estados Unidos, 2026, 128 min.",
+   "sinopse_en": "Original title: I Play Rocky. Directed by Peter Farrelly. United States, 2026, 128 min.",
+   "sinopse_es": "Título original: I Play Rocky. Dirección de Peter Farrelly. Estados Unidos, 2026, 128 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "id": "2026-12-10-cine-3-32254",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -25016,12 +25438,47 @@
      "data": "2026-12-16",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87932513"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966687"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966645"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966664"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966663"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966780"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966779"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966781"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 45,60 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 36.48,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -25034,7 +25491,7 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-3-29919",
-   "faixa": "popular",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -25121,11 +25578,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932601"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "23:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87932576"
     },
@@ -25155,42 +25607,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Verão Da Lata",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Downtown",
-   "endereco": "Av. das Américas 500",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932516"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 36.48,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Santiago Dellape. Brasil, 2026, 85 min.",
-   "sinopse_en": "Directed by Santiago Dellape. Brazil, 2026, 85 min.",
-   "sinopse_es": "Dirección de Santiago Dellape. Brasil, 2026, 85 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-3-33717",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "Vingadores: Doutor Destino",
    "areas": [
     "Cinema"
@@ -25201,41 +25617,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87168276"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "10:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932498"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87236078"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87165887"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932600"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238926"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932438"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:50",
@@ -25393,13 +25774,28 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966791"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165959"
     },
     {
      "data": "2026-12-17",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966650"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87239181"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966741"
     },
     {
      "data": "2026-12-17",
@@ -25438,6 +25834,11 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966671"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87238738"
     },
@@ -25470,6 +25871,11 @@
      "data": "2026-12-17",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238737"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966728"
     },
     {
      "data": "2026-12-17",
@@ -25513,6 +25919,11 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966653"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87239217"
     },
@@ -25533,13 +25944,28 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966746"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165919"
     },
     {
      "data": "2026-12-18",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966658"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87239383"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966654"
     },
     {
      "data": "2026-12-18",
@@ -25578,6 +26004,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966732"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87239238"
     },
@@ -25610,6 +26041,11 @@
      "data": "2026-12-18",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238928"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966759"
     },
     {
      "data": "2026-12-18",
@@ -25653,6 +26089,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966754"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87239396"
     },
@@ -25673,13 +26114,28 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966711"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165912"
     },
     {
      "data": "2026-12-19",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966691"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238761"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966736"
     },
     {
      "data": "2026-12-19",
@@ -25718,6 +26174,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966648"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87238743"
     },
@@ -25750,6 +26211,11 @@
      "data": "2026-12-19",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238932"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966752"
     },
     {
      "data": "2026-12-19",
@@ -25793,6 +26259,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966690"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87238740"
     },
@@ -25813,13 +26284,28 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966660"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165881"
     },
     {
      "data": "2026-12-20",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966777"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87244369"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966692"
     },
     {
      "data": "2026-12-20",
@@ -25858,6 +26344,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966730"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244373"
     },
@@ -25890,6 +26381,11 @@
      "data": "2026-12-20",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238921"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966668"
     },
     {
      "data": "2026-12-20",
@@ -25933,6 +26429,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966703"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87238802"
     },
@@ -25953,13 +26454,28 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966735"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165838"
     },
     {
      "data": "2026-12-21",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966686"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87244370"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966786"
     },
     {
      "data": "2026-12-21",
@@ -25998,6 +26514,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966695"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244388"
     },
@@ -26030,6 +26551,11 @@
      "data": "2026-12-21",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87239388"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966688"
     },
     {
      "data": "2026-12-21",
@@ -26073,6 +26599,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966714"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87239184"
     },
@@ -26093,13 +26624,28 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966753"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165874"
     },
     {
      "data": "2026-12-22",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966778"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87238834"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966675"
     },
     {
      "data": "2026-12-22",
@@ -26138,6 +26684,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966706"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244396"
     },
@@ -26170,6 +26721,11 @@
      "data": "2026-12-22",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87244395"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966707"
     },
     {
      "data": "2026-12-22",
@@ -26213,6 +26769,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966722"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "23:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244381"
     },
@@ -26233,13 +26794,28 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966716"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "11:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87165909"
     },
     {
      "data": "2026-12-23",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966680"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "12:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87244385"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966704"
     },
     {
      "data": "2026-12-23",
@@ -26278,6 +26854,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966725"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "16:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87244386"
     },
@@ -26310,6 +26891,11 @@
      "data": "2026-12-23",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87239372"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966715"
     },
     {
      "data": "2026-12-23",
@@ -26350,6 +26936,11 @@
      "data": "2026-12-23",
      "hora": "22:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87238844"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966783"
     },
     {
      "data": "2026-12-23",
@@ -27010,16 +27601,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "11:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931771"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931692"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "14:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87931793"
     },
@@ -27518,26 +28099,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87165624"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931755"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931731"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931742"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:50",
@@ -28852,11 +29413,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87935018"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87935023"
     },
@@ -28886,6 +29442,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416603"
     },
     {
+     "data": "2026-12-17",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966785"
+    },
+    {
      "data": "2026-12-18",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416608"
@@ -28899,6 +29460,11 @@
      "data": "2026-12-18",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87416607"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966784"
     },
     {
      "data": "2026-12-19",
@@ -28916,6 +29482,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416609"
     },
     {
+     "data": "2026-12-19",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966697"
+    },
+    {
      "data": "2026-12-20",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416612"
@@ -28929,6 +29500,11 @@
      "data": "2026-12-20",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87416613"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966799"
     },
     {
      "data": "2026-12-21",
@@ -28946,6 +29522,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416617"
     },
     {
+     "data": "2026-12-21",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966797"
+    },
+    {
      "data": "2026-12-22",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416620"
@@ -28961,6 +29542,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416619"
     },
     {
+     "data": "2026-12-22",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966808"
+    },
+    {
      "data": "2026-12-23",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416618"
@@ -28974,6 +29560,11 @@
      "data": "2026-12-23",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87416622"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966796"
     }
    ],
    "cartaz": null,
@@ -29081,12 +29672,47 @@
      "data": "2026-12-16",
      "hora": "23:55",
      "compra": "https://checkout.ingresso.com/?sessionId=87935032"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966729"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966738"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966726"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966801"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966804"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966792"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "10:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966794"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 86,63 (preço da plataforma)",
+   "preco_texto": "R$ 86,63 a R$ 98,03 (preço da plataforma)",
    "preco_min": 86.63,
-   "preco_max": 86.63,
+   "preco_max": 98.03,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -29113,21 +29739,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242514"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87241992"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87935021"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:45",
@@ -29182,6 +29793,11 @@
      "data": "2026-12-17",
      "hora": "11:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87242601"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966698"
     },
     {
      "data": "2026-12-17",
@@ -29240,6 +29856,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966681"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "13:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87242276"
     },
@@ -29292,6 +29913,11 @@
      "data": "2026-12-19",
      "hora": "11:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87242724"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966790"
     },
     {
      "data": "2026-12-19",
@@ -29350,6 +29976,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966803"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "13:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87242042"
     },
@@ -29402,6 +30033,11 @@
      "data": "2026-12-21",
      "hora": "11:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87242348"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966807"
     },
     {
      "data": "2026-12-21",
@@ -29460,6 +30096,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966802"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "13:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87242152"
     },
@@ -29512,6 +30153,11 @@
      "data": "2026-12-23",
      "hora": "11:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87242226"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "12:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966798"
     },
     {
      "data": "2026-12-23",
@@ -30091,42 +30737,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Escola da Magia - Escape Route",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Américas",
-   "endereco": "Av. das Américas 15500",
-   "bairro": "Recreio",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "17:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936385"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 37,45 (preço da plataforma)",
-   "preco_min": 37.45,
-   "preco_max": 37.45,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Brasil, 2019, 60 min.",
-   "sinopse_en": "Brazil, 2019, 60 min.",
-   "sinopse_es": "Brasil, 2019, 60 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/escola-da-magia-escape-route?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1280-22914",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -30319,21 +30929,6 @@
      "data": "2026-12-16",
      "hora": "16:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87936236"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "17:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936363"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "18:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936380"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936402"
     }
    ],
    "cartaz": null,
@@ -30356,47 +30951,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Quarto 66 E Os Segredos Templários - Escape Route",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Américas",
-   "endereco": "Av. das Américas 15500",
-   "bairro": "Recreio",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936398"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "18:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936395"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 37,45 (preço da plataforma)",
-   "preco_min": 37.45,
-   "preco_max": 37.45,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "0 min.",
-   "sinopse_en": "0 min.",
-   "sinopse_es": "0 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/quarto-66-e-os-segredos-templarios-escape-route?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1280-22791",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
    "titulo": "Vingadores: Doutor Destino",
    "areas": [
     "Cinema"
@@ -30407,11 +30961,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252448"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -31371,11 +31920,6 @@
    "bairro": "Bangu",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163706"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -32424,42 +32968,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Deixe-me Viver",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Belas Artes Botafogo",
-   "endereco": "Praia de Botafogo 316",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906569"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Walther Neto. Brasil, 2025, 103 min.",
-   "sinopse_en": "Directed by Walther Neto. Brazil, 2025, 103 min.",
-   "sinopse_es": "Dirección de Walther Neto. Brasil, 2025, 103 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/deixe-me-viver?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1606-34313",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Duna - Parte 3",
    "areas": [
     "Cinema"
@@ -33088,11 +33596,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87235634"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87235632"
     },
@@ -33640,11 +34143,6 @@
    "bairro": "Ilha do Governador",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87172451"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -34499,11 +34997,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163490"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87244081"
     },
@@ -35284,11 +35777,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "19:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886948"
-    },
-    {
      "data": "2026-12-17",
      "hora": "16:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87955788"
@@ -35396,11 +35884,6 @@
     },
     {
      "data": "2026-12-16",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244135"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87886949"
     },
@@ -35416,11 +35899,6 @@
     },
     {
      "data": "2026-12-16",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244321"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87244299"
     },
@@ -35428,11 +35906,6 @@
      "data": "2026-12-17",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87944928"
-    },
-    {
-     "data": "2026-12-17",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247778"
     },
     {
      "data": "2026-12-17",
@@ -35446,11 +35919,6 @@
     },
     {
      "data": "2026-12-17",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87248237"
-    },
-    {
-     "data": "2026-12-17",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87247928"
     },
@@ -35458,11 +35926,6 @@
      "data": "2026-12-18",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87944893"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247704"
     },
     {
      "data": "2026-12-18",
@@ -35476,11 +35939,6 @@
     },
     {
      "data": "2026-12-18",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87248240"
-    },
-    {
-     "data": "2026-12-18",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87247836"
     },
@@ -35491,11 +35949,6 @@
     },
     {
      "data": "2026-12-19",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247739"
-    },
-    {
-     "data": "2026-12-19",
      "hora": "16:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87247833"
     },
@@ -35503,11 +35956,6 @@
      "data": "2026-12-19",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87944673"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "19:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247767"
     },
     {
      "data": "2026-12-19",
@@ -35918,11 +36366,6 @@
    "bairro": "Irajá",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163329"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -39111,6 +39554,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87964095"
     },
     {
+     "data": "2026-12-21",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966806"
+    },
+    {
      "data": "2026-12-22",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87964068"
@@ -41443,11 +41891,6 @@
     },
     {
      "data": "2026-12-16",
-     "hora": "17:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=86892196"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "20:45",
      "compra": "https://checkout.ingresso.com/?sessionId=86892372"
     },
@@ -41596,6 +42039,11 @@
      "data": "2026-12-16",
      "hora": "14:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87876967"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966814"
     },
     {
      "data": "2026-12-16",
@@ -42079,42 +42527,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Madureira",
-   "endereco": "Estrada do Portela 222",
-   "bairro": "Madureira",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87941379"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 45,60 (preço da plataforma)",
-   "preco_min": 45.6,
-   "preco_max": 45.6,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
-   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1100-29919",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Nosso Lar 3 - Vida Eterna",
    "areas": [
     "Cinema"
@@ -42312,16 +42724,6 @@
    "bairro": "Madureira",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87174651"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87927790"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:40",
@@ -43316,11 +43718,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87926545"
-    },
-    {
      "data": "2026-12-17",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87961245"
@@ -43357,9 +43754,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 30,78 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 30,78 a R$ 50,16 (preço da plataforma)",
    "preco_min": 30.78,
-   "preco_max": 59.27,
+   "preco_max": 50.16,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -43643,21 +44040,6 @@
    "bairro": "Del Castilho",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87173543"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880259"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880289"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:00",
@@ -45013,26 +45395,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=87174732"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87174730"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928328"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87928322"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:40",
@@ -46486,11 +46848,6 @@
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87937385"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:45",
@@ -49542,11 +49899,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "10:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87948515"
-    },
-    {
      "data": "2026-12-17",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87962893"
@@ -49583,9 +49935,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 63,83 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 a R$ 61,55 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 63.83,
+   "preco_max": 61.55,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -49803,26 +50155,6 @@
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87173800"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87173801"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87948522"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925192"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:20",
@@ -50920,11 +51252,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=86890522"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:00",
@@ -52455,42 +52782,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex West Shopping",
-   "endereco": "Estrada do Mendanha 550",
-   "bairro": "Campo Grande",
-   "regiao": "Zona Oeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87923570"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 50,16 (preço da plataforma)",
-   "preco_min": 50.16,
-   "preco_max": 50.16,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
-   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-855-29919",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Nosso Lar 3 - Vida Eterna",
    "areas": [
     "Cinema"
@@ -52652,21 +52943,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87173535"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87879728"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87879886"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:40",
@@ -53905,6 +54181,26 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
+     "data": "2026-12-16",
+     "hora": "13:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87892211"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87892214"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966612"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87892209"
+    },
+    {
      "data": "2026-12-17",
      "hora": "14:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87951481"
@@ -54259,11 +54555,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892215"
-    },
-    {
      "data": "2026-12-17",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87951710"
@@ -54430,11 +54721,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87170663"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -56517,21 +56803,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87336489"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87920360"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "12:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87336507"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:00",
@@ -58834,8 +59105,8 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "15:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246108"
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966881"
     },
     {
      "data": "2026-12-16",
@@ -58849,11 +59120,6 @@
     },
     {
      "data": "2026-12-16",
-     "hora": "18:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245773"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "19:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87426364"
     },
@@ -58861,11 +59127,6 @@
      "data": "2026-12-16",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87248449"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "22:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245917"
     },
     {
      "data": "2026-12-16",
@@ -59379,8 +59640,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 60,41 (preço da plataforma)",
-   "preco_min": 29.64,
+   "preco_texto": "R$ 26,22 a R$ 60,41 (preço da plataforma)",
+   "preco_min": 26.22,
    "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
@@ -59855,13 +60116,13 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "12:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87410564"
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87402346"
     },
     {
      "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87402346"
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966866"
     },
     {
      "data": "2026-12-16",
@@ -59877,6 +60138,11 @@
      "data": "2026-12-16",
      "hora": "17:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87402369"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966816"
     },
     {
      "data": "2026-12-16",
@@ -59897,6 +60163,11 @@
      "data": "2026-12-16",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87402372"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966851"
     },
     {
      "data": "2026-12-16",

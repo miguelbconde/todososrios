@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-16 12:20 UTC",
- "segundos": 185,
+ "feito_em": "2026-12-16 15:57 UTC",
+ "segundos": 292,
  "fontes": [
   {
    "ids": [
@@ -15,7 +15,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 64036,
+   "caracteres": 64039,
    "url_final": "https://www.agentilcarioca.com.br/",
    "paginas": [
     "https://www.agentilcarioca.com.br/",
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30350,
+   "caracteres": 30307,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -170,7 +170,7 @@
     "dados estruturados (12 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 32243,
+   "caracteres": 32329,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -188,7 +188,7 @@
     "https://zig.tickets/evento/pedro-menezes-2912",
     "https://zig.tickets/evento/flavia-saolli-3012"
    ],
-   "mencoes_de_data": 196,
+   "mencoes_de_data": 197,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -223,15 +223,16 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 20 página(s)"
+    "texto de 21 página(s)"
    ],
-   "caracteres": 52129,
+   "caracteres": 58195,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/meme-no-brsil-da-memeficacao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/palavras-em-cena-o-cinema-que-veio-dos-livros/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/um-atlas-de-lembrancas/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
@@ -249,7 +250,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 175,
+   "mencoes_de_data": 238,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -362,7 +363,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 41374,
+   "caracteres": 41143,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -396,7 +397,7 @@
     "venda oficial (8 páginas)",
     "texto de 16 página(s)"
    ],
-   "caracteres": 48131,
+   "caracteres": 47815,
    "url_final": "https://circocrescereviver.org.br",
    "paginas": [
     "https://circocrescereviver.org.br",
@@ -416,7 +417,7 @@
     "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643723",
     "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643748"
    ],
-   "mencoes_de_data": 52,
+   "mencoes_de_data": 56,
    "situacao": "coletada",
    "arquivo": "F029.txt"
   },
@@ -455,7 +456,7 @@
     "venda oficial (11 páginas)",
     "texto de 12 página(s)"
    ],
-   "caracteres": 8184,
+   "caracteres": 8874,
    "url_final": "https://www.d-edge.com.br/",
    "paginas": [
     "https://www.d-edge.com.br/",
@@ -544,29 +545,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 13 página(s)"
-   ],
-   "caracteres": 28238,
-   "url_final": "https://liesa.com.br/noticias/",
-   "paginas": [
-    "https://liesa.com.br/noticias/",
-    "https://www.riocarnaval.com/",
-    "https://liesa.com.br/ingressos/",
-    "https://liesa.com.br/sustentabilidade/faq.html",
-    "https://liesa.com.br/carnaval/mapa-do-sambodromo.html",
-    "https://liesa.com.br/carnaval/escolas.html",
-    "https://liesa.com.br/ingressos/camarotes.html",
-    "https://liesa.com.br/ingressos/frisas.html",
-    "https://liesa.com.br/carnaval/horario-dos-desfiles.html",
-    "https://liesa.com.br/memoria/outros-carnavais/",
-    "https://liesa.com.br/carnaval/ranking.html",
-    "https://liesa.com.br/memoria/colocacoes.html",
-    "https://liesa.com.br/carnaval/justificativa-dos-jurados.html"
-   ],
-   "mencoes_de_data": 148,
-   "situacao": "coletada",
-   "arquivo": "F037.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
@@ -581,14 +562,14 @@
     "feed (10 itens)",
     "texto de 3 página(s)"
    ],
-   "caracteres": 10573,
+   "caracteres": 10535,
    "url_final": "https://mhn.museus.gov.br",
    "paginas": [
     "https://mhn.museus.gov.br",
     "https://mhn.museus.gov.br/exposicoes-2/",
     "https://mhn.museus.gov.br/faca-seu-evento-aqui/"
    ],
-   "mencoes_de_data": 18,
+   "mencoes_de_data": 16,
    "situacao": "coletada",
    "arquivo": "F044.txt"
   },
@@ -636,7 +617,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 15798,
+   "caracteres": 15787,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
@@ -693,25 +674,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 9 página(s)"
-   ],
-   "caracteres": 16675,
-   "url_final": "https://salaceciliameireles.rj.gov.br",
-   "paginas": [
-    "https://salaceciliameireles.rj.gov.br",
-    "https://salaceciliameireles.rj.gov.br/programacao-2/",
-    "https://salaceciliameireles.rj.gov.br/programacao/teste-1-en/",
-    "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versailles/",
-    "https://salaceciliameireles.rj.gov.br/salas/sala-cecilia-meireles/",
-    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-ufrj-xxix-panorama-da-musica-brasileira-atual/",
-    "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versaille-a-lopera/",
-    "https://salaceciliameireles.rj.gov.br/programacao/30-anos-da-academia-brasileira-de-literatura-de-cordel/",
-    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/"
-   ],
-   "mencoes_de_data": 82,
-   "situacao": "coletada",
-   "arquivo": "F051.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -793,20 +758,15 @@
     "Centro"
    ],
    "degraus": [
-    "feed (10 itens)",
-    "texto de 5 página(s)"
+    "texto de 1 página(s)"
    ],
-   "caracteres": 47628,
+   "caracteres": 343,
    "url_final": "https://theatromunicipal.rj.gov.br",
    "paginas": [
-    "https://theatromunicipal.rj.gov.br",
-    "https://theatromunicipal.rj.gov.br/tmrj-virtual/",
-    "https://theatromunicipal.rj.gov.br/programacao-beta/",
-    "https://theatromunicipal.rj.gov.br/exposicao-ritmo-revista-interdisciplinar-do-theatro-municipal-do-rio-de-janeiro/",
-    "https://theatromunicipal.rj.gov.br/novo-calendario-da-chamada-publica-de-ocupacao-da-sala-mario-tavares/"
+    "https://theatromunicipal.rj.gov.br"
    ],
-   "mencoes_de_data": 63,
-   "situacao": "coletada",
+   "mencoes_de_data": 0,
+   "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
    "arquivo": "F063.txt"
   },
   {
@@ -831,28 +791,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 87638,
-   "url_final": "https://www.anitaschwartz.com.br/",
-   "paginas": [
-    "https://www.anitaschwartz.com.br/",
-    "https://www.anitaschwartz.com.br/exposicoes/",
-    "https://www.anitaschwartz.com.br/exposicoes/nuas-e-vestidas-de-cristina-salgado/",
-    "https://www.anitaschwartz.com.br/2026/10/save-the-date-quintal-de-rosana-palazyan/",
-    "https://www.anitaschwartz.com.br/2026/08/save-the-date-nuas-e-vestidas-de-cristina-saldago/",
-    "https://www.anitaschwartz.com.br/2026/04/luciano-figueiredo-inaugura-a-individual-por-toda-parte-escreverei-o-teu-nome/",
-    "https://www.anitaschwartz.com.br/2026/04/michelle-rosset-participa-da-exposicao-coletiva-espacotempo/",
-    "https://www.anitaschwartz.com.br/2026/04/veludo-exposicao-coletiva-abre-dia-14-04-2026-com-curadoria-de-ulisses-carrilho/",
-    "https://www.anitaschwartz.com.br/2026/03/cristina-salgado-inaugura-instalacao-no-octogono-da-pinacote-da-sao-paulo/",
-    "https://www.anitaschwartz.com.br/2026/02/marjo-mizumoto-inaugura-aonde-eu-queria-estar/",
-    "https://www.anitaschwartz.com.br/2025/11/apresentando-abertura-da-exposicao-gas-25-26/",
-    "https://www.anitaschwartz.com.br/2025/11/visita-guiada-com-pedro-valera/"
-   ],
-   "mencoes_de_data": 384,
-   "situacao": "coletada",
-   "arquivo": "F065.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 403)"
   },
   {
    "ids": [
@@ -1338,9 +1279,20 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 4 página(s)"
+   ],
+   "caracteres": 5961,
+   "url_final": "https://www.gov.br/jbrj/pt-br",
+   "paginas": [
+    "https://www.gov.br/jbrj/pt-br",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
+    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
+   ],
+   "mencoes_de_data": 16,
+   "situacao": "coletada",
+   "arquivo": "F093.txt"
   },
   {
    "ids": [
@@ -1367,7 +1319,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 9527,
+   "caracteres": 9529,
    "url_final": "https://blooks.com.br",
    "paginas": [
     "https://blooks.com.br"
@@ -1742,7 +1694,7 @@
     "venda oficial (2 páginas)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 17799,
+   "caracteres": 17641,
    "url_final": "https://www.teatropoeira.com.br/",
    "paginas": [
     "https://www.teatropoeira.com.br/",
@@ -1752,7 +1704,7 @@
     "https://bileto.sympla.com.br/event/128652/d/421681?algoliaID=0a8476513899d77ab4d0e4459a76b993&_gl=1*1vxcxai*_gcl_au*OTI1ODk5OTY0LjE3OTI2MTM4MzY.*_ga*OTYxODU1MzguMTc5MjYxMzgzNg..*_ga_KXH10SQTZF*czE3OTI2MTc0NTEkbzIkZzEkdDE3OTI2MTg5NTUkajI4JGwwJGgzNDAyOTAzNTM.",
     "https://bileto.sympla.com.br/event/128003/d/419189/s/2719646?algoliaID=c9dc8bd7a369eb5061996f2ce1ab5e5e&_gl=1*1xwcys1*_gcl_au*OTI1ODk5OTY0LjE3OTI2MTM4MzY.*_ga*OTYxODU1MzguMTc5MjYxMzgzNg..*_ga_KXH10SQTZF*czE3OTI2MTc0NTEkbzIkZzEkdDE3OTI2MTc0NTYkajU1JGwwJGgzNDAyOTAzNTM."
    ],
-   "mencoes_de_data": 50,
+   "mencoes_de_data": 52,
    "situacao": "coletada",
    "arquivo": "F123.txt"
   },
@@ -1788,28 +1740,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 31484,
-   "url_final": "https://vivorio.com.br",
-   "paginas": [
-    "https://vivorio.com.br",
-    "https://vivorio.com.br/ingressos/",
-    "https://vivorio.com.br/no-dia-do-show/",
-    "https://vivorio.com.br/faca-seu-evento/",
-    "https://vivorio.com.br/eventos/paulinho-da-viola-2/",
-    "https://vivorio.com.br/eventos/leandro-karnal/",
-    "https://vivorio.com.br/eventos/pitty/",
-    "https://vivorio.com.br/eventos/rick-wakeman/",
-    "https://vivorio.com.br/eventos/vanessa-da-mata-2027/",
-    "https://vivorio.com.br/eventos/tarja-turunen/",
-    "https://vivorio.com.br/eventos/jorge-vercillo-2027/",
-    "https://vivorio.com.br/eventos/mundo-torajo/"
-   ],
-   "mencoes_de_data": 107,
-   "situacao": "coletada",
-   "arquivo": "F126.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
@@ -1837,11 +1770,12 @@
     "venda oficial (13 páginas)",
     "texto de 15 página(s)"
    ],
-   "caracteres": 85228,
+   "caracteres": 85245,
    "url_final": "https://espacohall.com.br",
    "paginas": [
     "https://espacohall.com.br",
     "https://espacohall.com.br/agenda/",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/fabinho-thiago-soares-e-renan-oliveira-17268",
     "https://uhuu.com/evento/rj/rio-de-janeiro/pablo-17118",
     "https://uhuu.com/evento/rj/rio-de-janeiro/oswaldo-montenegro-17088",
     "https://uhuu.com/evento/rj/rio-de-janeiro/fervo-da-lud-17143",
@@ -1850,7 +1784,6 @@
     "https://uhuu.com/evento/rj/rio-de-janeiro/simone-mendes-17162",
     "https://uhuu.com/evento/rj/rio-de-janeiro/alexandre-pires-17106",
     "https://uhuu.com/evento/rj/rio-de-janeiro/elymar-santos-17094",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/fabinho-thiago-soares-e-renan-oliveira-17268",
     "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297",
     "https://uhuu.com/evento/rj/rio-de-janeiro/ze-vaqueiro-e-nattan-17234",
     "https://uhuu.com/evento/rj/rio-de-janeiro/jorge-vercillo-17285",
@@ -1922,32 +1855,9 @@
    "regioes": [
     "Zona Sudoeste"
    ],
-   "degraus": [
-    "feed (10 itens)",
-    "venda oficial (1 páginas)",
-    "texto de 14 página(s)"
-   ],
-   "caracteres": 20222,
-   "url_final": "https://museudopontal.org.br",
-   "paginas": [
-    "https://museudopontal.org.br",
-    "https://museudopontal.org.br/exposicoes/",
-    "https://museudopontal.org.br/programacao/",
-    "https://museudopontal.org.br/exposicoes-anteriores/",
-    "https://museudopontal.org.br/exposicao/festas-sambas-e-outros-carnavais/",
-    "https://museudopontal.org.br/exposicao/veio-a-escuta-do-sertao/",
-    "https://museudopontal.org.br/exposicao/roraimarte-iii/",
-    "https://museudopontal.org.br/exposicao/jose-bezerra-e-artistas-do-vale-do-catimbau-1/",
-    "https://museudopontal.org.br/exposicao/jacques-100-anos/",
-    "https://museudopontal.org.br/exposicao/novos-ares-pontal-reinventado/",
-    "https://museudopontal.org.br/programacao/comunicado-20-de-dezembro-e-o-ultimo-dia-do-ano-para-visitar-o-museu-do-pontal/",
-    "https://museudopontal.org.br/programacao/dezembro/",
-    "https://museudopontal.org.br/eventos/novasexposicoes/",
-    "https://bileto.sympla.com.br/event/69316/d/111449"
-   ],
-   "mencoes_de_data": 23,
-   "situacao": "coletada",
-   "arquivo": "F136.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -1994,7 +1904,7 @@
     "venda oficial (6 páginas)",
     "texto de 15 página(s)"
    ],
-   "caracteres": 24251,
+   "caracteres": 23777,
    "url_final": "https://teatromultiplan.com.br",
    "paginas": [
     "https://teatromultiplan.com.br",
@@ -2013,7 +1923,7 @@
     "https://bileto.sympla.com.br/event/130298",
     "https://bileto.sympla.com.br/event/131063"
    ],
-   "mencoes_de_data": 33,
+   "mencoes_de_data": 39,
    "situacao": "coletada",
    "arquivo": "F138.txt"
   },
@@ -2026,9 +1936,30 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "degraus": [
+    "feed (10 itens)",
+    "feed (10 itens)",
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 56342,
+   "url_final": "https://www.uerj.br",
+   "paginas": [
+    "https://www.uerj.br",
+    "https://www.uerj.br/toda-agenda/",
+    "https://www.uerj.br/a-uerj/a-universidade/",
+    "https://www.uerj.br/a-uerj/institucional/",
+    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
+    "https://www.uerj.br/ensino/ensino-na-uerj/",
+    "https://www.uerj.br/ensino/cursos-de-graduacao/",
+    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
+    "https://www.uerj.br/ensino/educacao-basica/",
+    "https://www.uerj.br/ensino/ensino-a-distancia/",
+    "https://www.uerj.br/ensino/estude-na-uerj/",
+    "https://www.uerj.br/ensino/departamentos/"
+   ],
+   "mencoes_de_data": 31,
+   "situacao": "coletada",
+   "arquivo": "F152.txt"
   },
   {
    "ids": [
@@ -2163,7 +2094,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 38019,
+   "caracteres": 38049,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2228,24 +2159,9 @@
    "regioes": [
     "Várias"
    ],
-   "degraus": [
-    "venda oficial (1 páginas)",
-    "texto de 7 página(s)"
-   ],
-   "caracteres": 40252,
-   "url_final": "https://www.osb.com.br/",
-   "paginas": [
-    "https://www.osb.com.br/",
-    "https://www.osb.com.br/osb-jovem/",
-    "https://www.osb.com.br/programacao/",
-    "https://www.osb.com.br/conexoes-musicais/",
-    "https://www.osb.com.br/programa-de-amigos-da-osb/",
-    "https://www.osb.com.br/orquestra-sinfonica-brasileira-anuncia-temporada-2026-com-programas-inspirados-na-literatura-e-nas-artes-visuais/",
-    "https://bileto.sympla.com.br/event/130271?share_id=1-copiarlink"
-   ],
-   "mencoes_de_data": 30,
-   "situacao": "coletada",
-   "arquivo": "F192.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -2327,7 +2243,7 @@
     "venda oficial (1 páginas)",
     "texto de 15 página(s)"
    ],
-   "caracteres": 75151,
+   "caracteres": 75387,
    "url_final": "https://www.museudavida.fiocruz.br/index.php/pt-br/",
    "paginas": [
     "https://www.museudavida.fiocruz.br/index.php/pt-br/",
@@ -2346,7 +2262,7 @@
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2772-festival-perifer-ia-pro-cultural",
     "https://www.sympla.com.br/evento/temporada-de-ferias-museu-da-vida-fiocruz-dezembro-de-2026/3661237"
    ],
-   "mencoes_de_data": 175,
+   "mencoes_de_data": 172,
    "situacao": "coletada",
    "arquivo": "F277.txt"
   },
@@ -2434,18 +2350,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 2 página(s)"
-   ],
-   "caracteres": 5274,
-   "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
-   "paginas": [
-    "https://galeriapatriciacosta.com.br/exposicoes/",
-    "https://galeriapatriciacosta.com.br/galvao-exposicao/"
-   ],
-   "mencoes_de_data": 29,
-   "situacao": "coletada",
-   "arquivo": "F284.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
