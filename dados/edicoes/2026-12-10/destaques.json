@@ -331,8 +331,8 @@
   ],
   "2027-01-10": [
    {
-    "id": "f-19c782114d",
-    "porque": "Em Barra Olímpica.",
+    "id": "f-50dc800f6b",
+    "porque": "Em Lapa.",
     "automatico": true
    },
    {
@@ -348,13 +348,18 @@
   ],
   "2027-01-11": [
    {
-    "id": "f-5fdc8179d2",
-    "porque": "Em Copacabana.",
+    "id": "f-d21553e8cc",
+    "porque": "Em Lapa.",
     "automatico": true
    },
    {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-5fdc8179d2",
+    "porque": "Em Copacabana.",
     "automatico": true
    }
   ],
@@ -384,13 +389,13 @@
     "automatico": true
    },
    {
-    "id": "f-ea4cefe17f",
-    "porque": "Em Cocotá (Ilha do Governador).",
+    "id": "f-39b649f5a3",
+    "porque": "Em Gávea.",
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
+    "id": "f-ea4cefe17f",
+    "porque": "Em Cocotá (Ilha do Governador).",
     "automatico": true
    }
   ],
@@ -401,13 +406,13 @@
     "automatico": true
    },
    {
-    "id": "f-4370a4f1fe",
-    "porque": "Em Leblon.",
+    "id": "f-3d8dbd416e",
+    "porque": "De graça, em Cidade Nova.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-5b5e0ba4cc",
+    "porque": "Em Gávea.",
     "automatico": true
    }
   ],
@@ -418,30 +423,30 @@
     "automatico": true
    },
    {
-    "id": "f-4370a4f1fe",
-    "porque": "Em Leblon.",
+    "id": "f-6e70904959",
+    "porque": "De graça, em Cidade Nova.",
     "automatico": true
    },
    {
-    "id": "f-47a736f90a",
-    "porque": "Em Pechincha.",
+    "id": "f-4370a4f1fe",
+    "porque": "Em Leblon.",
     "automatico": true
    }
   ],
   "2027-01-17": [
    {
-    "id": "f-70e211e793",
-    "porque": "Em Cinelândia.",
+    "id": "f-50dc800f6b",
+    "porque": "Em Lapa.",
+    "automatico": true
+   },
+   {
+    "id": "f-e2b4d2499e",
+    "porque": "De graça, em Cidade Nova.",
     "automatico": true
    },
    {
     "id": "f-96de8acade",
     "porque": "Em Realengo.",
-    "automatico": true
-   },
-   {
-    "id": "f-4370a4f1fe",
-    "porque": "Em Leblon.",
     "automatico": true
    }
   ],
@@ -522,20 +527,20 @@
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-8835cafff9",
+    "porque": "De graça, em Cidade Nova.",
     "automatico": true
    },
    {
-    "id": "f-7a37651211",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-cbf54625b4",
+    "porque": "Em Centro.",
     "automatico": true
    }
   ],
   "2027-01-24": [
    {
-    "id": "f-33351f4ec3",
-    "porque": "Em Barra Olímpica.",
+    "id": "f-26e95ea7b2",
+    "porque": "De graça, em Cidade Nova.",
     "automatico": true
    },
    {
@@ -631,8 +636,8 @@
     "automatico": true
    },
    {
-    "id": "f-0f010d464c",
-    "porque": "Em Gávea.",
+    "id": "f-8b33a55f33",
+    "porque": "De graça, em Cidade Nova.",
     "automatico": true
    },
    {
@@ -643,8 +648,8 @@
   ],
   "2027-01-31": [
    {
-    "id": "f-f9cd9156d1",
-    "porque": "Em Centro.",
+    "id": "f-c6a1ff2995",
+    "porque": "De graça, em Cidade Nova.",
     "automatico": true
    },
    {

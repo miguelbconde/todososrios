@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-16 03:36 UTC",
- "segundos": 206,
+ "feito_em": "2026-12-16 12:20 UTC",
+ "segundos": 185,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30302,
+   "caracteres": 30350,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -223,9 +223,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 19 página(s)"
+    "texto de 20 página(s)"
    ],
-   "caracteres": 49311,
+   "caracteres": 52129,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -240,6 +240,7 @@
     "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/junta-local/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/feira-das-yabas/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/resenha-baile-black-bom/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/do-sal-ao-digital-o-dinheiro-na-colecao-banco-do-brasil/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/o-banco-do-brasil-e-sua-historia/",
     "https://ccbb.com.br/programacao-digital/",
@@ -248,7 +249,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 155,
+   "mencoes_de_data": 175,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -546,7 +547,7 @@
    "degraus": [
     "texto de 13 página(s)"
    ],
-   "caracteres": 28106,
+   "caracteres": 28238,
    "url_final": "https://liesa.com.br/noticias/",
    "paginas": [
     "https://liesa.com.br/noticias/",
@@ -563,7 +564,7 @@
     "https://liesa.com.br/memoria/colocacoes.html",
     "https://liesa.com.br/carnaval/justificativa-dos-jurados.html"
    ],
-   "mencoes_de_data": 147,
+   "mencoes_de_data": 148,
    "situacao": "coletada",
    "arquivo": "F037.txt"
   },
@@ -635,7 +636,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 15728,
+   "caracteres": 15798,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
@@ -765,9 +766,22 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "recusou a visita (código 522)"
+   "degraus": [
+    "texto de 6 página(s)"
+   ],
+   "caracteres": 8238,
+   "url_final": "https://teatrorivalrefit.com.br",
+   "paginas": [
+    "https://teatrorivalrefit.com.br",
+    "https://teatrorivalrefit.com.br/eventos/",
+    "https://teatrorivalrefit.com.br/",
+    "https://teatrorivalrefit.com.br/page/2/",
+    "https://teatrorivalrefit.com.br/page/3/",
+    "https://teatrorivalrefit.com.br/page/60/"
+   ],
+   "mencoes_de_data": 43,
+   "situacao": "coletada",
+   "arquivo": "F062.txt"
   },
   {
    "ids": [
@@ -1324,20 +1338,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 4 página(s)"
-   ],
-   "caracteres": 5961,
-   "url_final": "https://www.gov.br/jbrj/pt-br",
-   "paginas": [
-    "https://www.gov.br/jbrj/pt-br",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
-    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
-   ],
-   "mencoes_de_data": 16,
-   "situacao": "coletada",
-   "arquivo": "F093.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
@@ -1655,7 +1658,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "recusou a visita (código 522)"
+   "situacao": "recusou a visita (código 403)"
   },
   {
    "ids": [
@@ -1924,7 +1927,7 @@
     "venda oficial (1 páginas)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 20164,
+   "caracteres": 20222,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -2023,30 +2026,9 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [
-    "feed (10 itens)",
-    "feed (10 itens)",
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 56342,
-   "url_final": "https://www.uerj.br",
-   "paginas": [
-    "https://www.uerj.br",
-    "https://www.uerj.br/toda-agenda/",
-    "https://www.uerj.br/a-uerj/a-universidade/",
-    "https://www.uerj.br/a-uerj/institucional/",
-    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
-    "https://www.uerj.br/ensino/ensino-na-uerj/",
-    "https://www.uerj.br/ensino/cursos-de-graduacao/",
-    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
-    "https://www.uerj.br/ensino/educacao-basica/",
-    "https://www.uerj.br/ensino/ensino-a-distancia/",
-    "https://www.uerj.br/ensino/estude-na-uerj/",
-    "https://www.uerj.br/ensino/departamentos/"
-   ],
-   "mencoes_de_data": 31,
-   "situacao": "coletada",
-   "arquivo": "F152.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "ids": [
@@ -2181,7 +2163,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 38036,
+   "caracteres": 38019,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2235,7 +2217,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "ids": [
@@ -2455,7 +2437,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5280,
+   "caracteres": 5274,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",

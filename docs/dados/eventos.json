@@ -5,7 +5,7 @@
   "fim": "2027-02-14",
   "titulo": "Programação de hoje até 14 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-16T01:32-03:00",
+ "atualizado_em": "2026-12-16T09:55-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -15626,6 +15626,46 @@
    "sessoes": [
     {
      "data": "2027-01-10",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "R$ 20 (lote promocional, 300 ingressos); depois de R$ 60 a R$ 100 (inteira) e de R$ 30 a R$ 50 (meia). Crianças até 5 anos não pagam",
+   "preco_min": 20,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Céu na Terra: ensaio aberto na Fundição Progresso",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O bloco de Santa Teresa ensaia para o Carnaval de 2027, que homenageia Tim Maia, nas manhãs de domingo da Fundição Progresso, das 11h às 15h.",
+   "fonte": "Diário do Rio (02/12/2026)",
+   "link": "https://diariodorio.com/carnaval/2026/12/02/carnaval-2027-ceu-na-terra-tera-boneco-gigante-de-tim-maia-e-ensaios-na-fundicao-progresso.html",
+   "id": "f-50dc800f6b",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "The Santa Teresa bloco rehearses for its 2027 Carnival, a tribute to Tim Maia, on Sunday mornings at Fundição Progresso, from 11am to 3pm.",
+   "sinopse_es": "El bloco de Santa Teresa ensaya para el Carnaval de 2027, que homenajea a Tim Maia, los domingos por la mañana en la Fundição Progresso, de 11h a 15h.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
      "hora": "14:00"
     }
    ],
@@ -15688,6 +15728,42 @@
    "entrou_em": "2026-12-10",
    "sinopse_en": "Show by circus artist Marcelo de Lima, Marcelo Mago, combining theatre, circus and humour with soap bubbles of every size, some filled with smoke and others big enough to fit a person inside. Single performance.",
    "sinopse_es": "Espectáculo del artista circense Marcelo de Lima, Marcelo Mago, que une teatro, circo y humor con pompas de jabón de todos los tamaños, algunas llenas de humo y otras lo bastante grandes para meter a una persona dentro. Función única.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-11",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "De R$ 60 a R$ 90, conforme o lote (meia-entrada ou entrada solidária, com 1 kg de alimento)",
+   "preco_min": 60,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Cordão do Boitatá abre a temporada de 2027 com um show-ensaio no Circo Voador, com Spok, Teresa Cristina, Marina Íris, Felipe Cordeiro e Mariana Baltar.",
+   "fonte": "Diário do Rio (10/12/2026)",
+   "link": "https://diariodorio.com/agenda/2026/12/10/cordao-do-boitata-ensaia-no-circo-voador-com-teresa-cristina-mariana-baltar-e-marina-iris.html",
+   "id": "f-d21553e8cc",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Cordão do Boitatá opens its 2027 season with a show-rehearsal at Circo Voador, with Spok, Teresa Cristina, Marina Íris, Felipe Cordeiro and Mariana Baltar.",
+   "sinopse_es": "El Cordão do Boitatá abre la temporada de 2027 con un show-ensayo en el Circo Voador, con Spok, Teresa Cristina, Marina Íris, Felipe Cordeiro y Mariana Baltar.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -15822,6 +15898,42 @@
    "entrou_em": "2026-12-03",
    "sinopse_en": "Suzy Brasil's new comedy show, in which she tells the stories she lived venturing into the tantric world after taking an online massage therapy course, with audience participation.",
    "sinopse_es": "Nuevo show de humor de Suzy Brasil, que cuenta las historias que vivió al aventurarse en el universo tántrico tras hacer un curso en línea de masoterapia, con participación del público.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "R$ 140 (inteira), R$ 110 (meia solidária, com 1 kg de alimento) e R$ 70 (meia)",
+   "preco_min": 140,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Jockey Club Brasileiro",
+   "endereco": "Praça Santos Dumont, 31",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "fonte": "Riotur, editorial (CasaBloco 2027, 17/11/2026)",
+   "link": "https://riotur.rio/editorial/casabloco-2027-rio/",
+   "titulo": "CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos",
+   "sinopse": "Noite dedicada ao samba carioca no festival CasaBloco: Moacyr Luz e o Samba do Trabalhador, Diogo Nogueira, com Marina Íris, e o Baile do Cacique de Ramos.",
+   "id": "f-39b649f5a3",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "A night of Rio samba at the CasaBloco festival: Moacyr Luz and Samba do Trabalhador, Diogo Nogueira with Marina Íris, and the Cacique de Ramos ball.",
+   "sinopse_es": "Noche de samba carioca en el festival CasaBloco: Moacyr Luz y Samba do Trabalhador, Diogo Nogueira con Marina Íris y el baile del Cacique de Ramos.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -16131,6 +16243,42 @@
    "status": "conferido"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "R$ 140 (inteira), R$ 110 (meia solidária, com 1 kg de alimento) e R$ 70 (meia)",
+   "preco_min": 140,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Jockey Club Brasileiro",
+   "endereco": "Praça Santos Dumont, 31",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "fonte": "Riotur, editorial (CasaBloco 2027, 17/11/2026)",
+   "link": "https://riotur.rio/editorial/casabloco-2027-rio/",
+   "titulo": "CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença",
+   "sinopse": "Noite do Norte e do Nordeste no CasaBloco: o bloco Sinfônica Ambulante abre, seguido de Fafá de Belém, nos 50 anos de carreira, do Baile Cigano de Sidney Magal e de Alceu Valença.",
+   "id": "f-5b5e0ba4cc",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "A night of music from Brazil’s North and Northeast at CasaBloco: the Sinfônica Ambulante bloco opens, followed by Fafá de Belém, Sidney Magal’s Gypsy Ball and Alceu Valença.",
+   "sinopse_es": "Noche del Norte y el Nordeste en CasaBloco: abre el bloco Sinfônica Ambulante, y siguen Fafá de Belém, el Baile Cigano de Sidney Magal y Alceu Valença.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
    "titulo": "Muato – DERÊ: Concerto sobre o Pagode",
    "areas": [
     "Música"
@@ -16204,6 +16352,42 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá",
+   "sinopse": "Escolas da Série Ouro passam o samba-enredo na Sapucaí, em ensaio aberto, antes dos desfiles de 5 e 6 de fevereiro. Nesta noite: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá.",
+   "fonte": "Riotur, editorial (Série Ouro: programação dos ensaios técnicos, 26/11/2026)",
+   "link": "https://riotur.rio/editorial/serie-ouro-confira-a-programacao-completa-dos-ensaios-tecnicos-para-o-carnaval-2027/",
+   "id": "f-3d8dbd416e",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Série Ouro samba schools rehearse their parade songs at the Sambadrome, open to the public, ahead of the 5 and 6 February parades. Tonight: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá.",
+   "sinopse_es": "Escuelas de la Série Ouro ensayan su samba-enredo en el Sambódromo, abierto al público, antes de los desfiles del 5 y 6 de febrero. Esta noche: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-16",
      "hora": "15:00"
     },
@@ -16237,6 +16421,78 @@
    "sinopse_en": "\"Top 10 da Galinha Pintadinha\" show at Teatro Miguel Falabella, in Norte Shopping, on January 16 and 17.",
    "sinopse_es": "Espectáculo \"Top 10 da Galinha Pintadinha\" en el Teatro Miguel Falabella, en el Norte Shopping, el 16 y 17 de enero.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "R$ 140 (inteira), R$ 110 (meia solidária, com 1 kg de alimento) e R$ 70 (meia)",
+   "preco_min": 140,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Jockey Club Brasileiro",
+   "endereco": "Praça Santos Dumont, 31",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "fonte": "Riotur, editorial (CasaBloco 2027, 17/11/2026)",
+   "link": "https://riotur.rio/editorial/casabloco-2027-rio/",
+   "titulo": "CasaBloco 2027: Noite dos Tambores, com BaianaSystem, Imperatriz Leopoldinense e Cortejo Afro com Larissa Luz",
+   "sinopse": "Encerramento do CasaBloco com tambores de matriz africana: Tambores de Olokun, a bateria da Imperatriz Leopoldinense, Cortejo Afro com Larissa Luz, BaianaSystem, Buchecha e Cabra Guaraná.",
+   "id": "f-a0e32b2501",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "CasaBloco closes with African-rooted drumming: Tambores de Olokun, Imperatriz Leopoldinense, Cortejo Afro with Larissa Luz, BaianaSystem, Buchecha and Cabra Guaraná.",
+   "sinopse_es": "Cierre de CasaBloco con tambores de raíz africana: Tambores de Olokun, Imperatriz Leopoldinense, Cortejo Afro con Larissa Luz, BaianaSystem, Buchecha y Cabra Guaraná.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari",
+   "sinopse": "Escolas da Série Ouro passam o samba-enredo na Sapucaí, em ensaio aberto, antes dos desfiles de 5 e 6 de fevereiro. Nesta noite: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari.",
+   "fonte": "Riotur, editorial (Série Ouro: programação dos ensaios técnicos, 26/11/2026)",
+   "link": "https://riotur.rio/editorial/serie-ouro-confira-a-programacao-completa-dos-ensaios-tecnicos-para-o-carnaval-2027/",
+   "id": "f-6e70904959",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Série Ouro samba schools rehearse their parade songs at the Sambadrome, open to the public, ahead of the 5 and 6 February parades. Tonight: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari.",
+   "sinopse_es": "Escuelas de la Série Ouro ensayan su samba-enredo en el Sambódromo, abierto al público, antes de los desfiles del 5 y 6 de febrero. Esta noche: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -16451,6 +16707,42 @@
    "sinopse_en": "A soul night devoted to Marvin Gaye at Teatro Rival, in The Jazz Room series.",
    "sinopse_es": "Noche de soul dedicada a Marvin Gaye en el Teatro Rival, en la serie The Jazz Room.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel",
+   "sinopse": "Escolas da Série Ouro passam o samba-enredo na Sapucaí, em ensaio aberto, antes dos desfiles de 5 e 6 de fevereiro. Nesta noite: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel.",
+   "fonte": "Riotur, editorial (Série Ouro: programação dos ensaios técnicos, 26/11/2026)",
+   "link": "https://riotur.rio/editorial/serie-ouro-confira-a-programacao-completa-dos-ensaios-tecnicos-para-o-carnaval-2027/",
+   "id": "f-e2b4d2499e",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Série Ouro samba schools rehearse their parade songs at the Sambadrome, open to the public, ahead of the 5 and 6 February parades. Tonight: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel.",
+   "sinopse_es": "Escuelas de la Série Ouro ensayan su samba-enredo en el Sambódromo, abierto al público, antes de los desfiles del 5 y 6 de febrero. Esta noche: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -17086,6 +17378,42 @@
    "sessoes": [
     {
      "data": "2027-01-23",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti",
+   "sinopse": "Noite de ensaios técnicos na Sapucaí, de graça: às 17h30, as mirins Golfinhos do Rio de Janeiro, Ainda Existem Crianças na Vila Kennedy e Corações Unidos do CIEP; às 20h, as escolas do Grupo Especial. Os desfiles oficiais são em 7, 8 e 9 de fevereiro.",
+   "fonte": "Riotur, editorial (calendário dos ensaios técnicos e das escolas mirins, 10/09/2026)",
+   "link": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "id": "f-8835cafff9",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Free night of technical rehearsals at the Sambadrome: at 17h30, children’s schools Golfinhos do Rio de Janeiro, Ainda Existem Crianças na Vila Kennedy e Corações Unidos do CIEP; at 20h, the top-league samba schools. The official parades are on 7, 8 and 9 February.",
+   "sinopse_es": "Noche de ensayos técnicos en el Sambódromo, gratis: a las 17h30, las escuelas infantiles Golfinhos do Rio de Janeiro, Ainda Existem Crianças na Vila Kennedy e Corações Unidos do CIEP; a las 20h, las escuelas del Grupo Especial. Los desfiles oficiales son el 7, 8 y 9 de febrero.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
      "hora": "19:00"
     }
    ],
@@ -17500,6 +17828,42 @@
    "sinopse_en": "A concert of Vivaldi's \"As Quatro Estações\" (The Four Seasons) in a candlelit space at Museu do Amanhã. It is a tribute concert, with no ties to the artists.",
    "sinopse_es": "Concierto con \"As Quatro Estações\" (Las cuatro estaciones), de Vivaldi, en un espacio iluminado por velas, en el Museu do Amanhã. Es un concierto tributo, sin vínculo con los artistas.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca",
+   "sinopse": "Noite de ensaios técnicos na Sapucaí, de graça: às 17h, as mirins Inocentes da Caprichosos, Miúda da Cabuçu e Império do Futuro; às 19h, as escolas do Grupo Especial. Os desfiles oficiais são em 7, 8 e 9 de fevereiro.",
+   "fonte": "Riotur, editorial (calendário dos ensaios técnicos e das escolas mirins, 10/09/2026)",
+   "link": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "id": "f-26e95ea7b2",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Free night of technical rehearsals at the Sambadrome: at 17h, children’s schools Inocentes da Caprichosos, Miúda da Cabuçu e Império do Futuro; at 19h, the top-league samba schools. The official parades are on 7, 8 and 9 February.",
+   "sinopse_es": "Noche de ensayos técnicos en el Sambódromo, gratis: a las 17h, las escuelas infantiles Inocentes da Caprichosos, Miúda da Cabuçu e Império do Futuro; a las 19h, las escuelas del Grupo Especial. Los desfiles oficiales son el 7, 8 y 9 de febrero.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -18389,6 +18753,42 @@
    "sessoes": [
     {
      "data": "2027-01-30",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela",
+   "sinopse": "Noite de ensaios técnicos na Sapucaí, de graça: às 17h30, as mirins Petizes da Penha, Nova Geração do Estácio e Infantes do Lins; às 20h, as escolas do Grupo Especial. Os desfiles oficiais são em 7, 8 e 9 de fevereiro.",
+   "fonte": "Riotur, editorial (calendário dos ensaios técnicos e das escolas mirins, 10/09/2026)",
+   "link": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "id": "f-8b33a55f33",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Free night of technical rehearsals at the Sambadrome: at 17h30, children’s schools Petizes da Penha, Nova Geração do Estácio e Infantes do Lins; at 20h, the top-league samba schools. The official parades are on 7, 8 and 9 February.",
+   "sinopse_es": "Noche de ensayos técnicos en el Sambódromo, gratis: a las 17h30, las escuelas infantiles Petizes da Penha, Nova Geração do Estácio e Infantes do Lins; a las 20h, las escuelas del Grupo Especial. Los desfiles oficiales son el 7, 8 y 9 de febrero.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
      "hora": "18:00"
     }
    ],
@@ -18631,6 +19031,42 @@
    "sinopse_en": "A string quartet plays music from \"The Lord of the Rings\" trilogy in a candlelit concert at the Museu do Amanhã, marking the saga's 25th anniversary, with a repertoire approved by Howard Shore.",
    "sinopse_es": "Un cuarteto de cuerdas interpreta bandas sonoras de la trilogía \"El Señor de los Anillos\" en un concierto a la luz de las velas, en el Museu do Amanhã, por los 25 años de la saga, con repertorio aprobado por Howard Shore.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira",
+   "sinopse": "Noite de ensaios técnicos na Sapucaí, de graça: às 17h, a Lavagem da Sapucaí; às 19h, as escolas do Grupo Especial. Os desfiles oficiais são em 7, 8 e 9 de fevereiro.",
+   "fonte": "Riotur, editorial (calendário dos ensaios técnicos e das escolas mirins, 10/09/2026)",
+   "link": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "id": "f-c6a1ff2995",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Free night of technical rehearsals at the Sambadrome: at 17h, the Sapucaí washing ceremony; at 19h, the top-league samba schools. The official parades are on 7, 8 and 9 February.",
+   "sinopse_es": "Noche de ensayos técnicos en el Sambódromo, gratis: a las 17h, el Lavado de la Sapucaí; a las 19h, las escuelas del Grupo Especial. Los desfiles oficiales son el 7, 8 y 9 de febrero.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -20863,6 +21299,81 @@
      "data": "2026-12-18",
      "hora": "21:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87962997"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965984"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965979"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965918"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965926"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965912"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965911"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965998"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965982"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965938"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965927"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965937"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965980"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965974"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965981"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966006"
     }
    ],
    "cartaz": null,
@@ -21032,13 +21543,38 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965921"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965969"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87252466"
     },
     {
      "data": "2026-12-19",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965907"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965908"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87252584"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965978"
     },
     {
      "data": "2026-12-19",
@@ -21052,13 +21588,38 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965983"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965970"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87252535"
     },
     {
      "data": "2026-12-20",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966030"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965989"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87252467"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965909"
     },
     {
      "data": "2026-12-20",
@@ -21072,13 +21633,38 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965916"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965930"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87790492"
     },
     {
      "data": "2026-12-21",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965913"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965920"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87790488"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965936"
     },
     {
      "data": "2026-12-21",
@@ -21092,13 +21678,38 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965934"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965948"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87790496"
     },
     {
      "data": "2026-12-22",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965915"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965922"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87790503"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965977"
     },
     {
      "data": "2026-12-22",
@@ -21112,13 +21723,38 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965929"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965999"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87790498"
     },
     {
      "data": "2026-12-23",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965990"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965933"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87790501"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965925"
     },
     {
      "data": "2026-12-23",

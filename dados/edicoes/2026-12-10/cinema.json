@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-12-16T03:36:13Z",
+ "feito_em": "2026-12-16T12:20:43Z",
  "fichas": [
   {
    "titulo": "Duna - Parte 3",
@@ -2157,6 +2157,81 @@
      "data": "2026-12-18",
      "hora": "21:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87962997"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965984"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965979"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965918"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965926"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965912"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965911"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965998"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965982"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965938"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965927"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965937"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965980"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965974"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965981"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966006"
     }
    ],
    "cartaz": null,
@@ -2173,7 +2248,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cineflix Taquara Plaza (TAQ) · Duna - Parte 3 · 2026-12-16 13:30 SALA 04 R$ 50,16; 2026-12-16 16:50 SALA 04 R$ 50,16; 2026-12-16 20:10 SALA 04 R$ 50,16; 2026-12-17 15:20 SALA 04 R$ 50,16; 2026-12-17 18:20 SALA 04 R$ 50,16; 2026-12-17 21:20 SALA 04 R$ 50,16; 2026-12-18 15:20 SALA 04 R$ 50,16; 2026-12-18 18:20 SALA 04 R$ 50,16; 2026-12-18 21:20 SALA 04 R$ 50,16",
+   "trecho_fonte": "Ingresso.com · Cineflix Taquara Plaza (TAQ) · Duna - Parte 3 · 2026-12-16 13:30 SALA 04 R$ 50,16; 2026-12-16 16:50 SALA 04 R$ 50,16; 2026-12-16 20:10 SALA 04 R$ 50,16; 2026-12-17 15:20 SALA 04 R$ 50,16; 2026-12-17 18:20 SALA 04 R$ 50,16; 2026-12-17 21:20 SALA 04 R$ 50,16; 2026-12-18 15:20 SALA 04 R$ 50,16; 2026-12-18 18:20 SALA 04 R$ 50,16; 2026-12-18 21:20 SALA 04 R$ 50,16; 2026-12-19 15:20 SALA 04 R$ 50,16; 2026-12-19 18:20 SALA 04 R$ 50,16; 2026-12-19 21:20 SALA 04 R$ 50,16; 2026-12-20 15:20 SALA 04 R$ 50,16; 2026-12-20 18:20 SALA 04 R$ 50,16; 2026-12-20 21:20 SALA 04 R$ 50,16; 2026-12-21 1",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1681-31537"
@@ -2326,13 +2401,38 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965921"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965969"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87252466"
     },
     {
      "data": "2026-12-19",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965907"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965908"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87252584"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965978"
     },
     {
      "data": "2026-12-19",
@@ -2346,13 +2446,38 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965983"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965970"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87252535"
     },
     {
      "data": "2026-12-20",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87966030"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965989"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87252467"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965909"
     },
     {
      "data": "2026-12-20",
@@ -2366,13 +2491,38 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965916"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965930"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87790492"
     },
     {
      "data": "2026-12-21",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965913"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965920"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87790488"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965936"
     },
     {
      "data": "2026-12-21",
@@ -2386,13 +2536,38 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965934"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965948"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87790496"
     },
     {
      "data": "2026-12-22",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965915"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965922"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87790503"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965977"
     },
     {
      "data": "2026-12-22",
@@ -2406,13 +2581,38 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965929"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965999"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87790498"
     },
     {
      "data": "2026-12-23",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965990"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965933"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87790501"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965925"
     },
     {
      "data": "2026-12-23",

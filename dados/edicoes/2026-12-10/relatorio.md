@@ -1,13 +1,13 @@
 # Relatório da edição — Programação de hoje até 14 de fevereiro de 2027
 
-- Eventos e exposições: **747** (690 eventos com 7413 sessões; 57 em cartaz)
-- Grátis: **81** · preço popular (até R$ 40): **188**
-- Conferidos sem ressalva: **744** · a confirmar: **3**
+- Eventos e exposições: **759** (702 eventos com 7466 sessões; 57 em cartaz)
+- Grátis: **88** · preço popular (até R$ 40): **188**
+- Conferidos sem ressalva: **756** · a confirmar: **3**
 
 ## Distribuição por região
 
-- Centro: 196
-- Zona Sul: 268
+- Centro: 205
+- Zona Sul: 271
 - Zona Sudoeste: 103
 - Zona Norte: 126
 - Zona Oeste: 54
@@ -281,28 +281,28 @@
 - **07/01**: Aurora – O Despertar da Mulher Exausta
 - **08/01**: Elymar Santos: Estrela Luminosa; Eles Não Usam Black Tie; Confissões de Adolescente – o musical
 - **09/01**: Samba da Volta no Cacique de Ramos; Eles Não Usam Black Tie; Quintal da Quintão – Revive
-- **10/01**: Prainha com Ferrugem; O Incrível Mago das Megabolhas; Eles Não Usam Black Tie
-- **11/01**: Nany (En)canta; O Formigueiro
+- **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; Eles Não Usam Black Tie
+- **11/01**: Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados; O Formigueiro; Nany (En)canta
 - **12/01**: O Formigueiro
 - **13/01**: Suzy Brasil em Massagem Tântrica; Aurora – O Despertar da Mulher Exausta
-- **14/01**: Tributo a Tim Maia, com André Marçal; Marcelo Duque: Sem Filtro; Aurora – O Despertar da Mulher Exausta
-- **15/01**: Muato – DERÊ: Concerto sobre o Pagode; Miraculous – O Show Oficial da Ladybug; Eles Não Usam Black Tie
-- **16/01**: Péricles; Miraculous – O Show Oficial da Ladybug; Marcelo Duque: Sem Filtro
-- **17/01**: The Jazz Room: Marvin Gaye em uma noite de soul; Dr. Felipe Arthur: Nos Anais da Justiça; Miraculous – O Show Oficial da Ladybug
+- **14/01**: Tributo a Tim Maia, com André Marçal; CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos; Marcelo Duque: Sem Filtro
+- **15/01**: Muato – DERÊ: Concerto sobre o Pagode; Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá; CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença
+- **16/01**: Péricles; Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari; Miraculous – O Show Oficial da Ladybug
+- **17/01**: Céu na Terra: ensaio aberto na Fundição Progresso; Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel; Dr. Felipe Arthur: Nos Anais da Justiça
 - **18/01**: O Formigueiro
 - **19/01**: Pablo; O Formigueiro
 - **20/01**: Iron Maiden Symphonic – The Beast Experience; Aurora – O Despertar da Mulher Exausta; Nilze Carvalho: Nos Combates da Vida
 - **21/01**: Theo Bial: da Bossa ao Samba; Aurora – O Despertar da Mulher Exausta; A Gente Mira no Amor e Acerta na Solidão
 - **22/01**: The Wailers e Pato Banton; Miraculous – O Show Oficial da Ladybug; Diego Besou em Upa que Pariu
-- **23/01**: Baco Exu do Blues; Eles Não Usam Black Tie; Oswaldo Montenegro – A Dança dos Signos
-- **24/01**: Ensaios da Anitta 2027; Vila Anime – Edição Verão 2027; Eles Não Usam Black Tie
+- **23/01**: Baco Exu do Blues; Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti; Eles Não Usam Black Tie
+- **24/01**: Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca; Vila Anime – Edição Verão 2027; Eles Não Usam Black Tie
 - **25/01**: O Formigueiro
 - **26/01**: Bluchanga: um tributo a João Donato; Flávio Andrade: Sobrevivendo à Própria Família; Tom Jobim: uma biografia orquestrada
 - **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta; Diogo Almeida: Volta às Aulas
 - **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); Flávio Andrade: Como Sobreviver à Própria Família?
 - **29/01**: Candlelight: Tributo a Linkin Park; Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá); Fervo da Lud
-- **30/01**: Noites de Verão: Vanessa da Mata; Teatro para Bebês: Ninho Musical; Tiãozinho da Mocidade convida
-- **31/01**: Candlelight: O Senhor dos Anéis; Top 10 da Galinha Pintadinha; Eles Não Usam Black Tie
+- **30/01**: Noites de Verão: Vanessa da Mata; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; Tiãozinho da Mocidade convida
+- **31/01**: Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Top 10 da Galinha Pintadinha; Eles Não Usam Black Tie
 - **01/02**: O Formigueiro
 - **02/02**: O Formigueiro
 - **04/02**: Mulheres de Chico no baile "Noite dos Mascarados"
@@ -317,6 +317,8 @@ Regras de curadoria:
 - ⚠️ 20/12 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 20/12 — Falta a seção da vez: Livros & Debates
 - ⚠️ 21/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 
 ## Traduções
 
@@ -729,25 +731,33 @@ Regras de curadoria:
 - **Tô Só Desabafando – Rafael Portugal** — A listagem da Sympla não informa preço nem classificação. A Sympla dá o período de 9/1, 20h30, a 10/1, 19h30; presumida uma sessão em cada dia, nessas horas.
 - **Josephine Baker – A Vênus Negra** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (9/1, 21h, a 31/1, 20h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 21h e domingo às 20h.
 - **Zé Renato e Conexão Rio: NewTom** — A listagem da Sympla não informa preço nem classificação.
+- **Céu na Terra: ensaio aberto na Fundição Progresso** — Fonte de imprensa, sem link de venda; os ensaios de dezembro já passaram. Conferir na Fundição Progresso quando a venda aparecer na ronda.
 - **Prainha com Ferrugem** — Só a Riotur dá os fatos na ronda. Hora = abertura dos portões. A Riotur diz 'a partir de R$95', mas o protocolo pede confirmação do preço da Riotur: deixei sem preço. Classificação não informada.
 - **O Incrível Mago das Megabolhas** — A faixa de preço da Uhuu pode começar na meia-entrada; a inteira não está separada na ronda. Não é permitida a entrada após o início.
+- **Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados** — Horário é o da abertura da casa. Venda pela Eventim, sem link no texto da fonte. Há ensaios também em 18 e 25/1, ainda sem horário: ficam em pendentes.
 - **O Formigueiro** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período (11/1 a 2/2, 19h); o período começa numa segunda e acaba numa terça, então as sessões podem ser no começo da semana. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Nany (En)canta** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A página fala em apresentações mensais; a fonte dá 11/1 e 15/2 (esta fora da janela de 60 dias). Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa.
 - **Suzy Brasil em Massagem Tântrica** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
+- **CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
 - **Tributo a Tim Maia, com André Marçal** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
 - **Feliz Ano Velho – O Musical** — Dias pela Ingresso.com. A temporada vai até 28/2/2027; listei as sessões até 31/1, fim da janela de 60 dias do site, e as seguintes entram com o avanço da janela. Sessões das 16h30 aos sábados a partir de 23/1. Preço não informado. Corrigido em 03/12: a fonte atual só tem quinta em 14/1; saíram as quintas 21 e 28/1.
 - **Percy Jackson – O Ladrão de Raios: O Musical** — Temporada de 14/1 a 14/2 sem os dias: sessões presumidas de quinta a domingo (aviso de dias). A Sympla dá 20h na estreia (quinta) e 19h30 na última sessão (domingo); por isso pus 20h de quinta a sábado e 19h30 aos domingos, também presumido. Não há outra fonte na ronda com os dias. O site só dá o preço inicial.
 - **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
 - **Miraculous – O Show Oficial da Ladybug** — Período pelo site do teatro; dias e horários pela Riotur (sextas às 16h; sábados e domingos às 11h e 14h), sem dias presumidos. A Riotur dá ingressos de R$ 70 (meia) a R$ 200 (inteira), sem confirmação na ronda: ficou sem preço. Classificação não informada. A página do teatro fala em 15 apresentações, o que bate com os dias da Riotur.
+- **CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
 - **Muato – DERÊ: Concerto sobre o Pagode** — Nova sessão em 15/1/2027 na Uhuu (ronda de 25/11). O menor preço da Uhuu pode ser meia-entrada.
 - **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
+- **Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
 - **Top 10 da Galinha Pintadinha** — A listagem da Sympla não informa preço nem classificação. A Sympla dá de 16/1, 15h, a 17/1, 15h: presumida uma sessão por dia, às 15h. Infantil pela personagem do título.
+- **CasaBloco 2027: Noite dos Tambores, com BaianaSystem, Imperatriz Leopoldinense e Cortejo Afro com Larissa Luz** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
+- **Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
 - **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
 - **Péricles** — O release não dá a classificação etária. Só o menor preço, de meia-entrada solidária.
 - **Paulinho da Viola** — Preço: o menor valor informado; pode haver setores mais caros.
 - **Kwesny em Manual do Carioca** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Raphael Ghanem em A Carne Só Cai no Prato do Vegano** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **The Jazz Room: Marvin Gaye em uma noite de soul** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A página não traz texto; sinopse só pelo título.
+- **Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
 - **Dr. Felipe Arthur: Nos Anais da Justiça** — A listagem da Sympla só dá título, dia, hora e lugar; não diz o gênero (provavelmente humor, pelo formato do título), o preço nem a classificação. Teatro presumido. Organizador: órgão público (Município do Rio).
 - **Pablo** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 22h; o show está previsto para 1h. Preço máximo é de camarote.
 - **Feijoada do Samba de Caboclo – feriado de São Sebastião** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
@@ -765,6 +775,7 @@ Regras de curadoria:
 - **Trilhas Épicas de Game of Thrones e Senhor dos Anéis** — Preço não informado.
 - **A Menina que Não Falava** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Não está claro se é para crianças.
 - **Candlelight: Coldplay & Ed Sheeran** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de fevereiro fora da janela.
+- **Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Mais do Mesmo: tributo à Legião Urbana** — A listagem da Sympla não informa preço nem classificação.
 - **Candlelight: Tributo a Phil Collins** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Ricky Vallen – A Voz Mutante** — Preço não informado na listagem.
@@ -777,6 +788,7 @@ Regras de curadoria:
 - **10 anos do Projeto Teatro Nômade** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Programação da comemoração não informada; número da rua não informado.
 - **Brincando com Bento e Totó: Especial de Carnaval** — A inteira não aparece separada na fonte. Acesso ao balcão só por escadas, segundo a página.
 - **Candlelight: Vivaldi, As Quatro Estações** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos; 'quarteto de cordas' é o formato da série. Sessão de 24/1 fora da janela.
+- **Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Candlelight: O Melhor da MPB** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessão de 24/1 fora da janela.
 - **Diego Besou em Upa que Pariu** — Mesmo espetáculo da ficha 'Diego Besou em Upa que Pariu' da Areninha Jacob do Bandolim (22/1); a listagem desta data não traz o nome do humorista nem o preço. Organizador: órgão público.
 - **Bluchanga: um tributo a João Donato** — Intérpretes e preço não informados na listagem.
@@ -802,6 +814,7 @@ Regras de curadoria:
 - **Fervo da Lud** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; o maior é de camarote. Hora da ficha é a abertura da casa (22h); o show está previsto para 1h do dia 30.
 - **Teatro para Bebês: Ninho Musical** — A listagem da Sympla não informa preço nem classificação.
 - **Evy Baddie: Evy, Baddie, Vai! Tour** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
+- **Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Candlelight: Queen & ABBA** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Nova sessão em 30/1/2027.
 - **Tiãozinho da Mocidade convida** — A listagem da Sympla não diz quem são os convidados, o preço nem a classificação. Música presumida. Organizador: órgão público (Município do Rio).
 - **Candlelight: Tributo a System of a Down** — Concerto-tributo, sem participação da banda. A Fever dá só o preço 'a partir de'.
@@ -809,6 +822,7 @@ Regras de curadoria:
 - **Ana Carolina: 25 Anas** — Só a Uhuu tem o evento. Hora do show prevista (23h); a casa abre às 20h. O menor preço pode ser meia-entrada; o maior é de setor especial.
 - **Top 10 da Galinha Pintadinha** — A inteira não aparece separada na fonte.
 - **Candlelight: O Senhor dos Anéis** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação e acessibilidade não informadas. Sessões de 26/2 fora da janela.
+- **Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Mulheres de Chico no baile "Noite dos Mascarados"** — A listagem da Sympla não informa preço nem classificação.
 - **Ficções, com Vera Holtz** — Temporada de 11 a 28/2; a Uhuu dá só a primeira e a última sessão. Dias presumidos de quinta a domingo, às 20h30, dentro da janela de 60 dias (11 e 12/2); nenhuma outra fonte da ronda dá os dias. O menor preço pode ser meia.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.

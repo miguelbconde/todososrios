@@ -2,14 +2,14 @@
 
 Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataformas.json`).
 
-## Ingresso.com (cinema): 6743 sessões, 57 filmes
+## Ingresso.com (cinema): 6781 sessões, 57 filmes
 
 - Cine Araújo Jardim Guadalupe: 0 sessões
 - Cine Odeon: 25 sessões
 - CineCarioca José Wilker: 62 sessões
 - CineCarioca Méier: 138 sessões
 - Cineflix Center Shopping Rio de Janeiro (RIO): 96 sessões
-- Cineflix Taquara Plaza (TAQ): 56 sessões
+- Cineflix Taquara Plaza (TAQ): 96 sessões
 - Cinemark Botafogo: 226 sessões
 - Cinemark Carioca Shopping: 291 sessões
 - Cinemark Downtown: 394 sessões
@@ -39,7 +39,7 @@ Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataf
 - Kinoplex Via Parque: 271 sessões
 - Kinoplex West Shopping: 244 sessões
 - Ponto Cine: 4 sessões
-- UCI Kinoplex Norte Shopping: 261 sessões
+- UCI Kinoplex Norte Shopping: 259 sessões
 - UCI New York City Center: 526 sessões
 - UCI Park Campo Grande: 197 sessões
 - UCI Park Jacarepagua: 145 sessões
@@ -47,7 +47,7 @@ Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataf
 - Falhou: Festival do Rio (código 404)
 - Falhou: Instituto Moreira Salles RJ (código 404)
 
-## Sympla: 997 eventos no Rio (43 páginas lidas; 0 na categoria infantil; 1 páginas de evento lidas hoje)
+## Sympla: 1000 eventos no Rio (43 páginas lidas; 0 na categoria infantil; 40 páginas de evento lidas hoje)
 
 - Falhou: https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj: página 43 (código 400)
 - Falhou: a categoria infantil da Sympla não foi encontrada no site novo; etiqueta INFANTIL desligada
