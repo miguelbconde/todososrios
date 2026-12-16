@@ -5,7 +5,7 @@
   "fim": "2027-02-13",
   "titulo": "Programação de hoje até 13 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-15T22:25-03:00",
+ "atualizado_em": "2026-12-15T23:49-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -52777,8 +52777,18 @@
     },
     {
      "data": "2026-12-15",
+     "hora": "00:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87402385"
+    },
+    {
+     "data": "2026-12-15",
+     "hora": "00:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87402370"
+    },
+    {
+     "data": "2026-12-15",
      "hora": "00:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87963346"
+     "compra": "https://checkout.ingresso.com/?sessionId=87402379"
     },
     {
      "data": "2026-12-16",

@@ -2,7 +2,7 @@
 
 Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataformas.json`).
 
-## Ingresso.com (cinema): 6842 sessões, 57 filmes
+## Ingresso.com (cinema): 6846 sessões, 57 filmes
 
 - Cine Araújo Jardim Guadalupe: 0 sessões
 - Cine Odeon: 25 sessões
@@ -42,16 +42,17 @@ Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataf
 - UCI Kinoplex Norte Shopping: 266 sessões
 - UCI New York City Center: 542 sessões
 - UCI Park Campo Grande: 201 sessões
-- UCI Park Jacarepagua: 147 sessões
+- UCI Park Jacarepagua: 151 sessões
 - Falhou: Cine Araújo Jardim Guadalupe (código 404)
 - Falhou: Festival do Rio (código 404)
 - Falhou: Instituto Moreira Salles RJ (código 404)
 
-## Sympla: 0 eventos no Rio (3 páginas lidas; 0 na categoria infantil)
+## Sympla: 1000 eventos no Rio (43 páginas lidas; 360 na categoria infantil; 400 páginas de evento lidas hoje)
 
-- Sem falhas.
+- Falhou: https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj: página 43 (código 400)
+- Falhou: 327 páginas de evento ficaram para a próxima ronda (limite de 400 por dia)
 
-## Fever: 58 eventos no Rio (30 candidatos para a redação, 28 descartados pela regra)
+## Fever: 57 eventos no Rio (30 candidatos para a redação, 27 descartados pela regra)
 
 - Sem falhas.
 

@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-16 01:01 UTC",
- "segundos": 200,
+ "feito_em": "2026-12-16 02:13 UTC",
+ "segundos": 196,
  "fontes": [
   {
    "ids": [
@@ -78,9 +78,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 9 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 44629,
+   "caracteres": 51252,
    "url_final": "https://www.gov.br/arquivonacional/pt-br",
    "paginas": [
     "https://www.gov.br/arquivonacional/pt-br",
@@ -89,11 +89,14 @@
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/atendimento-1",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/bases-de-dados-e-instrumentos-de-pesquisa",
     "https://www.gov.br/arquivonacional/pt-br/acesso-a-informacao/institucional/acervo",
+    "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/satisfacao",
+    "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/reproducao-de-documentos-e-emissao-de-certidoes",
+    "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/decreto",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/orientacao-tecnica-1",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/legislacao"
    ],
-   "mencoes_de_data": 65,
+   "mencoes_de_data": 77,
    "situacao": "coletada",
    "arquivo": "F005.txt"
   },
@@ -127,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30316,
+   "caracteres": 30371,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -163,15 +166,30 @@
    ],
    "degraus": [
     "feed (20 itens)",
-    "texto de 2 página(s)"
+    "venda oficial (13 páginas)",
+    "dados estruturados (13 eventos)",
+    "texto de 15 página(s)"
    ],
-   "caracteres": 8004,
+   "caracteres": 34155,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
-    "https://www.barcariocadagema.com.br/shows"
+    "https://www.barcariocadagema.com.br/shows",
+    "https://zig.tickets/evento/rennan-ribeiro-1512",
+    "https://zig.tickets/evento/samba-djorge-1610",
+    "https://zig.tickets/evento/samba-de-lei-1712",
+    "https://zig.tickets/evento/dani-coimbra-1812",
+    "https://zig.tickets/evento/andrezao-do-cacique-1912",
+    "https://zig.tickets/evento/tres-a-varejo-2112",
+    "https://zig.tickets/evento/fernando-jovem-e-samba-trombonado-2212",
+    "https://zig.tickets/evento/gabriel-teixeira-2312",
+    "https://zig.tickets/evento/pre-reveillon-do-jp-silva-2612",
+    "https://zig.tickets/evento/leonardo-bessa-2712",
+    "https://zig.tickets/evento/rixxa-2812",
+    "https://zig.tickets/evento/pedro-menezes-2912",
+    "https://zig.tickets/evento/flavia-saolli-3012"
    ],
-   "mencoes_de_data": 22,
+   "mencoes_de_data": 211,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -208,7 +226,7 @@
    "degraus": [
     "texto de 19 página(s)"
    ],
-   "caracteres": 49270,
+   "caracteres": 49309,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -231,7 +249,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 159,
+   "mencoes_de_data": 153,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -280,9 +298,10 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 13 página(s)"
+    "venda oficial (1 páginas)",
+    "texto de 14 página(s)"
    ],
-   "caracteres": 29270,
+   "caracteres": 32283,
    "url_final": "https://ccjf.trf2.jus.br",
    "paginas": [
     "https://ccjf.trf2.jus.br",
@@ -297,9 +316,10 @@
     "https://ccjf.trf2.jus.br/sobre-o-ccjf/audioguia",
     "https://ccjf.trf2.jus.br/sobre-o-ccjf/projetos",
     "https://ccjf.trf2.jus.br/sobre-o-ccjf/noticias",
-    "https://ccjf.trf2.jus.br/sobre-o-ccjf/informacoes-tecnicas"
+    "https://ccjf.trf2.jus.br/sobre-o-ccjf/informacoes-tecnicas",
+    "https://www.sympla.com.br/evento/visita-orientada-ao-centro-cultural-justica-federal-ccjf/3493905"
    ],
-   "mencoes_de_data": 61,
+   "mencoes_de_data": 69,
    "situacao": "coletada",
    "arquivo": "F021.txt"
   },
@@ -373,9 +393,10 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 8 página(s)"
+    "venda oficial (8 páginas)",
+    "texto de 16 página(s)"
    ],
-   "caracteres": 25230,
+   "caracteres": 48131,
    "url_final": "https://circocrescereviver.org.br",
    "paginas": [
     "https://circocrescereviver.org.br",
@@ -385,9 +406,17 @@
     "https://circocrescereviver.org.br/arte-e-cultura/criacoes-e-espetaculos-autorais/",
     "https://circocrescereviver.org.br/arte-e-cultura/cabaret/",
     "https://circocrescereviver.org.br/apoie-o-circo/doacoes/",
-    "https://circocrescereviver.org.br/apoie-o-circo/patrocinios/"
+    "https://circocrescereviver.org.br/apoie-o-circo/patrocinios/",
+    "https://bileto.sympla.com.br/event/121800/d/390955?_gl=1*t81buf*_gcl_au*NzE0OTMyODcuMTc5MzA0MjI4OA..*_ga*MzE3NjkzMDEuMTc5MzA0MjI4OA..*_ga_KXH10SQTZF*czE3OTM5MTQ0NzAkbzYkZzEkdDE3OTM5MTYzNjYkajYwJGwwJGg5OTA3MTA1OTg.",
+    "https://bileto.sympla.com.br/event/121800?_gl=1*1c17u3m*_gcl_au*NzE0OTMyODcuMTc5MzA0MjI4OA..*_ga*MzE3NjkzMDEuMTc5MzA0MjI4OA..*_ga_KXH10SQTZF*czE3OTM5MTQ0NzAkbzYkZzAkdDE3OTM5MTQ0NzAkajYwJGwwJGg5OTA3MTA1OTg.",
+    "https://bileto.sympla.com.br/event/121801/d/390956?_gl=1*1w29myh*_gcl_au*NzE0OTMyODcuMTc5MzA0MjI4OA..*_ga*MzE3NjkzMDEuMTc5MzA0MjI4OA..*_ga_KXH10SQTZF*czE3OTM5MTQ0NzAkbzYkZzEkdDE3OTM5MTU3OTYkajU4JGwwJGg5OTA3MTA1OTg.",
+    "https://bileto.sympla.com.br/event/121802/d/390957?_gl=1*1b9ymsv*_gcl_au*NzE0OTMyODcuMTc5MzA0MjI4OA..*_ga*MzE3NjkzMDEuMTc5MzA0MjI4OA..*_ga_KXH10SQTZF*czE3OTM5MTQ0NzAkbzYkZzEkdDE3OTM5MTczMDckajQ3JGwwJGg5OTA3MTA1OTg.",
+    "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643739",
+    "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643744",
+    "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643723",
+    "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643748"
    ],
-   "mencoes_de_data": 16,
+   "mencoes_de_data": 52,
    "situacao": "coletada",
    "arquivo": "F029.txt"
   },
@@ -423,12 +452,24 @@
    ],
    "degraus": [
     "feed (3 itens)",
-    "texto de 1 página(s)"
+    "venda oficial (11 páginas)",
+    "texto de 12 página(s)"
    ],
-   "caracteres": 4243,
+   "caracteres": 8184,
    "url_final": "https://www.d-edge.com.br/",
    "paginas": [
-    "https://www.d-edge.com.br/"
+    "https://www.d-edge.com.br/",
+    "https://www.ingresse.com/search/?event_name=%23dedgesp",
+    "https://www.ingresse.com/d-edge-sp-reveillon-2026-2027/",
+    "https://www.ingresse.com/moving101226/",
+    "https://www.ingresse.com/freak111226/",
+    "https://www.ingresse.com/nave121226/",
+    "https://www.ingresse.com/superafter131226/",
+    "https://www.ingresse.com/moving171226/",
+    "https://www.ingresse.com/freak181226/",
+    "https://www.ingresse.com/nave191226/",
+    "https://www.ingresse.com/superafter201226/",
+    "https://www.ingresse.com/freak251226/"
    ],
    "mencoes_de_data": 2,
    "situacao": "coletada",
@@ -563,7 +604,7 @@
    "degraus": [
     "texto de 11 página(s)"
    ],
-   "caracteres": 32461,
+   "caracteres": 32524,
    "url_final": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
    "paginas": [
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
@@ -572,13 +613,13 @@
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/programa-de-gestao-e-desempenho-do-ibram",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades",
-    "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-ao-cidadao.pdf/view",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/concessoes-de-recursos-financeiros-ou-renuncias-de-receitas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/governanca",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/receitas-e-despesas/quadro-de-detalhamento-de-programas",
+    "https://www.gov.br/museus/pt-br/museus-ibram/museu-regional-de-caete/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias/escultura-de-auguste-rodin-volta-a-ser-exibida-no-museu-nacional-de-belas-artes"
    ],
-   "mencoes_de_data": 59,
+   "mencoes_de_data": 55,
    "situacao": "coletada",
    "arquivo": "F045.txt"
   },
@@ -722,9 +763,18 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: TimeoutError: The read operation timed out"
+   "degraus": [
+    "texto de 2 página(s)"
+   ],
+   "caracteres": 13685,
+   "url_final": "https://teatroriachuelorio.com.br",
+   "paginas": [
+    "https://teatroriachuelorio.com.br",
+    "https://teatroriachuelorio.com.br/realize-seu-evento/"
+   ],
+   "mencoes_de_data": 28,
+   "situacao": "coletada",
+   "arquivo": "F061.txt"
   },
   {
    "ids": [
@@ -1369,9 +1419,10 @@
    ],
    "degraus": [
     "feed (5 itens)",
-    "texto de 14 página(s)"
+    "venda oficial (2 páginas)",
+    "texto de 16 página(s)"
    ],
-   "caracteres": 60007,
+   "caracteres": 65910,
    "url_final": "https://mam.rio",
    "paginas": [
     "https://mam.rio",
@@ -1387,9 +1438,11 @@
     "https://mam.rio/cinemateca/artigos/",
     "https://mam.rio/cinemateca/cinemateca-no-ccbbrj/",
     "https://mam.rio/cinemateca/mais-cinemateca/",
-    "https://mam.rio/cinemateca/4-mostra-petrobras-de-cinema-brasileiro-materias-da-memoria/"
+    "https://mam.rio/cinemateca/4-mostra-petrobras-de-cinema-brasileiro-materias-da-memoria/",
+    "https://www.sympla.com.br/evento/sessao-o-ebrio/3629512?share_id=copiarlink",
+    "https://www.sympla.com.br/evento/sessao-ate-onde-pode-chegar-um-filme-de-familia/3629513"
    ],
-   "mencoes_de_data": 96,
+   "mencoes_de_data": 102,
    "situacao": "coletada",
    "arquivo": "F097.txt"
   },
@@ -1705,15 +1758,18 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 4 página(s)"
+    "venda oficial (2 páginas)",
+    "texto de 6 página(s)"
    ],
-   "caracteres": 13160,
+   "caracteres": 17799,
    "url_final": "https://www.teatropoeira.com.br/",
    "paginas": [
     "https://www.teatropoeira.com.br/",
     "https://www.teatropoeira.com.br/margaridas",
     "https://www.teatropoeira.com.br/antesdepois",
-    "https://www.teatropoeira.com.br/adoravel-face"
+    "https://www.teatropoeira.com.br/adoravel-face",
+    "https://bileto.sympla.com.br/event/128652/d/421681?algoliaID=0a8476513899d77ab4d0e4459a76b993&_gl=1*1vxcxai*_gcl_au*OTI1ODk5OTY0LjE3OTI2MTM4MzY.*_ga*OTYxODU1MzguMTc5MjYxMzgzNg..*_ga_KXH10SQTZF*czE3OTI2MTc0NTEkbzIkZzEkdDE3OTI2MTg5NTUkajI4JGwwJGgzNDAyOTAzNTM.",
+    "https://bileto.sympla.com.br/event/128003/d/419189/s/2719646?algoliaID=c9dc8bd7a369eb5061996f2ce1ab5e5e&_gl=1*1xwcys1*_gcl_au*OTI1ODk5OTY0LjE3OTI2MTM4MzY.*_ga*OTYxODU1MzguMTc5MjYxMzgzNg..*_ga_KXH10SQTZF*czE3OTI2MTc0NTEkbzIkZzEkdDE3OTI2MTc0NTYkajU1JGwwJGgzNDAyOTAzNTM."
    ],
    "mencoes_de_data": 50,
    "situacao": "coletada",
@@ -1797,15 +1853,29 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "texto de 2 página(s)"
+    "venda oficial (13 páginas)",
+    "texto de 15 página(s)"
    ],
-   "caracteres": 6896,
+   "caracteres": 85228,
    "url_final": "https://espacohall.com.br",
    "paginas": [
     "https://espacohall.com.br",
-    "https://espacohall.com.br/agenda/"
+    "https://espacohall.com.br/agenda/",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/pablo-17118",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/oswaldo-montenegro-17088",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/fervo-da-lud-17143",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/ana-carolina-17069",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/amado-batista-16653",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/simone-mendes-17162",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/alexandre-pires-17106",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/elymar-santos-17094",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/fabinho-thiago-soares-e-renan-oliveira-17268",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/ze-vaqueiro-e-nattan-17234",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/jorge-vercillo-17285",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/raphael-ganhem-17023"
    ],
-   "mencoes_de_data": 25,
+   "mencoes_de_data": 181,
    "situacao": "coletada",
    "arquivo": "F133.txt"
   },
@@ -1873,9 +1943,10 @@
    ],
    "degraus": [
     "feed (10 itens)",
-    "texto de 13 página(s)"
+    "venda oficial (1 páginas)",
+    "texto de 14 página(s)"
    ],
-   "caracteres": 18672,
+   "caracteres": 20164,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -1890,7 +1961,8 @@
     "https://museudopontal.org.br/exposicao/novos-ares-pontal-reinventado/",
     "https://museudopontal.org.br/programacao/comunicado-20-de-dezembro-e-o-ultimo-dia-do-ano-para-visitar-o-museu-do-pontal/",
     "https://museudopontal.org.br/programacao/dezembro/",
-    "https://museudopontal.org.br/eventos/novasexposicoes/"
+    "https://museudopontal.org.br/eventos/novasexposicoes/",
+    "https://bileto.sympla.com.br/event/69316/d/111449"
    ],
    "mencoes_de_data": 23,
    "situacao": "coletada",
@@ -1938,9 +2010,10 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "texto de 9 página(s)"
+    "venda oficial (6 páginas)",
+    "texto de 15 página(s)"
    ],
-   "caracteres": 13270,
+   "caracteres": 24251,
    "url_final": "https://teatromultiplan.com.br",
    "paginas": [
     "https://teatromultiplan.com.br",
@@ -1951,7 +2024,13 @@
     "https://teatromultiplan.com.br/eventos/rafael-portugal-2026/",
     "https://teatromultiplan.com.br/eventos/percy-jackson-musical-2026/",
     "https://teatromultiplan.com.br/eventos/iron-maiden-symphonic-2026/",
-    "https://teatromultiplan.com.br/eventos/almost-elton-john-2027/"
+    "https://teatromultiplan.com.br/eventos/almost-elton-john-2027/",
+    "https://bileto.sympla.com.br/event/128228",
+    "https://bileto.sympla.com.br/event/128287",
+    "https://bileto.sympla.com.br/event/126493",
+    "https://bileto.sympla.com.br/event/130805",
+    "https://bileto.sympla.com.br/event/130298",
+    "https://bileto.sympla.com.br/event/131063"
    ],
    "mencoes_de_data": 33,
    "situacao": "coletada",
@@ -1966,30 +2045,9 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [
-    "feed (10 itens)",
-    "feed (10 itens)",
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 56342,
-   "url_final": "https://www.uerj.br",
-   "paginas": [
-    "https://www.uerj.br",
-    "https://www.uerj.br/toda-agenda/",
-    "https://www.uerj.br/a-uerj/a-universidade/",
-    "https://www.uerj.br/a-uerj/institucional/",
-    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
-    "https://www.uerj.br/ensino/ensino-na-uerj/",
-    "https://www.uerj.br/ensino/cursos-de-graduacao/",
-    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
-    "https://www.uerj.br/ensino/educacao-basica/",
-    "https://www.uerj.br/ensino/ensino-a-distancia/",
-    "https://www.uerj.br/ensino/estude-na-uerj/",
-    "https://www.uerj.br/ensino/departamentos/"
-   ],
-   "mencoes_de_data": 31,
-   "situacao": "coletada",
-   "arquivo": "F152.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "ids": [
@@ -2051,9 +2109,10 @@
     "Zona Oeste"
    ],
    "degraus": [
-    "texto de 10 página(s)"
+    "venda oficial (7 páginas)",
+    "texto de 17 página(s)"
    ],
-   "caracteres": 20207,
+   "caracteres": 65168,
    "url_final": "https://teatrobangushopping.com.br",
    "paginas": [
     "https://teatrobangushopping.com.br",
@@ -2065,9 +2124,16 @@
     "https://teatrobangushopping.com.br/evento/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis",
     "https://teatrobangushopping.com.br/evento/flavio-andrade-como-sobreviver-a-propria-familia",
     "https://teatrobangushopping.com.br/evento/evy-baddie-vai-tour",
-    "https://teatrobangushopping.com.br/evento/show-da-jessica"
+    "https://teatrobangushopping.com.br/evento/show-da-jessica",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/murilo-couto-novo-show-16648",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/cacau-protasio-e-romulo-bellotti-em-durval-e-valcylange-17107",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/muato-concerto-sobre-o-pagode-17057",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/flavio-andrade-como-sobreviver-a-propria-familia-17133",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/evy-baddie-vai-tour-16691",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/show-da-jessica-16812"
    ],
-   "mencoes_de_data": 108,
+   "mencoes_de_data": 200,
    "situacao": "coletada",
    "arquivo": "F181.txt"
   },
@@ -2116,7 +2182,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 44212,
+   "caracteres": 44186,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2182,9 +2248,10 @@
     "Várias"
    ],
    "degraus": [
-    "texto de 6 página(s)"
+    "venda oficial (1 páginas)",
+    "texto de 7 página(s)"
    ],
-   "caracteres": 26940,
+   "caracteres": 40252,
    "url_final": "https://www.osb.com.br/",
    "paginas": [
     "https://www.osb.com.br/",
@@ -2192,7 +2259,8 @@
     "https://www.osb.com.br/programacao/",
     "https://www.osb.com.br/conexoes-musicais/",
     "https://www.osb.com.br/programa-de-amigos-da-osb/",
-    "https://www.osb.com.br/orquestra-sinfonica-brasileira-anuncia-temporada-2026-com-programas-inspirados-na-literatura-e-nas-artes-visuais/"
+    "https://www.osb.com.br/orquestra-sinfonica-brasileira-anuncia-temporada-2026-com-programas-inspirados-na-literatura-e-nas-artes-visuais/",
+    "https://bileto.sympla.com.br/event/130271?share_id=1-copiarlink"
    ],
    "mencoes_de_data": 30,
    "situacao": "coletada",
@@ -2275,9 +2343,10 @@
     "Zona Norte"
    ],
    "degraus": [
-    "texto de 14 página(s)"
+    "venda oficial (1 páginas)",
+    "texto de 15 página(s)"
    ],
-   "caracteres": 72298,
+   "caracteres": 75151,
    "url_final": "https://www.museudavida.fiocruz.br/index.php/pt-br/",
    "paginas": [
     "https://www.museudavida.fiocruz.br/index.php/pt-br/",
@@ -2293,9 +2362,10 @@
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2778-evento-fiocruz-criacao-jogos",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2776-evento-parceria-mvf-total-energies",
     "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2773-funcionamento-especial-sabados",
-    "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2772-festival-perifer-ia-pro-cultural"
+    "https://www.museudavida.fiocruz.br/index.php/pt-br/noticias/2772-festival-perifer-ia-pro-cultural",
+    "https://www.sympla.com.br/evento/temporada-de-ferias-museu-da-vida-fiocruz-dezembro-de-2026/3661237"
    ],
-   "mencoes_de_data": 163,
+   "mencoes_de_data": 175,
    "situacao": "coletada",
    "arquivo": "F277.txt"
   },
@@ -2386,7 +2456,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5275,
+   "caracteres": 5294,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2432,12 +2502,14 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 1 página(s)"
+    "venda oficial (1 páginas)",
+    "texto de 2 página(s)"
    ],
-   "caracteres": 11292,
+   "caracteres": 11680,
    "url_final": "https://bravaarenajockey.com.br",
    "paginas": [
-    "https://bravaarenajockey.com.br"
+    "https://bravaarenajockey.com.br",
+    "https://www.ingresse.com/reveillon-tropical/"
    ],
    "mencoes_de_data": 11,
    "situacao": "coletada",

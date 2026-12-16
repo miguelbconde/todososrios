@@ -1,6 +1,6 @@
 # Relatório da edição — Programação de hoje até 13 de fevereiro de 2027
 
-- Eventos e exposições: **563** (506 eventos com 7233 sessões; 57 em cartaz)
+- Eventos e exposições: **563** (506 eventos com 7235 sessões; 57 em cartaz)
 - Grátis: **46** · preço popular (até R$ 40): **64**
 - Conferidos sem ressalva: **560** · a confirmar: **3**
 
@@ -329,6 +329,8 @@
 - [media] **Vingadores: Doutor Destino** (2026-12-10-cine-1062-25347) — Horário incomum: 00:10
 - [media] **Vingadores: Doutor Destino** (2026-12-10-cine-1062-25347) — Horário incomum: 00:20
 - [media] **Vingadores: Doutor Destino** (2026-12-10-cine-1563-25347) — Horário incomum: 00:01
+- [media] **Vingadores: Doutor Destino** (2026-12-10-cine-1563-25347) — Horário incomum: 00:10
+- [media] **Vingadores: Doutor Destino** (2026-12-10-cine-1563-25347) — Horário incomum: 00:15
 - [media] **Vingadores: Doutor Destino** (2026-12-10-cine-1563-25347) — Horário incomum: 00:20
 
 ## Destaques (A boa)

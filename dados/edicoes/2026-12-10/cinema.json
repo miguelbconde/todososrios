@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-12-16T01:01:42Z",
+ "feito_em": "2026-12-16T02:13:23Z",
  "fichas": [
   {
    "titulo": "Duna - Parte 3",
@@ -40501,8 +40501,18 @@
     },
     {
      "data": "2026-12-15",
+     "hora": "00:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87402385"
+    },
+    {
+     "data": "2026-12-15",
+     "hora": "00:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87402370"
+    },
+    {
+     "data": "2026-12-15",
      "hora": "00:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87963346"
+     "compra": "https://checkout.ingresso.com/?sessionId=87402379"
     },
     {
      "data": "2026-12-16",
@@ -40954,7 +40964,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Vingadores: Doutor Destino · 2026-12-15 00:01 Sala 1 R$ 66,11; 2026-12-15 00:20 Sala 6 R$ 66,11; 2026-12-16 12:15 Sala 5 R$ 66,11; 2026-12-16 14:00 Sala 4 R$ 66,11; 2026-12-16 14:40 Sala 1 R$ 66,11; 2026-12-16 15:40 Sala 5 R$ 66,11; 2026-12-16 17:25 Sala 4 R$ 66,11; 2026-12-16 18:05 Sala 1 R$ 66,11; 2026-12-16 19:05 Sala 5 R$ 66,11; 2026-12-16 20:50 Sala 4 R$ 66,11; 2026-12-16 21:30 Sala 1 R$ 66,11; 2026-12-16 22:30 Sala 5 R$ 66,11; 2026-12-17 12:15 Sala 5 R$ 66,11; 2026-12-17 14:00 Sala 4 R$ 66,11; 2026-12-17 14:40 Sala 1 R$ 66,11; 2026-12-17 15:40 Sala 5",
+   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Vingadores: Doutor Destino · 2026-12-15 00:01 Sala 1 R$ 66,11; 2026-12-15 00:01 Sala 5 R$ 66,11; 2026-12-15 00:10 Sala 3 R$ 66,11; 2026-12-15 00:15 Sala 4 R$ 66,11; 2026-12-15 00:20 Sala 2 R$ 66,11; 2026-12-15 00:20 Sala 6 R$ 66,11; 2026-12-16 12:15 Sala 5 R$ 66,11; 2026-12-16 14:00 Sala 4 R$ 66,11; 2026-12-16 14:40 Sala 1 R$ 66,11; 2026-12-16 15:40 Sala 5 R$ 66,11; 2026-12-16 17:25 Sala 4 R$ 66,11; 2026-12-16 18:05 Sala 1 R$ 66,11; 2026-12-16 19:05 Sala 5 R$ 66,11; 2026-12-16 20:50 Sala 4 R$ 66,11; 2026-12-16 21:30 Sala 1 R$ 66,11; 2026-12-16 22:30 Sala 5",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "id": "2026-12-10-cine-1563-25347"

@@ -1,6 +1,6 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-12-16 01:01 UTC, em 200 segundos, no serviço de automação do GitHub.
+Feita em 2026-12-16 02:13 UTC, em 196 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
@@ -17,28 +17,27 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | A Gentil Carioca | coletada | texto de 13 página(s) |
 | Academia Brasileira de Letras (ABL) | coletada | texto de 12 página(s) |
 | Anita Schwartz Galeria de Arte | coletada | texto de 12 página(s) |
-| Arquivo Nacional | coletada | texto de 9 página(s) |
+| Arquivo Nacional | coletada | texto de 12 página(s) |
 | ArtRio | coletada | texto de 12 página(s) |
 | Artur Fidalgo Galeria | coletada | feed (20 itens), texto de 5 página(s) |
 | Beco das Garrafas | coletada | texto de 1 página(s) |
 | Biblioteca Parque Estadual; Bibliotecas Parque de Manguinhos e Rocinha | coletada | feed (10 itens), texto de 4 página(s) |
-| Brava Arena Jockey | coletada | texto de 1 página(s) |
+| Brava Arena Jockey | coletada | venda oficial (1 páginas), texto de 2 página(s) |
 | CCBB Rio | coletada | texto de 19 página(s) |
-| Carioca da Gema | coletada | feed (20 itens), texto de 2 página(s) |
+| Carioca da Gema | coletada | feed (20 itens), venda oficial (13 páginas), dados estruturados (13 eventos), texto de 15 página(s) |
 | Carpintaria (Fortes D'Aloia & Gabriel) | coletada | texto de 10 página(s) |
 | Casa Museu Eva Klabin | coletada | texto de 13 página(s) |
 | Casa Roberto Marinho | coletada | texto de 12 página(s) |
 | Casa da Ciência da UFRJ | coletada | texto de 3 página(s) |
 | Centro Cultural Correios RJ | coletada | feed (15 itens), feed (15 itens), texto de 13 página(s) |
-| Centro Cultural Justiça Federal (CCJF) | coletada | texto de 13 página(s) |
-| Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | coletada | feed (10 itens), feed (10 itens), texto de 12 página(s) |
+| Centro Cultural Justiça Federal (CCJF) | coletada | venda oficial (1 páginas), texto de 14 página(s) |
 | Cineclube Macunaíma (ABI) | coletada | feed (10 itens), texto de 13 página(s) |
-| Circo Crescer e Viver | coletada | texto de 8 página(s) |
-| D-Edge Rio | coletada | feed (3 itens), texto de 1 página(s) |
+| Circo Crescer e Viver | coletada | venda oficial (8 páginas), texto de 16 página(s) |
+| D-Edge Rio | coletada | feed (3 itens), venda oficial (11 páginas), texto de 12 página(s) |
 | Danielian Galeria | coletada | texto de 2 página(s) |
 | EAV Parque Lage | coletada | texto de 12 página(s) |
 | EcoVilla Ri Happy | coletada | texto de 3 página(s) |
-| Espaço Hall | coletada | texto de 2 página(s) |
+| Espaço Hall | coletada | venda oficial (13 páginas), texto de 15 página(s) |
 | FGV Arte | coletada | texto de 13 página(s) |
 | Farmasi Arena | coletada | texto de 5 página(s) |
 | Fundição Progresso | coletada | texto de 14 página(s) |
@@ -54,16 +53,16 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | LIESA / Rio Carnaval | coletada | texto de 13 página(s) |
 | Livraria Blooks | coletada | texto de 1 página(s) |
 | Livraria da Travessa | coletada | texto de 14 página(s) |
-| MAM Rio (Museu de Arte Moderna) | coletada | feed (5 itens), texto de 14 página(s) |
+| MAM Rio (Museu de Arte Moderna) | coletada | feed (5 itens), venda oficial (2 páginas), texto de 16 página(s) |
 | Mercedes Viegas Arte Contemporânea | coletada | texto de 12 página(s) |
 | Mul.ti.plo Espaço Arte | coletada | texto de 12 página(s) |
 | Museu Bispo do Rosário Arte Contemporânea | coletada | feed (1 itens), dados estruturados (1 eventos), texto de 6 página(s) |
 | Museu Histórico Nacional (MHN) | coletada | feed (10 itens), texto de 3 página(s) |
 | Museu Nacional de Belas Artes (MNBA) | coletada | texto de 11 página(s) |
 | Museu da República (Palácio do Catete) | coletada | feed (2 itens), texto de 9 página(s) |
-| Museu da Vida (Fiocruz) | coletada | texto de 14 página(s) |
-| Museu do Pontal | coletada | feed (10 itens), texto de 13 página(s) |
-| Orquestra Sinfônica Brasileira (OSB) | coletada | texto de 6 página(s) |
+| Museu da Vida (Fiocruz) | coletada | venda oficial (1 páginas), texto de 15 página(s) |
+| Museu do Pontal | coletada | feed (10 itens), venda oficial (1 páginas), texto de 14 página(s) |
+| Orquestra Sinfônica Brasileira (OSB) | coletada | venda oficial (1 páginas), texto de 7 página(s) |
 | Paço Imperial | coletada | texto de 5 página(s) |
 | Pinakotheke Cultural | coletada | texto de 14 página(s) |
 | Portas Vilaseca Galeria | coletada | texto de 6 página(s) |
@@ -71,10 +70,11 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Real Gabinete Português de Leitura | coletada | texto de 13 página(s) |
 | Rio Scenarium | coletada | texto de 2 página(s) |
 | Sala Cecília Meireles | coletada | texto de 9 página(s) |
-| Teatro Bangu Shopping | coletada | texto de 10 página(s) |
+| Teatro Bangu Shopping | coletada | venda oficial (7 páginas), texto de 17 página(s) |
 | Teatro Casa Grande | coletada | texto de 7 página(s) |
-| Teatro Multiplan | coletada | texto de 9 página(s) |
-| Teatro Poeira & Poeirinha | coletada | texto de 4 página(s) |
+| Teatro Multiplan | coletada | venda oficial (6 páginas), texto de 15 página(s) |
+| Teatro Poeira & Poeirinha | coletada | venda oficial (2 páginas), texto de 6 página(s) |
+| Teatro Riachuelo Rio | coletada | texto de 2 página(s) |
 | Teatro Rival Petrobras | coletada | texto de 6 página(s) |
 | Teatro TotalEnergies (antigo PetraGold) | coletada | dados estruturados (2 eventos), texto de 2 página(s) |
 | Teatro das Artes | coletada | dados estruturados (16 eventos), texto de 8 página(s) |
@@ -91,7 +91,6 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Museu Villa-Lobos | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 4 página(s) |
 | Museu da Imagem e do Som (MIS RJ) | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
 | Silvia Cintra + Box 4 | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
-| Teatro Riachuelo Rio | não respondeu: TimeoutError: The read operation timed out |  |
 | Centro Cultural Light | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Cine Santa Teresa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Livraria Martins Fontes / Prefácio | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
@@ -100,6 +99,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Z42 Arte | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Museus Castro Maya (Chácara do Céu / Açude) | não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> |  |
 | Jardim Botânico do Rio de Janeiro | não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable> |  |
+| Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer> |  |
 | Lapa 40 Graus | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lapa40graus. |  |
 | Livraria Argumento | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.livrariaargu |  |
 | Superliga Carnavalesca do Brasil | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)> |  |
