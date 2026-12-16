@@ -625,6 +625,7 @@ def visitrio(pasta):
 # e traz também as rodas de rua gratuitas, os ensaios de escola de samba e as festas que vendem pela Shotgun.
 # Radar de fatos: a página de cada dia lista os eventos com hora, lugar, bairro e preço (ou "GRÁTIS").
 TASENDO_DIAS = 21
+TASENDO_PAUSA = 1
 
 
 def _tasendo_cartoes(pagina):
@@ -665,13 +666,14 @@ def _tasendo_cartoes(pagina):
 
 
 def tasendo(pasta):
+    inicio = time.time()
     falhas, linhas, vistos = [], [], set()
     for n in range(TASENDO_DIAS):
         dia = HOJE + dt.timedelta(days=n)
         url = f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}"
         for pag in range(1, 30):   # 16 eventos por página; a seguinte vem no link "Carregar mais eventos"
             st, pagina = baixar(url)
-            time.sleep(PAUSA)
+            time.sleep(TASENDO_PAUSA)
             if st != 200:
                 falhas.append(f"{dia}: página {pag}, código {st}")
                 break
@@ -696,7 +698,7 @@ def tasendo(pasta):
             f.write(l + "\n")
     if not linhas:
         falhas.append("nenhum evento lido (o formato do site pode ter mudado)")
-    return {"eventos": len(linhas), "falhas": falhas}
+    return {"eventos": len(linhas), "falhas": falhas, "segundos": round(time.time() - inicio)}
 
 
 def main(pasta):
