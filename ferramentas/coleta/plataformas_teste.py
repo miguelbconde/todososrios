@@ -15,17 +15,12 @@ AGENTE = "Mozilla/5.0 (compatible; TodosOsRiosBot/0.3; agenda cultural aberta do
 SAIDA = os.environ.get("SAIDA", "saida-plataformas")
 PAUSA = 3
 
-ALVOS = {  # décima segunda rodada (16/12/2026): páginas públicas de produtor da Sympla (casas da noite) e venda da Zig
-    "sympla-produtor": [
-        "https://www.sympla.com.br/produtor/obardalapa",
-        "https://www.sympla.com.br/produtor/bar",
-        "https://www.sympla.com.br/produtor/portalrio",
-    ],
-    "sympla-evento": [
-        "https://www.sympla.com.br/evento/x/3670997",
-    ],
-    "zig-evento": [
-        "https://zig.tickets/eventos/samba-de-lei-1712",
+ALVOS = {  # décima terceira rodada (16/12/2026): a lista pública da Sympla mudou de endereço; paginação e mapa do site
+    "sympla-lista": [
+        "https://www.sympla.com.br/robots.txt",
+        "https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj&page=2",
+        "https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj&page=3",
+        "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/show-musica-festa?page=2",
     ],
 }
 
