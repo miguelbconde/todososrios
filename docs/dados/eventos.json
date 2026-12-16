@@ -5,7 +5,7 @@
   "fim": "2027-02-14",
   "titulo": "Programação de hoje até 14 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-16T13:33-03:00",
+ "atualizado_em": "2026-12-16T16:59-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -19155,11 +19155,6 @@
    "regiao": "Centro",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=86912031"
-    },
-    {
      "data": "2026-12-17",
      "hora": "16:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87418852"
@@ -19210,6 +19205,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1304-31537",
    "faixa": "popular",
    "status": "conferido"
@@ -19326,6 +19322,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1304-25347",
    "faixa": "popular",
    "status": "conferido"
@@ -19341,11 +19338,6 @@
    "bairro": "Laranjeiras",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87930506"
-    },
     {
      "data": "2026-12-17",
      "hora": "14:00",
@@ -19397,6 +19389,7 @@
    "link": "https://www.ingresso.com/filme/alucinacao?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-33754",
    "faixa": "ate80",
    "status": "conferido"
@@ -19463,6 +19456,7 @@
    "link": "https://www.ingresso.com/filme/covarde?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-34141",
    "faixa": "ate80",
    "status": "conferido"
@@ -19534,6 +19528,7 @@
    "link": "https://www.ingresso.com/filme/feito-pipa?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-32251",
    "faixa": "ate80",
    "status": "conferido"
@@ -19600,6 +19595,7 @@
    "link": "https://www.ingresso.com/filme/fogareu?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-25476",
    "faixa": "ate80",
    "status": "conferido"
@@ -19666,6 +19662,7 @@
    "link": "https://www.ingresso.com/filme/josephine-fragmentos-de-um-crime?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-34108",
    "faixa": "ate80",
    "status": "conferido"
@@ -19681,11 +19678,6 @@
    "bairro": "Laranjeiras",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931080"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:45",
@@ -19742,6 +19734,7 @@
    "link": "https://www.ingresso.com/filme/minotauro?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-33687",
    "faixa": "ate80",
    "status": "conferido"
@@ -19808,6 +19801,7 @@
    "link": "https://www.ingresso.com/filme/o-ser-querido?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-34395",
    "faixa": "ate80",
    "status": "conferido"
@@ -19879,6 +19873,7 @@
    "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-34336",
    "faixa": "ate80",
    "status": "conferido"
@@ -19915,6 +19910,7 @@
    "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1627-33717",
    "faixa": "popular",
    "status": "conferido"
@@ -19930,11 +19926,6 @@
    "bairro": "Méier",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=86891520"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:40",
@@ -20066,6 +20057,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1046-31537",
    "faixa": "popular",
    "status": "conferido"
@@ -20257,6 +20249,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1046-30641",
    "faixa": "popular",
    "status": "conferido"
@@ -20272,16 +20265,6 @@
    "bairro": "Méier",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87239329"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87938534"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:30",
@@ -20698,6 +20681,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1046-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -20713,11 +20697,6 @@
    "bairro": "Tanque",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87890997"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:50",
@@ -20849,6 +20828,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1664-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -20864,21 +20844,6 @@
    "bairro": "Tanque",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87908222"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87908236"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252951"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:10",
@@ -21240,6 +21205,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1664-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -21255,11 +21221,6 @@
    "bairro": "Taquara",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892572"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:50",
@@ -21391,6 +21352,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1681-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -21408,18 +21370,8 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925881"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892574"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252595"
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87925885"
     },
     {
      "data": "2026-12-16",
@@ -21435,6 +21387,11 @@
      "data": "2026-12-16",
      "hora": "18:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87252503"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87925888"
     },
     {
      "data": "2026-12-16",
@@ -21782,6 +21739,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1681-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -21818,6 +21776,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-4-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -21835,11 +21794,6 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86901225"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=86901295"
     },
@@ -21855,8 +21809,18 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967907"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416519"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967839"
     },
     {
      "data": "2026-12-17",
@@ -21869,9 +21833,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416507"
     },
     {
+     "data": "2026-12-17",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967849"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967857"
+    },
+    {
      "data": "2026-12-18",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416504"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967897"
     },
     {
      "data": "2026-12-18",
@@ -21884,9 +21863,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416515"
     },
     {
+     "data": "2026-12-18",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967858"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967862"
+    },
+    {
      "data": "2026-12-19",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416516"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967828"
     },
     {
      "data": "2026-12-19",
@@ -21899,9 +21893,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416509"
     },
     {
+     "data": "2026-12-19",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967896"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967893"
+    },
+    {
      "data": "2026-12-20",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416505"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967825"
     },
     {
      "data": "2026-12-20",
@@ -21914,9 +21923,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416512"
     },
     {
+     "data": "2026-12-20",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967799"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967899"
+    },
+    {
      "data": "2026-12-21",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416508"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967844"
     },
     {
      "data": "2026-12-21",
@@ -21929,9 +21953,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416502"
     },
     {
+     "data": "2026-12-21",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967854"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967872"
+    },
+    {
      "data": "2026-12-22",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416510"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967970"
     },
     {
      "data": "2026-12-22",
@@ -21944,9 +21983,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87416517"
     },
     {
+     "data": "2026-12-22",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967938"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "11:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967927"
+    },
+    {
      "data": "2026-12-23",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87416513"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967798"
     },
     {
      "data": "2026-12-23",
@@ -21957,11 +22011,16 @@
      "data": "2026-12-23",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87416503"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967924"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 58,13 a R$ 87,77 (preço da plataforma)",
-   "preco_min": 58.13,
+   "preco_texto": "R$ 38,76 a R$ 87,77 (preço da plataforma)",
+   "preco_min": 38.76,
    "preco_max": 87.77,
    "gratis": false,
    "classificacao": "14 anos",
@@ -21974,7 +22033,75 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-4-31537",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Enfeitiçadas: Bem-Vindos A Hexe",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Botafogo",
+   "endereco": "Praia de Botafogo 400",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "10:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967915"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "10:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967827"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967913"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967905"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "10:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967801"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "10:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967845"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "10:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967963"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 59,27 a R$ 85,49 (preço da plataforma)",
+   "preco_min": 59.27,
+   "preco_max": 85.49,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Hexed. Direção de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "sinopse_en": "Original title: Hexed. Directed by Josie Trinidad, Jason Hand, Fawn Veerasunthorn. United States, 2026, 103 min.",
+   "sinopse_es": "Título original: Hexed. Dirección de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-10-cine-4-32983",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -21990,15 +22117,45 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936555"
+     "data": "2026-12-17",
+     "hora": "11:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967916"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "11:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967837"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "11:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967843"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967903"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "11:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967808"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "11:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967840"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "11:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967957"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
+   "preco_texto": "R$ 38,76 a R$ 57 (preço da plataforma)",
+   "preco_min": 38.76,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -22010,6 +22167,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-4-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -22081,6 +22239,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-4-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -22100,12 +22259,47 @@
      "data": "2026-12-16",
      "hora": "23:55",
      "compra": "https://checkout.ingresso.com/?sessionId=87936714"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967901"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967922"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967928"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967833"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967829"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967864"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967807"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 85,49 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 34.2,
+   "preco_max": 85.49,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -22117,8 +22311,9 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-4-33422",
-   "faixa": "popular",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -22132,26 +22327,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238736"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87164846"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87236025"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87236671"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:20",
@@ -22249,6 +22424,16 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967885"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967906"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87238720"
     },
@@ -22266,6 +22451,11 @@
      "data": "2026-12-17",
      "hora": "22:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87236032"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967898"
     },
     {
      "data": "2026-12-17",
@@ -22319,6 +22509,16 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967838"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967850"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87238693"
     },
@@ -22336,6 +22536,11 @@
      "data": "2026-12-18",
      "hora": "22:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87236037"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967841"
     },
     {
      "data": "2026-12-18",
@@ -22389,6 +22594,16 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967923"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967830"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87238912"
     },
@@ -22406,6 +22621,11 @@
      "data": "2026-12-19",
      "hora": "22:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87236043"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967831"
     },
     {
      "data": "2026-12-19",
@@ -22459,6 +22679,16 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967806"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967863"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87238907"
     },
@@ -22476,6 +22706,11 @@
      "data": "2026-12-20",
      "hora": "22:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87236050"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967859"
     },
     {
      "data": "2026-12-20",
@@ -22529,6 +22764,16 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967869"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967926"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87239267"
     },
@@ -22546,6 +22791,11 @@
      "data": "2026-12-21",
      "hora": "22:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87236058"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967929"
     },
     {
      "data": "2026-12-21",
@@ -22599,6 +22849,16 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967835"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967824"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87238746"
     },
@@ -22616,6 +22876,11 @@
      "data": "2026-12-22",
      "hora": "22:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87236065"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967823"
     },
     {
      "data": "2026-12-22",
@@ -22669,6 +22934,16 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967832"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967930"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87238745"
     },
@@ -22686,6 +22961,11 @@
      "data": "2026-12-23",
      "hora": "22:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87236077"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967904"
     },
     {
      "data": "2026-12-23",
@@ -23078,6 +23358,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-4-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -23114,6 +23395,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-354-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -23129,11 +23411,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916868"
-    },
     {
      "data": "2026-12-16",
      "hora": "22:30",
@@ -23330,6 +23607,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-354-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -23396,6 +23674,7 @@
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-354-32983",
    "faixa": "ate80",
    "status": "conferido"
@@ -23457,6 +23736,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-354-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -23528,6 +23808,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-354-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -23564,6 +23845,7 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-354-33422",
    "faixa": "popular",
    "status": "conferido"
@@ -23579,31 +23861,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916874"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87166705"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87241151"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87949141"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87916867"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:20",
@@ -24725,6 +24982,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-354-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -24761,6 +25019,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-3-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -24776,21 +25035,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932468"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932511"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932480"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -25287,6 +25531,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-3-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -25353,6 +25598,7 @@
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-3-32983",
    "faixa": "ate80",
    "status": "conferido"
@@ -25419,6 +25665,7 @@
    "link": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-3-32254",
    "faixa": "ate80",
    "status": "conferido"
@@ -25490,6 +25737,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-3-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -25561,6 +25809,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-3-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -25602,6 +25851,7 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-3-33422",
    "faixa": "ate80",
    "status": "conferido"
@@ -25617,51 +25867,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238713"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932471"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87168242"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932592"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87236071"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87165895"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87239212"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238911"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87932491"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:20",
@@ -27548,6 +27753,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-3-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -27584,6 +27790,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1210-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -27599,16 +27806,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931793"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931629"
-    },
     {
      "data": "2026-12-16",
      "hora": "21:40",
@@ -27845,6 +28042,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1210-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -27911,6 +28109,7 @@
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1210-32983",
    "faixa": "ate80",
    "status": "conferido"
@@ -27977,6 +28176,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1210-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -28048,6 +28248,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1210-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -28084,6 +28285,7 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1210-33422",
    "faixa": "ate80",
    "status": "conferido"
@@ -28099,31 +28301,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87931748"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87165525"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242981"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87237572"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242578"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:30",
@@ -29360,6 +29537,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1210-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -29396,6 +29574,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1055-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -29411,11 +29590,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87935023"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:30",
@@ -29582,6 +29756,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1055-31537",
    "faixa": "acima80",
    "status": "conferido"
@@ -29653,6 +29828,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1055-30641",
    "faixa": "acima80",
    "status": "conferido"
@@ -29724,6 +29900,7 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1055-33422",
    "faixa": "acima80",
    "status": "conferido"
@@ -29739,21 +29916,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242511"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242141"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87949167"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:15",
@@ -30445,6 +30607,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1055-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -30481,6 +30644,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1280-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -30732,6 +30896,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1280-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -30747,11 +30912,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87903722"
-    },
     {
      "data": "2026-12-16",
      "hora": "20:30",
@@ -30773,6 +30933,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1280-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -30844,6 +31005,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1280-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -30910,6 +31072,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1280-30202",
    "faixa": "ate80",
    "status": "conferido"
@@ -30946,6 +31109,7 @@
    "link": "https://www.ingresso.com/filme/panico-do-expresso-do-oriente-escape-route?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1280-22788",
    "faixa": "popular",
    "status": "conferido"
@@ -30961,36 +31125,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251539"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886730"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886725"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956426"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251645"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252652"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:45",
@@ -31617,6 +31751,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1280-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -31632,11 +31767,6 @@
    "bairro": "Bangu",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886704"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:15",
@@ -31768,6 +31898,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-502-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -31839,6 +31970,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-502-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -31905,6 +32037,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-502-30202",
    "faixa": "ate80",
    "status": "conferido"
@@ -31920,31 +32053,6 @@
    "bairro": "Bangu",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244093"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87243370"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163343"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886706"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163677"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:45",
@@ -32566,43 +32674,8 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-502-25347",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "A Paixão De Cristo (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Belas Artes Botafogo",
-   "endereco": "Praia de Botafogo 316",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906470"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Passion of the Christ. Direção de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "sinopse_en": "Original title: The Passion of the Christ. Directed by Mel Gibson. United States, 2004, 133 min.",
-   "sinopse_es": "Título original: The Passion of the Christ. Dirección de Mel Gibson. Estados Unidos, 2004, 133 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/a-paixao-de-cristo-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1606-33644",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -32617,11 +32690,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "16:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906603"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:30",
@@ -32678,6 +32746,7 @@
    "link": "https://www.ingresso.com/filme/a-ultima-praia?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-33520",
    "faixa": "ate80",
    "status": "conferido"
@@ -32693,11 +32762,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "16:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906599"
-    },
     {
      "data": "2026-12-17",
      "hora": "14:30",
@@ -32749,6 +32813,7 @@
    "link": "https://www.ingresso.com/filme/alucinacao?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-33754",
    "faixa": "ate80",
    "status": "conferido"
@@ -32785,6 +32850,7 @@
    "link": "https://www.ingresso.com/filme/as-provadoras-de-hitler?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-30898",
    "faixa": "ate80",
    "status": "conferido"
@@ -32800,11 +32866,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906462"
-    },
     {
      "data": "2026-12-16",
      "hora": "20:50",
@@ -32826,6 +32887,7 @@
    "link": "https://www.ingresso.com/filme/behemoth-uma-vida-composta-em-pecas?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-33218",
    "faixa": "ate80",
    "status": "conferido"
@@ -32897,6 +32959,7 @@
    "link": "https://www.ingresso.com/filme/camisas-negras?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-34268",
    "faixa": "ate80",
    "status": "conferido"
@@ -32963,6 +33026,7 @@
    "link": "https://www.ingresso.com/filme/covarde?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-34141",
    "faixa": "ate80",
    "status": "conferido"
@@ -32978,11 +33042,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906582"
-    },
     {
      "data": "2026-12-16",
      "hora": "19:00",
@@ -33144,6 +33203,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -33210,6 +33270,7 @@
    "link": "https://www.ingresso.com/filme/intervencao?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-34532",
    "faixa": "ate80",
    "status": "conferido"
@@ -33311,43 +33372,8 @@
    "link": "https://www.ingresso.com/filme/minotauro?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-33687",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Tarkovsky: Tempo De Viagem",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Belas Artes Botafogo",
-   "endereco": "Praia de Botafogo 316",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906471"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Tempo di Viaggio. Direção de Tonino Guerra, Andrei Tarkovsky. Itália, 1983, 62 min.",
-   "sinopse_en": "Original title: Tempo di Viaggio. Directed by Tonino Guerra, Andrei Tarkovsky. Italy, 1983, 62 min.",
-   "sinopse_es": "Título original: Tempo di Viaggio. Dirección de Tonino Guerra, Andrei Tarkovsky. Italia, 1983, 62 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/tarkovsky-tempo-de-viagem?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1606-34435",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -33362,11 +33388,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906468"
-    },
     {
      "data": "2026-12-16",
      "hora": "19:00",
@@ -33458,6 +33479,7 @@
    "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-34336",
    "faixa": "ate80",
    "status": "conferido"
@@ -33473,11 +33495,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87906583"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:40",
@@ -33579,6 +33596,7 @@
    "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-33717",
    "faixa": "ate80",
    "status": "conferido"
@@ -33594,11 +33612,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87235632"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:45",
@@ -33870,6 +33883,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1606-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -33906,6 +33920,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-830-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -33921,11 +33936,6 @@
    "bairro": "Ilha do Governador",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886834"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:15",
@@ -34043,8 +34053,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 54,72 (preço da plataforma)",
-   "preco_min": 34.2,
+   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 54.72,
    "gratis": false,
    "classificacao": "14 anos",
@@ -34057,6 +34067,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-830-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -34128,6 +34139,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-830-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -34143,21 +34155,6 @@
    "bairro": "Ilha do Governador",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886828"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87172391"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87172400"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:45",
@@ -34540,8 +34537,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 57 (preço da plataforma)",
-   "preco_min": 34.2,
+   "preco_texto": "R$ 41,04 a R$ 57 (preço da plataforma)",
+   "preco_min": 41.04,
    "preco_max": 57.0,
    "gratis": false,
    "classificacao": "14 anos",
@@ -34554,6 +34551,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-830-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -34590,6 +34588,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1281-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -34605,11 +34604,6 @@
    "bairro": "Campo Dos Afonsos",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886953"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:15",
@@ -34741,6 +34735,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1281-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -34763,9 +34758,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
+   "preco_texto": "R$ 52,44 (preço da plataforma)",
+   "preco_min": 52.44,
+   "preco_max": 52.44,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -34777,6 +34772,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1281-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -34848,6 +34844,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1281-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -34914,6 +34911,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1281-30202",
    "faixa": "ate80",
    "status": "conferido"
@@ -34980,6 +34978,7 @@
    "link": "https://www.ingresso.com/filme/talisma?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1281-33798",
    "faixa": "ate80",
    "status": "conferido"
@@ -34995,36 +34994,6 @@
    "bairro": "Campo Dos Afonsos",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244081"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956742"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886954"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244002"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886955"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163542"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:45",
@@ -35747,9 +35716,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 57 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 57.0,
+   "preco_max": 54.72,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -35761,6 +35730,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1281-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -35862,6 +35832,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-398-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -35877,16 +35848,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87948504"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886949"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:45",
@@ -36098,6 +36059,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-398-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -36134,6 +36096,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-901-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -36149,11 +36112,6 @@
    "bairro": "Irajá",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886946"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:30",
@@ -36285,6 +36243,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-901-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -36351,6 +36310,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-901-30202",
    "faixa": "ate80",
    "status": "conferido"
@@ -36366,31 +36326,6 @@
    "bairro": "Irajá",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245122"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886947"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886942"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245198"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163417"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:45",
@@ -37017,6 +36952,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-901-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -37032,11 +36968,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86909374"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:30",
@@ -37168,6 +37099,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1493-31537",
    "faixa": "acima80",
    "status": "conferido"
@@ -37239,6 +37171,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1493-30641",
    "faixa": "acima80",
    "status": "conferido"
@@ -37300,6 +37233,7 @@
    "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1493-33717",
    "faixa": "acima80",
    "status": "conferido"
@@ -37315,16 +37249,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87936718"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251617"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:00",
@@ -37566,6 +37490,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1493-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -37602,7 +37527,45 @@
    "link": "https://www.ingresso.com/filme/a-ceia-dos-acusados?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-34442",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Estranha Passageira",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Gávea",
+   "endereco": "R. Marquês de São Vicente 52",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87967461"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 19,38 (preço da plataforma)",
+   "preco_min": 19.38,
+   "preco_max": 19.38,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Now, Voyager. Direção de Irving Rapper. Estados Unidos, 1942, 117 min.",
+   "sinopse_en": "Original title: Now, Voyager. Directed by Irving Rapper. United States, 1942, 117 min.",
+   "sinopse_es": "Título original: Now, Voyager. Dirección de Irving Rapper. Estados Unidos, 1942, 117 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/a-estranha-passageira?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-10-cine-506-34333",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -37617,11 +37580,6 @@
    "bairro": "Gávea",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929396"
-    },
     {
      "data": "2026-12-17",
      "hora": "15:00",
@@ -37703,6 +37661,7 @@
    "link": "https://www.ingresso.com/filme/a-terra-do-meu-pai?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-33331",
    "faixa": "ate80",
    "status": "conferido"
@@ -37739,6 +37698,7 @@
    "link": "https://www.ingresso.com/filme/a-vida-de-brian?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-34445",
    "faixa": "popular",
    "status": "conferido"
@@ -37754,11 +37714,6 @@
    "bairro": "Gávea",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87937994"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:35",
@@ -37815,6 +37770,7 @@
    "link": "https://www.ingresso.com/filme/a-ultima-praia?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-33520",
    "faixa": "ate80",
    "status": "conferido"
@@ -37856,6 +37812,7 @@
    "link": "https://www.ingresso.com/filme/anastasia?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-14548",
    "faixa": "popular",
    "status": "conferido"
@@ -37892,6 +37849,7 @@
    "link": "https://www.ingresso.com/filme/batman-o-retorno?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-20415",
    "faixa": "popular",
    "status": "conferido"
@@ -37907,16 +37865,6 @@
    "bairro": "Gávea",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929402"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87938110"
-    },
     {
      "data": "2026-12-18",
      "hora": "13:15",
@@ -37963,6 +37911,7 @@
    "link": "https://www.ingresso.com/filme/behemoth-uma-vida-composta-em-pecas?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-33218",
    "faixa": "ate80",
    "status": "conferido"
@@ -37999,6 +37948,7 @@
    "link": "https://www.ingresso.com/filme/brazil-o-filme?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-9569",
    "faixa": "popular",
    "status": "conferido"
@@ -38075,6 +38025,7 @@
    "link": "https://www.ingresso.com/filme/cavalo-selvagem-nove?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-32597",
    "faixa": "ate80",
    "status": "conferido"
@@ -38171,43 +38122,8 @@
    "link": "https://www.ingresso.com/filme/covarde?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-34141",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Diário De Uma Paixão (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Estação Claro Gávea",
-   "endereco": "R. Marquês de São Vicente 52",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929384"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 60,41 (preço da plataforma)",
-   "preco_min": 60.41,
-   "preco_max": 60.41,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: The Notebook. Direção de Nick Cassavetes. Estados Unidos, 2004, 124 min.",
-   "sinopse_en": "Original title: The Notebook. Directed by Nick Cassavetes. United States, 2004, 124 min.",
-   "sinopse_es": "Título original: The Notebook. Dirección de Nick Cassavetes. Estados Unidos, 2004, 124 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/diario-de-uma-paixao-relancamento?city=rio-de-janeiro",
-   "link_espaco": "https://www.grupoestacao.com.br/",
-   "automatica": true,
-   "id": "2026-12-10-cine-506-34528",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -38222,11 +38138,6 @@
    "bairro": "Gávea",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=86919233"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -38343,6 +38254,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -38379,6 +38291,7 @@
    "link": "https://www.ingresso.com/filme/fausto?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-19537",
    "faixa": "popular",
    "status": "conferido"
@@ -38415,6 +38328,7 @@
    "link": "https://www.ingresso.com/filme/milagre-na-rua-34?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-34443",
    "faixa": "popular",
    "status": "conferido"
@@ -38451,6 +38365,7 @@
    "link": "https://www.ingresso.com/filme/minha-noite-com-ela?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-34444",
    "faixa": "popular",
    "status": "conferido"
@@ -38466,11 +38381,6 @@
    "bairro": "Gávea",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:55",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929390"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:30",
@@ -38550,11 +38460,6 @@
      "data": "2026-12-23",
      "hora": "15:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87957267"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "18:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87957387"
     }
    ],
    "cartaz": null,
@@ -38572,6 +38477,7 @@
    "link": "https://www.ingresso.com/filme/minotauro?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-33687",
    "faixa": "ate80",
    "status": "conferido"
@@ -38708,6 +38614,7 @@
    "link": "https://www.ingresso.com/filme/o-ser-querido?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-34395",
    "faixa": "ate80",
    "status": "conferido"
@@ -38744,6 +38651,7 @@
    "link": "https://www.ingresso.com/filme/programa-de-curtas-animados-natalinos?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-34544",
    "faixa": "popular",
    "status": "conferido"
@@ -38785,6 +38693,7 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-33422",
    "faixa": "popular",
    "status": "conferido"
@@ -38821,6 +38730,7 @@
    "link": "https://www.ingresso.com/filme/tudo-o-que-o-ceu-permite?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-27773",
    "faixa": "popular",
    "status": "conferido"
@@ -38872,6 +38782,7 @@
    "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-34336",
    "faixa": "ate80",
    "status": "conferido"
@@ -38887,11 +38798,6 @@
    "bairro": "Gávea",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87937949"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:50",
@@ -39028,6 +38934,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-506-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -39069,6 +38976,7 @@
    "link": "https://www.ingresso.com/filme/a-ceia-dos-acusados?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34442",
    "faixa": "popular",
    "status": "conferido"
@@ -39098,13 +39006,14 @@
    "classificacao": "18 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "sinopse": "Direção de Enock Carvalho, Matheus Farias. Alemanha, Brasil, 2026, 117 min.",
-   "sinopse_en": "Directed by Enock Carvalho, Matheus Farias. Germany, Brazil, 2026, 117 min.",
-   "sinopse_es": "Dirección de Enock Carvalho, Matheus Farias. Alemania, Brasil, 2026, 117 min.",
+   "sinopse": "Direção de Enock Carvalho, Matheus Farias. Alemanha, Brasil, 2026, 119 min.",
+   "sinopse_en": "Directed by Enock Carvalho, Matheus Farias. Germany, Brazil, 2026, 119 min.",
+   "sinopse_es": "Dirección de Enock Carvalho, Matheus Farias. Alemania, Brasil, 2026, 119 min.",
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/a-margem-do-rio?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-33735",
    "faixa": "ate80",
    "status": "conferido"
@@ -39120,11 +39029,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87911709"
-    },
     {
      "data": "2026-12-16",
      "hora": "19:00",
@@ -39181,6 +39085,7 @@
    "link": "https://www.ingresso.com/filme/a-terra-do-meu-pai?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-33331",
    "faixa": "ate80",
    "status": "conferido"
@@ -39227,43 +39132,8 @@
    "link": "https://www.ingresso.com/filme/a-vida-de-brian?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34445",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
-   "titulo": "A Última Praia",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Estação Claro Rio",
-   "endereco": "R. Voluntários da Pátria 35",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=87914010"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 39,90 (preço da plataforma)",
-   "preco_min": 39.9,
-   "preco_max": 39.9,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: La Vita Va Così. Direção de Riccardo Milani. Itália, 2025, 118 min.",
-   "sinopse_en": "Original title: La Vita Va Così. Directed by Riccardo Milani. Italy, 2025, 118 min.",
-   "sinopse_es": "Título original: La Vita Va Così. Dirección de Riccardo Milani. Italia, 2025, 118 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/a-ultima-praia?city=rio-de-janeiro",
-   "link_espaco": "https://www.grupoestacao.com.br/",
-   "automatica": true,
-   "id": "2026-12-10-cine-34-33520",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -39304,6 +39174,7 @@
    "link": "https://www.ingresso.com/filme/anastasia?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-14548",
    "faixa": "popular",
    "status": "conferido"
@@ -39350,6 +39221,7 @@
    "link": "https://www.ingresso.com/filme/antes-do-amanhecer-relancamento?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34529",
    "faixa": "popular",
    "status": "conferido"
@@ -39396,6 +39268,7 @@
    "link": "https://www.ingresso.com/filme/batman-o-retorno?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-20415",
    "faixa": "popular",
    "status": "conferido"
@@ -39411,11 +39284,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87914008"
-    },
     {
      "data": "2026-12-17",
      "hora": "13:45",
@@ -39467,6 +39335,7 @@
    "link": "https://www.ingresso.com/filme/behemoth-uma-vida-composta-em-pecas?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-33218",
    "faixa": "ate80",
    "status": "conferido"
@@ -39508,6 +39377,7 @@
    "link": "https://www.ingresso.com/filme/brazil-o-filme?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-9569",
    "faixa": "popular",
    "status": "conferido"
@@ -39589,6 +39459,7 @@
    "link": "https://www.ingresso.com/filme/cavalo-selvagem-nove?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-32597",
    "faixa": "ate80",
    "status": "conferido"
@@ -39690,6 +39561,7 @@
    "link": "https://www.ingresso.com/filme/covarde?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34141",
    "faixa": "ate80",
    "status": "conferido"
@@ -39731,6 +39603,7 @@
    "link": "https://www.ingresso.com/filme/cronos?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-28530",
    "faixa": "popular",
    "status": "conferido"
@@ -39767,6 +39640,7 @@
    "link": "https://www.ingresso.com/filme/de-ferias-de-pijama?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34562",
    "faixa": "ate80",
    "status": "conferido"
@@ -39903,6 +39777,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -39939,6 +39814,7 @@
    "link": "https://www.ingresso.com/filme/fausto?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-19537",
    "faixa": "popular",
    "status": "conferido"
@@ -40045,6 +39921,7 @@
    "link": "https://www.ingresso.com/filme/feito-pipa?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-32251",
    "faixa": "ate80",
    "status": "conferido"
@@ -40081,6 +39958,7 @@
    "link": "https://www.ingresso.com/filme/josephine-fragmentos-de-um-crime?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34108",
    "faixa": "popular",
    "status": "conferido"
@@ -40097,20 +39975,15 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-16",
-     "hora": "15:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929143"
-    },
-    {
      "data": "2026-12-19",
      "hora": "11:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87964060"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 a R$ 39,90 (preço da plataforma)",
+   "preco_texto": "R$ 22,80 (preço da plataforma)",
    "preco_min": 22.8,
-   "preco_max": 39.9,
+   "preco_max": 22.8,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -40122,6 +39995,7 @@
    "link": "https://www.ingresso.com/filme/kopenawa-sonhar-a-terra-floresta?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-28797",
    "faixa": "popular",
    "status": "conferido"
@@ -40158,6 +40032,7 @@
    "link": "https://www.ingresso.com/filme/leviticus-ritual-de-sangue?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34128",
    "faixa": "popular",
    "status": "conferido"
@@ -40204,6 +40079,7 @@
    "link": "https://www.ingresso.com/filme/milagre-na-rua-34?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34443",
    "faixa": "popular",
    "status": "conferido"
@@ -40245,6 +40121,7 @@
    "link": "https://www.ingresso.com/filme/minha-noite-com-ela?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34444",
    "faixa": "popular",
    "status": "conferido"
@@ -40316,6 +40193,7 @@
    "link": "https://www.ingresso.com/filme/minotauro?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-33687",
    "faixa": "ate80",
    "status": "conferido"
@@ -40352,6 +40230,7 @@
    "link": "https://www.ingresso.com/filme/mulher-tentada?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34428",
    "faixa": "popular",
    "status": "conferido"
@@ -40388,6 +40267,7 @@
    "link": "https://www.ingresso.com/filme/mulheres-diabolicas?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-19160",
    "faixa": "popular",
    "status": "conferido"
@@ -40403,11 +40283,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87911707"
-    },
     {
      "data": "2026-12-17",
      "hora": "16:10",
@@ -40459,6 +40334,7 @@
    "link": "https://www.ingresso.com/filme/o-ser-querido?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34395",
    "faixa": "ate80",
    "status": "conferido"
@@ -40500,6 +40376,7 @@
    "link": "https://www.ingresso.com/filme/o-sertao-das-nossas-memorias?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-33790",
    "faixa": "popular",
    "status": "conferido"
@@ -40551,6 +40428,7 @@
    "link": "https://www.ingresso.com/filme/os-demonios?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34527",
    "faixa": "ate80",
    "status": "conferido"
@@ -40592,6 +40470,7 @@
    "link": "https://www.ingresso.com/filme/programa-de-curtas-animados-natalinos?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34544",
    "faixa": "popular",
    "status": "conferido"
@@ -40628,43 +40507,8 @@
    "link": "https://www.ingresso.com/filme/rei-lear?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34334",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Shrek (25º Aniversário)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Estação Claro Rio",
-   "endereco": "R. Voluntários da Pátria 35",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87929141"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 39,90 (preço da plataforma)",
-   "preco_min": 39.9,
-   "preco_max": 39.9,
-   "gratis": false,
-   "classificacao": "10 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Shrek (25th Anniversary). Direção de Andrew Adamson, Vicky Jenson. Estados Unidos, 2001, 90 min.",
-   "sinopse_en": "Original title: Shrek (25th Anniversary). Directed by Andrew Adamson, Vicky Jenson. United States, 2001, 90 min.",
-   "sinopse_es": "Título original: Shrek (25th Anniversary). Dirección de Andrew Adamson, Vicky Jenson. Estados Unidos, 2001, 90 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
-   "link_espaco": "https://www.grupoestacao.com.br/",
-   "automatica": true,
-   "id": "2026-12-10-cine-34-33422",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -40705,6 +40549,7 @@
    "link": "https://www.ingresso.com/filme/tudo-o-que-o-ceu-permite?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-27773",
    "faixa": "popular",
    "status": "conferido"
@@ -40720,11 +40565,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87911703"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:45",
@@ -40816,6 +40656,7 @@
    "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-34336",
    "faixa": "ate80",
    "status": "conferido"
@@ -40831,11 +40672,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87938313"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:50",
@@ -40977,6 +40813,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-34-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -41013,6 +40850,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-505-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -41079,6 +40917,7 @@
    "link": "https://www.ingresso.com/filme/camisas-negras?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-505-34268",
    "faixa": "ate80",
    "status": "conferido"
@@ -41094,11 +40933,6 @@
    "bairro": "São Conrado",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924655"
-    },
     {
      "data": "2026-12-16",
      "hora": "19:40",
@@ -41211,8 +41045,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 82,07 a R$ 102,59 (preço da plataforma)",
-   "preco_min": 82.07,
+   "preco_texto": "R$ 88,91 a R$ 102,59 (preço da plataforma)",
+   "preco_min": 88.91,
    "preco_max": 102.59,
    "gratis": false,
    "classificacao": "14 anos",
@@ -41225,6 +41059,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-505-31537",
    "faixa": "acima80",
    "status": "conferido"
@@ -41336,80 +41171,9 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-505-30641",
    "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Shrek (25º Aniversário)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Fashion Mall",
-   "endereco": "Estrada da Gávea 899",
-   "bairro": "São Conrado",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924756"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 82,07 (preço da plataforma)",
-   "preco_min": 82.07,
-   "preco_max": 82.07,
-   "gratis": false,
-   "classificacao": "10 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Shrek (25th Anniversary). Direção de Andrew Adamson, Vicky Jenson. Estados Unidos, 2001, 90 min.",
-   "sinopse_en": "Original title: Shrek (25th Anniversary). Directed by Andrew Adamson, Vicky Jenson. United States, 2001, 90 min.",
-   "sinopse_es": "Título original: Shrek (25th Anniversary). Dirección de Andrew Adamson, Vicky Jenson. Estados Unidos, 2001, 90 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-505-33422",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Verão Da Lata",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Fashion Mall",
-   "endereco": "Estrada da Gávea 899",
-   "bairro": "São Conrado",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924803"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 82,07 (preço da plataforma)",
-   "preco_min": 82.07,
-   "preco_max": 82.07,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Santiago Dellape. Brasil, 2026, 85 min.",
-   "sinopse_en": "Directed by Santiago Dellape. Brazil, 2026, 85 min.",
-   "sinopse_es": "Dirección de Santiago Dellape. Brasil, 2026, 85 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-505-33717",
-   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -41423,21 +41187,6 @@
    "bairro": "São Conrado",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87948519"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251934"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87924456"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:30",
@@ -41869,6 +41618,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-505-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -41884,11 +41634,6 @@
    "bairro": "Leblon",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=86892201"
-    },
     {
      "data": "2026-12-16",
      "hora": "20:45",
@@ -42015,6 +41760,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1575-31537",
    "faixa": "acima80",
    "status": "conferido"
@@ -42030,16 +41776,6 @@
    "bairro": "Leblon",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251899"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87876967"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:10",
@@ -42371,6 +42107,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1575-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -42386,11 +42123,6 @@
    "bairro": "Madureira",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86913179"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -42522,6 +42254,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1100-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -42673,6 +42406,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1100-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -42709,6 +42443,7 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1100-33422",
    "faixa": "popular",
    "status": "conferido"
@@ -42724,21 +42459,6 @@
    "bairro": "Madureira",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87808603"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87879626"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87808621"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:40",
@@ -43515,6 +43235,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1100-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -43551,6 +43272,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-14-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -43566,11 +43288,6 @@
    "bairro": "Del Castilho",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880314"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -43702,6 +43419,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-14-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -43768,6 +43486,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-14-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -43959,6 +43678,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-14-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -44025,6 +43745,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-14-30202",
    "faixa": "ate80",
    "status": "conferido"
@@ -44040,36 +43761,6 @@
    "bairro": "Del Castilho",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880261"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238591"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87160079"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880280"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880263"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87880281"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:40",
@@ -44986,6 +44677,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-14-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -45022,6 +44714,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-2-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -45037,11 +44730,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86892783"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -45173,6 +44861,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-2-31537",
    "faixa": "acima80",
    "status": "conferido"
@@ -45229,6 +44918,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-2-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -45380,6 +45070,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-2-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -45395,31 +45086,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87172247"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87810287"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87172264"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87172208"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87810286"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:50",
@@ -46271,6 +45937,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-2-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -46307,6 +45974,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-9-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -46363,6 +46031,7 @@
    "link": "https://www.ingresso.com/filme/camisas-negras?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-9-34268",
    "faixa": "ate80",
    "status": "conferido"
@@ -46378,16 +46047,6 @@
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87174473"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87174443"
-    },
     {
      "data": "2026-12-16",
      "hora": "19:40",
@@ -46514,6 +46173,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-9-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -46580,6 +46240,7 @@
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-9-32983",
    "faixa": "ate80",
    "status": "conferido"
@@ -46731,6 +46392,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-9-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -46767,6 +46429,7 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-9-33422",
    "faixa": "ate80",
    "status": "conferido"
@@ -46833,6 +46496,7 @@
    "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-9-33717",
    "faixa": "ate80",
    "status": "conferido"
@@ -46848,51 +46512,6 @@
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "12:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87937405"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87877340"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87877336"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251930"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=87877367"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87877333"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87877371"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251929"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251950"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:35",
@@ -47829,6 +47448,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-9-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -47865,6 +47485,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-423-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -47880,11 +47501,6 @@
    "bairro": "Leblon",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86892429"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -48016,6 +47632,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-423-31537",
    "faixa": "acima80",
    "status": "conferido"
@@ -48097,6 +47714,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-423-30641",
    "faixa": "acima80",
    "status": "conferido"
@@ -48158,6 +47776,7 @@
    "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-423-34336",
    "faixa": "acima80",
    "status": "conferido"
@@ -48173,21 +47792,6 @@
    "bairro": "Leblon",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87877765"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252509"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87877770"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:00",
@@ -48619,6 +48223,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-423-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -48655,6 +48260,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-18-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -48670,11 +48276,6 @@
    "bairro": "Catete",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87235398"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -48806,6 +48407,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-18-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -48862,6 +48464,7 @@
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-18-32983",
    "faixa": "ate80",
    "status": "conferido"
@@ -49013,6 +48616,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-18-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -49049,6 +48653,7 @@
    "link": "https://www.ingresso.com/filme/shrek-25-aniversario?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-18-33422",
    "faixa": "ate80",
    "status": "conferido"
@@ -49064,21 +48669,6 @@
    "bairro": "Catete",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87879890"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252403"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252407"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:00",
@@ -49630,6 +49220,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-18-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -49666,6 +49257,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-512-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -49681,11 +49273,6 @@
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86893332"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -49817,6 +49404,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-512-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -49883,6 +49471,7 @@
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-512-32983",
    "faixa": "ate80",
    "status": "conferido"
@@ -49949,6 +49538,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-512-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -50140,6 +49730,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-512-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -50155,31 +49746,6 @@
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87159878"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87159893"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87159772"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87811832"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87811904"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:40",
@@ -51201,6 +50767,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-512-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -51237,6 +50804,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1273-34380",
    "faixa": "ate80",
    "status": "conferido"
@@ -51383,6 +50951,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1273-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -51574,6 +51143,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1273-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -51640,6 +51210,7 @@
    "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1273-34336",
    "faixa": "ate80",
    "status": "conferido"
@@ -51655,26 +51226,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87739257"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87937944"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87812513"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87812479"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:50",
@@ -52626,6 +52177,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1273-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -52641,11 +52193,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86892461"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -52777,6 +52324,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-855-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -52928,6 +52476,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-855-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -52943,26 +52492,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87239300"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87159377"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87879729"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87879883"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:00",
@@ -53919,80 +53448,9 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-855-25347",
    "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Alucinação",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Ponto Cine",
-   "endereco": "Estrada do Camboatá 2300",
-   "bairro": "Guadalupe",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87940176"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 11,40 (preço da plataforma)",
-   "preco_min": 11.4,
-   "preco_max": 11.4,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Renato Terra, Marcos Caetano, Leo Caetano. Brasil, 2025, 73 min.",
-   "sinopse_en": "Directed by Renato Terra, Marcos Caetano, Leo Caetano. Brazil, 2025, 73 min.",
-   "sinopse_es": "Dirección de Renato Terra, Marcos Caetano, Leo Caetano. Brasil, 2025, 73 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/alucinacao?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1519-33754",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
-   "titulo": "O Sertão Das Nossas Memórias",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Ponto Cine",
-   "endereco": "Estrada do Camboatá 2300",
-   "bairro": "Guadalupe",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87941879"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 11,40 (preço da plataforma)",
-   "preco_min": 11.4,
-   "preco_max": 11.4,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Lucia Murat. Brasil, 2026, 99 min.",
-   "sinopse_en": "Directed by Lucia Murat. Brazil, 2026, 99 min.",
-   "sinopse_es": "Dirección de Lucia Murat. Brasil, 2026, 99 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/o-sertao-das-nossas-memorias?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1519-33790",
-   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -54027,6 +53485,7 @@
    "link": "https://www.ingresso.com/filme/talisma?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1519-33798",
    "faixa": "popular",
    "status": "conferido"
@@ -54063,6 +53522,7 @@
    "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1519-33717",
    "faixa": "popular",
    "status": "conferido"
@@ -54099,6 +53559,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-433-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -54165,6 +53626,7 @@
    "link": "https://www.ingresso.com/filme/camisas-negras?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-433-34268",
    "faixa": "ate80",
    "status": "conferido"
@@ -54180,11 +53642,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892211"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:10",
@@ -54256,6 +53713,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-433-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -54392,6 +53850,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-433-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -54503,43 +53962,8 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-433-30641",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "O Nascimento De Cristo: Zero D.C",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI Kinoplex Norte Shopping",
-   "endereco": "Av. Dom Helder Camara 5080",
-   "bairro": "Cachambi",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892206"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 41,04 (preço da plataforma)",
-   "preco_min": 41.04,
-   "preco_max": 41.04,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Zero AD. Direção de Alejandro Monteverde. Estados Unidos, 2025, 105 min.",
-   "sinopse_en": "Original title: Zero AD. Directed by Alejandro Monteverde. United States, 2025, 105 min.",
-   "sinopse_es": "Título original: Zero AD. Dirección de Alejandro Monteverde. Estados Unidos, 2025, 105 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/o-nascimento-de-cristo-zero-d-c?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-433-31958",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -54640,6 +54064,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-433-30202",
    "faixa": "ate80",
    "status": "conferido"
@@ -54706,6 +54131,7 @@
    "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-433-33717",
    "faixa": "ate80",
    "status": "conferido"
@@ -54721,41 +54147,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892212"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87892480"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245762"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245614"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87170112"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245723"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87542408"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:30",
@@ -55612,6 +55003,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-433-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -55648,6 +55040,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -55663,21 +55056,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86921076"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86921126"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895513"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:20",
@@ -56039,6 +55417,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-31537",
    "faixa": "acima80",
    "status": "conferido"
@@ -56140,6 +55519,7 @@
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-32983",
    "faixa": "ate80",
    "status": "conferido"
@@ -56155,11 +55535,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87949384"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:20",
@@ -56216,6 +55591,7 @@
    "link": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-30651",
    "faixa": "ate80",
    "status": "conferido"
@@ -56282,6 +55658,7 @@
    "link": "https://www.ingresso.com/filme/eu-sou-o-rocky?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-32254",
    "faixa": "ate80",
    "status": "conferido"
@@ -56297,11 +55674,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895318"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:30",
@@ -56433,6 +55805,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -56544,6 +55917,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -56559,11 +55933,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895324"
-    },
     {
      "data": "2026-12-17",
      "hora": "12:50",
@@ -56615,6 +55984,7 @@
    "link": "https://www.ingresso.com/filme/o-nascimento-de-cristo-zero-d-c?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-31958",
    "faixa": "ate80",
    "status": "conferido"
@@ -56681,6 +56051,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-30202",
    "faixa": "ate80",
    "status": "conferido"
@@ -56747,6 +56118,7 @@
    "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-34336",
    "faixa": "ate80",
    "status": "conferido"
@@ -56762,11 +56134,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87949367"
-    },
     {
      "data": "2026-12-16",
      "hora": "20:40",
@@ -56788,6 +56155,7 @@
    "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-33717",
    "faixa": "ate80",
    "status": "conferido"
@@ -56803,51 +56171,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87920363"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87963555"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87403192"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87895531"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87403153"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87336522"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=87920366"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87336490"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "16:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87336492"
-    },
     {
      "data": "2026-12-16",
      "hora": "16:25",
@@ -58374,6 +57697,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-25-25347",
    "faixa": "acima80",
    "status": "conferido"
@@ -58410,6 +57734,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -58425,11 +57750,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=86923341"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:20",
@@ -58581,6 +57901,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -58647,6 +57968,7 @@
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-32983",
    "faixa": "ate80",
    "status": "conferido"
@@ -58683,6 +58005,7 @@
    "link": "https://www.ingresso.com/filme/entrando-numa-grande-fria?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-30651",
    "faixa": "popular",
    "status": "conferido"
@@ -58700,13 +58023,13 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87921000"
+     "hora": "18:35",
+     "compra": "https://checkout.ingresso.com/?sessionId=87920981"
     },
     {
      "data": "2026-12-16",
-     "hora": "18:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=87920981"
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87921079"
     },
     {
      "data": "2026-12-17",
@@ -58829,6 +58152,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -58940,49 +58264,9 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-30641",
    "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "One Piece: Aventura Em Dobro",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI Park Campo Grande",
-   "endereco": "Estrada do Monteiro 1200",
-   "bairro": "Campo Grande",
-   "regiao": "Zona Oeste",
-   "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87921479"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87921486"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 34,20 (preço da plataforma)",
-   "preco_min": 34.2,
-   "preco_max": 34.2,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: One Piece: Double Adventure. Direção de Atsuji Shimizu. Japão, 2001, 125 min.",
-   "sinopse_en": "Original title: One Piece: Double Adventure. Directed by Atsuji Shimizu. Japan, 2001, 125 min.",
-   "sinopse_es": "Título original: One Piece: Double Adventure. Dirección de Atsuji Shimizu. Japón, 2001, 125 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/one-piece-aventura-em-dobro?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "id": "2026-12-10-cine-1062-34531",
-   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -59022,6 +58306,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-30202",
    "faixa": "popular",
    "status": "conferido"
@@ -59088,6 +58373,7 @@
    "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-33717",
    "faixa": "ate80",
    "status": "conferido"
@@ -59105,33 +58391,13 @@
    "sessoes": [
     {
      "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87966881"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87426387"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "16:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87248453"
     },
     {
      "data": "2026-12-16",
-     "hora": "19:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87426364"
-    },
-    {
-     "data": "2026-12-16",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87248449"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "22:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87426365"
     },
     {
      "data": "2026-12-17",
@@ -59355,11 +58621,6 @@
     },
     {
      "data": "2026-12-22",
-     "hora": "17:55",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246133"
-    },
-    {
-     "data": "2026-12-22",
      "hora": "19:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87426059"
     },
@@ -59372,11 +58633,6 @@
      "data": "2026-12-22",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87248463"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "21:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245831"
     },
     {
      "data": "2026-12-22",
@@ -59640,8 +58896,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 26,22 a R$ 60,41 (preço da plataforma)",
-   "preco_min": 26.22,
+   "preco_texto": "R$ 29,64 a R$ 60,41 (preço da plataforma)",
+   "preco_min": 29.64,
    "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
@@ -59654,6 +58910,7 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1062-25347",
    "faixa": "ate80",
    "status": "conferido"
@@ -59690,6 +58947,7 @@
    "link": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1563-34380",
    "faixa": "acima80",
    "status": "conferido"
@@ -59705,11 +58963,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87947784"
-    },
     {
      "data": "2026-12-16",
      "hora": "18:20",
@@ -59841,6 +59094,7 @@
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1563-31537",
    "faixa": "ate80",
    "status": "conferido"
@@ -59942,6 +59196,7 @@
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1563-29919",
    "faixa": "ate80",
    "status": "conferido"
@@ -60013,6 +59268,7 @@
    "link": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1563-30641",
    "faixa": "ate80",
    "status": "conferido"
@@ -60028,16 +59284,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87891260"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87891190"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:30",
@@ -60099,6 +59345,7 @@
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1563-30202",
    "faixa": "ate80",
    "status": "conferido"
@@ -60114,26 +59361,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-16",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87402346"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87966866"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87402347"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87410588"
-    },
     {
      "data": "2026-12-16",
      "hora": "17:25",
@@ -60575,8 +59802,1445 @@
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
    "automatica": true,
+   "origem": "grade de multiplex",
    "id": "2026-12-10-cine-1563-25347",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Casa dos Espíritos",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Bille August. 1993, 146 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Bille August. 1993, 146 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Bille August. 1993, 146 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-fdfa198034",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Dama de Ferro",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-27",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Phyllida Lloyd. 2011, 105 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Phyllida Lloyd. 2011, 105 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Phyllida Lloyd. 2011, 105 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-fdbfdf8de6",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Difícil Arte de Amar",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-01",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mike Nichols. 1986, 108 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Mike Nichols. 1986, 108 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Mike Nichols. 1986, 108 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-b264a6c9fd",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Escolha de Sofia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "14:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Alan J. Pakula. 1982, 150 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Alan J. Pakula. 1982, 150 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Alan J. Pakula. 1982, 150 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-c3ae74e87f",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Morte Lhe Cai Bem",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-11",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Robert Zemeckis. 1992, 104 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Robert Zemeckis. 1992, 104 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Robert Zemeckis. 1992, 104 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-26bd54259c",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Vida Íntima de um Político",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "14:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jerry Schatzberg. 1979, 107 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Jerry Schatzberg. 1979, 107 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Jerry Schatzberg. 1979, 107 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-f7bc4b7114",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Adaptação",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Spike Jonze. 2002, 114 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Spike Jonze. 2002, 114 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Spike Jonze. 2002, 114 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-905840f673",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Adoráveis Mulheres",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Greta Gerwig. 2019, 135 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Greta Gerwig. 2019, 135 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Greta Gerwig. 2019, 135 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-c23beada55",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "As Filhas de Marvin",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jerry Zaks. 1996, 98 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Jerry Zaks. 1996, 98 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Jerry Zaks. 1996, 98 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-f3a3005547",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "As Pontes de Madison",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Clint Eastwood. 1995, 135 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Clint Eastwood. 1995, 135 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Clint Eastwood. 1995, 135 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-29efd6285c",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Caminhos da Floresta",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Rob Marshall. 2014, 125 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Rob Marshall. 2014, 125 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Rob Marshall. 2014, 125 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-7f6a71ea58",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Deixe-os Falar",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "14:30"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Steven Soderbergh. 2020, 113 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Steven Soderbergh. 2020, 113 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Steven Soderbergh. 2020, 113 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-937750f28b",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Desventuras em Série",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "11:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Brad Silberling. 2004, 108 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão Azul.",
+   "sinopse_en": "Directed by Brad Silberling. 2004, 108 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Brad Silberling. 2004, 108 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-72fa178755",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Entre Dois Amores",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "14:30"
+    },
+    {
+     "data": "2027-01-25",
+     "hora": "17:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Sydney Pollack. 1985, 161 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Sydney Pollack. 1985, 161 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Sydney Pollack. 1985, 161 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-887e90a5ee",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Florence: Quem é Essa Mulher?",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-21",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Stephen Frears. 2016, 110 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Stephen Frears. 2016, 110 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Stephen Frears. 2016, 110 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-a0e0c47918",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Ironweed",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Hector Babenco. 1987, 143 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Hector Babenco. 1987, 143 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Hector Babenco. 1987, 143 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-78a1f0922a",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Julia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Fred Zinnemann. 1977, 118 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Fred Zinnemann. 1977, 118 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Fred Zinnemann. 1977, 118 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-5a34428b4b",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Julie & Julia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Nora Ephron. 2009, 123 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Nora Ephron. 2009, 123 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Nora Ephron. 2009, 123 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-3d89d4f5da",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Kramer vs. Kramer",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Robert Benton. 1979, 105 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão comentada com Mariana Baltar (20/01).",
+   "sinopse_en": "Directed by Robert Benton. 1979, 105 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Robert Benton. 1979, 105 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-34e8ca4697",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Lembranças de Hollywood",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-11",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mike Nichols. 1990, 101 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão comentada com Inês Peixoto (24/01).",
+   "sinopse_en": "Directed by Mike Nichols. 1990, 101 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Mike Nichols. 1990, 101 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-c759271c74",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Mamma Mia!",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-01",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Phyllida Lloyd. 2008, 108 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Phyllida Lloyd. 2008, 108 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Phyllida Lloyd. 2008, 108 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-bda59758e9",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "O Diabo Veste Prada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-05",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de David Frankel. 2006, 109 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão dublada com Libras, audiodescrição e legendagem descritiva (05/02).",
+   "sinopse_en": "Directed by David Frankel. 2006, 109 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de David Frankel. 2006, 109 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-ea0ea831a1",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "O Diabo Veste Prada 2",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-05",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de David Frankel. 2026, 119 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by David Frankel. 2026, 119 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de David Frankel. 2026, 119 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-cfbd435efa",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "O Franco Atirador",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Michael Cimino. 1978, 182 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão comentada com Maria Bogado (08/01).",
+   "sinopse_en": "Directed by Michael Cimino. 1978, 182 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Michael Cimino. 1978, 182 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-7b14f74dcf",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "O Rio Selvagem",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Curtis Hanson. 1994, 112 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Curtis Hanson. 1994, 112 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Curtis Hanson. 1994, 112 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-2748d0fc48",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Plenty – O Mundo de uma Mulher",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-25",
+     "hora": "14:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Fred Schepisi. 1985, 121 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Fred Schepisi. 1985, 121 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Fred Schepisi. 1985, 121 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-b0b665d02f",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Ricki and the Flash: De Volta pra Casa",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-18",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jonathan Demme. 2015, 101 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Jonathan Demme. 2015, 101 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Jonathan Demme. 2015, 101 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-26b2e009fe",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Sob o Domínio do Mal",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-18",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jonathan Demme. 2004, 129 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Jonathan Demme. 2004, 129 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Jonathan Demme. 2004, 129 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-24c595ff8f",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "The Post: A Guerra Secreta",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-02-01",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Steven Spielberg. 2017, 116 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Steven Spielberg. 2017, 116 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Steven Spielberg. 2017, 116 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "origem": "grade da casa",
+   "id": "grade-62cef5253a",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Agora seremos felizes",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Meet Me in St. Louis. Direção de Vincente Minnelli. EUA, 1944, 113 min. Mostra: Incontornáveis.",
+   "sinopse_en": "Original title: Meet Me in St. Louis. Directed by Vincente Minnelli. United States, 1944, 113 min. Series: Incontornáveis.",
+   "sinopse_es": "Título original: Meet Me in St. Louis. Dirección de Vincente Minnelli. Estados Unidos, 1944, 113 min. Ciclo: Incontornáveis.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-a146f15167",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Boxe por amor",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "15:50"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Battling Butler. Direção de Buster Keaton. EUA, 1926, 77 min. Mostra: Aconteceu 100 anos atrás.",
+   "sinopse_en": "Original title: Battling Butler. Directed by Buster Keaton. United States, 1926, 77 min. Series: Aconteceu 100 anos atrás.",
+   "sinopse_es": "Título original: Battling Butler. Dirección de Buster Keaton. Estados Unidos, 1926, 77 min. Ciclo: Aconteceu 100 anos atrás.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-c5164df363",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Cine Magma: 6 filmes",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 6 filmes: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Mostra: Cine Magma. Conversa com Hermano Callou, Lucas Honorato e Maria Bogado.",
+   "sinopse_en": "A programme of 6 films: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Series: Cine Magma.",
+   "sinopse_es": "Sesión con 6 películas: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Ciclo: Cine Magma.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-34e6a19ca5",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Custom",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:15"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Tiago Teixeira. Reino Unido, 2024, 76 min. Sessão especial. Sessão com presença do diretor.",
+   "sinopse_en": "Directed by Tiago Teixeira. United Kingdom, 2024, 76 min. Special screening.",
+   "sinopse_es": "Dirección de Tiago Teixeira. Reino Unido, 2024, 76 min. Sesión especial.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-c611c6cd69",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Dr. Fantástico",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb. Direção de Stanley Kubrick. Reino Unido, 1964, 95 min. Mostra: Cineclube Odeon-CineHistória. Debate com Vicente Gil (História/UFRJ).",
+   "sinopse_en": "Original title: Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb. Directed by Stanley Kubrick. United Kingdom, 1964, 95 min. Series: Cineclube Odeon-CineHistória.",
+   "sinopse_es": "Título original: Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb. Dirección de Stanley Kubrick. Reino Unido, 1964, 95 min. Ciclo: Cineclube Odeon-CineHistória.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-8e0027a566",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Fúria estilhaçada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "16:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Broken Rage. Direção de Takeshi Kitano. Japão, 2024, 62 min. Mostra: Inéditos contemporâneos.",
+   "sinopse_en": "Original title: Broken Rage. Directed by Takeshi Kitano. Japan, 2024, 62 min. Series: Inéditos contemporâneos.",
+   "sinopse_es": "Título original: Broken Rage. Dirección de Takeshi Kitano. Japón, 2024, 62 min. Ciclo: Inéditos contemporâneos.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-2fc448b4b0",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "O expresso Maine Ocean",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "17:40"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Maine Ocean. Direção de Jacques Rozier. França, 1986, 136 min. Mostra: Centenário Jacques Rozier.",
+   "sinopse_en": "Original title: Maine Ocean. Directed by Jacques Rozier. France, 1986, 136 min. Series: Centenário Jacques Rozier.",
+   "sinopse_es": "Título original: Maine Ocean. Dirección de Jacques Rozier. Francia, 1986, 136 min. Ciclo: Centenário Jacques Rozier.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-9eb7fd94d6",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Os náufragos da Ilha da Tartaruga",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Les Naufragés de l’île de la Tortue. Direção de Jacques Rozier. França, 1976, 145 min. Mostra: Centenário Jacques Rozier.",
+   "sinopse_en": "Original title: Les Naufragés de l’île de la Tortue. Directed by Jacques Rozier. France, 1976, 145 min. Series: Centenário Jacques Rozier.",
+   "sinopse_es": "Título original: Les Naufragés de l’île de la Tortue. Dirección de Jacques Rozier. Francia, 1976, 145 min. Ciclo: Centenário Jacques Rozier.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-2d4dec3c6c",
+   "faixa": "nao_informado",
    "status": "conferido"
   }
  ]

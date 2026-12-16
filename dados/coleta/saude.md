@@ -2,15 +2,15 @@
 
 ## Ronda das fontes
 
-- Feita em: 2026-12-16 15:57 UTC
-- Lidas com datas: **59** de 98 visitadas
-- não respondeu: 19
+- Feita em: 2026-12-16 19:21 UTC
+- Lidas com datas: **66** de 98 visitadas
+- não respondeu: 13
 - coletada, mas sem datas à vista: 12
-- recusou a visita: 8
+- recusou a visita: 7
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 6859 sessões de cinema
+- Ingresso.com: 6705 sessões de cinema
 - Sympla: 1000 eventos no Rio
 - Fever: 56 eventos no Rio
 

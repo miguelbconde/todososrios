@@ -283,12 +283,22 @@
     "automatico": true
    },
    {
+    "id": "grade-34e8ca4697",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
     "automatico": true
    }
   ],
   "2027-01-07": [
+   {
+    "id": "grade-b0b665d02f",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
    {
     "id": "f-30327b9bf9",
     "porque": "Em Centro.",
@@ -372,6 +382,11 @@
   ],
   "2027-01-13": [
    {
+    "id": "grade-2748d0fc48",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-10fb0dcf98",
     "porque": "Em Copacabana.",
     "automatico": true
@@ -451,6 +466,11 @@
    }
   ],
   "2027-01-18": [
+   {
+    "id": "grade-24c595ff8f",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
    {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
@@ -544,17 +564,22 @@
     "automatico": true
    },
    {
-    "id": "f-6dad32d7c9",
-    "porque": "Em Madureira.",
+    "id": "grade-937750f28b",
+    "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-6dad32d7c9",
+    "porque": "Em Madureira.",
     "automatico": true
    }
   ],
   "2027-01-25": [
+   {
+    "id": "grade-887e90a5ee",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
    {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
@@ -641,8 +666,8 @@
     "automatico": true
    },
    {
-    "id": "f-b30685889c",
-    "porque": "Em Realengo.",
+    "id": "grade-29efd6285c",
+    "porque": "De graça, em Centro.",
     "automatico": true
    }
   ],
@@ -653,13 +678,13 @@
     "automatico": true
    },
    {
-    "id": "f-6a63990a1f",
-    "porque": "Em Bangu.",
+    "id": "grade-7f6a71ea58",
+    "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-6a63990a1f",
+    "porque": "Em Bangu.",
     "automatico": true
    }
   ],
@@ -677,10 +702,24 @@
     "automatico": true
    }
   ],
+  "2027-02-03": [
+   {
+    "id": "grade-26b2e009fe",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   }
+  ],
   "2027-02-04": [
    {
     "id": "f-a92a19f25d",
     "porque": "Em Cinelândia.",
+    "automatico": true
+   }
+  ],
+  "2027-02-05": [
+   {
+    "id": "grade-cfbd435efa",
+    "porque": "De graça, em Centro.",
     "automatico": true
    }
   ],
@@ -768,7 +807,9 @@
   "2027-01-31",
   "2027-02-01",
   "2027-02-02",
+  "2027-02-03",
   "2027-02-04",
+  "2027-02-05",
   "2027-02-12"
  ]
 }
