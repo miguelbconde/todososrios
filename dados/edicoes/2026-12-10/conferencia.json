@@ -113,14 +113,6 @@
    "resolucao": ""
   },
   {
-   "titulo": "Novo Quinteto: Radamés Gnattali e Oscar Bolão – Festival Radamés Gnattali 120 anos",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
-   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
-   "id": "f-f9d32e3634"
-  },
-  {
    "titulo": "Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID",
    "campo": "sinopse",
    "veredito": "diverge",
@@ -135,6 +127,14 @@
    "detalhe": "A sinopse afirmava algo que a fonte não diz.",
    "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
    "id": "f-ab15d40606"
+  },
+  {
+   "titulo": "Andrezão do Cacique",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
+   "id": "f-25e6d54419"
   },
   {
    "id": "f-dfa1349655",
@@ -375,14 +375,6 @@
    "veredito": "diverge",
    "detalhe": "Conferente: 'Concertos de Natal' não está na fonte; preço nulo; 'hora do almoço' é dedução.",
    "resolucao": "Corrigido: título da série, preço 0 e sinopse só com a hora."
-  },
-  {
-   "id": "f-0ce455af49",
-   "titulo": "O Auto da Compadecida 2 (sessão na biblioteca, Ilha do Governador)",
-   "campo": "endereco",
-   "veredito": "nao_encontrado",
-   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
-   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
   },
   {
    "id": "f-e0b397fe73",

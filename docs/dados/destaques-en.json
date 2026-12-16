@@ -1,51 +1,9 @@
 {
- "atualizado_em": "2026-12-15T23:49-03:00",
+ "atualizado_em": "2026-12-16T00:32-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-15",
-   "hora": "18:00",
-   "titulo": "Candlelight na Esplanada – Concertos na Enseada, edição de Natal",
-   "local": "Centro Cultural FGV",
-   "bairro": "Botafogo",
-   "porque": "A free, open-air candlelight concert on the FGV esplanade in Botafogo.",
-   "gratis": true,
-   "na_rua": true,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-5353a763c7&dia=2026-12-15"
-  },
-  {
-   "data": "2026-12-15",
-   "hora": "20:00",
-   "titulo": "Terças no Ipanema: Sandra Pêra",
-   "local": "Teatro Municipal Ipanema Rubens Corrêa",
-   "bairro": "Ipanema",
-   "porque": "Sandra Pêra on a municipal stage in Ipanema, in the Tuesday series.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2407d306e6&dia=2026-12-15"
-  },
-  {
-   "data": "2026-12-15",
-   "hora": "20:00",
-   "titulo": "Margaridas",
-   "local": "Teatro Poeira",
-   "bairro": "Botafogo",
-   "porque": "A play by Cecília Ripoll that spans 200 years of education, from 1916 to 2116.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=2026-11-19-150&dia=2026-12-15"
-  },
   {
    "data": "2026-12-16",
    "hora": "18:00",
@@ -303,6 +261,20 @@
   },
   {
    "data": "2026-12-22",
+   "hora": "18:00",
+   "titulo": "Resenha Délcio Luiz",
+   "local": "Beco do Rato",
+   "bairro": "Lapa",
+   "porque": "Low-priced, in Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-25c9de2d70&dia=2026-12-22"
+  },
+  {
+   "data": "2026-12-22",
    "hora": "19:00",
    "titulo": "O Quebra-Nozes",
    "local": "Theatro Municipal do Rio de Janeiro",
@@ -330,20 +302,6 @@
    "pagina": "https://todososrios.com.br/en/#evento=f-783a4cae0e&dia=2026-12-22"
   },
   {
-   "data": "2026-12-22",
-   "hora": "20:00",
-   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
-   "local": "Beco das Garrafas – Little Club",
-   "bairro": "Copacabana",
-   "porque": "In Copacabana.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-368d6eb05e&dia=2026-12-22"
-  },
-  {
    "data": "2026-12-23",
    "hora": "17:00",
    "titulo": "O Quebra-Nozes – versão de Thiago Soares",
@@ -360,6 +318,20 @@
   {
    "data": "2026-12-23",
    "hora": "19:00",
+   "titulo": "Revelação no Bar da Lapa",
+   "local": "Bar da Lapa",
+   "bairro": "Lapa",
+   "porque": "In Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-0b9491a0cf&dia=2026-12-23"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "19:00",
    "titulo": "O Quebra-Nozes",
    "local": "Theatro Municipal do Rio de Janeiro",
    "bairro": "Centro (Cinelândia)",
@@ -372,18 +344,32 @@
    "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-23"
   },
   {
-   "data": "2026-12-23",
-   "hora": "21:00",
-   "titulo": "Dilma Oliveira",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "bairro": "Copacabana",
-   "porque": "In Copacabana.",
+   "data": "2026-12-25",
+   "hora": "16:00",
+   "titulo": "Samba do Senado: edição de Natal",
+   "local": "Praça Tiradentes",
+   "bairro": "Centro",
+   "porque": "Low-priced, in Centro.",
+   "gratis": false,
+   "na_rua": true,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-1815e1c01a&dia=2026-12-25"
+  },
+  {
+   "data": "2026-12-25",
+   "hora": "16:00",
+   "titulo": "Pagode do Biro: edição de Natal",
+   "local": "Sindicato dos Fumageiros",
+   "bairro": "Tijuca",
+   "porque": "Low-priced, in Tijuca.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-f816fad6ae&dia=2026-12-23"
+   "pagina": "https://todososrios.com.br/en/#evento=f-1c8bc55de7&dia=2026-12-25"
   },
   {
    "data": "2026-12-25",
@@ -398,34 +384,6 @@
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-25"
-  },
-  {
-   "data": "2026-12-25",
-   "hora": "20:00",
-   "titulo": "A Vida Passou por Aqui",
-   "local": "Teatro Fashion Mall",
-   "bairro": "São Conrado",
-   "porque": "In São Conrado.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-0405b8de0e&dia=2026-12-25"
-  },
-  {
-   "data": "2026-12-25",
-   "hora": "21:00",
-   "titulo": "Yumi Park – Alma de Artista",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "bairro": "Copacabana",
-   "porque": "In Copacabana.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-628411cc66&dia=2026-12-25"
   },
   {
    "data": "2026-12-26",
@@ -465,8 +423,8 @@
    "gratis": false,
    "na_rua": true,
    "areas": [
-    "Festas & Feiras",
-    "Música"
+    "Música",
+    "Festas & Feiras"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-2b386e182f&dia=2026-12-26"
   },
@@ -486,6 +444,20 @@
   },
   {
    "data": "2026-12-27",
+   "hora": "15:00",
+   "titulo": "Pré do Revela: Revelação, BokaLoka e Alvorada",
+   "local": "Quintal da Lapa",
+   "bairro": "Lapa",
+   "porque": "Low-priced, in Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-594b0671fd&dia=2026-12-27"
+  },
+  {
+   "data": "2026-12-27",
    "hora": "17:00",
    "titulo": "O Quebra-Nozes",
    "local": "Theatro Municipal do Rio de Janeiro",
@@ -497,20 +469,6 @@
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-27"
-  },
-  {
-   "data": "2026-12-27",
-   "hora": "20:00",
-   "titulo": "Elba Ramalho e Geraldo Azevedo",
-   "local": "Brava Arena Jockey",
-   "bairro": "Gávea",
-   "porque": "In Gávea.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-3f48af07d4&dia=2026-12-27"
   },
   {
    "data": "2026-12-28",
@@ -528,6 +486,20 @@
   },
   {
    "data": "2026-12-28",
+   "hora": "19:00",
+   "titulo": "Samba do Rico no Bar da Lapa",
+   "local": "Bar da Lapa",
+   "bairro": "Lapa",
+   "porque": "Low-priced, in Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-acbd30f8cb&dia=2026-12-28"
+  },
+  {
+   "data": "2026-12-28",
    "hora": "19:30",
    "titulo": "Yayá do Cavaco: De Raiz em Flor",
    "local": "Teatro Rival Petrobras",
@@ -541,9 +513,9 @@
    "pagina": "https://todososrios.com.br/en/#evento=f-e05e6a72a2&dia=2026-12-28"
   },
   {
-   "data": "2026-12-28",
+   "data": "2026-12-29",
    "hora": "20:00",
-   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
+   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
    "local": "Beco das Garrafas – Little Club",
    "bairro": "Copacabana",
    "porque": "In Copacabana.",
@@ -552,7 +524,35 @@
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-153694e465&dia=2026-12-28"
+   "pagina": "https://todososrios.com.br/en/#evento=f-368d6eb05e&dia=2026-12-29"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "21:00",
+   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "bairro": "Copacabana",
+   "porque": "In Copacabana.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-a8d323e860&dia=2026-12-29"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "21:30",
+   "titulo": "Pedro Menezes",
+   "local": "Carioca da Gema",
+   "bairro": "Lapa",
+   "porque": "In Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-74a44fe294&dia=2026-12-29"
   }
  ]
 }

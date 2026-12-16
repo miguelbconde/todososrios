@@ -1,11 +1,11 @@
 {
  "edicao": {
   "id": "2026-12-10",
-  "inicio": "2026-12-15",
-  "fim": "2027-02-13",
-  "titulo": "Programação de hoje até 13 de fevereiro de 2027"
+  "inicio": "2026-12-16",
+  "fim": "2027-02-14",
+  "titulo": "Programação de hoje até 14 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-15T23:49-03:00",
+ "atualizado_em": "2026-12-16T00:32-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -1946,600 +1946,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "O Auto da Compadecida 2 (sessão na biblioteca, Ilha do Governador)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Sesc Cocotá – Biblioteca Euclides da Cunha",
-   "endereco": "Biblioteca Municipal Euclides da Cunha, Cocotá (Ilha do Governador)",
-   "bairro": "Cocotá (Ilha do Governador)",
-   "regiao": "Zona Norte",
-   "sinopse": "Exibição gratuita do filme em que, 20 anos depois, João Grilo volta a Taperoá para reencontrar o amigo Chicó.",
-   "fonte": "Sesc RJ (programação oficial)",
-   "link": "https://cultura.sescrio.org.br/programacao/o-auto-da-compadecida-2",
-   "id": "f-0ce455af49",
-   "entrou_em": "2026-12-03",
-   "sinopse_en": "Free screening of the film in which, 20 years later, João Grilo returns to Taperoá to meet his friend Chicó again.",
-   "sinopse_es": "Exhibición gratuita de la película en la que, 20 años después, João Grilo vuelve a Taperoá para reencontrar a su amigo Chicó.",
-   "faixa": "gratis",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "\"Meu Tio, o Iauaretê\", por Cacá Carvalho – Teatro na ABL",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Academia Brasileira de Letras (ABL)",
-   "endereco": "Av. Presidente Wilson, 203",
-   "bairro": "Centro (Castelo)",
-   "regiao": "Centro",
-   "sinopse": "O ator Cacá Carvalho apresenta \"Meu Tio, o Iauaretê\" na série Teatro na ABL, na Academia Brasileira de Letras.",
-   "fonte": "Site da ABL (ronda de 09/12)",
-   "link": "https://academia.org.br/eventos",
-   "id": "f-ebb3943ca3",
-   "entrou_em": "2026-12-10",
-   "sinopse_en": "Actor Cacá Carvalho performs \"Meu Tio, o Iauaretê\" in the Teatro na ABL series at the Brazilian Academy of Letters.",
-   "sinopse_es": "El actor Cacá Carvalho presenta \"Meu Tio, o Iauaretê\" en la serie Teatro na ABL, en la Academia Brasileña de Letras.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "Entrada franca",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": true,
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Candlelight na Esplanada – Concertos na Enseada, edição de Natal",
-   "areas": [
-    "Música"
-   ],
-   "local": "Centro Cultural FGV",
-   "endereco": "Praia de Botafogo, 186",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Concerto da série Candlelight na esplanada do Centro Cultural FGV, em Botafogo, dentro da edição de Natal da série Concertos na Enseada, com entrada franca.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-12-15",
-   "id": "f-5353a763c7",
-   "entrou_em": "2026-11-29",
-   "sinopse_en": "A Candlelight series concert on the esplanade of Centro Cultural FGV, in Botafogo, part of the Christmas edition of the Concertos na Enseada series, with free admission.",
-   "sinopse_es": "Concierto de la serie Candlelight en la explanada del Centro Cultural FGV, en Botafogo, dentro de la edición navideña de la serie Concertos na Enseada, con entrada libre.",
-   "faixa": "gratis",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "18:30"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "18:30"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Justiça em Cena: A Alma Imoral",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Centro Cultural do Poder Judiciário – Auditório Desembargador Antonio Carlos Amorim",
-   "endereco": "Avenida Erasmo Braga",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "O projeto Justiça em Cena apresenta \"A Alma Imoral\" no auditório do Centro Cultural do Poder Judiciário, no Centro, em duas noites.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/justica-em-cena-apresenta-a-alma-imoral/3673751",
-   "id": "f-e97ba95fb6",
-   "entrou_em": "2026-12-07",
-   "sinopse_en": "The Justiça em Cena project presents \"A Alma Imoral\" in the auditorium of the Centro Cultural do Poder Judiciário, downtown, on two evenings.",
-   "sinopse_es": "El proyecto Justiça em Cena presenta \"A Alma Imoral\" en el auditorio del Centro Cultural do Poder Judiciário, en el Centro, en dos noches.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "Grátis (ingressos distribuídos a partir das 16h)",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Favela Orquestra: O samba que elas fazem",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Casa de Cultura Laura Alvim",
-   "endereco": "Av. Vieira Souto, 176",
-   "bairro": "Ipanema",
-   "regiao": "Zona Sul",
-   "sinopse": "A Favela Orquestra, regida por Jeferson Souza, com o Coro Juvenil do Rio de Janeiro, celebra as mulheres e o samba com músicas de Aldir Blanc, Paulinho da Viola, Chico Buarque e Dona Ivone, entre outros.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-12-15",
-   "id": "f-30451acfe4",
-   "entrou_em": "2026-12-14",
-   "sinopse_en": "The Favela Orquestra, conducted by Jeferson Souza, with the Coro Juvenil do Rio de Janeiro, celebrates women and samba with music by Aldir Blanc, Paulinho da Viola, Chico Buarque and Dona Ivone, among others.",
-   "sinopse_es": "La Favela Orquestra, dirigida por Jeferson Souza, con el Coro Juvenil do Rio de Janeiro, celebra a las mujeres y el samba con músicas de Aldir Blanc, Paulinho da Viola, Chico Buarque y Dona Ivone, entre otros.",
-   "faixa": "gratis",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Mafalda Minnozzi – Voci di Donne",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Istituto Italiano di Cultura do Rio de Janeiro",
-   "endereco": "Avenida Presidente Antônio Carlos, 40",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Mafalda Minnozzi homenageia grandes divas da música no show \"Voci di Donne\", no Instituto Italiano de Cultura.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/mafalda-minnozzi-voci-di-donne-uma-homenagem-as-grandes-divas-da-musica/3664963",
-   "id": "f-50f15bb931",
-   "entrou_em": "2026-11-25",
-   "sinopse_en": "Mafalda Minnozzi pays tribute to great divas of music in the show \"Voci di Donne\", at the Italian Cultural Institute.",
-   "sinopse_es": "Mafalda Minnozzi homenajea a grandes divas de la música en el show \"Voci di Donne\", en el Instituto Italiano de Cultura.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Fausto Fawcett",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Sesc Tijuca",
-   "endereco": "Rua Barão de Mesquita, 539",
-   "bairro": "Tijuca",
-   "regiao": "Zona Norte",
-   "sinopse": "Espetáculo musical e visual de Fausto Fawcett, com sucessos como \"Santa Clara Poltergeist\", \"Rio 40 Graus\" e \"Katia Flávia\" e músicas inéditas do álbum \"Favelost\".",
-   "fonte": "Ingresso.com (venda oficial)",
-   "link": "https://www.ingresso.com/espetaculos/fausto-fawcett",
-   "id": "f-7bef1eafa6",
-   "entrou_em": "2026-12-03",
-   "sinopse_en": "Musical and visual show by Fausto Fawcett, with hits such as \"Santa Clara Poltergeist\", \"Rio 40 Graus\" and \"Katia Flávia\" and unreleased songs from the album \"Favelost\".",
-   "sinopse_es": "Espectáculo musical y visual de Fausto Fawcett, con éxitos como \"Santa Clara Poltergeist\", \"Rio 40 Graus\" y \"Katia Flávia\" y canciones inéditas del álbum \"Favelost\".",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Lançamento: Guerra – II, de Beatriz Bracher",
-   "local": "Livraria da Travessa – Ipanema",
-   "endereco": "Rua Visconde de Pirajá, 572",
-   "bairro": "Ipanema",
-   "regiao": "Zona Sul",
-   "fonte": "Site da Livraria da Travessa (ronda de 09/12)",
-   "link": "https://www.travessa.com.br/eventos",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "sinopse": "Beatriz Bracher autografa \"Guerra – II: Ofensiva aliada, março de 1866 a janeiro de 1869\", segundo romance de uma trilogia cujo primeiro volume vai da ofensiva paraguaia de 1864 à reação aliada.",
-   "id": "f-eb42943bec",
-   "entrou_em": "2026-12-10",
-   "sinopse_en": "Beatriz Bracher signs \"Guerra – II: Ofensiva aliada, março de 1866 a janeiro de 1869\", the second novel of a trilogy whose first volume runs from the Paraguayan offensive of 1864 to the Allied reaction.",
-   "sinopse_es": "Beatriz Bracher firma \"Guerra – II: Ofensiva aliada, março de 1866 a janeiro de 1869\", segunda novela de una trilogía cuyo primer volumen va de la ofensiva paraguaya de 1864 a la reacción aliada.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Novo Quinteto: Radamés Gnattali e Oscar Bolão – Festival Radamés Gnattali 120 anos",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Casa do Choro",
-   "endereco": "Rua da Carioca, 38",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "O Novo Quinteto toca na Casa do Choro, num programa com os nomes de Radamés Gnattali e Oscar Bolão, dentro do Festival Radamés Gnattali 120 anos.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/novo-quinteto-radames-gnattali-e-oscar-bolao-festival-radames-gnattali-120-anos-casa-do-choro/3664544",
-   "id": "f-f9d32e3634",
-   "entrou_em": "2026-11-24",
-   "sinopse_en": "Novo Quinteto plays at Casa do Choro, in a program bearing the names of Radamés Gnattali and Oscar Bolão, as part of the Festival Radamés Gnattali 120 anos.",
-   "sinopse_es": "El Novo Quinteto toca en la Casa do Choro, en un programa con los nombres de Radamés Gnattali y Oscar Bolão, dentro del Festival Radamés Gnattali 120 anos.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "19:30"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Rennan Ribeiro",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "O sambista Rennan Ribeiro canta sucessos de Fundo de Quintal, Jorge Aragão, Zeca Pagodinho, Xande, Djavan e outros nomes do samba.",
-   "fonte": "Site do Carioca da Gema",
-   "link": "https://www.barcariocadagema.com.br/shows",
-   "id": "f-c10c0b85d9",
-   "entrou_em": "2026-12-14",
-   "sinopse_en": "Samba singer Rennan Ribeiro performs hits by Fundo de Quintal, Jorge Aragão, Zeca Pagodinho, Xande, Djavan and other names of samba.",
-   "sinopse_es": "El sambista Rennan Ribeiro canta éxitos de Fundo de Quintal, Jorge Aragão, Zeca Pagodinho, Xande, Djavan y otros nombres del samba.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Margaridas",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Poeira",
-   "endereco": "Rua São João Batista, 104",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:00"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "10 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Com texto de Cecília Ripoll e direção de Natasha Corbelino, a peça percorre 200 anos de educação, de 1916 a um futuro imaginado em 2116.",
-   "fonte": "Site do Teatro Poeira (ronda de 19/11)",
-   "link": "https://www.teatropoeira.com.br/margaridas",
-   "id": "2026-11-19-150",
-   "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-26",
-   "sinopse_en": "Written by Cecília Ripoll and directed by Natasha Corbelino, the play spans 200 years of education, from 1916 to an imagined future in 2116.",
-   "sinopse_es": "Con texto de Cecília Ripoll y dirección de Natasha Corbelino, la obra recorre 200 años de educación, de 1916 a un futuro imaginado en 2116.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Terças no Ipanema: Sandra Pêra",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Municipal Ipanema Rubens Corrêa",
-   "endereco": "Rua Prudente de Morais, 824",
-   "bairro": "Ipanema",
-   "regiao": "Zona Sul",
-   "sinopse": "Sandra Pêra na série Terças no Ipanema, do Teatro Municipal Ipanema Rubens Corrêa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/130587",
-   "id": "f-2407d306e6",
-   "entrou_em": "2026-11-24",
-   "sinopse_en": "Sandra Pêra in the Terças no Ipanema series at Teatro Municipal Ipanema Rubens Corrêa.",
-   "sinopse_es": "Sandra Pêra en la serie Terças no Ipanema, del Teatro Municipal Ipanema Rubens Corrêa.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
-   "preco_min": 40,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Little Club",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Flávia Dantas e Bernardo Dantas tocam na série Carioquinha, às terças, no Little Club do Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "id": "f-368d6eb05e",
-   "entrou_em": "2026-11-26",
-   "sinopse_en": "Flávia Dantas and Bernardo Dantas play in the Carioquinha series, on Tuesdays, at Little Club in Beco das Garrafas, Copacabana.",
-   "sinopse_es": "Flávia Dantas y Bernardo Dantas tocan en la serie Carioquinha, los martes, en el Little Club del Beco das Garrafas, en Copacabana.",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Primeira Pessoa",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Municipal Café Pequeno",
-   "endereco": "Av. Ataulfo de Paiva, 269",
-   "bairro": "Leblon",
-   "regiao": "Zona Sul",
-   "sinopse": "\"Primeira Pessoa\" em cartaz no Teatro Municipal Café Pequeno, no Leblon, de 1º a 16 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/130051",
-   "id": "f-abe3a23c33",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25",
-   "sinopse_en": "\"Primeira Pessoa\" runs at Teatro Municipal Café Pequeno, in Leblon, from December 1 to 16.",
-   "sinopse_es": "\"Primeira Pessoa\" en cartel en el Teatro Municipal Café Pequeno, en Leblon, del 1 al 16 de diciembre.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-16",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "As Coisas que me Tiram o Sono",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Poeira",
-   "endereco": "Rua São João Batista, 104",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "\"As Coisas que me Tiram o Sono\" em cartaz no Teatro Poeira, em Botafogo, até 16 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/128599",
-   "id": "f-cad0eb95eb",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25",
-   "sinopse_en": "\"As Coisas que me Tiram o Sono\" runs at Teatro Poeira, in Botafogo, until December 16.",
-   "sinopse_es": "\"As Coisas que me Tiram o Sono\" en cartel en el Teatro Poeira, en Botafogo, hasta el 16 de diciembre.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Marcos Ariel apresenta o show \"Rio Bossa Nova\" às terças no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "id": "f-a8d323e860",
-   "entrou_em": "2026-11-26",
-   "sinopse_en": "Marcos Ariel presents the show \"Rio Bossa Nova\" on Tuesdays at Bottle's Bar, at Beco das Garrafas, in Copacabana.",
-   "sinopse_es": "Marcos Ariel presenta el espectáculo \"Rio Bossa Nova\" los martes en el Bottle's Bar, en el Beco das Garrafas, en Copacabana.",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2026-12-16",
      "hora": "12:30"
     }
@@ -2654,6 +2060,116 @@
    "sinopse_en": "December run of the play \"Embarcação Perdue\" at Teatro Gláucio Gill, in Copacabana, on Wednesdays, with two shows a night.",
    "sinopse_es": "Temporada de diciembre del espectáculo \"Embarcação Perdue\" en el Teatro Gláucio Gill, en Copacabana, los miércoles, con dos funciones por noche.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Justiça em Cena: A Alma Imoral",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Centro Cultural do Poder Judiciário – Auditório Desembargador Antonio Carlos Amorim",
+   "endereco": "Avenida Erasmo Braga",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O projeto Justiça em Cena apresenta \"A Alma Imoral\" no auditório do Centro Cultural do Poder Judiciário, no Centro, em duas noites.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/justica-em-cena-apresenta-a-alma-imoral/3673751",
+   "id": "f-e97ba95fb6",
+   "entrou_em": "2026-12-07",
+   "sinopse_en": "The Justiça em Cena project presents \"A Alma Imoral\" in the auditorium of the Centro Cultural do Poder Judiciário, downtown, on two evenings.",
+   "sinopse_es": "El proyecto Justiça em Cena presenta \"A Alma Imoral\" en el auditorio del Centro Cultural do Poder Judiciário, en el Centro, en dos noches.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66,00 (na Sympla)",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Revelação no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Revelação no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517",
+   "id": "f-0b9491a0cf",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Revelação at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con Revelação en Bar da Lapa.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Gilson Peranzzetta: 80 anos de vida e 70 de carreira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa do Choro",
+   "endereco": "Rua da Carioca, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de Gilson Peranzzetta, em celebração dos seus 80 anos de vida e 70 de carreira, na Casa do Choro, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/gilson-peranzzetta-80-anos-de-vida-e-70-anos-de-carreira-casa-do-choro/3654779",
+   "id": "f-1e53d20b36",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Concert by Gilson Peranzzetta, celebrating his 80th birthday and 70 years on stage, at Casa do Choro, Centro.",
+   "sinopse_es": "Concierto de Gilson Peranzzetta, que celebra sus 80 años de vida y 70 de carrera, en Casa do Choro, Centro.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -2882,6 +2398,76 @@
    "status": "conferido"
   },
   {
+   "titulo": "Margaridas",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Poeira",
+   "endereco": "Rua São João Batista, 104",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Com texto de Cecília Ripoll e direção de Natasha Corbelino, a peça percorre 200 anos de educação, de 1916 a um futuro imaginado em 2116.",
+   "fonte": "Site do Teatro Poeira (ronda de 19/11)",
+   "link": "https://www.teatropoeira.com.br/margaridas",
+   "id": "2026-11-19-150",
+   "entrou_em": "2026-11-19",
+   "atualizado_em": "2026-11-26",
+   "sinopse_en": "Written by Cecília Ripoll and directed by Natasha Corbelino, the play spans 200 years of education, from 1916 to an imagined future in 2116.",
+   "sinopse_es": "Con texto de Cecília Ripoll y dirección de Natasha Corbelino, la obra recorre 200 años de educación, de 1916 a un futuro imaginado en 2116.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Roda de Samba Aos Novos Compositores",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com novos compositores no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-aos-novos-compositores/3682097",
+   "id": "f-70a2093ad5",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with new songwriters at Beco do Rato, Lapa.",
+   "sinopse_es": "Rueda de samba con nuevos compositores en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -2914,6 +2500,78 @@
    "sinopse_en": "A production by the Primeira Igreja Batista de Copacabana: in a workshop, a craftsman and his son make wooden puppets, until a rebel doll convinces the others to drown out the master's voice.",
    "sinopse_es": "Montaje de la Primera Iglesia Bautista de Copacabana: en un taller, un artesano y su hijo crean muñecos de madera, hasta que una muñeca rebelde convence a los demás de acallar la voz del maestro.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Primeira Pessoa",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "\"Primeira Pessoa\" em cartaz no Teatro Municipal Café Pequeno, no Leblon, de 1º a 16 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130051",
+   "id": "f-abe3a23c33",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-25",
+   "sinopse_en": "\"Primeira Pessoa\" runs at Teatro Municipal Café Pequeno, in Leblon, from December 1 to 16.",
+   "sinopse_es": "\"Primeira Pessoa\" en cartel en el Teatro Municipal Café Pequeno, en Leblon, del 1 al 16 de diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "As Coisas que me Tiram o Sono",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Poeira",
+   "endereco": "Rua São João Batista, 104",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "\"As Coisas que me Tiram o Sono\" em cartaz no Teatro Poeira, em Botafogo, até 16 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128599",
+   "id": "f-cad0eb95eb",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-25",
+   "sinopse_en": "\"As Coisas que me Tiram o Sono\" runs at Teatro Poeira, in Botafogo, until December 16.",
+   "sinopse_es": "\"As Coisas que me Tiram o Sono\" en cartel en el Teatro Poeira, en Botafogo, hasta el 16 de diciembre.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -3048,6 +2706,41 @@
     {
      "data": "2026-12-17",
      "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Todo Menino É um Rei: gravação do audiovisual de Rhuanzinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de pagode com Rhuanzinho, que grava o seu audiovisual \"Todo Menino É um Rei\", na Batuq Casa de Samba, na Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/todo-menino-e-um-rei-gravacao-do-audiovisual-do-rhuanzinho-na-batuq/3646199",
+   "id": "f-64dcb67369",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Rhuanzinho, who records his live video \"Todo Menino É um Rei\", at Batuq Casa de Samba, Penha.",
+   "sinopse_es": "Show de pagode con Rhuanzinho, que graba su audiovisual \"Todo Menino É um Rei\", en Batuq Casa de Samba, Penha.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "17:00"
     },
     {
      "data": "2026-12-18",
@@ -3169,6 +2862,76 @@
    "sessoes": [
     {
      "data": "2026-12-17",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Encontros Casuais",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o projeto Encontros Casuais no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/encontros-casuais-17-12/3671681",
+   "id": "f-f369699a0f",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with the series Encontros Casuais at Beco do Rato, Lapa.",
+   "sinopse_es": "Rueda de samba con el proyecto Encontros Casuais en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Roda do Gallo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Restaurante Sobrenatural",
+   "endereco": "Rua Almirante Alexandrino, 432, Largo dos Guimarães",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com a Roda do Gallo, na última edição do ano, no Restaurante Sobrenatural, em Santa Teresa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-do-gallo-17-12-ultima-do-ano/3680022",
+   "id": "f-eb7eac5a78",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Roda do Gallo, in its last edition of the year, at Restaurante Sobrenatural, Santa Teresa.",
+   "sinopse_es": "Rueda de samba con la Roda do Gallo, en su última edición del año, en Restaurante Sobrenatural, Santa Teresa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
      "hora": "19:00"
     },
     {
@@ -3265,6 +3028,41 @@
     {
      "data": "2026-12-17",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Quintas Intenções: Quintal da Magia",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Quintal da Magia na Casa Savana, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/quintas-intencoes-quintal-da-magia/3670145",
+   "id": "f-197d38f843",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Quintal da Magia at Casa Savana, Centro.",
+   "sinopse_es": "Show de pagode con Quintal da Magia en Casa Savana, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
     },
     {
      "data": "2026-12-18",
@@ -3309,6 +3107,41 @@
    "sinopse_en": "\"O Sonho de Ícaro\" runs at Teatro Firjan SESI Centro until December 20.",
    "sinopse_es": "\"O Sonho de Ícaro\" en cartel en el Teatro Firjan SESI Centro hasta el 20 de diciembre.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,00 (na Sympla)",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Quinteto Dolente no Rio Scenarium",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com o Quinteto Dolente no Rio Scenarium, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130721",
+   "id": "f-40fb0645d0",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Quinteto Dolente at Rio Scenarium, Centro.",
+   "sinopse_es": "Show de samba con el Quinteto Dolente en Rio Scenarium, Centro.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -3462,6 +3295,41 @@
    "sinopse_en": "Os Lobos celebrate 60 years in the Quinta Homenagem series at Centro da Música Carioca, in Tijuca.",
    "sinopse_es": "Os Lobos celebran 60 años en la serie Quinta Homenagem del Centro da Música Carioca, en Tijuca.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,00 (na Sympla)",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fundo de Quintal no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Fundo de Quintal no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fundo-de-quintal-no-bar-da-lapa/3668512",
+   "id": "f-cb47f2528a",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Fundo de Quintal at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con Fundo de Quintal en Bar da Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -4019,6 +3887,41 @@
     {
      "data": "2026-12-17",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile do Sexteto Sucupira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "MotoCerva",
+   "endereco": "Rua do Rezende, 16",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Baile com o Sexteto Sucupira na MotoCerva, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-do-sexteto-sucupira-na-motocerva-sideral/3678855",
+   "id": "f-900d8c8329",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Dance party with Sexteto Sucupira at MotoCerva, Lapa.",
+   "sinopse_es": "Baile con el Sexteto Sucupira en MotoCerva, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
     },
     {
      "data": "2026-12-18",
@@ -4151,6 +4054,111 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66,00 (na Sympla)",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Marcos Ozzellin: \"Falando de Amor\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de Marcos Ozzellin, \"Falando de Amor\", no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/marcos-ozzellin-apresenta-falando-de-amor/3656985",
+   "id": "f-ff6c820242",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Concert by Marcos Ozzellin, \"Falando de Amor\", at Vinícius Show Bar, Ipanema.",
+   "sinopse_es": "Concierto de Marcos Ozzellin, \"Falando de Amor\", en Vinícius Show Bar, Ipanema.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Zé Luiz Maia Sexteto Jazz e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de jazz com Zé Luiz Maia Sexteto e convidados no Glorioso Cultural, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/ze-luiz-maia-sexteto-jazz-e-convidados/3662050",
+   "id": "f-d62284033f",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Jazz show with Zé Luiz Maia Sexteto and guests at Glorioso Cultural, Catete.",
+   "sinopse_es": "Show de jazz con Zé Luiz Maia Sexteto y invitados en Glorioso Cultural, Catete.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba de Lei",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Samba de Lei no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/samba-de-lei-1712",
+   "id": "f-0c826eb0d5",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Samba de Lei at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Samba de Lei en Carioca da Gema, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-18",
      "hora": "17:00"
     },
@@ -4200,6 +4208,41 @@
    "sinopse_en": "A string quartet plays Christmas classics, from traditional carols to pop hits, in a candlelit space at Solar de Botafogo. A 60-minute concert.",
    "sinopse_es": "Un cuarteto de cuerdas toca clásicos de Navidad, de las melodías tradicionales a los éxitos pop, en un espacio iluminado por velas, en el Solar de Botafogo. Concierto de 60 minutos.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Terreiro de Crioulo: Veste Branco",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Terreiro de Crioulo, em edição Veste Branco, no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3678076",
+   "id": "f-a3e1714de2",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Terreiro de Crioulo, in an all-white edition, at Quintal da Clementina, Centro.",
+   "sinopse_es": "Rueda de samba con Terreiro de Crioulo, en edición Veste Branco (todos de blanco), en Quintal da Clementina, Centro.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -4348,6 +4391,41 @@
     {
      "data": "2026-12-18",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Projeto Encontros: Pc Macabu convida Davi e Marcelle Motta",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Essência do Samba",
+   "endereco": "Rua Honório, 1258",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com Pc Macabu e os convidados Davi e Marcelle Motta na Essência do Samba, no Cachambi.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/projeto-encontros-pc-macabu-convida-davi-e-marcelle-motta/3682773",
+   "id": "f-12a5a63b8e",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Pc Macabu and guests Davi and Marcelle Motta at Essência do Samba, Cachambi.",
+   "sinopse_es": "Rueda de samba con Pc Macabu y los invitados Davi y Marcelle Motta en Essência do Samba, Cachambi.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
     },
     {
      "data": "2026-12-19",
@@ -4382,6 +4460,76 @@
    "entrou_em": "2026-12-07",
    "sinopse_en": "Three nights honouring Nelson Cavaquinho, 40 years after his death: Carlinhos Vergueiro on Friday (18), Moacyr Luz on Saturday (19) and Grupo Semente with Simone Mazzer on Sunday (20). It also celebrates the theatre's 50th anniversary.",
    "sinopse_es": "Tres noches en homenaje a Nelson Cavaquinho, 40 años después de su muerte: Carlinhos Vergueiro el viernes (18), Moacyr Luz el sábado (19) y el Grupo Semente con Simone Mazzer el domingo (20). También celebra los 50 años del teatro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bem D+ no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Bem D+ no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/bem-d-no-bar-da-lapa/3668513",
+   "id": "f-47f675d201",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Bem D+ at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con Bem D+ en Bar da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Galocantô no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Galocantô no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/galocanto/3682113",
+   "id": "f-5b6736ef4d",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Galocantô at Beco do Rato, Lapa.",
+   "sinopse_es": "Show de samba con Galocantô en Beco do Rato, Lapa.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -4429,31 +4577,32 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
-   "na_rua": false,
+   "na_rua": true,
    "aviso": "",
-   "tipo": "evento",
-   "fonte": "Sympla (extração do Todos os Rios)",
    "titulo": "Palma di Mão: Ramon Ramos e convidados",
    "areas": [
     "Música"
    ],
+   "tipo": "evento",
    "local": "Passeio Público",
-   "endereco": "Passeio Público",
-   "bairro": "Centro",
+   "endereco": "Rua do Passeio",
+   "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Ramon Ramos e convidados comandam a noite Palma di Mão, do Samba do Passeio, no Passeio Público, na Lapa.",
+   "sinopse": "Roda de samba com Ramon Ramos e convidados no Passeio Público, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/palma-di-mao-ramon-ramos-convidados-lapa/3675263",
    "id": "f-92543c7932",
    "entrou_em": "2026-12-07",
-   "sinopse_en": "Ramon Ramos and guests lead the Palma di Mão night, by Samba do Passeio, at the Passeio Público, in Lapa.",
-   "sinopse_es": "Ramon Ramos e invitados encabezan la noche Palma di Mão, del Samba do Passeio, en el Passeio Público, en Lapa.",
-   "faixa": "nao_informado",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Ramon Ramos and guests at Passeio Público, Lapa.",
+   "sinopse_es": "Rueda de samba con Ramon Ramos y invitados en Passeio Público, Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -4500,31 +4649,32 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
-   "tipo": "evento",
    "titulo": "MulheRio do Samba, com Clarisse Grova",
    "areas": [
     "Música"
    ],
+   "tipo": "evento",
    "local": "Glorioso Cultural",
-   "endereco": "Rua do Catete",
+   "endereco": "Rua do Catete, 97",
    "bairro": "Catete",
    "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com o MulheRio do Samba, comandado por Clarisse Grova, no Glorioso Cultural, no Catete.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "sinopse": "Noite \"MulheRio do Samba\", comandada pela cantora Clarisse Grova, no Glorioso Cultural, no Catete.",
    "link": "https://www.sympla.com.br/evento/mulherio-do-samba-comandado-por-clarisse-grova/3670041",
    "id": "f-bdab8de257",
    "entrou_em": "2026-11-30",
-   "sinopse_en": "\"MulheRio do Samba\" night, led by singer Clarisse Grova, at Glorioso Cultural, in Catete.",
-   "sinopse_es": "Noche \"MulheRio do Samba\", conducida por la cantante Clarisse Grova, en el Glorioso Cultural, en Catete.",
-   "faixa": "nao_informado",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Samba circle with MulheRio do Samba, led by Clarisse Grova, at Glorioso Cultural, Catete.",
+   "sinopse_es": "Rueda de samba con MulheRio do Samba, a cargo de Clarisse Grova, en Glorioso Cultural, Catete.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -4731,6 +4881,76 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "A partir de R$ 16,99 (na Sympla)",
+   "preco_min": 16.99,
+   "preco_max": 16.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Jazz do Beco convida Afrojazz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de jazz com Afrojazz, convidado do projeto Jazz do Beco, no Beco da Cultura RJ, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/jazz-do-beco-convida-afrojazz/3681872",
+   "id": "f-3272ad11f1",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Jazz show with Afrojazz, convidado dthe series Jazz do Beco, at Beco da Cultura RJ, Centro.",
+   "sinopse_es": "Show de jazz con Afrojazz, convidado del proyecto Jazz do Beco, en Beco da Cultura RJ, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 77,00 (na Sympla)",
+   "preco_min": 77.0,
+   "preco_max": 77.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fátima Regina: \"Minha Praia é a Bossa\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de bossa nova com Fátima Regina, no show \"Minha Praia é a Bossa\", no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fatima-regina-no-show-minha-praia-e-a-bossa/3651891",
+   "id": "f-37fb847d24",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Bossa nova show with Fátima Regina, in the show \"Minha Praia é a Bossa\", at Vinícius Show Bar, Ipanema.",
+   "sinopse_es": "Show de bossa nova con Fátima Regina, en el show \"Minha Praia é a Bossa\", en Vinícius Show Bar, Ipanema.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -4756,6 +4976,41 @@
    "sinopse_en": "The show \"Minha Kueca Ama Kalcinha\" has a performance at Teatro Cândido Mendes, in Ipanema.",
    "sinopse_es": "El espectáculo \"Minha Kueca Ama Kalcinha\" tiene función en el Teatro Cândido Mendes, en Ipanema.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Xoxó na Mocamba Livre",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mocamba Livre",
+   "endereco": "Rua do Livramento, 98",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba do Xoxó na Mocamba Livre, na Gamboa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-xoxo-na-mocamba-livre/3672408",
+   "id": "f-495928e2f6",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba do Xoxó at Mocamba Livre, Gamboa.",
+   "sinopse_es": "Rueda de samba con el Samba do Xoxó en Mocamba Livre, Gamboa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -4865,6 +5120,46 @@
    "sinopse_en": "Kay Lyra performs at Little Club, at Beco das Garrafas, in Copacabana. Four nights, the last one on Christmas Day.",
    "sinopse_es": "Kay Lyra se presenta en el Little Club, en el Beco das Garrafas, en Copacabana. Cuatro noches, la última el día de Navidad.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Poeira Pura",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba do Poeira Pura na Casa Savana, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-poeira-pura-rio/3670496",
+   "id": "f-ae8b0a874a",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba do Poeira Pura at Casa Savana, Centro.",
+   "sinopse_es": "Rueda de samba con el Samba do Poeira Pura en Casa Savana, Centro.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5059,6 +5354,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Dani Coimbra",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Dani Coimbra no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/dani-coimbra-1812",
+   "id": "f-fbabc05b17",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Dani Coimbra at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Dani Coimbra en Carioca da Gema, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "11:00"
     },
@@ -5243,6 +5573,41 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Feijuca com Samba: Alvorada",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Hostel Jo&Joe (Largo do Boticário)",
+   "endereco": "Beco do Boticário, 26",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com Alvorada no Hostel Jo&Joe (Largo do Boticário), no Cosme Velho.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-alvorada/3662870",
+   "id": "f-dbc8267a35",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Alvorada at Hostel Jo&Joe (Largo do Boticário), Cosme Velho.",
+   "sinopse_es": "Rueda de samba con Alvorada en Hostel Jo&Joe (Largo do Boticário), Cosme Velho.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "15:00"
     },
     {
@@ -5318,6 +5683,116 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Délcio no Quintal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Délcio no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/delcio-no-quintal/3677269",
+   "id": "f-82cecff77b",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Délcio at Quintal da Clementina, Centro.",
+   "sinopse_es": "Show de samba con Délcio en Quintal da Clementina, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55,00 (na Sympla)",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Ferreirinha",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Ferreirinha Bar",
+   "endereco": "Rua Jardim Botânico, 650",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com o Samba do Ferreirinha no Ferreirinha Bar, no Jardim Botânico.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-ferreirinha-ed-espeto-na-brasa/3644350",
+   "id": "f-e0b49923be",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba do Ferreirinha at Ferreirinha Bar, Jardim Botânico.",
+   "sinopse_es": "Rueda de samba con el Samba do Ferreirinha en Ferreirinha Bar, Jardim Botânico.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba a Bangu canta Pagode 90",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal do Terreiro",
+   "endereco": "Rua do Imperador, 1075",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Show de pagode com o Samba a Bangu, em repertório de pagode dos anos 1990, no Quintal do Terreiro, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/4-edicao-samba-a-bangu-canta-pagode-90/3663557",
+   "id": "f-fde5edbace",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Samba a Bangu, playing 1990s pagode, at Quintal do Terreiro, Realengo.",
+   "sinopse_es": "Show de pagode con Samba a Bangu, con repertorio de pagode de los años 1990, en Quintal do Terreiro, Realengo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "17:00"
     },
     {
@@ -5386,6 +5861,76 @@
    "sinopse_en": "A concert in tribute to the legacy of Solange P. Mendonça, with Brazilian Sign Language, at Uerj's Teatro Odylo Costa, filho. Free.",
    "sinopse_es": "Concierto en tributo al legado de Solange P. Mendonça, con lengua de señas, en el Teatro Odylo Costa, filho, de la Uerj. Gratis.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró de Descalço com Josi Araújo Trio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rampa, Lugar de Criação",
+   "endereco": "Rua Sá Ferreira, 202",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró com o Josi Araújo Trio na Rampa, Lugar de Criação, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/forro-de-descalco-com-josi-araujo-trio/3683308",
+   "id": "f-4691fa5a01",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Forró night with Josi Araújo Trio at Rampa, Lugar de Criação, Copacabana.",
+   "sinopse_es": "Noche de forró con el Josi Araújo Trio en Rampa, Lugar de Criação, Copacabana.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Arruda no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Arruda no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arruda-no-beco-do-rato/3682105",
+   "id": "f-1cf8b0caba",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Arruda at Beco do Rato, Lapa.",
+   "sinopse_es": "Show de samba con Arruda en Beco do Rato, Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5498,6 +6043,146 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 16,49 (na Sympla)",
+   "preco_min": 16.49,
+   "preco_max": 16.49,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Último samba do ano: Pagode da Garagem e Samba do Xoxó",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Base do Samba",
+   "endereco": "Rua Joaquim Palhares, 497",
+   "bairro": "Praça da Bandeira",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com o Pagode da Garagem e o Samba do Xoxó, na última edição do ano, na Base do Samba, na Praça da Bandeira.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/ultimo-samba-do-ano-pagode-da-garagem-e-samba-do-xoxo-base-do-samba/3682955",
+   "id": "f-02b98097e3",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Pagode da Garagem and Samba do Xoxó, in its last edition of the year, at Base do Samba, Praça da Bandeira.",
+   "sinopse_es": "Rueda de samba con el Pagode da Garagem y el Samba do Xoxó, en su última edición del año, en Base do Samba, Praça da Bandeira.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode da Casinha com Lucca",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o Pagode da Casinha e o convidado Lucca, na última edição do ano, no Centro Cultural Capiberibe 27, no Santo Cristo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-casinha-com-lucca-ultimo-do-ano/3682877",
+   "id": "f-1ef4a83f32",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Pagode da Casinha and guest Lucca, in its last edition of the year, at Centro Cultural Capiberibe 27, Santo Cristo.",
+   "sinopse_es": "Show de pagode con el Pagode da Casinha y el invitado Lucca, en su última edición del año, en Centro Cultural Capiberibe 27, Santo Cristo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Roda de samba do Ricardo Negrão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Boteco na Rua",
+   "endereco": "Rua Itatitara, 355",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Roda de samba com Ricardo Negrão no Boteco na Rua, em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-ricardo-negrao/3679296",
+   "id": "f-26f67e58c8",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Ricardo Negrão at Boteco na Rua, Campo Grande.",
+   "sinopse_es": "Rueda de samba con Ricardo Negrão en Boteco na Rua, Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bernini no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Bernini no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/bernini-no-bar-da-lapa/3668514",
+   "id": "f-2b600a8ba2",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Bernini at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con Bernini en Bar da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "19:00"
     }
    ],
@@ -5526,6 +6211,111 @@
    "sinopse_en": "Flores Astrais is the attraction of the Temporada de Encontros e Memórias (TEM), on the terrace of the Museu da Imagem e do Som, in Copacabana, with free admission.",
    "sinopse_es": "Flores Astrais es la atracción de la Temporada de Encontros e Memórias (TEM), en la terraza del Museu da Imagem e do Som, en Copacabana, con entrada gratuita.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile de Quintal do Moyseis Marques",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete, 95",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile com Moyseis Marques no Glorioso Cultural, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-de-quintal-do-moyseis-marques-no-glorioso-cultural-19-12/3675930",
+   "id": "f-875f9ad18e",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Dance party with Moyseis Marques at Glorioso Cultural, Catete.",
+   "sinopse_es": "Baile con Moyseis Marques en Glorioso Cultural, Catete.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba Redentor: Grupo Primeiro Amor",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quiosque ao lado do Heliponto da Lagoa",
+   "endereco": "Avenida Borges de Medeiros, s/n",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com o Grupo Primeiro Amor no Quiosque ao lado do Heliponto da Lagoa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-redentor-grupo-primeiro-amor/3658618",
+   "id": "f-b7772513bd",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Grupo Primeiro Amor at Quiosque ao lado do Heliponto da Lagoa.",
+   "sinopse_es": "Rueda de samba con el Grupo Primeiro Amor en Quiosque ao lado do Heliponto da Lagoa.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,99 (na Sympla)",
+   "preco_min": 20.99,
+   "preco_max": 20.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba dos Guimarães com Resenha Como Antigamente",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mercado das Pulgas",
+   "endereco": "Rua Almirante Alexandrino, 501",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba dos Guimarães e Resenha Como Antigamente no Mercado das Pulgas, em Santa Teresa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-dos-guimaraes-com-resenha-como-antigamente/3657756",
+   "id": "f-3fd7640f45",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba dos Guimarães and Resenha Como Antigamente at Mercado das Pulgas, Santa Teresa.",
+   "sinopse_es": "Rueda de samba con el Samba dos Guimarães y Resenha Como Antigamente en Mercado das Pulgas, Santa Teresa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5686,6 +6476,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Soberanas do Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa do Minho",
+   "endereco": "Rua Cosme Velho, 60",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com as Soberanas do Samba na Casa do Minho, no Cosme Velho.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/soberanas-do-samba/3520466",
+   "id": "f-6c84189280",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Soberanas do Samba at Casa do Minho, Cosme Velho.",
+   "sinopse_es": "Rueda de samba con las Soberanas do Samba en Casa do Minho, Cosme Velho.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -5711,6 +6536,41 @@
    "sinopse_en": "Barão Vermelho plays at Circo Voador, in Lapa.",
    "sinopse_es": "Barão Vermelho se presenta en el Circo Voador, en Lapa.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66,00 (na Sympla)",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ordinarius: \"Bossa 20\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de bossa nova com Ordinarius, no show \"Bossa 20\", no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/ordinarius-no-show-bossa-20/3656449",
+   "id": "f-f96072b87f",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Bossa nova show with Ordinarius, in the show \"Bossa 20\", at Vinícius Show Bar, Ipanema.",
+   "sinopse_es": "Show de bossa nova con Ordinarius, en el show \"Bossa 20\", en Vinícius Show Bar, Ipanema.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -5746,6 +6606,42 @@
    "sinopse_en": "The group Cone Crew Diretoria in concert at Fundição Progresso, in Lapa, as part of the venue's summer season.",
    "sinopse_es": "Show del grupo Cone Crew Diretoria en la Fundição Progresso, en Lapa, dentro de la temporada de verano de la casa.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Andrezão do Cacique",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Andrezão do Cacique no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/andrezao-do-cacique-1912",
+   "id": "f-25e6d54419",
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Samba show with Andrezão do Cacique at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Andrezão do Cacique en Carioca da Gema, Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5893,6 +6789,76 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba Digo na Cadência, com o Maestro Junior",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Ferreirinha Bar",
+   "endereco": "Rua Jardim Botânico, 650",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com o Samba Digo na Cadência e o Maestro Junior no Ferreirinha Bar, no Jardim Botânico.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/ferreirinha-jb-apresenta-samba-digo-na-cadencia-com-o-maestro-junior/3681975",
+   "id": "f-4deae5bea8",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba Digo na Cadência and Maestro Junior at Ferreirinha Bar, Jardim Botânico.",
+   "sinopse_es": "Rueda de samba con el Samba Digo na Cadência y el Maestro Junior en Ferreirinha Bar, Jardim Botânico.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,00 (na Sympla)",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Samba do Andrezão do Cacique",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça do Poeta",
+   "endereco": "Rua do Catete, 137",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com Andrezão do Cacique na Praça do Poeta, na Glória.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-andrezao-do-cacique/3682152",
+   "id": "f-d817e4ab77",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Andrezão do Cacique at Praça do Poeta, Glória.",
+   "sinopse_es": "Rueda de samba con Andrezão do Cacique en Praça do Poeta, Glória.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "12:30"
     }
    ],
@@ -5921,6 +6887,41 @@
    "sinopse_en": "Oboe, violin and guitar play Christmas music at the Glória do Outeiro Church, closing the Música no Museu season. Free admission.",
    "sinopse_es": "Oboe, violín y guitarra tocan música navideña en la Iglesia de la Glória do Outeiro, en el cierre de la temporada de Música no Museu. Entrada libre.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Tijolinho: Pagode da Garagem e Arruda",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com o Pagode da Garagem e Arruda, em edição de Natal, no Renascença Clube, no Andaraí.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-tijolinho-pagode-da-garagem-arruda-edicao-de-natal/3667602",
+   "id": "f-17ad751d85",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Pagode da Garagem and Arruda, in a Christmas edition, at Renascença Clube, Andaraí.",
+   "sinopse_es": "Rueda de samba con el Pagode da Garagem y Arruda, en edición de Navidad, en Renascença Clube, Andaraí.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5995,6 +6996,41 @@
    "sinopse_en": "The Pagode da Tia Doca, in Madureira, hosts Marquinho Sathan and Mauro Diniz, from 3 pm until midnight.",
    "sinopse_es": "El Pagode da Tia Doca, en Madureira, recibe a Marquinho Sathan y Mauro Diniz, desde las 15 h hasta la medianoche.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Não Era Amor na Galeria M3",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Galeria M3",
+   "endereco": "Avenida Brás de Pina, 1772",
+   "bairro": "Vila da Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de pagode com Não Era Amor na Galeria M3, na Vila da Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/nao-era-amor-na-galeria-m3/3683342",
+   "id": "f-3732e5a431",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Não Era Amor at Galeria M3, Vila da Penha.",
+   "sinopse_es": "Show de pagode con Não Era Amor en Galeria M3, Vila da Penha.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6129,9 +7165,9 @@
      "hora": "16:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -6143,17 +7179,18 @@
    ],
    "tipo": "evento",
    "local": "Batuq Casa de Samba",
-   "endereco": "Rua Belizário Pena",
+   "endereco": "Rua Belizário Pena, 1141",
    "bairro": "Penha",
    "regiao": "Zona Norte",
-   "sinopse": "Fabinho e Santo de Casa fazem a tarde de samba na Batuq Casa de Samba, na Penha.",
+   "sinopse": "Show de pagode com Fabinho e Santo de Casa na Batuq Casa de Samba, na Penha.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/fabinho-santo-de-casa-na-batuq/3665531",
    "id": "f-09c39fc3aa",
    "entrou_em": "2026-11-25",
-   "sinopse_en": "Fabinho and Santo de Casa lead an afternoon of samba at Batuq Casa de Samba, in Penha.",
-   "sinopse_es": "Fabinho y Santo de Casa hacen la tarde de samba en Batuq Casa de Samba, en Penha.",
-   "faixa": "nao_informado",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Fabinho and Santo de Casa at Batuq Casa de Samba, Penha.",
+   "sinopse_es": "Show de pagode con Fabinho y Santo de Casa en Batuq Casa de Samba, Penha.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6233,6 +7270,41 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Botequim do Maestro no Quintal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Botequim do Maestro no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/botequim-do-maestro-no-quintal/3666539",
+   "id": "f-fd95e1bfcc",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Botequim do Maestro at Quintal da Clementina, Centro.",
+   "sinopse_es": "Rueda de samba con el Botequim do Maestro en Quintal da Clementina, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "17:00"
     }
    ],
@@ -6304,6 +7376,76 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode do DG",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o Pagode do DG no Beco da Cultura RJ, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-do-dg-no-beco/3682703",
+   "id": "f-3e3a08cdd4",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Pagode do DG at Beco da Cultura RJ, Centro.",
+   "sinopse_es": "Show de pagode con el Pagode do DG en Beco da Cultura RJ, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró do Barba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Céu Beach Club",
+   "endereco": "Estrada Roberto Burle Marx, 9348",
+   "bairro": "Barra de Guaratiba",
+   "regiao": "Zona Oeste",
+   "sinopse": "Forró com o Forró do Barba, ao pôr do sol, no Céu Beach Club, na Barra de Guaratiba.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/forro-do-barba-com-por-do-sol/3681054",
+   "id": "f-f9f02adfa6",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Forró night with Forró do Barba, at sunset, at Céu Beach Club, Barra de Guaratiba.",
+   "sinopse_es": "Noche de forró con Forró do Barba, al atardecer, en Céu Beach Club, Barra de Guaratiba.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "19:00"
     }
    ],
@@ -6333,6 +7475,46 @@
    "sinopse_es": "Tiago Santineli se presenta en la Areninha Jacob do Bandolim, en Pechincha.",
    "faixa": "nao_informado",
    "status": "a_confirmar"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Maykon no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Maykon no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519",
+   "id": "f-649d9ea0b4",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Maykon at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con Maykon en Bar da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
   },
   {
    "cartaz": null,
@@ -6402,6 +7584,76 @@
    "sinopse_en": "Marvio Ciribelli and guests pay tribute to Sérgio Mendes and Chico Buarque at Bottle's Bar, at Beco das Garrafas, in Copacabana. Two Sundays.",
    "sinopse_es": "Marvio Ciribelli e invitados rinden homenaje a Sérgio Mendes y Chico Buarque en el Bottle's Bar, en el Beco das Garrafas, en Copacabana. Dos domingos.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "16:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Trabalhador com Moacyr Luz: Samba de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com Moacyr Luz e o Samba do Trabalhador, em edição de Natal, no Renascença Clube, no Andaraí.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-21-de-dezembro-samba-do-natal/3675716",
+   "id": "f-353ebc2bd4",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Moacyr Luz and Samba do Trabalhador, in a Christmas edition, at Renascença Clube, Andaraí.",
+   "sinopse_es": "Rueda de samba con Moacyr Luz y el Samba do Trabalhador, en edición de Navidad, en Renascença Clube, Andaraí.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Arlindinho das Antigas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Arlindinho, em repertório de sambas antigos, no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035",
+   "id": "f-0d9f7c5f68",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Arlindinho, playing old sambas, at Beco do Rato, Lapa.",
+   "sinopse_es": "Show de samba con Arlindinho, con repertorio de sambas antiguos, en Beco do Rato, Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6556,6 +7808,42 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba Livre, Leve e Solto, com Paulão 7 Cordas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com Paulão 7 Cordas no Glorioso Cultural, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3682213",
+   "id": "f-54fb9840fe",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Paulão 7 Cordas at Glorioso Cultural, Catete.",
+   "sinopse_es": "Rueda de samba con Paulão 7 Cordas en Glorioso Cultural, Catete.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "de R$ 45 a R$ 150",
    "preco_min": 45,
    "preco_max": 150,
@@ -6661,6 +7949,111 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-21",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Três a Varejo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Três a Varejo no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/tres-a-varejo-2112",
+   "id": "f-d48c1554ed",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Três a Varejo at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Três a Varejo en Carioca da Gema, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Resenha Délcio Luiz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Délcio Luiz no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080",
+   "id": "f-25c9de2d70",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Délcio Luiz at Beco do Rato, Lapa.",
+   "sinopse_es": "Show de samba con Délcio Luiz en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fabinho Carioca no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Fabinho Carioca no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
+   "id": "f-62135ee059",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Fabinho Carioca at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con Fabinho Carioca en Bar da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-22",
      "hora": "19:00"
     }
@@ -6690,6 +8083,119 @@
    "sinopse_en": "Vocal group Vozerê sings, in new arrangements, songs around the impossible, mixing music, drama and staging.",
    "sinopse_es": "El grupo vocal Vozerê canta, en arreglos inéditos, canciones en torno a lo imposible, mezclando música, dramaturgia y escena.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
+   "preco_min": 40,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Flávia Dantas e Bernardo Dantas tocam na série Carioquinha, às terças, no Little Club do Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "id": "f-368d6eb05e",
+   "entrou_em": "2026-11-26",
+   "sinopse_en": "Flávia Dantas and Bernardo Dantas play in the Carioquinha series, on Tuesdays, at Little Club in Beco das Garrafas, Copacabana.",
+   "sinopse_es": "Flávia Dantas y Bernardo Dantas tocan en la serie Carioquinha, los martes, en el Little Club del Beco das Garrafas, en Copacabana.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 80",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Marcos Ariel apresenta o show \"Rio Bossa Nova\" às terças no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "id": "f-a8d323e860",
+   "entrou_em": "2026-11-26",
+   "sinopse_en": "Marcos Ariel presents the show \"Rio Bossa Nova\" on Tuesdays at Bottle's Bar, at Beco das Garrafas, in Copacabana.",
+   "sinopse_es": "Marcos Ariel presenta el espectáculo \"Rio Bossa Nova\" los martes en el Bottle's Bar, en el Beco das Garrafas, en Copacabana.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fernando Jovem e Samba Trombonado",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Fernando Jovem e o Samba Trombonado no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/fernando-jovem-e-samba-trombonado-2212",
+   "id": "f-5907667ab8",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Fernando Jovem and Samba Trombonado at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Fernando Jovem y el Samba Trombonado en Carioca da Gema, Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6763,6 +8269,286 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,00 (na Sympla)",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Grupo Só Damas no Rio Scenarium",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com o Grupo Só Damas no Rio Scenarium, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130727",
+   "id": "f-8d12c1ab99",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Grupo Só Damas at Rio Scenarium, Centro.",
+   "sinopse_es": "Show de samba con el Grupo Só Damas en Rio Scenarium, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Xoxó e convidados no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba do Xoxó e convidados no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-xoxo-e-convidados-beco-do-rato-23-12-20h-quarta-feira/3671836",
+   "id": "f-cda80a91d5",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba do Xoxó and guests at Beco do Rato, Lapa.",
+   "sinopse_es": "Rueda de samba con el Samba do Xoxó y invitados en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Gabriel Teixeira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Gabriel Teixeira no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/gabriel-teixeira-2312",
+   "id": "f-0c7506e862",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Gabriel Teixeira at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Gabriel Teixeira en Carioca da Gema, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Samba do Senado: edição de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça Tiradentes",
+   "endereco": "Praça Tiradentes",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com a Mangueira, o Pagode da Garagem, o Galocantô, o Samba do Xoxó e o Samba de Ponta, na Praça Tiradentes, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152",
+   "id": "f-1815e1c01a",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Mangueira, Pagode da Garagem, Galocantô, Samba do Xoxó and Samba de Ponta, at Praça Tiradentes, Centro.",
+   "sinopse_es": "Rueda de samba con la Mangueira, el Pagode da Garagem, el Galocantô, el Samba do Xoxó y el Samba de Ponta, en Praça Tiradentes, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode do Biro: edição de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Sindicato dos Fumageiros",
+   "endereco": "Rua Haddock Lobo, 239",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de pagode com o Pagode do Biro, em edição de Natal, no Sindicato dos Fumageiros, na Tijuca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-do-biro-edicao-de-natal-2026/3667230",
+   "id": "f-1c8bc55de7",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Pagode do Biro, in a Christmas edition, at Sindicato dos Fumageiros, Tijuca.",
+   "sinopse_es": "Show de pagode con el Pagode do Biro, en edición de Navidad, en Sindicato dos Fumageiros, Tijuca.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Natal do Rena com Fruta do Pé",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com Fruta do Pé, em edição de Natal, no Renascença Clube, no Andaraí.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/natal-do-rena-com-fruta-do-pe/3665964",
+   "id": "f-ca3c562af3",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Fruta do Pé, in a Christmas edition, at Renascença Clube, Andaraí.",
+   "sinopse_es": "Rueda de samba con Fruta do Pé, en edición de Navidad, en Renascença Clube, Andaraí.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba de Natal do Beco com Arruda e Bota Dendê",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Arruda e Bota Dendê no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-de-natal-do-beco-com-arruda-e-bota-dende/3682108",
+   "id": "f-786e1cad70",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Arruda and Bota Dendê at Beco do Rato, Lapa.",
+   "sinopse_es": "Show de samba con Arruda y Bota Dendê en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 50,00 (na Sympla)",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba Entre 4 Paredes de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra da São Clemente",
+   "endereco": "Avenida Presidente Vargas, 3102",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba Entre 4 Paredes, em edição de Natal, na Quadra da São Clemente, na Cidade Nova.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-entre-4-paredes-de-natal/3651422",
+   "id": "f-3cef8b007c",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba Entre 4 Paredes, in a Christmas edition, at Quadra da São Clemente, Cidade Nova.",
+   "sinopse_es": "Rueda de samba con el Samba Entre 4 Paredes, en edición de Navidad, en Quadra da São Clemente, Cidade Nova.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-26",
      "hora": "16:00"
     }
@@ -6792,6 +8578,41 @@
    "sinopse_en": "Talk by historian, teacher, writer and songwriter Luiz Antonio Simas at MIS Copacabana, part of Projeto TEM, free admission.",
    "sinopse_es": "Charla del historiador, profesor, escritor y compositor Luiz Antonio Simas en el MIS de Copacabana, por el Projeto TEM, con entrada gratuita.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Roda de Samba do Bom Gosto",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com Bom Gosto no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-bom-gosto-quintal-da-clementina/3671226",
+   "id": "f-c2fc25b15f",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Bom Gosto at Quintal da Clementina, Centro.",
+   "sinopse_es": "Rueda de samba con Bom Gosto en Quintal da Clementina, Centro.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6873,6 +8694,111 @@
    "sessoes": [
     {
      "data": "2026-12-26",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Casuarina no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Casuarina no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/casuarina-26-de-dezembro-sabado-no-beco-do-rato/3680721",
+   "id": "f-bd499a0555",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Casuarina at Beco do Rato, Lapa.",
+   "sinopse_es": "Show de samba con Casuarina en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pré do Rio: Mangueira, Ramon Ramos, Arruda e Quintal da Magia",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Lapa",
+   "endereco": "Rua do Lavradio, 75",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com a Mangueira, Ramon Ramos, Arruda e o Quintal da Magia, no Quintal da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pre-do-rio-4a-edicao-gres-mangueira-ramon-ramos-arruda-quintal-da-magia-na-lapa-rj/3670927",
+   "id": "f-be863b126c",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Mangueira, Ramon Ramos, Arruda and Quintal da Magia, at Quintal da Lapa.",
+   "sinopse_es": "Show de samba con la Mangueira, Ramon Ramos, Arruda y el Quintal da Magia, en Quintal da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba dos Guimarães com Samba do Xoxó",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mercado das Pulgas",
+   "endereco": "Rua Almirante Alexandrino, 501",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba dos Guimarães e o Samba do Xoxó no Mercado das Pulgas, em Santa Teresa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-dos-guimaraes-com-samba-do-xoxo/3657761",
+   "id": "f-12e96360d5",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba dos Guimarães and Samba do Xoxó at Mercado das Pulgas, Santa Teresa.",
+   "sinopse_es": "Rueda de samba con el Samba dos Guimarães y el Samba do Xoxó en Mercado das Pulgas, Santa Teresa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
      "hora": "19:30"
     }
    ],
@@ -6943,35 +8869,106 @@
    "sessoes": [
     {
      "data": "2026-12-26",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Yuri Marçal: \"Macumbeiro\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro de Arena Elza Osborne",
+   "endereco": "Estrada Rio do A, 220",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Novo show de Yuri Marçal, \"Macumbeiro\", no Teatro de Arena Elza Osborne, em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/yuri-marcal-macumbeiro-novo-show-em-campo-grande-rj/3678484",
+   "id": "f-98b59a019c",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "New show by Yuri Marçal, \"Macumbeiro\", at Teatro de Arena Elza Osborne, Campo Grande.",
+   "sinopse_es": "Nuevo show de Yuri Marçal, \"Macumbeiro\", en Teatro de Arena Elza Osborne, Campo Grande.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
      "hora": "22:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": true,
    "aviso": "",
-   "tipo": "evento",
-   "fonte": "Sympla (extração do Todos os Rios)",
    "titulo": "Baile Charme do Viaduto de Madureira: último do ano",
    "areas": [
-    "Festas & Feiras",
-    "Música"
+    "Música",
+    "Festas & Feiras"
    ],
+   "tipo": "evento",
    "local": "Viaduto de Madureira",
-   "endereco": "Rua Carvalho de Souza",
+   "endereco": "Rua Carvalho de Souza (embaixo do viaduto)",
    "bairro": "Madureira",
    "regiao": "Zona Norte",
-   "sinopse": "Última edição de 2026 do Baile Charme do Viaduto de Madureira, embaixo do viaduto, da noite de sábado até as 5h.",
+   "sinopse": "Última edição do ano do baile charme no Viaduto de Madureira.",
+   "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/ultimo-do-ano-2026-baile-charme-do-viaduto-de-madureira/3675122",
    "id": "f-2b386e182f",
    "entrou_em": "2026-12-07",
-   "sinopse_en": "Last 2026 edition of the Baile Charme do Viaduto de Madureira, under the overpass, from Saturday night until 5 a.m.",
-   "sinopse_es": "Última edición de 2026 del Baile Charme do Viaduto de Madureira, bajo el viaducto, desde la noche del sábado hasta las 5 h.",
-   "faixa": "nao_informado",
+   "atualizado_em": "2026-12-15",
+   "sinopse_en": "Last charme dance party of the year at Viaduto de Madureira.",
+   "sinopse_es": "Último baile charme del año en Viaduto de Madureira.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pré-Réveillon do J.P. Silva",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com J.P. Silva, em noite de pré-réveillon, no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/pre-reveillon-do-jp-silva-2612",
+   "id": "f-62d3bcde06",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with J.P. Silva, in a pre-New Year's Eve night, at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con J.P. Silva, en una noche previa al Año Nuevo, en Carioca da Gema, Lapa.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -7013,6 +9010,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Vai Dar Samba convida Suel e Landim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Estacionamento da G.R.E.S. São Clemente",
+   "endereco": "Avenida Presidente Vargas, 3102",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o Vai Dar Samba e os convidados Suel e Landim no Estacionamento da G.R.E.S. São Clemente, na Cidade Nova.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/vai-dar-samba-convida-suel-landim/3658105",
+   "id": "f-bc7d6ce527",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Vai Dar Samba and guests Suel and Landim at Estacionamento da G.R.E.S. São Clemente, Cidade Nova.",
+   "sinopse_es": "Show de pagode con el Vai Dar Samba y los invitados Suel y Landim en Estacionamento da G.R.E.S. São Clemente, Cidade Nova.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-27",
      "hora": "14:00"
     }
@@ -7042,6 +9074,41 @@
    "sinopse_en": "Molengotengo Samba Clube at Terraço Sambola Hall, in Piedade.",
    "sinopse_es": "Molengotengo Samba Clube en el Terraço Sambola Hall, en Piedade.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pré do Revela: Revelação, BokaLoka e Alvorada",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Lapa",
+   "endereco": "Rua do Lavradio, 75",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Revelação, BokaLoka e Alvorada, no Quintal da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pre-do-revela-grupo-revelacao-no-palco-360o-e-mais-bokaloka-e-alvorada-3-shows-360a-lapa-rj/3670897",
+   "id": "f-594b0671fd",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Revelação, BokaLoka and Alvorada, at Quintal da Lapa.",
+   "sinopse_es": "Show de pagode con Revelação, BokaLoka y Alvorada, en Quintal da Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -7122,6 +9189,41 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "O Povo Canta Rei no Quintal da Clementina",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o projeto O Povo Canta Rei no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/o-povo-canta-rei-no-quintal-da-clementina/3681619",
+   "id": "f-72c9929daf",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with the series O Povo Canta Rei at Quintal da Clementina, Centro.",
+   "sinopse_es": "Show de pagode con el proyecto O Povo Canta Rei en Quintal da Clementina, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -7188,6 +9290,111 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Leonardo Bessa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Leonardo Bessa no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/leonardo-bessa-2712",
+   "id": "f-4ca6e96c20",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Leonardo Bessa at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Leonardo Bessa en Carioca da Gema, Lapa.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "16:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Trabalhador com Moacyr Luz: último samba do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com Moacyr Luz e o Samba do Trabalhador, na última edição do ano, no Renascença Clube, no Andaraí.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-28-de-dezembro-ultimo-samba-do-ano/3675975",
+   "id": "f-e2ecc04e3c",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Moacyr Luz and Samba do Trabalhador, in its last edition of the year, at Renascença Clube, Andaraí.",
+   "sinopse_es": "Rueda de samba con Moacyr Luz y el Samba do Trabalhador, en su última edición del año, en Renascença Clube, Andaraí.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Rico no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o Samba do Rico no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-rico-no-bar-da-lapa/3668520",
+   "id": "f-acbd30f8cb",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Pagode show with Samba do Rico at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con el Samba do Rico en Bar da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-28",
      "hora": "19:30"
     }
@@ -7224,6 +9431,41 @@
    "sessoes": [
     {
      "data": "2026-12-28",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Rixxa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Rixxa no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/rixxa-2812",
+   "id": "f-f932a3b2ff",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Rixxa at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Rixxa en Carioca da Gema, Lapa.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
      "hora": "22:00"
     }
    ],
@@ -7252,6 +9494,76 @@
    "sinopse_en": "Matuê and LeaLL perform at MAM Rio on a pre-New Year's Eve night, from 10pm to 4am.",
    "sinopse_es": "Matuê y LeaLL se presentan en el MAM Rio en una noche previa a Año Nuevo, de 22h a 4h.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pedro Menezes",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Pedro Menezes no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/pedro-menezes-2912",
+   "id": "f-74a44fe294",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Pedro Menezes at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Pedro Menezes en Carioca da Gema, Lapa.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,99 (na Sympla)",
+   "preco_min": 15.99,
+   "preco_max": 15.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Sacramento",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba do Sacramento no Beco da Cultura RJ, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-sacramento-no-beco-da-cultura/3681472",
+   "id": "f-be55b25f02",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba circle with Samba do Sacramento at Beco da Cultura RJ, Centro.",
+   "sinopse_es": "Rueda de samba con el Samba do Sacramento en Beco da Cultura RJ, Centro.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -7322,6 +9634,41 @@
    "sinopse_en": "Opening of the Festival de Verão do Rio, at Museu do Amanhã: Alok presents \"Rave the World\".",
    "sinopse_es": "Apertura del Festival de Verão do Rio, en el Museu do Amanhã: Alok presenta \"Rave the World\".",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Flavia Saolli",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Flavia Saolli no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/flavia-saolli-3012",
+   "id": "f-56f47277e2",
+   "entrou_em": "2026-12-15",
+   "sinopse_en": "Samba show with Flavia Saolli at Carioca da Gema, Lapa.",
+   "sinopse_es": "Show de samba con Flavia Saolli en Carioca da Gema, Lapa.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -13999,16 +16346,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87253776"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87918837"
-    },
-    {
      "data": "2026-12-16",
      "hora": "13:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87908222"
@@ -14475,21 +16812,6 @@
    "bairro": "Taquara",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252500"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:03",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925884"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87925872"
-    },
     {
      "data": "2026-12-16",
      "hora": "14:00",
@@ -15096,16 +17418,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238889"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87239234"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:15",
@@ -16578,16 +18890,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87166703"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87241146"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:15",
@@ -18180,16 +20482,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238755"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238729"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:15",
@@ -20034,6 +22326,11 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965196"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87418220"
     },
@@ -20043,9 +22340,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87418265"
     },
     {
+     "data": "2026-12-17",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965200"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965209"
+    },
+    {
      "data": "2026-12-18",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87418339"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965198"
     },
     {
      "data": "2026-12-18",
@@ -20058,9 +22370,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87418110"
     },
     {
+     "data": "2026-12-18",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965204"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965201"
+    },
+    {
      "data": "2026-12-19",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87418253"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965210"
     },
     {
      "data": "2026-12-19",
@@ -20073,9 +22400,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87418037"
     },
     {
+     "data": "2026-12-19",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965188"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965203"
+    },
+    {
      "data": "2026-12-20",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87418044"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965219"
     },
     {
      "data": "2026-12-20",
@@ -20088,9 +22430,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87418033"
     },
     {
+     "data": "2026-12-20",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965208"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965197"
+    },
+    {
      "data": "2026-12-21",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87418269"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965226"
     },
     {
      "data": "2026-12-21",
@@ -20103,9 +22460,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87418104"
     },
     {
+     "data": "2026-12-21",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965216"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965228"
+    },
+    {
      "data": "2026-12-22",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87418316"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965218"
     },
     {
      "data": "2026-12-22",
@@ -20118,9 +22490,24 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87418046"
     },
     {
+     "data": "2026-12-22",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965247"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965225"
+    },
+    {
      "data": "2026-12-23",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87418251"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965229"
     },
     {
      "data": "2026-12-23",
@@ -20131,6 +22518,16 @@
      "data": "2026-12-23",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87418273"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965233"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965250"
     }
    ],
    "cartaz": null,
@@ -20149,6 +22546,138 @@
    "link_espaco": "",
    "automatica": true,
    "id": "2026-12-10-cine-1210-31537",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Enfeitiçadas: Bem-Vindos A Hexe",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Metropolitano Barra",
+   "endereco": "Av. Abelardo Bueno 1300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965211"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965214"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965217"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965199"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965212"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965234"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "10:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965223"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 36,48 a R$ 47,88 (preço da plataforma)",
+   "preco_min": 36.48,
+   "preco_max": 47.88,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Hexed. Direção de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "sinopse_en": "Original title: Hexed. Directed by Josie Trinidad, Jason Hand, Fawn Veerasunthorn. United States, 2026, 103 min.",
+   "sinopse_es": "Título original: Hexed. Dirección de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "id": "2026-12-10-cine-1210-32983",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Metropolitano Barra",
+   "endereco": "Av. Abelardo Bueno 1300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965189"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965195"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965206"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965215"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965230"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965235"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965231"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 36,48 a R$ 47,88 (preço da plataforma)",
+   "preco_min": 36.48,
+   "preco_max": 47.88,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
+   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
+   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "id": "2026-12-10-cine-1210-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -20270,16 +22799,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242706"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244854"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:15",
@@ -20407,6 +22926,11 @@
     },
     {
      "data": "2026-12-17",
+     "hora": "12:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965190"
+    },
+    {
+     "data": "2026-12-17",
      "hora": "12:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87877976"
     },
@@ -20444,6 +22968,11 @@
      "data": "2026-12-17",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87243096"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965193"
     },
     {
      "data": "2026-12-17",
@@ -20486,6 +23015,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87877950"
     },
     {
+     "data": "2026-12-17",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965191"
+    },
+    {
      "data": "2026-12-18",
      "hora": "10:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87165442"
@@ -20499,6 +23033,11 @@
      "data": "2026-12-18",
      "hora": "12:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87877965"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "12:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965202"
     },
     {
      "data": "2026-12-18",
@@ -20542,6 +23081,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965221"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87237580"
     },
@@ -20581,6 +23125,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87878091"
     },
     {
+     "data": "2026-12-18",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965186"
+    },
+    {
      "data": "2026-12-19",
      "hora": "10:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87165502"
@@ -20594,6 +23143,11 @@
      "data": "2026-12-19",
      "hora": "12:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87877983"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965187"
     },
     {
      "data": "2026-12-19",
@@ -20637,6 +23191,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965192"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87237582"
     },
@@ -20676,6 +23235,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87877893"
     },
     {
+     "data": "2026-12-19",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965205"
+    },
+    {
      "data": "2026-12-20",
      "hora": "10:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87165497"
@@ -20689,6 +23253,11 @@
      "data": "2026-12-20",
      "hora": "12:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87877988"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "12:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965194"
     },
     {
      "data": "2026-12-20",
@@ -20732,6 +23301,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965220"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87237585"
     },
@@ -20771,6 +23345,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87877970"
     },
     {
+     "data": "2026-12-20",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965207"
+    },
+    {
      "data": "2026-12-21",
      "hora": "10:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87165205"
@@ -20784,6 +23363,11 @@
      "data": "2026-12-21",
      "hora": "12:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87878013"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "12:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965224"
     },
     {
      "data": "2026-12-21",
@@ -20827,6 +23411,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965227"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87237588"
     },
@@ -20866,6 +23455,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87877995"
     },
     {
+     "data": "2026-12-21",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965213"
+    },
+    {
      "data": "2026-12-22",
      "hora": "10:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87165073"
@@ -20879,6 +23473,11 @@
      "data": "2026-12-22",
      "hora": "12:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87878037"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "12:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965238"
     },
     {
      "data": "2026-12-22",
@@ -20922,6 +23521,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965222"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87237591"
     },
@@ -20961,6 +23565,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87878099"
     },
     {
+     "data": "2026-12-22",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965232"
+    },
+    {
      "data": "2026-12-23",
      "hora": "10:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87165603"
@@ -20974,6 +23583,11 @@
      "data": "2026-12-23",
      "hora": "12:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87877961"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "12:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965241"
     },
     {
      "data": "2026-12-23",
@@ -21017,6 +23631,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965246"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87237594"
     },
@@ -21054,6 +23673,11 @@
      "data": "2026-12-23",
      "hora": "23:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87878110"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965240"
     },
     {
      "data": "2026-12-25",
@@ -21770,16 +24394,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242911"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87242659"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:15",
@@ -23075,26 +25689,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252416"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251594"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251567"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246850"
-    },
-    {
      "data": "2026-12-16",
      "hora": "12:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87252448"
@@ -24058,26 +26652,6 @@
    "bairro": "Bangu",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163348"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87243245"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87243451"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87243544"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:15",
@@ -25794,11 +28368,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87235633"
-    },
-    {
      "data": "2026-12-16",
      "hora": "12:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87235634"
@@ -26352,21 +28921,6 @@
    "bairro": "Ilha do Governador",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87172475"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87243889"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244279"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:15",
@@ -27224,26 +29778,6 @@
    "bairro": "Campo Dos Afonsos",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163421"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244353"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244096"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244080"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:15",
@@ -28137,26 +30671,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244327"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87243947"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244119"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87244063"
-    },
-    {
      "data": "2026-12-16",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87948504"
@@ -28685,26 +31199,6 @@
    "bairro": "Irajá",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87163492"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245121"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245118"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245116"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:15",
@@ -29659,11 +32153,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87252281"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:40",
@@ -33176,11 +35665,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87964007"
-    },
-    {
      "data": "2026-12-16",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87938313"
@@ -34385,11 +36869,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87742677"
-    },
-    {
      "data": "2026-12-16",
      "hora": "13:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87251899"
@@ -35114,11 +37593,6 @@
    "bairro": "Madureira",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87255826"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:45",
@@ -36450,11 +38924,6 @@
    "bairro": "Del Castilho",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87238579"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:45",
@@ -37825,11 +40294,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87254367"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:35",
@@ -40634,11 +43098,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87253587"
-    },
-    {
      "data": "2026-12-16",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87877765"
@@ -41529,11 +43988,6 @@
    "bairro": "Catete",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87812557"
-    },
     {
      "data": "2026-12-16",
      "hora": "13:30",
@@ -42630,11 +45084,6 @@
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87255003"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:20",
@@ -44161,11 +46610,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87808319"
-    },
-    {
      "data": "2026-12-16",
      "hora": "13:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87739257"
@@ -45489,11 +47933,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87239356"
-    },
     {
      "data": "2026-12-16",
      "hora": "10:45",
@@ -47272,36 +49711,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87170195"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245600"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245692"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245711"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246952"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245601"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:15",
@@ -49389,31 +51798,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87336597"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87233611"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87233612"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87963559"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87233614"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:15",
@@ -51730,26 +54114,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87414515"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245913"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245754"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245805"
-    },
-    {
      "data": "2026-12-16",
      "hora": "15:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87246108"
@@ -52770,26 +55134,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-15",
-     "hora": "00:01",
-     "compra": "https://checkout.ingresso.com/?sessionId=87402358"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87402385"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87402370"
-    },
-    {
-     "data": "2026-12-15",
-     "hora": "00:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87402379"
-    },
     {
      "data": "2026-12-16",
      "hora": "12:15",

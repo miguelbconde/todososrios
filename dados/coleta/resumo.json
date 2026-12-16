@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-16 02:13 UTC",
- "segundos": 196,
+ "feito_em": "2026-12-16 03:00 UTC",
+ "segundos": 197,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30371,
+   "caracteres": 30390,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -226,7 +226,7 @@
    "degraus": [
     "texto de 19 página(s)"
    ],
-   "caracteres": 49309,
+   "caracteres": 49299,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -249,7 +249,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 153,
+   "mencoes_de_data": 156,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -604,7 +604,7 @@
    "degraus": [
     "texto de 11 página(s)"
    ],
-   "caracteres": 32524,
+   "caracteres": 32461,
    "url_final": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
    "paginas": [
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
@@ -613,13 +613,13 @@
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/programa-de-gestao-e-desempenho-do-ibram",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades",
+    "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-ao-cidadao.pdf/view",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/concessoes-de-recursos-financeiros-ou-renuncias-de-receitas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/governanca",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/receitas-e-despesas/quadro-de-detalhamento-de-programas",
-    "https://www.gov.br/museus/pt-br/museus-ibram/museu-regional-de-caete/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias/escultura-de-auguste-rodin-volta-a-ser-exibida-no-museu-nacional-de-belas-artes"
    ],
-   "mencoes_de_data": 55,
+   "mencoes_de_data": 59,
    "situacao": "coletada",
    "arquivo": "F045.txt"
   },
@@ -2182,7 +2182,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 44186,
+   "caracteres": 44141,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",

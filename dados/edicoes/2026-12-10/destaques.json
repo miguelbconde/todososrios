@@ -1,20 +1,6 @@
 {
  "criterios_versao": "2026-11-15",
  "dias": {
-  "2026-12-15": [
-   {
-    "id": "f-5353a763c7",
-    "porque": "Concerto à luz de velas, ao ar livre e de graça, na esplanada da FGV, em Botafogo."
-   },
-   {
-    "id": "f-2407d306e6",
-    "porque": "Sandra Pêra num palco municipal de Ipanema, na série das terças."
-   },
-   {
-    "id": "2026-11-19-150",
-    "porque": "Peça de Cecília Ripoll que atravessa 200 anos de educação, de 1916 a 2116."
-   }
-  ],
   "2026-12-16": [
    {
     "id": "f-7396c5aa96",
@@ -101,8 +87,8 @@
   ],
   "2026-12-22": [
    {
-    "id": "f-368d6eb05e",
-    "porque": "Em Copacabana.",
+    "id": "f-25c9de2d70",
+    "porque": "A preço popular, em Lapa.",
     "automatico": true
    },
    {
@@ -118,8 +104,8 @@
   ],
   "2026-12-23": [
    {
-    "id": "f-f816fad6ae",
-    "porque": "Em Copacabana.",
+    "id": "f-0b9491a0cf",
+    "porque": "Em Lapa.",
     "automatico": true
    },
    {
@@ -135,8 +121,8 @@
   ],
   "2026-12-25": [
    {
-    "id": "f-628411cc66",
-    "porque": "Em Copacabana.",
+    "id": "f-1815e1c01a",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    },
    {
@@ -145,8 +131,8 @@
     "automatico": true
    },
    {
-    "id": "f-0405b8de0e",
-    "porque": "Em São Conrado.",
+    "id": "f-1c8bc55de7",
+    "porque": "A preço popular, em Tijuca.",
     "automatico": true
    }
   ],
@@ -179,8 +165,8 @@
     "automatico": true
    },
    {
-    "id": "f-3f48af07d4",
-    "porque": "Em Gávea.",
+    "id": "f-594b0671fd",
+    "porque": "A preço popular, em Lapa.",
     "automatico": true
    }
   ],
@@ -196,8 +182,8 @@
     "automatico": true
    },
    {
-    "id": "f-153694e465",
-    "porque": "Em Copacabana.",
+    "id": "f-acbd30f8cb",
+    "porque": "A preço popular, em Lapa.",
     "automatico": true
    }
   ],
@@ -208,6 +194,11 @@
     "automatico": true
    },
    {
+    "id": "f-74a44fe294",
+    "porque": "Em Lapa.",
+    "automatico": true
+   },
+   {
     "id": "f-a8d323e860",
     "porque": "Em Copacabana.",
     "automatico": true
@@ -215,18 +206,18 @@
   ],
   "2026-12-30": [
    {
-    "id": "f-a31e00ff09",
-    "porque": "Em Jardim Botânico.",
+    "id": "f-56f47277e2",
+    "porque": "Em Lapa.",
+    "automatico": true
+   },
+   {
+    "id": "f-be55b25f02",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    },
    {
     "id": "f-f0e8bb5026",
     "porque": "Em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-f816fad6ae",
-    "porque": "Em Copacabana.",
     "automatico": true
    }
   ],
