@@ -15,15 +15,7 @@ AGENTE = "Mozilla/5.0 (compatible; TodosOsRiosBot/0.3; agenda cultural aberta do
 SAIDA = os.environ.get("SAIDA", "saida-plataformas")
 PAUSA = 3
 
-ALVOS = {  # décima quinta rodada (16/12/2026): rodas de rua e noite — Tá Sendo, mapa oficial das rodas, Shotgun
-    "noite": [
-        "https://tasendo.com.br/samba-pagode-hoje-no-rj",
-        "https://tasendo.com.br/rio-de-janeiro/locais/pedra-do-sal",
-        "https://tasendo.com.br/robots.txt",
-        "https://cultura.prefeitura.rio/wp-content/uploads/sites/38/2025/01/MAPA-DAS-RODAS-DE-SAMBA-2025-2.pdf",
-        "https://shotgun.live/pt-br/cities/rio-de-janeiro",
-        "https://bafafa.com.br/agenda-cultural",
-    ],
+ALVOS = {  # décima sexta rodada (16/12/2026): leitura completa do Tá Sendo (abaixo)
 }
 
 
@@ -75,6 +67,12 @@ def main():
             resumo.append(item)
             print(plataforma, st, len(corpo), url, flush=True)
             time.sleep(PAUSA)
+    # Tá Sendo, leitura completa (16/12/2026)
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import agendas
+    with open(os.path.join(SAIDA, "tasendo.json"), "w", encoding="utf-8") as f:
+        json.dump(agendas.tasendo(SAIDA), f, ensure_ascii=False)
     with open(os.path.join(SAIDA, "resumo.json"), "w", encoding="utf-8") as f:
         json.dump(resumo, f, ensure_ascii=False, indent=1)
 
