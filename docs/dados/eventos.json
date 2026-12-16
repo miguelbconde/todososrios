@@ -5,7 +5,7 @@
   "fim": "2027-02-14",
   "titulo": "Programação de hoje até 14 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-16T00:32-03:00",
+ "atualizado_em": "2026-12-16T01:32-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -2067,6 +2067,46 @@
    "sessoes": [
     {
      "data": "2026-12-16",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró do Pôr do Sol",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quiosque Rayz Beach Point",
+   "endereco": "Rua Martim Afonso, 15",
+   "bairro": "Leme",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Quiosque Rayz Beach Point, no Leme.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-do-por-do-sol-23-12-26",
+   "id": "f-d2e90244d5",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Forró at Quiosque Rayz Beach Point, Leme.",
+   "sinopse_es": "Forró en Quiosque Rayz Beach Point, Leme.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
      "hora": "18:30"
     }
    ],
@@ -2145,6 +2185,41 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Roda Mpb no Glorioso",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e MPB no Glorioso Cultural Bar, no Catete.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/roda-mpb-no-glorioso-2026-12-16",
+   "id": "f-1950102bcd",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and MPB at Glorioso Cultural Bar, Catete.",
+   "sinopse_es": "Samba y MPB en Glorioso Cultural Bar, Catete.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 44,00 (na Sympla)",
    "preco_min": 44.0,
    "preco_max": 44.0,
@@ -2180,6 +2255,41 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "A partir de R$ 15",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Kiala - Fruta Do Pé",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba na Casa Savana, no Centro, com Fruta do Pé.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/kiala-fruta-do-pe",
+   "id": "f-2c723d7764",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Casa Savana, Centro, with Fruta do Pé.",
+   "sinopse_es": "Samba en Casa Savana, Centro, con Fruta do Pé.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "Plateia R$ 40 (inteira) / R$ 20 (meia); balcão R$ 30 / R$ 15",
    "preco_min": 15,
    "preco_max": 40,
@@ -2205,6 +2315,41 @@
    "sinopse_en": "Leila Pinheiro celebrates 45 years on stage with a show devoted to samba and Brazilian music classics, in the year Teatro Nelson Rodrigues turns 50.",
    "sinopse_es": "Leila Pinheiro celebra 45 años de carrera con un show dedicado al samba y a clásicos de la música brasileña, en el año en que el Teatro Nelson Rodrigues cumple 50.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Memórias do Samba: Teresa Cristina part. Velha Guarda da Portela",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Arena Cultural Carlos Roberto de Oliveira (Dicró)",
+   "endereco": "Rua Flora Lôbo, s/n",
+   "bairro": "Penha Circular",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba na Arena Cultural Carlos Roberto de Oliveira (Dicró), na Penha Circular, com Teresa Cristina.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/memorias-do-samba-teresa-cristina-part-velha-guarda-da-portela-as-19h",
+   "id": "f-aa73a6bce3",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Arena Cultural Carlos Roberto de Oliveira (Dicró), Penha Circular, with Teresa Cristina.",
+   "sinopse_es": "Samba en Arena Cultural Carlos Roberto de Oliveira (Dicró), Penha Circular, con Teresa Cristina.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -2256,6 +2401,46 @@
    "sinopse_en": "First edition in Brazil of the showcase that took Brazilian theatre to Portugal and to Portuguese-speaking African countries: eight theatre and dance pieces on memory, Afro-Brazilian identity and migration, including \"Mãe preta\" and \"Migraaaantes\", plus two panel discussions.",
    "sinopse_es": "Primera edición en Brasil de la muestra que llevó teatro brasileño a Portugal y a países africanos de lengua portuguesa: ocho espectáculos de teatro y danza sobre memoria, identidad afrobrasileña y migración, entre ellos \"Mãe preta\" y \"Migraaaantes\", además de dos mesas de debate.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Surubar",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Suru Bar",
+   "endereco": "Rua da Lapa, 151",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba no Suru Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26",
+   "id": "f-c6af10110c",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Samba at Suru Bar, Lapa.",
+   "sinopse_es": "Samba en Suru Bar, Lapa.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -2510,6 +2695,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "A partir de R$ 33",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Quartas de Verão: Nosso Sentimento + DJ Tacinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Pagode no Bar do Belo, no Recreio dos Bandeirantes, com Nosso Sentimento.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/quartas-de-verao-nosso-sentimento-dj-tacinho",
+   "id": "f-8f7b8b6dfb",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pagode at Bar do Belo, Recreio dos Bandeirantes, with Nosso Sentimento.",
+   "sinopse_es": "Pagode en Bar do Belo, Recreio dos Bandeirantes, con Nosso Sentimento.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -2546,6 +2766,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Aura Gonzalez - Concha Acústico",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "TLT Bar",
+   "endereco": "Rua Visconde de Silva, 14",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "MPB e jazz/blues no TLT Bar, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/aura-gonzalez-concha-acustico",
+   "id": "f-be87944986",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB and jazz/blues at TLT Bar, Botafogo.",
+   "sinopse_es": "MPB y jazz/blues en TLT Bar, Botafogo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -2572,6 +2827,116 @@
    "sinopse_en": "\"As Coisas que me Tiram o Sono\" runs at Teatro Poeira, in Botafogo, until December 16.",
    "sinopse_es": "\"As Coisas que me Tiram o Sono\" en cartel en el Teatro Poeira, en Botafogo, hasta el 16 de diciembre.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Ensaio de rua da Vila Isabel",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Boulevard 28 de Setembro",
+   "endereco": "Boulevard 28 de Setembro",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Ensaio de rua da Unidos de Vila Isabel no Boulevard 28 de Setembro, com Gamadinho. Samba e pagode.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ensaio-de-rua-da-vila-isabel-16-12-26",
+   "id": "f-f9770acc34",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Street rehearsal of the Unidos de Vila Isabel samba school on Boulevard 28 de Setembro, with Gamadinho. Samba and pagode.",
+   "sinopse_es": "Ensayo callejero de la escuela Unidos de Vila Isabel en el Boulevard 28 de Setembro, con Gamadinho. Samba y pagode.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:30"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Maravilhas de Baile na Vizinha 123",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vizinha 123",
+   "endereco": "Rua Henrique de Novais, 123",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró na Vizinha 123, em Botafogo, com Maravilhas de Baile.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://nubank.com.br/cobrar/9e5iq3/68bec1b1-bfab-48c2-8bdf-947ff5e84aff",
+   "id": "f-170a1e3c45",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Forró at Vizinha 123, Botafogo, with Maravilhas de Baile.",
+   "sinopse_es": "Forró en Vizinha 123, Botafogo, con Maravilhas de Baile.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "LUQUINHAS Á VONTADE e Convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Soulbrado",
+   "endereco": "Estrada de Jacarepaguá, 6860",
+   "bairro": "Anil",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Samba e pagode no Soulbrado, no Anil, com Bokaloka.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/luquinhas-a-vontade-e-convidados-2026-12-16",
+   "id": "f-e6de044630",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Soulbrado, Anil, with Bokaloka.",
+   "sinopse_es": "Samba y pagode en Soulbrado, Anil, con Bokaloka.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -2831,6 +3196,41 @@
     }
    ],
    "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Manalu e os Brasa Blues",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mississipi Delta Blues Bar RJ",
+   "endereco": "Rua Pedro Ernesto, 89",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Forró, MPB e jazz/blues no Mississipi Delta Blues Bar RJ, na Gamboa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/manalu-e-os-brasa-blues-17-12-26",
+   "id": "f-19cce253a5",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró, MPB and jazz/blues at Mississipi Delta Blues Bar RJ, Gamboa.",
+   "sinopse_es": "Forró, MPB y jazz/blues en Mississipi Delta Blues Bar RJ, Gamboa.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
    "preco_min": null,
    "preco_max": null,
    "gratis": true,
@@ -2855,6 +3255,76 @@
    "sinopse_en": "UFRJ's Symphony Orchestra, Coral Brasil Ensemble and the UFRJ School of Music choir play Christmas pastorals by Heinichen and Schiassi and Mozart's Vesperae Solemnes at the São Francisco de Paula Church. Free admission.",
    "sinopse_es": "La Orquesta Sinfónica de la UFRJ, el Coral Brasil Ensemble y el coro de la Escuela de Música de la UFRJ tocan pastorales navideñas de Heinichen y Schiassi y las Vísperas Solemnes de Mozart en la Iglesia de São Francisco de Paula. Entrada libre.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Juntos & Misturados no Quintal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba e pagode no Quintal da Clementina, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/juntos-misturados-no-quintal",
+   "id": "f-ca9c116d34",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Quintal da Clementina, Centro.",
+   "sinopse_es": "Samba y pagode en Quintal da Clementina, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile do Forró de Pife no Glorioso - Último do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Glorioso Cultural Bar, no Catete.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-forro-de-pife-no-glorioso-ultimo-do-ano",
+   "id": "f-cc9c2de878",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Glorioso Cultural Bar, Catete.",
+   "sinopse_es": "Forró en Glorioso Cultural Bar, Catete.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -3972,6 +4442,46 @@
      "hora": "20:00"
     },
     {
+     "data": "2026-12-24",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró às quintas no TLT Bar",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "TLT Bar",
+   "endereco": "Rua Visconde de Silva, 14",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no TLT Bar, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://wa.me/5521969687166",
+   "id": "f-cb0c65c306",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Forró at TLT Bar, Botafogo.",
+   "sinopse_es": "Forró en TLT Bar, Botafogo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    },
+    {
      "data": "2026-12-18",
      "hora": "20:00"
     }
@@ -4125,6 +4635,76 @@
    "sessoes": [
     {
      "data": "2026-12-17",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40",
+   "preco_min": 40.0,
+   "preco_max": 40.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Encontrin das Quintas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Villa, Planetário Gávea",
+   "endereco": "Rua Vice-Governador Rúbens Berardo, 100",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e pagode na Villa, Planetário Gávea, com Di Propósito.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/encontrin-das-quintas-2026-12-17",
+   "id": "f-d846615e3d",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Villa, Planetário Gávea, with Di Propósito.",
+   "sinopse_es": "Samba y pagode en Villa, Planetário Gávea, con Di Propósito.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba Independente Dos Bons Costumes",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba e pagode na Fundição Progresso, na Lapa, com SIBC - Samba Independente dos Bons Costumes.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-independente-dos-bons-costumes-17-12",
+   "id": "f-fa07aa170f",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Fundição Progresso, Lapa, with SIBC - Samba Independente dos Bons Costumes.",
+   "sinopse_es": "Samba y pagode en Fundição Progresso, Lapa, con SIBC - Samba Independente dos Bons Costumes.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
      "hora": "22:00"
     }
    ],
@@ -4153,6 +4733,116 @@
    "sinopse_en": "Samba show with Samba de Lei at Carioca da Gema, Lapa.",
    "sinopse_es": "Show de samba con Samba de Lei en Carioca da Gema, Lapa.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sambinha do Mirante do Arvrão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mirante do Arvrão",
+   "endereco": "Rua Armando de Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba, pagode e funk no Mirante do Arvrão, no Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambinha-do-mirante-do-arvrao-2026-12-20",
+   "id": "f-a7d3951f74",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Samba, pagode and funk at Mirante do Arvrão, Vidigal.",
+   "sinopse_es": "Samba, pagode y funk en Mirante do Arvrão, Vidigal.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "BEISE recebe: Pitiko",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beise Arte Bar",
+   "endereco": "Praia de Botafogo, 454",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e MPB no Beise Arte Bar, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/beise-recebe-pitiko-2026-12-18",
+   "id": "f-056d3c9ae9",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and MPB at Beise Arte Bar, Botafogo.",
+   "sinopse_es": "Samba y MPB en Beise Arte Bar, Botafogo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Notturnia no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Pop e rock no Terraço da Vila, em Vila Isabel, com Notturnia.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/notturnia-no-terraco-da-vila-2026-12-18",
+   "id": "f-1250b0b6ae",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pop and rock at Terraço da Vila, Vila Isabel, with Notturnia.",
+   "sinopse_es": "Pop y rock en Terraço da Vila, Vila Isabel, con Notturnia.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -4278,6 +4968,151 @@
    "sinopse_en": "Launch of the catalogue of the collection that founded the National Historical Museum Library, a reference in numismatic studies, on Museologist's Day.",
    "sinopse_es": "Presentación del catálogo de la colección que dio origen a la Biblioteca del Museo Histórico Nacional, referencia en estudios de numismática, en el Día de la Persona Museóloga.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Luan Satyro Convida Dada Yute - Noite de Reggae e Brasilidades",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Longboard Paradise",
+   "endereco": "Avenida Paulo Tapajós, 616",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "MPB e reggae no Longboard Paradise, no Recreio dos Bandeirantes.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/luan-satyro-convida-dada-yute-noite-de-reggae-e-brasilidades",
+   "id": "f-4f24a0782c",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB and reggae at Longboard Paradise, Recreio dos Bandeirantes.",
+   "sinopse_es": "MPB y reggae en Longboard Paradise, Recreio dos Bandeirantes.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Forró da Praça",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça São Salvador",
+   "endereco": "Praça São Salvador",
+   "bairro": "Laranjeiras",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró na Praça São Salvador, em Laranjeiras.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26",
+   "id": "f-75a18cd8c7",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Forró at Praça São Salvador, Laranjeiras.",
+   "sinopse_es": "Forró en Praça São Salvador, Laranjeiras.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Roda de Fanfarra da Orquestra do Beco",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alfa Bar e Cultura",
+   "endereco": "Rua do Mercado, 34",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba no Alfa Bar e Cultura, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/roda-de-fanfarra-da-orquestra-do-beco-18-12-26",
+   "id": "f-97b0814a2b",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Alfa Bar e Cultura, Centro.",
+   "sinopse_es": "Samba en Alfa Bar e Cultura, Centro.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Hipernova - Pop Rock 90 & 2000",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Macaco Caolho Rock 'N Drinks",
+   "endereco": "Rua Capitão Salomão, 57",
+   "bairro": "Humaitá",
+   "regiao": "Zona Sul",
+   "sinopse": "Pop e rock no Macaco Caolho Rock 'N Drinks, no Humaitá.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/hipernova-pop-rock-90-2000-sex-18-dez",
+   "id": "f-b3b37e9ea8",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pop and rock at Macaco Caolho Rock 'N Drinks, Humaitá.",
+   "sinopse_es": "Pop y rock en Macaco Caolho Rock 'N Drinks, Humaitá.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -4471,6 +5306,41 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "A partir de R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Mombojó No Rio De Janeiro!",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Galpão Ladeira das Artes",
+   "endereco": "Rua Conselheiro Lampreia, 225",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "MPB no Galpão Ladeira das Artes, no Cosme Velho, com Mombojó.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mombojo-no-rio-de-janeiro",
+   "id": "f-3d292574f8",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB at Galpão Ladeira das Artes, Cosme Velho, with Mombojó.",
+   "sinopse_es": "MPB en Galpão Ladeira das Artes, Cosme Velho, con Mombojó.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 22,50 (na Sympla)",
    "preco_min": 22.5,
    "preco_max": 22.5,
@@ -4496,6 +5366,41 @@
    "sinopse_en": "Pagode show with Bem D+ at Bar da Lapa.",
    "sinopse_es": "Show de pagode con Bem D+ en Bar da Lapa.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Oblomov + Madame Salame + Sonho Líquido no Stigmata Studio - RJ",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Stigmata Studio",
+   "endereco": "Travessa do Comércio, 16",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Rock no Stigmata Studio, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/oblomov-madame-salame-sonho-liquido-no-stigmata-studio-rj",
+   "id": "f-4e615c8c41",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Stigmata Studio, Centro.",
+   "sinopse_es": "Rock en Stigmata Studio, Centro.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -4567,6 +5472,81 @@
    "sinopse_en": "Sarau (open performance evening) at the Arena Cultural Jovelina Pérola Negra, in Pavuna.",
    "sinopse_es": "Sarao en la Arena Cultural Jovelina Pérola Negra, en Pavuna.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sambotica na Capiberibe - Último do Ano!",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Samba no Centro Cultural Capiberibe 27, no Santo Cristo, com Sambotica.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambotica-na-capiberibe-ultimo-do-ano",
+   "id": "f-6a76f9ccfd",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Centro Cultural Capiberibe 27, Santo Cristo, with Sambotica.",
+   "sinopse_es": "Samba en Centro Cultural Capiberibe 27, Santo Cristo, con Sambotica.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Lapa do Meu Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Arcos da Lapa",
+   "endereco": "Lapa, Rio de Janeiro - RJ, 20031-040, Brasil",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba e pagode nos Arcos da Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lapa-do-meu-samba-25-12-26",
+   "id": "f-8cdd42aa6b",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Arcos da Lapa.",
+   "sinopse_es": "Samba y pagode en Arcos da Lapa.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -4685,6 +5665,41 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "A partir de R$ 66",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Marcos Ariel convida",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "CAVE Music Lounge",
+   "endereco": "Rua Gustavo Sampaio, 598 - loja c",
+   "bairro": "Leme",
+   "regiao": "Zona Sul",
+   "sinopse": "MPB e jazz/blues no CAVE Music Lounge, no Leme.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marcos-ariel-convida-juancho-heunulef-piano-branda-jackson-voz-luiz-alves-contrabaixo-e-roberto-mar",
+   "id": "f-c1712b69a0",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB and jazz/blues at CAVE Music Lounge, Leme.",
+   "sinopse_es": "MPB y jazz/blues en CAVE Music Lounge, Leme.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -4710,6 +5725,41 @@
    "sinopse_en": "\"Cantos de Força\" celebrates 10 years of Afrotelúricos at Teatro Municipal Ruth de Souza, in Santa Teresa.",
    "sinopse_es": "\"Cantos de Força\" celebra los 10 años de Afrotelúricos en el Teatro Municipal Ruth de Souza, en Santa Teresa.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "SYSTEM OF A DOWN COVER BRASIL + NU METAL com FRATURA 55",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Calabouço Rock Bar",
+   "endereco": "Rua Felipe Camarão, 130",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "Rock no Calabouço Rock Bar, no Maracanã.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/system-of-a-down-cover-brasil-nu-metal-com-fratura-55",
+   "id": "f-f53c83f8fb",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Calabouço Rock Bar, Maracanã.",
+   "sinopse_es": "Rock en Calabouço Rock Bar, Maracanã.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5134,6 +6184,46 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró da Glória",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Forró da Glória",
+   "endereco": "Rua Santo Amaro, 110",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró na Rua Santo Amaro, 110, na Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26",
+   "id": "f-9c32f4fcb4",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Forró at Forró da Glória.",
+   "sinopse_es": "Forró en Forró da Glória.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 23,99 (na Sympla)",
    "preco_min": 23.99,
    "preco_max": 23.99,
@@ -5253,6 +6343,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "A partir de R$ 33",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode e Gelinho: Suel (Edição Especial)",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Samba e pagode no Bar do Belo, no Recreio dos Bandeirantes, com Suel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-e-gelinho-suel-edicao-especial",
+   "id": "f-c595ba6292",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Bar do Belo, Recreio dos Bandeirantes, with Suel.",
+   "sinopse_es": "Samba y pagode en Bar do Belo, Recreio dos Bandeirantes, con Suel.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -5278,6 +6403,41 @@
    "sinopse_en": "Mariroots presents the show \"Só Pedrada!\", marking 20 years, at Fundição Progresso, in Lapa, as part of the venue's summer season.",
    "sinopse_es": "Mariroots presenta el show \"Só Pedrada!\", que marca 20 años, en la Fundição Progresso, en Lapa, dentro de la temporada de verano de la casa.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró do Demo - Duka Santos e os Meninos do Groove",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Clube dos Democráticos",
+   "endereco": "Rua Riachuelo, 91",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Forró no Clube dos Democráticos, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-do-demo-duka-santos-e-os-meninos-do-groove",
+   "id": "f-de2799a4d0",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Clube dos Democráticos, Lapa.",
+   "sinopse_es": "Forró en Clube dos Democráticos, Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5323,6 +6483,41 @@
      "hora": "21:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Memórias do Samba: Teresa Cristina e Velha Guarda da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Hermeto Pascoal",
+   "endereco": "Praça Primeiro de Maio, s/n",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Samba na Areninha Cultural Hermeto Pascoal, em Bangu, com Teresa Cristina.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/memorias-do-samba-teresa-cristina-e-velha-guarda-da-mangueira",
+   "id": "f-2461296de4",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Areninha Cultural Hermeto Pascoal, Bangu, with Teresa Cristina.",
+   "sinopse_es": "Samba en Areninha Cultural Hermeto Pascoal, Bangu, con Teresa Cristina.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "21:00"
+    }
+   ],
    "preco_texto": "R$ 80",
    "preco_min": 80,
    "preco_max": 80,
@@ -5348,6 +6543,111 @@
    "sinopse_en": "Fernanda Santanna performs at Bottle's Bar, at Beco das Garrafas, in Copacabana. Two Fridays.",
    "sinopse_es": "Fernanda Santanna se presenta en el Bottle's Bar, en el Beco das Garrafas, en Copacabana. Dos viernes.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baixo Rock",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Baixo Gávea",
+   "endereco": "Praça Santos Dumont, 116",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Pop e rock na Casa Baixo Gávea.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baixo-rock-2026-12-18",
+   "id": "f-7d26c7484d",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pop and rock at Casa Baixo Gávea.",
+   "sinopse_es": "Pop y rock en Casa Baixo Gávea.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14.0,
+   "preco_max": 14.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Playmobille e convidados no Vibração Coletiva Nectar Vargem Grande",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Nectar Som",
+   "endereco": "Estrada dos Bandeirantes, 22774",
+   "bairro": "Vargem Pequena",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Rock no Nectar Som, em Vargem Pequena.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/playmobille-e-convidados-no-vibracao-coletiva-nectar-vargem-grande-18-de-dezembro",
+   "id": "f-951c55ed32",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Nectar Som, Vargem Pequena.",
+   "sinopse_es": "Rock en Nectar Som, Vargem Pequena.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14.0,
+   "preco_max": 14.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Especial Legião Urbana + Rock Brasil",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Drunks Pub - Campo Grande",
+   "endereco": "Estrada Rio do A, 695",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Rock no Drunks Pub - Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/especial-legiao-urbana-rock-brasil",
+   "id": "f-71b8362200",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Drunks Pub - Campo Grande.",
+   "sinopse_es": "Rock en Drunks Pub - Campo Grande.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5423,6 +6723,146 @@
    "sinopse_en": "A storytelling festival at Teatro Municipal Ruth de Souza, in Santa Teresa, from December 5 to 20.",
    "sinopse_es": "Festival de cuentacuentos en el Teatro Municipal Ruth de Souza, en Santa Teresa, del 5 al 20 de diciembre.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sabadou no Alto",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alto Vidigal Brasil",
+   "endereco": "Rua Armando Almeida Lima, 2",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba, pagode e funk no Alto Vidigal Brasil.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sabadou-no-alto-19-12",
+   "id": "f-3db45e9923",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba, pagode and funk at Alto Vidigal Brasil.",
+   "sinopse_es": "Samba, pagode y funk en Alto Vidigal Brasil.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 75",
+   "preco_min": 75.0,
+   "preco_max": 75.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba & Feijoada com Família Moadir no Rio Scenarium",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba no Rio Scenarium, no Centro, com Família Moadir.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-feijoada-com-familia-moadir-no-rio-scenarium-19-12",
+   "id": "f-878c601fb2",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Rio Scenarium, Centro, with Família Moadir.",
+   "sinopse_es": "Samba en Rio Scenarium, Centro, con Família Moadir.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 29",
+   "preco_min": 29.0,
+   "preco_max": 29.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Yago Costa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba e pagode no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/yago-costa",
+   "id": "f-b6207ec11f",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Beco do Rato, Lapa.",
+   "sinopse_es": "Samba y pagode en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Banda do Dedé + DJ Chambinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Laje",
+   "endereco": "Rua Armando Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e pagode no Bar da Laje, no Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/19-12-sab-banda-do-dede-dj-chambinho",
+   "id": "f-e8db52fea0",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Bar da Laje, Vidigal.",
+   "sinopse_es": "Samba y pagode en Bar da Laje, Vidigal.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -5574,6 +7014,81 @@
     {
      "data": "2026-12-19",
      "hora": "14:00"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Mal de Raiz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar Mercadores",
+   "endereco": "Rua do Ouvidor, 21",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba no Bar Mercadores, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26",
+   "id": "f-563268df51",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Samba at Bar Mercadores, Centro.",
+   "sinopse_es": "Samba en Bar Mercadores, Centro.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14.0,
+   "preco_max": 14.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Mapa da Gameleira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Toka do Samba",
+   "endereco": "Avenida Brás de Pina, 1992",
+   "bairro": "Vista Alegre",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode na Toka do Samba, em Vista Alegre.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mapa-da-gameleira-2026-12-19",
+   "id": "f-8c327c538f",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Toka do Samba, Vista Alegre.",
+   "sinopse_es": "Samba y pagode en Toka do Samba, Vista Alegre.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "14:00"
     }
    ],
    "preco_texto": "A partir de R$ 33,99 (na Sympla)",
@@ -5601,6 +7116,76 @@
    "sinopse_en": "Samba circle with Alvorada at Hostel Jo&Joe (Largo do Boticário), Cosme Velho.",
    "sinopse_es": "Rueda de samba con Alvorada en Hostel Jo&Joe (Largo do Boticário), Cosme Velho.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba de Santo Antônio no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba no Terraço da Vila, em Vila Isabel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-de-santo-antonio-no-terraco-da-vila-2026-12-19",
+   "id": "f-8eb3f4d99f",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Terraço da Vila, Vila Isabel.",
+   "sinopse_es": "Samba en Terraço da Vila, Vila Isabel.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Encontro das Mães Boêmias",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alfa Bar e Cultura",
+   "endereco": "Rua do Mercado, 34",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba no Alfa Bar e Cultura, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mae-boemia-19-12-26",
+   "id": "f-9323c003cb",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Alfa Bar e Cultura, Centro.",
+   "sinopse_es": "Samba en Alfa Bar e Cultura, Centro.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -5719,6 +7304,76 @@
     {
      "data": "2026-12-19",
      "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "FOGO NO PARQUINHO no Mirante do Arvrão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mirante do Arvrão",
+   "endereco": "Rua Armando de Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e pagode no Mirante do Arvrão, no Vidigal, com Nego Damoé.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/fogo-no-parquinho-no-mirante-do-arvrao",
+   "id": "f-9cd7c67469",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Mirante do Arvrão, Vidigal, with Nego Damoé.",
+   "sinopse_es": "Samba y pagode en Mirante do Arvrão, Vidigal, con Nego Damoé.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28",
+   "preco_min": 28.0,
+   "preco_max": 28.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bom Gosto e Palitto na Batuq !",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "BATUQ Casa de samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode na BATUQ Casa de samba, na Penha, com Bom Gosto.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-e-palitto-na-batuq",
+   "id": "f-c718546231",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at BATUQ Casa de samba, Penha, with Bom Gosto.",
+   "sinopse_es": "Samba y pagode en BATUQ Casa de samba, Penha, con Bom Gosto.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
     },
     {
      "data": "2026-12-26",
@@ -5786,6 +7441,76 @@
    "sinopse_en": "Pagode show with Samba a Bangu, playing 1990s pagode, at Quintal do Terreiro, Realengo.",
    "sinopse_es": "Show de pagode con Samba a Bangu, con repertorio de pagode de los años 1990, en Quintal do Terreiro, Realengo.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ensaio do Bloco Me Gusta",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Baiúca DJBar",
+   "endereco": "Rua União, 18",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Pop e MPB no Baiúca DJBar, no Santo Cristo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ensaio-do-bloco-me-gusta-19-12-26",
+   "id": "f-2ade6c301f",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pop and MPB at Baiúca DJBar, Santo Cristo.",
+   "sinopse_es": "Pop y MPB en Baiúca DJBar, Santo Cristo.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Salve Simpatia - Pôr do Sol (ÚLTIMA DO ANO)",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Orla 21 Rooftop",
+   "endereco": "Avenida Almirante Silvio de Noronha, 365",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba e MPB no Orla 21 Rooftop, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/salve-simpatia-por-do-sol-ultima-do-ano",
+   "id": "f-337b670003",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and MPB at Orla 21 Rooftop, Centro.",
+   "sinopse_es": "Samba y MPB en Orla 21 Rooftop, Centro.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -5941,6 +7666,76 @@
      "hora": "18:00"
     }
    ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14.0,
+   "preco_max": 14.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Último do Ano - Bar Velha Guarda",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "BAR VELHA GUARDA",
+   "endereco": "Rua César Garcês, 256",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Samba e pagode no BAR VELHA GUARDA, em Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ultimo-do-ano-bar-velha-guarda",
+   "id": "f-540a6b1a3e",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at BAR VELHA GUARDA, Campo Grande.",
+   "sinopse_es": "Samba y pagode en BAR VELHA GUARDA, Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fisheye - Pop Rock Nacional e Internacional",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Macaco Caolho Rock 'N Drinks",
+   "endereco": "Rua Capitão Salomão, 57",
+   "bairro": "Humaitá",
+   "regiao": "Zona Sul",
+   "sinopse": "Pop e rock no Macaco Caolho Rock 'N Drinks, no Humaitá.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/fisheye-pop-rock-nacional-e-internacional-sab-19-dez",
+   "id": "f-6f70be060c",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pop and rock at Macaco Caolho Rock 'N Drinks, Humaitá.",
+   "sinopse_es": "Pop y rock en Macaco Caolho Rock 'N Drinks, Humaitá.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": 0,
    "preco_max": 0,
@@ -5966,6 +7761,76 @@
    "sinopse_en": "The Fort's Camerata, conducted by Diana Sosa, opens with \"The Christmas Waltz\", \"Carol of the Bells\" and \"Jingle Bell Rock\"; the orchestra, with Luiz Potter, goes from \"Noite Feliz\" to \"O Bêbado e a Equilibrista\". Free admission.",
    "sinopse_es": "La Camerata del Fuerte, dirigida por Diana Sosa, abre con \"The Christmas Waltz\", \"Carol of the Bells\" y \"Jingle Bell Rock\"; la orquesta, con Luiz Potter, sigue de \"Noite Feliz\" a \"O Bêbado e a Equilibrista\". Entrada libre.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "John Wayne no Rio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Experience Music",
+   "endereco": "Rua Riachuelo, 20",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Rock no Experience Music, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/john-wayne-no-rio",
+   "id": "f-a5d607fbbe",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Experience Music, Lapa.",
+   "sinopse_es": "Rock en Experience Music, Lapa.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14.0,
+   "preco_max": 14.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Purano com tributo a Pearl Jam e melhores do grunge",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "TT Garage",
+   "endereco": "Estrada do Joá, 3425",
+   "bairro": "Joá",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Rock no TT Garage, no Joá.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/purano-com-tributo-pearl-jam-melhores-do-grunge-sabado-19-12",
+   "id": "f-ccfd3b36f0",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at TT Garage, Joá.",
+   "sinopse_es": "Rock en TT Garage, Joá.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6149,11 +8014,15 @@
     {
      "data": "2026-12-19",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "19:00"
     }
    ],
-   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
-   "preco_min": 22.5,
-   "preco_max": 22.5,
+   "preco_texto": "A partir de R$ 23",
+   "preco_min": 23.0,
+   "preco_max": 23.0,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -6168,13 +8037,14 @@
    "endereco": "Avenida Mem de Sá, 69",
    "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Show de pagode com Bernini no Bar da Lapa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/bernini-no-bar-da-lapa/3668514",
+   "sinopse": "Samba e pagode no Bar da Lapa, com Bernini.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-bar-da-lapa-2026-12-26",
    "id": "f-2b600a8ba2",
    "entrou_em": "2026-12-15",
-   "sinopse_en": "Pagode show with Bernini at Bar da Lapa.",
-   "sinopse_es": "Show de pagode con Bernini en Bar da Lapa.",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Bar da Lapa, with Bernini.",
+   "sinopse_es": "Samba y pagode en Bar da Lapa, con Bernini.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -6281,6 +8151,76 @@
    "sinopse_en": "Samba circle with Grupo Primeiro Amor at Quiosque ao lado do Heliponto da Lagoa.",
    "sinopse_es": "Rueda de samba con el Grupo Primeiro Amor en Quiosque ao lado do Heliponto da Lagoa.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "BEACH LIZARDS + ACK na Audio Rebel",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Audio Rebel",
+   "endereco": "Rua Visconde de Silva, 55",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Rock no Audio Rebel, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/beach-lizards-ack-na-audio-rebel",
+   "id": "f-b7ff261ca5",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Audio Rebel, Botafogo.",
+   "sinopse_es": "Rock en Audio Rebel, Botafogo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "BLACK SABBATH + CLASSIC ROCK com Sabbra Cadabra + Daroz Trio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Calabouço Rock Bar",
+   "endereco": "Rua Felipe Camarão, 130",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "Rock e jazz/blues no Calabouço Rock Bar, no Maracanã.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/black-sabbath-classic-rock-com-sabbra-cadabra-daroz-trio",
+   "id": "f-c13a7ff966",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock and jazz/blues at Calabouço Rock Bar, Maracanã.",
+   "sinopse_es": "Rock y jazz/blues en Calabouço Rock Bar, Maracanã.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6511,6 +8451,146 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Show Memórias do Samba: Teresa Cristina e Velha Guarda da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Herbert Vianna - Maré",
+   "endereco": "Rua Evanildo Alves, s/nº",
+   "bairro": "Maré",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba na Areninha Cultural Herbert Vianna - Maré, com Teresa Cristina.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/show-memorias-do-samba-teresa-cristina-e-velha-guarda-da-mangueira",
+   "id": "f-7317f71491",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Areninha Cultural Herbert Vianna - Maré, with Teresa Cristina.",
+   "sinopse_es": "Samba en Areninha Cultural Herbert Vianna - Maré, con Teresa Cristina.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "O Maior Festival de New Metal do Rio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Heavy Beer Bar",
+   "endereco": "Rua Ceará, 104",
+   "bairro": "Praça da Bandeira",
+   "regiao": "Zona Norte",
+   "sinopse": "Rock no Heavy Beer Bar, na Praça da Bandeira.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/o-maior-festival-de-new-metal-do-rio-2026-12-19",
+   "id": "f-75f948b755",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Heavy Beer Bar, Praça da Bandeira.",
+   "sinopse_es": "Rock en Heavy Beer Bar, Praça da Bandeira.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró Carioca",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Glorioso Cultural Bar, no Catete.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-carioca",
+   "id": "f-7df7b8a644",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Glorioso Cultural Bar, Catete.",
+   "sinopse_es": "Forró en Glorioso Cultural Bar, Catete.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Um Belo Sábado Apresenta: Rdn",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Pagode no Bar do Belo, no Recreio dos Bandeirantes.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/um-belo-sabado-apresenta-rdn-2026-12-19",
+   "id": "f-7ec5bacf9c",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pagode at Bar do Belo, Recreio dos Bandeirantes.",
+   "sinopse_es": "Pagode en Bar do Belo, Recreio dos Bandeirantes.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -6536,6 +8616,116 @@
    "sinopse_en": "Barão Vermelho plays at Circo Voador, in Lapa.",
    "sinopse_es": "Barão Vermelho se presenta en el Circo Voador, en Lapa.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Tendinha Da Sorte - Casa Savana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/tendinha-da-sorte-casa-savana",
+   "id": "f-8cbe880488",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Casa Savana, Centro.",
+   "sinopse_es": "Samba en Casa Savana, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró Natalino com Trio Nilopolitano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quiosque Só no Sapatinho",
+   "endereco": "Avenida Almirante Alves Câmara Júnior",
+   "bairro": "Jardim Guanabara",
+   "regiao": "Zona Norte",
+   "sinopse": "Forró no Quiosque Só no Sapatinho, no Jardim Guanabara.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-natalino-com-trio-nilopolitano-19-12-26",
+   "id": "f-90c2c6d514",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Quiosque Só no Sapatinho, Jardim Guanabara.",
+   "sinopse_es": "Forró en Quiosque Só no Sapatinho, Jardim Guanabara.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró de Roda no Baixo Copa Pub",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Baixo Copa Pub",
+   "endereco": "Rua Aires Saldanha, 13 D",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Baixo Copa Pub, em Copacabana.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-de-roda-no-baixo-copa-pub-26-12-26",
+   "id": "f-efddb2fa1c",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Forró at Baixo Copa Pub, Copacabana.",
+   "sinopse_es": "Forró en Baixo Copa Pub, Copacabana.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6578,6 +8768,41 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró em Copa 4ª Edição",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Copacabana Olympico Club",
+   "endereco": "Rua Pompeu Loureiro, 116",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Copacabana Olympico Club.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-em-copa-4-edicao",
+   "id": "f-a9613d391b",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Copacabana Olympico Club.",
+   "sinopse_es": "Forró en Copacabana Olympico Club.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "21:00"
     }
    ],
@@ -6606,6 +8831,111 @@
    "sinopse_en": "The group Cone Crew Diretoria in concert at Fundição Progresso, in Lapa, as part of the venue's summer season.",
    "sinopse_es": "Show del grupo Cone Crew Diretoria en la Fundição Progresso, en Lapa, dentro de la temporada de verano de la casa.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Tributo Cazuza & Queen - Nectar Som",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Nectar Som",
+   "endereco": "Estrada dos Bandeirantes, 22774",
+   "bairro": "Vargem Pequena",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "MPB e rock no Nectar Som, em Vargem Pequena.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/tributo-cazuza-queen-nectar-som",
+   "id": "f-6b2ab10794",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB and rock at Nectar Som, Vargem Pequena.",
+   "sinopse_es": "MPB y rock en Nectar Som, Vargem Pequena.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "On the Rocks",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Baixo Gávea",
+   "endereco": "Praça Santos Dumont, 116",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Rock na Casa Baixo Gávea.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/on-the-rocks",
+   "id": "f-7352ec9cc3",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Casa Baixo Gávea.",
+   "sinopse_es": "Rock en Casa Baixo Gávea.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Uma Noite no Palácio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "G.R.E.S. Estação Primeira de Mangueira",
+   "endereco": "Rua Visconde de Niterói, 1072",
+   "bairro": "Mangueira",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode na quadra da Estação Primeira de Mangueira.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/uma-noite-no-palacio-2026-12-19",
+   "id": "f-7654a39172",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at G.R.E.S. Estação Primeira de Mangueira.",
+   "sinopse_es": "Samba y pagode en G.R.E.S. Estação Primeira de Mangueira.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -6687,6 +9017,41 @@
      "hora": "22:00"
     }
    ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Jam de Fim de Ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mississipi Delta Blues Bar RJ",
+   "endereco": "Rua Pedro Ernesto, 89",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Rock e jazz/blues no Mississipi Delta Blues Bar RJ, na Gamboa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/jam-de-fim-de-ano",
+   "id": "f-9ae5981999",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock and jazz/blues at Mississipi Delta Blues Bar RJ, Gamboa.",
+   "sinopse_es": "Rock y jazz/blues en Mississipi Delta Blues Bar RJ, Gamboa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "22:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -6712,6 +9077,76 @@
    "sinopse_en": "Delacruz, Pagode do Adame and DJ Saddam in the Noites de Verão series, atop Morro da Urca.",
    "sinopse_es": "Delacruz, Pagode do Adame y DJ Saddam en la serie Noites de Verão, en lo alto del Morro da Urca.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19.0,
+   "preco_max": 19.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Especial MTV Rock -Banda Aero",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Drunks Pub - Campo Grande",
+   "endereco": "Estrada Rio do A, 695",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Rock no Drunks Pub - Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/especial-mtv-rock-banda-aero",
+   "id": "f-a8cfa7e1ac",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Drunks Pub - Campo Grande.",
+   "sinopse_es": "Rock en Drunks Pub - Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "23:55"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Dandara Alves no Rio Scenarium",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba e MPB no Rio Scenarium, no Centro, com Dandara Alves.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/dandara-alves-no-rio-scenarium-19-12",
+   "id": "f-5943a12f58",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and MPB at Rio Scenarium, Centro, with Dandara Alves.",
+   "sinopse_es": "Samba y MPB en Rio Scenarium, Centro, con Dandara Alves.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6789,6 +9224,76 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Farias e Chininha na Praia",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praia da Reserva, Ilha 24 - Quiosque Miramar",
+   "endereco": "Avenida Lúcio Costa, 24",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Samba e pagode na Praia da Reserva, Ilha 24 - Quiosque Miramar, na Barra da Tijuca, com Farias.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/farias-e-chininha-na-praia",
+   "id": "f-f259503bd1",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Praia da Reserva, Ilha 24 - Quiosque Miramar, Barra da Tijuca, with Farias.",
+   "sinopse_es": "Samba y pagode en Praia da Reserva, Ilha 24 - Quiosque Miramar, Barra da Tijuca, con Farias.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Banda Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/banda-beco-do-rato-2026-12-20",
+   "id": "f-1100c031d0",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Beco do Rato, Lapa.",
+   "sinopse_es": "Samba en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "12:00"
     }
    ],
@@ -6817,6 +9322,41 @@
    "sinopse_en": "Samba circle with Samba Digo na Cadência and Maestro Junior at Ferreirinha Bar, Jardim Botânico.",
    "sinopse_es": "Rueda de samba con el Samba Digo na Cadência y el Maestro Junior en Ferreirinha Bar, Jardim Botânico.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Banda Deita e Rola + DJ Chambinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Laje",
+   "endereco": "Rua Armando Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e pagode no Bar da Laje, no Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/20-12-dom-banda-deita-e-rola-dj-chambinho",
+   "id": "f-9631a42687",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Bar da Laje, Vidigal.",
+   "sinopse_es": "Samba y pagode en Bar da Laje, Vidigal.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -6859,6 +9399,41 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sambinha do Alto",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alto Vidigal Brasil",
+   "endereco": "Rua Armando Almeida Lima, 2",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba, pagode e funk no Alto Vidigal Brasil.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambinha-do-alto-20-12",
+   "id": "f-ed659997d0",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba, pagode and funk at Alto Vidigal Brasil.",
+   "sinopse_es": "Samba, pagode y funk en Alto Vidigal Brasil.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "12:30"
     }
    ],
@@ -6894,6 +9469,112 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Gloriosa Roda de Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça Edson Cortes (Pista Central)",
+   "endereco": "Avenida Augusto Severo",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba na Praça Edson Cortes (Pista Central), na Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/gloriosa-roda-de-samba-20-12-26",
+   "id": "f-4dc15eb857",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Praça Edson Cortes (Pista Central), Glória.",
+   "sinopse_es": "Samba en Praça Edson Cortes (Pista Central), Glória.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 29",
+   "preco_min": 29.0,
+   "preco_max": 29.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba Colinda com Adilson Da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Boteco Colinda",
+   "endereco": "Avenida das Américas, 5000",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Samba e pagode no Boteco Colinda, na Barra da Tijuca, com Adilson da Vila.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-colinda-20-12-com-adilson-da-vila-feijoada-opcional",
+   "id": "f-69e3be5dce",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Boteco Colinda, Barra da Tijuca, with Adilson da Vila.",
+   "sinopse_es": "Samba y pagode en Boteco Colinda, Barra da Tijuca, con Adilson da Vila.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile das Passistas no Alto Vidigal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alto Vidigal Brasil",
+   "endereco": "Rua Armando Almeida Lima, 2",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba, pagode e funk no Alto Vidigal Brasil.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-das-passistas-no-alto-vidigal-20-12",
+   "id": "f-6aca0b6ff6",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba, pagode and funk at Alto Vidigal Brasil.",
+   "sinopse_es": "Samba, pagode y funk en Alto Vidigal Brasil.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "15:00"
     }
    ],
@@ -6921,6 +9602,41 @@
    "entrou_em": "2026-12-15",
    "sinopse_en": "Samba circle with Pagode da Garagem and Arruda, in a Christmas edition, at Renascença Clube, Andaraí.",
    "sinopse_es": "Rueda de samba con el Pagode da Garagem y Arruda, en edición de Navidad, en Renascença Clube, Andaraí.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "T2K - 10 anos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro de Arena Elza Osborne - Lona Cultural",
+   "endereco": "Estrada Rio do A, 220",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Rock no Teatro de Arena Elza Osborne - Lona Cultural, em Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/t2k-10-anos",
+   "id": "f-18f840b90d",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Teatro de Arena Elza Osborne - Lona Cultural, Campo Grande.",
+   "sinopse_es": "Rock en Teatro de Arena Elza Osborne - Lona Cultural, Campo Grande.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -7067,6 +9783,77 @@
    "sinopse_en": "A children's concert in which the Petrobras Symphony plays Christmas classics and Mundo Bita hits, launching the album \"Natal do Bita\".",
    "sinopse_es": "Concierto para niños en el que la Petrobras Sinfónica toca clásicos navideños y éxitos de Mundo Bita, con el lanzamiento del álbum \"Natal do Bita\".",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ho Ho Rock",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Calabouço Rock Bar",
+   "endereco": "Rua Felipe Camarão, 130",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "Rock no Calabouço Rock Bar, no Maracanã.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ho-ho-rock",
+   "id": "f-6da221b887",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Calabouço Rock Bar, Maracanã.",
+   "sinopse_es": "Rock en Calabouço Rock Bar, Maracanã.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Xoxó no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba no Terraço da Vila, em Vila Isabel, com Samba do Xoxó.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-xoxo-no-terraco-da-vila-2026-12-20",
+   "id": "f-7d69feeb3e",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Samba at Terraço da Vila, Vila Isabel, with Samba do Xoxó.",
+   "sinopse_es": "Samba en Terraço da Vila, Vila Isabel, con Samba do Xoxó.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -7227,6 +10014,42 @@
    "sinopse_en": "The Awurê party holds its \"Veste Branco\" edition on the São Sebastião stage at Fundição Progresso, in Lapa, from 4 p.m.",
    "sinopse_es": "La fiesta Awurê hace su edición \"Veste Branco\" en el escenario São Sebastião de la Fundição Progresso, en Lapa, desde las 16 h.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode do Origem",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Essência do Samba",
+   "endereco": "Rua Honório, 1258",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode na Essência do Samba, no Cachambi.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-do-origem-20-12-essencia-do-samba",
+   "id": "f-4e466b06e6",
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Essência do Samba, Cachambi.",
+   "sinopse_es": "Samba y pagode en Essência do Samba, Cachambi.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -7411,6 +10234,146 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Koió Sessions",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Baiúca DJBar",
+   "endereco": "Rua União, 18",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "MPB no Baiúca DJBar, no Santo Cristo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/koio-sessions-20-12-26",
+   "id": "f-64da4c899b",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB at Baiúca DJBar, Santo Cristo.",
+   "sinopse_es": "MPB en Baiúca DJBar, Santo Cristo.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Memórias do Samba: Teresa Cristina e Velha Guarda da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Terra",
+   "endereco": "Rua Marcos de Macedo, s/nº",
+   "bairro": "Guadalupe",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba na Areninha Cultural Terra, em Guadalupe, com Teresa Cristina.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/memorias-do-samba-teresa-cristina-e-velha-guarda-da-mangueira-2026-12-20",
+   "id": "f-9b25a35e95",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Areninha Cultural Terra, Guadalupe, with Teresa Cristina.",
+   "sinopse_es": "Samba en Areninha Cultural Terra, Guadalupe, con Teresa Cristina.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Seu Domingo de Verão com Chininha",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Soulbrado",
+   "endereco": "Estrada de Jacarepaguá, 6860",
+   "bairro": "Anil",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Samba e pagode no Soulbrado, no Anil.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/seu-domingo-de-verao-com-chininha",
+   "id": "f-44451b4059",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Soulbrado, Anil.",
+   "sinopse_es": "Samba y pagode en Soulbrado, Anil.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Terreiro De Crioulo Na Savana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/terreiro-de-crioulo-na-savana",
+   "id": "f-784957f848",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Casa Savana, Centro.",
+   "sinopse_es": "Samba en Casa Savana, Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "18:00"
     }
    ],
@@ -7438,6 +10401,41 @@
    "entrou_em": "2026-12-15",
    "sinopse_en": "Forró night with Forró do Barba, at sunset, at Céu Beach Club, Barra de Guaratiba.",
    "sinopse_es": "Noche de forró con Forró do Barba, al atardecer, en Céu Beach Club, Barra de Guaratiba.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ocidentais, Margem E Parmegianos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Stigmata Studio",
+   "endereco": "Travessa do Comércio, 16",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Rock no Stigmata Studio, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ocidentais-margem-e-parmegianos",
+   "id": "f-e470c59b1d",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Stigmata Studio, Centro.",
+   "sinopse_es": "Rock en Stigmata Studio, Centro.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -7556,6 +10554,41 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Vozes do Brasil no show “Bossa & Outras Bossas”",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "MPB no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/vozes-do-brasil-no-show-bossa-outras-bossas-2026-12-20",
+   "id": "f-a03ca34b76",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB at Vinícius Show Bar, Ipanema.",
+   "sinopse_es": "MPB en Vinícius Show Bar, Ipanema.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "21:00"
     }
    ],
@@ -7584,6 +10617,41 @@
    "sinopse_en": "Marvio Ciribelli and guests pay tribute to Sérgio Mendes and Chico Buarque at Bottle's Bar, at Beco das Garrafas, in Copacabana. Two Sundays.",
    "sinopse_es": "Marvio Ciribelli e invitados rinden homenaje a Sérgio Mendes y Chico Buarque en el Bottle's Bar, en el Beco das Garrafas, en Copacabana. Dos domingos.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Resenha Pagode e Chinelo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Clube 4 Linhas",
+   "endereco": "Rua João Vicente, 1231",
+   "bairro": "Bento Ribeiro",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode no Clube 4 Linhas, em Bento Ribeiro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26",
+   "id": "f-0f4cb1cf21",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Clube 4 Linhas, Bento Ribeiro.",
+   "sinopse_es": "Samba y pagode en Clube 4 Linhas, Bento Ribeiro.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -7626,6 +10694,41 @@
    "sessoes": [
     {
      "data": "2026-12-21",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Segunda de Pagode do Zayya",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Zayya Rio Steakhouse",
+   "endereco": "Estrada Benvindo de Novaes, 1820",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Samba e pagode no Zayya Rio Steakhouse, no Recreio dos Bandeirantes, com Farias.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/segunda-de-pagode-do-zayya-21-12-26",
+   "id": "f-994a6c2d77",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Zayya Rio Steakhouse, Recreio dos Bandeirantes, with Farias.",
+   "sinopse_es": "Samba y pagode en Zayya Rio Steakhouse, Recreio dos Bandeirantes, con Farias.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
      "hora": "18:00"
     }
    ],
@@ -7653,6 +10756,76 @@
    "entrou_em": "2026-12-15",
    "sinopse_en": "Samba show with Arlindinho, playing old sambas, at Beco do Rato, Lapa.",
    "sinopse_es": "Show de samba con Arlindinho, con repertorio de sambas antiguos, en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró no Hops Rio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Hops Rio",
+   "endereco": "Travessa do Comércio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Forró no Hops Rio, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26",
+   "id": "f-5fa054c855",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Hops Rio, Centro.",
+   "sinopse_es": "Forró en Hops Rio, Centro.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Natal Anti-Capital!!!",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Estúdio Mutante",
+   "endereco": "Rua Professor Alfredo Gomes, 33",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Rock no Estúdio Mutante, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/natal-anti-capital",
+   "id": "f-676fedd02e",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Estúdio Mutante, Botafogo.",
+   "sinopse_es": "Rock en Estúdio Mutante, Botafogo.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -7798,6 +10971,41 @@
    "sinopse_en": "Lu Oliveira and Rogério Guimarães play in the Carioquinha series, on Mondays, at Little Club in Beco das Garrafas, Copacabana.",
    "sinopse_es": "Lu Oliveira y Rogério Guimarães tocan en la serie Carioquinha, los lunes, en el Little Club del Beco das Garrafas, en Copacabana.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Memórias do Samba - Teresa Cristina e Velha Guarda da Portela",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Renato Russo",
+   "endereco": "Parque Poeta Manuel Bandeira, SN - Aterro do Cocotá - Cocotá, Rio de Janeiro - RJ, 21910-296, Brasil",
+   "bairro": "Cocotá",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba na Areninha Cultural Renato Russo, no Cocotá, com Teresa Cristina.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/memorias-do-samba-teresa-cristina-e-velha-guarda-da-portela",
+   "id": "f-2795088d85",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Areninha Cultural Renato Russo, Cocotá, with Teresa Cristina.",
+   "sinopse_es": "Samba en Areninha Cultural Renato Russo, Cocotá, con Teresa Cristina.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -8020,6 +11228,76 @@
    "sessoes": [
     {
      "data": "2026-12-22",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19.0,
+   "preco_max": 19.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Reggae da Vitória",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mara Club",
+   "endereco": "Rua do Lavradio, 190",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "MPB e reggae no Mara Club, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/reggae-da-vitoria",
+   "id": "f-85464dfe91",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB and reggae at Mara Club, Lapa.",
+   "sinopse_es": "MPB y reggae en Mara Club, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Mar de Choro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Labuta Mar",
+   "endereco": "Rua do Russel, 450 - Loja B",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e jazz/blues no Labuta Mar, na Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26",
+   "id": "f-35cd4b3c3d",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and jazz/blues at Labuta Mar, Glória.",
+   "sinopse_es": "Samba y jazz/blues en Labuta Mar, Glória.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
      "hora": "19:00"
     }
    ],
@@ -8091,6 +11369,41 @@
     {
      "data": "2026-12-22",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró do Vuvu",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vuvu",
+   "endereco": "Rua Sorocaba, 601",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Vuvu, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-do-vuvu-22-12-26",
+   "id": "f-32c17504b8",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Vuvu, Botafogo.",
+   "sinopse_es": "Forró en Vuvu, Botafogo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "20:00"
     },
     {
      "data": "2026-12-29",
@@ -8122,6 +11435,41 @@
    "sinopse_en": "Flávia Dantas and Bernardo Dantas play in the Carioquinha series, on Tuesdays, at Little Club in Beco das Garrafas, Copacabana.",
    "sinopse_es": "Flávia Dantas y Bernardo Dantas tocan en la serie Carioquinha, los martes, en el Little Club del Beco das Garrafas, en Copacabana.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "O Xaxadinho no Severyna",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Severyna",
+   "endereco": "Rua Ipiranga, 54",
+   "bairro": "Laranjeiras",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Severyna, em Laranjeiras.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26",
+   "id": "f-a57e2fbc16",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Severyna, Laranjeiras.",
+   "sinopse_es": "Forró en Severyna, Laranjeiras.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -8305,6 +11653,41 @@
    "sessoes": [
     {
      "data": "2026-12-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode 90",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Pagode na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-90-23-12",
+   "id": "f-de5d2f4e75",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pagode at Casa Savana, Centro.",
+   "sinopse_es": "Pagode en Casa Savana, Centro.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
      "hora": "20:00"
     }
    ],
@@ -8332,6 +11715,41 @@
    "entrou_em": "2026-12-15",
    "sinopse_en": "Samba circle with Samba do Xoxó and guests at Beco do Rato, Lapa.",
    "sinopse_es": "Rueda de samba con el Samba do Xoxó y invitados en Beco do Rato, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Texas Scream",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Coordenadas Bar",
+   "endereco": "Rua da Passagem, 19",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Pop e rock no Coordenadas Bar, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/texas-scream",
+   "id": "f-61f1f2cb37",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pop and rock at Coordenadas Bar, Botafogo.",
+   "sinopse_es": "Pop y rock en Coordenadas Bar, Botafogo.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -8368,6 +11786,76 @@
    "sinopse_en": "Samba show with Gabriel Teixeira at Carioca da Gema, Lapa.",
    "sinopse_es": "Show de samba con Gabriel Teixeira en Carioca da Gema, Lapa.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19.0,
+   "preco_max": 19.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Rock Natal a Festa - Especial Evanescence e Pitty",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Drunks Pub - Campo Grande",
+   "endereco": "Estrada Rio do A, 695",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Rock no Drunks Pub - Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/rock-natal-a-festa-especial-evanescence-e-pitty",
+   "id": "f-2ea9c7b82b",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Drunks Pub - Campo Grande.",
+   "sinopse_es": "Rock en Drunks Pub - Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "NP Faz a Festa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Batuque e Bola",
+   "endereco": "Rua Lins de Vasconcelos, 263",
+   "bairro": "Méier",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode no Batuque e Bola, no Méier.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/np-faz-a-festa-2026-12-25",
+   "id": "f-263e3f3f7a",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Batuque e Bola, Méier.",
+   "sinopse_es": "Samba y pagode en Batuque e Bola, Méier.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -8448,6 +11936,76 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14.0,
+   "preco_max": 14.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Natal Zero Grau",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quiosque Zero Grau",
+   "endereco": "Rua Olímpia Esteves, 1051",
+   "bairro": "Padre Miguel",
+   "regiao": "Zona Oeste",
+   "sinopse": "Samba e pagode no Quiosque Zero Grau, em Padre Miguel, com Nosso Sentimento.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/natal-zero-grau",
+   "id": "f-679077dc5b",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Quiosque Zero Grau, Padre Miguel, with Nosso Sentimento.",
+   "sinopse_es": "Samba y pagode en Quiosque Zero Grau, Padre Miguel, con Nosso Sentimento.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19.0,
+   "preco_max": 19.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile do Preto",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Boteco na Rua",
+   "endereco": "Rua Itatitara, 355",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Pagode no Boteco na Rua, em Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-preto-2026-12-25",
+   "id": "f-af19450617",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Pagode at Boteco na Rua, Campo Grande.",
+   "sinopse_es": "Pagode en Boteco na Rua, Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 23,99 (na Sympla)",
    "preco_min": 23.99,
    "preco_max": 23.99,
@@ -8473,6 +12031,41 @@
    "sinopse_en": "Samba circle with Fruta do Pé, in a Christmas edition, at Renascença Clube, Andaraí.",
    "sinopse_es": "Rueda de samba con Fruta do Pé, en edición de Navidad, en Renascença Clube, Andaraí.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "BANHO DE FÉ + NESSA VIBE o baile",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Toka do Samba",
+   "endereco": "Avenida Brás de Pina, 1992",
+   "bairro": "Vista Alegre",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode na Toka do Samba, em Vista Alegre.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/banho-de-fe-nessa-vibe-o-baile",
+   "id": "f-058ceb9c4c",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Toka do Samba, Vista Alegre.",
+   "sinopse_es": "Samba y pagode en Toka do Samba, Vista Alegre.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -8550,6 +12143,181 @@
    "sessoes": [
     {
      "data": "2026-12-26",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 75",
+   "preco_min": 75.0,
+   "preco_max": 75.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba & Feijoada com Adilson da Vila no Rio Scenarium",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba no Rio Scenarium, no Centro, com Adilson da Vila.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-feijoada-com-adilson-da-vila-no-rio-scenarium-26-12",
+   "id": "f-15e4ee1b37",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba at Rio Scenarium, Centro, with Adilson da Vila.",
+   "sinopse_es": "Samba en Rio Scenarium, Centro, con Adilson da Vila.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Banda Coincidência + DJ Chambinho + Igor Sorriso (Salgueiro) + passistas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Laje",
+   "endereco": "Rua Armando Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e pagode no Bar da Laje, no Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/26-12-sab-banda-coincidencia-dj-chambinho-igor-sorriso-salgueiro-passistas",
+   "id": "f-6d50d35bd6",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Bar da Laje, Vidigal.",
+   "sinopse_es": "Samba y pagode en Bar da Laje, Vidigal.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Rock 80 Festival Copacabana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça do Lido",
+   "endereco": "Praça do Lido, s/n",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Rock e jazz/blues na Praça do Lido, em Copacabana.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-26-e-27-dezembro",
+   "id": "f-72d9a77257",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock and jazz/blues at Praça do Lido, Copacabana.",
+   "sinopse_es": "Rock y jazz/blues en Praça do Lido, Copacabana.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Nobre com Dudu Nobre e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Cacique de Ramos",
+   "endereco": "Rua Uranos, 1326",
+   "bairro": "Olaria",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode no Cacique de Ramos, em Olaria, com Xande de Pilares e Dudu Nobre.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-nobre-com-dudu-nobre-e-convidados-26-12-26",
+   "id": "f-c13cc9123f",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Cacique de Ramos, Olaria, with Xande de Pilares e Dudu Nobre.",
+   "sinopse_es": "Samba y pagode en Cacique de Ramos, Olaria, con Xande de Pilares e Dudu Nobre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bernini no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode no Terraço da Vila, em Vila Isabel, com Bernini.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-terraco-da-vila-2026-12-26",
+   "id": "f-125c9c9d04",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Terraço da Vila, Vila Isabel, with Bernini.",
+   "sinopse_es": "Samba y pagode en Terraço da Vila, Vila Isabel, con Bernini.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
      "hora": "16:00"
     }
    ],
@@ -8578,6 +12346,76 @@
    "sinopse_en": "Talk by historian, teacher, writer and songwriter Luiz Antonio Simas at MIS Copacabana, part of Projeto TEM, free admission.",
    "sinopse_es": "Charla del historiador, profesor, escritor y compositor Luiz Antonio Simas en el MIS de Copacabana, por el Projeto TEM, con entrada gratuita.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28",
+   "preco_min": 28.0,
+   "preco_max": 28.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "SUEL + DINHO LUZ na BATUQ!!!",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "BATUQ Casa de samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode na BATUQ Casa de samba, na Penha, com Suel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/suel-dinho-luz-na-batuq",
+   "id": "f-40e3c66824",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at BATUQ Casa de samba, Penha, with Suel.",
+   "sinopse_es": "Samba y pagode en BATUQ Casa de samba, Penha, con Suel.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Dipropósito no Mirante do Arvrão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mirante do Arvrão",
+   "endereco": "Rua Armando de Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba, pagode e funk no Mirante do Arvrão, no Vidigal, com Di Propósito.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/diproposito-no-mirante-do-arvrao",
+   "id": "f-6d5c6ecd99",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba, pagode and funk at Mirante do Arvrão, Vidigal, with Di Propósito.",
+   "sinopse_es": "Samba, pagode y funk en Mirante do Arvrão, Vidigal, con Di Propósito.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -8764,6 +12602,111 @@
    "sessoes": [
     {
      "data": "2026-12-26",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14.0,
+   "preco_max": 14.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Tributos a Slipknot e Korn com The Nameless e Make Me Bad",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "TT Garage",
+   "endereco": "Estrada do Joá, 3425",
+   "bairro": "Joá",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Rock no TT Garage, no Joá.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/2-bandas-tributos-slipknot-korn-com-a-bandas-the-nameless-e-make-me-bad-sabado-26-12",
+   "id": "f-d4e93fc075",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at TT Garage, Joá.",
+   "sinopse_es": "Rock en TT Garage, Joá.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile do Raiz do Sana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Glorioso Cultural Bar, no Catete.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-raiz-do-sana",
+   "id": "f-d6de1c68e4",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Forró at Glorioso Cultural Bar, Catete.",
+   "sinopse_es": "Forró en Glorioso Cultural Bar, Catete.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19.0,
+   "preco_max": 19.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Aniversário do boteco na rua",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Boteco na Rua",
+   "endereco": "Rua Itatitara, 355",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Samba e pagode no Boteco na Rua, em Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/aniversario-do-boteco-na-rua",
+   "id": "f-f70140d706",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Boteco na Rua, Campo Grande.",
+   "sinopse_es": "Samba y pagode en Boteco na Rua, Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
      "hora": "19:30"
     }
    ],
@@ -8827,6 +12770,146 @@
    "sinopse_en": "Jay Vaquer in concert at Teatro Rival.",
    "sinopse_es": "Show de Jay Vaquer en el Teatro Rival.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Último Pagode da Nicole do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba e pagode na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ultimo-pagode-da-nicole-do-ano-no-rio-de-janeiro",
+   "id": "f-23410b67b3",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Samba and pagode at Casa Savana, Centro.",
+   "sinopse_es": "Samba y pagode en Casa Savana, Centro.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40",
+   "preco_min": 40.0,
+   "preco_max": 40.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Carlos Evanney - Especial fim de ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51 - h",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "MPB no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/carlos-evanney-especial-fim-de-ano",
+   "id": "f-28987649ee",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB at Teatro Brigitte Blair, Copacabana.",
+   "sinopse_es": "MPB en Teatro Brigitte Blair, Copacabana.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Carol Saboya no show “Bossas e outros Sons”",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "MPB no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/carol-saboya-no-show-bossas-e-outros-sons",
+   "id": "f-802d136c99",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "MPB at Vinícius Show Bar, Ipanema.",
+   "sinopse_es": "MPB en Vinícius Show Bar, Ipanema.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Metallica Tributo - Anesthesia ao Vivo !",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Heavy Beer Bar",
+   "endereco": "Rua Ceará, 104",
+   "bairro": "Praça da Bandeira",
+   "regiao": "Zona Norte",
+   "sinopse": "Rock no Heavy Beer Bar, na Praça da Bandeira.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/metallica-tributo-anesthesia-ao-vivo",
+   "id": "f-95006d0ea6",
+   "entrou_em": "2026-12-16",
+   "sinopse_en": "Rock at Heavy Beer Bar, Praça da Bandeira.",
+   "sinopse_es": "Rock en Heavy Beer Bar, Praça da Bandeira.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {

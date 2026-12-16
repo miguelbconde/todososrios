@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-16 03:00 UTC",
- "segundos": 197,
+ "feito_em": "2026-12-16 03:36 UTC",
+ "segundos": 206,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30390,
+   "caracteres": 30302,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -166,16 +166,15 @@
    ],
    "degraus": [
     "feed (20 itens)",
-    "venda oficial (13 páginas)",
-    "dados estruturados (13 eventos)",
-    "texto de 15 página(s)"
+    "venda oficial (12 páginas)",
+    "dados estruturados (12 eventos)",
+    "texto de 14 página(s)"
    ],
-   "caracteres": 34155,
+   "caracteres": 32243,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
     "https://www.barcariocadagema.com.br/shows",
-    "https://zig.tickets/evento/rennan-ribeiro-1512",
     "https://zig.tickets/evento/samba-djorge-1610",
     "https://zig.tickets/evento/samba-de-lei-1712",
     "https://zig.tickets/evento/dani-coimbra-1812",
@@ -189,7 +188,7 @@
     "https://zig.tickets/evento/pedro-menezes-2912",
     "https://zig.tickets/evento/flavia-saolli-3012"
    ],
-   "mencoes_de_data": 211,
+   "mencoes_de_data": 196,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -226,7 +225,7 @@
    "degraus": [
     "texto de 19 página(s)"
    ],
-   "caracteres": 49299,
+   "caracteres": 49311,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -249,7 +248,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 156,
+   "mencoes_de_data": 155,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -267,7 +266,7 @@
     "feed (15 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 71221,
+   "caracteres": 71204,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
@@ -500,7 +499,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28304,
+   "caracteres": 28290,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -518,7 +517,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 217,
+   "mencoes_de_data": 215,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -602,9 +601,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 11 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 32461,
+   "caracteres": 33200,
    "url_final": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
    "paginas": [
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
@@ -617,9 +616,10 @@
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/concessoes-de-recursos-financeiros-ou-renuncias-de-receitas",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/acoes-e-programas/governanca",
     "https://www.gov.br/museus/pt-br/acesso-a-informacao/receitas-e-despesas/quadro-de-detalhamento-de-programas",
+    "https://www.gov.br/museus/pt-br/museus-ibram/museu-regional-de-caete/acoes-e-programas",
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba/assuntos/noticias/escultura-de-auguste-rodin-volta-a-ser-exibida-no-museu-nacional-de-belas-artes"
    ],
-   "mencoes_de_data": 59,
+   "mencoes_de_data": 60,
    "situacao": "coletada",
    "arquivo": "F045.txt"
   },
@@ -657,29 +657,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 13 página(s)"
-   ],
-   "caracteres": 33343,
-   "url_final": "https://www.realgabinete.com.br",
-   "paginas": [
-    "https://www.realgabinete.com.br",
-    "https://www.realgabinete.com.br/Agenda",
-    "https://www.realgabinete.com.br/Agenda/ler-com-eles-elas-no-real-dia-1512-224s-17h",
-    "https://www.realgabinete.com.br/O-RGPL/Associe-se",
-    "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Sobre-o-Real-Gabinete/Historia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Breve-Cronologia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Presidentes",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Cooperadores",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Estatuto-Social",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
-   ],
-   "mencoes_de_data": 22,
-   "situacao": "coletada",
-   "arquivo": "F049.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -785,22 +765,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 6 página(s)"
-   ],
-   "caracteres": 8238,
-   "url_final": "https://teatrorivalrefit.com.br",
-   "paginas": [
-    "https://teatrorivalrefit.com.br",
-    "https://teatrorivalrefit.com.br/eventos/",
-    "https://teatrorivalrefit.com.br/",
-    "https://teatrorivalrefit.com.br/page/2/",
-    "https://teatrorivalrefit.com.br/page/3/",
-    "https://teatrorivalrefit.com.br/page/60/"
-   ],
-   "mencoes_de_data": 43,
-   "situacao": "coletada",
-   "arquivo": "F062.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 522)"
   },
   {
    "ids": [
@@ -1357,9 +1324,20 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 4 página(s)"
+   ],
+   "caracteres": 5961,
+   "url_final": "https://www.gov.br/jbrj/pt-br",
+   "paginas": [
+    "https://www.gov.br/jbrj/pt-br",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
+    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
+   ],
+   "mencoes_de_data": 16,
+   "situacao": "coletada",
+   "arquivo": "F093.txt"
   },
   {
    "ids": [
@@ -1677,7 +1655,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "recusou a visita (código 403)"
+   "situacao": "recusou a visita (código 522)"
   },
   {
    "ids": [
@@ -2045,9 +2023,30 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "degraus": [
+    "feed (10 itens)",
+    "feed (10 itens)",
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 56342,
+   "url_final": "https://www.uerj.br",
+   "paginas": [
+    "https://www.uerj.br",
+    "https://www.uerj.br/toda-agenda/",
+    "https://www.uerj.br/a-uerj/a-universidade/",
+    "https://www.uerj.br/a-uerj/institucional/",
+    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
+    "https://www.uerj.br/ensino/ensino-na-uerj/",
+    "https://www.uerj.br/ensino/cursos-de-graduacao/",
+    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
+    "https://www.uerj.br/ensino/educacao-basica/",
+    "https://www.uerj.br/ensino/ensino-a-distancia/",
+    "https://www.uerj.br/ensino/estude-na-uerj/",
+    "https://www.uerj.br/ensino/departamentos/"
+   ],
+   "mencoes_de_data": 31,
+   "situacao": "coletada",
+   "arquivo": "F152.txt"
   },
   {
    "ids": [
@@ -2182,7 +2181,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 44141,
+   "caracteres": 38036,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2200,7 +2199,7 @@
     "https://www.travessa.com.br/dvds/filmes",
     "https://www.travessa.com.br/dvds/show"
    ],
-   "mencoes_de_data": 34,
+   "mencoes_de_data": 28,
    "situacao": "coletada",
    "arquivo": "F189.txt"
   },
@@ -2456,7 +2455,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5294,
+   "caracteres": 5280,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",

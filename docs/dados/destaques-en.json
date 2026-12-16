@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T00:32-03:00",
+ "atualizado_em": "2026-12-16T01:32-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -344,6 +344,20 @@
    "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-23"
   },
   {
+   "data": "2026-12-24",
+   "hora": "20:00",
+   "titulo": "Forró às quintas no TLT Bar",
+   "local": "TLT Bar",
+   "bairro": "Botafogo",
+   "porque": "Low-priced, in Botafogo.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-cb0c65c306&dia=2026-12-24"
+  },
+  {
    "data": "2026-12-25",
    "hora": "16:00",
    "titulo": "Samba do Senado: edição de Natal",
@@ -359,31 +373,31 @@
   },
   {
    "data": "2026-12-25",
-   "hora": "16:00",
-   "titulo": "Pagode do Biro: edição de Natal",
-   "local": "Sindicato dos Fumageiros",
-   "bairro": "Tijuca",
-   "porque": "Low-priced, in Tijuca.",
-   "gratis": false,
+   "hora": "17:00",
+   "titulo": "BANHO DE FÉ + NESSA VIBE o baile",
+   "local": "Toka do Samba",
+   "bairro": "Vista Alegre",
+   "porque": "Free, in Vista Alegre.",
+   "gratis": true,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-1c8bc55de7&dia=2026-12-25"
+   "pagina": "https://todososrios.com.br/en/#evento=f-058ceb9c4c&dia=2026-12-25"
   },
   {
    "data": "2026-12-25",
    "hora": "20:00",
-   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
-   "local": "Teatro Multiplan",
-   "bairro": "Barra da Tijuca",
-   "porque": "In Barra da Tijuca.",
+   "titulo": "A Vida Passou por Aqui",
+   "local": "Teatro Fashion Mall",
+   "bairro": "São Conrado",
+   "porque": "In São Conrado.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Teatro"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-25"
+   "pagina": "https://todososrios.com.br/en/#evento=f-0405b8de0e&dia=2026-12-25"
   },
   {
    "data": "2026-12-26",

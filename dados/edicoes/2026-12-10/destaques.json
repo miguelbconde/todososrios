@@ -119,20 +119,27 @@
     "automatico": true
    }
   ],
+  "2026-12-24": [
+   {
+    "id": "f-cb0c65c306",
+    "porque": "A preço popular, em Botafogo.",
+    "automatico": true
+   }
+  ],
   "2026-12-25": [
+   {
+    "id": "f-058ceb9c4c",
+    "porque": "De graça, em Vista Alegre.",
+    "automatico": true
+   },
    {
     "id": "f-1815e1c01a",
     "porque": "A preço popular, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-33ab9caca1",
-    "porque": "Em Barra da Tijuca.",
-    "automatico": true
-   },
-   {
-    "id": "f-1c8bc55de7",
-    "porque": "A preço popular, em Tijuca.",
+    "id": "f-0405b8de0e",
+    "porque": "Em São Conrado.",
     "automatico": true
    }
   ],
@@ -717,6 +724,7 @@
  "automaticos": [
   "2026-12-22",
   "2026-12-23",
+  "2026-12-24",
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
