@@ -1,51 +1,9 @@
 {
- "atualizado_em": "2026-12-14T21:54-03:00",
+ "atualizado_em": "2026-12-15T22:25-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-14",
-   "hora": "17:00",
-   "titulo": "Lançamento: Desbravando Fronteiras, de Paulo Oliveira",
-   "local": "Livraria da Travessa – Centro",
-   "bairro": "Centro",
-   "porque": "Paulo Oliveira launches the book in which he tells his story, growing up in communities of the West Zone.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Livros & Debates"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-0a6ffa3ccf&dia=2026-12-14"
-  },
-  {
-   "data": "2026-12-14",
-   "hora": "19:00",
-   "titulo": "Quarteto Maogani convida Daniel Migliavacca – Festival Radamés Gnattali 120",
-   "local": "Casa do Choro",
-   "bairro": "Centro",
-   "porque": "Quarteto Maogani welcomes Daniel Migliavacca at the festival for Radamés Gnattali's 120th anniversary.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-aafcf39299&dia=2026-12-14"
-  },
-  {
-   "data": "2026-12-14",
-   "hora": "20:00",
-   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
-   "local": "Beco das Garrafas – Little Club",
-   "bairro": "Copacabana",
-   "porque": "Lu Oliveira and Rogério Guimarães in the Monday series at Beco das Garrafas, the cradle of bossa nova.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-153694e465&dia=2026-12-14"
-  },
   {
    "data": "2026-12-15",
    "hora": "18:00",
@@ -553,6 +511,48 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-3f48af07d4&dia=2026-12-27"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "17:00",
+   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
+   "local": "Teatro Multiplan",
+   "bairro": "Barra da Tijuca",
+   "porque": "In Barra da Tijuca.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-28"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "19:30",
+   "titulo": "Yayá do Cavaco: De Raiz em Flor",
+   "local": "Teatro Rival Petrobras",
+   "bairro": "Cinelândia",
+   "porque": "In Cinelândia.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-e05e6a72a2&dia=2026-12-28"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "20:00",
+   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
+   "local": "Beco das Garrafas – Little Club",
+   "bairro": "Copacabana",
+   "porque": "In Copacabana.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-153694e465&dia=2026-12-28"
   }
  ]
 }
