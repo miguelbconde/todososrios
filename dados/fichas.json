@@ -11522,6 +11522,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.",
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca",
+   "sinopse": "Noite de ensaios técnicos na Sapucaí, de graça: às 17h, as mirins Inocentes da Caprichosos, Miúda da Cabuçu e Império do Futuro; às 19h, as escolas do Grupo Especial. Os desfiles oficiais são em 7, 8 e 9 de fevereiro.",
+   "fonte": "Riotur, editorial (calendário dos ensaios técnicos e das escolas mirins, 10/09/2026)",
+   "link": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "trecho_fonte": "Os eventos são gratuitos e antecipam a atmosfera dos desfiles oficiais [...] 24 de janeiro – domingo A partir das 17h: Inocentes da Caprichosos, Miúda da Cabuçu e Império do Futuro A partir das 19h: Unidos de Vila Isabel, Mocidade Independente de Padre Miguel e Unidos da Tijuca",
+   "id": "f-26e95ea7b2",
+   "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "19:00"
     }
@@ -14309,6 +14343,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-14",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "R$ 140 (inteira), R$ 110 (meia solidária, com 1 kg de alimento) e R$ 70 (meia)",
+   "preco_min": 140,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.",
+   "aviso": "",
+   "local": "Jockey Club Brasileiro",
+   "endereco": "Praça Santos Dumont, 31",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "fonte": "Riotur, editorial (CasaBloco 2027, 17/11/2026)",
+   "link": "https://riotur.rio/editorial/casabloco-2027-rio/",
+   "titulo": "CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos",
+   "sinopse": "Noite dedicada ao samba carioca no festival CasaBloco: Moacyr Luz e o Samba do Trabalhador, Diogo Nogueira, com Marina Íris, e o Baile do Cacique de Ramos.",
+   "trecho_fonte": "A abertura dos shows, na quinta-feira (14), será dedicada ao samba carioca, com a noite “Samba Pra Ti”. O público poderá conferir apresentações de Moacyr Luz e Samba do Trabalhador, Diogo Nogueira, com participação de Marina Íris, e Baile do Cacique de Ramos. [...] Horário dos shows: 14/01 – a partir das 16h 15/01 – a partir das 16h 16/01 – a partir das 15h Ingressos: a partir de R$ 140 (inteira), R$ 70 (meia-entrada) e R$ 110 (meia solidária, mediante doação de 1 kg de alimento).",
+   "id": "f-39b649f5a3",
+   "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-11",
      "hora": "19:00"
     },
@@ -14638,6 +14706,40 @@
    "trecho_fonte": "2026-12-11 17:00 até 2026-12-11 23:00 | Baile Charme Essência Black 11/12 | Casa Carnaval, Rua do Mercado Centro | organizador: Casa Carnaval",
    "id": "f-3d33915b69",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.",
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá",
+   "sinopse": "Escolas da Série Ouro passam o samba-enredo na Sapucaí, em ensaio aberto, antes dos desfiles de 5 e 6 de fevereiro. Nesta noite: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá.",
+   "fonte": "Riotur, editorial (Série Ouro: programação dos ensaios técnicos, 26/11/2026)",
+   "link": "https://riotur.rio/editorial/serie-ouro-confira-a-programacao-completa-dos-ensaios-tecnicos-para-o-carnaval-2027/",
+   "trecho_fonte": "A programação foi distribuída em três noites, com entrada gratuita para o público. [...] Sexta-feira, 15 de janeiro – A partir das 21h São Clemente Inocentes de Belford Roxo Arranco do Engenho de Dentro Acadêmicos de Vigário Geral Estácio de Sá",
+   "id": "f-3d8dbd416e",
+   "entrou_em": "2026-12-16"
   },
   {
    "cartaz": null,
@@ -16944,6 +17046,44 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-10",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "R$ 20 (lote promocional, 300 ingressos); depois de R$ 60 a R$ 100 (inteira) e de R$ 30 a R$ 50 (meia). Crianças até 5 anos não pagam",
+   "preco_min": 20,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte de imprensa, sem link de venda; os ensaios de dezembro já passaram. Conferir na Fundição Progresso quando a venda aparecer na ronda.",
+   "aviso": "",
+   "titulo": "Céu na Terra: ensaio aberto na Fundição Progresso",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O bloco de Santa Teresa ensaia para o Carnaval de 2027, que homenageia Tim Maia, nas manhãs de domingo da Fundição Progresso, das 11h às 15h.",
+   "fonte": "Diário do Rio (02/12/2026)",
+   "link": "https://diariodorio.com/carnaval/2026/12/02/carnaval-2027-ceu-na-terra-tera-boneco-gigante-de-tim-maia-e-ensaios-na-fundicao-progresso.html",
+   "trecho_fonte": "Datas: 6 e 13 de dezembro de 2026 e 10 e 17 de janeiro de 2027 [...] Horário: Das 11h às 15h [...] Local: Fundição Progresso – Rua dos Arcos, 24, Lapa [...] Lote promocional: R$ 20 (limitado a 300 ingressos); Primeiro lote: R$ 60 (inteira) e R$ 30 (meia); Segundo lote: R$ 80 (inteira) e R$ 40 (meia); Terceiro lote: R$ 100 (inteira) e R$ 50 (meia). [...] Gratuidade: Crianças de até cinco anos.",
+   "id": "f-50dc800f6b",
+   "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "20:00"
     }
@@ -18335,6 +18475,40 @@
    "trecho_fonte": "ter., 24 de nov. Branka / 24 de nov. de 2026, 19:30 Carioca da Gema, Av. Mem de Sá, 79 - Centro, Rio de Janeiro - RJ, 20230-150, Brasil A cantora e compositora carioca Vanessa Ebons (também conhecida pelo apelido carinhoso de Nessa) destaca-se na cena contemporânea do samba e da MPB no Rio de Janeiro. Dona de uma presença de palco marcante e de uma voz potente, a artista é reconhecida por misturar influências românticas e acústicas || Valor entrada de terça ate quinta - R$ 30,00 sexta e sábado - R$ 35,00 véspera de feriado - R$35,00",
    "id": "f-5b47b5a89c",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "R$ 140 (inteira), R$ 110 (meia solidária, com 1 kg de alimento) e R$ 70 (meia)",
+   "preco_min": 140,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.",
+   "aviso": "",
+   "local": "Jockey Club Brasileiro",
+   "endereco": "Praça Santos Dumont, 31",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "fonte": "Riotur, editorial (CasaBloco 2027, 17/11/2026)",
+   "link": "https://riotur.rio/editorial/casabloco-2027-rio/",
+   "titulo": "CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença",
+   "sinopse": "Noite do Norte e do Nordeste no CasaBloco: o bloco Sinfônica Ambulante abre, seguido de Fafá de Belém, nos 50 anos de carreira, do Baile Cigano de Sidney Magal e de Alceu Valença.",
+   "trecho_fonte": "Na sexta-feira (15), a noite “É Festa do Norte ao Nordeste” celebra a diversidade musical e cultural dessas regiões do país. A programação começa com o bloco Sinfônica Ambulante e segue com Fafá de Belém, que comemora 50 anos de carreira, e o Baile Cigano de Sidney Magal. Outra grande atração da noite é o cantor e compositor pernambucano Alceu Valença. [...] Horário dos shows: 14/01 – a partir das 16h 15/01 – a partir das 16h 16/01 – a partir das 15h Ingressos: a partir de R$ 140 (inteira), R$ 70 (meia-entrada) e R$ 110 (meia solidária, mediante doação de 1 kg de alimento).",
+   "id": "f-5b5e0ba4cc",
+   "entrou_em": "2026-12-16"
   },
   {
    "cartaz": null,
@@ -20504,6 +20678,40 @@
    "trecho_fonte": "17 / dez || FRANCESCA LO CICERO || 20:00 (QUI) | Little Club || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-6dce58081f",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.",
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari",
+   "sinopse": "Escolas da Série Ouro passam o samba-enredo na Sapucaí, em ensaio aberto, antes dos desfiles de 5 e 6 de fevereiro. Nesta noite: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari.",
+   "fonte": "Riotur, editorial (Série Ouro: programação dos ensaios técnicos, 26/11/2026)",
+   "link": "https://riotur.rio/editorial/serie-ouro-confira-a-programacao-completa-dos-ensaios-tecnicos-para-o-carnaval-2027/",
+   "trecho_fonte": "A programação foi distribuída em três noites, com entrada gratuita para o público. [...] Sábado, 16 de janeiro – a partir das 18h Acadêmicos de Santa Cruz Unidos do Jacarezinho Em Cima da Hora Botafogo Samba Clube Unidos do Porto da Pedra Império Serrano União do Parque Acari",
+   "id": "f-6e70904959",
+   "entrou_em": "2026-12-16"
   },
   {
    "cartaz": null,
@@ -23888,6 +24096,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-23",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.",
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti",
+   "sinopse": "Noite de ensaios técnicos na Sapucaí, de graça: às 17h30, as mirins Golfinhos do Rio de Janeiro, Ainda Existem Crianças na Vila Kennedy e Corações Unidos do CIEP; às 20h, as escolas do Grupo Especial. Os desfiles oficiais são em 7, 8 e 9 de fevereiro.",
+   "fonte": "Riotur, editorial (calendário dos ensaios técnicos e das escolas mirins, 10/09/2026)",
+   "link": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "trecho_fonte": "Os eventos são gratuitos e antecipam a atmosfera dos desfiles oficiais [...] 23 de janeiro – sábado A partir das 17h30: Golfinhos do Rio de Janeiro, Ainda Existem Crianças na Vila Kennedy e Corações Unidos do CIEP A partir das 20h : União de Maricá, Beija-Flor de Nilópolis e Paraíso do Tuiuti",
+   "id": "f-8835cafff9",
+   "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-17",
      "hora": "19:00"
     },
@@ -24251,6 +24493,40 @@
    "trecho_fonte": "2026-12-05 16:00 até 2026-12-05 23:59 | ARLINDINHO na BATUQ! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba",
    "id": "f-8b1104fd8d",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.",
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela",
+   "sinopse": "Noite de ensaios técnicos na Sapucaí, de graça: às 17h30, as mirins Petizes da Penha, Nova Geração do Estácio e Infantes do Lins; às 20h, as escolas do Grupo Especial. Os desfiles oficiais são em 7, 8 e 9 de fevereiro.",
+   "fonte": "Riotur, editorial (calendário dos ensaios técnicos e das escolas mirins, 10/09/2026)",
+   "link": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "trecho_fonte": "Os eventos são gratuitos e antecipam a atmosfera dos desfiles oficiais [...] 30 de janeiro – sábado A partir das 17h30: Petizes da Penha, Nova Geração do Estácio e Infantes do Lins A partir das 20h: Acadêmicos do Salgueiro, Imperatriz Leopoldinense e Portela",
+   "id": "f-8b33a55f33",
+   "entrou_em": "2026-12-16"
   },
   {
    "cartaz": null,
@@ -27308,6 +27584,40 @@
    "trecho_fonte": "2026-12-13 12:00 até 2026-12-13 22:00 | UM ANO DE PAGODE DA GIGI - NO MUHCAB | MUHCAB - Museu da História e da Cultura Afro-Brasileira, Rua Pedro Ernesto  | organizador: CMC EVENTOS | https://www.sympla.com.br/evento/um-ano-de-pagode-da-gigi-no-muhcab/3666865",
    "id": "f-a0c35676c9",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "R$ 140 (inteira), R$ 110 (meia solidária, com 1 kg de alimento) e R$ 70 (meia)",
+   "preco_min": 140,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.",
+   "aviso": "",
+   "local": "Jockey Club Brasileiro",
+   "endereco": "Praça Santos Dumont, 31",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "fonte": "Riotur, editorial (CasaBloco 2027, 17/11/2026)",
+   "link": "https://riotur.rio/editorial/casabloco-2027-rio/",
+   "titulo": "CasaBloco 2027: Noite dos Tambores, com BaianaSystem, Imperatriz Leopoldinense e Cortejo Afro com Larissa Luz",
+   "sinopse": "Encerramento do CasaBloco com tambores de matriz africana: Tambores de Olokun, a bateria da Imperatriz Leopoldinense, Cortejo Afro com Larissa Luz, BaianaSystem, Buchecha e Cabra Guaraná.",
+   "trecho_fonte": "O encerramento dos shows, no sábado (16), será marcado pela “Noite dos Tambores”, que celebra as influências africanas e as tradições carnavalescas brasileiras. A programação reúne Tambores de Olokun, Imperatriz Leopoldinense, Cortejo Afro, que recebe a cantora Larissa Luz, BaianaSystem, Buchecha e Cabra Guaraná. [...] Horário dos shows: 14/01 – a partir das 16h 15/01 – a partir das 16h 16/01 – a partir das 15h Ingressos: a partir de R$ 140 (inteira), R$ 70 (meia-entrada) e R$ 110 (meia solidária, mediante doação de 1 kg de alimento).",
+   "id": "f-a0e32b2501",
+   "entrou_em": "2026-12-16"
   },
   {
    "cartaz": null,
@@ -32077,6 +32387,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-31",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.",
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira",
+   "sinopse": "Noite de ensaios técnicos na Sapucaí, de graça: às 17h, a Lavagem da Sapucaí; às 19h, as escolas do Grupo Especial. Os desfiles oficiais são em 7, 8 e 9 de fevereiro.",
+   "fonte": "Riotur, editorial (calendário dos ensaios técnicos e das escolas mirins, 10/09/2026)",
+   "link": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "trecho_fonte": "Os eventos são gratuitos e antecipam a atmosfera dos desfiles oficiais [...] 31 de janeiro – domingo A partir das 17h : Lavagem da Sapucaí A partir das 19h: Unidos do Viradouro, Acadêmicos do Grande Rio e Estação Primeira de Mangueira",
+   "id": "f-c6a1ff2995",
+   "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-16",
      "hora": "19:00"
     },
@@ -33984,6 +34328,40 @@
    "id": "f-d1b5f7b7eb",
    "entrou_em": "2026-11-25",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-11",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "De R$ 60 a R$ 90, conforme o lote (meia-entrada ou entrada solidária, com 1 kg de alimento)",
+   "preco_min": 60,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Horário é o da abertura da casa. Venda pela Eventim, sem link no texto da fonte. Há ensaios também em 18 e 25/1, ainda sem horário: ficam em pendentes.",
+   "aviso": "",
+   "titulo": "Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Cordão do Boitatá abre a temporada de 2027 com um show-ensaio no Circo Voador, com Spok, Teresa Cristina, Marina Íris, Felipe Cordeiro e Mariana Baltar.",
+   "fonte": "Diário do Rio (10/12/2026)",
+   "link": "https://diariodorio.com/agenda/2026/12/10/cordao-do-boitata-ensaia-no-circo-voador-com-teresa-cristina-mariana-baltar-e-marina-iris.html",
+   "trecho_fonte": "Data: 11 de janeiro de 2027 (segunda-feira) [...] Local: Circo Voador, Rua dos Arcos, s/nº, Lapa, RJ [...] Abertura da casa: 19h [...] Classificação: 18 anos [...] Lote 1 - R$60 (400 ingressos) [...] Lote 4 - R$90 (400 ingressos) [...] Na estreia, o grupo recebe convidados como Spok, Teresa Cristina, Marina Íris, Felipe Cordeiro e Mariana Baltar.",
+   "id": "f-d21553e8cc",
+   "entrou_em": "2026-12-16"
   },
   {
    "cartaz": null,
@@ -36277,6 +36655,40 @@
    "id": "f-e2b00c012e",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.",
+   "aviso": "",
+   "local": "Sambódromo (Passarela do Samba)",
+   "endereco": "Rua Marquês de Sapucaí, s/nº",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel",
+   "sinopse": "Escolas da Série Ouro passam o samba-enredo na Sapucaí, em ensaio aberto, antes dos desfiles de 5 e 6 de fevereiro. Nesta noite: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel.",
+   "fonte": "Riotur, editorial (Série Ouro: programação dos ensaios técnicos, 26/11/2026)",
+   "link": "https://riotur.rio/editorial/serie-ouro-confira-a-programacao-completa-dos-ensaios-tecnicos-para-o-carnaval-2027/",
+   "trecho_fonte": "A programação foi distribuída em três noites, com entrada gratuita para o público. [...] Domingo, 17 de janeiro, a partir das 18h Unidos da Ponte Unidos de Bangu Acadêmicos de Niterói União da Ilha do Governador Unidos de Padre Miguel",
+   "id": "f-e2b4d2499e",
+   "entrou_em": "2026-12-16"
   },
   {
    "cartaz": null,

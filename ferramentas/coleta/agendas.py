@@ -456,6 +456,87 @@ def riotur(pasta):
             "provavelmente_fora": len(fora), "falhas": falhas[:20]}
 
 
+# ------------------------------------------------------------------ Riotur: notícias de Carnaval (desde 16/12/2026)
+# A Riotur publica no "editorial" do site as listas do Carnaval: ensaios técnicos na Sapucaí, ensaios de rua das escolas,
+# festivais e, perto de 15/1, o calendário oficial dos blocos de rua (em 2026, um texto por fim de semana e listas
+# temáticas). O robô lê só as notícias de Carnaval novas ou alteradas e guarda o texto inteiro para a redação.
+RIOTUR_CARNAVAL_CACHE = "riotur-carnaval-cache.json"
+RIOTUR_CARNAVAL_DIAS = 150
+RIOTUR_CARNAVAL_URL = re.compile(r"carnaval|bloco|folia|sapuca|ensaio|samba|desfile|cord[aã]o|baile|megabloco|preta-gil", re.I)
+
+
+def _texto_editorial(pagina):
+    """Título e texto de uma notícia do editorial da Riotur (do "Publicado em" ao rodapé)."""
+    m = re.search(r'og:title" content="([^"]*)', pagina)
+    titulo = limpo(m.group(1)) if m else ""
+    corpo = re.sub(r"<script.*?</script>|<style.*?</style>", " ", pagina, flags=re.S)
+    corpo = re.sub(r"<br\s*/?>|</(p|li|h\d|div|tr)>", "\n", corpo, flags=re.I)
+    corpo = html.unescape(re.sub(r"<[^>]+>", " ", corpo))
+    linhas = [re.sub(r"\s+", " ", l).strip() for l in corpo.split("\n")]
+    corpo = "\n".join(l for l in linhas if l)
+    a = corpo.find("Publicado em")
+    b = corpo.find("Sobre o Rio", a if a >= 0 else 0)
+    texto = corpo[a:b] if a >= 0 and b > a else corpo
+    return titulo, texto.strip()[:20000]
+
+
+def riotur_carnaval(pasta):
+    falhas = []
+    cache = {}
+    try:
+        p = os.path.join(pasta, RIOTUR_CARNAVAL_CACHE)
+        if os.path.exists(p):
+            cache = json.load(open(p, encoding="utf-8"))
+        else:
+            import subprocess
+            out = subprocess.run(["git", "show", f"origin/coleta-bruta:{RIOTUR_CARNAVAL_CACHE}"], capture_output=True, timeout=120)
+            if out.returncode == 0:
+                cache = json.loads(out.stdout.decode("utf-8"))
+    except Exception:
+        cache = {}
+    st, xml = baixar(f"{RIOTUR}/editorial-sitemap.xml")
+    time.sleep(RIOTUR_PAUSA)
+    if st != 200:
+        return {"falhas": [f"mapa do editorial indisponível (código {st})"]}
+    corte = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=RIOTUR_CARNAVAL_DIAS)).isoformat()
+    paginas = {u: lm for u, lm in re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", xml)
+               if lm >= corte and RIOTUR_CARNAVAL_URL.search(u)}
+    novo, baixadas = {}, 0
+    for url, lm in sorted(paginas.items(), key=lambda x: x[1], reverse=True):
+        antigo = cache.get(url)
+        if antigo and antigo.get("lastmod") == lm:
+            novo[url] = antigo; continue
+        if baixadas >= 80:
+            if antigo:
+                novo[url] = antigo
+            continue
+        st, txt = baixar(url)
+        time.sleep(RIOTUR_PAUSA)
+        baixadas += 1
+        if st != 200:
+            falhas.append(f"{url.rstrip('/').rsplit('/', 1)[-1]} (código {st})")
+            if antigo:
+                novo[url] = antigo
+            continue
+        titulo, texto = _texto_editorial(txt)
+        novo[url] = {"lastmod": lm, "titulo": titulo, "texto": texto, "nova_em": (antigo or {}).get("nova_em") or HOJE.isoformat()}
+    json.dump(novo, open(os.path.join(pasta, RIOTUR_CARNAVAL_CACHE), "w", encoding="utf-8"), ensure_ascii=False)
+    blocos = [u for u, c in novo.items() if re.search(r"\bblocos?\b|carnaval de rua|megabloco", c["titulo"] + " " + u.replace("-", " "), re.I)
+              and "2027" in (c["titulo"] + u + c["texto"][:3000]) and not re.search(r"inscri|casabloco", c["titulo"] + u, re.I)]
+    with open(os.path.join(pasta, "FAGENDA_riotur_carnaval.txt"), "w", encoding="utf-8") as f:
+        f.write("FAGENDA_riotur_carnaval | Riotur — notícias de Carnaval do site oficial (ensaios técnicos, ensaios de rua, "
+                "festivais e o calendário oficial dos blocos de rua) | fonte oficial da Prefeitura: fatos aproveitáveis, "
+                "texto próprio | " + RIOTUR + "/editorial/\n")
+        if blocos:
+            f.write(f"## ATENÇÃO: {len(blocos)} notícia(s) de blocos de 2027 (o calendário oficial pode ter saído): "
+                    + " ".join(blocos) + "\n")
+        for url, c in sorted(novo.items(), key=lambda x: x[1]["lastmod"], reverse=True):
+            f.write(f"\n### {c['titulo']} | {url} | alterada em {c['lastmod'][:10]} | vista pela primeira vez em {c['nova_em']}\n")
+            f.write(c["texto"] + "\n")
+    return {"noticias_de_carnaval": len(novo), "baixadas_hoje": baixadas, "noticias_de_blocos_2027": len(blocos),
+            "falhas": falhas[:20]}
+
+
 # ------------------------------------------------------------------ Bilheteria Digital (desde 25/11/2026)
 BD = "https://www.bilheteriadigital.com"
 
@@ -754,7 +835,7 @@ def main(pasta):
     os.makedirs(pasta, exist_ok=True)
     resumo = {"feito_em": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     for nome, func in (("sesc", sesc), ("arte_que_acontece", arte_que_acontece), ("concerto", concerto), ("riotur", riotur),
-                       ("bilheteria_digital", bilheteria_digital), ("allevents", allevents), ("visitrio", visitrio), ("tasendo", tasendo)):
+                       ("riotur_carnaval", riotur_carnaval), ("bilheteria_digital", bilheteria_digital), ("allevents", allevents), ("visitrio", visitrio), ("tasendo", tasendo)):
         try:
             resumo[nome] = func(pasta)
         except Exception as erro:  # uma agenda nunca derruba a ronda
