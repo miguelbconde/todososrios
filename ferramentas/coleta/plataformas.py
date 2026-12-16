@@ -18,6 +18,7 @@ E na linha principal, só números: dados/coleta/plataformas.md
 Uso: python3 plataformas.py <pasta de saída>
 """
 import datetime as dt, json, os, re, ssl, sys, time, urllib.request, urllib.error
+from html import unescape
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 AGENTE = "Mozilla/5.0 (compatible; TodosOsRiosBot/0.3; agenda cultural aberta do Rio de Janeiro; +https://todososrios.com.br/; abreterio@gmail.com)"
@@ -150,45 +151,191 @@ def eventos_sympla(texto):
             yield obj
 
 
-def sympla():
+SYMPLA_LISTA = "https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj"   # endereço novo desde 9/12/2026
+SYMPLA_INFANTIL = "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/infantil"  # a Sympla redireciona para o filtro novo
+SYMPLA_CACHE = "sympla-cache.json"   # detalhes das páginas de evento já lidas (ramo coleta-bruta, fora da linha principal)
+SYMPLA_DETALHES_DIA = 700            # páginas de evento novas lidas por ronda (o resto fica para o dia seguinte)
+MESES = {m: i for i, m in enumerate("jan fev mar abr mai jun jul ago set out nov dez".split(), 1)}
+
+
+def sympla(pasta=None):
+    """Desde 9/12/2026 a Sympla serve a lista do Rio como páginas HTML de 24 cartões, sem os dados embutidos de antes.
+    O cartão dá título, data (às vezes com hora), preço "a partir de" e link, mas não o local: o robô abre a página
+    pública de cada evento novo, uma vez só, e guarda local, endereço, bairro e organizador num cache."""
     eventos, falhas = {}, []
-    pagina = _sympla_lista("https://www.sympla.com.br/eventos/rio-de-janeiro-rj", SYMPLA_PAGINAS, eventos, falhas)
-    # categoria infantil (desde 25/11/2026, pedido do MigShow): a lista geral para antes de chegar a todos os eventos,
-    # e a categoria marca o que é para criança, que a triagem passa a mostrar com etiqueta própria
+    pagina = _sympla_lista(SYMPLA_LISTA, SYMPLA_PAGINAS, eventos, falhas)
     infantis = {}
-    _sympla_lista("https://www.sympla.com.br/eventos/rio-de-janeiro-rj/infantil", SYMPLA_PAGINAS_INFANTIL, infantis, falhas)
+    _sympla_lista(SYMPLA_INFANTIL, SYMPLA_PAGINAS_INFANTIL, infantis, falhas)
     for i, e in infantis.items():
         eventos.setdefault(i, e)["infantil"] = True
-    return {"eventos": list(eventos.values()), "paginas_lidas": pagina, "infantis": len(infantis), "falhas": falhas}
+    lidas, adiadas = _sympla_detalhes(eventos, pasta, falhas)
+    return {"eventos": list(eventos.values()), "paginas_lidas": pagina, "infantis": len(infantis), "falhas": falhas,
+            "detalhes_lidos": lidas, "detalhes_adiados": adiadas}
+
+
+def _data_cartao(txt, hoje=None):
+    """'Dom, 24 jan 2027 · 13h' / '12 a 17 abr 2027' / '18 nov a 26 dez' / '31 dez 2026 a 1 jan 2027' -> (início, fim) ISO."""
+    hoje = hoje or dt.date.today()
+    t = txt.lower().replace("\xa0", " ")
+    hora = re.search(r"(\d{1,2})h(\d{2})?", t)
+    hh = f"{int(hora.group(1)):02d}:{hora.group(2) or '00'}" if hora else "00:00"
+    t = re.sub(r"·.*$", "", t)
+    t = re.sub(r"^[a-zç]{3},\s*", "", t.strip())
+    lados = [x.strip() for x in t.split(" a ")] if " a " in t else [t.strip()]
+    datas = []
+    for lado in lados:
+        m = re.match(r"(\d{1,2})(?:\s+([a-zç]{3}))?(?:\s+(\d{4}))?$", lado)
+        if not m:
+            return "", ""
+        datas.append([int(m.group(1)), MESES.get(m.group(2) or "", 0), int(m.group(3)) if m.group(3) else 0])
+    if len(datas) == 2 and not datas[0][1]:
+        datas[0][1] = datas[1][1]
+    if len(datas) == 2 and not datas[0][2] and datas[1][2]:
+        datas[0][2] = datas[1][2] - (1 if datas[0][1] > datas[1][1] else 0)
+    if any(not m for _, m, _ in datas):
+        return "", ""
+    # ano ausente: o último dia é o próximo a partir de hoje; o primeiro vem antes dele
+    d2, m2, a2 = datas[-1]
+    if not a2:
+        a2 = hoje.year if (m2, d2) >= (hoje.month, hoje.day) else hoje.year + 1
+        try:
+            if a2 > hoje.year and (hoje - dt.date(hoje.year, m2, d2)).days <= 10:   # passou há poucos dias
+                a2 = hoje.year
+        except ValueError:
+            pass
+        datas[-1][2] = a2
+    if len(datas) == 2 and not datas[0][2]:
+        datas[0][2] = a2 - (1 if (datas[0][1], datas[0][0]) > (m2, d2) else 0)
+    saida = []
+    for d, m, a in datas:
+        try:
+            saida.append(dt.date(a, m, d).isoformat())
+        except ValueError:
+            return "", ""
+    ini = f"{saida[0]}T{hh}:00-03:00"
+    fim = f"{saida[-1]}T{hh if len(saida) == 1 else '23:59'}:00-03:00"
+    return ini, fim
 
 
 def _sympla_lista(base, maximo, eventos, falhas):
-    sem_novos, pagina = 0, 0
+    sem_novos, pagina, final = 0, 0, base
     for pagina in range(1, maximo + 1):
-        url = base + (f"?page={pagina}" if pagina > 1 else "")
-        st, html = baixar(url)
+        url = final + (("&" if "?" in final else "?") + f"page={pagina}" if pagina > 1 else "")
+        st, html_ = baixar(url)
         time.sleep(PAUSA)
         if st != 200:
-            falhas.append(f"{base.rsplit('/', 1)[-1]}: página {pagina} (código {st})"); break
+            falhas.append(f"{base}: página {pagina} (código {st})"); break
+        if pagina == 1:  # o endereço antigo redireciona para o filtro novo: seguir o endereço final na paginação
+            m = re.search(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)"', html_)
+            if m and "city=" in m.group(1):
+                final = m.group(1).replace("&amp;", "&")
         antes = len(eventos)
-        for o in eventos_sympla(decodificar_next(html)):
-            loc = o.get("location") or {}
-            if (loc.get("city") or "").strip().lower() != "rio de janeiro" or o.get("event_type") not in ("NORMAL", None):
+        cartoes = 0
+        for m in re.finditer(r'<article[^>]*data-id="([^"]+)"(.*?)</article>', html_, re.S):
+            cartoes += 1
+            corpo = m.group(2)
+            lk = re.search(r'href="([^"]+)"', corpo)
+            textos = [unescape(x).strip() for x in re.findall(r">([^<>]+)<", corpo) if x.strip()]
+            if not lk or len(textos) < 2:
                 continue
-            org = o.get("organizer") or {}
-            eventos[str(o["id"])] = {   # só fatos; e-mail e imagem do organizador descartados
-                "id": str(o["id"]), "titulo": (o.get("name") or "").strip(),
-                "inicio": o.get("start_date", ""), "fim": o.get("end_date", ""),
-                "local": (loc.get("name") or "").strip(), "endereco": (loc.get("address") or "").strip(),
-                "bairro": (loc.get("neighborhood") or "").strip(),
-                "lat": loc.get("lat"), "lon": loc.get("lon"),
-                "organizador": (org.get("name") or "").strip(), "link": o.get("url", ""),
-                "duracao": o.get("duration_type", ""),
-            }
+            link = unescape(lk.group(1)).split("?")[0]
+            ident = m.group(1)
+            ini, fim = _data_cartao(textos[1])
+            precos = [x for x in textos if x.startswith("R$")]
+            eventos.setdefault(ident, {   # só fatos; e-mail e imagem do organizador descartados
+                "id": ident, "titulo": textos[0], "inicio": ini, "fim": fim, "data_texto": textos[1],
+                "cidade": textos[2] if len(textos) > 2 else "", "local": "", "endereco": "", "bairro": "",
+                "organizador": "", "link": link, "a_partir_de": precos[-1] if precos else "",
+            })
+        if pagina == 1 and not cartoes:
+            falhas.append(f"{base}: a página 1 não trouxe nenhum cartão de evento (o formato da Sympla mudou?)")
         sem_novos = sem_novos + 1 if len(eventos) == antes else 0
-        if sem_novos >= 3:
+        if sem_novos >= 3 or not cartoes:
             break
     return pagina
+
+
+def _cache_sympla(pasta):
+    if pasta and os.path.exists(os.path.join(pasta, SYMPLA_CACHE)):
+        return json.load(open(os.path.join(pasta, SYMPLA_CACHE), encoding="utf-8"))
+    import subprocess
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "coleta-bruta"], check=True, timeout=120, capture_output=True)
+        out = subprocess.run(["git", "show", f"FETCH_HEAD:{SYMPLA_CACHE}"], check=True, capture_output=True, timeout=120).stdout
+        return json.loads(out.decode("utf-8"))
+    except Exception:
+        return {}
+
+
+def detalhe_sympla(h):
+    """Local, endereço, bairro, organizador e datas da página pública de um evento da Sympla."""
+    d = {}
+    for o in eventos_sympla(decodificar_next(h)):   # quando a página ainda traz os dados embutidos
+        loc, org = o.get("location") or {}, o.get("organizer") or {}
+        d = {"local": (loc.get("name") or "").strip(), "endereco": (loc.get("address") or "").strip(),
+             "bairro": (loc.get("neighborhood") or "").strip(), "cidade": (loc.get("city") or "").strip(),
+             "organizador": (org.get("name") or "").strip(), "inicio": o.get("start_date", ""), "fim": o.get("end_date", "")}
+        break
+    txt = re.sub(r"<(script|style|svg|noscript)\b.*?</\1>", " ", h or "", flags=re.S | re.I)
+    txt = re.sub(r"<(br|/p|/div|/h\d|/li|/span|/a)[^>]*>", "\n", txt, flags=re.I)
+    txt = unescape(re.sub(r"<[^>]+>", " ", txt))
+    txt = "\n".join(l.strip() for l in txt.split("\n") if l.strip())
+    if not d.get("local"):
+        m = re.search(r"Evento presencial em ([^\n]+?),\s*([^,\n]+?)\s*-\s*([A-Z]{2})\b", txt)
+        if m:
+            d["local"], d["cidade"] = m.group(1).strip(), m.group(2).strip()
+    if not d.get("organizador"):
+        m = re.search(r"Sobre o produtor\s*\n+\s*(?:organizer\s*\n+\s*)?([^\n]{2,80})", txt)
+        if m:
+            d["organizador"] = m.group(1).strip()
+    if not d.get("endereco"):  # bloco "Local": nome, endereço, cidade
+        m = re.search(r"\nLocal\s*\n+([^\n]+)\n+([^\n]+)\n+Rio de Janeiro, RJ", txt)
+        if m:
+            d.setdefault("local", m.group(1).strip())
+            d["endereco"] = m.group(2).strip()
+    if not d.get("inicio"):
+        m = re.search(r"De (\d{1,2}) de ([a-zç]+) de (\d{4}), às (\d{1,2})h(\d{2});\s*até (\d{1,2}) de ([a-zç]+) de (\d{4}), às (\d{1,2})h(\d{2})", txt)
+        MES = {n: i for i, n in enumerate(["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
+                                           "setembro", "outubro", "novembro", "dezembro"], 1)}
+        if m and m.group(2) in MES and m.group(7) in MES:
+            d["inicio"] = f"{m.group(3)}-{MES[m.group(2)]:02d}-{int(m.group(1)):02d}T{int(m.group(4)):02d}:{m.group(5)}:00-03:00"
+            d["fim"] = f"{m.group(8)}-{MES[m.group(7)]:02d}-{int(m.group(6)):02d}T{int(m.group(9)):02d}:{m.group(10)}:00-03:00"
+    if "@" in d.get("organizador", ""):   # nunca guardar e-mail
+        d["organizador"] = ""
+    return {k: v for k, v in d.items() if v}
+
+
+def _sympla_detalhes(eventos, pasta, falhas):
+    cache, novo, lidas, adiadas = _cache_sympla(pasta), {}, 0, 0
+    for ident, e in eventos.items():
+        if ident in cache:
+            novo[ident] = cache[ident]
+        elif not ident.startswith("d-"):   # Bileto: página montada no navegador; fica só com o cartão
+            continue
+        elif lidas < SYMPLA_DETALHES_DIA:
+            st, h = baixar(e["link"], 2_000_000)
+            time.sleep(1)
+            lidas += 1
+            if st == 200:
+                novo[ident] = detalhe_sympla(h)
+        else:
+            adiadas += 1
+        det = novo.get(ident) or {}
+        for k in ("local", "endereco", "bairro", "organizador"):
+            if det.get(k):
+                e[k] = det[k]
+        if det.get("inicio") and (not e["inicio"] or e["inicio"][11:16] == "00:00"):
+            e["inicio"], e["fim"] = det["inicio"], det.get("fim", e["fim"])
+        if det.get("cidade"):
+            e["cidade"] = det["cidade"]
+    if adiadas:
+        falhas.append(f"{adiadas} páginas de evento ficaram para a próxima ronda (limite de {SYMPLA_DETALHES_DIA} por dia)")
+    if pasta:
+        json.dump(novo, open(os.path.join(pasta, SYMPLA_CACHE), "w", encoding="utf-8"), ensure_ascii=False)
+    # fora do município: a cidade vem do cartão ("Niterói · RJ") ou da página
+    for ident in [i for i, e in eventos.items() if e.get("cidade") and not e["cidade"].lower().startswith("rio de janeiro")]:
+        del eventos[ident]
+    return lidas, adiadas
 
 
 # ------------------------------------------------------------------ Fever (desde 22/11/2026)
@@ -504,7 +651,7 @@ def main(saida):
     os.makedirs(saida, exist_ok=True)
     feito = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     ing = ingresso()
-    sym = sympla()
+    sym = sympla(saida)
     try:
         fv = fever()
     except Exception as e:  # a Fever nunca derruba a ronda
@@ -527,7 +674,7 @@ def main(saida):
               f"## Ingresso.com (cinema): {len(ing['sessoes'])} sessões, {len(ing['filmes'])} filmes", ""]
     linhas += [f"- {v['nome']}: {por_cinema.get(c, 0)} sessões" for c, v in ing["cinemas"].items()]
     linhas += [f"- Falhou: {x}" for x in ing["falhas"]]
-    linhas += ["", f"## Sympla: {len(sym['eventos'])} eventos no Rio ({sym['paginas_lidas']} páginas lidas; {sym.get('infantis', 0)} na categoria infantil)", ""]
+    linhas += ["", f"## Sympla: {len(sym['eventos'])} eventos no Rio ({sym['paginas_lidas']} páginas lidas; {sym.get('infantis', 0)} na categoria infantil; {sym.get('detalhes_lidos', 0)} páginas de evento lidas hoje)", ""]
     linhas += [f"- Falhou: {x}" for x in sym["falhas"]] or ["- Sem falhas."]
     try:
         nc, nf = triagem_fever(fv, saida)
@@ -548,6 +695,10 @@ def main(saida):
     linhas += ["", f"## Ingresso.com (teatro e shows): {len(ip['eventos'])} eventos no Rio ({ip['casas_lidas']} casas lidas no país; {ni} candidatos para a redação, {ndi} descartados pela regra)", ""]
     linhas += [f"- {v['nome']} ({v['bairro']}): {v['eventos']} eventos" for v in ip["casas"].values() if v["eventos"]]
     linhas += [f"- Falhou: {x}" for x in ip["falhas"]] or ["- Sem falhas."]
+    # alarme (16/12/2026): de 9 a 15/12 a Sympla trocou o site e a ronda trouxe 0 eventos por uma semana, sem aviso
+    if len(sym["eventos"]) < 300:
+        with open(os.path.join(RAIZ, "alarmes.txt"), "a", encoding="utf-8") as f:
+            f.write(f"ALARME: a Sympla trouxe só {len(sym['eventos'])} eventos do Rio (o normal é mais de 1.500): o site pode ter mudado\n")
     os.makedirs(os.path.join(RAIZ, "dados", "coleta"), exist_ok=True)
     open(os.path.join(RAIZ, "dados", "coleta", "plataformas.md"), "w", encoding="utf-8").write("\n".join(linhas) + "\n")
     print(f"Ingresso.com: {len(ing['sessoes'])} sessões · Sympla: {len(sym['eventos'])} eventos · Fever: {len(fv['eventos'])} eventos · Uhuu: {len(uh['eventos'])} eventos · Ingresso.com palcos: {len(ip['eventos'])} eventos")

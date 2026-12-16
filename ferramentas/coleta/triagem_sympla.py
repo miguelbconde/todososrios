@@ -29,7 +29,7 @@ FORA = [  # (motivo, padrão aplicado a título + local + organizador, sem acent
     ("gastronomia", r"\b(degustacao|risotto|brunch|rodizio|menu|jantar harmonizado|supermercado|steakhouse|churrasco)\b"),
     ("turismo ou transporte", r"\b(transporte|excursao|traslado|viagens|day use|passeio de barco)\b"),
     ("festa de boate ou balada", r"\b(club\b|boate|balada|after\b|open bar|camarote|pride\b.*\b23h|night\b|psytrance|rave)"),
-    ("encontro social", r"\b(encontros casuais|speed dating|solteiros|karaoke)\b"),
+    ("encontro social", r"\b(speed dating|solteiros|karaoke)\b"),
     ("apresentação interna de escola", r"\b(encerramento \d{4}|turmas de|formatura|recital de alunos|mostra de alunos)\b"),
 ]
 PUBLICO = r"\b(municipio|prefeitura|secretaria|governo do estado|funarj|ufrj|uerj|unirio|fiocruz|biblioteca|arena cultural|areninha|centro cultural|museu|memorial)\b"
@@ -55,7 +55,7 @@ def main(pasta):
             motivo = FORA[0][0] if re.search(FORA[0][1], titulo) else None
         else:
             motivo = next((m for m, r in FORA if re.search(r, alvo)), None)
-        if not motivo and ("local a definir" in n(e["local"]) or not e["local"].strip()):
+        if not motivo and "local a definir" in n(e["local"]):   # local vazio fica: o cartão novo da Sympla não traz o local
             motivo = "sem local definido"
         if not motivo:
             try:
@@ -75,7 +75,7 @@ def main(pasta):
     hoje = dt.date.today()
     quarta = hoje + dt.timedelta(days=(2 - hoje.weekday()) % 7)
     with open(os.path.join(pasta, "FPLAT_sympla.txt"), "w", encoding="utf-8") as f:
-        f.write("FPLAT_sympla | Sympla (extração e triagem automática do Todos os Rios) | https://www.sympla.com.br/eventos/rio-de-janeiro-rj\n")
+        f.write("FPLAT_sympla | Sympla (extração e triagem automática do Todos os Rios) | https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj\n")
         for nivel in (2, 1, 0):
             f.write(f"## {rotulo[nivel]}\n")
             for pr, e in cand:
@@ -84,8 +84,9 @@ def main(pasta):
                 di, hi = hora_rio(e["inicio"]); df, hf = hora_rio(e["fim"])
                 # temporada em andamento: a data da quarta faz a peneira enxergá-la toda semana enquanto durar
                 temporada = f" | TEMPORADA em cartaz na semana até {quarta.isoformat()}: dias não informados" if di < hoje.isoformat() and df > di else ""
-                f.write(f"{di} {hi} até {df} {hf} | {e['titulo']} | {e['local']}, {e['endereco']} {e['bairro']} | "
-                        f"organizador: {e['organizador']} | {e['link']}{temporada}"
+                lugar = f"{e['local']}, {e['endereco']} {e['bairro']}".strip(" ,") or "local na página do evento"
+                f.write(f"{di} {hi} até {df} {hf} | {e['titulo']} | {lugar} | "
+                        f"organizador: {e['organizador']} | {e['link']}{' | a partir de ' + e['a_partir_de'] if e.get('a_partir_de') else ''}{temporada}"
                         f"{' | INFANTIL (categoria infantil da Sympla)' if e.get('infantil') else ''}\n")
     with open(os.path.join(pasta, "sympla-descartados.txt"), "w", encoding="utf-8") as f:
         for m, e in sorted(fora, key=lambda x: x[0]):

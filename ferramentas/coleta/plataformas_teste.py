@@ -15,13 +15,7 @@ AGENTE = "Mozilla/5.0 (compatible; TodosOsRiosBot/0.3; agenda cultural aberta do
 SAIDA = os.environ.get("SAIDA", "saida-plataformas")
 PAUSA = 3
 
-ALVOS = {  # décima terceira rodada (16/12/2026): a lista pública da Sympla mudou de endereço; paginação e mapa do site
-    "sympla-lista": [
-        "https://www.sympla.com.br/robots.txt",
-        "https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj&page=2",
-        "https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj&page=3",
-        "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/show-musica-festa?page=2",
-    ],
+ALVOS = {  # décima quarta rodada (16/12/2026): teste do leitor novo da Sympla (abaixo)
 }
 
 
@@ -73,6 +67,14 @@ def main():
             resumo.append(item)
             print(plataforma, st, len(corpo), url, flush=True)
             time.sleep(PAUSA)
+    # leitor novo da Sympla (16/12/2026), em escala reduzida
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import plataformas as P
+    P.SYMPLA_PAGINAS, P.SYMPLA_PAGINAS_INFANTIL, P.SYMPLA_DETALHES_DIA = 3, 1, 25
+    sym = P.sympla(SAIDA)
+    with open(os.path.join(SAIDA, "sympla-novo.json"), "w", encoding="utf-8") as f:
+        json.dump(sym, f, ensure_ascii=False, indent=1)
     with open(os.path.join(SAIDA, "resumo.json"), "w", encoding="utf-8") as f:
         json.dump(resumo, f, ensure_ascii=False, indent=1)
 
