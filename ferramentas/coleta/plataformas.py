@@ -166,6 +166,10 @@ def sympla(pasta=None):
     pagina = _sympla_lista(SYMPLA_LISTA, SYMPLA_PAGINAS, eventos, falhas)
     infantis = {}
     _sympla_lista(SYMPLA_INFANTIL, SYMPLA_PAGINAS_INFANTIL, infantis, falhas)
+    if _ULTIMO_FINAL.get(SYMPLA_INFANTIL, "").find("infantil") < 0:
+        # 16/12/2026: o endereço antigo da categoria caiu na lista geral e marcou shows de bar como infantis
+        falhas.append("a categoria infantil da Sympla não foi encontrada no site novo; etiqueta INFANTIL desligada")
+        infantis = {}
     for i, e in infantis.items():
         eventos.setdefault(i, e)["infantil"] = True
     lidas, adiadas = _sympla_detalhes(eventos, pasta, falhas)
@@ -217,6 +221,9 @@ def _data_cartao(txt, hoje=None):
     return ini, fim
 
 
+_ULTIMO_FINAL = {}
+
+
 def _sympla_lista(base, maximo, eventos, falhas):
     sem_novos, pagina, final = 0, 0, base
     for pagina in range(1, maximo + 1):
@@ -229,6 +236,7 @@ def _sympla_lista(base, maximo, eventos, falhas):
             m = re.search(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)"', html_)
             if m and "city=" in m.group(1):
                 final = m.group(1).replace("&amp;", "&")
+            _ULTIMO_FINAL[base] = final
         antes = len(eventos)
         cartoes = 0
         for m in re.finditer(r'<article[^>]*data-id="([^"]+)"(.*?)</article>', html_, re.S):

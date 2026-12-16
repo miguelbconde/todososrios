@@ -6274,6 +6274,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 16,49 (na Sympla)",
+   "preco_min": 16.49,
+   "preco_max": 16.49,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Último samba do ano: Pagode da Garagem e Samba do Xoxó",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Base do Samba",
+   "endereco": "Rua Joaquim Palhares, 497",
+   "bairro": "Praça da Bandeira",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com o Pagode da Garagem e o Samba do Xoxó, na última edição do ano, na Base do Samba, na Praça da Bandeira.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/ultimo-samba-do-ano-pagode-da-garagem-e-samba-do-xoxo-base-do-samba/3682955",
+   "trecho_fonte": "2026-12-19 18:30 até 2026-12-20 02:00 | ÚLTIMO SAMBA DO ANO - PAGODE DA GARAGEM E SAMBA DO XOXÓ - BASE DO SAMBA | Base do Samba, Rua Joaquim Palhares, 497 Praça da Bandeira | organizador: BASE DO SAMBA | https://www.sympla.com.br/evento/ultimo-samba-do-ano-pagode-da-garagem-e-samba-do-xoxo-base-do-samba/3682955 | a partir de R$ 16,49",
+   "id": "f-02b98097e3",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-11",
      "hora": "18:00"
     }
@@ -7095,14 +7128,14 @@
      "hora": "16:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
    "aviso": "",
    "titulo": "Fabinho e Santo de Casa na Batuq",
    "areas": [
@@ -7110,15 +7143,16 @@
    ],
    "tipo": "evento",
    "local": "Batuq Casa de Samba",
-   "endereco": "Rua Belizário Pena",
+   "endereco": "Rua Belizário Pena, 1141",
    "bairro": "Penha",
    "regiao": "Zona Norte",
-   "sinopse": "Fabinho e Santo de Casa fazem a tarde de samba na Batuq Casa de Samba, na Penha.",
+   "sinopse": "Show de pagode com Fabinho e Santo de Casa na Batuq Casa de Samba, na Penha.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/fabinho-santo-de-casa-na-batuq/3665531",
-   "trecho_fonte": "2026-12-20 16:00 até 2026-12-20 23:59 | FABINHO + SANTO DE CASA na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba",
+   "trecho_fonte": "2026-12-20 16:00 até 2026-12-20 16:00 | FABINHO + SANTO DE CASA na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena, 1141 Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/fabinho-santo-de-casa-na-batuq/3665531 | a partir de R$ 27,50 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-09c39fc3aa",
-   "entrou_em": "2026-11-25"
+   "entrou_em": "2026-11-25",
+   "atualizado_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -7361,6 +7395,44 @@
    "entrou_em": "2026-12-10"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66,00 (na Sympla)",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Revelação no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Revelação no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517",
+   "trecho_fonte": "2026-12-23 19:00 até 2026-12-24 04:00 | REVELAÇÃO NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517 | a partir de R$ 66,00",
+   "id": "f-0b9491a0cf",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-15"
+  },
+  {
    "cartaz": {
     "inicio": "2026-11-16",
     "fim": "2027-02-21",
@@ -7569,6 +7641,72 @@
    "trecho_fonte": "2026-11-26 21:00 até 2026-11-26 21:00 | Serginho Lacerda - Qual o seu Talento? | Teatro Bangu Shopping | Comédia | de R$ 70,00 a R$ 220,00 (o menor pode ser meia) | classificação: Livre || Serginho Lacerda, mais conhecido como o Pai do Bento, é comediante desde 2010 e viaja por todo o país com seu show solo de comédia \"Vida de Pai\" || primeiro show de stand-up comedy com classificação livre do Brasil",
    "id": "f-0c552ea652",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Gabriel Teixeira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Gabriel Teixeira no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/gabriel-teixeira-2312",
+   "trecho_fonte": "Gabriel Teixeira 23/12 | início 2026-12-23T18:30:00.000-03:00 | fim 2026-12-24T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 25; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 60; Mesa 04 Lugares Salão - - R$ 120; [Inteira] R$ 0 | * A casa abre as 18:30 .- show happy hour com Pedro Holanda as 18:30 inici || * A casa abre as 18:30 .- show happy hour com Pedro Holanda as 18:30 inicio do show principal 21:30 || Classificação 18 anos",
+   "id": "f-0c7506e862",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Samba de Lei",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Samba de Lei no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/samba-de-lei-1712",
+   "trecho_fonte": "Samba de Lei 17/12 | início 2026-12-17T19:30:00.000-03:00 | fim 2026-12-18T00:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 25; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 60; Mesa 03 Lugares Salão - - R$ 90; Mesa 04 Lugares Salão - - R$ 120 | * A casa abre as 22:00 . inicio do show principal 22:00 * As  || * A casa abre as 22:00 . inicio do show principal 22:00 || Classificação 18 anos",
+   "id": "f-0c826eb0d5",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -7800,6 +7938,39 @@
    "trecho_fonte": "2026-11-28 18:00 até 2026-11-28 21:00 | 28/11 | Obra Mala (CO) // Breve (RJ) // Colombia Profunda (CO)| Dança à Deriva - Edição RJ | Teatro Cacilda Becker, Rua do Catete  | organizador: Solange Borelli /  RADAR CULTURAL GESTÃO E PROJETOS | https://www.sympla.com.br/evento/28-11-obra-mala-co-breve-rj-colombia-profunda-co-danca-a-deriva-edicao-rj/3651194",
    "id": "f-0d906fc7e8",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Arlindinho das Antigas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Arlindinho, em repertório de sambas antigos, no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035",
+   "trecho_fonte": "2026-12-21 18:00 até 2026-12-22 01:00 | Arlindinho das Antigas | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035 | a partir de R$ 38,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-0d9f7c5f68",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -8377,6 +8548,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Projeto Encontros: Pc Macabu convida Davi e Marcelle Motta",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Essência do Samba",
+   "endereco": "Rua Honório, 1258",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com Pc Macabu e os convidados Davi e Marcelle Motta na Essência do Samba, no Cachambi.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/projeto-encontros-pc-macabu-convida-davi-e-marcelle-motta/3682773",
+   "trecho_fonte": "2026-12-18 19:00 até 2026-12-19 02:00 | Projeto Encontros - Pc Macabu Convida Davi e Marcelle Motta | Essência do samba, Rua Honório, 1258 Cachambi | organizador: ALVARO MONTEIRO DE SOUZA | https://www.sympla.com.br/evento/projeto-encontros-pc-macabu-convida-davi-e-marcelle-motta/3682773 | a partir de R$ 23,99",
+   "id": "f-12a5a63b8e",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-16",
      "hora": "15:00"
     },
@@ -8409,6 +8613,39 @@
    "trecho_fonte": "2027-01-16 15:00 até 2027-01-17 15:00 | TOP 10 DA GALINHA PINTADINHA em janeiro | Teatro Miguel Falabella, Norte Shopping - Av. Dom Hélder Câmara, 5474  | organizador: Teatro Miguel Falabella | https://bileto.sympla.com.br/event/130342",
    "id": "f-12ac528534",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba dos Guimarães com Samba do Xoxó",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mercado das Pulgas",
+   "endereco": "Rua Almirante Alexandrino, 501",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba dos Guimarães e o Samba do Xoxó no Mercado das Pulgas, em Santa Teresa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-dos-guimaraes-com-samba-do-xoxo/3657761",
+   "trecho_fonte": "2026-12-26 19:30 até 2026-12-27 01:45 | SAMBA DOS GUIMARÃES com SAMBA DO XOXÓ | Mercado das Pulgas, Rua Almirante Alexandrino, 501 Santa Teresa | organizador: Samba dos Guimarães | https://www.sympla.com.br/evento/samba-dos-guimaraes-com-samba-do-xoxo/3657761 | a partir de R$ 23,99",
+   "id": "f-12e96360d5",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -9001,6 +9238,72 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Tijolinho: Pagode da Garagem e Arruda",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com o Pagode da Garagem e Arruda, em edição de Natal, no Renascença Clube, no Andaraí.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-tijolinho-pagode-da-garagem-arruda-edicao-de-natal/3667602",
+   "trecho_fonte": "2026-12-20 15:00 até 2026-12-20 15:00 | Samba do Tijolinho - Pagode da Garagem + Arruda - Edição de Natal | Renascença Clube, Rua Barão de São Francisco, 54 | organizador: Samba do Tijolinho | https://www.sympla.com.br/evento/samba-do-tijolinho-pagode-da-garagem-arruda-edicao-de-natal/3667602 | a partir de R$ 13,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-17ad751d85",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Senado: edição de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça Tiradentes",
+   "endereco": "Praça Tiradentes",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com a Mangueira, o Pagode da Garagem, o Galocantô, o Samba do Xoxó e o Samba de Ponta, na Praça Tiradentes, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152",
+   "trecho_fonte": "2026-12-25 16:00 até 2026-12-26 03:00 | Samba do Senado - EDIÇÃO NATAL - MANGUEIRA, Pagode da Garagem, Galocantô, Xoxó e Samba de Ponta | PRAÇA TIRADENTES, Praça Tiradentes | organizador: DIOGO CALIANO | https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152 | a partir de R$ 18,99",
+   "id": "f-1815e1c01a",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-06",
      "hora": "17:00"
     }
@@ -9165,6 +9468,39 @@
    "trecho_fonte": "2026-12-10 09:30 até 2026-12-11 17:00 | XXI Encontro de Escritores e Artistas Indígenas [Programação 10 e 11/12 na Biblioteca Nacional] | Fundação Biblioteca Nacional, Avenida Rio Branco | organizador: XXI Encontro de Escritores e Artistas Indígenas",
    "id": "f-19760d4ced",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Quintas Intenções: Quintal da Magia",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Quintal da Magia na Casa Savana, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/quintas-intencoes-quintal-da-magia/3670145",
+   "trecho_fonte": "2026-12-17 19:00 até 2026-12-18 02:00 | Quintas Intenções - Quintal da Magia | Casa Savana, Rua Camerino, 162 | organizador: Quintal da Magia | https://www.sympla.com.br/evento/quintas-intencoes-quintal-da-magia/3670145 | a partir de R$ 23,99",
+   "id": "f-197d38f843",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -9401,6 +9737,72 @@
    "trecho_fonte": "Museu da História e da Cultura Afro-Brasileira (Muhcab) Rua Pedro Ernesto 80, Gamboa [...] Cortejo Escola Olodum Domingo (29/11), às 10h. Grátis. Livre.",
    "id": "f-1c8ab2131c",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Pagode do Biro: edição de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Sindicato dos Fumageiros",
+   "endereco": "Rua Haddock Lobo, 239",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de pagode com o Pagode do Biro, em edição de Natal, no Sindicato dos Fumageiros, na Tijuca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-do-biro-edicao-de-natal-2026/3667230",
+   "trecho_fonte": "2026-12-25 16:00 até 2026-12-25 16:00 | Pagode do Biro - Edição de Natal 2026 | Sindicato dos Fumageiros, Rua Haddock Lobo, 239 Tijuca | organizador: Cintia Cruz | https://www.sympla.com.br/evento/pagode-do-biro-edicao-de-natal-2026/3667230 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-1c8bc55de7",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Arruda no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Arruda no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arruda-no-beco-do-rato/3682105",
+   "trecho_fonte": "2026-12-19 18:00 até 2026-12-20 02:00 | ARRUDA NO BECO DO RATO | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Arruda | https://www.sympla.com.br/evento/arruda-no-beco-do-rato/3682105 | a partir de R$ 38,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-1cf8b0caba",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -9666,6 +10068,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-16",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Gilson Peranzzetta: 80 anos de vida e 70 de carreira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa do Choro",
+   "endereco": "Rua da Carioca, 38",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de Gilson Peranzzetta, em celebração dos seus 80 anos de vida e 70 de carreira, na Casa do Choro, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/gilson-peranzzetta-80-anos-de-vida-e-70-anos-de-carreira-casa-do-choro/3654779",
+   "trecho_fonte": "2026-12-16 19:00 até 2026-12-16 19:00 | Gilson Peranzzetta 80 anos de vida e 70 anos de carreira - Casa do Choro | Rua da Carioca, 38, Rua da Carioca, 38 Centro | organizador: Casa do Choro | https://www.sympla.com.br/evento/gilson-peranzzetta-80-anos-de-vida-e-70-anos-de-carreira-casa-do-choro/3654779 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-1e53d20b36",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "10:00"
     },
@@ -9699,6 +10134,39 @@
    "trecho_fonte": "Parque Glória Maria Rua Murtinho Nobre 169, Santa Teresa [...] Carnaval das Culturas Sábado e domingo(28 e 29/11), das 10h às 18h. Grátis. Livre.",
    "id": "f-1e99682229",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Pagode da Casinha com Lucca",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Capiberibe 27",
+   "endereco": "Rua Capiberibe, 27",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o Pagode da Casinha e o convidado Lucca, na última edição do ano, no Centro Cultural Capiberibe 27, no Santo Cristo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-casinha-com-lucca-ultimo-do-ano/3682877",
+   "trecho_fonte": "2026-12-19 19:00 até 2026-12-20 01:30 | PAGODE DA CASINHA  com LUCCA  -  ÚLTIMO DO ANO! | CENTRO CULTURAL CAPIBERIBE 27, Rua Capiberibe, 27 Santo Cristo | organizador: CENTRO CULTUTAL CAPIBERIBE 27 | https://www.sympla.com.br/evento/pagode-da-casinha-com-lucca-ultimo-do-ano/3682877 | a partir de R$ 23,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-1ef4a83f32",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -10369,22 +10837,59 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-22",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Resenha Délcio Luiz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Délcio Luiz no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080",
+   "trecho_fonte": "2026-12-22 18:00 até 2026-12-23 01:00 | Resenha Délcio Luiz no Beco do Rato 22/12 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-25c9de2d70",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "19:30"
     },
     {
      "data": "2026-12-03",
      "hora": "19:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "22:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "18 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A fonte não informa preço nem classificação.",
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
    "aviso": "",
    "titulo": "Andrezão do Cacique",
    "areas": [
@@ -10395,13 +10900,13 @@
    "endereco": "Av. Mem de Sá, 79",
    "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Andrezão do Cacique homenageia os poetas que se reuniam em volta da famosa tamarineira, como Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto e Luiz Carlos da Vila, e canta sucessos do Fundo de Quintal.",
-   "fonte": "Site do Carioca da Gema (ronda de 03/12)",
-   "link": "https://www.barcariocadagema.com.br/",
-   "trecho_fonte": "qui., 03 de dez. Andrezão do Cacique / compre aqui 03 de dez. de 2026, 19:30 Carioca da Gema, Av. Mem de Sá, 79 - Centro, Rio de Janeiro - RJ, 20230-150, Brasil Andrezão do Cacique vai se apresentar Mais uma noite no Carioca da Gema , homenageando os poetas que se reuniam em volta da famosa tamarineira: Arlindo Cruz, Sombrinha, Jorge Aragão, Zeca Pagodinho, Almir Guineto e Luiz Carlos da Vila. Também não vão faltar sucessos do grupo Fundo de Quintal.",
+   "sinopse": "Show de samba com Andrezão do Cacique no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/andrezao-do-cacique-1912",
+   "trecho_fonte": "Andrezão do Cacique 19/12 | início 2026-12-19T19:30:00.000-03:00 | fim 2026-12-20T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 25; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 70; Mesa 03 Lugares Salão - - R$ 105; Mesa 04 Lugares Salão - - R$ 140 | * A casa abre as 20:30 .- inicio do show 22:00 * As m || * A casa abre as 20:30 .- inicio do show 22:00 || Classificação 18 anos",
    "id": "f-25e6d54419",
    "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-12-03"
+   "atualizado_em": "2026-12-15"
   },
   {
    "cartaz": {
@@ -10545,6 +11050,39 @@
    "trecho_fonte": "Nos fins de semana, o Projeto TEM leva música, encontros e atividades culturais ao terraço do MIS [...] 26 de dezembro (sábado) 16h – Projeto TEM: Luiz Antonio Simas (palestra com o historiador, professor, escritor e compositor). Entrada: Gratuita (sujeito à lotação).",
    "id": "f-26755276bf",
    "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Roda de samba do Ricardo Negrão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Boteco na Rua",
+   "endereco": "Rua Itatitara, 355",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Roda de samba com Ricardo Negrão no Boteco na Rua, em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-ricardo-negrao/3679296",
+   "trecho_fonte": "2026-12-19 19:00 até 2026-12-20 03:30 | Roda de samba do Ricardo Negrão | Boteco na Rua, Rua Itatitara, 355 Campo Grande | organizador: Boteco na Rua | https://www.sympla.com.br/evento/roda-de-samba-do-ricardo-negrao/3679296 | a partir de R$ 18,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-26f67e58c8",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -10819,31 +11357,65 @@
      "hora": "22:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": true,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Marquei 'na rua' porque o baile acontece sob o viaduto, espaço aberto.",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
    "aviso": "",
-   "tipo": "evento",
-   "fonte": "Sympla (extração do Todos os Rios)",
    "titulo": "Baile Charme do Viaduto de Madureira: último do ano",
    "areas": [
-    "Festas & Feiras",
-    "Música"
+    "Música",
+    "Festas & Feiras"
    ],
+   "tipo": "evento",
    "local": "Viaduto de Madureira",
-   "endereco": "Rua Carvalho de Souza",
+   "endereco": "Rua Carvalho de Souza (embaixo do viaduto)",
    "bairro": "Madureira",
    "regiao": "Zona Norte",
-   "sinopse": "Última edição de 2026 do Baile Charme do Viaduto de Madureira, embaixo do viaduto, da noite de sábado até as 5h.",
+   "sinopse": "Última edição do ano do baile charme no Viaduto de Madureira.",
+   "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/ultimo-do-ano-2026-baile-charme-do-viaduto-de-madureira/3675122",
-   "trecho_fonte": "2026-12-26 22:00 até 2026-12-27 05:00 | Último do Ano 2026 - Baile Charme do Viaduto de Madureira | Viaduto de Madureira, Rua Carvalho de Souza Madureira | organizador: Viaduto de Madureira",
+   "trecho_fonte": "2026-12-26 22:00 até 2026-12-27 05:00 | Último do Ano 2026 - Baile Charme do Viaduto de Madureira | Viaduto de Madureira, Rua Carvalho de Souza, 0, Embaixo do Viaduto, Madureira | organizador: Viaduto de Madureira | https://www.sympla.com.br/evento/ultimo-do-ano-2026-baile-charme-do-viaduto-de-madureira/3675122 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-2b386e182f",
-   "entrou_em": "2026-12-07"
+   "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Bernini no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Bernini no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/bernini-no-bar-da-lapa/3668514",
+   "trecho_fonte": "2026-12-19 19:00 até 2026-12-20 04:00 | BERNINI NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/bernini-no-bar-da-lapa/3668514 | a partir de R$ 22,50",
+   "id": "f-2b600a8ba2",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -11982,6 +12554,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 16,99 (na Sympla)",
+   "preco_min": 16.99,
+   "preco_max": 16.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Jazz do Beco convida Afrojazz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de jazz com Afrojazz, convidado do projeto Jazz do Beco, no Beco da Cultura RJ, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/jazz-do-beco-convida-afrojazz/3681872",
+   "trecho_fonte": "2026-12-18 20:00 até 2026-12-19 03:00 | JAZZ DO BECO - Convida AFROJAZZ | Beco da cultura RJ, Rua do Mercado, 51 | organizador: Beco da Cultura Rj | https://www.sympla.com.br/evento/jazz-do-beco-convida-afrojazz/3681872 | a partir de R$ 16,99",
+   "id": "f-3272ad11f1",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-25",
      "hora": "20:00"
     }
@@ -12356,6 +12961,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-21",
+     "hora": "16:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Trabalhador com Moacyr Luz: Samba de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com Moacyr Luz e o Samba do Trabalhador, em edição de Natal, no Renascença Clube, no Andaraí.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-21-de-dezembro-samba-do-natal/3675716",
+   "trecho_fonte": "2026-12-21 16:30 até 2026-12-21 16:30 | Moacyr Luz e Samba do Trabalhador - 21 de Dezembro - Samba do Natal!!!! | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-21-de-dezembro-samba-do-natal/3675716 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-353ebc2bd4",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-27",
      "hora": "19:30"
     }
@@ -12571,6 +13209,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Não Era Amor na Galeria M3",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Galeria M3",
+   "endereco": "Avenida Brás de Pina, 1772",
+   "bairro": "Vila da Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de pagode com Não Era Amor na Galeria M3, na Vila da Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/nao-era-amor-na-galeria-m3/3683342",
+   "trecho_fonte": "2026-12-20 15:00 até 2026-12-20 15:00 | Não era Amor NA GALERIA M3 | Galeria M3, Avenida Brás de Pina, 1772 | organizador: Bigode Buço | Casa de Samba e Cultura | https://www.sympla.com.br/evento/nao-era-amor-na-galeria-m3/3683342 | a partir de R$ 13,99",
+   "id": "f-3732e5a431",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "15:00"
     }
@@ -12633,6 +13304,39 @@
    "id": "f-37698fe132",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 77,00 (na Sympla)",
+   "preco_min": 77.0,
+   "preco_max": 77.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Fátima Regina: \"Minha Praia é a Bossa\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de bossa nova com Fátima Regina, no show \"Minha Praia é a Bossa\", no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fatima-regina-no-show-minha-praia-e-a-bossa/3651891",
+   "trecho_fonte": "2026-12-18 20:00 até 2026-12-18 20:00 | Fátima Regina no show “Minha Praia é a Bossa” | Vinícius Show Bar, Rua Vinícius de Moraes, 35, 2º Andar, Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/fatima-regina-no-show-minha-praia-e-a-bossa/3651891 | a partir de R$ 77,00",
+   "id": "f-37fb847d24",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -13070,6 +13774,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-25",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 50,00 (na Sympla)",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba Entre 4 Paredes de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra da São Clemente",
+   "endereco": "Avenida Presidente Vargas, 3102",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba Entre 4 Paredes, em edição de Natal, na Quadra da São Clemente, na Cidade Nova.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-entre-4-paredes-de-natal/3651422",
+   "trecho_fonte": "2026-12-25 21:00 até 2026-12-26 05:00 | Samba Entre 4 Paredes de Natal | São Clemente, Avenida Presidente Vargas, 3102 Centro | organizador: Trëma Collab | https://www.sympla.com.br/evento/samba-entre-4-paredes-de-natal/3651422 | a partir de R$ 50,00 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-3cef8b007c",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-29",
      "hora": "22:00"
     }
@@ -13243,6 +13980,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Pagode do DG",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o Pagode do DG no Beco da Cultura RJ, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-do-dg-no-beco/3682703",
+   "trecho_fonte": "2026-12-20 17:00 até 2026-12-21 02:00 | PAGODE DO DG NO BECO !!!!! | Beco da cultura RJ, Rua do Mercado, 51 | organizador: Beco da Cultura Rj | https://www.sympla.com.br/evento/pagode-do-dg-no-beco/3682703 | a partir de R$ 18,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-3e3a08cdd4",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-14",
      "hora": "20:00"
     },
@@ -13387,6 +14157,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,99 (na Sympla)",
+   "preco_min": 20.99,
+   "preco_max": 20.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba dos Guimarães com Resenha Como Antigamente",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mercado das Pulgas",
+   "endereco": "Rua Almirante Alexandrino, 501",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba dos Guimarães e Resenha Como Antigamente no Mercado das Pulgas, em Santa Teresa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-dos-guimaraes-com-resenha-como-antigamente/3657756",
+   "trecho_fonte": "2026-12-19 19:30 até 2026-12-20 01:45 | SAMBA DOS GUIMARÃES com RESENHA COMO ANTIGAMENTE | Mercado das Pulgas, Rua Almirante Alexandrino, 501 Santa Teresa | organizador: Samba dos Guimarães | https://www.sympla.com.br/evento/samba-dos-guimaraes-com-resenha-como-antigamente/3657756 | a partir de R$ 20,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-3fd7640f45",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-27",
      "hora": "19:00"
     }
@@ -13452,6 +14255,39 @@
    "trecho_fonte": "Areninha Cultural Municipal Terra Rua Marcos de Macedo s/nº, Guadalupe [...] Bazar Colaborativo Marisol Terça e quarta-feira, de 9h às 16h. Grátis. Livre.",
    "id": "f-40e8e22c10",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,00 (na Sympla)",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Quinteto Dolente no Rio Scenarium",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com o Quinteto Dolente no Rio Scenarium, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130721",
+   "trecho_fonte": "2026-12-17 19:00 até 2026-12-17 19:00 | QUINTETO DOLENTE NO RIO SCENARIUM | 17.12 | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/130721 | a partir de R$ 20,00",
+   "id": "f-40fb0645d0",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -14038,6 +14874,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Forró de Descalço com Josi Araújo Trio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rampa, Lugar de Criação",
+   "endereco": "Rua Sá Ferreira, 202",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró com o Josi Araújo Trio na Rampa, Lugar de Criação, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/forro-de-descalco-com-josi-araujo-trio/3683308",
+   "trecho_fonte": "2026-12-19 17:30 até 2026-12-19 22:00 | Forró de Descalço com Josi Araújo Trio | Rampa, Lugar de Criação, Rua Sá Ferreira, 202, Saida D metro General Osorio, Copacabana | organizador: Forró de Pife | https://www.sympla.com.br/evento/forro-de-descalco-com-josi-araujo-trio/3683308 | a partir de R$ 23,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-4691fa5a01",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-11",
      "hora": "20:00"
     }
@@ -14220,6 +15089,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Bem D+ no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Bem D+ no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/bem-d-no-bar-da-lapa/3668513",
+   "trecho_fonte": "2026-12-18 19:00 até 2026-12-19 04:00 | BEM D+ NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/bem-d-no-bar-da-lapa/3668513 | a partir de R$ 22,50",
+   "id": "f-47f675d201",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "14:00"
     }
@@ -14357,6 +15259,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Xoxó na Mocamba Livre",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mocamba Livre",
+   "endereco": "Rua do Livramento, 98",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba do Xoxó na Mocamba Livre, na Gamboa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-xoxo-na-mocamba-livre/3672408",
+   "trecho_fonte": "2026-12-18 20:00 até 2026-12-19 03:00 | SAMBA DO XOXÓ NA MOCAMBA LIVRE | Mocamba Livre, Rua do Livramento, 98 | organizador: jonathan machado | https://www.sympla.com.br/evento/samba-do-xoxo-na-mocamba-livre/3672408 | a partir de R$ 18,99",
+   "id": "f-495928e2f6",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "19:00"
     }
@@ -14489,6 +15424,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Leonardo Bessa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Leonardo Bessa no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/leonardo-bessa-2712",
+   "trecho_fonte": "Leonardo Bessa 27/12 | início 2026-12-27T19:30:00.000-03:00 | fim 2026-12-28T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 19:30 .- inicio do s || * A casa abre as 19:30 .- inicio do show 21:30 || Classificação 18 anos",
+   "id": "f-4ca6e96c20",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-08",
      "hora": "20:00"
     },
@@ -14606,6 +15574,39 @@
    "trecho_fonte": "2026-12-20 11:00 até 2026-12-20 11:00 | Música no Assyrio - Celebrando o Natal - 2026 | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro | a partir de R$ 26.31 || Domingo 20 de Dezembro de 2026 às 11h - Abertura das Portas 10h30 ⏳ Duração: 60 minutos. [...] 👤 Idade: Livre ♿ Acessibilidade: local acessível para cadeirantes [...] Um concerto onde a magia do Natal será celebrada com violinos. Participação do grande coro, que será formado pelo público.",
    "id": "f-4db2d8abbe",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba Digo na Cadência, com o Maestro Junior",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Ferreirinha Bar",
+   "endereco": "Rua Jardim Botânico, 650",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com o Samba Digo na Cadência e o Maestro Junior no Ferreirinha Bar, no Jardim Botânico.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/ferreirinha-jb-apresenta-samba-digo-na-cadencia-com-o-maestro-junior/3681975",
+   "trecho_fonte": "2026-12-20 12:00 até 2026-12-20 12:00 | Ferreirinha JB apresenta: Samba Digo na Cadência com o Maestro Junior | R. Jardim Botânico, 650, Rua Jardim Botânico, 650 Jardim Botânico | organizador: Ferreirinha Bar | https://www.sympla.com.br/evento/ferreirinha-jb-apresenta-samba-digo-na-cadencia-com-o-maestro-junior/3681975 | a partir de R$ 23,99",
+   "id": "f-4deae5bea8",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -15614,32 +16615,37 @@
     {
      "data": "2026-12-07",
      "hora": "20:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o número do endereço. Correção de 26/11: nova data, 7/12, das 20h às 23h30 (nova página na Sympla, com \"Souto\" no título, tratado como erro de digitação); link trocado pelo da próxima data.",
-   "titulo": "Samba, Livre, Leve e Solto, com Paulão 7 Cordas",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba Livre, Leve e Solto, com Paulão 7 Cordas",
    "areas": [
     "Música"
    ],
    "tipo": "evento",
    "local": "Glorioso Cultural",
-   "endereco": "Rua do Catete",
+   "endereco": "Rua do Catete, 97",
    "bairro": "Catete",
    "regiao": "Zona Sul",
-   "sinopse": "Roda de samba comandada por Paulão 7 Cordas no Glorioso Cultural, no Catete, das 20h às 23h30.",
+   "sinopse": "Roda de samba com Paulão 7 Cordas no Glorioso Cultural, no Catete.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-livre-leve-e-souto-com-paulao-7-cordas/3666897",
-   "trecho_fonte": "2026-11-23 20:00 até 2026-11-23 23:30 | SAMBA, LIVRE, LEVE E SOLTO  -  Comandado por Paulão 7 Cordas | Glorioso Cultural, Rua do Catete Catete | organizador: Paulo Cesar Figueiredo || 2026-12-07 20:00 até 2026-12-07 23:30 | Samba, Livre, Leve e Souto, com Paulão 7 Cordas | Glorioso Cultural, Rua do Catete Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/samba-livre-leve-e-souto-com-paulao-7-cordas/3666897",
+   "link": "https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3682213",
+   "trecho_fonte": "2026-12-21 20:00 até 2026-12-21 20:00 | Samba, Livre, Leve e Solto  - comandado por Paulão 7 Cordas | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3682213 | a partir de R$ 28,99 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-54fb9840fe",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-26"
+   "atualizado_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -15784,6 +16790,39 @@
    "trecho_fonte": "2026-11-22 14:00 até 2026-11-22 22:00 | FEIJOADA CLEMENTIANA - 65 ANOS DA SÃO CLEMENTE | Quadra da São Clemente, Avenida Presidente Vargas Cidade Nova | organizador: G.R.E.S. São Clemente",
    "id": "f-56e6ced95d",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Flavia Saolli",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Flavia Saolli no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/flavia-saolli-3012",
+   "trecho_fonte": "Flavia Saolli 30/12 | início 2026-12-30T18:30:00.000-03:00 | fim 2026-12-31T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 18:30 .- inicio do sh || * A casa abre as 18:30 .- inicio do show happy hour Pedro Holanda 19:00 e show principal 21:30 || Classificação 18 anos",
+   "id": "f-56f47277e2",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -15955,6 +16994,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-22",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Fernando Jovem e Samba Trombonado",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Fernando Jovem e o Samba Trombonado no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/fernando-jovem-e-samba-trombonado-2212",
+   "trecho_fonte": "Fernando Jovem e Samba Trombonado 22/12 | início 2026-12-22T18:30:00.000-03:00 | fim 2026-12-23T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 25; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 60; Mesa 03 Lugares Salão - - R$ 90; Mesa 04 Lugares Salão - - R$ 120 | * A casa abre as 18:30 .- show happy hou || * A casa abre as 18:30 .- show happy hour com Marcelo Santana as 18:30 inicio do show principal 21:30 || Classificação 18 anos",
+   "id": "f-5907667ab8",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-27",
      "hora": "21:00"
     },
@@ -15987,6 +17059,39 @@
    "trecho_fonte": "27 / nov || FERNANDA SANTANNA || 21:00 (SEX) | Bottle's Bar || R$ 80,00 || 18 / dez || FERNANDA SANTANNA || 21:00 (SEX) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-591e118397",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Pré do Revela: Revelação, BokaLoka e Alvorada",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Lapa",
+   "endereco": "Rua do Lavradio, 75",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Revelação, BokaLoka e Alvorada, no Quintal da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pre-do-revela-grupo-revelacao-no-palco-360o-e-mais-bokaloka-e-alvorada-3-shows-360a-lapa-rj/3670897",
+   "trecho_fonte": "2026-12-27 15:00 até 2026-12-28 02:00 | PRÉ DO REVELA - Grupo Revelação no Palco 360º! E mais: BokaLoka e Alvorada - 3 Shows 360ª! - LAPA RJ | QUINTAL DA LAPA, Rua do Lavradio, 75 | organizador: DIOGO CALIANO | https://www.sympla.com.br/evento/pre-do-revela-grupo-revelacao-no-palco-360o-e-mais-bokaloka-e-alvorada-3-shows-360a-lapa-rj/3670897 | a partir de R$ 18,99",
+   "id": "f-594b0671fd",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -16154,6 +17259,39 @@
    "trecho_fonte": "ter., 24 de nov. Branka / 24 de nov. de 2026, 19:30 Carioca da Gema, Av. Mem de Sá, 79 - Centro, Rio de Janeiro - RJ, 20230-150, Brasil A cantora e compositora carioca Vanessa Ebons (também conhecida pelo apelido carinhoso de Nessa) destaca-se na cena contemporânea do samba e da MPB no Rio de Janeiro. Dona de uma presença de palco marcante e de uma voz potente, a artista é reconhecida por misturar influências românticas e acústicas || Valor entrada de terça ate quinta - R$ 30,00 sexta e sábado - R$ 35,00 véspera de feriado - R$35,00",
    "id": "f-5b47b5a89c",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Galocantô no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Galocantô no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/galocanto/3682113",
+   "trecho_fonte": "2026-12-18 19:00 até 2026-12-19 01:30 | Galocantô | Beco do Rato, Rua Joaquim Silva, 11 Lapa | organizador: Galocanto | https://www.sympla.com.br/evento/galocanto/3682113 | a partir de R$ 38,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-5b6736ef4d",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": {
@@ -16814,6 +17952,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-22",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Fabinho Carioca no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Fabinho Carioca no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
+   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50",
+   "id": "f-62135ee059",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-01",
      "hora": "17:00"
     }
@@ -16891,6 +18062,39 @@
    "trecho_fonte": "26 / nov || YUMI PARK – ALMA DE ARTISTA || 20:00 (QUI) | Bottle's Bar || R$ 80,00 || 03 / dez [...] 10 / dez [...] 17 / dez || YUMI PARK – ALMA DE ARTISTA || 20:00 (QUI) | Bottle's Bar || R$ 80,00 || 25 / dez || YUMI PARK – ALMA DE ARTISTA || 21:00 (SEX) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-628411cc66",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Pré-Réveillon do J.P. Silva",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com J.P. Silva, em noite de pré-réveillon, no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/pre-reveillon-do-jp-silva-2612",
+   "trecho_fonte": "Pré Reveillon do JP Silva 26/12 | início 2026-12-26T19:30:00.000-03:00 | fim 2026-12-27T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 120; Mesa 04 Lugares Salão - - R$ 240; [Inteira] R$ 0 | * A casa abre as 20:30 .- show de happy hour Marcos Novatto 20:0 || * A casa abre as 20:30 .- show de happy hour Marcos Novatto 20:00/21:30 inicio do show principal 22:00 || Classificação 18 anos",
+   "id": "f-62d3bcde06",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -17007,6 +18211,77 @@
    "trecho_fonte": "2026-11-29 16:00 até 2026-11-29 23:59 | QUINTAL DA MAGIA na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/quintal-da-magia-na-batuq/3632556 || 2026-12-27 16:00 até 2026-12-27 23:59 | QUINTAL DA MAGIA na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/quintal-da-magia-na-batuq/3665572",
    "id": "f-644214f001",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Maykon no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Maykon no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519",
+   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 04:00 | CANTOR MAYKON NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519 | a partir de R$ 22,50",
+   "id": "f-649d9ea0b4",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Todo Menino É um Rei: gravação do audiovisual de Rhuanzinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de pagode com Rhuanzinho, que grava o seu audiovisual \"Todo Menino É um Rei\", na Batuq Casa de Samba, na Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/todo-menino-e-um-rei-gravacao-do-audiovisual-do-rhuanzinho-na-batuq/3646199",
+   "trecho_fonte": "2026-12-17 17:00 até 2026-12-17 17:00 | TODO MENINO É UM REI - GRAVAÇÃO DO AUDIOVISUAL DO RHUANZINHO na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena, 1141 Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/todo-menino-e-um-rei-gravacao-do-audiovisual-do-rhuanzinho-na-batuq/3646199 | a partir de R$ 27,50 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-64dcb67369",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -17591,6 +18866,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Soberanas do Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa do Minho",
+   "endereco": "Rua Cosme Velho, 60",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com as Soberanas do Samba na Casa do Minho, no Cosme Velho.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/soberanas-do-samba/3520466",
+   "trecho_fonte": "2026-12-19 20:00 até 2026-12-20 01:00 | Soberanas do Samba | Casa do Minho, Rua Cosme Velho, 60 Cosme Velho | organizador: Jansen Souza | https://www.sympla.com.br/evento/soberanas-do-samba/3520466 | a partir de R$ 28,99",
+   "id": "f-6c84189280",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "21:00"
     }
@@ -17884,6 +19192,39 @@
    "trecho_fonte": "2026-12-02 19:30 até 2026-12-02 19:30 | TORI EM “AREIA E VOZ” | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/127592",
    "id": "f-705dcf0961",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Roda de Samba Aos Novos Compositores",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com novos compositores no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-aos-novos-compositores/3682097",
+   "trecho_fonte": "2026-12-16 20:00 até 2026-12-16 20:00 | RODA DE SAMBA DO AOS NOVOS COMPOSITORES | Beco do Rato, Rua Joaquim Silva, 11 Lapa | organizador: FLAVIO GALIZA | https://www.sympla.com.br/evento/roda-de-samba-do-aos-novos-compositores/3682097 | a partir de R$ 23,99",
+   "id": "f-70a2093ad5",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -18204,6 +19545,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "O Povo Canta Rei no Quintal da Clementina",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o projeto O Povo Canta Rei no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/o-povo-canta-rei-no-quintal-da-clementina/3681619",
+   "trecho_fonte": "2026-12-27 16:00 até 2026-12-27 16:00 | O POVO CANTA REI NO QUINTAL DA CLEMENTINA ! | Quintal da Clementina, Rua do Senado, 20 | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/o-povo-canta-rei-no-quintal-da-clementina/3681619 | a partir de R$ 27,50 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-72c9929daf",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-16",
      "hora": "19:00"
     }
@@ -18376,6 +19750,39 @@
    "trecho_fonte": "2026-12-04 22:00 até 2026-12-04 22:00 | Matuê e Brandão | Espaço Hall | Show | de R$ 90,00 a R$ 8.000,00 (o menor pode ser meia) | classificação: 18 Anos || Abertura da casa: 22h00 Primeiro show previsto: 00h00 || Quem também sobe ao palco é o rapper Brandão, a partir das 22h.",
    "id": "f-748f99664b",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Pedro Menezes",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Pedro Menezes no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/pedro-menezes-2912",
+   "trecho_fonte": "Pedro Menezes 29/12 | início 2026-12-29T18:30:00.000-03:00 | fim 2026-12-30T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 18:30 .- inicio do sh || * A casa abre as 18:30 .- inicio do show happy hour Marcelo Santana 19:00 e show principal 21:30 || Classificação 18 anos",
+   "id": "f-74a44fe294",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -18878,6 +20285,39 @@
    "trecho_fonte": "Uma pausa para Verdi: Rigoletto ocupa a hora do almoço no TMRJ – 9, 10, 25 e 26/11 | [...] o projeto Ópera do Meio-Dia apresenta gratuitamente uma versão pocket de Rigoletto , de Giuseppe Verdi. [...] As apresentações acontecem nos dias 9, 10, 25 e 26 || 2026-11-25 12:00 | Ópera Rigoletto, de Verdi | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: não informado [...] programa segundo a revista: Ópera do meio-dia. Solistas da Orquestra Sinfônica do Theatro Muncipal. Cyrano Sales – direç",
    "id": "f-7844e7b011",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba de Natal do Beco com Arruda e Bota Dendê",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Arruda e Bota Dendê no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-de-natal-do-beco-com-arruda-e-bota-dende/3682108",
+   "trecho_fonte": "2026-12-25 18:00 até 2026-12-26 02:00 | Samba de Natal do Beco com Arruda e Bota Dendê | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Arruda | https://www.sympla.com.br/evento/samba-de-natal-do-beco-com-arruda-e-bota-dende/3682108 | a partir de R$ 38,99",
+   "id": "f-786e1cad70",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -19930,6 +21370,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Délcio no Quintal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Délcio no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/delcio-no-quintal/3677269",
+   "trecho_fonte": "2026-12-19 16:00 até 2026-12-20 00:30 | Délcio no Quintal | R. do Senado, 20, Rua do Senado, 20 | organizador: Quintal da Clementina | https://www.sympla.com.br/evento/delcio-no-quintal/3677269 | a partir de R$ 28,99",
+   "id": "f-82cecff77b",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "18:00"
     }
@@ -20361,6 +21834,39 @@
    "trecho_fonte": "em cartaz na edição que termina em 2026-11-25 | aberta de 2026-11-03 até 2027-02-28 | “Pluralidades Insulares” no Museu de Arte do Rio | Museu de Arte do Rio, Praça Mauá, 5 - Centro, Rio de Janeiro | preço não informado | https://artequeacontece.com.br/evento/pluralidades-insulares-no-museu-de-arte-do-rio/ || O Museu de Arte do Rio (MAR) abre o seu espaço para a mostra “Pluralidades Insulares: arte latino-americana e caribenha da Coleção de arte do BID (Grupo Banco Interamericano de Desenvolvimento)” . O Brasil é o primeiro país a receber esta coleção de 115 obras de 28 países, originalmente abrigada na sede do Grupo BID em Washington",
    "id": "f-870b74aa68",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Baile de Quintal do Moyseis Marques",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete, 95",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile com Moyseis Marques no Glorioso Cultural, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-de-quintal-do-moyseis-marques-no-glorioso-cultural-19-12/3675930",
+   "trecho_fonte": "2026-12-19 19:00 até 2026-12-20 01:00 | BAILE DE QUINTAL DO MOYSEIS MARQUES NO GLORIOSO CULTURAL 19/12 | Glorioso Cultural Bar, Rua do Catete, 95 | organizador: Moyseis Marques | https://www.sympla.com.br/evento/baile-de-quintal-do-moyseis-marques-no-glorioso-cultural-19-12/3675930 | a partir de R$ 23,99",
+   "id": "f-875f9ad18e",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -21056,6 +22562,39 @@
    "entrou_em": "2026-12-10"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,00 (na Sympla)",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Grupo Só Damas no Rio Scenarium",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com o Grupo Só Damas no Rio Scenarium, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130727",
+   "trecho_fonte": "2026-12-23 19:00 até 2026-12-23 19:00 | GRUPO SÓ DAMAS NO RIO SCENARIUM | 23.12 | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/130727 | a partir de R$ 20,00",
+   "id": "f-8d12c1ab99",
+   "entrou_em": "2026-12-15"
+  },
+  {
    "cartaz": {
     "inicio": "2026-12-22",
     "fim": "2027-02-14",
@@ -21318,6 +22857,39 @@
    "trecho_fonte": "Visitas mediadas gratuitas de quarta-feira a domingo| 14h às 18h [...] a exposição Hipertelia - marés de mudanças. Com curadoria de Camilla Rocha Campos, a mostra reúne cerca de 50 trabalhos no primeiro andar da Casa. Abertura em 12 de setembro de 2026 || Riotur (https://riotur.rio/evento-calendario/hipertelia-mares-de-mudancas-na-casa-museu-eva-klabin-11/): Horário: De quarta-feira a domingo, das 14h às 18h Local: Casa Museu Eva Klabin [...] Ingressos: Entrada gratuita",
    "id": "f-8fafc9a14f",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Baile do Sexteto Sucupira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "MotoCerva",
+   "endereco": "Rua do Rezende, 16",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Baile com o Sexteto Sucupira na MotoCerva, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-do-sexteto-sucupira-na-motocerva-sideral/3678855",
+   "trecho_fonte": "2026-12-17 20:00 até 2026-12-18 03:00 | Baile do Sexteto Sucupira na Motocerva Sideral | MotoCerva, Rua do Rezende, 16 Centro | organizador: Nina Rosenthal | https://www.sympla.com.br/evento/baile-do-sexteto-sucupira-na-motocerva-sideral/3678855 | a partir de R$ 23,99",
+   "id": "f-900d8c8329",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -21799,30 +23371,31 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Endereço igual ao das outras fichas do Passeio Público. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.",
+   "na_rua": true,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
    "aviso": "",
-   "tipo": "evento",
-   "fonte": "Sympla (extração do Todos os Rios)",
    "titulo": "Palma di Mão: Ramon Ramos e convidados",
    "areas": [
     "Música"
    ],
+   "tipo": "evento",
    "local": "Passeio Público",
-   "endereco": "Passeio Público",
-   "bairro": "Centro",
+   "endereco": "Rua do Passeio",
+   "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Ramon Ramos e convidados comandam a noite Palma di Mão, do Samba do Passeio, no Passeio Público, na Lapa.",
+   "sinopse": "Roda de samba com Ramon Ramos e convidados no Passeio Público, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/palma-di-mao-ramon-ramos-convidados-lapa/3675263",
-   "trecho_fonte": "2026-12-18 19:00 até 2026-12-19 02:00 | PALMA DI MÃO - RAMON RAMOS & CONVIDADOS - LAPA | Passeio Público - Lapa, Rua do Passeio Lapa | organizador: Samba do Passeio",
+   "trecho_fonte": "2026-12-18 19:00 até 2026-12-19 02:00 | PALMA DI MÃO - RAMON RAMOS & CONVIDADOS - LAPA | Passeio Público - Lapa, Rua do Passeio Lapa | organizador: Samba do Passeio | https://www.sympla.com.br/evento/palma-di-mao-ramon-ramos-convidados-lapa/3675263 | a partir de R$ 13,99",
    "id": "f-92543c7932",
-   "entrou_em": "2026-12-07"
+   "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -22537,6 +24110,39 @@
    "trecho_fonte": "2026-12-02 19:00 até 2026-12-02 19:00 | MARCOS SACRAMENTO E MOACYR LUZ – Teatro Firjan SESI Centro | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1  | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/129607",
    "id": "f-97ac09c02d",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Yuri Marçal: \"Macumbeiro\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro de Arena Elza Osborne",
+   "endereco": "Estrada Rio do A, 220",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Novo show de Yuri Marçal, \"Macumbeiro\", no Teatro de Arena Elza Osborne, em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/yuri-marcal-macumbeiro-novo-show-em-campo-grande-rj/3678484",
+   "trecho_fonte": "2026-12-26 21:00 até 2026-12-26 21:00 | Yuri Marçal - Macumbeiro (Novo Show) - Em Campo Grande/RJ | Teatro de Arena Elza Osborne, Estrada Rio do A, 220 Campo Grande | organizador: Sheik Produções & Co | https://www.sympla.com.br/evento/yuri-marcal-macumbeiro-novo-show-em-campo-grande-rj/3678484 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-98b59a019c",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -23504,6 +25110,39 @@
    "id": "f-a3a00c3382",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Terreiro de Crioulo: Veste Branco",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Terreiro de Crioulo, em edição Veste Branco, no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3678076",
+   "trecho_fonte": "2026-12-18 17:00 até 2026-12-19 00:30 | Terreiro de Crioulo - Veste Branco | Quintal da Clementina, Rua do Senado, 20 | organizador: Terreiro de Crioulo | https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3678076 | a partir de R$ 27,50 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-a3e1714de2",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -24729,6 +26368,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-28",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Rico no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o Samba do Rico no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-rico-no-bar-da-lapa/3668520",
+   "trecho_fonte": "2026-12-28 19:00 até 2026-12-29 04:00 | SAMBA DO RICO NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/samba-do-rico-no-bar-da-lapa/3668520 | a partir de R$ 22,50",
+   "id": "f-acbd30f8cb",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "20:00"
     },
@@ -24832,6 +26504,44 @@
    "trecho_fonte": "2026-12-13 17:00 até 2026-12-13 17:00 | ADRIAN CORTÊS - MOONWALK FEST | Areninha Cultural Municipal Jacob do Bandolim, Praça do Barro Vermelho  | organizador: Município de Rio de Janeiro - Areninha Cultural Municipal Jacob do Bandolim | https://bileto.sympla.com.br/event/127822",
    "id": "f-ad440effa4",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Poeira Pura",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba do Poeira Pura na Casa Savana, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-poeira-pura-rio/3670496",
+   "trecho_fonte": "2026-12-25 20:00 até 2026-12-26 03:00 | Samba do Poeira Pura - RIO! | Casa Savana, Rua Camerino, 162 Centro | organizador: Poeira Pura Produções Artísticas LTDA | https://www.sympla.com.br/evento/samba-do-poeira-pura-rio/3670496 | a partir de R$ 23,99",
+   "id": "f-ae8b0a874a",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -25638,6 +27348,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba Redentor: Grupo Primeiro Amor",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quiosque ao lado do Heliponto da Lagoa",
+   "endereco": "Avenida Borges de Medeiros, s/n",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com o Grupo Primeiro Amor no Quiosque ao lado do Heliponto da Lagoa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-redentor-grupo-primeiro-amor/3658618",
+   "trecho_fonte": "2026-12-19 19:00 até 2026-12-20 02:00 | SAMBA REDENTOR | GRUPO PRIMEIRO AMOR | Heliponto da Lagoa Rodrigo de Freitas (SDRJ), Avenida Borges de Medeiros, s/n, QUIOSQUE.CINCO AO LADO DO HELIPONTO, LAGOA rj | organizador: SAMBA REDENTOR - PÓS PRAIA | https://www.sympla.com.br/evento/samba-redentor-grupo-primeiro-amor/3658618 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-b7772513bd",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-22",
      "hora": "17:00"
     },
@@ -26134,6 +27877,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Vai Dar Samba convida Suel e Landim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Estacionamento da G.R.E.S. São Clemente",
+   "endereco": "Avenida Presidente Vargas, 3102",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com o Vai Dar Samba e os convidados Suel e Landim no Estacionamento da G.R.E.S. São Clemente, na Cidade Nova.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/vai-dar-samba-convida-suel-landim/3658105",
+   "trecho_fonte": "2026-12-26 22:00 até 2026-12-27 06:00 | VAI DAR SAMBA convida SUEL & LANDIM | Estacionamento da G.R.E.S. São Clemente, Avenida Presidente Vargas, 3102 | organizador: Carlos Eduardo Vieira | https://www.sympla.com.br/evento/vai-dar-samba-convida-suel-landim/3658105 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-bc7d6ce527",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-01",
      "hora": "19:00"
     }
@@ -26233,34 +28009,134 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-18",
-     "hora": "19:00"
+     "data": "2026-12-26",
+     "hora": "18:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço, classificação nem o número do endereço. Nova edição da noite que já esteve na base (27/11).",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
    "aviso": "",
+   "titulo": "Casuarina no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
    "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Casuarina no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/casuarina-26-de-dezembro-sabado-no-beco-do-rato/3680721",
+   "trecho_fonte": "2026-12-26 18:00 até 2026-12-27 02:00 | Casuarina 26 de dezembro, sábado, no Beco do Rato! | Beco do Rato, Rua Joaquim Silva, 11 Lapa | organizador: Cola Comigo que Tu Samba | https://www.sympla.com.br/evento/casuarina-26-de-dezembro-sabado-no-beco-do-rato/3680721 | a partir de R$ 38,99",
+   "id": "f-bd499a0555",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
    "titulo": "MulheRio do Samba, com Clarisse Grova",
    "areas": [
     "Música"
    ],
+   "tipo": "evento",
    "local": "Glorioso Cultural",
-   "endereco": "Rua do Catete",
+   "endereco": "Rua do Catete, 97",
    "bairro": "Catete",
    "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com o MulheRio do Samba, comandado por Clarisse Grova, no Glorioso Cultural, no Catete.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "sinopse": "Noite \"MulheRio do Samba\", comandada pela cantora Clarisse Grova, no Glorioso Cultural, no Catete.",
    "link": "https://www.sympla.com.br/evento/mulherio-do-samba-comandado-por-clarisse-grova/3670041",
-   "trecho_fonte": "2026-12-18 19:00 até 2026-12-18 23:20 | MulheRio do Samba, comandado por Clarisse Grova | Glorioso Cultural, Rua do Catete Catete | organizador: Paulo Cesar Figueiredo",
+   "trecho_fonte": "2026-12-18 19:00 até 2026-12-18 19:00 | MulheRio do Samba, comandado por Clarisse Grova | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/mulherio-do-samba-comandado-por-clarisse-grova/3670041 | a partir de R$ 28,99 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-bdab8de257",
-   "entrou_em": "2026-11-30"
+   "entrou_em": "2026-11-30",
+   "atualizado_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,99 (na Sympla)",
+   "preco_min": 15.99,
+   "preco_max": 15.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Sacramento",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba do Sacramento no Beco da Cultura RJ, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-sacramento-no-beco-da-cultura/3681472",
+   "trecho_fonte": "2026-12-30 18:00 até 2026-12-31 02:00 | Samba do Sacramento no Beco da Cultura | Beco da cultura RJ, Rua do Mercado, 51 | organizador: Beco da Cultura Rj | https://www.sympla.com.br/evento/samba-do-sacramento-no-beco-da-cultura/3681472 | a partir de R$ 15,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-be55b25f02",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Pré do Rio: Mangueira, Ramon Ramos, Arruda e Quintal da Magia",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Lapa",
+   "endereco": "Rua do Lavradio, 75",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com a Mangueira, Ramon Ramos, Arruda e o Quintal da Magia, no Quintal da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pre-do-rio-4a-edicao-gres-mangueira-ramon-ramos-arruda-quintal-da-magia-na-lapa-rj/3670927",
+   "trecho_fonte": "2026-12-26 18:00 até 2026-12-27 03:00 | PRÉ DO RIO - 4ª Edição - GRES MANGUEIRA + Ramon Ramos + Arruda + Quintal da Magia - Na Lapa RJ. | QUINTAL DA LAPA, Rua do Lavradio, 75 | organizador: DIOGO CALIANO | https://www.sympla.com.br/evento/pre-do-rio-4a-edicao-gres-mangueira-ramon-ramos-arruda-quintal-da-magia-na-lapa-rj/3670927 | a partir de R$ 18,99",
+   "id": "f-be863b126c",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -26810,6 +28686,39 @@
    "trecho_fonte": "Victor Giudice e a ficção: o insólito que habita o cotidiano Quinta é Cultura Data e horário: 10 de Dezembro de 2026 às 17h30 INSCREVA-SE CLICANDO AQUI",
    "id": "f-c263ccf73d",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Roda de Samba do Bom Gosto",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com Bom Gosto no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-bom-gosto-quintal-da-clementina/3671226",
+   "trecho_fonte": "2026-12-26 16:00 até 2026-12-26 23:45 | Roda de Samba do Bom Gosto/ Quintal da Clementina | R. do Senado, 20, Rua do Senado, 20 | organizador: Equipe Bom Gosto | https://www.sympla.com.br/evento/roda-de-samba-do-bom-gosto-quintal-da-clementina/3671226 | a partir de R$ 18,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-c2fc25b15f",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -27475,6 +29384,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Natal do Rena com Fruta do Pé",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com Fruta do Pé, em edição de Natal, no Renascença Clube, no Andaraí.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/natal-do-rena-com-fruta-do-pe/3665964",
+   "trecho_fonte": "2026-12-25 16:00 até 2026-12-25 16:00 | NATAL DO RENA COM FRUTA DO PÉ | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Renascença Clube | https://www.sympla.com.br/evento/natal-do-rena-com-fruta-do-pe/3665964 | a partir de R$ 23,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-ca3c562af3",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-06",
      "hora": "15:00"
     }
@@ -27624,6 +29566,39 @@
    "trecho_fonte": "aberta de 2026-10-16 até 2026-11-22 | “Diários de Classe”, de Fernanda Morais, no Centro Cultural Justiça Federal | Centro Cultural Justiça Federal (CCJF), Av. Rio Branco, 241 – Centro [...] exposição individual da artista Fernanda Morais. Com curadoria de Ana Elisa Lidizia, a mostra apresenta um conjunto de obras realizadas nos últ[imos] || site do CCJF: Exposição Diários de Classe",
    "id": "f-cb046c7db2",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,00 (na Sympla)",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Fundo de Quintal no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Fundo de Quintal no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fundo-de-quintal-no-bar-da-lapa/3668512",
+   "trecho_fonte": "2026-12-17 19:00 até 2026-12-18 04:00 | FUNDO DE QUINTAL NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fundo-de-quintal-no-bar-da-lapa/3668512 | a partir de R$ 33,00",
+   "id": "f-cb47f2528a",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -28085,6 +30060,39 @@
    "trecho_fonte": "Sábado Musical Com Jubarte - Uma Viagem Pelo Brasil | Teatro EcoVilla Ri Happy (Jardim Botânico), R. Jardim Botânico, 1008 [...] quando: 05/12/2026, às 09h30min | classificação: Livre [...] O Sábado Musical com Jubarte é um projeto de arte e educação para bebês, crianças e adultos.",
    "id": "f-cd5736cab1",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Xoxó e convidados no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Samba do Xoxó e convidados no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-xoxo-e-convidados-beco-do-rato-23-12-20h-quarta-feira/3671836",
+   "trecho_fonte": "2026-12-23 18:00 até 2026-12-24 01:30 | SAMBA DO XOXÓ E CONVIDADOS BECO DO RATO 23/12-  20H - QUARTA FEIRA | Beco do Rato | organizador: IGOR HANG | https://www.sympla.com.br/evento/samba-do-xoxo-e-convidados-beco-do-rato-23-12-20h-quarta-feira/3671836 | a partir de R$ 28,99",
+   "id": "f-cda80a91d5",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -29086,6 +31094,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-21",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Três a Varejo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Três a Varejo no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/tres-a-varejo-2112",
+   "trecho_fonte": "Tres a Varejo 21/12 | início 2026-12-21T18:30:00.000-03:00 | fim 2026-12-22T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 25; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 60; Mesa 03 Lugares Salão - - R$ 90; Mesa 04 Lugares Salão - - R$ 120 | * A casa abre as 18:30 .- show happy hour com Paulo Ney as 1 || * A casa abre as 18:30 .- show happy hour com Paulo Ney as 18:30 inicio do show principal 21:30 || Classificação 18 anos",
+   "id": "f-d48c1554ed",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-25",
      "hora": "17:00"
     }
@@ -29180,6 +31221,39 @@
    "trecho_fonte": "2026-12-12 17:00 | Orquestra Furiosa Portátil | Sala Cecília Meireles (647 lugares) — Largo da Lapa, 47 - Centro - Tel. (21) 2332-9223 - http://salaceciliameireles.inf.br/ - Ingressos: https://funarj.eleventickets.com/#!/home. Transmissão digital: https://www.youtube.com/c/salaceciliameireles | ingressos: R$ 10. [...] programa segundo a revista: Festival Radamés Gnattali – 120 anos. Pedro Aragão – regente. Programa: Radamés Gnattali – Papo de anjo, Sempre a sonhar, Alma brasileira, Tristonho, Caçador de borboletas, Choro sofisticado, Bate papo, Caminho da saudade,",
    "id": "f-d5ae982323",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Zé Luiz Maia Sexteto Jazz e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de jazz com Zé Luiz Maia Sexteto e convidados no Glorioso Cultural, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/ze-luiz-maia-sexteto-jazz-e-convidados/3662050",
+   "trecho_fonte": "2026-12-17 20:30 até 2026-12-17 20:30 | Zé Luiz Maia Sexteto Jazz e Convidados | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/ze-luiz-maia-sexteto-jazz-e-convidados/3662050 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-d62284033f",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -29473,6 +31547,39 @@
    "trecho_fonte": "Quando um psiquiatra, acostumado a cuidar dos problemas dos outros, entra em crise, acaba procurando ajuda justamente de uma psicóloga e terapeuta sexual nada convencional. [...] Texto: Carlos Simões Direção: Humberto Martins e Carlos Simões Elenco Humberto Martins Aline Müller Gênero: Comédia [...] Data 02 - 31 jan 2027 Horário 19h e 18h [...] Categoria 16 anos",
    "id": "f-d8051ffef7",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,00 (na Sympla)",
+   "preco_min": 15.0,
+   "preco_max": 15.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Andrezão do Cacique",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça do Poeta",
+   "endereco": "Rua do Catete, 137",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com Andrezão do Cacique na Praça do Poeta, na Glória.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-andrezao-do-cacique/3682152",
+   "trecho_fonte": "2026-12-20 12:00 até 2026-12-20 12:00 | Samba do Andrezão do Cacique | Praça do poeta, Rua do Catete, 137 Glória | organizador: Monique McCoy | https://www.sympla.com.br/evento/samba-do-andrezao-do-cacique/3682152 | a partir de R$ 15,00",
+   "id": "f-d817e4ab77",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -29834,6 +31941,39 @@
    "trecho_fonte": "Romain Dumesnil: EXORAMA 14 Novembro 2026 - 16 Janeiro 2027 A Gentil Carioca | Rio de Janeiro A Gentil Carioca tem o prazer de apresentar EXORAMA , primeira exposição individual de Romain Dumesnil na galeria, no Rio de Janeiro. Partindo de um neologismo criado pelo artista, que remete à ideia de uma paisagem estranha ou 'fora do mundo', a exposição reúne novas instalações e pintu[ras] || Rua Gonçalves Lédo, 11/17, sobrado Centro | Rio de Janeiro (RJ) [...] De segunda a sexta, das 12h às 18h (sem necessidade de agendamento) Sábado, das 12h às 16h (agendamento prévio com até um dia de antecedência)",
    "id": "f-dbb5dba5a3",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Feijuca com Samba: Alvorada",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Hostel Jo&Joe (Largo do Boticário)",
+   "endereco": "Beco do Boticário, 26",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com Alvorada no Hostel Jo&Joe (Largo do Boticário), no Cosme Velho.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-alvorada/3662870",
+   "trecho_fonte": "2026-12-19 14:00 até 2026-12-19 21:00 | Feijuca com Samba apresenta: Alvorada | Largo do Boticário, Beco do Boticário, 26, Hostel Jo&Joe, Cosme Velho | organizador: Jo&Joe RIO | https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-alvorada/3662870 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-dbc8267a35",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -30462,6 +32602,44 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55,00 (na Sympla)",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Ferreirinha",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Ferreirinha Bar",
+   "endereco": "Rua Jardim Botânico, 650",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba com o Samba do Ferreirinha no Ferreirinha Bar, no Jardim Botânico.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-ferreirinha-ed-espeto-na-brasa/3644350",
+   "trecho_fonte": "2026-12-26 16:00 até 2026-12-26 22:00 | SAMBA DO FERREIRINHA | ED.ESPETO NA BRASA | R. Jardim Botânico, 650, Rua Jardim Botânico, 650 Jardim Botânico | organizador: SAMBA DO FERREIRINHA | https://www.sympla.com.br/evento/samba-do-ferreirinha-ed-espeto-na-brasa/3644350 | a partir de R$ 55,00 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-e0b49923be",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-26",
      "hora": "19:30"
     }
@@ -30700,6 +32878,39 @@
    "trecho_fonte": "A partir de R$ 297,50 Quinta - 26 | NOVEMBRO 19h30 16 anos",
    "id": "f-e2bc0c6480",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "16:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
+   "preco_min": 44.0,
+   "preco_max": 44.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba do Trabalhador com Moacyr Luz: último samba do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba com Moacyr Luz e o Samba do Trabalhador, na última edição do ano, no Renascença Clube, no Andaraí.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-28-de-dezembro-ultimo-samba-do-ano/3675975",
+   "trecho_fonte": "2026-12-28 16:30 até 2026-12-28 16:30 | Moacyr Luz e Samba do Trabalhador - 28 de Dezembro - Ultimo samba do ano!!!! | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-28-de-dezembro-ultimo-samba-do-ano/3675975 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-e2ecc04e3c",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -31751,6 +33962,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-17",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Roda do Gallo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Restaurante Sobrenatural",
+   "endereco": "Rua Almirante Alexandrino, 432, Largo dos Guimarães",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com a Roda do Gallo, na última edição do ano, no Restaurante Sobrenatural, em Santa Teresa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-do-gallo-17-12-ultima-do-ano/3680022",
+   "trecho_fonte": "2026-12-17 18:30 até 2026-12-17 18:30 | Roda do Gallo 17.12 ÚLTIMA DO ANO | Restaurante Sobrenatural, Rua Almirante Alexandrino, 432, Largo Dos Guimarães, Santa Teresa | organizador: Restaurante Sobrenatural | https://www.sympla.com.br/evento/roda-do-gallo-17-12-ultima-do-ano/3680022 | a partir de R$ 23,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-eb7eac5a78",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-15",
      "hora": "16:00"
     }
@@ -32683,6 +34927,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-17",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Encontros Casuais",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o projeto Encontros Casuais no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/encontros-casuais-17-12/3671681",
+   "trecho_fonte": "2026-12-17 18:00 até 2026-12-18 01:00 | Encontros Casuais - 17/12 | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Flávia Roque | https://www.sympla.com.br/evento/encontros-casuais-17-12/3671681 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-f369699a0f",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-23",
      "hora": "16:00"
     }
@@ -33313,6 +35590,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-28",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "aviso": "",
+   "titulo": "Rixxa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Rixxa no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/rixxa-2812",
+   "trecho_fonte": "Rixxa 28/12 | início 2026-12-28T18:30:00.000-03:00 | fim 2026-12-29T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 18:30 .- inicio do show happy || * A casa abre as 18:30 .- inicio do show happy hour Paulo Ney 19:00 e show principal 21:30 || Classificação 18 anos",
+   "id": "f-f932a3b2ff",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "18:00"
     }
@@ -33341,6 +35651,39 @@
    "trecho_fonte": "2026-12-19 18:00 até 2026-12-19 18:00 | Candlelight: Tributo a Chris Cornell | Museu do Amanhã, Praça Mauá, 1 - Centro [...] | a partir de R$ 44.8 | [...] No Museu do Amanhã, no Rio de Janeiro, um quarteto de cordas presta tributo a Chris Cornell, com novos arranjos das canções que marcaram a sua carreira. Este evento é um concerto tributo. Não possui afiliação, endosso ou patrocínio por parte do artista, de seu espólio ou de seus representantes oficiais.",
    "id": "f-f945e7f7dd",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66,00 (na Sympla)",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Ordinarius: \"Bossa 20\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de bossa nova com Ordinarius, no show \"Bossa 20\", no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/ordinarius-no-show-bossa-20/3656449",
+   "trecho_fonte": "2026-12-19 20:00 até 2026-12-19 21:15 | Ordinarius no show “Bossa 20” | Vinícius Show Bar, Rua Vinícius de Moraes, 35, 2º Andar, Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/ordinarius-no-show-bossa-20/3656449 | a partir de R$ 66,00 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-f96072b87f",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -33411,6 +35754,39 @@
    "trecho_fonte": "2026-12-15 19:00 até 2026-12-15 20:00 | Novo Quinteto - Radamés Gnattali e Oscar Bolão - Festival Radamés Gnattali 120 anos - Casa do Choro | Rua da Carioca, 38, Rua da Carioca Centro | organizador: Casa do Choro | https://www.sympla.com.br/evento/novo-quinteto-radames-gnattali-e-oscar-bolao-festival-radames-gnattali-120-anos-casa-do-choro/3664544",
    "id": "f-f9d32e3634",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Forró do Barba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Céu Beach Club",
+   "endereco": "Estrada Roberto Burle Marx, 9348",
+   "bairro": "Barra de Guaratiba",
+   "regiao": "Zona Oeste",
+   "sinopse": "Forró com o Forró do Barba, ao pôr do sol, no Céu Beach Club, na Barra de Guaratiba.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/forro-do-barba-com-por-do-sol/3681054",
+   "trecho_fonte": "2026-12-20 18:00 até 2026-12-20 18:00 | Forró do Barba com por do Sol | Céu Beach Club, Estrada Roberto Burle Marx, 9348 Barra de Guaratiba | organizador: Gabriel Pitanga | https://www.sympla.com.br/evento/forro-do-barba-com-por-do-sol/3681054 | a partir de R$ 18,99",
+   "id": "f-f9f02adfa6",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -33542,6 +35918,39 @@
    "trecho_fonte": "2027-01-24 19:30 até 2027-01-24 19:30 | Upa que Pariu | Areninha Cultural João Bosco de Vista Alegre, Av São Felix, 601 | organizador: Município de Rio de Janeiro - Areninha Cultural João Bosco",
    "id": "f-fb632f329d",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Classificação: a página dá 13 anos no cabeçalho e 18 no texto; deixada em branco.",
+   "aviso": "",
+   "titulo": "Dani Coimbra",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Dani Coimbra no Carioca da Gema, na Lapa.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/dani-coimbra-1812",
+   "trecho_fonte": "Dani Coimbra 18/12 | início 2026-12-18T19:30:00.000-03:00 | fim 2026-12-19T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 30; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Niver Mezanino - Isabelle Lins Carvalho R$ 25 | * A casa abre as 19:30 .- * Gabriel Versiani - voz e violão 20:00/21:30 - inicio d || 20:00/21:30 - inicio do show principal 22:00",
+   "id": "f-fbabc05b17",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
@@ -33744,6 +36153,72 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Botequim do Maestro no Quintal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba com o Botequim do Maestro no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/botequim-do-maestro-no-quintal/3666539",
+   "trecho_fonte": "2026-12-20 16:00 até 2026-12-21 00:30 | Botequim do Maestro no Quintal | R. do Senado, 20, Rua do Senado, 20 | organizador: Quintal da Clementina | https://www.sympla.com.br/evento/botequim-do-maestro-no-quintal/3666539 | a partir de R$ 28,99",
+   "id": "f-fd95e1bfcc",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Samba a Bangu canta Pagode 90",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal do Terreiro",
+   "endereco": "Rua do Imperador, 1075",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Show de pagode com o Samba a Bangu, em repertório de pagode dos anos 1990, no Quintal do Terreiro, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/4-edicao-samba-a-bangu-canta-pagode-90/3663557",
+   "trecho_fonte": "2026-12-19 16:00 até 2026-12-20 00:00 | 4° Edição - Samba a Bangu Canta Pagode 90 | Quintal do Terreiro, Rua do Imperador, 1075 Realengo | organizador: Daniel Alves | https://www.sympla.com.br/evento/4-edicao-samba-a-bangu-canta-pagode-90/3663557 | a partir de R$ 18,99 | INFANTIL (categoria infantil da Sympla)",
+   "id": "f-fde5edbace",
+   "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-09",
      "hora": "19:00"
     }
@@ -33839,6 +36314,39 @@
    "trecho_fonte": "Horário: A partir das 16h Local : Museu do Amanhã Endereço : Praça Mauá, 1 – Centro || Visit Rio: A Festa RARO integra a programação do Festival de Verão do Rio, que vai de 30/12 até 03/01 no Museu do Amanhã e conta com os seguintes eventos: 30/12- Alok presents Rave the World 31/12 – Réveillon Cheers com Gloria Groove e Pabllo Vittar 01/01 – Festa RARO 02/01 – Rio Folia com Ivete Sangalo e Babado Novo 03/01 – Sound of Sunset com Mochakk",
    "id": "f-ff2363c326",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66,00 (na Sympla)",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "aviso": "",
+   "titulo": "Marcos Ozzellin: \"Falando de Amor\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de Marcos Ozzellin, \"Falando de Amor\", no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/marcos-ozzellin-apresenta-falando-de-amor/3656985",
+   "trecho_fonte": "2026-12-17 20:00 até 2026-12-17 20:00 | Marcos Ozzellin Apresenta \"Falando de Amor\" | Vinícius Show Bar, Rua Vinícius de Moraes, 35, 2º Andar, Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ozzellin-apresenta-falando-de-amor/3656985 | a partir de R$ 66,00",
+   "id": "f-ff6c820242",
+   "entrou_em": "2026-12-15"
   },
   {
    "cartaz": null,
