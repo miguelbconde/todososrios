@@ -610,7 +610,9 @@ const guarda = {get(k,d){try{const v=localStorage.getItem("largo:"+k);return v?J
                 set(k,v){try{localStorage.setItem("largo:"+k,JSON.stringify(v))}catch(e){}}};
 const hojeISO = (()=>{const n=new Date(Date.now()-3*3600e3);return n.toISOString().slice(0,10)})();
 // hoje, um evento conta como "já começou" uma hora depois do horário de início (fica mais apagado e desce em "A boa")
-const passou = (dia,hora)=>{ if(dia!==hojeISO||!hora) return false; const n=new Date(Date.now()-3*3600e3-3600e3).toISOString().slice(11,16); return hora<n; };
+// (16/12/2026) a hora de tolerância não pode voltar para o dia anterior: entre 0h e 1h nada de hoje conta como passado
+const passou = (dia,hora)=>{ if(dia!==hojeISO||!hora) return false; const m=Math.floor(((Date.now()-3*3600e3)%864e5)/6e4)-60; if(m<0) return false;
+  const n=String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0"); return hora<n; };
 const E = D.eventos, ED = D.edicao;
 const DIAS = []; for(let d=new Date(ED.inicio+"T12:00:00Z"); d<=new Date(ED.fim+"T12:00:00Z"); d=new Date(d.getTime()+864e5)) DIAS.push(d.toISOString().slice(0,10));
 let S = {lang:"pt", dia:null, q:"", areas:guarda.get("areas",[]), regioes:guarda.get("regioes",[]), gratis:guarda.get("gratis",false), popular:guarda.get("popular",false), rua:guarda.get("rua",false), aberto:null};
