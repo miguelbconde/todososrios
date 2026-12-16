@@ -643,7 +643,7 @@ def _tasendo_cartoes(pagina):
     linhas = [l for l in linhas if l and l not in ("ESGOTADO", "-->")]
     cartoes = []
     for i, l in enumerate(linhas):
-        m = re.match(r"^[a-zç]{3}\., (\d{1,2}) ([a-zç]{3})\s*✦\s*(\d{1,2}:\d{2})", l)
+        m = re.match(r"^\w{3}\.,? (\d{1,2}) (\w{3})\.?\s*✦\s*(\d{1,2}:\d{2})", l)
         if not m:
             continue
         j = i - 1
@@ -668,17 +668,25 @@ def tasendo(pasta):
     falhas, linhas, vistos = [], [], set()
     for n in range(TASENDO_DIAS):
         dia = HOJE + dt.timedelta(days=n)
-        st, pagina = baixar(f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}")
-        time.sleep(PAUSA)
-        if st != 200:
-            falhas.append(f"{dia}: código {st}"); continue
-        for c in _tasendo_cartoes(pagina):
-            chave = (dia, c["titulo"], c["hora"])
-            if chave in vistos:
-                continue
-            vistos.add(chave)
-            linhas.append(f"{dia.isoformat()} {c['hora']} | {c['titulo']} | {c['lugar']} | {c['tags']} | "
-                          f"{c['preco'] or 'preço não informado'} | {c['link']}")
+        for pag in range(1, 16):   # 16 eventos por página
+            st, pagina = baixar(f"https://tasendo.com.br/eventos/busca?date={dia.isoformat()}" + (f"&page={pag}" if pag > 1 else ""))
+            time.sleep(PAUSA)
+            if st != 200:
+                if pag == 1:
+                    falhas.append(f"{dia}: código {st}")
+                break
+            novos = 0
+            for c in _tasendo_cartoes(pagina):
+                chave = (dia, c["titulo"], c["hora"])
+                if chave in vistos:
+                    continue
+                vistos.add(chave); novos += 1
+                linhas.append(f"{dia.isoformat()} {c['hora']} | {c['titulo']} | {c['lugar']} | {c['tags']} | "
+                              f"{c['preco'] or 'preço não informado'} | {c['link']}")
+            if pag == 1 and not novos:
+                falhas.append(f"{dia}: nenhum evento lido")
+            if novos < 16:
+                break
     with open(os.path.join(pasta, "FAGENDA_tasendo.txt"), "w", encoding="utf-8") as f:
         f.write("FAGENDA_tasendo | Tá Sendo — agenda da noite e das rodas do Rio (radar de fatos: confirme na fonte do espaço, "
                 "da produção ou da venda oficial; rodas de rua gratuitas e ensaios podem entrar com esta fonte) | https://tasendo.com.br\n")
