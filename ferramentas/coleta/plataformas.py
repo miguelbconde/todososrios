@@ -154,7 +154,7 @@ def eventos_sympla(texto):
 SYMPLA_LISTA = "https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj"   # endereço novo desde 9/12/2026
 SYMPLA_INFANTIL = "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/infantil"  # a Sympla redireciona para o filtro novo
 SYMPLA_CACHE = "sympla-cache.json"   # detalhes das páginas de evento já lidas (ramo coleta-bruta, fora da linha principal)
-SYMPLA_DETALHES_DIA = 700            # páginas de evento novas lidas por ronda (o resto fica para o dia seguinte)
+SYMPLA_DETALHES_DIA = 400            # páginas de evento novas lidas por ronda (o resto fica para o dia seguinte)
 MESES = {m: i for i, m in enumerate("jan fev mar abr mai jun jul ago set out nov dez".split(), 1)}
 
 
@@ -307,7 +307,11 @@ def detalhe_sympla(h):
 
 def _sympla_detalhes(eventos, pasta, falhas):
     cache, novo, lidas, adiadas = _cache_sympla(pasta), {}, 0, 0
-    for ident, e in eventos.items():
+    cultural = re.compile(r"samba|pagode|roda|choro|show|jazz|forr[oó]|baile|teatro|espet[aá]culo|musical|concerto|"
+                          r"orquestra|sarau|festival|tributo|homenagem|exposi|infantil|circo|dan[cç]a|mpb|blues|rock|gafieira", re.I)
+    ordem = sorted(eventos, key=lambda i: (not cultural.search(eventos[i]["titulo"]), eventos[i]["inicio"] or "9"))
+    for ident in ordem:   # páginas novas: primeiro as de cara cultural e as mais próximas
+        e = eventos[ident]
         if ident in cache:
             novo[ident] = cache[ident]
         elif not ident.startswith("d-"):   # Bileto: página montada no navegador; fica só com o cartão
