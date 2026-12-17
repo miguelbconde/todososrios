@@ -1,12 +1,12 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-12-17 10:03 UTC, em 260 segundos, no serviço de automação do GitHub.
+Feita em 2026-12-17 11:35 UTC, em 246 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
 
-- coletada: **63**
-- não respondeu: **15**
+- coletada: **64**
+- não respondeu: **14**
 - coletada, mas sem datas à vista: **12**
 - recusou a visita: **8**
 
@@ -17,7 +17,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | A Gentil Carioca | coletada | texto de 13 página(s) |
 | Academia Brasileira de Letras (ABL) | coletada | texto de 12 página(s) |
 | Anita Schwartz Galeria de Arte | coletada | texto de 12 página(s) |
-| Arquivo Nacional | coletada | texto de 11 página(s) |
+| Arquivo Nacional | coletada | texto de 12 página(s) |
 | ArtRio | coletada | texto de 12 página(s) |
 | Artur Fidalgo Galeria | coletada | feed (20 itens), texto de 5 página(s) |
 | Beco das Garrafas | coletada | texto de 1 página(s) |
@@ -26,7 +26,6 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | CCBB Rio | coletada | texto de 20 página(s) |
 | Carioca da Gema | coletada | feed (20 itens), venda oficial (11 páginas), dados estruturados (11 eventos), texto de 13 página(s) |
 | Carpintaria (Fortes D'Aloia & Gabriel) | coletada | texto de 10 página(s) |
-| Casa Museu Eva Klabin | coletada | texto de 13 página(s) |
 | Casa Roberto Marinho | coletada | texto de 12 página(s) |
 | Centro Cultural Correios RJ | coletada | feed (15 itens), feed (15 itens), texto de 13 página(s) |
 | Centro Cultural Justiça Federal (CCJF) | coletada | venda oficial (1 páginas), texto de 14 página(s) |
@@ -49,6 +48,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Galeria da Gávea | coletada | texto de 7 página(s) |
 | Grupo Estação (Botafogo, Gávea, Rio) | coletada | feed (10 itens), texto de 14 página(s) |
 | IMS Rio (Instituto Moreira Salles) | coletada | feed (2 itens), calendário WordPress (40 eventos), texto de 14 página(s) |
+| Jardim Botânico do Rio de Janeiro | coletada | texto de 4 página(s) |
 | LIESA / Rio Carnaval | coletada | texto de 13 página(s) |
 | Livraria Blooks | coletada | texto de 1 página(s) |
 | Livraria da Travessa | coletada | texto de 14 página(s) |
@@ -62,7 +62,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Museu da Vida (Fiocruz) | coletada | venda oficial (1 páginas), texto de 15 página(s) |
 | Museu do Pontal | coletada | feed (10 itens), venda oficial (1 páginas), texto de 14 página(s) |
 | Orquestra Sinfônica Brasileira (OSB) | coletada | venda oficial (1 páginas), texto de 7 página(s) |
-| Paço Imperial | coletada | texto de 4 página(s) |
+| Paço Imperial | coletada | texto de 5 página(s) |
 | Pinakotheke Cultural | coletada | texto de 14 página(s) |
 | Portas Vilaseca Galeria | coletada | texto de 6 página(s) |
 | Qualistage | coletada | texto de 12 página(s) |
@@ -74,6 +74,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Teatro Multiplan | coletada | venda oficial (6 páginas), texto de 15 página(s) |
 | Teatro Poeira & Poeirinha | coletada | venda oficial (2 páginas), texto de 6 página(s) |
 | Teatro Riachuelo Rio | coletada | texto de 2 página(s) |
+| Teatro Rival Petrobras | coletada | texto de 6 página(s) |
 | Teatro TotalEnergies (antigo PetraGold) | coletada | dados estruturados (2 eventos), texto de 2 página(s) |
 | Teatro das Artes | coletada | dados estruturados (17 eventos), texto de 9 página(s) |
 | Vivo Rio | coletada | texto de 12 página(s) |
@@ -92,11 +93,10 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Centro Cultural Light | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Cine Santa Teresa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Livraria Martins Fontes / Prefácio | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
+| Museus Castro Maya (Chácara do Céu / Açude) | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Teatro dos Quatro | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Trapiche Gamboa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Z42 Arte | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
-| Museus Castro Maya (Chácara do Céu / Açude) | não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> |  |
-| Jardim Botânico do Rio de Janeiro | não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable> |  |
 | Lapa 40 Graus | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lapa40graus. |  |
 | Livraria Argumento | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.livrariaargu |  |
 | Superliga Carnavalesca do Brasil | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)> |  |
@@ -110,5 +110,5 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Casa Firjan | recusou a visita (código 404) |  |
 | Fundação Casa de Rui Barbosa | recusou a visita (código 404) |  |
 | Teatros Firjan SESI | recusou a visita (código 404) |  |
+| Casa Museu Eva Klabin | recusou a visita (código 500) |  |
 | Teatro João Caetano; Teatro Glaucio Gill; Teatro Armando Gonzaga; Teat | recusou a visita (código 503) |  |
-| Teatro Rival Petrobras | recusou a visita (código 503) |  |

@@ -1,6 +1,6 @@
 # Grade da Cinemateca do MAM e das mostras de cinema do CCBB
 
-Lida em 17/12/2026 07:37 (horário de Brasília) por `ferramentas/coleta/cinematecas.py`, sem IA.
+Lida em 17/12/2026 09:12 (horário de Brasília) por `ferramentas/coleta/cinematecas.py`, sem IA.
 Cada sessão vira ficha automática (uma por filme, com todas as sessões dele), marcada como "grade da casa".
 
 - Cinemateca do MAM, Auditório Cosme Alves Netto: **25** sessões

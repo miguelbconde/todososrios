@@ -53,7 +53,7 @@ Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataf
 - Falhou: https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj: página 43 (código 400)
 - Falhou: a categoria infantil da Sympla não foi encontrada no site novo; etiqueta INFANTIL desligada
 
-## Fever: 56 eventos no Rio (28 candidatos para a redação, 28 descartados pela regra)
+## Fever: 57 eventos no Rio (29 candidatos para a redação, 28 descartados pela regra)
 
 - Sem falhas.
 

@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-17 10:03 UTC",
- "segundos": 260,
+ "feito_em": "2026-12-17 11:35 UTC",
+ "segundos": 246,
  "fontes": [
   {
    "ids": [
@@ -78,9 +78,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 11 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 50578,
+   "caracteres": 51252,
    "url_final": "https://www.gov.br/arquivonacional/pt-br",
    "paginas": [
     "https://www.gov.br/arquivonacional/pt-br",
@@ -90,12 +90,13 @@
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/bases-de-dados-e-instrumentos-de-pesquisa",
     "https://www.gov.br/arquivonacional/pt-br/acesso-a-informacao/institucional/acervo",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/satisfacao",
+    "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/reproducao-de-documentos-e-emissao-de-certidoes",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/decreto",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/orientacao-tecnica-1",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/legislacao"
    ],
-   "mencoes_de_data": 76,
+   "mencoes_de_data": 77,
    "situacao": "coletada",
    "arquivo": "F005.txt"
   },
@@ -129,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30332,
+   "caracteres": 30324,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -223,7 +224,7 @@
    "degraus": [
     "texto de 20 página(s)"
    ],
-   "caracteres": 71343,
+   "caracteres": 71283,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -247,7 +248,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 263,
+   "mencoes_de_data": 268,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -494,7 +495,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28276,
+   "caracteres": 28369,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -628,17 +629,18 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 4 página(s)"
+    "texto de 5 página(s)"
    ],
-   "caracteres": 13218,
+   "caracteres": 15798,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial",
     "https://www.gov.br/iphan/pt-br/assuntos/programa-conviver",
+    "https://www.gov.br/iphan/pt-br/acesso-a-informacao/acoes-e-programas",
     "https://www.gov.br/iphan/pt-br/composicao"
    ],
-   "mencoes_de_data": 18,
+   "mencoes_de_data": 19,
    "situacao": "coletada",
    "arquivo": "F046.txt"
   },
@@ -778,9 +780,22 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "recusou a visita (código 503)"
+   "degraus": [
+    "texto de 6 página(s)"
+   ],
+   "caracteres": 8238,
+   "url_final": "https://teatrorivalrefit.com.br",
+   "paginas": [
+    "https://teatrorivalrefit.com.br",
+    "https://teatrorivalrefit.com.br/eventos/",
+    "https://teatrorivalrefit.com.br/",
+    "https://teatrorivalrefit.com.br/page/2/",
+    "https://teatrorivalrefit.com.br/page/3/",
+    "https://teatrorivalrefit.com.br/page/60/"
+   ],
+   "mencoes_de_data": 43,
+   "situacao": "coletada",
+   "arquivo": "F062.txt"
   },
   {
    "ids": [
@@ -988,29 +1003,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 13 página(s)"
-   ],
-   "caracteres": 29330,
-   "url_final": "https://www.evaklabin.org.br/pt",
-   "paginas": [
-    "https://www.evaklabin.org.br/pt",
-    "https://www.evaklabin.org.br/pt/eventos",
-    "https://www.evaklabin.org.br/pt/programacao/prog-musical/carol-panesi",
-    "https://www.evaklabin.org.br/pt/sobre/eva-klabin",
-    "https://www.evaklabin.org.br/pt/sobre/casa-museu",
-    "https://www.evaklabin.org.br/pt/sobre/quem-somos",
-    "https://www.evaklabin.org.br/pt/sobre/fale-conosco",
-    "https://www.evaklabin.org.br/pt/sobre/duvidas",
-    "https://www.evaklabin.org.br/pt/programacao",
-    "https://www.evaklabin.org.br/pt/explore/colecao",
-    "https://www.evaklabin.org.br/pt/explore/pesquisa-e-conservacao",
-    "https://www.evaklabin.org.br/pt/explore/educacao",
-    "https://www.evaklabin.org.br/pt/explore/musica"
-   ],
-   "mencoes_de_data": 57,
-   "situacao": "coletada",
-   "arquivo": "F075.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 500)"
   },
   {
    "ids": [
@@ -1322,9 +1317,20 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 4 página(s)"
+   ],
+   "caracteres": 6109,
+   "url_final": "https://www.gov.br/jbrj/pt-br",
+   "paginas": [
+    "https://www.gov.br/jbrj/pt-br",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
+    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
+   ],
+   "mencoes_de_data": 16,
+   "situacao": "coletada",
+   "arquivo": "F093.txt"
   },
   {
    "ids": [
@@ -1884,7 +1890,7 @@
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 16034,
+   "caracteres": 16333,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -1912,7 +1918,7 @@
     "venda oficial (1 páginas)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 20245,
+   "caracteres": 20187,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -2149,7 +2155,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 38026,
+   "caracteres": 38025,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2167,7 +2173,7 @@
     "https://www.travessa.com.br/dvds/filmes",
     "https://www.travessa.com.br/dvds/show"
    ],
-   "mencoes_de_data": 29,
+   "mencoes_de_data": 28,
    "situacao": "coletada",
    "arquivo": "F189.txt"
   },
@@ -2203,7 +2209,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "ids": [
@@ -2423,7 +2429,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5280,
+   "caracteres": 5295,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
