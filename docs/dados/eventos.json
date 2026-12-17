@@ -5,7 +5,7 @@
   "fim": "2027-02-15",
   "titulo": "Programação de hoje até 15 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-17T05:56-03:00",
+ "atualizado_em": "2026-12-17T05:58-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -2274,6 +2274,114 @@
    "sessoes": [
     {
      "data": "2026-12-17",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Oficina Histórias que Moram em Mim",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Sandra de Sá",
+   "endereco": "Rua Doze, 1",
+   "bairro": "Santa Cruz",
+   "regiao": "Zona Oeste",
+   "sinopse": "Oficina de contação de histórias do Ecomuseu de Santa Cruz: a partir de um livro de autor da Zona Oeste, os participantes criam os próprios minilivros.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-ad6498e306",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A storytelling workshop by the Santa Cruz Ecomuseum: based on a book by an author from the West Zone, participants create their own mini-books.",
+   "sinopse_es": "Taller de narración de cuentos del Ecomuseo de Santa Cruz: a partir de un libro de un autor de la Zona Oeste, los participantes crean sus propios minilibros.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pegue e Leve: Um Presente Chamado Livro",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Biblioteca Jorge Amado (Areninha Cultural Herbert Vianna)",
+   "endereco": "Rua Evanildo Alves, s/nº",
+   "bairro": "Maré",
+   "regiao": "Zona Norte",
+   "sinopse": "Ação de incentivo à leitura na Biblioteca Jorge Amado, na Maré, que dá livros para crianças e famílias levarem para casa.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-9b35725c40",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A reading promotion activity at Biblioteca Jorge Amado, in Maré, giving away books for children and families to take home.",
+   "sinopse_es": "Acción de fomento a la lectura en la Biblioteca Jorge Amado, en la Maré, que regala libros para que niños y familias se los lleven a casa.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Feira Comunitária de Artesanato e Gastronomia",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Feira comunitária de artesanato e comida que ocupa a Areninha Cultural Gilberto Gil às quintas-feiras.",
+   "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-b13c5f8734",
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "A community crafts and food fair held at Areninha Cultural Gilberto Gil on Thursdays.",
+   "sinopse_es": "Feria comunitaria de artesanía y comida que ocupa la Areninha Cultural Gilberto Gil los jueves.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
      "hora": "17:00"
     }
    ],
@@ -4312,6 +4420,41 @@
    "sinopse_en": "The National Historical Museum celebrates Museologist's Day with a gathering and two launches, where the Museums Course was born in 1932.",
    "sinopse_es": "El Museo Histórico Nacional celebra el Día de la Persona Museóloga con un encuentro y dos lanzamientos, donde nació en 1932 el Curso de Museos.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Oficina de Peteca",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Coletivo XXIII",
+   "endereco": "Rua Vitorino Pereira de Souza, 395 (Conjunto João XXIII)",
+   "bairro": "Santa Cruz",
+   "regiao": "Zona Oeste",
+   "sinopse": "Oficina do Ecomuseu de Santa Cruz que une brincadeira, memória e pertencimento na construção e na prática da peteca, inspirada nos saberes dos povos originários.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-ac3e717714",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A Santa Cruz Ecomuseum workshop combining play, memory and belonging through making and playing peteca (a shuttlecock game), inspired by Indigenous knowledge.",
+   "sinopse_es": "Taller del Ecomuseo de Santa Cruz que une juego, memoria y pertenencia en la construcción y la práctica de la peteca, inspirado en los saberes de los pueblos originarios.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -6414,6 +6557,85 @@
    "entrou_em": "2026-12-17",
    "sinopse_en": "A craft fair by women entrepreneurs from Santa Teresa at Parque Glória Maria.",
    "sinopse_es": "Feria de artesanía de emprendedoras de Santa Teresa en el Parque Glória Maria.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Oficina Tecendo Ancestralidade",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Muhcab – Museu da História e da Cultura Afro-Brasileira",
+   "endereco": "Rua Pedro Ernesto, 80",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Oficina gratuita de criação e troca no Muhcab, em que os participantes compartilham memórias e saberes ancestrais transmitidos entre gerações.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-da3fa93ee3",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A free creation and exchange workshop at Muhcab, where participants share memories and ancestral knowledge passed down through generations.",
+   "sinopse_es": "Taller gratuito de creación e intercambio en el Muhcab, en el que los participantes comparten memorias y saberes ancestrales transmitidos entre generaciones.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "10:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "11:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Natureza em Festa: oficinas de Natal",
+   "areas": [
+    "Infantil",
+    "Artes Visuais"
+   ],
+   "tipo": "evento",
+   "local": "Museu Histórico da Cidade",
+   "endereco": "Estrada Santa Marinha, s/nº",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Três oficinas da Oficina de Desenho Daniel Azulay no Museu Histórico da Cidade, para criar desenhos, cartões e enfeites de Natal.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-a80da64b0d",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Three workshops by the Daniel Azulay Drawing Workshop at Museu Histórico da Cidade, to make Christmas drawings, cards and decorations.",
+   "sinopse_es": "Tres talleres de la Oficina de Desenho Daniel Azulay en el Museu Histórico da Cidade, para crear dibujos, tarjetas y adornos navideños.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -9105,6 +9327,81 @@
    "status": "conferido"
   },
   {
+   "titulo": "Domingo recreativo para crianças",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Sandra de Sá",
+   "endereco": "Rua Doze, 1",
+   "bairro": "Santa Cruz",
+   "regiao": "Zona Oeste",
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "10:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Jogos, brincadeiras e pintura conduzidos pela equipe da areninha, todo domingo.",
+   "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
+   "link": "https://bileto.sympla.com.br/event/118973",
+   "id": "2026-11-19-086",
+   "entrou_em": "2026-11-19",
+   "aviso": "",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "Games, play and painting led by the areninha's team, every Sunday.",
+   "sinopse_es": "Juegos, actividades y pintura a cargo del equipo de la areninha, todos los domingos.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "10:30"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:40"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Brincar é Ciência: Pequenos Terráqueos",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Experimentação sensorial para bebês e crianças de até 3 anos, acompanhados da família, no programa educativo do Museu do Amanhã. Com inscrição prévia.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://museudoamanha.org.br/en/projects/541/brincar-e-ciencia",
+   "id": "f-c616517cc7",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Sensory experimentation for babies and children up to 3 years old, with their families, in the Museu do Amanhã education programme. Advance registration required.",
+   "sinopse_es": "Experimentación sensorial para bebés y niños de hasta 3 años, acompañados de su familia, en el programa educativo del Museu do Amanhã. Con inscripción previa.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -9522,6 +9819,42 @@
    "entrou_em": "2026-12-16",
    "sinopse_en": "Samba, pagode and funk at Alto Vidigal Brasil.",
    "sinopse_es": "Samba, pagode y funk en Alto Vidigal Brasil.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "14:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Brincar é Ciência: Amanhã de Histórias",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Ação educativa do Museu do Amanhã em que se compartilham narrativas mitológicas, históricas e contemporâneas sobre as diferentes realidades do planeta. Com inscrição prévia.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://museudoamanha.org.br/en/projects/541/brincar-e-ciencia",
+   "id": "f-e28bc8ae8f",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "An educational activity at Museu do Amanhã sharing mythological, historical and contemporary stories about the different realities on the planet. Advance registration required.",
+   "sinopse_es": "Acción educativa del Museu do Amanhã en la que se comparten narrativas mitológicas, históricas y contemporáneas sobre las distintas realidades del planeta. Con inscripción previa.",
    "faixa": "gratis",
    "status": "conferido"
   },

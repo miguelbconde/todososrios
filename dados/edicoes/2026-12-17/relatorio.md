@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 15 de fevereiro de 2027
 
-- Eventos e exposições: **541** (480 eventos com 868 sessões; 61 em cartaz)
-- Grátis: **101** · preço popular (até R$ 40): **152**
-- Conferidos sem ressalva: **537** · a confirmar: **4**
+- Eventos e exposições: **550** (489 eventos com 880 sessões; 61 em cartaz)
+- Grátis: **110** · preço popular (até R$ 40): **152**
+- Conferidos sem ressalva: **546** · a confirmar: **4**
 
 ## Distribuição por região
 
-- Centro: 216
-- Zona Sul: 169
+- Centro: 219
+- Zona Sul: 170
 - Zona Sudoeste: 46
-- Zona Norte: 76
-- Zona Oeste: 34
+- Zona Norte: 77
+- Zona Oeste: 38
 
 ## Conferente independente (IA)
 
@@ -52,6 +52,7 @@
 - **Patati Patatá Circo Show** (f-44d3abbad6) · sessoes · *duvida* — dias presumidos caíam em feriados → **Corrigido: tirados 24, 25 e 31/12 e 1/1**
 - **Rio Carnaval Expo** (f-91e8f08be9) · sinopse · *diverge* — tema deduzido e gratuidade só da Riotur → **Corrigido: sinopse só com os fatos**
 - **Cidade Batucada** (f-bcc6780966) · preco · *diverge* — gratuidade só pela Riotur → **Corrigido: preço vazio, na nota**
+- **Domingo recreativo** (2026-11-19-086) · sessoes.hora · *diverge* — a Sympla dá 16h, mas como hora padrão de temporada sem dias (16h até 16h); o PDF dá 10h → **Mantido: 10h do PDF, porque a hora da Sympla é a padrão**
 - **Canto de Rainha – Homenagem à Dona Ivone Lara** (f-77c86bb6c0) · sinopse · *diverge* — Sinopse com dado fora da fonte (conferência). → **Corrigido: sinopse restrita ao que a fonte diz.**
 - **Pearl Jam by Black Circle** (f-71c3c5adb8) · sinopse · *diverge* — Sinopse com dado fora da fonte (conferência). → **Corrigido: sinopse restrita ao que a fonte diz.**
 - **Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)** (f-cd4650efa5) · acessibilidade · *nao_encontrado* — Acessibilidade vazia; a Uhuu informa. → **Corrigido: acessibilidade preenchida com o texto da Uhuu.**
@@ -254,9 +255,9 @@
 ## Destaques (A boa)
 
 - **17/12**: OSB e OSB Jovem: encerramento da temporada; Vidal Assis: Emílio Santiago – 80 anos; Fábrica Mágica de Natal
-- **18/12**: Lenine; Cantos de Força – 10 anos de Afrotelúricos; Murilo Couto – Novo Show
+- **18/12**: Lenine; O Natal da Gente; Murilo Couto – Novo Show
 - **19/12**: Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico; Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam; Feira das Yabás
-- **20/12**: Fabinho e Santo de Casa na Batuq; Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita; Awurê Veste Branco
+- **20/12**: Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita; O Natal da Gente; Fabinho e Santo de Casa na Batuq
 - **21/12**: Samba in Rio – Sons & Vozes das Damas do Samba; Como sobrevivem as democracias? Os impactos globais das eleições no Brasil; Dois Irmões em: Aí Cê Me Quebra – Especial de Natal
 - **22/12**: Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby; Vozerê: Que tal o impossível; O Quebra-Nozes
 - **23/12**: Revelação no Bar da Lapa; Samba do Surubar; O Quebra-Nozes – versão de Thiago Soares
@@ -307,9 +308,7 @@
 
 Regras de curadoria:
 - ⚠️ 17/12 — Falta um destaque na rua (o dia oferecia)
-- ⚠️ 18/12 — Falta um destaque na rua (o dia oferecia)
-- ⚠️ 19/12 — Falta a seção da vez: Cinema
-- ⚠️ 20/12 — Falta um destaque na rua (o dia oferecia)
+- ⚠️ 19/12 — Falta a seção da vez: Artes Visuais
 - ⚠️ 20/12 — Falta a seção da vez: Livros & Debates
 - ⚠️ 21/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
@@ -382,6 +381,9 @@ Regras de curadoria:
 - **Canteiro de Palavras** — Classificação 18 anos como está no PDF (incomum para contação de histórias). O PDF não informa a duração.
 - **Clube literário infantil** — Correção de 26/11: acrescentada a quinta 26/11. O mesmo trecho está no PDF SMC 19–25/11 e no de 26/11–02/12. Encontro semanal sem data de fim; só pus as quintas cobertas pelos PDFs, sem presumir as seguintes. Bibliotecas fecham de 20/12 a 04/01; só a quinta 17/12 nesta edição.
 - **Fábrica Mágica de Natal** — Preço e duração não informados no trecho coletado.
+- **Oficina Histórias que Moram em Mim** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda. Atividade do Ecomuseu, realizada na Areninha Sandra de Sá.
+- **Pegue e Leve: Um Presente Chamado Livro** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda.
+- **Feira Comunitária de Artesanato e Gastronomia** — O PDF diz "quintas-feiras" sem data final e sem descrição; só entrou a quinta da semana do PDF (26/11). Entrada grátis; o que se vende na feira é pago.
 - **Todo Menino É um Rei: gravação do audiovisual de Rhuanzinho** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Patrulhinha de Natal** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 15h como fim no dia 26. Gênero não informado; Teatro presumido pelo espaço. Não marcado Infantil: a fonte não dá classificação nem público. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). A Sympla dá o fim da temporada em 26/12 às 15:00; a última sessão foi ajustada para essa hora. A hora das outras sessões do mesmo dia da semana pode ser a mesma.
 - **Coral Abstrassom – Concertos de Natal** — Programa não informado. O roteiro não informa classificação etária nem acessibilidade.
@@ -432,6 +434,7 @@ Regras de curadoria:
 - **Carona na Estrada da Imaginação** — Link da Secretaria: não achamos página própria do evento na ronda.
 - **O Natal da Gente** — Link da Secretaria: não achamos página própria do evento na ronda.
 - **Dia da Pessoa Museóloga no MHN** — O feed do museu corta a programação; preço e classificação não informados.
+- **Oficina de Peteca** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda. Atividade do Ecomuseu do Quarteirão Cultural do Matadouro, fora da sede.
 - **Sambinha do Mirante do Arvrão** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **BEISE recebe: Pitiko** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Notturnia no Terraço da Vila** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -488,6 +491,8 @@ Regras de curadoria:
 - **Dani Coimbra** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Classificação: a página dá 13 anos no cabeçalho e 18 no texto; deixada em branco.
 - **Criançadaria: especial de Natal** — Link da Secretaria: não achamos página própria do evento na ronda.
 - **Feira Varandas de Santa** — Das 10h às 18h. Link da Secretaria: não achamos página própria do evento na ronda.
+- **Oficina Tecendo Ancestralidade** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda.
+- **Natureza em Festa: oficinas de Natal** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda. A exposição de alunos do mesmo dia ficou de fora (apresentação de alunos).
 - **Festival Contarolando Histórias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Sabadou no Alto** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba & Feijoada com Família Moadir no Rio Scenarium** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -563,6 +568,8 @@ Regras de curadoria:
 - **Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. A data (19/12) é a única citada no texto da página da Riotur. Acesso pelo bondinho (não informado o custo).
 - **Especial MTV Rock -Banda Aero** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Dandara Alves no Rio Scenarium** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Domingo recreativo para crianças** — Correção: acrescentado o domingo 29/11, que o PDF desta semana repete. O PDF diz "todos os domingos do mês" sem data final; só entrou o domingo da semana do PDF. A Sympla (event/118973) dá o mesmo evento às 16h, até 29/11; mantido o horário do PDF (10h). Link trocado em 28/11: a página da Secretaria deu lugar à página do evento, achada em a Sympla (DOMINGO RECREATIVO).
+- **Brincar é Ciência: Pequenos Terráqueos** — Fatos do PDF da Secretaria (17 a 03/01). Link: página do projeto Brincar é Ciência no site do Museu do Amanhã (versão em inglês; achada numa busca). Inscrição prévia: a fonte não diz onde.
 - **Música no Assyrio: Celebrando o Natal** — O preço 'a partir de' da Fever pode ser meia-entrada; a inteira não aparece no texto. Os músicos não são nomeados.
 - **Clássicos Domingos: Encontro Natalino de Corais** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Os corais participantes não são informados.
 - **Farias e Chininha na Praia** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -575,6 +582,7 @@ Regras de curadoria:
 - **Gloriosa Roda de Samba** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba Colinda com Adilson Da Vila** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Baile das Passistas no Alto Vidigal** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Brincar é Ciência: Amanhã de Histórias** — Fatos do PDF da Secretaria (17 a 03/01). Link: página do projeto Brincar é Ciência no site do Museu do Amanhã (versão em inglês; achada numa busca). Inscrição prévia: a fonte não diz onde.
 - **Samba do Tijolinho: Pagode da Garagem e Arruda** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **T2K - 10 anos** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Puro Suco do Samba** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca. Não confundir com a festa "Puro Suco – Brasil em Estado de Festa", na Praça XV.

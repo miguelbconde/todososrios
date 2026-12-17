@@ -2138,6 +2138,108 @@
    "sessoes": [
     {
      "data": "2026-12-17",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda. Atividade do Ecomuseu, realizada na Areninha Sandra de Sá.",
+   "aviso": "",
+   "titulo": "Oficina Histórias que Moram em Mim",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Sandra de Sá",
+   "endereco": "Rua Doze, 1",
+   "bairro": "Santa Cruz",
+   "regiao": "Zona Oeste",
+   "sinopse": "Oficina de contação de histórias do Ecomuseu de Santa Cruz: a partir de um livro de autor da Zona Oeste, os participantes criam os próprios minilivros.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "trecho_fonte": "Ecomuseu do Quarteirão Cultural do Matadouro de Santa Cruz [...] Oficina de contação de história: Histórias que moram em mim Quinta-feira (17/12), às 15h, na Areninha Sandra Sá. Grátis. Livre. A partir da história de um livro de autor da Zona Oeste, os participantes criam seus próprios minilivros.",
+   "id": "f-ad6498e306",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda.",
+   "aviso": "",
+   "titulo": "Pegue e Leve: Um Presente Chamado Livro",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Biblioteca Jorge Amado (Areninha Cultural Herbert Vianna)",
+   "endereco": "Rua Evanildo Alves, s/nº",
+   "bairro": "Maré",
+   "regiao": "Zona Norte",
+   "sinopse": "Ação de incentivo à leitura na Biblioteca Jorge Amado, na Maré, que dá livros para crianças e famílias levarem para casa.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "trecho_fonte": "Biblioteca Jorge Amado Na Areninha Cultural Municipal Herbert Vianna: Rua Ivanildo Alves, s/n°, Maré Pegue e Leve – Um Presente Chamado Livro Quinta-feira (17/12), às 15h30. Grátis. Livre. Ação de incentivo à leitura que oferece livros gratuitos para crianças e famílias levarem para casa",
+   "id": "f-9b35725c40",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O PDF diz \"quintas-feiras\" sem data final e sem descrição; só entrou a quinta da semana do PDF (26/11). Entrada grátis; o que se vende na feira é pago.",
+   "aviso": "",
+   "titulo": "Feira Comunitária de Artesanato e Gastronomia",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Feira comunitária de artesanato e comida que ocupa a Areninha Cultural Gilberto Gil às quintas-feiras.",
+   "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "trecho_fonte": "Areninha Cultural Gilberto Gil Av. Marechal Fontenelle 5000, Realengo [...] Feira Comunitária de Artesanato e Gastronomia Quintas-feiras, às 16h. Grátis. Livre. || PDF de 17/12 a 03/01: Feira Comunitária de Artesanato e Gastronomia Quintas-feiras, às 16h. Grátis. Livre. || Arenas e Areninhas fecham 21/12 a 05/01/2027",
+   "id": "f-b13c5f8734",
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
      "hora": "17:00"
     }
    ],
@@ -4076,6 +4178,39 @@
    "link": "https://mhn.museus.gov.br/dia-da-pessoa-museologa-venha-festejar-conosco/",
    "trecho_fonte": "Em 18 de dezembro, Dia da Pessoa Museóloga, a partir das 15h, vamos comemorar [...] Foi no MHN que, em 1932, nasceu o “Curso de Museus” [...] Será um encontro comemorativo desta data com dois lançamentos especiais!",
    "id": "f-4c1b17a815",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda. Atividade do Ecomuseu do Quarteirão Cultural do Matadouro, fora da sede.",
+   "aviso": "",
+   "titulo": "Oficina de Peteca",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Coletivo XXIII",
+   "endereco": "Rua Vitorino Pereira de Souza, 395 (Conjunto João XXIII)",
+   "bairro": "Santa Cruz",
+   "regiao": "Zona Oeste",
+   "sinopse": "Oficina do Ecomuseu de Santa Cruz que une brincadeira, memória e pertencimento na construção e na prática da peteca, inspirada nos saberes dos povos originários.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "trecho_fonte": "Oficina de Peteca Sexta-feira (18/12), às 15h, no Coletivo XXIII (Rua Vitorino Pereira de Souza, 395, Conjunto João XXIII, Santa Cruz). Grátis. Livre. Oficina que une brincadeira, memória e pertencimento por meio da construção e da prática da peteca, inspirada nos saberes dos povos originários do território.",
+   "id": "f-ac3e717714",
    "entrou_em": "2026-12-17"
   },
   {
@@ -6067,6 +6202,81 @@
    "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
    "link": "https://cultura.prefeitura.rio/agendacultural/",
    "id": "f-a3e4468aaf",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda.",
+   "aviso": "",
+   "titulo": "Oficina Tecendo Ancestralidade",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Muhcab – Museu da História e da Cultura Afro-Brasileira",
+   "endereco": "Rua Pedro Ernesto, 80",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Oficina gratuita de criação e troca no Muhcab, em que os participantes compartilham memórias e saberes ancestrais transmitidos entre gerações.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "trecho_fonte": "Oficina “Tecendo Ancestralidade” Sábado (19/12), às 10h. Grátis. Livre. Oficina de criação e troca que convida os participantes a compartilhar memórias e valorizar os saberes ancestrais transmitidos entre gerações.",
+   "id": "f-da3fa93ee3",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "10:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "11:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda. A exposição de alunos do mesmo dia ficou de fora (apresentação de alunos).",
+   "aviso": "",
+   "titulo": "Natureza em Festa: oficinas de Natal",
+   "areas": [
+    "Infantil",
+    "Artes Visuais"
+   ],
+   "tipo": "evento",
+   "local": "Museu Histórico da Cidade",
+   "endereco": "Estrada Santa Marinha, s/nº",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Três oficinas da Oficina de Desenho Daniel Azulay no Museu Histórico da Cidade, para criar desenhos, cartões e enfeites de Natal.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "trecho_fonte": "Natureza em Festa – Oficinas de Natal Sábado (19/12) às 10h30, 11h30 e 12h30 (três oficinas). Grátis. Livre. Três oficinas criativas da Oficina de Desenho Daniel Azulay, para criar desenhos, cartões e enfeites de Natal.",
+   "id": "f-a80da64b0d",
    "entrou_em": "2026-12-17"
   },
   {
@@ -8607,6 +8817,77 @@
    "entrou_em": "2026-12-16"
   },
   {
+   "titulo": "Domingo recreativo para crianças",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Sandra de Sá",
+   "endereco": "Rua Doze, 1",
+   "bairro": "Santa Cruz",
+   "regiao": "Zona Oeste",
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "10:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Jogos, brincadeiras e pintura conduzidos pela equipe da areninha, todo domingo.",
+   "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
+   "link": "https://bileto.sympla.com.br/event/118973",
+   "trecho_fonte": "Areninha Cultural Sandra Sá Rua Doze 1, Santa Cruz [...] Domingo recreativo para crianças Domingos, às 10h. Grátis. Livre. || PDF de 17/12 a 03/01: Domingo recreativo para crianças Domingos, às 10h. Grátis. Livre. || Arenas e Areninhas fecham 21/12 a 05/01/2027",
+   "nota_redacao": "Correção: acrescentado o domingo 29/11, que o PDF desta semana repete. O PDF diz \"todos os domingos do mês\" sem data final; só entrou o domingo da semana do PDF. A Sympla (event/118973) dá o mesmo evento às 16h, até 29/11; mantido o horário do PDF (10h). Link trocado em 28/11: a página da Secretaria deu lugar à página do evento, achada em a Sympla (DOMINGO RECREATIVO).",
+   "id": "2026-11-19-086",
+   "entrou_em": "2026-11-19",
+   "aviso": "",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "10:30"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:40"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do PDF da Secretaria (17 a 03/01). Link: página do projeto Brincar é Ciência no site do Museu do Amanhã (versão em inglês; achada numa busca). Inscrição prévia: a fonte não diz onde.",
+   "aviso": "",
+   "titulo": "Brincar é Ciência: Pequenos Terráqueos",
+   "areas": [
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Experimentação sensorial para bebês e crianças de até 3 anos, acompanhados da família, no programa educativo do Museu do Amanhã. Com inscrição prévia.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://museudoamanha.org.br/en/projects/541/brincar-e-ciencia",
+   "trecho_fonte": "Brincar é Ciência: Pequenos Terráqueos Domingo (20/12), às 10h30 e às 11h40. Grátis. Livre. Inscrição prévia. Experimentação sensorial para bebês e crianças de até 3 anos, acompanhados de seus familiares.",
+   "id": "f-c616517cc7",
+   "entrou_em": "2026-12-17"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -9002,6 +9283,40 @@
    "trecho_fonte": "2026-12-20 13:00 | Baile das Passistas no Alto Vidigal 20-12 | Alto Vidigal Brasil · Vidigal | Samba, Pagode, Funk | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/baile-das-passistas-no-alto-vidigal-20-12 | endereço: Rua Armando Almeida Lima, 2 | organizador: Alto Vidigal Brasil",
    "id": "f-6aca0b6ff6",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "14:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do PDF da Secretaria (17 a 03/01). Link: página do projeto Brincar é Ciência no site do Museu do Amanhã (versão em inglês; achada numa busca). Inscrição prévia: a fonte não diz onde.",
+   "aviso": "",
+   "titulo": "Brincar é Ciência: Amanhã de Histórias",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Ação educativa do Museu do Amanhã em que se compartilham narrativas mitológicas, históricas e contemporâneas sobre as diferentes realidades do planeta. Com inscrição prévia.",
+   "fonte": "PDF da Secretaria Municipal de Cultura (PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027)",
+   "link": "https://museudoamanha.org.br/en/projects/541/brincar-e-ciencia",
+   "trecho_fonte": "Brincar é Ciência: Amanhã de Histórias Domingo (20/12), às 14h30. Grátis. Livre. Inscrição prévia. Ação educativa de compartilhamento de narrativas mitológicas, históricas e contemporâneas sobre as diferentes realidades que coexistem no planeta.",
+   "id": "f-e28bc8ae8f",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T05:56-03:00",
+ "atualizado_em": "2026-12-17T05:58-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -48,17 +48,18 @@
   },
   {
    "data": "2026-12-18",
-   "hora": "19:00",
-   "titulo": "Cantos de Força – 10 anos de Afrotelúricos",
-   "local": "Teatro Municipal Ruth de Souza",
-   "bairro": "Santa Teresa",
-   "porque": "Afrotelúricos celebrate 10 years at a municipal theater in Santa Teresa.",
-   "gratis": false,
-   "na_rua": false,
+   "hora": "14:00",
+   "titulo": "O Natal da Gente",
+   "local": "Teatro Municipal Carlos Gomes",
+   "bairro": "Centro",
+   "porque": "A procession, fair, concert and communal supper, free, at Carlos Gomes and Praça Tiradentes.",
+   "gratis": true,
+   "na_rua": true,
    "areas": [
+    "Festas & Feiras",
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-c3ec0cdbd0&dia=2026-12-18"
+   "pagina": "https://todososrios.com.br/en/#evento=f-865e782abd&dia=2026-12-18"
   },
   {
    "data": "2026-12-18",
@@ -133,6 +134,21 @@
   },
   {
    "data": "2026-12-20",
+   "hora": "14:00",
+   "titulo": "O Natal da Gente",
+   "local": "Teatro Municipal Carlos Gomes",
+   "bairro": "Centro",
+   "porque": "Last day of the Christmas takeover at Carlos Gomes, with a free communal supper.",
+   "gratis": true,
+   "na_rua": true,
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-865e782abd&dia=2026-12-20"
+  },
+  {
+   "data": "2026-12-20",
    "hora": "15:00",
    "titulo": "Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita",
    "local": "Vivo Rio",
@@ -159,21 +175,6 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-09c39fc3aa&dia=2026-12-20"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "16:00",
-   "titulo": "Awurê Veste Branco",
-   "local": "Fundição Progresso",
-   "bairro": "Lapa",
-   "porque": "The Awurê party holds its \"Veste Branco\" edition at Fundição Progresso.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Festas & Feiras",
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-30448cd19b&dia=2026-12-20"
   },
   {
    "data": "2026-12-21",
