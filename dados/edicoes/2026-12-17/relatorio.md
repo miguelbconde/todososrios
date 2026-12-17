@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 15 de fevereiro de 2027
 
-- Eventos e exposições: **550** (489 eventos com 880 sessões; 61 em cartaz)
-- Grátis: **110** · preço popular (até R$ 40): **152**
-- Conferidos sem ressalva: **546** · a confirmar: **4**
+- Eventos e exposições: **815** (754 eventos com 7177 sessões; 61 em cartaz)
+- Grátis: **139** · preço popular (até R$ 40): **185**
+- Conferidos sem ressalva: **811** · a confirmar: **4**
 
 ## Distribuição por região
 
-- Centro: 219
-- Zona Sul: 170
-- Zona Sudoeste: 46
-- Zona Norte: 77
-- Zona Oeste: 38
+- Centro: 257
+- Zona Sul: 271
+- Zona Sudoeste: 103
+- Zona Norte: 126
+- Zona Oeste: 58
 
 ## Conferente independente (IA)
 
@@ -251,6 +251,13 @@
 - [baixa] **Candlelight: Tributo a System of a Down** (f-25b19ce69b) — Preço não informado na fonte
 - [baixa] **Noites de Verão: Vanessa da Mata** (f-16e50dce3a) — Preço não informado na fonte
 - [baixa] **Mulheres de Chico no baile "Noite dos Mascarados"** (f-a92a19f25d) — Preço não informado na fonte
+- [baixa] **Agora seremos felizes** (grade-a146f15167) — Preço não informado na fonte
+- [baixa] **Boxe por amor** (grade-c5164df363) — Preço não informado na fonte
+- [baixa] **Cine Magma: 6 filmes** (grade-34e6a19ca5) — Preço não informado na fonte
+- [baixa] **Custom** (grade-c611c6cd69) — Preço não informado na fonte
+- [baixa] **Fúria estilhaçada** (grade-2fc448b4b0) — Preço não informado na fonte
+- [baixa] **O expresso Maine Ocean** (grade-9eb7fd94d6) — Preço não informado na fonte
+- [baixa] **Os náufragos da Ilha da Tartaruga** (grade-2d4dec3c6c) — Preço não informado na fonte
 
 ## Destaques (A boa)
 
@@ -274,45 +281,48 @@
 - **03/01**: Roda de Samba do Bom Gosto no Renascença; Festival de Verão do Rio: Sound of Sunset, com Mochakk; Arlindinho canta Arlindo
 - **04/01**: Resenha Pagode e Chinelo; Forró no Hops Rio
 - **05/01**: Mar de Choro; O Xaxadinho no Severyna
-- **06/01**: Abba Alive; Aurora – O Despertar da Mulher Exausta
-- **07/01**: Aurora – O Despertar da Mulher Exausta
+- **06/01**: Abba Alive; Kramer vs. Kramer; Aurora – O Despertar da Mulher Exausta
+- **07/01**: Plenty – O Mundo de uma Mulher; Aurora – O Despertar da Mulher Exausta
 - **08/01**: Elymar Santos: Estrela Luminosa; Eles Não Usam Black Tie; Confissões de Adolescente – o musical
 - **09/01**: Samba da Volta no Cacique de Ramos; Eles Não Usam Black Tie; Canela de Velho: o primeiro samba do ano
 - **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; Eles Não Usam Black Tie
 - **11/01**: Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados; O Formigueiro; Nany (En)canta
 - **12/01**: O Formigueiro
-- **13/01**: Suzy Brasil em Massagem Tântrica; Aurora – O Despertar da Mulher Exausta
+- **13/01**: O Rio Selvagem; Suzy Brasil em Massagem Tântrica; Aurora – O Despertar da Mulher Exausta
 - **14/01**: Tributo a Tim Maia, com André Marçal; CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos; Marcelo Duque: Sem Filtro
 - **15/01**: Muato – DERÊ: Concerto sobre o Pagode; Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá; CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença
 - **16/01**: Péricles; Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari; Miraculous – O Show Oficial da Ladybug
 - **17/01**: Céu na Terra: ensaio aberto na Fundição Progresso; Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel; Dr. Felipe Arthur: Nos Anais da Justiça
-- **18/01**: O Formigueiro
+- **18/01**: Sob o Domínio do Mal; O Formigueiro
 - **19/01**: Pablo; O Formigueiro
 - **20/01**: Iron Maiden Symphonic – The Beast Experience; Aurora – O Despertar da Mulher Exausta; Nilze Carvalho: Nos Combates da Vida
 - **21/01**: Theo Bial: da Bossa ao Samba; Dois Papas; Aurora – O Despertar da Mulher Exausta
 - **22/01**: The Wailers e Pato Banton; Miraculous – O Show Oficial da Ladybug; Diego Besou em Upa que Pariu
 - **23/01**: Baco Exu do Blues; Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti; Dois Papas
-- **24/01**: Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca; Vila Anime – Edição Verão 2027; Dois Papas
-- **25/01**: Felipe Ferreira: Desfazendo Ideias; O Formigueiro
+- **24/01**: Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca; Deixe-os Falar; Vila Anime – Edição Verão 2027
+- **25/01**: Entre Dois Amores; Felipe Ferreira: Desfazendo Ideias; O Formigueiro
 - **26/01**: Bluchanga: um tributo a João Donato; Flávio Andrade: Sobrevivendo à Própria Família; Tom Jobim: uma biografia orquestrada
 - **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta; Diogo Almeida: Volta às Aulas
 - **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); Flávio Andrade: Como Sobreviver à Própria Família?
 - **29/01**: Candlelight: Tributo a Linkin Park; Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá); Fervo da Lud
-- **30/01**: Noites de Verão: Vanessa da Mata; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; Tiãozinho da Mocidade convida
-- **31/01**: Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Top 10 da Galinha Pintadinha; Eles Não Usam Black Tie
+- **30/01**: Noites de Verão: Vanessa da Mata; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; As Pontes de Madison
+- **31/01**: Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Caminhos da Floresta; Top 10 da Galinha Pintadinha
 - **01/02**: O Formigueiro
 - **02/02**: O Formigueiro
+- **03/02**: Ricki and the Flash: De Volta pra Casa
 - **04/02**: Mulheres de Chico no baile "Noite dos Mascarados"
+- **05/02**: O Diabo Veste Prada 2
 - **12/02**: Velha Guarda Musical da Mangueira: 70 anos
 - **15/02**: Nany (En)canta
 
 Regras de curadoria:
 - ⚠️ 17/12 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 19/12 — Falta a seção da vez: Artes Visuais
-- ⚠️ 20/12 — Falta a seção da vez: Livros & Debates
+- ⚠️ 20/12 — Falta a seção da vez: Cinema
 - ⚠️ 21/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 30/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 
 ## Traduções
 
@@ -865,3 +875,268 @@ Regras de curadoria:
 - **Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Mulheres de Chico no baile "Noite dos Mascarados"** — A listagem da Sympla não informa preço nem classificação.
 - **Ficções, com Vera Holtz** — Temporada de 11 a 28/2; a Uhuu dá só a primeira e a última sessão. Dias presumidos de quinta a domingo, às 20h30, dentro da janela de 60 dias (11 e 12/2); nenhuma outra fonte da ronda dá os dias. O menor preço pode ser meia.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Alucinação** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Fogaréu** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Josephine - Fragmentos De Um Crime** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Última Praia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Alucinação** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **As Provadoras De Hitler** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Intervenção** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Talismã** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Ceia Dos Acusados** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Estranha Passageira** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Terra Do Meu Pai** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Vida De Brian** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Última Praia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Anastasia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Batman, O Retorno** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Behemoth! Uma Vida Composta Em Peças** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Brazil, O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Milagre Na Rua 34** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minha Noite Com Ela** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Programa De Curtas Animados Natalinos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo O Que o Céu Permite** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Ceia Dos Acusados** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Margem Do Rio** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Terra Do Meu Pai** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Vida De Brian** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Anastasia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Antes Do Amanhecer (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Batman, O Retorno** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Behemoth! Uma Vida Composta Em Peças** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Brazil, O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cronos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **De Férias De Pijama** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Fausto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Kopenawa: Sonhar A Terra-Floresta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Milagre Na Rua 34** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minha Noite Com Ela** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Mulher Tentada** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Mulheres Diabólicas** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Sertão Das Nossas Memórias** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Demônios** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Programa De Curtas Animados Natalinos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Rei Lear** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo O Que o Céu Permite** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Nascimento De Cristo: Zero D.C** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 2 (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Casa dos Espíritos** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Dama de Ferro** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Difícil Arte de Amar** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Escolha de Sofia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Morte Lhe Cai Bem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Vida Íntima de um Político** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Adaptação** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Adoráveis Mulheres** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **As Filhas de Marvin** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **As Pontes de Madison** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Caminhos da Floresta** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Deixe-os Falar** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Desventuras em Série** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Entre Dois Amores** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Florence: Quem é Essa Mulher?** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Ironweed** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Julia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Julie & Julia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Kramer vs. Kramer** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Lembranças de Hollywood** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Mamma Mia!** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O Diabo Veste Prada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O Diabo Veste Prada 2** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O Franco Atirador** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O Rio Selvagem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Plenty – O Mundo de uma Mulher** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Ricki and the Flash: De Volta pra Casa** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Sob o Domínio do Mal** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **The Post: A Guerra Secreta** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Agora seremos felizes** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Boxe por amor** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Cine Magma: 6 filmes** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Custom** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Fúria estilhaçada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O expresso Maine Ocean** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Os náufragos da Ilha da Tartaruga** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.

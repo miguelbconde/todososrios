@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-16 19:21 UTC",
- "segundos": 216,
+ "feito_em": "2026-12-17 09:28 UTC",
+ "segundos": 299,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30391,
+   "caracteres": 30321,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -166,16 +166,15 @@
    ],
    "degraus": [
     "feed (20 itens)",
-    "venda oficial (12 páginas)",
-    "dados estruturados (12 eventos)",
-    "texto de 14 página(s)"
+    "venda oficial (11 páginas)",
+    "dados estruturados (11 eventos)",
+    "texto de 13 página(s)"
    ],
-   "caracteres": 32329,
+   "caracteres": 30338,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
     "https://www.barcariocadagema.com.br/shows",
-    "https://zig.tickets/evento/samba-djorge-1610",
     "https://zig.tickets/evento/samba-de-lei-1712",
     "https://zig.tickets/evento/dani-coimbra-1812",
     "https://zig.tickets/evento/andrezao-do-cacique-1912",
@@ -188,7 +187,7 @@
     "https://zig.tickets/evento/pedro-menezes-2912",
     "https://zig.tickets/evento/flavia-saolli-3012"
    ],
-   "mencoes_de_data": 197,
+   "mencoes_de_data": 189,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -223,9 +222,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 21 página(s)"
+    "texto de 20 página(s)"
    ],
-   "caracteres": 73799,
+   "caracteres": 71304,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -235,7 +234,6 @@
     "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/um-atlas-de-lembrancas/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/",
-    "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/erico-solo-de-clarineta/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/pt-br-mostra-de-teatro-brasil/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
@@ -250,7 +248,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 284,
+   "mencoes_de_data": 264,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -266,14 +264,13 @@
    "degraus": [
     "feed (15 itens)",
     "feed (15 itens)",
-    "texto de 13 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 71204,
+   "caracteres": 67339,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
     "https://www.correios.com.br/acesso-a-informacao/acoes-e-programas",
-    "https://www.correios.com.br/central-de-informacoes/boletim-aos-clientes/programa-de-renegociacao-de-dividas-dos-correios",
     "https://www.correios.com.br/enviar/encomendas/nacional/nacional",
     "https://www.correios.com.br/enviar/encomendas/nacional",
     "https://www.correios.com.br/enviar/encomendas/internacional",
@@ -285,7 +282,7 @@
     "https://www.correios.com.br/enviar/precisa-de-ajuda/guia-de-enderecamento/guia-de-enderecamento",
     "https://www.correios.com.br/enviar/precisa-de-ajuda/correios-de-a-a-z"
    ],
-   "mencoes_de_data": 55,
+   "mencoes_de_data": 54,
    "situacao": "coletada",
    "arquivo": "F020.txt"
   },
@@ -302,7 +299,7 @@
     "venda oficial (1 páginas)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 32283,
+   "caracteres": 32553,
    "url_final": "https://ccjf.trf2.jus.br",
    "paginas": [
     "https://ccjf.trf2.jus.br",
@@ -453,26 +450,22 @@
    ],
    "degraus": [
     "feed (3 itens)",
-    "venda oficial (11 páginas)",
-    "texto de 12 página(s)"
+    "venda oficial (7 páginas)",
+    "texto de 8 página(s)"
    ],
-   "caracteres": 8874,
+   "caracteres": 16933,
    "url_final": "https://www.d-edge.com.br/",
    "paginas": [
     "https://www.d-edge.com.br/",
     "https://www.ingresse.com/search/?event_name=%23dedgesp",
     "https://www.ingresse.com/d-edge-sp-reveillon-2026-2027/",
-    "https://www.ingresse.com/moving101226/",
-    "https://www.ingresse.com/freak111226/",
-    "https://www.ingresse.com/nave121226/",
-    "https://www.ingresse.com/superafter131226/",
     "https://www.ingresse.com/moving171226/",
     "https://www.ingresse.com/freak181226/",
     "https://www.ingresse.com/nave191226/",
     "https://www.ingresse.com/superafter201226/",
     "https://www.ingresse.com/freak251226/"
    ],
-   "mencoes_de_data": 2,
+   "mencoes_de_data": 8,
    "situacao": "coletada",
    "arquivo": "F031.txt"
   },
@@ -501,7 +494,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28290,
+   "caracteres": 28276,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -519,7 +512,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 215,
+   "mencoes_de_data": 213,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -545,29 +538,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 13 página(s)"
-   ],
-   "caracteres": 28238,
-   "url_final": "https://liesa.com.br/noticias/",
-   "paginas": [
-    "https://liesa.com.br/noticias/",
-    "https://www.riocarnaval.com/",
-    "https://liesa.com.br/ingressos/",
-    "https://liesa.com.br/sustentabilidade/faq.html",
-    "https://liesa.com.br/carnaval/mapa-do-sambodromo.html",
-    "https://liesa.com.br/carnaval/escolas.html",
-    "https://liesa.com.br/ingressos/camarotes.html",
-    "https://liesa.com.br/ingressos/frisas.html",
-    "https://liesa.com.br/carnaval/horario-dos-desfiles.html",
-    "https://liesa.com.br/memoria/outros-carnavais/",
-    "https://liesa.com.br/carnaval/ranking.html",
-    "https://liesa.com.br/memoria/colocacoes.html",
-    "https://liesa.com.br/carnaval/justificativa-dos-jurados.html"
-   ],
-   "mencoes_de_data": 148,
-   "situacao": "coletada",
-   "arquivo": "F037.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
@@ -637,7 +610,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 15787,
+   "caracteres": 15798,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
@@ -659,28 +632,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 31493,
-   "url_final": "https://www.realgabinete.com.br",
-   "paginas": [
-    "https://www.realgabinete.com.br",
-    "https://www.realgabinete.com.br/Agenda",
-    "https://www.realgabinete.com.br/O-RGPL/Associe-se",
-    "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Sobre-o-Real-Gabinete/Historia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Breve-Cronologia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Presidentes",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Cooperadores",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Estatuto-Social",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
-   ],
-   "mencoes_de_data": 9,
-   "situacao": "coletada",
-   "arquivo": "F049.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -713,25 +667,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 9 página(s)"
-   ],
-   "caracteres": 16675,
-   "url_final": "https://salaceciliameireles.rj.gov.br",
-   "paginas": [
-    "https://salaceciliameireles.rj.gov.br",
-    "https://salaceciliameireles.rj.gov.br/programacao-2/",
-    "https://salaceciliameireles.rj.gov.br/programacao/teste-1-en/",
-    "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versailles/",
-    "https://salaceciliameireles.rj.gov.br/salas/sala-cecilia-meireles/",
-    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-ufrj-xxix-panorama-da-musica-brasileira-atual/",
-    "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versaille-a-lopera/",
-    "https://salaceciliameireles.rj.gov.br/programacao/30-anos-da-academia-brasileira-de-literatura-de-cordel/",
-    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/"
-   ],
-   "mencoes_de_data": 82,
-   "situacao": "coletada",
-   "arquivo": "F051.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -767,13 +705,13 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 13685,
+   "caracteres": 13221,
    "url_final": "https://teatroriachuelorio.com.br",
    "paginas": [
     "https://teatroriachuelorio.com.br",
     "https://teatroriachuelorio.com.br/realize-seu-evento/"
    ],
-   "mencoes_de_data": 28,
+   "mencoes_de_data": 25,
    "situacao": "coletada",
    "arquivo": "F061.txt"
   },
@@ -846,28 +784,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 87638,
-   "url_final": "https://www.anitaschwartz.com.br/",
-   "paginas": [
-    "https://www.anitaschwartz.com.br/",
-    "https://www.anitaschwartz.com.br/exposicoes/",
-    "https://www.anitaschwartz.com.br/exposicoes/nuas-e-vestidas-de-cristina-salgado/",
-    "https://www.anitaschwartz.com.br/2026/10/save-the-date-quintal-de-rosana-palazyan/",
-    "https://www.anitaschwartz.com.br/2026/08/save-the-date-nuas-e-vestidas-de-cristina-saldago/",
-    "https://www.anitaschwartz.com.br/2026/04/luciano-figueiredo-inaugura-a-individual-por-toda-parte-escreverei-o-teu-nome/",
-    "https://www.anitaschwartz.com.br/2026/04/michelle-rosset-participa-da-exposicao-coletiva-espacotempo/",
-    "https://www.anitaschwartz.com.br/2026/04/veludo-exposicao-coletiva-abre-dia-14-04-2026-com-curadoria-de-ulisses-carrilho/",
-    "https://www.anitaschwartz.com.br/2026/03/cristina-salgado-inaugura-instalacao-no-octogono-da-pinacote-da-sao-paulo/",
-    "https://www.anitaschwartz.com.br/2026/02/marjo-mizumoto-inaugura-aonde-eu-queria-estar/",
-    "https://www.anitaschwartz.com.br/2025/11/apresentando-abertura-da-exposicao-gas-25-26/",
-    "https://www.anitaschwartz.com.br/2025/11/visita-guiada-com-pedro-valera/"
-   ],
-   "mencoes_de_data": 384,
-   "situacao": "coletada",
-   "arquivo": "F065.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 403)"
   },
   {
    "ids": [
@@ -913,12 +832,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 2897,
+   "caracteres": 2837,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 62,
+   "mencoes_de_data": 60,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -983,19 +902,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 3 página(s)"
-   ],
-   "caracteres": 14080,
-   "url_final": "https://casadaciencia.ufrj.br",
-   "paginas": [
-    "https://casadaciencia.ufrj.br",
-    "https://casadaciencia.ufrj.br/?page_id=518",
-    "https://casadaciencia.ufrj.br/?programacao=floresta-em-jogo"
-   ],
-   "mencoes_de_data": 24,
-   "situacao": "coletada",
-   "arquivo": "F072.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -1286,7 +1195,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 37904,
+   "caracteres": 37622,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1304,7 +1213,7 @@
     "https://grupoestacao.com.br/filme/behemoth-uma-vida-composta-em-pecas/",
     "https://grupoestacao.com.br/filme/shrek-25o-aniversario/"
    ],
-   "mencoes_de_data": 220,
+   "mencoes_de_data": 209,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1322,7 +1231,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 69122,
+   "caracteres": 69047,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1465,10 +1374,10 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 2834,
-   "url_final": "https://brmarinas.com.br/axia-marina-da-gloria/",
+   "caracteres": 2835,
+   "url_final": "https://brmarinas.com.br/axia-marina-da-gloria//",
    "paginas": [
-    "https://brmarinas.com.br/axia-marina-da-gloria/"
+    "https://brmarinas.com.br/axia-marina-da-gloria//"
    ],
    "mencoes_de_data": 0,
    "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
@@ -1548,10 +1457,10 @@
     "Zona Sul"
    ],
    "degraus": [
-    "feed (2 itens)",
+    "feed (3 itens)",
     "texto de 9 página(s)"
    ],
-   "caracteres": 23431,
+   "caracteres": 24226,
    "url_final": "https://museudarepublica.museus.gov.br",
    "paginas": [
     "https://museudarepublica.museus.gov.br",
@@ -1696,20 +1605,19 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 7 página(s)"
+    "texto de 6 página(s)"
    ],
-   "caracteres": 27966,
+   "caracteres": 21634,
    "url_final": "https://www.teatroaxiacasagrande.com.br/",
    "paginas": [
     "https://www.teatroaxiacasagrande.com.br/",
     "https://www.teatroaxiacasagrande.com.br/eventos/",
     "https://www.teatroaxiacasagrande.com.br/programacao/",
-    "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/encontro-literario-com-fernanda-torres/",
     "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/ainda-da-tempo/",
     "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/miraculous-o-show-oficial-da-ladybug/",
     "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/regina-case-viva-vida/"
    ],
-   "mencoes_de_data": 153,
+   "mencoes_de_data": 116,
    "situacao": "coletada",
    "arquivo": "F114.txt"
   },
@@ -1723,10 +1631,10 @@
     "Zona Sul"
    ],
    "degraus": [
-    "dados estruturados (16 eventos)",
-    "texto de 8 página(s)"
+    "dados estruturados (17 eventos)",
+    "texto de 9 página(s)"
    ],
-   "caracteres": 29966,
+   "caracteres": 31539,
    "url_final": "https://teatrodasartes.com.br",
    "paginas": [
     "https://teatrodasartes.com.br",
@@ -1735,10 +1643,11 @@
     "https://teatrodasartes.com.br/eventos-passados/",
     "https://teatrodasartes.com.br/eventos/universo-infantil/",
     "https://teatrodasartes.com.br/eventos/a-gongada-das-mil-xuxas-dezembro-2026/",
+    "https://teatrodasartes.com.br/eventos/clo-pra-sempre-janeiro-2027/",
     "https://teatrodasartes.com.br/eventos/psicologa-segundo-meu-psiquiatra-janeiro-2027/",
     "https://teatrodasartes.com.br/eventos/uma-vida-de-amizade-janeiro-2027/"
    ],
-   "mencoes_de_data": 61,
+   "mencoes_de_data": 75,
    "situacao": "coletada",
    "arquivo": "F116.txt"
   },
@@ -1814,28 +1723,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 31688,
-   "url_final": "https://vivorio.com.br",
-   "paginas": [
-    "https://vivorio.com.br",
-    "https://vivorio.com.br/ingressos/",
-    "https://vivorio.com.br/no-dia-do-show/",
-    "https://vivorio.com.br/faca-seu-evento/",
-    "https://vivorio.com.br/eventos/paulinho-da-viola-2/",
-    "https://vivorio.com.br/eventos/leandro-karnal/",
-    "https://vivorio.com.br/eventos/pitty/",
-    "https://vivorio.com.br/eventos/rick-wakeman/",
-    "https://vivorio.com.br/eventos/vanessa-da-mata-2027/",
-    "https://vivorio.com.br/eventos/tarja-turunen/",
-    "https://vivorio.com.br/eventos/jorge-vercillo-2027/",
-    "https://vivorio.com.br/eventos/mundo-torajo/"
-   ],
-   "mencoes_de_data": 109,
-   "situacao": "coletada",
-   "arquivo": "F126.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
@@ -1860,10 +1750,10 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "venda oficial (13 páginas)",
-    "texto de 15 página(s)"
+    "venda oficial (14 páginas)",
+    "texto de 16 página(s)"
    ],
-   "caracteres": 85245,
+   "caracteres": 91417,
    "url_final": "https://espacohall.com.br",
    "paginas": [
     "https://espacohall.com.br",
@@ -1878,11 +1768,12 @@
     "https://uhuu.com/evento/rj/rio-de-janeiro/alexandre-pires-17106",
     "https://uhuu.com/evento/rj/rio-de-janeiro/elymar-santos-17094",
     "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/leilao-rio-marcha-picada-com-natanzinho-lima-17240",
     "https://uhuu.com/evento/rj/rio-de-janeiro/ze-vaqueiro-e-nattan-17234",
     "https://uhuu.com/evento/rj/rio-de-janeiro/jorge-vercillo-17285",
     "https://uhuu.com/evento/rj/rio-de-janeiro/raphael-ganhem-17023"
    ],
-   "mencoes_de_data": 181,
+   "mencoes_de_data": 203,
    "situacao": "coletada",
    "arquivo": "F133.txt"
   },
@@ -1948,32 +1839,9 @@
    "regioes": [
     "Zona Sudoeste"
    ],
-   "degraus": [
-    "feed (10 itens)",
-    "venda oficial (1 páginas)",
-    "texto de 14 página(s)"
-   ],
-   "caracteres": 20187,
-   "url_final": "https://museudopontal.org.br",
-   "paginas": [
-    "https://museudopontal.org.br",
-    "https://museudopontal.org.br/exposicoes/",
-    "https://museudopontal.org.br/programacao/",
-    "https://museudopontal.org.br/exposicoes-anteriores/",
-    "https://museudopontal.org.br/exposicao/festas-sambas-e-outros-carnavais/",
-    "https://museudopontal.org.br/exposicao/veio-a-escuta-do-sertao/",
-    "https://museudopontal.org.br/exposicao/roraimarte-iii/",
-    "https://museudopontal.org.br/exposicao/jose-bezerra-e-artistas-do-vale-do-catimbau-1/",
-    "https://museudopontal.org.br/exposicao/jacques-100-anos/",
-    "https://museudopontal.org.br/exposicao/novos-ares-pontal-reinventado/",
-    "https://museudopontal.org.br/programacao/comunicado-20-de-dezembro-e-o-ultimo-dia-do-ano-para-visitar-o-museu-do-pontal/",
-    "https://museudopontal.org.br/programacao/dezembro/",
-    "https://museudopontal.org.br/eventos/novasexposicoes/",
-    "https://bileto.sympla.com.br/event/69316/d/111449"
-   ],
-   "mencoes_de_data": 23,
-   "situacao": "coletada",
-   "arquivo": "F136.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -2052,9 +1920,30 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "degraus": [
+    "feed (10 itens)",
+    "feed (10 itens)",
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 55983,
+   "url_final": "https://www.uerj.br",
+   "paginas": [
+    "https://www.uerj.br",
+    "https://www.uerj.br/toda-agenda/",
+    "https://www.uerj.br/a-uerj/a-universidade/",
+    "https://www.uerj.br/a-uerj/institucional/",
+    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
+    "https://www.uerj.br/ensino/ensino-na-uerj/",
+    "https://www.uerj.br/ensino/cursos-de-graduacao/",
+    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
+    "https://www.uerj.br/ensino/educacao-basica/",
+    "https://www.uerj.br/ensino/ensino-a-distancia/",
+    "https://www.uerj.br/ensino/estude-na-uerj/",
+    "https://www.uerj.br/ensino/departamentos/"
+   ],
+   "mencoes_de_data": 25,
+   "situacao": "coletada",
+   "arquivo": "F152.txt"
   },
   {
    "ids": [
@@ -2153,29 +2042,9 @@
    "regioes": [
     "Várias"
    ],
-   "degraus": [
-    "feed (4 itens)",
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 37323,
-   "url_final": "https://forum.ufrj.br",
-   "paginas": [
-    "https://forum.ufrj.br",
-    "https://forum.ufrj.br/eventos/",
-    "https://forum.ufrj.br/o-forum/historia/",
-    "https://forum.ufrj.br/o-forum/equipe/",
-    "https://forum.ufrj.br/o-forum/organograma/",
-    "https://forum.ufrj.br/o-forum/regimento/",
-    "https://forum.ufrj.br/o-forum/conselho-diretor/",
-    "https://forum.ufrj.br/patrimonio-cultural/patrimonio-tombado/",
-    "https://forum.ufrj.br/patrimonio-cultural/acervos/",
-    "https://forum.ufrj.br/o-forum/sistema-eletronico-de-informacoes/",
-    "https://forum.ufrj.br/o-forum/identidade-visual/",
-    "https://forum.ufrj.br/comunicacao/radio-ufrj/"
-   ],
-   "mencoes_de_data": 35,
-   "situacao": "coletada",
-   "arquivo": "F186.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "ids": [
@@ -2189,7 +2058,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 38073,
+   "caracteres": 37989,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2243,7 +2112,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "ids": [
@@ -2254,24 +2123,9 @@
    "regioes": [
     "Várias"
    ],
-   "degraus": [
-    "venda oficial (1 páginas)",
-    "texto de 7 página(s)"
-   ],
-   "caracteres": 40275,
-   "url_final": "https://www.osb.com.br/",
-   "paginas": [
-    "https://www.osb.com.br/",
-    "https://www.osb.com.br/osb-jovem/",
-    "https://www.osb.com.br/programacao/",
-    "https://www.osb.com.br/conexoes-musicais/",
-    "https://www.osb.com.br/programa-de-amigos-da-osb/",
-    "https://www.osb.com.br/orquestra-sinfonica-brasileira-anuncia-temporada-2026-com-programas-inspirados-na-literatura-e-nas-artes-visuais/",
-    "https://bileto.sympla.com.br/event/130271?share_id=1-copiarlink"
-   ],
-   "mencoes_de_data": 30,
-   "situacao": "coletada",
-   "arquivo": "F192.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -2460,18 +2314,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 2 página(s)"
-   ],
-   "caracteres": 5295,
-   "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
-   "paginas": [
-    "https://galeriapatriciacosta.com.br/exposicoes/",
-    "https://galeriapatriciacosta.com.br/galvao-exposicao/"
-   ],
-   "mencoes_de_data": 29,
-   "situacao": "coletada",
-   "arquivo": "F284.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [

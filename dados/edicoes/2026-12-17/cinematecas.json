@@ -1,0 +1,1411 @@
+{
+ "feito_em": "2026-12-17T06:58-03:00",
+ "mostras_cobertas": [
+  {
+   "titulo": "Magic Meryl",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/"
+  }
+ ],
+ "fichas": [
+  {
+   "titulo": "A Casa dos Espíritos",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Bille August. 1993, 146 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Bille August. 1993, 146 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Bille August. 1993, 146 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "13/01 — 15h, A Casa dos Espíritos , de Bille August | 1993 | 146 min | 16 anos || 29/01 — 17h30, A Casa dos Espíritos , de Bille August | 1993 | 146 min | 16 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-fdfa198034"
+  },
+  {
+   "titulo": "A Dama de Ferro",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-27",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Phyllida Lloyd. 2011, 105 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Phyllida Lloyd. 2011, 105 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Phyllida Lloyd. 2011, 105 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "16/01 — 17h30, A Dama de Ferro , de Phyllida Lloyd | 2011 | 105 min | 12 anos || 27/01 — 15h, A Dama de Ferro , de Phyllida Lloyd | 2011 | 105 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-fdbfdf8de6"
+  },
+  {
+   "titulo": "A Difícil Arte de Amar",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-01",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mike Nichols. 1986, 108 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Mike Nichols. 1986, 108 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Mike Nichols. 1986, 108 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "09/01 — 17h30, A Difícil Arte de Amar , de Mike Nichols | 1986 | 108 min | 12 anos || 01/02 — 14h, A Difícil Arte de Amar , de Mike Nichols | 1986 | 108 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-b264a6c9fd"
+  },
+  {
+   "titulo": "A Escolha de Sofia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "14:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Alan J. Pakula. 1982, 150 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Alan J. Pakula. 1982, 150 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Alan J. Pakula. 1982, 150 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "07/01 — 14h30, A Escolha de Sofia , de Alan J. Pakula | 1982 | 150 min | 14 anos || 31/01 — 17h30, A Escolha de Sofia , de Alan J. Pakula | 1982 | 150 min | 14 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-c3ae74e87f"
+  },
+  {
+   "titulo": "A Morte Lhe Cai Bem",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-11",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Robert Zemeckis. 1992, 104 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Robert Zemeckis. 1992, 104 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Robert Zemeckis. 1992, 104 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "11/01 — 17h30, A Morte Lhe Cai Bem , de Robert Zemeckis | 1992 | 104 min | 12 anos || 28/01 — 15h, A Morte Lhe Cai Bem , de Robert Zemeckis | 1992 | 104 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-26bd54259c"
+  },
+  {
+   "titulo": "A Vida Íntima de um Político",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "14:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jerry Schatzberg. 1979, 107 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Jerry Schatzberg. 1979, 107 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Jerry Schatzberg. 1979, 107 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "08/01 — 14h, A Vida Íntima de um Político , de Jerry Schatzberg | 1979 | 107 min | 16 anos || 21/01 — 17h30, A Vida Íntima de um Político , de Jerry Schatzberg | 1979 | 107 min | 16 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-f7bc4b7114"
+  },
+  {
+   "titulo": "Adaptação",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Spike Jonze. 2002, 114 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Spike Jonze. 2002, 114 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Spike Jonze. 2002, 114 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "15/01 — 17h30, Adaptação , de Spike Jonze | 2002 | 114 min | 16 anos || 30/01 — 14h, Adaptação , de Spike Jonze | 2002 | 114 min | 16 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-905840f673"
+  },
+  {
+   "titulo": "Adoráveis Mulheres",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Greta Gerwig. 2019, 135 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Greta Gerwig. 2019, 135 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Greta Gerwig. 2019, 135 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "23/01 — 17h30, Adoráveis Mulheres , de Greta Gerwig | 2019 | 135 min | 10 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-c23beada55"
+  },
+  {
+   "titulo": "As Filhas de Marvin",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jerry Zaks. 1996, 98 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Jerry Zaks. 1996, 98 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Jerry Zaks. 1996, 98 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "15/01 — 15h, As Filhas de Marvin , de Jerry Zaks | 1996 | 98 min | 12 anos || 30/01 — 16h, As Filhas de Marvin , de Jerry Zaks | 1996 | 98 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-f3a3005547"
+  },
+  {
+   "titulo": "As Pontes de Madison",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Clint Eastwood. 1995, 135 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Clint Eastwood. 1995, 135 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Clint Eastwood. 1995, 135 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "14/01 — 15h, As Pontes de Madison , de Clint Eastwood | 1995 | 135 min | 14 anos || 30/01 — 18h, As Pontes de Madison , de Clint Eastwood | 1995 | 135 min | 14 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-29efd6285c"
+  },
+  {
+   "titulo": "Caminhos da Floresta",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Rob Marshall. 2014, 125 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Rob Marshall. 2014, 125 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Rob Marshall. 2014, 125 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "16/01 — 15h, Caminhos da Floresta , de Rob Marshall | 2014 | 125 min | 12 anos || 31/01 — 15h, Caminhos da Floresta , de Rob Marshall | 2014 | 125 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-7f6a71ea58"
+  },
+  {
+   "titulo": "Deixe-os Falar",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "14:30"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Steven Soderbergh. 2020, 113 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Steven Soderbergh. 2020, 113 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Steven Soderbergh. 2020, 113 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "24/01 — 14h30, Deixe-os Falar , de Steven Soderbergh | 2020 | 113 min | 12 anos || 03/02 — 16h, Deixe-os Falar , de Steven Soderbergh | 2020 | 113 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-937750f28b"
+  },
+  {
+   "titulo": "Desventuras em Série",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "11:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Brad Silberling. 2004, 108 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão Azul.",
+   "sinopse_en": "Directed by Brad Silberling. 2004, 108 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Brad Silberling. 2004, 108 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "23/01 — 11h, Desventuras em Série , de Brad Silberling | 2004 | 108 min | 10 anos | Sessão Azul",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-72fa178755"
+  },
+  {
+   "titulo": "Entre Dois Amores",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "14:30"
+    },
+    {
+     "data": "2027-01-25",
+     "hora": "17:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Sydney Pollack. 1985, 161 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Sydney Pollack. 1985, 161 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Sydney Pollack. 1985, 161 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "09/01 — 14h30, Entre Dois Amores , de Sydney Pollack | 1985 | 161 min | 16 anos || 25/01 — 17h, Entre Dois Amores , de Sydney Pollack | 1985 | 161 min | 16 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-887e90a5ee"
+  },
+  {
+   "titulo": "Florence: Quem é Essa Mulher?",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-21",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Stephen Frears. 2016, 110 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Stephen Frears. 2016, 110 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Stephen Frears. 2016, 110 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "21/01 — 15h, Florence: Quem é Essa Mulher? , de Stephen Frears | 2016 | 110 min | 10 anos || 03/02 — 18h, Florence: Quem é Essa Mulher? , de Stephen Frears | 2016 | 110 min | 10 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-a0e0c47918"
+  },
+  {
+   "titulo": "Ironweed",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Hector Babenco. 1987, 143 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Hector Babenco. 1987, 143 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Hector Babenco. 1987, 143 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "10/01 — 15h, Ironweed , de Hector Babenco | 1987 | 143 min | 16 anos || 28/01 — 17h30, Ironweed , de Hector Babenco | 1987 | 143 min | 16 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-78a1f0922a"
+  },
+  {
+   "titulo": "Julia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Fred Zinnemann. 1977, 118 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Fred Zinnemann. 1977, 118 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Fred Zinnemann. 1977, 118 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "06/01 — 17h30, Julia , de Fred Zinnemann | 1977 | 118 min | 14 anos || 20/01 — 15h, Julia , de Fred Zinnemann | 1977 | 118 min | 14 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-5a34428b4b"
+  },
+  {
+   "titulo": "Julie & Julia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Nora Ephron. 2009, 123 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Nora Ephron. 2009, 123 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Nora Ephron. 2009, 123 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "17/01 — 15h, Julie & Julia , de Nora Ephron | 2009 | 123 min | 12 anos || 22/01 — 17h30, Julie & Julia , de Nora Ephron | 2009 | 123 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-3d89d4f5da"
+  },
+  {
+   "titulo": "Kramer vs. Kramer",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Robert Benton. 1979, 105 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão comentada com Mariana Baltar (20/01).",
+   "sinopse_en": "Directed by Robert Benton. 1979, 105 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Robert Benton. 1979, 105 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "06/01 — 15h, Kramer vs. Kramer , de Robert Benton | 1979 | 105 min | 14 anos || 20/01 — 17h30, Kramer vs. Kramer , de Robert Benton | 1979 | 105 min | 14 anos | Sessão comentada com Mariana Baltar",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-34e8ca4697"
+  },
+  {
+   "titulo": "Lembranças de Hollywood",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-11",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mike Nichols. 1990, 101 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão comentada com Inês Peixoto (24/01).",
+   "sinopse_en": "Directed by Mike Nichols. 1990, 101 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Mike Nichols. 1990, 101 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "11/01 — 15h, Lembranças de Hollywood , de Mike Nichols | 1990 | 101 min | 14 anos || 24/01 — 17h, Lembranças de Hollywood , de Mike Nichols | 1990 | 101 min | 14 anos | Sessão comentada com Inês Peixoto",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-c759271c74"
+  },
+  {
+   "titulo": "Mamma Mia!",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-01",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Phyllida Lloyd. 2008, 108 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Phyllida Lloyd. 2008, 108 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Phyllida Lloyd. 2008, 108 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "17/01 — 17h30, Mamma Mia! , de Phyllida Lloyd | 2008 | 108 min | 10 anos || 01/02 — 16h, Mamma Mia!, de Phyllida Lloyd | 2008 | 108 min | 10 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-bda59758e9"
+  },
+  {
+   "titulo": "O Diabo Veste Prada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-05",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de David Frankel. 2006, 109 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão dublada com Libras, audiodescrição e legendagem descritiva (05/02).",
+   "sinopse_en": "Directed by David Frankel. 2006, 109 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de David Frankel. 2006, 109 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "10/01 — 17h30, O Diabo Veste Prada , de David Frankel | 2006 | 109 min | Livre || 05/02 — 15h, O Diabo Veste Prada , de David Frankel | 2006 | 109 min | Livre | Sessão dublada com Libras, audiodescrição e legendagem descritiva",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-ea0ea831a1"
+  },
+  {
+   "titulo": "O Diabo Veste Prada 2",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-05",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de David Frankel. 2026, 119 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by David Frankel. 2026, 119 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de David Frankel. 2026, 119 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "27/01 — 17h30, O Diabo Veste Prada 2 , de David Frankel | 2026 | 119 min | 12 anos || 05/02 — 17h30, O Diabo Veste Prada 2 , de David Frankel | 2026 | 119 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-cfbd435efa"
+  },
+  {
+   "titulo": "O Franco Atirador",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Michael Cimino. 1978, 182 min. Mostra: Magic Meryl. Sala: Cinema I. Sessão comentada com Maria Bogado (08/01).",
+   "sinopse_en": "Directed by Michael Cimino. 1978, 182 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Michael Cimino. 1978, 182 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "08/01 — 16h, O Franco Atirador , de Michael Cimino | 1978 | 182 min | 18 anos | Sessão comentada com Maria Bogado || 23/01 — 14h, O Franco Atirador , de Michael Cimino | 1978 | 182 min | 18 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-7b14f74dcf"
+  },
+  {
+   "titulo": "O Rio Selvagem",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Curtis Hanson. 1994, 112 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Curtis Hanson. 1994, 112 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Curtis Hanson. 1994, 112 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "13/01 — 17h30, O Rio Selvagem , de Curtis Hanson | 1994 | 112 min | 12 anos || 29/01 — 15h, O Rio Selvagem , de Curtis Hanson | 1994 | 112 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-2748d0fc48"
+  },
+  {
+   "titulo": "Plenty – O Mundo de uma Mulher",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-01-25",
+     "hora": "14:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Fred Schepisi. 1985, 121 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Fred Schepisi. 1985, 121 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Fred Schepisi. 1985, 121 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "07/01 — 17h30, Plenty – O Mundo de uma Mulher , de Fred Schepisi | 1985 | 121 min | 14 anos || 25/01 — 14h30, Plenty – O Mundo de uma Mulher , de Fred Schepisi | 1985 | 121 min | 14 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-b0b665d02f"
+  },
+  {
+   "titulo": "Ricki and the Flash: De Volta pra Casa",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-18",
+     "hora": "17:30"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jonathan Demme. 2015, 101 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Jonathan Demme. 2015, 101 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Jonathan Demme. 2015, 101 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "18/01 — 17h30, Ricki and the Flash: De Volta pra Casa , de Jonathan Demme | 2015 | 101 min | 14 anos || 03/02 — 14h, Ricki and the Flash: De Volta pra Casa , de Jonathan Demme | 2015 | 101 min | 14 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-26b2e009fe"
+  },
+  {
+   "titulo": "Sob o Domínio do Mal",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-18",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jonathan Demme. 2004, 129 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Jonathan Demme. 2004, 129 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Jonathan Demme. 2004, 129 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "18/01 — 15h, Sob o Domínio do Mal , de Jonathan Demme | 2004 | 129 min | 14 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-24c595ff8f"
+  },
+  {
+   "titulo": "The Post: A Guerra Secreta",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-02-01",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Entrada gratuita",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Steven Spielberg. 2017, 116 min. Mostra: Magic Meryl. Sala: Cinema I.",
+   "sinopse_en": "Directed by Steven Spielberg. 2017, 116 min. Series: Magic Meryl. Screen: Cinema I.",
+   "sinopse_es": "Dirección de Steven Spielberg. 2017, 116 min. Ciclo: Magic Meryl. Sala: Cinema I.",
+   "fonte": "CCBB Rio (grade publicada na página da mostra)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "link_espaco": "https://ccbb.com.br/rio-de-janeiro/",
+   "mostra_link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+   "trecho_fonte": "22/01 — 15h, The Post: A Guerra Secreta , de Steven Spielberg | 2017 | 116 min | 12 anos || 01/02 — 18h, The Post: A Guerra Secreta , de Steven Spielberg | 2017 | 116 min | 12 anos",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-62cef5253a"
+  },
+  {
+   "titulo": "Agora seremos felizes",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Meet Me in St. Louis. Direção de Vincente Minnelli. EUA, 1944, 113 min. Mostra: Incontornáveis.",
+   "sinopse_en": "Original title: Meet Me in St. Louis. Directed by Vincente Minnelli. United States, 1944, 113 min. Series: Incontornáveis.",
+   "sinopse_es": "Título original: Meet Me in St. Louis. Dirección de Vincente Minnelli. Estados Unidos, 1944, 113 min. Ciclo: Incontornáveis.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUI 17 DEZ . 18h30 — Incontornáveis. Agora seremos felizes (Meet Me in St. Louis), de Vincente Minnelli. EUA, 1944. Com Judy Garland, Margaret O’Brien, Lucille Bremer. 113’. Em DCP. Legendas em português. Classificação indicativa livre.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-a146f15167"
+  },
+  {
+   "titulo": "Boxe por amor",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "15:50"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Battling Butler. Direção de Buster Keaton. EUA, 1926, 77 min. Mostra: Aconteceu 100 anos atrás.",
+   "sinopse_en": "Original title: Battling Butler. Directed by Buster Keaton. United States, 1926, 77 min. Series: Aconteceu 100 anos atrás.",
+   "sinopse_es": "Título original: Battling Butler. Dirección de Buster Keaton. Estados Unidos, 1926, 77 min. Ciclo: Aconteceu 100 anos atrás.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 19 DEZ . 15h50 — Aconteceu 100 anos atrás. Boxe por amor (Battling Butler), de Buster Keaton. EUA, 1926. Com Buster Keaton, Snitz Edwards, Sally O’Neill. 77’. Em DCP. Legendas em português. Classificação indicativa livre.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-c5164df363"
+  },
+  {
+   "titulo": "Cine Magma: 6 filmes",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 6 filmes: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Mostra: Cine Magma. Conversa com Hermano Callou, Lucas Honorato e Maria Bogado.",
+   "sinopse_en": "A programme of 6 films: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Series: Cine Magma.",
+   "sinopse_es": "Sesión con 6 películas: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Ciclo: Cine Magma.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 18 DEZ . 18h30 — Cine Magma. Cena de origem , de Mayana Redin. Brasil, 2022. Experimental. 10’. + Astronauta Cosmonauta , de Mayana Redin. Brasil, 2023. Experimental. 17’. + Não é difícil para um investigador da natureza simular seus fenômenos , de Letícia Ramos. Brasil, 2018. Experimental. 7’. + Grão , de Letícia Ramos. Brasil, 2007. Experimental. 7’. + Zona abissal , de Darks Miranda. Brasil, 2020. Experimental. 13′. + Uma noite perigosa na ilha de Vulcano , de Darks Miranda. Brasil, 2022. Experimental. 40’. Em DCP Classificação indicativa livre. + conversa com Hermano Callou, Lucas Honorato e Maria Bogado.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-34e6a19ca5"
+  },
+  {
+   "titulo": "Custom",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:15"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Tiago Teixeira. Reino Unido, 2024, 76 min. Sessão especial. Sessão com presença do diretor.",
+   "sinopse_en": "Directed by Tiago Teixeira. United Kingdom, 2024, 76 min. Special screening.",
+   "sinopse_es": "Dirección de Tiago Teixeira. Reino Unido, 2024, 76 min. Sesión especial.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 19 DEZ . 20h15 — Sessão especial. Custom , de Tiago Teixeira. Reino Unido, 2024. Com Abigail Hardingham, Rowan Polonski, Brad Moore. 76′. Em DCP. Legendas em português. Classificação indicativa 16 anos. Sessão com presença do diretor.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-c611c6cd69"
+  },
+  {
+   "titulo": "Fúria estilhaçada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "16:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Broken Rage. Direção de Takeshi Kitano. Japão, 2024, 62 min. Mostra: Inéditos contemporâneos.",
+   "sinopse_en": "Original title: Broken Rage. Directed by Takeshi Kitano. Japan, 2024, 62 min. Series: Inéditos contemporâneos.",
+   "sinopse_es": "Título original: Broken Rage. Dirección de Takeshi Kitano. Japón, 2024, 62 min. Ciclo: Inéditos contemporâneos.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 20 DEZ . 16h10 — Inéditos contemporâneos. Fúria estilhaçada (Broken Rage), de Takeshi Kitano. Japão, 2024. Com Takeshi Kitano, Tadanobu Asano, Nao Omori. 62’. Em DCP. Legendas em português. Classificação indicativa 16 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-2fc448b4b0"
+  },
+  {
+   "titulo": "O expresso Maine Ocean",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "17:40"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Maine Ocean. Direção de Jacques Rozier. França, 1986, 136 min. Mostra: Centenário Jacques Rozier.",
+   "sinopse_en": "Original title: Maine Ocean. Directed by Jacques Rozier. France, 1986, 136 min. Series: Centenário Jacques Rozier.",
+   "sinopse_es": "Título original: Maine Ocean. Dirección de Jacques Rozier. Francia, 1986, 136 min. Ciclo: Centenário Jacques Rozier.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 20 DEZ . 17h40 — Centenário Jacques Rozier. O expresso Maine Ocean (Maine Ocean), de Jacques Rozier. França, 1986. Com Bernard Menez, Yves Alfonso, Pedro Armendáriz Jr., Rosa-Maria Gomes. 136’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-9eb7fd94d6"
+  },
+  {
+   "titulo": "Os náufragos da Ilha da Tartaruga",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Les Naufragés de l’île de la Tortue. Direção de Jacques Rozier. França, 1976, 145 min. Mostra: Centenário Jacques Rozier.",
+   "sinopse_en": "Original title: Les Naufragés de l’île de la Tortue. Directed by Jacques Rozier. France, 1976, 145 min. Series: Centenário Jacques Rozier.",
+   "sinopse_es": "Título original: Les Naufragés de l’île de la Tortue. Dirección de Jacques Rozier. Francia, 1976, 145 min. Ciclo: Centenário Jacques Rozier.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 19 DEZ . 17h30 — Centenário Jacques Rozier. Os náufragos da Ilha da Tartaruga (Les Naufragés de l’île de la Tortue), de Jacques Rozier. França, 1976. Com Pierre Richard, Jacques Villeret, Maurice Risch, Naná Vasconcelos. 145’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-2d4dec3c6c"
+  }
+ ]
+}
