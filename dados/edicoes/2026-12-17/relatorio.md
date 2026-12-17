@@ -1,15 +1,15 @@
 # Relatório da edição — Programação de hoje até 15 de fevereiro de 2027
 
-- Eventos e exposições: **820** (759 eventos com 7183 sessões; 61 em cartaz)
-- Grátis: **138** · preço popular (até R$ 40): **189**
-- Conferidos sem ressalva: **816** · a confirmar: **4**
+- Eventos e exposições: **857** (789 eventos com 7239 sessões; 68 em cartaz)
+- Grátis: **158** · preço popular (até R$ 40): **202**
+- Conferidos sem ressalva: **853** · a confirmar: **4**
 
 ## Distribuição por região
 
-- Centro: 260
-- Zona Sul: 272
-- Zona Sudoeste: 103
-- Zona Norte: 127
+- Centro: 274
+- Zona Sul: 291
+- Zona Sudoeste: 105
+- Zona Norte: 129
 - Zona Oeste: 58
 
 ## Conferente independente (IA)
@@ -72,11 +72,11 @@
 ## Conferência mecânica (regras)
 
 - [baixa] **Amigo Oculto** (f-0e743de4be) — Preço não informado na fonte
+- [baixa] **Tião na Memória do Rio** (f-10f37ce534) — Preço não informado na fonte
 - [baixa] **Novos barrocos – coletiva** (f-19b460ef0d) — Preço não informado na fonte
 - [baixa] **Árvore do Rio, na Lagoa** (f-24569668bf) — Preço não informado na fonte
 - [baixa] **Modos de (co)existir, de Mariana Fogaça** (f-25ed1f51d8) — Preço não informado na fonte
 - [baixa] **Infâncias** (f-33ccd17d21) — Preço não informado na fonte
-- [baixa] **Gordon Parks: A América Sou Eu** (f-364a443249) — Preço não informado na fonte
 - [baixa] **Borda, de Mateu Velasco** (f-514938dd7f) — Preço não informado na fonte
 - [baixa] **Feitiço e Conspiração: Para Sonhar Outros Planos de Paz** (f-54b1c001c4) — Preço não informado na fonte
 - [baixa] **Esther Bonder: Sussurros da Terra** (f-5b76e192bb) — Preço não informado na fonte
@@ -96,41 +96,24 @@
 - [baixa] **Fernanda Gomes** (f-f54e6935b5) — Preço não informado na fonte
 - [baixa] **Fábrica Mágica de Natal** (f-556068237b) — Preço não informado na fonte
 - [baixa] **Patrulhinha de Natal** (f-836c624a59) — Preço não informado na fonte
-- [baixa] **Dia de Jogo** (f-176da8f5f3) — Preço não informado na fonte
-- [baixa] **O Sonho de Ícaro** (f-38ba6a7f25) — Preço não informado na fonte
-- [baixa] **Hienas: Uma Comédia Tóxica** (f-4e91eb3d3d) — Preço não informado na fonte
 - [baixa] **Fest Gospel in Concert – Canta Zona Norte** (f-78f434451c) — Preço não informado na fonte
 - [baixa] **Concurso da Corte Real do Carnaval 2027: finais** (f-8843942562) — Preço não informado na fonte
-- [baixa] **Os Lobos 60 Anos** (f-a5beeec037) — Preço não informado na fonte
-- [baixa] **Lisa, Lesa & Louca** (f-ce2b9d48cf) — Preço não informado na fonte
-- [baixa] **O Nariz** (f-fd2a4cbafe) — Preço não informado na fonte
 - [baixa] **Patati Patatá Circo Show** (f-44d3abbad6) — Preço não informado na fonte
-- [baixa] **Vidal Assis: Emílio Santiago – 80 anos** (f-9b0ed0ac57) — Preço não informado na fonte
 - [baixa] **Adorável Face de Andronieva Petrosa** (2026-11-19-151) — Preço não informado na fonte
-- [baixa] **Baby Rei** (f-4282152e9c) — Preço não informado na fonte
 - [baixa] **Papai Noel Psicopata** (f-64eb82f22a) — Preço não informado na fonte
 - [baixa] **Stand-up: Wêlson Nunes** (f-7ee593a290) — Preço não informado na fonte
-- [baixa] **Vestido de Noiva – A Genealogia do Ódio** (f-8a5175284c) — Preço não informado na fonte
-- [baixa] **O que Meu Peito Carrega Sobre Mim** (f-b6ff10b271) — Preço não informado na fonte
-- [baixa] **Onde Estão as Pessoas que Você Amou?** (f-f0cb92de2c) — Preço não informado na fonte
 - [baixa] **Dia da Pessoa Museóloga no MHN** (f-4c1b17a815) — Preço não informado na fonte
 - [baixa] **Lançamento: Numismata – catálogo da coleção fundadora da Biblioteca do MHN** (f-ba69a980f1) — Preço não informado na fonte
 - [baixa] **Roda de Fanfarra da Orquestra do Beco** (f-97b0814a2b) — Preço não informado na fonte
 - [baixa] **Com[o] Amortecer a Queda: práticas de uma dança inclinada a cair** (f-abef674624) — Preço não informado na fonte
 - [baixa] **Tributo a Cazuza** (f-0202434169) — Preço não informado na fonte
 - [baixa] **Sarau da Jovelina** (f-5e1c8f1c9c) — Preço não informado na fonte
+- [baixa] **Bloco dos Inconfidentes convida Tá no Batuque** (f-836e0db858) — Preço não informado na fonte
 - [baixa] **Baile da Didi no Rio Scenarium** (f-9e04c91b88) — Preço não informado na fonte
 - [baixa] **Cantos de Força – 10 anos de Afrotelúricos** (f-c3ec0cdbd0) — Preço não informado na fonte
-- [baixa] **Thalita Pertuzatti em Whitney Forever** (f-7d9e2adb78) — Preço não informado na fonte
-- [baixa] **Lenine** (f-0267941c28) — Preço não informado na fonte
 - [baixa] **A Vida Passou por Aqui** (f-0405b8de0e) — Preço não informado na fonte
-- [baixa] **Luau Indoor, com Lobão** (f-179d4ac6a4) — Preço não informado na fonte
 - [baixa] **Celebrando Ivan Lins: Jane Duboc e Gilson Peranzzetta** (f-2944acecff) — Preço não informado na fonte
 - [baixa] **Minha Kueca Ama Kalcinha** (f-47ad45ff6b) — Preço não informado na fonte
-- [baixa] **Azul Limão e Taurus: 40 anos de "Vingança" e "Signo de Taurus"** (f-5cf3c97343) — Preço não informado na fonte
-- [baixa] **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) — Preço não informado na fonte
-- [baixa] **Mariroots: Só Pedrada! – 20 anos** (f-d6978cb616) — Preço não informado na fonte
-- [baixa] **Matanza Ritual Fest** (f-fb518bfeaf) — Preço não informado na fonte
 - [baixa] **Festival Contarolando Histórias** (f-dcc73bca1e) — Preço não informado na fonte
 - [baixa] **Mundo Torajo: Uma Viagem ao Mundo de Frutas – Especial de Natal** (f-b3b2ff2cb8) — Preço não informado na fonte
 - [baixa] **Roda de conversa: Quintais do Samba como lugar de resistência étnico-racial** (f-2e459d6746) — Preço não informado na fonte
@@ -139,15 +122,10 @@
 - [baixa] **Mesmo Rio** (f-345c3d2ed6) — Preço não informado na fonte
 - [baixa] **VVM: Fidelisx & Evy – show de lançamento** (f-d399d5a429) — Preço não informado na fonte
 - [baixa] **A Gongada das Mil Xuxas** (f-0f5a748f7c) — Preço não informado na fonte
-- [baixa] **Festa PLOC 22 Anos** (f-4e5365ffa2) — Preço não informado na fonte
 - [baixa] **Ranther Melo: Vem Que Tá Maneirinho** (f-666f8d5c79) — Preço não informado na fonte
 - [baixa] **Forró Carioca** (f-7df7b8a644) — Preço não informado na fonte
-- [baixa] **Barão Vermelho** (f-84cc49e77e) — Preço não informado na fonte
 - [baixa] **Forró Natalino com Trio Nilopolitano** (f-90c2c6d514) — Preço não informado na fonte
-- [baixa] **Cone Crew Diretoria** (f-0d6da3e8f2) — Preço não informado na fonte
-- [baixa] **Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam** (f-9ffbd2d5c8) — Preço não informado na fonte
 - [baixa] **Música no Assyrio: Celebrando o Natal** (f-4db2d8abbe) — Preço não informado na fonte
-- [baixa] **Clássicos Domingos: Encontro Natalino de Corais** (f-9b2ec964ca) — Preço não informado na fonte
 - [baixa] **Puro Suco do Samba** (f-2642cfefce) — Preço não informado na fonte
 - [baixa] **Pagode da Tia Doca convida Marquinho Sathan e Mauro Diniz** (f-2de6ca3be6) — Preço não informado na fonte
 - [baixa] **Festival Wakanda Literário: PagoJazz do Kalebe** (f-c9e9a1edf7) — Preço não informado na fonte
@@ -155,14 +133,14 @@
 - [baixa] **Domingo das Crianças: Coral Canta Piá** (f-dc8beb6685) — Preço não informado na fonte
 - [baixa] **Natal Comedy** (f-24a7e13605) — Preço não informado na fonte
 - [baixa] **Tiago Santineli** (f-270310ea16) — Preço não informado na fonte
+- [baixa] **Xuxa: O último voo da nave** (f-99896bab66) — Preço não informado na fonte
+- [baixa] **Rodrigo Teaser: Tributo ao Rei do Pop** (f-9bf6c0e86f) — Preço não informado na fonte
 - [baixa] **Durval e Valcylange – com Cacau Protasio (Vista Alegre)** (f-7937a4860b) — Preço não informado na fonte
 - [baixa] **Como sobrevivem as democracias? Os impactos globais das eleições no Brasil** (f-263eacb3f2) — Preço não informado na fonte
-- [baixa] **Samba in Rio – Sons & Vozes das Damas do Samba** (f-6f0af60fe5) — Preço não informado na fonte
 - [baixa] **Marcos Ariel Trio e convidados** (f-029ea1fa36) — Preço não informado na fonte
 - [baixa] **Concerto – O Natal pelo Mundo** (f-e4534366d8) — Preço não informado na fonte
 - [baixa] **Vozerê: Que tal o impossível** (f-783a4cae0e) — Preço não informado na fonte
 - [baixa] **Embarcação Perdue** (f-76daacf063) — Preço não informado na fonte
-- [baixa] **Serial Funkers no Teatro Rival** (f-f6625955ba) — Preço não informado na fonte
 - [baixa] **Samba do Nobre com Dudu Nobre e convidados** (f-c13cc9123f) — Preço não informado na fonte
 - [baixa] **O Grinch – Uma História de Natal** (f-13a08de757) — Preço não informado na fonte
 - [baixa] **Jay Vaquer** (f-2feb9d5fbf) — Preço não informado na fonte
@@ -170,7 +148,6 @@
 - [baixa] **Molengotengo Samba Clube** (f-3e37d78e6b) — Preço não informado na fonte
 - [baixa] **Quintal da Magia na Batuq** (f-644214f001) — Preço não informado na fonte
 - [baixa] **Reencontro da Orquestra Republicana** (f-a4bf86b18a) — Preço não informado na fonte
-- [baixa] **Elba Ramalho e Geraldo Azevedo** (f-3f48af07d4) — Preço não informado na fonte
 - [baixa] **Yayá do Cavaco: De Raiz em Flor** (f-e05e6a72a2) — Preço não informado na fonte
 - [baixa] **Matuê + LeaLL: Pré-Réveillon no MAM** (f-206cca97d1) — Preço não informado na fonte
 - [baixa] **Festival de Verão do Rio: Alok – Rave the World** (f-f0e8bb5026) — Preço não informado na fonte
@@ -321,6 +298,8 @@ Regras de curadoria:
 - ⚠️ 19/12 — Falta a seção da vez: Artes Visuais
 - ⚠️ 20/12 — Falta a seção da vez: Cinema
 - ⚠️ 21/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 23/12 — Falta um destaque na rua (o dia oferecia)
+- ⚠️ 23/12 — Falta a seção da vez: Infantil
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 30/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
@@ -351,6 +330,7 @@ Regras de curadoria:
 - **ECOS – coletiva** — As fontes divergem num ponto: o site da galeria diz “segunda a sexta”; a ArtRio diz “terça a sexta”. Vale o site da galeria. Também divergem no número de obras (vinte no site da galeria, dezenove na ArtRio); vale o site da galeria.
 - **Hugo França & Max Lamb** — Classificação não informada. Endereço do site da FGV Arte (nº 190); a ficha "Infâncias" na base tinha nº 186 (do Arte que Acontece) e vai corrigida neste lote.
 - **Amigo Oculto** — Preço não informado. "Diferentes gerações" completa-se pelo resumo do Arte que Acontece.
+- **Tião na Memória do Rio** — Data de encerramento não informada. Inteira não informada. Link: site do BioParque. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Novos barrocos – coletiva** — A ronda não trouxe o site da galeria: fatos da ArtRio, link da agenda (a página própria da exposição não foi lida). Endereço completado com "Rua". Preço não informado. A descrição da fonte vem cortada; a sinopse fica no que ela diz.
 - **LALANGUE, de Helena Trindade** — O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada.
 - **Árvore do Rio, na Lagoa** — Fonte: calendário da Riotur (o Visit Rio confirma a inauguração em 28/11). A fonte não fala de preço; é atração em espaço público, mas não marquei grátis.
@@ -359,28 +339,34 @@ Regras de curadoria:
 - **Natal do Rio: Árvore da Enseada de Botafogo** — Só a Riotur tem o evento na ronda; a página cita outras datas (12, 13, 19, 20 e 25/12) que podem ser de atrações especiais, sem detalhe no serviço.
 - **Wilton Montenegro: o avesso dos olhos abertos** — Endereço do campus como nas outras fichas da UERJ.
 - **Infâncias** — Correção de 26/11: horário de visitação e endereço (nº 190) tirados do site da FGV Arte, que anuncia a inauguração em 26 e 28/11; o site ainda não tem página própria da mostra, então o link continua o do Arte que Acontece. Fim (02/05/2027) e preço só no Arte que Acontece / não informados. Marquei Infantil pelo tema; a fonte não diz se é voltada a crianças.
-- **Gordon Parks: A América Sou Eu** — A ronda só trouxe a listagem do CCBB Rio, sem a página própria da exposição: link para a página de programação. Sem texto de apresentação: sinopse mínima, só com título, artista e datas. Horário de visitação tirado das outras exposições do CCBB Rio no mesmo arquivo (o mesmo das fichas do CCBB na base); a fonte não dá o horário desta. Preço e classificação não informados (a listagem só diz "ingressos"). Horário de visitação desta mostra não informado na fonte; campo vazio.
-- **Projeção mapeada de O Quebra-Nozes na fachada do Theatro Municipal** — Os horários das projeções não vêm no trecho coletado (o texto chega cortado); é à noite, segundo a fonte ('noite de abertura').
+- **Gordon Parks: A América Sou Eu** — A ronda só trouxe a listagem do CCBB Rio, sem a página própria da exposição: link para a página de programação. Sem texto de apresentação: sinopse mínima, só com título, artista e datas. Horário de visitação tirado das outras exposições do CCBB Rio no mesmo arquivo (o mesmo das fichas do CCBB na base); a fonte não dá o horário desta. Preço e classificação não informados (a listagem só diz "ingressos"). Horário de visitação desta mostra não informado na fonte; campo vazio. Horário e gratuidade pelo Rio Show.
+- **Projeção mapeada de O Quebra-Nozes na fachada do Theatro Municipal** — Os horários das projeções não vêm no trecho coletado (o texto chega cortado); é à noite, segundo a fonte ('noite de abertura'). Horário pelo Rio Show.
 - **Borda, de Mateu Velasco** — Período só na ArtRio (07.NOV a 09.JAN; a mostra aparece também na lista de janeiro de 2027, por isso o fim é 9/1/2027). Horário igual nas duas fontes. O site da galeria não tem página própria da exposição: link da página de exposições. Preço não informado (galerias costumam ser grátis, mas nenhuma fonte diz).
 - **Feitiço e Conspiração: Para Sonhar Outros Planos de Paz** — Nenhuma fonte oficial do espaço na ronda; fatos do Arte que Acontece. Horário de visitação e preço não informados; o nome completo do espaço não aparece na fonte.
+- **Fôlego, das irmãs Gabi e Alice Gelli** — Encerramento pelo Rio Show (as mostras do Paço vão até 28/2). Link: programa de exposições do Paço. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Esther Bonder: Sussurros da Terra** — A página da exposição não informa horário de visitação nem preço; campos vazios até a fonte oficial confirmar. Link da página das exposições da Galeria do Lago, a mais específica que há.
 - **D. João VI, 200 anos no Real Gabinete** — A fonte não informa preço nem classificação. Horário: o de funcionamento da casa (segunda a sexta, 10h–17h); a página não dá um horário próprio da exposição. Não há página própria da exposição na ronda; o link é a página inicial da casa, onde ela aparece.
 - **Nova Maré 95** — A listagem da Sympla só dá o período (1 a 31/12) e o título; horário de visitação, preço e conteúdo da mostra não informados. Organizador: órgão público (Município do Rio).
 - **Puro torpor de um transe de sol** — Período e link da página da exposição no site da galeria; endereço e descrição das obras do Arte que Acontece. Horário de visitação e preço não informados.
+- **Entre mares, rios e florestas: ofícios quilombolas no Pará e no Maranhão** — Abre no sábado, 19/12, às 14h, no Centro Nacional de Folclore e Cultura Popular. Link: site do CNFCP. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Festas, Sambas e Outros Carnavais** — Exposição de longa duração, sem data de fim (fim vazio, aparece como "Em cartaz"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).
 - **Sussurro da Terra, de Esther Bonder** — Fatos da agenda da ArtRio; o site do Museu da República não está na ronda. O texto da ArtRio grafa o título ora "Sussurro da terra", ora "Sussurros da terra"; ficou o do serviço. Classificação não informada.
 - **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** — Nenhuma fonte oficial do MAR na ronda; fatos do portal Arte que Acontece. Horário de visitação e preço não informados pela fonte (o MAR costuma abrir de quinta a terça; conferir).
+- **Abolicionistas brasileiras** — Data de abertura não informada. Acaba no sábado, 19/12. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Picasso – A Construção de um Gênio** — Pedido da coordenação editorial (30/11). Link provisório: a notícia do Sesc; trocar pela página do evento (Sesc ou Ingresso.com) quando sair. Exposição nas boas do mês por exceção aberta em 30/11 (período e horário confirmados).
 - **Santídio Pereira: A natureza do Olhar** — O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada.
 - **Rio Carnaval Expo** — Achado pelo AllEvents (que dava fim em 25/12); período, horário e endereço da Riotur, confirmados em parte pela LIESA (F037, só a manchete da estreia). Riotur dá ingressos de R$ 25 (terça a sexta) a R$ 40 (sábado e domingo), meia para carioca; pela regra, preço da Riotur só com confirmação, então ficou sem preço. Não achei na ronda a página própria da exposição (site oficial citado: riocarnavalexpo.com); link é o da Riotur. Fim do ano: a Riotur não diz se abre em 24, 25 e 31/12 e 1º/1. Ano do fim (2027) presumido pela janela. Nenhuma outra ficha da Cidade do Samba na base para copiar o endereço.
 - **Adrianna Eu: Trago um mar de incertezas** — O site da própria galeria não está na ronda: fonte é a agenda da ArtRio. Horário de sábado diverge na ArtRio: a página da exposição diz 11h–14h, a listagem diz 11h–15h; ficou o da página. Fim (21.JAN) sem ano na fonte: 2027. Classificação não informada. Primeira ficha da galeria na base.
 - **Novos ares: Pontal reinventado** — Exposição de longa duração, sem data de início ou fim na fonte (a Sympla só abre reservas por períodos). Entrada gratuita com retirada antecipada pela Sympla ou na bilheteria. Classificação não informada. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).
+- **Impressões sobre a paisagem** — Horário do Paço pelo Rio Show. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Cidade Batucada** — Só a Riotur traz a mostra na ronda. O fim em 6/1 vem do texto da página da Riotur; a data de abertura não aparece (a Riotur tem 10 páginas do evento, sinal de que já está aberta): pus início hoje. Sem página própria da exposição na ronda. A Riotur não diz o tema além do título. Preço não confirmado fora da Riotur (que diz entrada gratuita).
 - **Renato Bezerra de Mello: Gestos Cotidianos** — A agenda oficial do Sesc na ronda não traz esta exposição; usei os fatos do Arte que Acontece. Sem horário de visitação e sem preço na fonte.
 - **Você já escutou a Terra?** — Nenhuma fonte oficial na ronda deu os fatos; usados os do portal Arte que Acontece. Horário de visitação e preço não informados. A abertura (4/12, 17h) já tem ficha própria.
 - **Guilherme Kid: Quem Me Ensinou Sabia** — O PDF diz que a mostra abriu em 18 de setembro. Link da Secretaria: não achamos página própria do evento na ronda.
 - **Ar Livre: Artes Visuais** — A fonte não dá o horário de visitação nem o preço; registrei só a abertura. Numa das listagens o fim aparece como '14 FEV 2026', erro evidente; vale 14/2/2027, como na outra listagem.
+- **Entre mundos: Brasil e Suécia, 200 anos de travessias** — Abre na sexta, 18/12. Link: site da Biblioteca Nacional. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Nos detalhes vivem as histórias** — O site do museu (feed) não trouxe a exposição; fatos e link do Arte que Acontece. Horário de visitação e preço não informados.
+- **Duas geometrias: Marcelo Valls e Zalinda Cartaxo** — Data de abertura não informada. Link: programa de exposições do Paço. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Tainan Cabral: Armadilhas no Paraíso** — Nenhuma fonte oficial do MAR na ronda; fatos do Arte que Acontece. Horário e preço não informados por esta fonte.
 - **Luzes da Guanabara no Palácio Tiradentes** — Só a Riotur tem o evento na ronda; o serviço não diz o horário diário em que as luzes ficam acesas (o acendimento de estreia foi em 2/12, às 18h). "Decoração de luzes" deduzido do nome; a ronda traz só o bloco de serviço. Na rua presumido (fachada).
 - **Cipó** — Data de abertura não informada. Link da Secretaria: não achamos página própria do evento na ronda.
@@ -391,7 +377,7 @@ Regras de curadoria:
 - **Clube do Livro: O Natal da Chapeuzinho** — O PDF situa o espaço na Areninha Sandra Sá (Rua Doze 1). Link da Secretaria: não achamos página própria do evento na ronda.
 - **Canteiro de Palavras** — Classificação 18 anos como está no PDF (incomum para contação de histórias). O PDF não informa a duração.
 - **Clube literário infantil** — Correção de 26/11: acrescentada a quinta 26/11. O mesmo trecho está no PDF SMC 19–25/11 e no de 26/11–02/12. Encontro semanal sem data de fim; só pus as quintas cobertas pelos PDFs, sem presumir as seguintes. Bibliotecas fecham de 20/12 a 04/01; só a quinta 17/12 nesta edição.
-- **Fábrica Mágica de Natal** — Preço e duração não informados no trecho coletado.
+- **Fábrica Mágica de Natal** — Preço e duração não informados no trecho coletado. Preço/classificação completados pelo Rio Show de 17/12.
 - **Oficina Histórias que Moram em Mim** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda. Atividade do Ecomuseu, realizada na Areninha Sandra de Sá.
 - **Pegue e Leve: Um Presente Chamado Livro** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda.
 - **Feira Comunitária de Artesanato e Gastronomia** — O PDF diz "quintas-feiras" sem data final e sem descrição; só entrou a quinta da semana do PDF (26/11). Entrada grátis; o que se vende na feira é pago.
@@ -405,43 +391,49 @@ Regras de curadoria:
 - **Encontros Casuais** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Roda do Gallo** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **ERICO – Solo de Clarineta** — O site corta a hora de sábado e domingo ("18"); lida como 18h. Sessões montadas pelo período e pelos dias da semana informados. Teatro III do CCBB.
-- **Dia de Jogo** — A listagem da Sympla não informa preço nem classificação. organizador: Má Companhia De Teatro. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
+- **Dia de Jogo** — A listagem da Sympla não informa preço nem classificação. organizador: Má Companhia De Teatro. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.
+- **Em gira: ela encruzilhada** — Dança (seção Teatro). Únicas apresentações. Link: página do espetáculo na Ingresso.com (mostrava data anterior em Nova Friburgo; confira as sessões do Rio). Número do endereço completado pela redação. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Quintas Intenções: Quintal da Magia** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Pretinho da Serrinha no Jockey** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Em 25/12 o Tá Sendo tem duas páginas, às 19h e às 20h; ficamos com 19h. Preço 'a partir de', pode não ser a inteira.
-- **O Sonho de Ícaro** — A listagem da Sympla não informa preço nem classificação. organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026) e página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **O Sonho de Ícaro** — A listagem da Sympla não informa preço nem classificação. organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026) e página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.
 - **Quinteto Dolente no Rio Scenarium** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
-- **Hienas: Uma Comédia Tóxica** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Hienas: Uma Comédia Tóxica** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.
 - **Fest Gospel in Concert – Canta Zona Norte** — A fonte só dá o título; não informa atrações, preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Concurso da Corte Real do Carnaval 2027: finais** — Só a Riotur traz o evento na ronda. Não informa preço nem classificação; atrações 'em breve'.
 - **Finais da Corte do Carnaval: Corte LGBT+, com show de Marvvila** — Fonte oficial da Prefeitura (notícia da Riotur de 15/12). Hora 'a partir das 19h' vale para as duas noites. Classificação não informada.
 - **Outra Noite em Júpiter: tributo a Júpiter Maçã** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.
-- **Os Lobos 60 Anos** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Os Lobos 60 Anos** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Preço/classificação completados pelo Rio Show de 17/12.
 - **PT-BR Mostra de Teatro Brasil** — Uma ficha para a mostra; o espetáculo de cada dia e a classificação de cada um estão no link. Sessões de quarta a domingo, como diz a fonte.
 - **Fundo de Quintal no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
-- **Lisa, Lesa & Louca** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 19h, a 20/12); dias presumidos de quinta a domingo, 19h. Gênero não informado; Teatro presumido pelo espaço. Organização independente. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
+- **Lisa, Lesa & Louca** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 19h, a 20/12); dias presumidos de quinta a domingo, 19h. Gênero não informado; Teatro presumido pelo espaço. Organização independente. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.
 - **O Quebra-Nozes** — A Fever lista sessões só até 22/12; as de 23, 26 e 27/12 vêm do roteiro da Revista CONCERTO (ronda de 25/11), que dá ingressos de R$ 20 a R$ 100. Preço 'a partir de' da Fever (setor e meia não informados). Classificação não informada. A casa exige traje passeio ou esporte fino.
-- **O Nariz** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 18h como fim no dia 20 (talvez o horário de domingo). Organizador: Tamires Nascimento Produções. Gênero não informado; Teatro presumido pelo espaço.
-- **Patati Patatá Circo Show** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas).
-- **Vidal Assis: Emílio Santiago – 80 anos** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
+- **O Nariz** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 18h como fim no dia 20 (talvez o horário de domingo). Organizador: Tamires Nascimento Produções. Gênero não informado; Teatro presumido pelo espaço. Dias confirmados pelo Rio Show de 17/12 (qui a sáb 19h, dom 18h); aviso de dias retirado.
+- **Patati Patatá Circo Show** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1).
+- **Vidal Assis: Emílio Santiago – 80 anos** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival. Preço/classificação completados pelo Rio Show de 17/12.
 - **Adorável Face de Andronieva Petrosa** — A coleta não trouxe o preço. Correção de 26/11: acrescentadas as sessões até 20/12 (quinta a sábado, 20h; domingo, 19h), segundo a página da peça no site do Teatro Poeira; link trocado pela página da peça. A Sympla lista a peça no Teatro Poeira; mantido o Poeirinha, como diz o site do teatro.
-- **Baby Rei** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte dá só o período (3/12, 20h, a 20/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Djavan – O Musical: Vidas pra contar** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026)). Correção de 14/12: a Uhuu dá a última sessão em 20/12, às 19h (substitui a das 18h, que vinha da Riotur). Sem preço mínimo: o menor valor da Uhuu pode ser meia.
+- **Baby Rei** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte dá só o período (3/12, 20h, a 20/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.
+- **Um instante** — Últimas apresentações. Link: matéria de imprensa com o serviço (não achamos página do teatro). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Djavan – O Musical: Vidas pra contar** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026)). Correção de 14/12: a Uhuu dá a última sessão em 20/12, às 19h (substitui a das 18h, que vinha da Riotur). Sem preço mínimo: o menor valor da Uhuu pode ser meia. Sessão de 20/12 às 15h acrescentada pelo Rio Show.
 - **Yumi Park – Alma de Artista** — Na noite de 25/12 a hora muda para 21h. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Papai Noel Psicopata** — A listagem da Sympla não informa preço nem classificação. A listagem só dá o título: gênero (teatro, provavelmente humor) não confirmado.
 - **Francesca Lo Cicero** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Stand-up: Wêlson Nunes** — A listagem da Sympla não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). Stand-up pelas outras datas do mesmo humorista na rede municipal (Carlos Zéfiro, Terra, Jovelina).
-- **Vestido de Noiva – A Genealogia do Ódio** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.
+- **Vestido de Noiva – A Genealogia do Ódio** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base. Dias corrigidos pelo Rio Show (qui e dom a ter, 20h; a Sympla vai até 22/12); sexta e sábado eram presumidos.
 - **Baile do Sexteto Sucupira** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
-- **O que Meu Peito Carrega Sobre Mim** — A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Bruno de Lorenzo: recital de piano solo** — O Rio Show dá a partir de R$ 110; o menor preço da Sympla pode ser meia.
+- **O que Meu Peito Carrega Sobre Mim** — A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.
 - **Forró às quintas no TLT Bar** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Link: venda oficial indicada pelo Tá Sendo.
+- **Toda calúnia será bendita** — Apresentação única. A fonte não dá o endereço do espaço. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **OSB e OSB Jovem: encerramento da temporada** — O roteiro não diz a sala. O roteiro não informa classificação etária nem acessibilidade.
-- **Onde Estão as Pessoas que Você Amou?** — Dias presumidos (temporada sem os dias): quinta a sábado às 20h, hora de início da temporada, e domingo às 18h, hora do fim dela em 20/12. Nenhuma outra fonte da ronda traz os dias. Organizador: órgão público (Município do Rio). Preço não informado.
 - **Marcos Ozzellin: "Falando de Amor"** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Zé Luiz Maia Sexteto Jazz e convidados** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Encontrin das Quintas** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba Independente Dos Bons Costumes** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba de Lei** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
+- **Mostra Cultural Ubuntu Carioca** — Das 10h às 22h nos dois dias. Nome completo do CEAP pela redação. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Feira Crespa – 10 anos** — Link da Secretaria: não achamos página própria do evento na ronda.
+- **Visita teatralizada ao Teatro TotalEnergies** — Link: site do teatro (inscrição). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Natal na Praça** — Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Carona na Estrada da Imaginação** — Link da Secretaria: não achamos página própria do evento na ronda.
 - **O Natal da Gente** — Link da Secretaria: não achamos página própria do evento na ronda.
 - **Dia da Pessoa Museóloga no MHN** — O feed do museu corta a programação; preço e classificação não informados.
@@ -457,6 +449,7 @@ Regras de curadoria:
 - **Roda de Fanfarra da Orquestra do Beco** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Hipernova - Pop Rock 90 & 2000** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Com[o] Amortecer a Queda: práticas de uma dança inclinada a cair** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz se é apresentação ou prática aberta (aula).
+- **As canções que você dançou pra mim** — Dança (seção Teatro). Endereço do teatro completado pela redação. Até domingo, 20/12. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Tributo a Cazuza** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Intérpretes não informados.
 - **Felipe Reis: Ressonâncias do Violão Brasileiro** — A fonte não diz se há meia-entrada nem a classificação.
 - **Projeto Encontros: Pc Macabu convida Davi e Marcelle Motta** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
@@ -465,9 +458,11 @@ Regras de curadoria:
 - **Mombojó No Rio De Janeiro!** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Bem D+ no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Oblomov + Madame Salame + Sonho Líquido no Stigmata Studio - RJ** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Cachorro manco** — Últimas apresentações (até domingo, 20/12). Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Galocantô no Beco do Rato** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Sarau da Jovelina** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz quem se apresenta.
 - **Sambotica na Capiberibe - Último do Ano!** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Bloco dos Inconfidentes convida Tá no Batuque** — Preço não informado. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Lapa do Meu Samba** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Palma di Mão: Ramon Ramos e convidados** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Baile da Didi no Rio Scenarium** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
@@ -476,25 +471,26 @@ Regras de curadoria:
 - **Cantos de Força – 10 anos de Afrotelúricos** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte não diz o gênero; Música presumida pelo título.
 - **Finais da Corte do Carnaval: Corte Real, com show de Dilsinho** — Fonte oficial da Prefeitura (notícia da Riotur de 15/12). Hora 'a partir das 19h' vale para as duas noites. Classificação não informada.
 - **SYSTEM OF A DOWN COVER BRASIL + NU METAL com FRATURA 55** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Thalita Pertuzatti em Whitney Forever** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
-- **Lenine** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
+- **Thalita Pertuzatti em Whitney Forever** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival. Preço/classificação completados pelo Rio Show de 17/12.
+- **Lenine** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda).  Preço/classificação completados pelo Rio Show de 17/12.
 - **A Vida Passou por Aqui** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
-- **Luau Indoor, com Lobão** — Só a Riotur tem o show na ronda (a Sympla, onde o teatro vende, veio vazia nesta ronda). Data pela Riotur (18/12). A fonte não informa preço nem classificação.
+- **Luau Indoor, com Lobão** — Só a Riotur tem o show na ronda (a Sympla, onde o teatro vende, veio vazia nesta ronda). Data pela Riotur (18/12). A fonte não informa preço nem classificação. Preço/classificação completados pelo Rio Show de 17/12.
 - **Celebrando Ivan Lins: Jane Duboc e Gilson Peranzzetta** — Fatos do feed do CidadeCULT lido em 17/12/2026; preço não informado (venda pela Sympla, página não aberta para poupar o limite de uso). Conferir na Sympla na próxima rodada.
 - **Jazz do Beco convida Afrojazz** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Fátima Regina: "Minha Praia é a Bossa"** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Minha Kueca Ama Kalcinha** — A listagem da Sympla não informa preço nem classificação. O gênero (comédia) foi deduzido do título; elenco não informado.
 - **Samba do Xoxó na Mocamba Livre** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
-- **Azul Limão e Taurus: 40 anos de "Vingança" e "Signo de Taurus"** — Achado pelo AllEvents; fatos confirmados na Sympla (venda oficial, organizador: a própria banda Azul Limão). A listagem da Sympla não informa preço nem classificação. Endereço igual ao da outra ficha do Audio Rebel na base. A fonte não diz o que são "Vingança" e "Signo de Taurus"; ficaram entre aspas, como no título.
+- **Azul Limão e Taurus: 40 anos de "Vingança" e "Signo de Taurus"** — Achado pelo AllEvents; fatos confirmados na Sympla (venda oficial, organizador: a própria banda Azul Limão). A listagem da Sympla não informa preço nem classificação. Endereço igual ao da outra ficha do Audio Rebel na base. A fonte não diz o que são "Vingança" e "Signo de Taurus"; ficaram entre aspas, como no título. Preço/classificação completados pelo Rio Show de 17/12.
 - **Murilo Couto – Novo Show** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. A página cita acessibilidade, mas o texto chega cortado; o balcão só tem acesso por escadas.
 - **Kay Lyra** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Forró da Glória** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba do Poeira Pura** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
-- **Berlin Kabarett, da Companhia Ensaio Aberto** — Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação.
+- **Berlin Kabarett, da Companhia Ensaio Aberto** — Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação. Preço/classificação completados pelo Rio Show de 17/12.
 - **Pagode e Gelinho: Suel (Edição Especial)** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Mariroots: Só Pedrada! – 20 anos** — Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-mariroots-so-pedrada/). Nenhuma das duas dá preço nem classificação na ronda.
+- **Mariroots: Só Pedrada! – 20 anos** — Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-mariroots-so-pedrada/). Nenhuma das duas dá preço nem classificação na ronda. Preço/classificação completados pelo Rio Show de 17/12.
 - **Forró do Demo - Duka Santos e os Meninos do Groove** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Matanza Ritual Fest** — Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada. A escalação não é informada.
+- **Onde Estão as Pessoas que Você Amou?** — Dias presumidos (temporada sem os dias): quinta a sábado às 20h, hora de início da temporada, e domingo às 18h, hora do fim dela em 20/12. Nenhuma outra fonte da ronda traz os dias. Organizador: órgão público (Município do Rio). Preço não informado. Sessões corrigidas pelo Rio Show de 17/12 (únicas apresentações: sex 20h; sáb 18h e 20h; dom 18h); as sessões anteriores eram presumidas.
+- **Matanza Ritual Fest** — Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada. A escalação não é informada. Preço/classificação completados pelo Rio Show de 17/12.
 - **Memórias do Samba: Teresa Cristina e Velha Guarda da Mangueira** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Fernanda Santanna** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Baixo Rock** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -505,9 +501,12 @@ Regras de curadoria:
 - **Feira Varandas de Santa** — Das 10h às 18h. Link da Secretaria: não achamos página própria do evento na ronda.
 - **Oficina Tecendo Ancestralidade** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda.
 - **Natureza em Festa: oficinas de Natal** — Fatos do PDF da Secretaria (17/12 a 03/01). Link da agenda da Secretaria: não achei página própria do evento na ronda. A exposição de alunos do mesmo dia ficou de fora (apresentação de alunos).
-- **Festival Contarolando Histórias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Orlinha Festival – Edição de Natal** — Hora pela Sympla (11h); o Rio Show dá 12h às 20h e diz que é grátis. Entrada grátis pelo Rio Show e pelo Tá Sendo; o 'a partir de R$ 15' da Sympla deve ser de oficina (há oficina paga de biscoitos no festival). O Tá Sendo situa o evento no Parque Carmen Miranda; seguimos Sympla e Rio Show (Rua São Clemente, 175). Nome do local presumido a partir do nome do evento.
+- **Festival Contarolando Histórias** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.
+- **Big Bang** — Dias e horários do Rio Show; o site da casa confirma a temporada até 20/12. Link: página inicial da casa, que anuncia o espetáculo. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Sabadou no Alto** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba & Feijoada com Família Moadir no Rio Scenarium** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Gastro Samba** — Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Yago Costa** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Banda do Dedé + DJ Chambinho** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Roda de Leitura: Pluft, o Fantasminha** — Link da Secretaria: não achamos página própria do evento na ronda.
@@ -524,6 +523,7 @@ Regras de curadoria:
 - **Pagode com Molho** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca.
 - **Zarafa** — A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). Sessão audiovisual gratuita fora da grade comercial.
 - **Cozinha Arrumada na Quadra do Cardosão** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Hora da ficha é a do samba (17h); casa abre às 15h. A página não dá os valores dos ingressos; R$ 20 é o 'a partir de' da lista. Classificação não informada.
+- **Natal no Museu do Pontal: Canto e contos natalinos e Um Natal à brasileira** — Link: página de programação do museu. O museu entra em recesso de 21/12 a 6/1. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Délcio no Quintal** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **FOGO NO PARQUINHO no Mirante do Arvrão** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Bom Gosto e Palitto na Batuq !** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -534,6 +534,7 @@ Regras de curadoria:
 - **Salve Simpatia - Pôr do Sol (ÚLTIMA DO ANO)** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Mesmo Rio** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Concerto Harmonia, Amor e Voz – tributo a Solange P. Mendonça** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Divisão de Teatro da UERJ. Endereço completo do campus (nº 524) não vem da listagem.
+- **Árvore do Rio: Diogo Nogueira** — A partir das 17h. Link: página da Árvore do Rio no calendário da Riotur. Endereço exato do Complexo Lagoon não informado. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Forró de Descalço com Josi Araújo Trio** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Arruda no Beco do Rato** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Último do Ano - Bar Velha Guarda** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -557,7 +558,9 @@ Regras de curadoria:
 - **BLACK SABBATH + CLASSIC ROCK com Sabbra Cadabra + Daroz Trio** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba dos Guimarães com Resenha Como Antigamente** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **A Gongada das Mil Xuxas** — Preço não informado. O elenco ainda não foi divulgado.
-- **Festa PLOC 22 Anos** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação e atrações não informadas.
+- **A comédia dos erros** — Últimas apresentações (até domingo, 20/12). Classificação não informada. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Festa PLOC 22 Anos** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação e atrações não informadas. Preço/classificação completados pelo Rio Show de 17/12.
+- **Lapa Black: Ebony** — O Rio Show dá de R$ 25 (duplo) a R$ 40.
 - **Candlelight: O Melhor de Hans Zimmer** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de 30/1 incluídas com o avanço da janela.
 - **Ranther Melo: Vem Que Tá Maneirinho** — A listagem da Sympla não informa preço nem classificação. Organizador: Arte & Entretenimento. Humor presumido (Teatro).
 - **Soberanas do Samba** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
@@ -565,27 +568,31 @@ Regras de curadoria:
 - **O Maior Festival de New Metal do Rio** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Forró Carioca** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Um Belo Sábado Apresenta: Rdn** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Barão Vermelho** — Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada.
+- **Barão Vermelho** — Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada. Preço/classificação completados pelo Rio Show de 17/12.
 - **Tendinha Da Sorte - Casa Savana** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Forró Natalino com Trio Nilopolitano** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Tamborzão Nights: Forró de Pife, Pagode da Viela e DJ Bia Marques** — O Rio Show dá R$ 65 (lote extra).
+- **Sofá e dois corpos** — O Rio Show diz que a temporada vai até segunda (21/12). Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Forró de Roda no Baixo Copa Pub** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Ordinarius: "Bossa 20"** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Três em Travessia: Gabriel Ruiz, Rafael Meninão e Igor Souza** — Dia e hora do Rio Show (a listagem da Sympla não trazia a data). Link: página de venda. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Forró em Copa 4ª Edição** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Cone Crew Diretoria** — Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-cone-crew-diretoria/). Nenhuma das duas dá preço nem classificação na ronda.
+- **Cone Crew Diretoria** — Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-cone-crew-diretoria/). Nenhuma das duas dá preço nem classificação na ronda. Preço/classificação completados pelo Rio Show de 17/12.
 - **Tributo Cazuza & Queen - Nectar Som** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **On the Rocks** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Uma Noite no Palácio** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Andrezão do Cacique** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
 - **Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico** — O site dá só o preço 'a partir de', sem dizer se é inteira.
 - **Jam de Fim de Ano** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. A data (19/12) é a única citada no texto da página da Riotur. Acesso pelo bondinho (não informado o custo).
+- **Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. A data (19/12) é a única citada no texto da página da Riotur. Acesso pelo bondinho (não informado o custo). Preço/classificação completados pelo Rio Show de 17/12.
 - **Especial MTV Rock -Banda Aero** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Dadá Joãozinho: O laço da cobra** — Link: página do evento no Tá Sendo. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Noise Democracy: Dina Summer (live), Local Suicide e Subterrânea DJs** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Preço é o 'a partir de' da lista; a página não dá inteira e meia. Classificação não informada.
 - **Dandara Alves no Rio Scenarium** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Domingo recreativo para crianças** — Correção: acrescentado o domingo 29/11, que o PDF desta semana repete. O PDF diz "todos os domingos do mês" sem data final; só entrou o domingo da semana do PDF. A Sympla (event/118973) dá o mesmo evento às 16h, até 29/11; mantido o horário do PDF (10h). Link trocado em 28/11: a página da Secretaria deu lugar à página do evento, achada em a Sympla (DOMINGO RECREATIVO).
 - **Brincar é Ciência: Pequenos Terráqueos** — Fatos do PDF da Secretaria (17 a 03/01). Link: página do projeto Brincar é Ciência no site do Museu do Amanhã (versão em inglês; achada numa busca). Inscrição prévia: a fonte não diz onde.
 - **Música no Assyrio: Celebrando o Natal** — O preço 'a partir de' da Fever pode ser meia-entrada; a inteira não aparece no texto. Os músicos não são nomeados.
-- **Clássicos Domingos: Encontro Natalino de Corais** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Os corais participantes não são informados.
+- **Clássicos Domingos: Encontro Natalino de Corais** — A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Os corais participantes não são informados. Preço/classificação completados pelo Rio Show de 17/12.
 - **Farias e Chininha na Praia** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Banda Beco do Rato** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba Digo na Cadência, com o Maestro Junior** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
@@ -606,6 +613,7 @@ Regras de curadoria:
 - **Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita** — Venda pelo site da orquestra e pela Ticket360. O roteiro não informa classificação etária nem acessibilidade.
 - **Ho Ho Rock** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba do Xoxó no Terraço da Vila** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Auto do belo amor** — Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Festival Wakanda Literário: PagoJazz do Kalebe** — A fonte só dá o título ('e +++'); não detalha as outras atrações, preço nem classificação. Número do endereço repetido das outras fichas do Muhcab.
 - **An Idiot's Guide to Wine: Uma Comédia sobre Vinho** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de fevereiro e março fora da janela. Há degustação de vinho: a idade mínima não aparece no trecho coletado. Em 30/11 a Fever mudou os horários de 16/1 para 16h, 18h30 e 21h.
 - **Fabinho e Santo de Casa na Batuq** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
@@ -619,13 +627,18 @@ Regras de curadoria:
 - **Reino de Ophidia: 7 anos da House of Mamba Negra** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Line-up ainda 'em breve' na página. Seções: performance (Teatro) e festa. Classificação não informada.
 - **Koió Sessions** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Memórias do Samba: Teresa Cristina e Velha Guarda da Mangueira** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Árvore do Rio: Moacyr Luz e Samba do Trabalhador** — A partir das 17h. Link: página da Árvore do Rio no calendário da Riotur. Endereço exato do Complexo Lagoon não informado. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Seu Domingo de Verão com Chininha** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Terreiro de Crioulo na Savana** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Preço é o 'a partir de' da lista; a página remete à venda em casasavana.com.br. Classificação não informada.
+- **Night Grooves: clássicos do cinema em jazz** — O Rio Show dá a partir de R$ 90; o menor preço da Sympla pode ser meia.
+- **Domingo Divino: Djavaneio e Divino Maravilhoso** — Classificação geral da casa (16 anos, menores acompanhados). Link: site da casa. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Forró do Barba** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Ocidentais, Margem E Parmegianos** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Tiago Santineli** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). A listagem não diz o nome do show; Tiago Santineli é humorista (classificado em Teatro).
 - **Maykon no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Os Duartes, Melvin & Os Inoxidáveis e Don Robalo** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.
+- **Xuxa: O último voo da nave** — Hora: o Rio Show diz 19h; a página da Riotur (da data extra de 13/11/2027) diz 20h, com portões às 16h. Ficou 19h, a confirmar. Esgotado. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Rodrigo Teaser: Tributo ao Rei do Pop** — Ingressos esgotados segundo o Rio Show. Link: página do evento no Tá Sendo (a página da casa não tinha endereço próprio na ronda). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Durval e Valcylange – com Cacau Protasio (Vista Alegre)** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). Que é comédia vem da página da mesma peça na Uhuu.
 - **Vozes do Brasil no show “Bossa & Outras Bossas”** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Marvio Ciribelli & Convidados: tributo a Sérgio Mendes e Chico Buarque** — A fonte não nomeia os convidados. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
@@ -636,7 +649,7 @@ Regras de curadoria:
 - **Natal Anti-Capital!!!** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Como sobrevivem as democracias? Os impactos globais das eleições no Brasil** — A fonte não informa preço, classificação nem endereço; endereço da Sala Funarte Sidney Miller (Palácio Capanema) acrescentado pela redação. Link sem os códigos de rastreio do feed.
 - **Forró no Hops Rio** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 21/12 corrigida para 19h, como no Tá Sendo.
-- **Samba in Rio – Sons & Vozes das Damas do Samba** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
+- **Samba in Rio – Sons & Vozes das Damas do Samba** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival. Preço/classificação completados pelo Rio Show de 17/12.
 - **Marcos Ariel Trio e convidados** — A listagem da Sympla não informa preço nem classificação. A sessão de 21/12 tem outra página (…/3656469). A fonte não dá o número do endereço nem quem são os convidados.
 - **Carioquinha: Lu Oliveira e Rogério Guimarães** — A fonte não explica as condições da "meia carioca". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Memórias do Samba - Teresa Cristina e Velha Guarda da Portela** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -647,6 +660,7 @@ Regras de curadoria:
 - **Três a Varejo** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
 - **Resenha Délcio Luiz** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 30/12 na Sympla (página própria).
 - **Reggae da Vitória** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Golden Boys: especial de Natal** — O Rio Show dá de R$ 40 (com uma lata de leite em pó) a R$ 100.
 - **Mar de Choro** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Fabinho Carioca no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria).
 - **Vozerê: Que tal o impossível** — A listagem não informa preço. O grupo já se apresentou no Sesc Ramos em 3/12 (outra ficha). A Ingresso.com dá a temporada de 10 a 23/12, mas só cita a sessão de 22/12 às 19h; outras datas não confirmadas.
@@ -657,16 +671,18 @@ Regras de curadoria:
 - **Marcos Ariel: "Rio Bossa Nova"** — Não há sessão em 08/12 na fonte. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Fernando Jovem e Samba Trombonado** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
 - **O Quebra-Nozes – versão de Thiago Soares** — Venda pela Sympla (bileto) ou na bilheteria. O roteiro não diz se R$ 50 é meia nem a classificação.
+- **O Baile da Música Brasileira: Monobloco recebe Jota.pê e Manoel Cordeiro** — Classificação geral da casa. Link: site da casa (o baile não aparece lá). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Embarcação Perdue** — Temporada de 2 a 23/12 pela Riotur (quartas, 18h e 20h); as sessões de 2 e 9/12 já passaram. A Riotur dá R$ 50 (inteira) e R$ 25 (meia), sem confirmação na ronda: ficou sem preço. Classificação não informada.
 - **Forró do Pôr do Sol** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Serial Funkers no Teatro Rival** — Só a Riotur dá os fatos na ronda; preço não informado (a página remete à venda). Abertura do teatro às 20h. Classificação não informada. Sessão das 18h30 e preço pelo Rio Show e pela Sympla.
 - **Revelação no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Grupo Só Damas no Rio Scenarium** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Auto da Alegria – Uma comédia musical de Natal** — Endereço do parque completado pela redação. Classificação não informada. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Samba do Surubar** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Pagode 90** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba do Xoxó e convidados no Beco do Rato** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Maravilhas de Baile na Vizinha 123** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Link: venda oficial indicada pelo Tá Sendo.
 - **Texas Scream** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Serial Funkers no Teatro Rival** — Só a Riotur dá os fatos na ronda; preço não informado (a página remete à venda). Abertura do teatro às 20h. Classificação não informada.
 - **Dilma Oliveira** — A fonte repete a linha de 30/12; contei uma sessão só. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Gabriel Teixeira** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
 - **Rock Natal a Festa - Especial Evanescence e Pitty** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -719,7 +735,7 @@ Regras de curadoria:
 - **O Povo Canta Rei no Quintal da Clementina** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Feyjão no Horto** — 27/12 pela Sympla; 3/1 pelo Tá Sendo (mesmo organizador e endereço), com o mesmo preço. Nome do lugar pelo Tá Sendo. Classificação não informada.
 - **Reencontro da Orquestra Republicana** — Preço não informado. Endereço sem número na fonte.
-- **Elba Ramalho e Geraldo Azevedo** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
+- **Elba Ramalho e Geraldo Azevedo** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. Preço/classificação completados pelo Rio Show de 17/12.
 - **Leonardo Bessa** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
 - **Samba do Trabalhador com Moacyr Luz: último samba do ano** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Samba do Rico no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.

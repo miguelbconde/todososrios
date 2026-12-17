@@ -5,7 +5,7 @@
   "fim": "2027-02-15",
   "titulo": "Programação de hoje até 15 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-17T09:12-03:00",
+ "atualizado_em": "2026-12-17T17:00-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -853,6 +853,41 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-19",
+    "fim": null,
+    "horario": "Diariamente, 9h–17h"
+   },
+   "sessoes": [],
+   "preco_texto": "R$ 32,50 (meia-entrada; ingresso do BioParque)",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Tião na Memória do Rio",
+   "areas": [
+    "Artes Visuais",
+    "Infantil"
+   ],
+   "tipo": "cartaz",
+   "local": "BioParque do Rio",
+   "endereco": "Quinta da Boa Vista, s/nº",
+   "bairro": "São Cristóvão",
+   "regiao": "Centro",
+   "sinopse": "Trinta anos depois da morte do chimpanzé Tião, o mais famoso do antigo zoológico, o BioParque mostra fotos do acervo e um documentário inédito sobre ele.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://bioparquedorio.com.br/",
+   "id": "f-10f37ce534",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Thirty years after the death of Tião, the most famous chimpanzee of the old zoo, BioParque shows archive photos and a new documentary about him.",
+   "sinopse_es": "Treinta años después de la muerte del chimpancé Tião, el más famoso del antiguo zoológico, el BioParque muestra fotos del archivo y un documental inédito sobre él.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-09-17",
     "fim": "2026-12-19",
     "horario": "Segunda a sexta, 10h–19h; sábado, 13h–18h"
@@ -1128,13 +1163,13 @@
    "cartaz": {
     "inicio": "2026-12-09",
     "fim": "2027-03-08",
-    "horario": ""
+    "horario": "Quarta a segunda e feriados, 9h–20h"
    },
    "sessoes": [],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
@@ -1153,21 +1188,22 @@
    "link": "https://ccbb.com.br/rio-de-janeiro/programacao/",
    "id": "f-364a443249",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Exhibition devoted to Gordon Parks, on view at CCBB Rio from December 9 to March 8.",
    "sinopse_es": "Exposición dedicada a Gordon Parks, en cartel en el CCBB Rio del 9 de diciembre al 8 de marzo.",
-   "faixa": "nao_informado",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
    "cartaz": {
     "inicio": "2026-12-09",
     "fim": "2026-12-27",
-    "horario": ""
+    "horario": "Diariamente, 18h45–21h45"
    },
    "sessoes": [],
    "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_min": 0,
+   "preco_max": 0,
    "gratis": true,
    "classificacao": "",
    "acessibilidade": "",
@@ -1188,6 +1224,7 @@
    "link": "http://cultura.rj.gov.br/projecao-de-o-quebra-nozes-volta-a-iluminar-a-fachada-do-theatro-municipal-do-rio-neste-natal/",
    "id": "f-36e714650d",
    "entrou_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "The projection mapping of \"The Nutcracker\" lights up the façade of the Theatro Municipal again, outdoors and free. On opening night, 9 December, the children's choir Notas e Vozes sings.",
    "sinopse_es": "La proyección mapeada de \"El Cascanueces\" vuelve a iluminar la fachada del Theatro Municipal, al aire libre y gratis. En la apertura, el 9 de diciembre, canta el coro infantil Notas e Vozes.",
    "faixa": "gratis",
@@ -1259,6 +1296,40 @@
    "sinopse_en": "Group show with works by about 40 artists from different regions and generations on the relations between spirituality, political resistance and ways of living in community.",
    "sinopse_es": "Colectiva con obras de unos 40 artistas de distintas regiones y generaciones sobre las relaciones entre espiritualidad, resistencia política y modos de vida en comunidad.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fôlego, das irmãs Gabi e Alice Gelli",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Trinta obras inéditas das irmãs Gelli sobre saúde mental e hiperconectividade, com curadoria de Rafael Peixoto.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
+   "id": "f-5b5fecc90d",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Thirty new works by the Gelli sisters on mental health and hyperconnectivity, curated by Rafael Peixoto.",
+   "sinopse_es": "Treinta obras inéditas de las hermanas Gelli sobre salud mental e hiperconectividad, con curaduría de Rafael Peixoto.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -1400,6 +1471,40 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-19",
+    "fim": "2027-08-27",
+    "horario": "Terça a sexta, 10h–18h; sábados, domingos e feriados, 11h–17h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Entre mares, rios e florestas: ofícios quilombolas no Pará e no Maranhão",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Museu de Folclore Edison Carneiro",
+   "endereco": "Rua do Catete, 179",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Fotografias e vídeos apresentam seis práticas tradicionais de comunidades quilombolas, como a coleta de açaí, a pesca artesanal e a mariscagem.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "http://www.cnfcp.gov.br/",
+   "id": "f-7d5623214c",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Photographs and videos present six traditional practices of quilombola communities, such as açaí gathering, artisanal fishing and shellfish collecting.",
+   "sinopse_es": "Fotografías y videos presentan seis prácticas tradicionales de comunidades quilombolas, como la recolección de açaí, la pesca artesanal y el marisqueo.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-08",
     "fim": null,
     "horario": "Quinta a domingo, 10h–18h (acesso às exposições até 17h30); fechado de 21/12 a 6/1"
@@ -1499,6 +1604,40 @@
    "sinopse_en": "MAR hosts 115 works from 28 countries from the IDB Group's Latin American and Caribbean art collection, originally housed at the group's headquarters in Washington; Brazil is the first country to receive it.",
    "sinopse_es": "El MAR recibe 115 obras de 28 países de la colección de arte latinoamericano y caribeño del Grupo BID, originalmente albergada en la sede del grupo en Washington; Brasil es el primer país en recibirla.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": null,
+    "fim": "2026-12-19",
+    "horario": "Terça a sábado, 11h–17h (última entrada às 16h30)"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Abolicionistas brasileiras",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Museu Nacional de Belas Artes",
+   "endereco": "Av. Rio Branco, 199",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Obras contemporâneas revisitam a trajetória de mulheres negras como Maria Firmina dos Reis e Anastácia, em diálogo com peças do acervo do museu. Últimos dias.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
+   "id": "f-8c7bf58153",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Contemporary works revisit the lives of Black women such as Maria Firmina dos Reis and Anastácia, in dialogue with pieces from the museum's collection. Final days.",
+   "sinopse_es": "Obras contemporáneas revisitan la trayectoria de mujeres negras como Maria Firmina dos Reis y Anastácia, en diálogo con piezas del acervo del museo. Últimos días.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -1675,6 +1814,40 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Impressões sobre a paisagem",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Coletiva de gravura com 25 artistas e o coletivo Batalhão das Gravadeiras, da xilogravura à serigrafia, em torno da paisagem. Curadoria de Ana Carla Soler.",
+   "fonte": "Arte que Acontece e Rio Show",
+   "link": "https://artequeacontece.com.br/evento/impressoes-sobre-a-paisagem-no-paco-imperial/",
+   "id": "f-b8cc6b6289",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A printmaking group show with 25 artists and the Batalhão das Gravadeiras collective, from woodcut to screen printing, around the theme of landscape. Curated by Ana Carla Soler.",
+   "sinopse_es": "Colectiva de grabado con 25 artistas y el colectivo Batalhão das Gravadeiras, de la xilografía a la serigrafía, en torno al paisaje. Curaduría de Ana Carla Soler.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-26",
     "fim": "2027-01-06",
     "horario": "Terça a domingo, 10h–18h"
@@ -1845,6 +2018,41 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-18",
+    "fim": "2027-03-19",
+    "horario": "Segunda a sexta, 10h–17h (última entrada às 16h30)"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Entre mundos: Brasil e Suécia, 200 anos de travessias",
+   "areas": [
+    "Artes Visuais",
+    "Livros & Debates"
+   ],
+   "tipo": "cartaz",
+   "local": "Fundação Biblioteca Nacional",
+   "endereco": "Av. Rio Branco, 219",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mostra sobre os 200 anos de relações entre Brasil e Suécia, com mais de 80 itens: obras de arte, fotografias, livros e cartas inéditas trocadas entre as duas coroas.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://www.gov.br/bn/pt-br",
+   "id": "f-cafeca64dc",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "An exhibition on 200 years of relations between Brazil and Sweden, with more than 80 items: artworks, photographs, books and unpublished letters exchanged between the two crowns.",
+   "sinopse_es": "Muestra sobre los 200 años de relaciones entre Brasil y Suecia, con más de 80 piezas: obras de arte, fotografías, libros y cartas inéditas intercambiadas entre las dos coronas.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-12-05",
     "fim": "2027-04-05",
     "horario": ""
@@ -1875,6 +2083,40 @@
    "sinopse_en": "Paintings by Agostinho Moura, curated by Napê Rocha, showing characters in domestic settings and situations of apparent stillness.",
    "sinopse_es": "Pinturas de Agostinho Moura, con curaduría de Napê Rocha, que muestran personajes en ambientes domésticos y situaciones de aparente quietud.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": null,
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Duas geometrias: Marcelo Valls e Zalinda Cartaxo",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Pinturas de Marcelo Valls e Zalinda Cartaxo reunidas no Paço Imperial.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
+   "id": "f-d530be5e23",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Paintings by Marcelo Valls and Zalinda Cartaxo, shown together at Paço Imperial.",
+   "sinopse_es": "Pinturas de Marcelo Valls y Zalinda Cartaxo reunidas en el Paço Imperial.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -2242,7 +2484,7 @@
      "hora": "15:00"
     }
    ],
-   "preco_texto": "",
+   "preco_texto": "R$ 60 (meia-entrada)",
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
@@ -2264,6 +2506,7 @@
    "link": "https://ecovillarihappy.com.br/programacao/",
    "id": "f-556068237b",
    "entrou_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "The EcoVilla theatre becomes a Christmas factory with themed spaces, ornaments to make, letters to Santa, a baby area and a performance by Ballet Dalal Achcar.",
    "sinopse_es": "El teatro de la EcoVilla se convierte en una fábrica de Navidad con ambientes temáticos, adornos para hacer, cartas a Papá Noel, área para bebés y presentación del Ballet Dalal Achcar.",
    "faixa": "nao_informado",
@@ -2776,11 +3019,11 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 50",
+   "preco_min": 50,
+   "preco_max": 50,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
@@ -2798,10 +3041,57 @@
    "link": "https://www.sympla.com.br/evento/dia-de-jogo/3653851",
    "id": "f-176da8f5f3",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "\"Dia de Jogo\", produced by Má Companhia de Teatro, runs at the Centro Cultural da Justiça Federal from December 3 to 20.",
    "sinopse_es": "\"Dia de Jogo\", con producción de la Má Companhia de Teatro, en cartel en el Centro Cultural da Justiça Federal del 3 al 20 de diciembre.",
-   "faixa": "nao_informado",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Em gira: ela encruzilhada",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Cacilda Becker",
+   "endereco": "Rua do Catete, 338",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "A coreógrafa e passista do Salgueiro Iara Cassano junta dança, teatro e música para questionar a hipersexualização do corpo da mulher negra no carnaval. Direção de Cátia Costa.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://www.ingresso.com/espetaculos/em-gira-ele-encruzilhada",
+   "id": "f-1809377b11",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Choreographer and Salgueiro samba dancer Iara Cassano combines dance, theater and music to question the hypersexualization of Black women's bodies at Carnival. Directed by Cátia Costa.",
+   "sinopse_es": "La coreógrafa y bailarina del Salgueiro Iara Cassano une danza, teatro y música para cuestionar la hipersexualización del cuerpo de la mujer negra en el carnaval. Dirección de Cátia Costa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -2902,11 +3192,11 @@
      "hora": "17:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
@@ -2924,10 +3214,10 @@
    "link": "https://bileto.sympla.com.br/event/128513",
    "id": "f-38ba6a7f25",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "\"O Sonho de Ícaro\" runs at Teatro Firjan SESI Centro until December 20.",
    "sinopse_es": "\"O Sonho de Ícaro\" en cartel en el Teatro Firjan SESI Centro hasta el 20 de diciembre.",
-   "faixa": "nao_informado",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -2981,11 +3271,11 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
@@ -3003,10 +3293,10 @@
    "link": "https://bileto.sympla.com.br/event/130046",
    "id": "f-4e91eb3d3d",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "\"Hienas: Uma Comédia Tóxica\" runs at Teatro Correios Léa Garcia, downtown, from December 10 to 19.",
    "sinopse_es": "\"Hienas: Uma Comédia Tóxica\" en cartel en el Teatro Correios Léa Garcia, en el Centro, del 10 al 19 de diciembre.",
-   "faixa": "nao_informado",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -3162,9 +3452,9 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -3184,9 +3474,10 @@
    "link": "https://bileto.sympla.com.br/event/130333",
    "id": "f-a5beeec037",
    "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Os Lobos celebrate 60 years in the Quinta Homenagem series at Centro da Música Carioca, in Tijuca.",
    "sinopse_es": "Os Lobos celebran 60 años en la serie Quinta Homenagem del Centro da Música Carioca, en Tijuca.",
-   "faixa": "nao_informado",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -3291,11 +3582,11 @@
      "hora": "18:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
@@ -3313,10 +3604,10 @@
    "link": "https://www.sympla.com.br/evento/lisa-lesa-louca/3658926",
    "id": "f-ce2b9d48cf",
    "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "\"Lisa, Lesa & Louca\" runs at Teatro Dulcina from December 4 to 20.",
    "sinopse_es": "\"Lisa, Lesa & Louca\" en temporada en el Teatro Dulcina, del 4 al 20 de diciembre.",
-   "faixa": "nao_informado",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -3400,17 +3691,17 @@
     },
     {
      "data": "2026-12-20",
-     "hora": "19:00"
+     "hora": "18:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
-   "aviso": "dias",
+   "aviso": "",
    "titulo": "O Nariz",
    "areas": [
     "Teatro"
@@ -3425,9 +3716,10 @@
    "link": "https://www.sympla.com.br/evento/o-nariz/3666916",
    "id": "f-fd2a4cbafe",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "\"O Nariz\" at Funarte's Teatro Glauce Rocha, downtown, from December 10 to 20.",
    "sinopse_es": "\"O Nariz\" en el Teatro Glauce Rocha, de la Funarte, en el Centro, del 10 al 20 de diciembre.",
-   "faixa": "nao_informado",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -3443,7 +3735,23 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "14:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "19:30"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:30"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "17:00"
     },
     {
      "data": "2026-12-20",
@@ -3482,7 +3790,7 @@
      "hora": "19:30"
     }
    ],
-   "preco_texto": "",
+   "preco_texto": "R$ 35 (meia-entrada)",
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
@@ -3505,6 +3813,7 @@
    "link": "https://bileto.sympla.com.br/event/129506",
    "id": "f-44d3abbad6",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Patati Patatá Circo Show in the Carrefour Barra parking lot, on Avenida das Américas, in Barra da Tijuca, from December 4 to January 10.",
    "sinopse_es": "Patati Patatá Circo Show en el estacionamiento del Carrefour Barra, en la Avenida das Américas, en Barra da Tijuca, del 4 de diciembre al 10 de enero.",
    "faixa": "nao_informado",
@@ -3518,9 +3827,9 @@
      "hora": "19:30"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 104 (com 1 kg de alimento) a R$ 170",
+   "preco_min": 104,
+   "preco_max": 170,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -3540,9 +3849,10 @@
    "link": "https://bileto.sympla.com.br/event/129320",
    "id": "f-9b0ed0ac57",
    "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Vidal Assis performs the show \"Emílio Santiago – 80 anos\", with guests Theo Bial and Antônio Baldini.",
    "sinopse_es": "Vidal Assis presenta el show \"Emílio Santiago – 80 anos\", con participaciones de Theo Bial y Antônio Baldini.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -3612,11 +3922,11 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
@@ -3634,10 +3944,49 @@
    "link": "https://bileto.sympla.com.br/event/130588",
    "id": "f-4282152e9c",
    "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "\"Baby Rei\" runs at Teatro Municipal Ipanema Rubens Corrêa from December 3 to 20.",
    "sinopse_es": "\"Baby Rei\" en temporada en el Teatro Municipal Ipanema Rubens Corrêa, del 3 al 20 de diciembre.",
-   "faixa": "nao_informado",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 40 (inteira) e R$ 20 (meia)",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Um instante",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Gláucio Gill",
+   "endereco": "Praça Cardeal Arcoverde, s/nº",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Montagem do grupo T.E.M.P.O., de Rio das Ostras, que parte de um encontro inesperado numa padaria para pensar a memória e o tempo. Direção de Ritcheli Santana.",
+   "fonte": "Sopa Cultural (imprensa) e Rio Show",
+   "link": "https://sopacultural.com/espetaculo-um-instante-se-apresenta-no-teatro-glaucio-gill-percorrendo-as-diferentes-camadas-do-tempo-para-refletir-sobre-encontro-memoria-e-relacoes-humanas/",
+   "id": "f-4d89d388cb",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A production by the T.E.M.P.O. group, from Rio das Ostras, that starts from an unexpected encounter in a bakery to reflect on memory and time. Directed by Ritcheli Santana.",
+   "sinopse_es": "Montaje del grupo T.E.M.P.O., de Rio das Ostras, que parte de un encuentro inesperado en una panadería para pensar la memoria y el tiempo. Dirección de Ritcheli Santana.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -3658,6 +4007,10 @@
     {
      "data": "2026-12-19",
      "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
     },
     {
      "data": "2026-12-20",
@@ -3687,7 +4040,7 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/djavan-o-musical-vidas-pra-contar-16896",
    "id": "f-50b9a79c90",
    "entrou_em": "2026-11-25",
-   "atualizado_em": "2026-12-14",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "A musical on Djavan's career, with Raphael Elias in the title role (alternating with Eduardo Louzada), returns to Rio for December performances. The singer is not in the cast.",
    "sinopse_es": "Musical sobre la trayectoria de Djavan, interpretado por Raphael Elias (que alterna el papel con Eduardo Louzada), que vuelve a Río con funciones en diciembre. El cantante no está en el elenco.",
    "faixa": "acima80",
@@ -3845,26 +4198,26 @@
      "hora": "20:00"
     },
     {
-     "data": "2026-12-18",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:00"
-    },
-    {
      "data": "2026-12-20",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "aviso": "dias",
+   "aviso": "",
    "tipo": "evento",
    "fonte": "Sympla (extração do Todos os Rios)",
    "titulo": "Vestido de Noiva – A Genealogia do Ódio",
@@ -3879,9 +4232,10 @@
    "link": "https://www.sympla.com.br/evento/vestido-de-noiva-a-genealogia-do-odio/3677000",
    "id": "f-8a5175284c",
    "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "The show \"Vestido de Noiva – A Genealogia do Ódio\" has a short run at Teatro Henriqueta Brieba, in Tijuca, until December 22.",
    "sinopse_es": "El espectáculo \"Vestido de Noiva – A Genealogia do Ódio\" tiene una temporada corta en el Teatro Henriqueta Brieba, en Tijuca, hasta el 22 de diciembre.",
-   "faixa": "nao_informado",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -3925,6 +4279,41 @@
     {
      "data": "2026-12-17",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55 (na Sympla)",
+   "preco_min": 55,
+   "preco_max": 55,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bruno de Lorenzo: recital de piano solo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Acaso Cultural",
+   "endereco": "Rua Vicente de Sousa, 16",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "O pianista toca um recital solo com obras de Villa-Lobos, Chopin e outros.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130499",
+   "id": "f-989c57654c",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The pianist plays a solo recital with works by Villa-Lobos, Chopin and others.",
+   "sinopse_es": "El pianista ofrece un recital solista con obras de Villa-Lobos, Chopin y otros.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
     },
     {
      "data": "2026-12-18",
@@ -3939,9 +4328,9 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 100",
+   "preco_min": 100,
+   "preco_max": 100,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -3961,10 +4350,10 @@
    "link": "https://bileto.sympla.com.br/event/129151",
    "id": "f-b6ff10b271",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "\"O que Meu Peito Carrega Sobre Mim\" runs at Teatro Poeira, in Botafogo, until December 20.",
    "sinopse_es": "\"O que Meu Peito Carrega Sobre Mim\" en cartel en el Teatro Poeira, en Botafogo, hasta el 20 de diciembre.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -4013,6 +4402,41 @@
     {
      "data": "2026-12-17",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Toda calúnia será bendita",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Espaço das Artes – Os Ciclomáticos",
+   "endereco": "Centro (endereço não informado pela fonte)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "A cia. Os Ciclomáticos mistura humor, tragédia e música, a partir do universo de Nelson Rodrigues, para tratar de desejo, culpa e preconceito. Texto e direção de Ribamar Ribeiro.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-e1a2f6dbb0",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The company Os Ciclomáticos mixes humor, tragedy and music, drawing on the world of Nelson Rodrigues, to address desire, guilt and prejudice. Written and directed by Ribamar Ribeiro.",
+   "sinopse_es": "La compañía Os Ciclomáticos mezcla humor, tragedia y música, a partir del universo de Nelson Rodrigues, para abordar el deseo, la culpa y el prejuicio. Texto y dirección de Ribamar Ribeiro.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
     },
     {
      "data": "2026-12-18",
@@ -4044,53 +4468,6 @@
    "sinopse_en": "The Brazilian Symphony and OSB Jovem, conducted by Marcelo Lehninger, close the season with Brahms, Radamés Gnattali's \"Brasiliana No. 3\" and the suite from Strauss' \"Der Rosenkavalier\".",
    "sinopse_es": "La Sinfónica Brasileña y la OSB Jovem, dirigidas por Marcelo Lehninger, cierran la temporada con Brahms, la \"Brasiliana n.º 3\" de Radamés Gnattali y la suite de \"El caballero de la rosa\", de Strauss.",
    "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-17",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "dias",
-   "tipo": "evento",
-   "titulo": "Onde Estão as Pessoas que Você Amou?",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Teatro Municipal Café Pequeno",
-   "endereco": "Av. Ataulfo de Paiva, 269",
-   "bairro": "Leblon",
-   "regiao": "Zona Sul",
-   "sinopse": "Peça em temporada no Teatro Municipal Café Pequeno, no Leblon, de 4 a 20 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/130948",
-   "id": "f-f0cb92de2c",
-   "entrou_em": "2026-11-29",
-   "sinopse_en": "A play running at Teatro Municipal Café Pequeno, in Leblon, from 4 to 20 December.",
-   "sinopse_es": "Obra en temporada en el Teatro Municipal Café Pequeno, en Leblon, del 4 al 20 de diciembre.",
-   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -4280,6 +4657,46 @@
      "hora": "10:00"
     }
    ],
+   "preco_texto": "Grátis (retirada de ingresso no site do CEAP)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Mostra Cultural Ubuntu Carioca",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "CEAP – Centro de Articulação de Populações Marginalizadas",
+   "endereco": "Rua Souza e Silva, 112",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "O CEAP celebra a cultura negra na Pequena África com a Feira Afro Valonguinho (sexta, 15h às 22h), shows de Serjão Loroza (sexta, 19h) e do Olodum (sábado, 20h) e mostra cultural.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-2f3648ead1",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "CEAP celebrates Black culture in Pequena África with the Feira Afro Valonguinho (Friday, 3pm to 10pm), shows by Serjão Loroza (Friday, 7pm) and Olodum (Saturday, 8pm), and a cultural exhibition.",
+   "sinopse_es": "El CEAP celebra la cultura negra en la Pequena África con la Feira Afro Valonguinho (viernes, de 15h a 22h), shows de Serjão Loroza (viernes, 19h) y de Olodum (sábado, 20h) y una muestra cultural.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "10:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": 0,
    "preco_max": 0,
@@ -4304,6 +4721,85 @@
    "entrou_em": "2026-12-17",
    "sinopse_en": "A fair celebrating ten years of promoting Afro-Brazilian culture and Black entrepreneurship, with a ceremony, awards, a photo exhibition and music.",
    "sinopse_es": "Feria que celebra diez años de valorización de la cultura afrobrasileña y del emprendimiento negro, con ceremonia, premiación, exposición fotográfica y música.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis (mediante inscrição; até 30 pessoas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Visita teatralizada ao Teatro TotalEnergies",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro TotalEnergies",
+   "endereco": "Rua do Russel, 804",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Passeio teatralizado pelo prédio projetado por Oscar Niemeyer, com curiosidades da história do edifício.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://teatrototalenergies.com.br",
+   "id": "f-b8e5b28bc7",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A theatrical tour of the building designed by Oscar Niemeyer, with curious facts from its history.",
+   "sinopse_es": "Recorrido teatralizado por el edificio proyectado por Oscar Niemeyer, con curiosidades de su historia.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "12:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Natal na Praça",
+   "areas": [
+    "Festas & Feiras",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Praça Saens Peña",
+   "endereco": "Praça Saens Peña",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Feira gastronômica, música, atividades para crianças e atrações de Natal na Praça Saens Peña. Das 12h às 22h.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-ba6a9388af",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A food fair, music, children's activities and Christmas attractions at Praça Saens Peña. From 12pm to 10pm.",
+   "sinopse_es": "Feria gastronómica, música, actividades para niños y atracciones navideñas en la Praça Saens Peña. De 12h a 22h.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -4882,6 +5378,49 @@
     {
      "data": "2026-12-18",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "De R$ 10 (balcão simples) a R$ 20 (plateia e balcão nobre)",
+   "preco_min": 10,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "As canções que você dançou pra mim",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Municipal João Caetano",
+   "endereco": "Praça Tiradentes, s/nº",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "A Focus Cia. de Dança comemora 15 anos do espetáculo coreografado por Alex Neoral sobre mixagens de 72 canções de Roberto Carlos.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-013cbe91e7",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Focus Cia. de Dança celebrates 15 years of the piece choreographed by Alex Neoral to mixes of 72 songs by Roberto Carlos.",
+   "sinopse_es": "La Focus Cia. de Dança celebra 15 años del espectáculo coreografiado por Alex Neoral sobre mezclas de 72 canciones de Roberto Carlos.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "",
@@ -5170,6 +5709,49 @@
     {
      "data": "2026-12-18",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Cachorro manco",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Casa de Cultura Laura Alvim",
+   "endereco": "Av. Vieira Souto, 176",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "A Cia. Perversos Carismáticos parte de contos de Álvaro Figueiredo para mostrar contradições do Rio pelos olhos de um cachorro de rua. Direção de Henrique Manoel Pinho.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-5629445b1e",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Cia. Perversos Carismáticos draws on short stories by Álvaro Figueiredo to show Rio's contradictions through the eyes of a stray dog. Directed by Henrique Manoel Pinho.",
+   "sinopse_es": "La Cia. Perversos Carismáticos parte de cuentos de Álvaro Figueiredo para mostrar contradicciones de Río a través de los ojos de un perro callejero. Dirección de Henrique Manoel Pinho.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 38,99 (na Sympla)",
@@ -5268,6 +5850,42 @@
    "sinopse_en": "Samba at Centro Cultural Capiberibe 27, Santo Cristo, with Sambotica.",
    "sinopse_es": "Samba en Centro Cultural Capiberibe 27, Santo Cristo, con Sambotica.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bloco dos Inconfidentes convida Tá no Batuque",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Banca do André",
+   "endereco": "Cinelândia",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Os dois blocos se juntam num esquenta para o Carnaval.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-836e0db858",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The two blocos get together for a Carnival warm-up.",
+   "sinopse_es": "Los dos blocos se juntan en una previa del Carnaval.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -5567,9 +6185,9 @@
      "hora": "19:30"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 112 (com 1 kg de alimento) a R$ 170",
+   "preco_min": 112,
+   "preco_max": 170,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -5589,9 +6207,10 @@
    "link": "https://bileto.sympla.com.br/event/126962",
    "id": "f-7d9e2adb78",
    "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Thalita Pertuzatti presents \"Whitney Forever\" at Teatro Rival.",
    "sinopse_es": "Thalita Pertuzatti presenta \"Whitney Forever\" en el Teatro Rival.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -5602,11 +6221,11 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 140 a R$ 260",
+   "preco_min": 140,
+   "preco_max": 260,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
@@ -5624,9 +6243,10 @@
    "link": "https://riotur.rio/evento-calendario/lenine-na-brava-arena-jockey/",
    "id": "f-0267941c28",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Lenine in concert at Brava Arena, at the Jockey Club, in Gávea.",
    "sinopse_es": "Show de Lenine en la Brava Arena, en el Jockey Club, en Gávea.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -5693,9 +6313,9 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 168,42",
+   "preco_min": 168.42,
+   "preco_max": 168.42,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -5715,9 +6335,10 @@
    "link": "https://riotur.rio/evento-calendario/luau-indoor-com-lobao-no-teatro-clara-nunes/",
    "id": "f-179d4ac6a4",
    "entrou_em": "2026-12-10",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Lobão presents \"Luau Indoor\" at Teatro Clara Nunes, in Gávea.",
    "sinopse_es": "Lobão presenta el \"Luau Indoor\" en el Teatro Clara Nunes, en Gávea.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -5903,9 +6524,9 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 90",
+   "preco_min": 90,
+   "preco_max": 90,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -5925,9 +6546,10 @@
    "link": "https://www.sympla.com.br/evento/azul-limao-e-taurus-40-anos-de-vinganca-e-signo-de-taurus-no-audio-rebel/3601313",
    "id": "f-5cf3c97343",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "The bands Azul Limão and Taurus share the night at Audio Rebel, in Botafogo, in a show billed as a celebration of 40 years of \"Vingança\" and \"Signo de Taurus\".",
    "sinopse_es": "Las bandas Azul Limão y Taurus comparten la noche en Audio Rebel, en Botafogo, en un show anunciado como celebración de los 40 años de \"Vingança\" y \"Signo de Taurus\".",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -6144,11 +6766,11 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
@@ -6166,9 +6788,10 @@
    "link": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426",
    "id": "f-b954da38f8",
    "entrou_em": "2026-11-30",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Companhia Ensaio Aberto stages \"Berlin Kabarett\" at Armazém da Utopia, in Gamboa, Friday to Sunday at 8 pm.",
    "sinopse_es": "La Companhia Ensaio Aberto presenta \"Berlin Kabarett\" en el Armazém da Utopia, en Gamboa, de viernes a domingo a las 20 h.",
-   "faixa": "nao_informado",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -6214,9 +6837,9 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 30, com 1 kg de alimento",
+   "preco_min": 30,
+   "preco_max": 30,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -6236,9 +6859,10 @@
    "link": "https://fundicaoprogresso.com.br/Ingressos",
    "id": "f-d6978cb616",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Mariroots presents the show \"Só Pedrada!\", marking 20 years, at Fundição Progresso, in Lapa, as part of the venue's summer season.",
    "sinopse_es": "Mariroots presenta el show \"Só Pedrada!\", que marca 20 años, en la Fundição Progresso, en Lapa, dentro de la temporada de verano de la casa.",
-   "faixa": "nao_informado",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6282,11 +6906,59 @@
     {
      "data": "2026-12-18",
      "hora": "20:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 70",
+   "preco_min": 70,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Onde Estão as Pessoas que Você Amou?",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Peça em temporada no Teatro Municipal Café Pequeno, no Leblon, de 4 a 20 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130948",
+   "id": "f-f0cb92de2c",
+   "entrou_em": "2026-11-29",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "A play running at Teatro Municipal Café Pequeno, in Leblon, from 4 to 20 December.",
+   "sinopse_es": "Obra en temporada en el Teatro Municipal Café Pequeno, en Leblon, del 4 al 20 de diciembre.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 90 (3º lote, com 1 kg de alimento)",
+   "preco_min": 90,
+   "preco_max": 90,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -6306,9 +6978,10 @@
    "link": "https://riotur.rio/evento-calendario/matanza-ritual-fest-no-circo-voador/",
    "id": "f-fb518bfeaf",
    "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Matanza Ritual Fest night at Circo Voador, in Lapa.",
    "sinopse_es": "Noche del Matanza Ritual Fest en el Circo Voador, en Lapa.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -6686,7 +7359,47 @@
      "hora": "11:00"
     }
    ],
-   "preco_texto": "",
+   "preco_texto": "Grátis (a Sympla vende ingressos a partir de R$ 15, provavelmente de atividades pagas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Orlinha Festival – Edição de Natal",
+   "areas": [
+    "Festas & Feiras",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Orlinha",
+   "endereco": "Rua São Clemente, 175",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Edição natalina da feira, com gastronomia, expositores de arte e moda infantil e feminina, oficinas, brinquedos e DJs.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/orlinha-festival-edicao-de-natal/3660990",
+   "id": "f-5689e0d29f",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Christmas edition of the fair, with food, art and children's and women's fashion stalls, workshops, games and DJs.",
+   "sinopse_es": "Edición navideña de la feria, con gastronomía, expositores de arte y moda infantil y femenina, talleres, juegos y DJs.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "11:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "R$ 20 (meia-entrada)",
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
@@ -6708,10 +7421,58 @@
    "link": "https://bileto.sympla.com.br/event/128571",
    "id": "f-dcc73bca1e",
    "entrou_em": "2026-11-23",
-   "atualizado_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "A storytelling festival at Teatro Municipal Ruth de Souza, in Santa Teresa, from December 5 to 20.",
    "sinopse_es": "Festival de cuentacuentos en el Teatro Municipal Ruth de Souza, en Santa Teresa, del 5 al 20 de diciembre.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "11:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:30"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingresso pela Sympla)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Big Bang",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Petrobras Futuros – Arte e Tecnologia",
+   "endereco": "Rua Dois de Dezembro, 63",
+   "bairro": "Flamengo",
+   "regiao": "Zona Sul",
+   "sinopse": "Peça infantil em que Ele e Ela, entediados de criar estrelas, resolvem inventar a Terra. A cena usa laser, projeções, luz negra, origami e teatro de sombras.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://petrobrasfuturos.com.br/",
+   "id": "f-1be77b3b5e",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Children's play in which He and She, bored with creating stars, decide to invent planet Earth. The staging uses lasers, projections, black light, origami and shadow theater.",
+   "sinopse_es": "Obra infantil en la que Él y Ella, aburridos de crear estrellas, deciden inventar el planeta Tierra. La puesta usa láser, proyecciones, luz negra, origami y teatro de sombras.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -6782,6 +7543,46 @@
    "sinopse_en": "Samba at Rio Scenarium, Centro, with Família Moadir.",
    "sinopse_es": "Samba en Rio Scenarium, Centro, con Família Moadir.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "12:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Gastro Samba",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Praça do Lido",
+   "endereco": "Praça do Lido, s/n",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Feira gastronômica com cervejas artesanais e rodas de samba na Praça do Lido, com área para crianças. Das 12h às 22h.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-abaf391abe",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A food fair with craft beers and samba circles at Praça do Lido, with a kids' area. From 12pm to 10pm.",
+   "sinopse_es": "Feria gastronómica con cervezas artesanales y ruedas de samba en la Praça do Lido, con área para niños. De 12h a 22h.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -7377,6 +8178,46 @@
     {
      "data": "2026-12-19",
      "hora": "16:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Natal no Museu do Pontal: Canto e contos natalinos e Um Natal à brasileira",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Pontal",
+   "endereco": "Av. Célia Ribeiro da Silva Mendes, 3.300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "O museu fecha a programação do ano com duas atrações natalinas: no sábado, o musical \"Canto e contos natalinos\", com tradições populares como as Folias de Reis; no domingo, a contação de histórias \"Um Natal à brasileira\".",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://museudopontal.org.br/programacao/",
+   "id": "f-1a0c824d4d",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The museum closes its year with two Christmas events: on Saturday, the musical \"Canto e contos natalinos\", with popular traditions such as the Folias de Reis; on Sunday, the storytelling session \"Um Natal à brasileira\".",
+   "sinopse_es": "El museo cierra su programación del año con dos atracciones navideñas: el sábado, el musical \"Canto e contos natalinos\", con tradiciones populares como las Folias de Reis; el domingo, la narración de cuentos \"Um Natal à brasileira\".",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
     }
    ],
    "preco_texto": "A partir de R$ 28,99 (na Sympla)",
@@ -7728,6 +8569,41 @@
    "entrou_em": "2026-11-25",
    "sinopse_en": "A concert in tribute to the legacy of Solange P. Mendonça, with Brazilian Sign Language, at Uerj's Teatro Odylo Costa, filho. Free.",
    "sinopse_es": "Concierto en tributo al legado de Solange P. Mendonça, con lengua de señas, en el Teatro Odylo Costa, filho, de la Uerj. Gratis.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingresso pelo app GoDream)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Árvore do Rio: Diogo Nogueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Complexo Lagoon",
+   "endereco": "Lagoa Rodrigo de Freitas (Complexo Lagoon)",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de Diogo Nogueira na programação de Natal da Árvore do Rio, que tem ainda pedalinhos, Casa do Papai Noel, brinquedos, gastronomia e feira de presentes.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://riotur.rio/evento-calendario/arvore-do-rio-lagoa-rodrigo-de-freitas/",
+   "id": "f-f934872917",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Diogo Nogueira performs as part of the Christmas program at the Árvore do Rio, which also has pedal boats, Santa's House, rides, food and a gift fair.",
+   "sinopse_es": "Show de Diogo Nogueira en la programación navideña de la Árvore do Rio, que también tiene botes a pedal, Casa de Papá Noel, juegos, gastronomía y feria de regalos.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -8552,11 +9428,50 @@
     {
      "data": "2026-12-19",
      "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 100",
+   "preco_min": 100,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "A comédia dos erros",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro dos Quatro",
+   "endereco": "Rua Marquês de São Vicente, 52, 2º piso (Shopping da Gávea)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Montagem do clássico de Shakespeare sobre dois irmãos gêmeos separados num naufrágio que chegam à mesma cidade 25 anos depois. Direção de Ana Paula Ceccopieri e Anna Paula Lima.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-3dfcd373a7",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A staging of Shakespeare's classic about twin brothers separated in a shipwreck who arrive in the same city 25 years later. Directed by Ana Paula Ceccopieri and Anna Paula Lima.",
+   "sinopse_es": "Montaje del clásico de Shakespeare sobre dos hermanos gemelos separados en un naufragio que llegan a la misma ciudad 25 años después. Dirección de Ana Paula Ceccopieri y Anna Paula Lima.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 90 (1º lote, pista, com 1 kg de alimento) a R$ 250 (mesas setor diamante)",
+   "preco_min": 90,
+   "preco_max": 250,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -8577,9 +9492,46 @@
    "link": "https://riotur.rio/evento-calendario/festa-ploc-22-anos-na-brava-arena-jockey/",
    "id": "f-4e5365ffa2",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "The PLOC party celebrates its 22nd anniversary with an edition at Brava Arena, at the Jockey Club; gates open at 6 p.m.",
    "sinopse_es": "La Festa PLOC celebra 22 años con una edición en la Brava Arena, en el Jockey Club; las puertas abren a las 18 h.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Lapa Black: Ebony",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Passeio Público",
+   "endereco": "Rua do Passeio",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Última Lapa Black do ano, com show da rapper Ebony no Passeio Público. Das 20h às 3h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/lapa-black-ebony-19-12-ultima-do-ano/3663904",
+   "id": "f-5a57712ed5",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The last Lapa Black of the year, with a show by rapper Ebony at Passeio Público. From 8pm to 3am.",
+   "sinopse_es": "La última Lapa Black del año, con show de la rapera Ebony en el Passeio Público. De 20h a 3h.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -8844,9 +9796,9 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 100 (3º lote, com 1 kg de alimento)",
+   "preco_min": 100,
+   "preco_max": 100,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -8866,9 +9818,10 @@
    "link": "https://riotur.rio/evento-calendario/barao-vermelho-no-circo-voador/",
    "id": "f-84cc49e77e",
    "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Barão Vermelho plays at Circo Voador, in Lapa.",
    "sinopse_es": "Barão Vermelho se presenta en el Circo Voador, en Lapa.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -8939,6 +9892,85 @@
    "sinopse_en": "Forró at Quiosque Só no Sapatinho, Jardim Guanabara.",
    "sinopse_es": "Forró en Quiosque Só no Sapatinho, Jardim Guanabara.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55 (na Sympla)",
+   "preco_min": 55,
+   "preco_max": 55,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Tamborzão Nights: Forró de Pife, Pagode da Viela e DJ Bia Marques",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Tamborzão Nights",
+   "endereco": "Rua da Conceição, 168",
+   "bairro": "Saúde",
+   "regiao": "Centro",
+   "sinopse": "Última edição do ano, com samba, forró e funk: Forró de Pife, Pagode da Viela e a DJ Bia Marques. Das 20h às 5h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/tamborzao-nights-samba-forro-e-funk-ultimo-do-ano/3671426",
+   "id": "f-b57171fe4a",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The last edition of the year, with samba, forró and funk: Forró de Pife, Pagode da Viela and DJ Bia Marques. From 8pm to 5am.",
+   "sinopse_es": "Última edición del año, con samba, forró y funk: Forró de Pife, Pagode da Viela y la DJ Bia Marques. De 20h a 5h.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sofá e dois corpos",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Gláucio Gill",
+   "endereco": "Praça Cardeal Arcoverde, s/nº",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Julia Fajardo e Pedro Gracindo vivem um casal que revisita diferentes fases da relação. Texto de Mariano Rochman, direção de Daniel Dias da Silva.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-bb0d68a229",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Julia Fajardo and Pedro Gracindo play a couple revisiting different phases of their relationship. Written by Mariano Rochman, directed by Daniel Dias da Silva.",
+   "sinopse_es": "Julia Fajardo y Pedro Gracindo interpretan a una pareja que revisita distintas etapas de su relación. Texto de Mariano Rochman, dirección de Daniel Dias da Silva.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -9024,6 +10056,41 @@
      "hora": "20:30"
     }
    ],
+   "preco_texto": "A partir de R$ 60 (na Sympla)",
+   "preco_min": 60,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Três em Travessia: Gabriel Ruiz, Rafael Meninão e Igor Souza",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Piano, sanfona e violão de sete cordas num show com clássicos da música brasileira e composições dos três músicos.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://bileto.sympla.com.br/event/127554",
+   "id": "f-426513675e",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Piano, accordion and seven-string guitar in a show of Brazilian music classics and the three musicians' own compositions.",
+   "sinopse_es": "Piano, acordeón y guitarra de siete cuerdas en un show con clásicos de la música brasileña y composiciones de los tres músicos.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:30"
+    }
+   ],
    "preco_texto": "A partir de R$ 25",
    "preco_min": 25.0,
    "preco_max": 25.0,
@@ -9059,9 +10126,9 @@
      "hora": "21:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 140, com 1 kg de alimento",
+   "preco_min": 140,
+   "preco_max": 140,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -9081,9 +10148,10 @@
    "link": "https://fundicaoprogresso.com.br/Ingressos",
    "id": "f-0d6da3e8f2",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "The group Cone Crew Diretoria in concert at Fundição Progresso, in Lapa, as part of the venue's summer season.",
    "sinopse_es": "Show del grupo Cone Crew Diretoria en la Fundição Progresso, en Lapa, dentro de la temporada de verano de la casa.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -9305,9 +10373,9 @@
      "hora": "22:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 290 (ingresso com bondinho; 9º lote, com 1 kg de alimento)",
+   "preco_min": 290,
+   "preco_max": 290,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -9327,9 +10395,10 @@
    "link": "https://riotur.rio/evento-calendario/noites-de-verao-morro-da-urca-5/",
    "id": "f-9ffbd2d5c8",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Delacruz, Pagode do Adame and DJ Saddam in the Noites de Verão series, atop Morro da Urca.",
    "sinopse_es": "Delacruz, Pagode do Adame y DJ Saddam en la serie Noites de Verão, en lo alto del Morro da Urca.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -9364,6 +10433,41 @@
    "entrou_em": "2026-12-16",
    "sinopse_en": "Rock at Drunks Pub - Campo Grande.",
    "sinopse_es": "Rock en Drunks Pub - Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "23:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Dadá Joãozinho: O laço da cobra",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Acervo Bar",
+   "endereco": "Praça Mauá, 10 (Edifício Touring)",
+   "bairro": "Saúde",
+   "regiao": "Centro",
+   "sinopse": "O artista apresenta o álbum \"O laço da cobra\". Das 23h às 3h.",
+   "fonte": "Tá Sendo (agenda) e Rio Show",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/dada-joaozinho-apresenta-o-laco-da-cobra",
+   "id": "f-babd78b56e",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The artist presents the album \"O laço da cobra\". From 11pm to 3am.",
+   "sinopse_es": "El artista presenta el álbum \"O laço da cobra\". De 23h a 3h.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -9555,9 +10659,9 @@
      "hora": "11:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -9577,9 +10681,10 @@
    "link": "https://bileto.sympla.com.br/event/131210",
    "id": "f-9b2ec964ca",
    "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Christmas gathering of choirs in the Clássicos Domingos series, at the Centro da Música Carioca, in Tijuca.",
    "sinopse_es": "Encuentro navideño de coros en la serie Clássicos Domingos, en el Centro da Música Carioca, en Tijuca.",
-   "faixa": "nao_informado",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -10299,6 +11404,42 @@
      "hora": "15:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Auto do belo amor",
+   "areas": [
+    "Teatro",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Igreja de Nossa Senhora da Saúde → Praça da Harmonia",
+   "endereco": "Saída da Igreja de Nossa Senhora da Saúde em direção à Praça da Harmonia",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Espetáculo-cortejo da Grande Companhia Brasileira de Mystérios e Novidades pelas ruas da Gamboa, com atores, bailarinos e músicos.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-c44836542c",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A procession-performance by Grande Companhia Brasileira de Mystérios e Novidades through the streets of Gamboa, with actors, dancers and musicians.",
+   "sinopse_es": "Espectáculo-cortejo de la Grande Companhia Brasileira de Mystérios e Novidades por las calles de Gamboa, con actores, bailarines y músicos.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -10775,6 +11916,41 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingresso pelo app GoDream)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Árvore do Rio: Moacyr Luz e Samba do Trabalhador",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Complexo Lagoon",
+   "endereco": "Lagoa Rodrigo de Freitas (Complexo Lagoon)",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "Moacyr Luz e o Samba do Trabalhador tocam na programação de Natal da Árvore do Rio, na Lagoa.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://riotur.rio/evento-calendario/arvore-do-rio-lagoa-rodrigo-de-freitas/",
+   "id": "f-bb456cdc4d",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Moacyr Luz and Samba do Trabalhador play as part of the Christmas program at the Árvore do Rio, on the Lagoa.",
+   "sinopse_es": "Moacyr Luz y el Samba do Trabalhador tocan en la programación navideña de la Árvore do Rio, en la Lagoa.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "18:00"
     }
    ],
@@ -10839,6 +12015,77 @@
    "sinopse_en": "Samba and pagode roda by Terreiro de Crioulo at Casa Savana, a gathering devoted to ancestry that closes out 2026. Runs until 1 am.",
    "sinopse_es": "Rueda de samba y pagode de Terreiro de Crioulo en la Casa Savana, en un encuentro dedicado a la ancestralidad que cierra 2026. Hasta la 1 h.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 45 (na Sympla)",
+   "preco_min": 45,
+   "preco_max": 45,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Night Grooves: clássicos do cinema em jazz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "A banda Night Grooves toca trilhas de clássicos do cinema em versões de jazz.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/129533",
+   "id": "f-8237da7b28",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The band Night Grooves plays soundtracks from film classics in jazz versions.",
+   "sinopse_es": "La banda Night Grooves toca bandas sonoras de clásicos del cine en versiones de jazz.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "De R$ 55 (entrada até 19h30) a R$ 70 (a noite toda), com 1 kg de alimento",
+   "preco_min": 55,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Domingo Divino: Djavaneio e Divino Maravilhoso",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Brava Arena Jockey",
+   "endereco": "Praça Santos Dumont, 31 (Jockey Club Brasileiro)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "As festas Djavaneio, do DJ Nyack, em homenagem a Djavan, e Divino Maravilhoso dividem o domingo na área externa da arena.",
+   "fonte": "Brava Arena Jockey (site da casa) e Rio Show",
+   "link": "https://bravaarenajockey.com.br",
+   "id": "f-dbe4e238ce",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The parties Djavaneio, by DJ Nyack, in tribute to Djavan, and Divino Maravilhoso share Sunday in the arena's outdoor area.",
+   "sinopse_es": "Las fiestas Djavaneio, del DJ Nyack, en homenaje a Djavan, y Divino Maravilhoso comparten el domingo en el área externa de la arena.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -11019,6 +12266,77 @@
    "sinopse_en": "Three rock bands take turns on the Audio Rebel stage, in Botafogo, in an end-of-year night.",
    "sinopse_es": "Tres bandas de rock se turnan en el escenario de Audio Rebel, en Botafogo, en una noche de fin de año.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Esgotado",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Xuxa: O último voo da nave",
+   "areas": [
+    "Música",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Maracanã",
+   "endereco": "Avenida Presidente Castelo Branco",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de despedida de Xuxa, com sucessos de mais de 40 anos de carreira, looks icônicos e a presença das paquitas.",
+   "fonte": "Riotur (Calendário Oficial) e Rio Show",
+   "link": "https://riotur.rio/evento-calendario/xuxa-o-ultimo-voo-da-nave-no-maracana-data-extra/",
+   "id": "f-99896bab66",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Xuxa's farewell show, with hits from more than 40 years of career, iconic looks and the presence of the paquitas.",
+   "sinopse_es": "Show de despedida de Xuxa, con éxitos de más de 40 años de carrera, looks icónicos y la presencia de las paquitas.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Esgotado",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Rodrigo Teaser: Tributo ao Rei do Pop",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Qualistage",
+   "endereco": "Av. Ayrton Senna, 3.000 (Via Parque Shopping)",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Sessão extra do espetáculo de Rodrigo Teaser em homenagem a Michael Jackson.",
+   "fonte": "Qualistage (site da casa) e Rio Show",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/rodrigo-teaser-no-qualistage-rio-de-janeiro-20-12-2026",
+   "id": "f-9bf6c0e86f",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "An extra performance of Rodrigo Teaser's show paying tribute to Michael Jackson.",
+   "sinopse_es": "Función extra del espectáculo de Rodrigo Teaser en homenaje a Michael Jackson.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -11402,9 +12720,9 @@
      "hora": "19:30"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 112 (com 1 kg de alimento) a R$ 170",
+   "preco_min": 112,
+   "preco_max": 170,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -11424,9 +12742,10 @@
    "link": "https://bileto.sympla.com.br/event/127892",
    "id": "f-6f0af60fe5",
    "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Ten ladies of samba, among them Ana Tozatto, Mariza Sorriso, Selma Rios and Neumara Coelho, come together in the \"Samba in Rio\" show at Teatro Rival.",
    "sinopse_es": "Encuentro de diez damas del samba, entre ellas Ana Tozatto, Mariza Sorriso, Selma Rios y Neumara Coelho, en el show \"Samba in Rio\", en el Teatro Rival.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -11790,6 +13109,41 @@
    "entrou_em": "2026-12-16",
    "sinopse_en": "MPB and reggae at Mara Club, Lapa.",
    "sinopse_es": "MPB y reggae en Mara Club, Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40 (na Sympla)",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Golden Boys: especial de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "O grupo recebe convidados num show de Natal em benefício do Retiro dos Artistas.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131270",
+   "id": "f-1b235e7f98",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The group welcomes guests for a Christmas show benefiting the Retiro dos Artistas.",
+   "sinopse_es": "El grupo recibe invitados en un show navideño a beneficio del Retiro dos Artistas.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -12212,6 +13566,41 @@
     {
      "data": "2026-12-23",
      "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingresso na segunda, pela Ticketmaster, e no dia, na bilheteria, a partir das 16h)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "O Baile da Música Brasileira: Monobloco recebe Jota.pê e Manoel Cordeiro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Brava Arena Jockey",
+   "endereco": "Praça Santos Dumont, 31 (Jockey Club Brasileiro)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Encerramento da temporada do baile do Monobloco, com Jota.pê e Manoel Cordeiro como convidados, na área externa da arena.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://bravaarenajockey.com.br",
+   "id": "f-5497b0a08a",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The closing of the season of Monobloco's baile, with Jota.pê and Manoel Cordeiro as guests, in the arena's outdoor area.",
+   "sinopse_es": "Cierre de la temporada del baile del Monobloco, con Jota.pê y Manoel Cordeiro como invitados, en el área externa de la arena.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "18:00"
     },
     {
      "data": "2026-12-23",
@@ -12287,6 +13676,46 @@
    "sessoes": [
     {
      "data": "2026-12-23",
+     "hora": "18:30"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "De R$ 128 (com 1 kg de alimento) a R$ 170",
+   "preco_min": 128,
+   "preco_max": 170,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Serial Funkers se apresenta no Teatro Rival Petrobras, no Centro.",
+   "titulo": "Serial Funkers no Teatro Rival",
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/",
+   "id": "f-f6625955ba",
+   "entrou_em": "2026-12-17",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "Serial Funkers performs at Teatro Rival Petrobras, downtown.",
+   "sinopse_es": "Serial Funkers se presenta en el Teatro Rival Petrobras, en el Centro.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
      "hora": "19:00"
     }
    ],
@@ -12351,6 +13780,42 @@
    "sinopse_en": "Samba show with Grupo Só Damas at Rio Scenarium, Centro.",
    "sinopse_es": "Show de samba con el Grupo Só Damas en Rio Scenarium, Centro.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Auto da Alegria – Uma comédia musical de Natal",
+   "areas": [
+    "Teatro",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Praça Garota de Ipanema (Arpoador)",
+   "endereco": "Av. Francisco Bhering, s/nº (Arpoador)",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Uma trupe circense conta o nascimento de Cristo numa montagem ao ar livre que junta humor, poesia e música.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "id": "f-c371c52c7d",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A circus troupe tells the story of the birth of Christ in an open-air show that blends humor, poetry and music.",
+   "sinopse_es": "Una troupe circense cuenta el nacimiento de Cristo en un montaje al aire libre que mezcla humor, poesía y música.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -12528,41 +13993,6 @@
    "sinopse_en": "Pop and rock at Coordenadas Bar, Botafogo.",
    "sinopse_es": "Pop y rock en Coordenadas Bar, Botafogo.",
    "faixa": "popular",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-23",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "sinopse": "Serial Funkers se apresenta no Teatro Rival Petrobras, no Centro.",
-   "titulo": "Serial Funkers no Teatro Rival",
-   "local": "Teatro Rival Petrobras",
-   "endereco": "Rua Álvaro Alvim, 33, subsolo",
-   "bairro": "Cinelândia",
-   "regiao": "Centro",
-   "fonte": "Riotur (Calendário Oficial)",
-   "link": "https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/",
-   "id": "f-f6625955ba",
-   "entrou_em": "2026-12-17",
-   "sinopse_en": "Serial Funkers performs at Teatro Rival Petrobras, downtown.",
-   "sinopse_es": "Serial Funkers se presenta en el Teatro Rival Petrobras, en el Centro.",
-   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -14407,9 +15837,9 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 180 (1º lote, pista, com 1 kg de alimento) a R$ 240 (camarote)",
+   "preco_min": 180,
+   "preco_max": 240,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
@@ -14429,9 +15859,10 @@
    "link": "https://riotur.rio/evento-calendario/elba-ramalho-e-geraldo-azevedo-na-brava-arena-jockey/",
    "id": "f-3f48af07d4",
    "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Elba Ramalho and Geraldo Azevedo share the stage at Brava Arena, at the Jockey Club; gates open at 6 p.m.",
    "sinopse_es": "Elba Ramalho y Geraldo Azevedo comparten el escenario en la Brava Arena, en el Jockey Club; las puertas abren a las 18 h.",
-   "faixa": "nao_informado",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {

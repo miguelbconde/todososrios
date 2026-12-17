@@ -799,6 +799,39 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-19",
+    "fim": null,
+    "horario": "Diariamente, 9h–17h"
+   },
+   "sessoes": [],
+   "preco_texto": "R$ 32,50 (meia-entrada; ingresso do BioParque)",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Data de encerramento não informada. Inteira não informada. Link: site do BioParque. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Tião na Memória do Rio",
+   "areas": [
+    "Artes Visuais",
+    "Infantil"
+   ],
+   "tipo": "cartaz",
+   "local": "BioParque do Rio",
+   "endereco": "Quinta da Boa Vista, s/nº",
+   "bairro": "São Cristóvão",
+   "regiao": "Centro",
+   "sinopse": "Trinta anos depois da morte do chimpanzé Tião, o mais famoso do antigo zoológico, o BioParque mostra fotos do acervo e um documentário inédito sobre ele.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://bioparquedorio.com.br/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I10|Infantil/Exposição|Tião na Memória do Rio|BioParque, Quinta da Boa Vista, São Cristóvão|A partir de sábado, diariamente 9h-17h|R$ 32,50 (meia)|fotos e documentário",
+   "id": "f-10f37ce534",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-09-17",
     "fim": "2026-12-19",
     "horario": "Segunda a sexta, 10h–19h; sábado, 13h–18h"
@@ -1058,17 +1091,17 @@
    "cartaz": {
     "inicio": "2026-12-09",
     "fim": "2027-03-08",
-    "horario": ""
+    "horario": "Quarta a segunda e feriados, 9h–20h"
    },
    "sessoes": [],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A ronda só trouxe a listagem do CCBB Rio, sem a página própria da exposição: link para a página de programação. Sem texto de apresentação: sinopse mínima, só com título, artista e datas. Horário de visitação tirado das outras exposições do CCBB Rio no mesmo arquivo (o mesmo das fichas do CCBB na base); a fonte não dá o horário desta. Preço e classificação não informados (a listagem só diz \"ingressos\"). Horário de visitação desta mostra não informado na fonte; campo vazio.",
+   "nota_redacao": "A ronda só trouxe a listagem do CCBB Rio, sem a página própria da exposição: link para a página de programação. Sem texto de apresentação: sinopse mínima, só com título, artista e datas. Horário de visitação tirado das outras exposições do CCBB Rio no mesmo arquivo (o mesmo das fichas do CCBB na base); a fonte não dá o horário desta. Preço e classificação não informados (a listagem só diz \"ingressos\"). Horário de visitação desta mostra não informado na fonte; campo vazio. Horário e gratuidade pelo Rio Show.",
    "aviso": "",
    "titulo": "Gordon Parks: A América Sou Eu",
    "areas": [
@@ -1082,25 +1115,26 @@
    "sinopse": "Exposição dedicada a Gordon Parks, em cartaz no CCBB Rio de 9 de dezembro a 8 de março.",
    "fonte": "CCBB Rio (programação oficial)",
    "link": "https://ccbb.com.br/rio-de-janeiro/programacao/",
-   "trecho_fonte": "Rio de Janeiro Exposição Gordon Parks: A América Sou Eu 09/12/26 a 08/03/27 ingressos",
+   "trecho_fonte": "Rio de Janeiro Exposição Gordon Parks: A América Sou Eu 09/12/26 a 08/03/27 ingressos || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: E02|Exposições|CCBB: \"Gordon Parks: a América sou eu\" (até 8/3) e \"Meme: no Br@sil da memeficação\" (até 1/2)|CCBB, Rua Primeiro de Março 66, Centro|Qua a seg e feriados, 9h-20h|GRÁTIS|",
    "id": "f-364a443249",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": {
     "inicio": "2026-12-09",
     "fim": "2026-12-27",
-    "horario": ""
+    "horario": "Diariamente, 18h45–21h45"
    },
    "sessoes": [],
    "preco_texto": "Grátis",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_min": 0,
+   "preco_max": 0,
    "gratis": true,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": true,
-   "nota_redacao": "Os horários das projeções não vêm no trecho coletado (o texto chega cortado); é à noite, segundo a fonte ('noite de abertura').",
+   "nota_redacao": "Os horários das projeções não vêm no trecho coletado (o texto chega cortado); é à noite, segundo a fonte ('noite de abertura'). Horário pelo Rio Show.",
    "aviso": "",
    "titulo": "Projeção mapeada de O Quebra-Nozes na fachada do Theatro Municipal",
    "areas": [
@@ -1115,9 +1149,10 @@
    "sinopse": "A projeção mapeada de \"O Quebra-Nozes\" volta a iluminar a fachada do Theatro Municipal, ao ar livre e de graça. Na abertura, em 9 de dezembro, canta o coral infantil Notas e Vozes.",
    "fonte": "Secretaria de Estado de Cultura (SECEC-RJ)",
    "link": "http://cultura.rj.gov.br/projecao-de-o-quebra-nozes-volta-a-iluminar-a-fachada-do-theatro-municipal-do-rio-neste-natal/",
-   "trecho_fonte": "Projeção de O Quebra-Nozes volta a iluminar a fachada do Theatro Municipal do Rio neste Natal || a experiência visual a céu aberto será realizada gratuitamente entre os dias 9 e 27 de dezembro, transformando a arquitetura centenária do Theatro em uma grande tela iluminada. Na noite de abertura, em 9 de dezembro, a programação contará ainda com uma apresentação especial do coral infantil Notas e Vozes.",
+   "trecho_fonte": "Projeção de O Quebra-Nozes volta a iluminar a fachada do Theatro Municipal do Rio neste Natal || a experiência visual a céu aberto será realizada gratuitamente entre os dias 9 e 27 de dezembro, transformando a arquitetura centenária do Theatro em uma grande tela iluminada. Na noite de abertura, em 9 de dezembro, a programação contará ainda com uma apresentação especial do coral infantil Notas e Vozes. || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V12|Eventos/Natal|Projeção mapeada de \"O Quebra-Nozes\" na fachada do Theatro Municipal|Theatro Municipal, Cinelândia|Diariamente, 18h45 às 21h45|GRÁTIS|até 27/12",
    "id": "f-36e714650d",
-   "entrou_em": "2026-11-25"
+   "entrou_em": "2026-11-25",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": {
@@ -1182,6 +1217,38 @@
    "trecho_fonte": "aberta de 2026-12-05 até 2027-03-06 | “Feitiço e Conspiração: Para Sonhar Outros Planos de Paz” no Solar | Solar, Rua do Senado, 48, Centro, Rio de Janeiro || coletiva que investiga as relações entre espiritualidade, resistência política e modos de vida em comunidade. A mostra reúne obras de cerca de 40 artistas de diferentes regiões e gerações",
    "id": "f-54b1c001c4",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Encerramento pelo Rio Show (as mostras do Paço vão até 28/2). Link: programa de exposições do Paço. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Fôlego, das irmãs Gabi e Alice Gelli",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Trinta obras inéditas das irmãs Gelli sobre saúde mental e hiperconectividade, com curadoria de Rafael Peixoto.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: E06|Exposições|Paço Imperial: \"Fôlego\", \"Duas geometrias\" e \"Impressões sobre a paisagem\"|Paço Imperial, Praça Quinze 48, Centro|Ter a dom e feriados 12h-18h|GRÁTIS|até 28/2 || ArtRio (agenda, ronda de 17/12): Paço Imperial | Fôlego, de Irmãs Gelli · Com curadoria de Rafael Peixoto, a exposição reúne 30 obras inéditas [...] Abertura: 12 de dezembro de 2026 [...] De terça a domingo e feriados, das 12h às 18h",
+   "id": "f-5b5fecc90d",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": {
@@ -1314,6 +1381,38 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-19",
+    "fim": "2027-08-27",
+    "horario": "Terça a sexta, 10h–18h; sábados, domingos e feriados, 11h–17h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Abre no sábado, 19/12, às 14h, no Centro Nacional de Folclore e Cultura Popular. Link: site do CNFCP. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Entre mares, rios e florestas: ofícios quilombolas no Pará e no Maranhão",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Museu de Folclore Edison Carneiro",
+   "endereco": "Rua do Catete, 179",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Fotografias e vídeos apresentam seis práticas tradicionais de comunidades quilombolas, como a coleta de açaí, a pesca artesanal e a mariscagem.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "http://www.cnfcp.gov.br/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: E03|Exposições|Entre mares, rios e florestas: ofícios quilombolas no Pará e no Maranhão|Centro Nacional de Folclore e Cultura Popular, Rua do Catete 179|Abre sáb às 14h; ter a sex 10h-18h; sáb, dom e feriados 11h-17h|GRÁTIS|até 27/8",
+   "id": "f-7d5623214c",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-08",
     "fim": null,
     "horario": "Quinta a domingo, 10h–18h (acesso às exposições até 17h30); fechado de 21/12 a 6/1"
@@ -1408,6 +1507,38 @@
    "trecho_fonte": "em cartaz na edição que termina em 2026-11-25 | aberta de 2026-11-03 até 2027-02-28 | “Pluralidades Insulares” no Museu de Arte do Rio | Museu de Arte do Rio, Praça Mauá, 5 - Centro, Rio de Janeiro | preço não informado | https://artequeacontece.com.br/evento/pluralidades-insulares-no-museu-de-arte-do-rio/ || O Museu de Arte do Rio (MAR) abre o seu espaço para a mostra “Pluralidades Insulares: arte latino-americana e caribenha da Coleção de arte do BID (Grupo Banco Interamericano de Desenvolvimento)” . O Brasil é o primeiro país a receber esta coleção de 115 obras de 28 países, originalmente abrigada na sede do Grupo BID em Washington",
    "id": "f-870b74aa68",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": {
+    "inicio": null,
+    "fim": "2026-12-19",
+    "horario": "Terça a sábado, 11h–17h (última entrada às 16h30)"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Data de abertura não informada. Acaba no sábado, 19/12. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Abolicionistas brasileiras",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Museu Nacional de Belas Artes",
+   "endereco": "Av. Rio Branco, 199",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Obras contemporâneas revisitam a trajetória de mulheres negras como Maria Firmina dos Reis e Anastácia, em diálogo com peças do acervo do museu. Últimos dias.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: E05|Exposições|Abolicionistas brasileiras|Museu Nacional de Belas Artes, Av. Rio Branco 199|Ter a sáb 11h-17h|GRÁTIS|acaba sábado (19) || Site do MNBA (ronda de 17/12): Museu Nacional de Belas Artes apresenta \"Abolicionistas Brasileiras\"",
+   "id": "f-8c7bf58153",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": {
@@ -1573,6 +1704,38 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Horário do Paço pelo Rio Show. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Impressões sobre a paisagem",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Coletiva de gravura com 25 artistas e o coletivo Batalhão das Gravadeiras, da xilogravura à serigrafia, em torno da paisagem. Curadoria de Ana Carla Soler.",
+   "fonte": "Arte que Acontece e Rio Show",
+   "link": "https://artequeacontece.com.br/evento/impressoes-sobre-a-paisagem-no-paco-imperial/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: E06|Exposições|Paço Imperial: \"Fôlego\", \"Duas geometrias\" e \"Impressões sobre a paisagem\"|Paço Imperial, Praça Quinze 48, Centro|Ter a dom e feriados 12h-18h|GRÁTIS|até 28/2 || Arte que Acontece: aberta de 2026-12-12 até 2027-02-28 | “Impressões sobre a paisagem”, no Paço Imperial | Paço Imperial, Praça Quinze de Novembro, 48 - Centro",
+   "id": "f-b8cc6b6289",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-26",
     "fim": "2027-01-06",
     "horario": "Terça a domingo, 10h–18h"
@@ -1733,6 +1896,39 @@
   },
   {
    "cartaz": {
+    "inicio": "2026-12-18",
+    "fim": "2027-03-19",
+    "horario": "Segunda a sexta, 10h–17h (última entrada às 16h30)"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Abre na sexta, 18/12. Link: site da Biblioteca Nacional. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Entre mundos: Brasil e Suécia, 200 anos de travessias",
+   "areas": [
+    "Artes Visuais",
+    "Livros & Debates"
+   ],
+   "tipo": "cartaz",
+   "local": "Fundação Biblioteca Nacional",
+   "endereco": "Av. Rio Branco, 219",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Mostra sobre os 200 anos de relações entre Brasil e Suécia, com mais de 80 itens: obras de arte, fotografias, livros e cartas inéditas trocadas entre as duas coroas.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://www.gov.br/bn/pt-br",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: E01|Exposições|Entre mundos: Brasil e Suécia, 200 anos de travessias|Biblioteca Nacional, Av. Rio Branco 219, Cinelândia|Seg a sex 10h-17h (última entrada 16h30)|GRÁTIS|até 19/3; abertura sexta (18)",
+   "id": "f-cafeca64dc",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-12-05",
     "fim": "2027-04-05",
     "horario": ""
@@ -1762,6 +1958,38 @@
    "trecho_fonte": "aberta de 2026-12-05 até 2027-04-05 | “Nos detalhes vivem as histórias”, de Agostinho Moura, no Museu Bispo do Rosario | Museu Bispo do Rosario, Estrada Rodrigues Caldas, 3400, Taquara || O Museu Bispo do Rosario abre “Nos detalhes vivem as histórias” , de Agostinho Moura, com curadoria de Napê Rocha. [...] Em suas pinturas, personagens aparecem em ambientes domésticos e situações de aparente quietude",
    "id": "f-cc455486de",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": {
+    "inicio": null,
+    "fim": "2027-02-28",
+    "horario": "Terça a domingo e feriados, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Data de abertura não informada. Link: programa de exposições do Paço. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Duas geometrias: Marcelo Valls e Zalinda Cartaxo",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Paço Imperial",
+   "endereco": "Praça XV de Novembro, 48",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Pinturas de Marcelo Valls e Zalinda Cartaxo reunidas no Paço Imperial.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: E06|Exposições|Paço Imperial: \"Fôlego\", \"Duas geometrias\" e \"Impressões sobre a paisagem\"|Paço Imperial, Praça Quinze 48, Centro|Ter a dom e feriados 12h-18h|GRÁTIS|até 28/2",
+   "id": "f-d530be5e23",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": {
@@ -2108,14 +2336,14 @@
      "hora": "15:00"
     }
    ],
-   "preco_texto": "",
+   "preco_texto": "R$ 60 (meia-entrada)",
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Preço e duração não informados no trecho coletado.",
+   "nota_redacao": "Preço e duração não informados no trecho coletado. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Fábrica Mágica de Natal",
    "areas": [
@@ -2129,9 +2357,10 @@
    "sinopse": "O teatro da EcoVilla vira uma fábrica de Natal com ambientes temáticos, enfeites para fazer, cartinhas ao Papai Noel, área para bebês e apresentação do Ballet Dalal Achcar.",
    "fonte": "Site da EcoVilla Ri Happy",
    "link": "https://ecovillarihappy.com.br/programacao/",
-   "trecho_fonte": "Fábrica Mágica de Natal || 17, 18, 19 e 20 de dezembro, às 15h || De 17 a 20 de dezembro, o Teatro EcoVilla Ri Happy convida crianças e adultos para viver uma experiência natalina replet [...] A programação também contará com uma apresentação especial do Ballet Dalal Achcar",
+   "trecho_fonte": "Fábrica Mágica de Natal || 17, 18, 19 e 20 de dezembro, às 15h || De 17 a 20 de dezembro, o Teatro EcoVilla Ri Happy convida crianças e adultos para viver uma experiência natalina replet [...] A programação também contará com uma apresentação especial do Ballet Dalal Achcar || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I06|Infantil/Eventos|A Fábrica Mágica de Natal|EcoVilla Ri Happy, Jardim Botânico|Qui a dom, das 15h às 19h|R$ 60 (meia)|Cia. de Ballet Dalal Achcar, Papai Noel, oficinas",
    "id": "f-556068237b",
-   "entrou_em": "2026-11-25"
+   "entrou_em": "2026-11-25",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -2614,14 +2843,14 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 50",
+   "preco_min": 50,
+   "preco_max": 50,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: Má Companhia De Teatro. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: Má Companhia De Teatro. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Dia de Jogo",
    "areas": [
@@ -2635,10 +2864,55 @@
    "sinopse": "\"Dia de Jogo\", com produção da Má Companhia de Teatro, em cartaz no Centro Cultural da Justiça Federal de 3 a 20 de dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/dia-de-jogo/3653851",
-   "trecho_fonte": "2026-12-03 19:00 até 2026-12-20 19:00 | Dia de Jogo | Centro Cultural Justiça Federal - CCJF, Avenida Rio Branco Centro | organizador: Má Companhia De Teatro | https://www.sympla.com.br/evento/dia-de-jogo/3653851 || Dias e horários (página do evento na Sympla, lida em 25/11/2026): em cartaz no Centro Cultural Justiça Federal de 03 a 20/12, de quinta a domingo, sempre às 19h.",
+   "trecho_fonte": "2026-12-03 19:00 até 2026-12-20 19:00 | Dia de Jogo | Centro Cultural Justiça Federal - CCJF, Avenida Rio Branco Centro | organizador: Má Companhia De Teatro | https://www.sympla.com.br/evento/dia-de-jogo/3653851 || Dias e horários (página do evento na Sympla, lida em 25/11/2026): em cartaz no Centro Cultural Justiça Federal de 03 a 20/12, de quinta a domingo, sempre às 19h. || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U05|Teatro (últimas)|Dia de jogo|CCJF, Centro|Qui a dom 19h|R$ 50|14 anos; até domingo",
    "id": "f-176da8f5f3",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dança (seção Teatro). Únicas apresentações. Link: página do espetáculo na Ingresso.com (mostrava data anterior em Nova Friburgo; confira as sessões do Rio). Número do endereço completado pela redação. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Em gira: ela encruzilhada",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Cacilda Becker",
+   "endereco": "Rua do Catete, 338",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "A coreógrafa e passista do Salgueiro Iara Cassano junta dança, teatro e música para questionar a hipersexualização do corpo da mulher negra no carnaval. Direção de Cátia Costa.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://www.ingresso.com/espetaculos/em-gira-ele-encruzilhada",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T09|Teatro/Dança|Em gira: ela encruzilhada|Teatro Cacilda Becker, Catete|Qui a sáb 19h; dom 18h|R$ 40|únicas apresentações; Iara Cassano || Ingresso.com: Em Gira: Ela Encruzilhada [...] Sob a direção de Cátia Costa [...] a passista Iara Cassano",
+   "id": "f-1809377b11",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -2734,14 +3008,14 @@
      "hora": "17:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026) e página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026) e página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "O Sonho de Ícaro",
    "areas": [
@@ -2755,10 +3029,10 @@
    "sinopse": "\"O Sonho de Ícaro\" em cartaz no Teatro Firjan SESI Centro até 20 de dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/128513",
-   "trecho_fonte": "2026-11-19 19:00 até 2026-12-20 17:00 | O SONHO DE ÍCARO | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1 | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/128513 || Dias e horários (calendário oficial da Riotur (ronda de 25/11/2026) e página de ingressos da Sympla (Bileto), lida em 25/11/2026): Riotur: Quinta e sexta, às 19h; sábado e domingo, às 17h (Sessão extra no dia 19 de dezembro, às 15h; não haverá apresentação em 27 de novembro.) · Sympla: 26 de Novembro a 20 de Dezembro",
+   "trecho_fonte": "2026-11-19 19:00 até 2026-12-20 17:00 | O SONHO DE ÍCARO | Teatro Firjan SESI CENTRO ., Avenida Graça Aranha,, 1 | organizador: SERVIÇO SOCIAL DA INDÚSTRIA – SESIRJ | https://bileto.sympla.com.br/event/128513 || Dias e horários (calendário oficial da Riotur (ronda de 25/11/2026) e página de ingressos da Sympla (Bileto), lida em 25/11/2026): Riotur: Quinta e sexta, às 19h; sábado e domingo, às 17h (Sessão extra no dia 19 de dezembro, às 15h; não haverá apresentação em 27 de novembro.) · Sympla: 26 de Novembro a 20 de Dezembro || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T05|Teatro|O sonho de Ícaro|Teatro Firjan SESI Centro|Qui e sex 19h; sáb e dom 17h|R$ 40|16 anos; até domingo; Diogo Vilela",
    "id": "f-38ba6a7f25",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -2809,14 +3083,14 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Hienas: Uma Comédia Tóxica",
    "areas": [
@@ -2830,10 +3104,10 @@
    "sinopse": "\"Hienas: Uma Comédia Tóxica\" em cartaz no Teatro Correios Léa Garcia, no Centro, de 10 a 19 de dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/130046",
-   "trecho_fonte": "2026-12-10 19:00 até 2026-12-19 19:00 | HIENAS: Uma comédia tóxica | Teatro Correios Léa Garcia, Rua Visconde de Itaboraí,20 | organizador: MUNICIPIO DE RIO DE JANEIRO - Teatro Correios Léa Garcia | https://bileto.sympla.com.br/event/130046 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 10 a 19 de Dezembro · Quinta, Sexta e Sábado às 19h00",
+   "trecho_fonte": "2026-12-10 19:00 até 2026-12-19 19:00 | HIENAS: Uma comédia tóxica | Teatro Correios Léa Garcia, Rua Visconde de Itaboraí,20 | organizador: MUNICIPIO DE RIO DE JANEIRO - Teatro Correios Léa Garcia | https://bileto.sympla.com.br/event/130046 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 10 a 19 de Dezembro · Quinta, Sexta e Sábado às 19h00 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U08|Teatro (últimas)|Hienas — Uma comédia tóxica|Teatro Correios Léa Garcia, Centro|Qui a sáb 19h|R$ 40|16 anos; até sábado",
    "id": "f-4e91eb3d3d",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -2980,14 +3254,14 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Os Lobos 60 Anos",
    "areas": [
@@ -3001,9 +3275,10 @@
    "sinopse": "Os Lobos celebram 60 anos na série Quinta Homenagem do Centro da Música Carioca, na Tijuca.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/130333",
-   "trecho_fonte": "2026-12-17 19:00 até 2026-12-17 19:00 | Quinta Homenagem apresenta Os Lobos 60 Anos | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola | https://bileto.sympla.com.br/event/130333",
+   "trecho_fonte": "2026-12-17 19:00 até 2026-12-17 19:00 | Quinta Homenagem apresenta Os Lobos 60 Anos | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola | https://bileto.sympla.com.br/event/130333 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M25|Música|Os Lobos (60 anos)|Centro da Música Carioca Artur da Távola, Tijuca|Qui 19h|R$ 60|",
    "id": "f-a5beeec037",
-   "entrou_em": "2026-11-22"
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -3103,14 +3378,14 @@
      "hora": "18:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 19h, a 20/12); dias presumidos de quinta a domingo, 19h. Gênero não informado; Teatro presumido pelo espaço. Organização independente. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 19h, a 20/12); dias presumidos de quinta a domingo, 19h. Gênero não informado; Teatro presumido pelo espaço. Organização independente. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Lisa, Lesa & Louca",
    "areas": [
@@ -3124,10 +3399,10 @@
    "sinopse": "\"Lisa, Lesa & Louca\" em temporada no Teatro Dulcina, de 4 a 20 de dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/lisa-lesa-louca/3658926",
-   "trecho_fonte": "2026-12-04 19:00 até 2026-12-20 20:15 | LISA, LESA & LOUCA | Teatro Dulcina, Rua Alcindo Guanabara CENTRO | organizador: Crazú | https://www.sympla.com.br/evento/lisa-lesa-louca/3658926 || Dias e horários (página do evento na Sympla, lida em 25/11/2026): de 4 a 20 de dezembro de 2026. As apresentações acontecem às quintas, sextas e aos sábados, às 19h, e aos domingos, às 18h.",
+   "trecho_fonte": "2026-12-04 19:00 até 2026-12-20 20:15 | LISA, LESA & LOUCA | Teatro Dulcina, Rua Alcindo Guanabara CENTRO | organizador: Crazú | https://www.sympla.com.br/evento/lisa-lesa-louca/3658926 || Dias e horários (página do evento na Sympla, lida em 25/11/2026): de 4 a 20 de dezembro de 2026. As apresentações acontecem às quintas, sextas e aos sábados, às 19h, e aos domingos, às 18h. || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U10|Teatro (últimas)|Lisa, lesa & louca|Teatro Dulcina, Centro|Qui a sáb 19h; dom 18h|R$ 40|14 anos; até domingo",
    "id": "f-ce2b9d48cf",
    "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -3208,18 +3483,18 @@
     },
     {
      "data": "2026-12-20",
-     "hora": "19:00"
+     "hora": "18:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 18h como fim no dia 20 (talvez o horário de domingo). Organizador: Tamires Nascimento Produções. Gênero não informado; Teatro presumido pelo espaço.",
-   "aviso": "dias",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 18h como fim no dia 20 (talvez o horário de domingo). Organizador: Tamires Nascimento Produções. Gênero não informado; Teatro presumido pelo espaço. Dias confirmados pelo Rio Show de 17/12 (qui a sáb 19h, dom 18h); aviso de dias retirado.",
+   "aviso": "",
    "titulo": "O Nariz",
    "areas": [
     "Teatro"
@@ -3232,9 +3507,10 @@
    "sinopse": "\"O Nariz\" no Teatro Glauce Rocha, da Funarte, no Centro, de 10 a 20 de dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/o-nariz/3666916",
-   "trecho_fonte": "2026-12-10 19:00 até 2026-12-20 18:00 | O NARIZ | Teatro Glauce Rocha - Funarte, Avenida Rio Branco  | organizador: Tamires Nascimento Produções LTDA | https://www.sympla.com.br/evento/o-nariz/3666916",
+   "trecho_fonte": "2026-12-10 19:00 até 2026-12-20 18:00 | O NARIZ | Teatro Glauce Rocha - Funarte, Avenida Rio Branco  | organizador: Tamires Nascimento Produções LTDA | https://www.sympla.com.br/evento/o-nariz/3666916 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T01|Teatro|O nariz|Teatro Glauce Rocha, Centro|Qui a sáb 19h; dom 18h|R$ 40|Livre; até domingo; texto e atuação Luiz Paulo Barreto, direção Livs",
    "id": "f-fd2a4cbafe",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -3249,7 +3525,23 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "14:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "19:30"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:30"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "17:00"
     },
     {
      "data": "2026-12-20",
@@ -3288,14 +3580,14 @@
      "hora": "19:30"
     }
    ],
-   "preco_texto": "",
+   "preco_texto": "R$ 35 (meia-entrada)",
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1).",
    "aviso": "dias",
    "titulo": "Patati Patatá Circo Show",
    "areas": [
@@ -3310,9 +3602,10 @@
    "sinopse": "Patati Patatá Circo Show no estacionamento do Carrefour Barra, na Avenida das Américas, na Barra da Tijuca, de 4 de dezembro a 10 de janeiro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/129506",
-   "trecho_fonte": "2026-12-04 19:30 até 2027-01-10 19:30 | Patati Patatá Circo Show - Barra da Tijuca | Estacionamento do Carrefour Barra, Av. das Américas, 5150  | organizador: Igor Farias atividades circenses | https://bileto.sympla.com.br/event/129506",
+   "trecho_fonte": "2026-12-04 19:30 até 2027-01-10 19:30 | Patati Patatá Circo Show - Barra da Tijuca | Estacionamento do Carrefour Barra, Av. das Américas, 5150  | organizador: Igor Farias atividades circenses | https://bileto.sympla.com.br/event/129506 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I04|Infantil/Teatro|Patati Patatá Circo Show|Carrefour Barra, Av. das Américas 5.150, Barra|Sex 19h30; sáb e dom 14h30, 17h e 19h30|R$ 35 (meia)|Até domingo",
    "id": "f-44d3abbad6",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -3322,14 +3615,14 @@
      "hora": "19:30"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 104 (com 1 kg de alimento) a R$ 170",
+   "preco_min": 104,
+   "preco_max": 170,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Vidal Assis: Emílio Santiago – 80 anos",
    "areas": [
@@ -3343,9 +3636,10 @@
    "sinopse": "Vidal Assis faz o show \"Emílio Santiago – 80 anos\", com participações de Theo Bial e Antônio Baldini.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/129320",
-   "trecho_fonte": "2026-12-17 19:30 até 2026-12-17 19:30 | VIDAL ASSIS NO SHOW “EMÍLIO SANTIAGO – 80 ANOS”  PARTICIPAÇÕES ESPECIAIS DE THEO BIAL E ANTÔNIO BALDINI | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/129320",
+   "trecho_fonte": "2026-12-17 19:30 até 2026-12-17 19:30 | VIDAL ASSIS NO SHOW “EMÍLIO SANTIAGO – 80 ANOS”  PARTICIPAÇÕES ESPECIAIS DE THEO BIAL E ANTÔNIO BALDINI | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/129320 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M36|Música|Tributo a Emílio Santiago 80 anos (Vidal Assis)|Teatro Rival Petrobras, Cinelândia|Qui 19h30|De R$ 104 (com 1kg de alimento) a R$ 170|",
    "id": "f-9b0ed0ac57",
-   "entrou_em": "2026-11-23"
+   "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-12-17"
   },
   {
    "titulo": "Adorável Face de Andronieva Petrosa",
@@ -3412,14 +3706,14 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte dá só o período (3/12, 20h, a 20/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). A fonte dá só o período (3/12, 20h, a 20/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Baby Rei",
    "areas": [
@@ -3433,10 +3727,47 @@
    "sinopse": "\"Baby Rei\" em temporada no Teatro Municipal Ipanema Rubens Corrêa, de 3 a 20 de dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/130588",
-   "trecho_fonte": "2026-12-03 20:00 até 2026-12-20 19:00 | Baby Rei | Teatro Municipal Ipanema Rubens Corrêa, Rua Prudente de Morais, 824  | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO IPANEMA | https://bileto.sympla.com.br/event/130588 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 3 a 20 de Dezembro · Quinta, Sexta e Sábado às 20h00, Domingo às 19h00",
+   "trecho_fonte": "2026-12-03 20:00 até 2026-12-20 19:00 | Baby Rei | Teatro Municipal Ipanema Rubens Corrêa, Rua Prudente de Morais, 824  | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO IPANEMA | https://bileto.sympla.com.br/event/130588 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 3 a 20 de Dezembro · Quinta, Sexta e Sábado às 20h00, Domingo às 19h00 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U01|Teatro (últimas)|Baby Rei|Teatro Municipal Ipanema Rubens Corrêa|Qui a sáb 20h; dom 19h|R$ 60|14 anos; até domingo",
    "id": "f-4282152e9c",
    "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 40 (inteira) e R$ 20 (meia)",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Últimas apresentações. Link: matéria de imprensa com o serviço (não achamos página do teatro). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Um instante",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Gláucio Gill",
+   "endereco": "Praça Cardeal Arcoverde, s/nº",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Montagem do grupo T.E.M.P.O., de Rio das Ostras, que parte de um encontro inesperado numa padaria para pensar a memória e o tempo. Direção de Ritcheli Santana.",
+   "fonte": "Sopa Cultural (imprensa) e Rio Show",
+   "link": "https://sopacultural.com/espetaculo-um-instante-se-apresenta-no-teatro-glaucio-gill-percorrendo-as-diferentes-camadas-do-tempo-para-refletir-sobre-encontro-memoria-e-relacoes-humanas/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U09|Teatro (últimas)|Um instante|Teatro Gláucio Gill, Copacabana|Qui e sex 20h|R$ 40|12 anos; até sexta; grupo T.E.M.P.O. || Sopa Cultural: temporada de 3 a 18 de dezembro [...] sessões às quintas e sextas-feiras, às 20h. Ingressos R$ 40,00 (inteira) e R$ 20,00 (meia-entrada).",
+   "id": "f-4d89d388cb",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -3459,6 +3790,10 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "15:00"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "19:00"
     }
    ],
@@ -3469,7 +3804,7 @@
    "classificacao": "12 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026)). Correção de 14/12: a Uhuu dá a última sessão em 20/12, às 19h (substitui a das 18h, que vinha da Riotur). Sem preço mínimo: o menor valor da Uhuu pode ser meia.",
+   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. Dias e horários conferidos em 25/11/2026 (calendário oficial da Riotur (ronda de 25/11/2026)). Correção de 14/12: a Uhuu dá a última sessão em 20/12, às 19h (substitui a das 18h, que vinha da Riotur). Sem preço mínimo: o menor valor da Uhuu pode ser meia. Sessão de 20/12 às 15h acrescentada pelo Rio Show.",
    "aviso": "",
    "titulo": "Djavan – O Musical: Vidas pra contar",
    "areas": [
@@ -3484,10 +3819,10 @@
    "sinopse": "Musical sobre a trajetória de Djavan, interpretado por Raphael Elias (que alterna o papel com Eduardo Louzada), que volta ao Rio para sessões em dezembro. O cantor não está no elenco.",
    "fonte": "Uhuu (extração do Todos os Rios)",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/djavan-o-musical-vidas-pra-contar-16896",
-   "trecho_fonte": "2026-12-05 21:00 até 2026-12-20 19:00 | Djavan - O Musical: Vidas pra contar | Teatro Claro MAIS RJ | Show | de R$ 25,00 a R$ 280,00 (o menor pode ser meia) | classificação: 12 Anos | TEMPORADA: a listagem só dá a primeira e a última apresentação || TEMPORADA: a listagem só dá a primeira e a última apresentação || O cantor Djavan não integra o elenco deste espetáculo. O personagem é interpretado por Raphael Elias || Dias e horários (calendário oficial da Riotur (ronda de 25/11/2026)): Horários: Quintas e sextas-feiras, às 20h; Sábados, às 16h e 20h; Domingos, às 18h || Uhuu (ronda de 13/12): 2026-12-17 20:00 até 2026-12-20 19:00 | Djavan - O Musical: Vidas pra contar | Teatro Claro MAIS RJ",
+   "trecho_fonte": "2026-12-05 21:00 até 2026-12-20 19:00 | Djavan - O Musical: Vidas pra contar | Teatro Claro MAIS RJ | Show | de R$ 25,00 a R$ 280,00 (o menor pode ser meia) | classificação: 12 Anos | TEMPORADA: a listagem só dá a primeira e a última apresentação || TEMPORADA: a listagem só dá a primeira e a última apresentação || O cantor Djavan não integra o elenco deste espetáculo. O personagem é interpretado por Raphael Elias || Dias e horários (calendário oficial da Riotur (ronda de 25/11/2026)): Horários: Quintas e sextas-feiras, às 20h; Sábados, às 16h e 20h; Domingos, às 18h || Uhuu (ronda de 13/12): 2026-12-17 20:00 até 2026-12-20 19:00 | Djavan - O Musical: Vidas pra contar | Teatro Claro MAIS RJ || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U06|Teatro (últimas)|Djavan — O musical: vidas pra contar|Teatro Claro Mais, Copacabana|Qui e sex 20h; sáb 16h e 20h; dom 15h e 19h|De R$ 50 a R$ 280|12 anos; até domingo",
    "id": "f-50b9a79c90",
    "entrou_em": "2026-11-25",
-   "atualizado_em": "2026-12-14"
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -3633,27 +3968,27 @@
      "hora": "20:00"
     },
     {
-     "data": "2026-12-18",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:00"
-    },
-    {
      "data": "2026-12-20",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.",
-   "aviso": "dias",
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base. Dias corrigidos pelo Rio Show (qui e dom a ter, 20h; a Sympla vai até 22/12); sexta e sábado eram presumidos.",
+   "aviso": "",
    "tipo": "evento",
    "fonte": "Sympla (extração do Todos os Rios)",
    "titulo": "Vestido de Noiva – A Genealogia do Ódio",
@@ -3666,9 +4001,10 @@
    "regiao": "Zona Norte",
    "sinopse": "O espetáculo \"Vestido de Noiva – A Genealogia do Ódio\" faz temporada curta no Teatro Henriqueta Brieba, na Tijuca, até 22 de dezembro.",
    "link": "https://www.sympla.com.br/evento/vestido-de-noiva-a-genealogia-do-odio/3677000",
-   "trecho_fonte": "2026-12-17 20:00 até 2026-12-22 20:00 | Vestido de Noiva - A Genealogia do Ódio | Teatro Henriqueta Brieba, Rua Conde de Bonfim Tijuca | organizador: LaborArte Produções",
+   "trecho_fonte": "2026-12-17 20:00 até 2026-12-22 20:00 | Vestido de Noiva - A Genealogia do Ódio | Teatro Henriqueta Brieba, Rua Conde de Bonfim Tijuca | organizador: LaborArte Produções || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T07|Teatro|Vestido de noiva — A genealogia do ódio|Teatro Henriqueta Brieba, Tijuca Tênis Clube|Qui e dom a ter, 20h|R$ 60|16 anos; únicas apresentações; Grupo Ânima",
    "id": "f-8a5175284c",
-   "entrou_em": "2026-12-07"
+   "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -3709,6 +4045,39 @@
     {
      "data": "2026-12-17",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55 (na Sympla)",
+   "preco_min": 55,
+   "preco_max": 55,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Rio Show dá a partir de R$ 110; o menor preço da Sympla pode ser meia.",
+   "aviso": "",
+   "titulo": "Bruno de Lorenzo: recital de piano solo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Acaso Cultural",
+   "endereco": "Rua Vicente de Sousa, 16",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "O pianista toca um recital solo com obras de Villa-Lobos, Chopin e outros.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130499",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M05|Música|Bruno de Lorenzo (recital de piano)|Acaso Cultural, Botafogo|Qui 20h|A partir de R$ 110| || 2026-12-17 20:00 | Bruno de Lorenzo – Recital de piano solo | https://bileto.sympla.com.br/event/130499 | a partir de R$ 55,00",
+   "id": "f-989c57654c",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
     },
     {
      "data": "2026-12-18",
@@ -3723,14 +4092,14 @@
      "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 100",
+   "preco_min": 100,
+   "preco_max": 100,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "O que Meu Peito Carrega Sobre Mim",
    "areas": [
@@ -3744,10 +4113,10 @@
    "sinopse": "\"O que Meu Peito Carrega Sobre Mim\" em cartaz no Teatro Poeira, em Botafogo, até 20 de dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/129151",
-   "trecho_fonte": "2026-11-14 20:00 até 2026-12-20 19:00 | O que meu peito carrega sobre mim - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104 | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/129151 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 26 de Novembro a 20 de Dezembro · Quinta, Sexta e Sábado às 20h00, Domingo às 19h00",
+   "trecho_fonte": "2026-11-14 20:00 até 2026-12-20 19:00 | O que meu peito carrega sobre mim - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104 | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/129151 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 26 de Novembro a 20 de Dezembro · Quinta, Sexta e Sábado às 20h00, Domingo às 19h00 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T03|Teatro|O que meu peito carrega sobre mim|Teatro Poeira, Botafogo|Qui a sáb 20h; dom 18h|R$ 100|até domingo; Luiza Mariani, direção Bia Lessa",
    "id": "f-b6ff10b271",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -3793,6 +4162,39 @@
     {
      "data": "2026-12-17",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Apresentação única. A fonte não dá o endereço do espaço. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Toda calúnia será bendita",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Espaço das Artes – Os Ciclomáticos",
+   "endereco": "Centro (endereço não informado pela fonte)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "A cia. Os Ciclomáticos mistura humor, tragédia e música, a partir do universo de Nelson Rodrigues, para tratar de desejo, culpa e preconceito. Texto e direção de Ribamar Ribeiro.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T06|Teatro|Toda calúnia será bendita|Espaço das Artes – Os Ciclomáticos, Centro|Qui, às 20h|GRÁTIS|14 anos; única apresentação",
+   "id": "f-e1a2f6dbb0",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "20:00"
     },
     {
      "data": "2026-12-18",
@@ -3823,51 +4225,6 @@
    "trecho_fonte": "2026-12-17 20:00 | Orquestra Sinfônica Brasileira | Cidade das Artes Grande Sala (1238 lugares) e Teatro de Câmara (439 lugares) — Av. das Américas, 5300 – Barra da Tijuca – Tel. (21) 3325-0102. Ingressos: Tel. (21) 4003-2051 – https://www.sympla.com.br/ - http://cidadedasartes.rio.rj.gov.br/. | ingressos: R$ 30 a R$ 60. [...] programa segundo a revista: Série Mundo – Alemanha. Integração OSB e OSB Jovem. Encerramento da temporada. Marcelo Lehninger – regente. Programa: Brahms – Abertura Festival Acadêmico op. 80; Radamés Gnattali – Brasiliana nº 3; e R. Strauss – O cavaleiro da rosa: Suíte. || 2026-12-18 20:00 | Orquestra Sinfônica Brasileira | Cidade das Artes Grande Sala (1238 lugares) e Teatro de Câmara (439 lugares) — Av. das Américas, 5300 – Barra da Tijuca – Tel. (21) 3325-0102. Ingressos: Tel. (21) 4003-2051 – https://www.sympla.com.br/ - http://cidadedasartes.rio.rj.gov.br/. | ingressos: R$ 30 a R$ 60.",
    "id": "f-f043ec01d6",
    "entrou_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-17",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Dias presumidos (temporada sem os dias): quinta a sábado às 20h, hora de início da temporada, e domingo às 18h, hora do fim dela em 20/12. Nenhuma outra fonte da ronda traz os dias. Organizador: órgão público (Município do Rio). Preço não informado.",
-   "aviso": "dias",
-   "tipo": "evento",
-   "titulo": "Onde Estão as Pessoas que Você Amou?",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Teatro Municipal Café Pequeno",
-   "endereco": "Av. Ataulfo de Paiva, 269",
-   "bairro": "Leblon",
-   "regiao": "Zona Sul",
-   "sinopse": "Peça em temporada no Teatro Municipal Café Pequeno, no Leblon, de 4 a 20 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/130948",
-   "trecho_fonte": "2026-12-04 20:00 até 2026-12-20 18:00 | Onde estão as pessoas que você amou? | Teatro Municipal Café Pequeno, Av. Ataulfo de Paiva, 269 | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO CAFÉ PEQUENO | https://bileto.sympla.com.br/event/130948",
-   "id": "f-f0cb92de2c",
-   "entrou_em": "2026-11-29"
   },
   {
    "cartaz": null,
@@ -4046,6 +4403,44 @@
      "hora": "10:00"
     }
    ],
+   "preco_texto": "Grátis (retirada de ingresso no site do CEAP)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Das 10h às 22h nos dois dias. Nome completo do CEAP pela redação. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Mostra Cultural Ubuntu Carioca",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "CEAP – Centro de Articulação de Populações Marginalizadas",
+   "endereco": "Rua Souza e Silva, 112",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "O CEAP celebra a cultura negra na Pequena África com a Feira Afro Valonguinho (sexta, 15h às 22h), shows de Serjão Loroza (sexta, 19h) e do Olodum (sábado, 20h) e mostra cultural.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V06|Eventos|Mostra Cultural Ubuntu Carioca (CEAP)|Rua Souza e Silva 112, Pequena África|Sex e sáb 10h-22h; Feira Afro Valonguinho sex 15h-22h; Serjão Loroza sex 19h; Olodum sáb 20h|GRÁTIS, retirada no site do CEAP|",
+   "id": "f-2f3648ead1",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "10:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": 0,
    "preco_max": 0,
@@ -4069,6 +4464,81 @@
    "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
    "link": "https://cultura.prefeitura.rio/agendacultural/",
    "id": "f-f051f01c8e",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis (mediante inscrição; até 30 pessoas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link: site do teatro (inscrição). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Visita teatralizada ao Teatro TotalEnergies",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro TotalEnergies",
+   "endereco": "Rua do Russel, 804",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Passeio teatralizado pelo prédio projetado por Oscar Niemeyer, com curiosidades da história do edifício.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://teatrototalenergies.com.br",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V09|Eventos|Visita Teatralizada ao Teatro TotalEnergies|Rua do Russel 804, Glória|Sex, às 12h|GRÁTIS, mediante inscrição, até 30 pessoas|",
+   "id": "f-b8e5b28bc7",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "12:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "12:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Natal na Praça",
+   "areas": [
+    "Festas & Feiras",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Praça Saens Peña",
+   "endereco": "Praça Saens Peña",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Feira gastronômica, música, atividades para crianças e atrações de Natal na Praça Saens Peña. Das 12h às 22h.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V11|Eventos/Natal|Natal na Praça|Praça Saens Peña, Tijuca|Sex, sáb e dom, 12h às 22h|GRÁTIS|",
+   "id": "f-ba6a9388af",
    "entrou_em": "2026-12-17"
   },
   {
@@ -4616,6 +5086,47 @@
     {
      "data": "2026-12-18",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "De R$ 10 (balcão simples) a R$ 20 (plateia e balcão nobre)",
+   "preco_min": 10,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dança (seção Teatro). Endereço do teatro completado pela redação. Até domingo, 20/12. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "As canções que você dançou pra mim",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Municipal João Caetano",
+   "endereco": "Praça Tiradentes, s/nº",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "A Focus Cia. de Dança comemora 15 anos do espetáculo coreografado por Alex Neoral sobre mixagens de 72 canções de Roberto Carlos.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T08|Teatro/Dança|As canções que você dançou pra mim|Teatro Municipal João Caetano, Centro|Sex 19h; sáb e dom 17h|De R$ 10 a R$ 20|Livre; até domingo; Focus Cia. de Dança",
+   "id": "f-013cbe91e7",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "",
@@ -4888,6 +5399,47 @@
     {
      "data": "2026-12-18",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Últimas apresentações (até domingo, 20/12). Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Cachorro manco",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Casa de Cultura Laura Alvim",
+   "endereco": "Av. Vieira Souto, 176",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "A Cia. Perversos Carismáticos parte de contos de Álvaro Figueiredo para mostrar contradições do Rio pelos olhos de um cachorro de rua. Direção de Henrique Manoel Pinho.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U03|Teatro (últimas)|Cachorro manco|Casa de Cultura Laura Alvim, Ipanema|Sex e sáb 19h; dom 18h|R$ 60|16 anos; até domingo",
+   "id": "f-5629445b1e",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 38,99 (na Sympla)",
@@ -4981,6 +5533,40 @@
    "trecho_fonte": "2026-12-18 19:00 | Sambotica na Capiberibe - Último do Ano! | Centro Cultural Capiberibe 27 · Santo Cristo | Samba | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/sambotica-na-capiberibe-ultimo-do-ano | endereço: Rua Capiberibe, 27 | organizador: CENTRO CULTUTAL CAPIBERIBE 27 | atrações: Sambotica",
    "id": "f-6a76f9ccfd",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Bloco dos Inconfidentes convida Tá no Batuque",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Banca do André",
+   "endereco": "Cinelândia",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Os dois blocos se juntam num esquenta para o Carnaval.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V03|Eventos|Bloco dos Inconfidentes convida Tá no Batuque|Banca do André, Cinelândia|Sex, às 19h|(sem preço)|",
+   "id": "f-836e0db858",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -5263,14 +5849,14 @@
      "hora": "19:30"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 112 (com 1 kg de alimento) a R$ 170",
+   "preco_min": 112,
+   "preco_max": 170,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Thalita Pertuzatti em Whitney Forever",
    "areas": [
@@ -5284,9 +5870,10 @@
    "sinopse": "Thalita Pertuzatti apresenta \"Whitney Forever\" no Teatro Rival.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/126962",
-   "trecho_fonte": "2026-12-18 19:30 até 2026-12-18 19:30 | THALITA PERTUZATTI EM “WHITNEY FOREVER” | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/126962",
+   "trecho_fonte": "2026-12-18 19:30 até 2026-12-18 19:30 | THALITA PERTUZATTI EM “WHITNEY FOREVER” | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/126962 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M34|Música|Thalita Pertuzatti (homenagem a Whitney Houston)|Teatro Rival Petrobras, Cinelândia|Sex 19h30|De R$ 112 (com 1kg de alimento) a R$ 170|",
    "id": "f-7d9e2adb78",
-   "entrou_em": "2026-11-23"
+   "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -5296,14 +5883,14 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 140 a R$ 260",
+   "preco_min": 140,
+   "preco_max": 260,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.",
+   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda).  Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Lenine",
    "areas": [
@@ -5317,9 +5904,10 @@
    "sinopse": "Show de Lenine na Brava Arena, no Jockey Club, na Gávea.",
    "fonte": "Riotur (Calendário Oficial)",
    "link": "https://riotur.rio/evento-calendario/lenine-na-brava-arena-jockey/",
-   "trecho_fonte": "Horário: 20h Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Lagoa",
+   "trecho_fonte": "Horário: 20h Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Lagoa || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: B09|Brava Arena (box \"Onde\")|Show da Brava Arena na sexta (Lenine, segundo o site da casa: \"18 dez 2026 Lenine – Turnê Eita\")|Brava Arena Jockey, Praça Santos Dumont 31, Gávea|Sex, às 18h (show às 20h)|De R$ 140 a R$ 260|16 anos",
    "id": "f-0267941c28",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -5383,14 +5971,14 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 168,42",
+   "preco_min": 168.42,
+   "preco_max": 168.42,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Riotur tem o show na ronda (a Sympla, onde o teatro vende, veio vazia nesta ronda). Data pela Riotur (18/12). A fonte não informa preço nem classificação.",
+   "nota_redacao": "Só a Riotur tem o show na ronda (a Sympla, onde o teatro vende, veio vazia nesta ronda). Data pela Riotur (18/12). A fonte não informa preço nem classificação. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "tipo": "evento",
    "titulo": "Luau Indoor, com Lobão",
@@ -5404,9 +5992,10 @@
    "sinopse": "Lobão apresenta o \"Luau Indoor\" no Teatro Clara Nunes, na Gávea.",
    "fonte": "Riotur (Calendário Oficial)",
    "link": "https://riotur.rio/evento-calendario/luau-indoor-com-lobao-no-teatro-clara-nunes/",
-   "trecho_fonte": "Luau Indoor, com Lobão, no Teatro Clara Nunes [...] Serviço Horário : 20H Local : Teatro Clara Nunes Endereço : Rua Marquês de São Vicente,52 LJ 370 – Gávea",
+   "trecho_fonte": "Luau Indoor, com Lobão, no Teatro Clara Nunes [...] Serviço Horário : 20H Local : Teatro Clara Nunes Endereço : Rua Marquês de São Vicente,52 LJ 370 – Gávea || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M16|Música|Lobão: \"Luau indoor\"|Teatro Clara Nunes, Shopping da Gávea|Sex 20h|A partir de R$ 168,42|",
    "id": "f-179d4ac6a4",
-   "entrou_em": "2026-12-10"
+   "entrou_em": "2026-12-10",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -5581,14 +6170,14 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 90",
+   "preco_min": 90,
+   "preco_max": 90,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Achado pelo AllEvents; fatos confirmados na Sympla (venda oficial, organizador: a própria banda Azul Limão). A listagem da Sympla não informa preço nem classificação. Endereço igual ao da outra ficha do Audio Rebel na base. A fonte não diz o que são \"Vingança\" e \"Signo de Taurus\"; ficaram entre aspas, como no título.",
+   "nota_redacao": "Achado pelo AllEvents; fatos confirmados na Sympla (venda oficial, organizador: a própria banda Azul Limão). A listagem da Sympla não informa preço nem classificação. Endereço igual ao da outra ficha do Audio Rebel na base. A fonte não diz o que são \"Vingança\" e \"Signo de Taurus\"; ficaram entre aspas, como no título. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Azul Limão e Taurus: 40 anos de \"Vingança\" e \"Signo de Taurus\"",
    "areas": [
@@ -5602,9 +6191,10 @@
    "sinopse": "As bandas Azul Limão e Taurus dividem a noite no Audio Rebel, em Botafogo, num show anunciado como celebração dos 40 anos de \"Vingança\" e \"Signo de Taurus\".",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/azul-limao-e-taurus-40-anos-de-vinganca-e-signo-de-taurus-no-audio-rebel/3601313",
-   "trecho_fonte": "2026-12-18 20:00 até 2026-12-18 22:30 | Azul Limão e Taurus - 40 anos de Vingança e Signo de Taurus no Audio Rebel | Audio Rebel, Rua Visconde de Silva Botafogo | organizador: Azul Limão",
+   "trecho_fonte": "2026-12-18 20:00 até 2026-12-18 22:30 | Azul Limão e Taurus - 40 anos de Vingança e Signo de Taurus no Audio Rebel | Audio Rebel, Rua Visconde de Silva Botafogo | organizador: Azul Limão || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M02|Música|Azul Limão e Taurus|Audio Rebel, Botafogo|Sex 20h|R$ 90|",
    "id": "f-5cf3c97343",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -5812,14 +6402,14 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação.",
+   "nota_redacao": "Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "tipo": "evento",
    "titulo": "Berlin Kabarett, da Companhia Ensaio Aberto",
@@ -5833,9 +6423,10 @@
    "fonte": "Sympla (extração do Todos os Rios)",
    "sinopse": "A Companhia Ensaio Aberto apresenta \"Berlin Kabarett\" no Armazém da Utopia, na Gamboa, de sexta a domingo, às 20h.",
    "link": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426",
-   "trecho_fonte": "2026-12-04 20:00 até 2026-12-04 21:30 | ESGOTADO - Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 04 de dezembro | Armazém da Utopia, Avenida Rodrigues Alves Gambôa | organizador: ARMAZÉM DA UTOPIA || [...] 2027-01-29 20:00 até 2027-01-29 21:30 | Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 29 de janeiro",
+   "trecho_fonte": "2026-12-04 20:00 até 2026-12-04 21:30 | ESGOTADO - Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 04 de dezembro | Armazém da Utopia, Avenida Rodrigues Alves Gambôa | organizador: ARMAZÉM DA UTOPIA || [...] 2027-01-29 20:00 até 2027-01-29 21:30 | Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 29 de janeiro || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U02|Teatro (últimas)|Berlin kabarett|Armazém da Utopia, Boulevard Olímpico|Sex a dom 20h|R$ 60|16 anos; até domingo; Cia. Ensaio Aberto",
    "id": "f-b954da38f8",
-   "entrou_em": "2026-11-30"
+   "entrou_em": "2026-11-30",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -5878,14 +6469,14 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 30, com 1 kg de alimento",
+   "preco_min": 30,
+   "preco_max": 30,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-mariroots-so-pedrada/). Nenhuma das duas dá preço nem classificação na ronda.",
+   "nota_redacao": "Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-mariroots-so-pedrada/). Nenhuma das duas dá preço nem classificação na ronda. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Mariroots: Só Pedrada! – 20 anos",
    "areas": [
@@ -5899,9 +6490,10 @@
    "sinopse": "Mariroots apresenta o show \"Só Pedrada!\", que marca 20 anos, na Fundição Progresso, na Lapa, dentro da temporada de verão da casa.",
    "fonte": "Site da Fundição Progresso e Riotur (Calendário Oficial)",
    "link": "https://fundicaoprogresso.com.br/Ingressos",
-   "trecho_fonte": "MARIROOTS, SÓ PEDRADA!_ 18 DEZ || Show 18 DEZ MARIROOTS, SÓ PEDRADA! 20 ANOS || Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-mariroots-so-pedrada/): Horário : A partir das 20h Local : Fundição Progresso Endereço : Rua dos Arcos, 24 – Lapa",
+   "trecho_fonte": "MARIROOTS, SÓ PEDRADA!_ 18 DEZ || Show 18 DEZ MARIROOTS, SÓ PEDRADA! 20 ANOS || Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-mariroots-so-pedrada/): Horário : A partir das 20h Local : Fundição Progresso Endereço : Rua dos Arcos, 24 – Lapa || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M18|Música|Mariroots, só pedrada! (Marimelo e big band recebem Anastácia)|Fundição Progresso, Lapa|Sex 20h-2h|R$ 30, com 1kg|",
    "id": "f-d6978cb616",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -5942,16 +6534,62 @@
     {
      "data": "2026-12-18",
      "hora": "20:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 70",
+   "preco_min": 70,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dias presumidos (temporada sem os dias): quinta a sábado às 20h, hora de início da temporada, e domingo às 18h, hora do fim dela em 20/12. Nenhuma outra fonte da ronda traz os dias. Organizador: órgão público (Município do Rio). Preço não informado. Sessões corrigidas pelo Rio Show de 17/12 (únicas apresentações: sex 20h; sáb 18h e 20h; dom 18h); as sessões anteriores eram presumidas.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Onde Estão as Pessoas que Você Amou?",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Peça em temporada no Teatro Municipal Café Pequeno, no Leblon, de 4 a 20 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130948",
+   "trecho_fonte": "2026-12-04 20:00 até 2026-12-20 18:00 | Onde estão as pessoas que você amou? | Teatro Municipal Café Pequeno, Av. Ataulfo de Paiva, 269 | organizador: MUNICIPIO DE RIO DE JANEIRO - TEATRO CAFÉ PEQUENO | https://bileto.sympla.com.br/event/130948 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T02|Teatro|Onde estão as pessoas que você amou?|Teatro Municipal Café Pequeno, Leblon|Sex 20h; sáb 18h e 20h; dom 18h|R$ 70|12 anos; únicas apresentações; solo de Jefferson Schroeder",
+   "id": "f-f0cb92de2c",
+   "entrou_em": "2026-11-29",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 90 (3º lote, com 1 kg de alimento)",
+   "preco_min": 90,
+   "preco_max": 90,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada. A escalação não é informada.",
+   "nota_redacao": "Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada. A escalação não é informada. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "tipo": "evento",
    "titulo": "Matanza Ritual Fest",
@@ -5965,9 +6603,10 @@
    "fonte": "Riotur (Calendário Oficial)",
    "sinopse": "Noite do Matanza Ritual Fest no Circo Voador, na Lapa.",
    "link": "https://riotur.rio/evento-calendario/matanza-ritual-fest-no-circo-voador/",
-   "trecho_fonte": "datas citadas: 2026-12-18 | Matanza Ritual Fest no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa",
+   "trecho_fonte": "datas citadas: 2026-12-18 | Matanza Ritual Fest no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M19|Música|Matanza Ritual Fest|Circo Voador, Lapa|Sex 20h|R$ 90 (3º lote, com 1kg)|",
    "id": "f-fb518bfeaf",
-   "entrou_em": "2026-12-07"
+   "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -6324,14 +6963,52 @@
      "hora": "11:00"
     }
    ],
-   "preco_texto": "",
+   "preco_texto": "Grátis (a Sympla vende ingressos a partir de R$ 15, provavelmente de atividades pagas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora pela Sympla (11h); o Rio Show dá 12h às 20h e diz que é grátis. Entrada grátis pelo Rio Show e pelo Tá Sendo; o 'a partir de R$ 15' da Sympla deve ser de oficina (há oficina paga de biscoitos no festival). O Tá Sendo situa o evento no Parque Carmen Miranda; seguimos Sympla e Rio Show (Rua São Clemente, 175). Nome do local presumido a partir do nome do evento.",
+   "aviso": "",
+   "titulo": "Orlinha Festival – Edição de Natal",
+   "areas": [
+    "Festas & Feiras",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Orlinha",
+   "endereco": "Rua São Clemente, 175",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Edição natalina da feira, com gastronomia, expositores de arte e moda infantil e feminina, oficinas, brinquedos e DJs.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/orlinha-festival-edicao-de-natal/3660990",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I08|Infantil/Eventos|Orlinha Festival (edição de Natal)|Rua São Clemente 175, Botafogo|Sáb e dom, das 12h às 20h|GRÁTIS|gastronomia, expositores, oficinas || 2026-12-19 11:00 até 2026-12-20 19:00 | Orlinha Festival - Edição de Natal | R. São Clemente, 175, Rua São Clemente, 175 Botafogo | organizador: Phillipe Miura | https://www.sympla.com.br/evento/orlinha-festival-edicao-de-natal/3660990 | a partir de R$ 15,00",
+   "id": "f-5689e0d29f",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "11:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "R$ 20 (meia-entrada)",
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Festival Contarolando Histórias",
    "areas": [
@@ -6345,10 +7022,56 @@
    "sinopse": "Festival de contação de histórias no Teatro Municipal Ruth de Souza, em Santa Teresa, de 5 a 20 de dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/128571",
-   "trecho_fonte": "2026-12-05 11:00 até 2026-12-20 11:00 | FESTIVAL CONTAROLANDO HISTÓRIAS | Teatro Municipal Ruth de Souza, R. Murtinho Nobre, 169  | organizador: MUNICIPIO DE RIO DE JANEIRO- Ruth de Souza | https://bileto.sympla.com.br/event/128571 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 5 a 20 de Dezembro · Sábado e Domingo às 11h00",
+   "trecho_fonte": "2026-12-05 11:00 até 2026-12-20 11:00 | FESTIVAL CONTAROLANDO HISTÓRIAS | Teatro Municipal Ruth de Souza, R. Murtinho Nobre, 169  | organizador: MUNICIPIO DE RIO DE JANEIRO- Ruth de Souza | https://bileto.sympla.com.br/event/128571 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 5 a 20 de Dezembro · Sábado e Domingo às 11h00 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I03|Infantil/Teatro|Contarolando histórias – \"O Quebra-Cocos\" (grupo Asluciananas)|Teatro Ruth de Souza, Parque Glória Maria, Santa Teresa|Sáb e dom, às 11h|R$ 20 (meia)|última semana; até domingo",
    "id": "f-dcc73bca1e",
    "entrou_em": "2026-11-23",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "11:30"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:30"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingresso pela Sympla)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dias e horários do Rio Show; o site da casa confirma a temporada até 20/12. Link: página inicial da casa, que anuncia o espetáculo. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Big Bang",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Petrobras Futuros – Arte e Tecnologia",
+   "endereco": "Rua Dois de Dezembro, 63",
+   "bairro": "Flamengo",
+   "regiao": "Zona Sul",
+   "sinopse": "Peça infantil em que Ele e Ela, entediados de criar estrelas, resolvem inventar a Terra. A cena usa laser, projeções, luz negra, origami e teatro de sombras.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://petrobrasfuturos.com.br/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I02|Infantil/Teatro|Big Bang|Petrobras Futuros, Flamengo|Sáb e dom, às 11h30 e às 16h|GRÁTIS, retirada via Sympla|Até domingo || Site do Petrobras Futuros (ronda de 17/12): Espetáculo infantil Big Bang chega ao Petrobras Futuros em dezembro · 5 de dezembro 20 de dezembro",
+   "id": "f-1be77b3b5e",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -6415,6 +7138,44 @@
    "trecho_fonte": "2026-12-19 12:00 | Samba & Feijoada com Familia Moadir no Rio Scenarium 19.12 | Rio Scenarium · Centro | Samba | a partir de R$ 75 | https://tasendo.com.br/rio-de-janeiro/festas/samba-feijoada-com-familia-moadir-no-rio-scenarium-19-12 | endereço: Rua do Lavradio, 20 | organizador: Rio Scenarium (taxa) | atrações: Família Moadir",
    "id": "f-878c601fb2",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "12:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Gastro Samba",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Praça do Lido",
+   "endereco": "Praça do Lido, s/n",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Feira gastronômica com cervejas artesanais e rodas de samba na Praça do Lido, com área para crianças. Das 12h às 22h.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V05|Eventos|Gastro Samba|Praça do Lido, Copacabana|Sáb e dom, 12h às 22h|GRÁTIS|",
+   "id": "f-abaf391abe",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -6977,6 +7738,44 @@
     {
      "data": "2026-12-19",
      "hora": "16:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link: página de programação do museu. O museu entra em recesso de 21/12 a 6/1. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Natal no Museu do Pontal: Canto e contos natalinos e Um Natal à brasileira",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Museu do Pontal",
+   "endereco": "Av. Célia Ribeiro da Silva Mendes, 3.300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "O museu fecha a programação do ano com duas atrações natalinas: no sábado, o musical \"Canto e contos natalinos\", com tradições populares como as Folias de Reis; no domingo, a contação de histórias \"Um Natal à brasileira\".",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://museudopontal.org.br/programacao/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I07|Infantil/Eventos|Natal no Museu do Pontal|Av. Célia Ribeiro da Silva Mendes 3.300, Barra|Sáb \"Canto e contos natalinos\" e dom \"Um Natal à brasileira\", às 16h; museu qui a dom 10h-18h; recesso 21/12 a 6/1|GRÁTIS|",
+   "id": "f-1a0c824d4d",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "16:00"
     }
    ],
    "preco_texto": "A partir de R$ 28,99 (na Sympla)",
@@ -7310,6 +8109,39 @@
    "trecho_fonte": "2026-12-19 17:00 até 2026-12-19 19:00 | Concerto Harmonia, Amor e Voz | Tributo ao legado de Solange P. Mendonça| LIBRAS | Gratuito | Teatro Odylo Costa, filho, Rua São Francisco Xavier Maracanã | organizador: DIVISÃO DE TEATRO DA UERJ",
    "id": "f-60fc1e13de",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingresso pelo app GoDream)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A partir das 17h. Link: página da Árvore do Rio no calendário da Riotur. Endereço exato do Complexo Lagoon não informado. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Árvore do Rio: Diogo Nogueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Complexo Lagoon",
+   "endereco": "Lagoa Rodrigo de Freitas (Complexo Lagoon)",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de Diogo Nogueira na programação de Natal da Árvore do Rio, que tem ainda pedalinhos, Casa do Papai Noel, brinquedos, gastronomia e feira de presentes.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://riotur.rio/evento-calendario/arvore-do-rio-lagoa-rodrigo-de-freitas/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V10|Eventos/Natal|Árvore do Rio (Lagoa): Diogo Nogueira; Moacyr Luz e Samba do Trabalhador|Complexo Lagoon, Lagoa|Sáb a partir das 17h (Diogo); dom a partir das 17h (Moacyr)|GRÁTIS, retirada via app GoDream|até 6/1; árvore acesa diariamente às 19h",
+   "id": "f-f934872917",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -8086,16 +8918,53 @@
     {
      "data": "2026-12-19",
      "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 100",
+   "preco_min": 100,
+   "preco_max": 100,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação e atrações não informadas.",
+   "nota_redacao": "Últimas apresentações (até domingo, 20/12). Classificação não informada. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "A comédia dos erros",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro dos Quatro",
+   "endereco": "Rua Marquês de São Vicente, 52, 2º piso (Shopping da Gávea)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Montagem do clássico de Shakespeare sobre dois irmãos gêmeos separados num naufrágio que chegam à mesma cidade 25 anos depois. Direção de Ana Paula Ceccopieri e Anna Paula Lima.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U04|Teatro (últimas)|A comédia dos erros|Teatro dos Quatro, Shopping da Gávea|Sáb e dom 20h|R$ 100|até domingo",
+   "id": "f-3dfcd373a7",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 90 (1º lote, pista, com 1 kg de alimento) a R$ 250 (mesas setor diamante)",
+   "preco_min": 90,
+   "preco_max": 250,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação e atrações não informadas. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Festa PLOC 22 Anos",
    "areas": [
@@ -8110,9 +8979,44 @@
    "sinopse": "A Festa PLOC comemora 22 anos com uma edição na Brava Arena, no Jockey Club; portões abrem às 18h.",
    "fonte": "Riotur (Calendário Oficial)",
    "link": "https://riotur.rio/evento-calendario/festa-ploc-22-anos-na-brava-arena-jockey/",
-   "trecho_fonte": "Horário: 20h (abertura dos portões às 18h) Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Gávea",
+   "trecho_fonte": "Horário: 20h (abertura dos portões às 18h) Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Gávea || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: B03|Brava Arena|Festa Ploc (anos 1980)|Brava Arena Jockey|Sáb 20h|De R$ 90 (1º lote, pista, com 1kg de alimento) a R$ 250 (mesas setor diamante)|",
    "id": "f-4e5365ffa2",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Rio Show dá de R$ 25 (duplo) a R$ 40.",
+   "aviso": "",
+   "titulo": "Lapa Black: Ebony",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Passeio Público",
+   "endereco": "Rua do Passeio",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Última Lapa Black do ano, com show da rapper Ebony no Passeio Público. Das 20h às 3h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/lapa-black-ebony-19-12-ultima-do-ano/3663904",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V20|Festas|Lapa Black (show da rapper Ebony)|Passeio Público, Lapa|Sáb 20h-3h|De R$ 25 a R$ 40| || 2026-12-19 20:00 até 2026-12-20 03:00 | Lapa Black - EBONY - 19.12 ÚLTIMA DO ANO | Passeio Público, Rua do Passeio Lapa | organizador: LAPA BLACK | a partir de R$ 33,99",
+   "id": "f-5a57712ed5",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -8362,14 +9266,14 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 100 (3º lote, com 1 kg de alimento)",
+   "preco_min": 100,
+   "preco_max": 100,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada.",
+   "nota_redacao": "Só a Riotur dá os fatos na ronda (o site do Circo Voador não trouxe o show). 'A partir das 20h' lido como 20h. Preço não informado (a Riotur só remete à venda). Classificação não informada. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "tipo": "evento",
    "titulo": "Barão Vermelho",
@@ -8383,9 +9287,10 @@
    "fonte": "Riotur (Calendário Oficial)",
    "sinopse": "O Barão Vermelho faz show no Circo Voador, na Lapa.",
    "link": "https://riotur.rio/evento-calendario/barao-vermelho-no-circo-voador/",
-   "trecho_fonte": "datas citadas: 2026-12-19 | Barão Vermelho no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa",
+   "trecho_fonte": "datas citadas: 2026-12-19 | Barão Vermelho no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M03|Música|Barão Vermelho (abertura: Supla)|Circo Voador, Lapa|Sáb 20h|R$ 100 (3º lote, com 1kg)|",
    "id": "f-84cc49e77e",
-   "entrou_em": "2026-12-07"
+   "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -8452,6 +9357,81 @@
    "trecho_fonte": "2026-12-19 20:00 | Forró Natalino com Trio Nilopolitano - 19/12/26 | Quiosque Só no Sapatinho · Jardim Guanabara | Forró | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/forro-natalino-com-trio-nilopolitano-19-12-26 | endereço: Avenida Almirante Alves Câmara Júnior | organizador: Trio Nilopolitano",
    "id": "f-90c2c6d514",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55 (na Sympla)",
+   "preco_min": 55,
+   "preco_max": 55,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Rio Show dá R$ 65 (lote extra).",
+   "aviso": "",
+   "titulo": "Tamborzão Nights: Forró de Pife, Pagode da Viela e DJ Bia Marques",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Tamborzão Nights",
+   "endereco": "Rua da Conceição, 168",
+   "bairro": "Saúde",
+   "regiao": "Centro",
+   "sinopse": "Última edição do ano, com samba, forró e funk: Forró de Pife, Pagode da Viela e a DJ Bia Marques. Das 20h às 5h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/tamborzao-nights-samba-forro-e-funk-ultimo-do-ano/3671426",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V21|Festas|Tamborzão Nights (Forró de Pife, Pagode da Viela, DJ Bia Marques)|Rua da Conceição 168, Saúde|Sáb 20h-5h|R$ 65| || 2026-12-19 20:00 até 2026-12-20 05:00 | Tamborzão NIGHTs - Samba , Forró e Funk - ÚLTIMO DO ANO | Tamborzão NIGHT’s, Rua da Conceição, 168 Saúde | organizador: Forró de Pife | a partir de R$ 55,00",
+   "id": "f-b57171fe4a",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Rio Show diz que a temporada vai até segunda (21/12). Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Sofá e dois corpos",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Gláucio Gill",
+   "endereco": "Praça Cardeal Arcoverde, s/nº",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Julia Fajardo e Pedro Gracindo vivem um casal que revisita diferentes fases da relação. Texto de Mariano Rochman, direção de Daniel Dias da Silva.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T04|Teatro|Sofá e dois corpos|Teatro Gláucio Gill, Copacabana|Sáb a seg, 20h|R$ 40|12 anos; até segunda",
+   "id": "f-bb0d68a229",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -8532,6 +9512,39 @@
      "hora": "20:30"
     }
    ],
+   "preco_texto": "A partir de R$ 60 (na Sympla)",
+   "preco_min": 60,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dia e hora do Rio Show (a listagem da Sympla não trazia a data). Link: página de venda. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Três em Travessia: Gabriel Ruiz, Rafael Meninão e Igor Souza",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Piano, sanfona e violão de sete cordas num show com clássicos da música brasileira e composições dos três músicos.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://bileto.sympla.com.br/event/127554",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M35|Música|Três em Travessia (Gabriel Ruiz, Rafael Meninão, Igor Souza)|Teatro Brigitte Blair, Copacabana|Sáb 20h30|—| || Sympla (ronda de 17/12): Três Em Travessia com Igor Souza, Gabriel Ruiz e Rafael Meninão | https://bileto.sympla.com.br/event/127554 | a partir de R$ 60,00",
+   "id": "f-426513675e",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "20:30"
+    }
+   ],
    "preco_texto": "A partir de R$ 25",
    "preco_min": 25.0,
    "preco_max": 25.0,
@@ -8565,14 +9578,14 @@
      "hora": "21:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 140, com 1 kg de alimento",
+   "preco_min": 140,
+   "preco_max": 140,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-cone-crew-diretoria/). Nenhuma das duas dá preço nem classificação na ronda.",
+   "nota_redacao": "Data na agenda da Fundição; hora da Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-cone-crew-diretoria/). Nenhuma das duas dá preço nem classificação na ronda. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Cone Crew Diretoria",
    "areas": [
@@ -8586,9 +9599,10 @@
    "sinopse": "Show do grupo Cone Crew Diretoria na Fundição Progresso, na Lapa, dentro da temporada de verão da casa.",
    "fonte": "Site da Fundição Progresso e Riotur (Calendário Oficial)",
    "link": "https://fundicaoprogresso.com.br/Ingressos",
-   "trecho_fonte": "CONECREW DIRETORIA_ 19 DEZ || Show 19 DEZ CONECREW DIRETORIA || Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-cone-crew-diretoria/): Horário: A partir das 21h Local: Fundição Progresso Endereço: Rua dos Arcos, 24 – Lapa",
+   "trecho_fonte": "CONECREW DIRETORIA_ 19 DEZ || Show 19 DEZ CONECREW DIRETORIA || Riotur (https://riotur.rio/evento-calendario/verao-na-fundicao-progresso-com-cone-crew-diretoria/): Horário: A partir das 21h Local: Fundição Progresso Endereço: Rua dos Arcos, 24 – Lapa || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M07|Música|ConeCrew Diretoria|Fundição Progresso, Lapa|Sáb 21h|R$ 140, com 1kg|",
    "id": "f-0d6da3e8f2",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -8797,14 +9811,14 @@
      "hora": "22:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 290 (ingresso com bondinho; 9º lote, com 1 kg de alimento)",
+   "preco_min": 290,
+   "preco_max": 290,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. A data (19/12) é a única citada no texto da página da Riotur. Acesso pelo bondinho (não informado o custo).",
+   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. A data (19/12) é a única citada no texto da página da Riotur. Acesso pelo bondinho (não informado o custo). Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam",
    "areas": [
@@ -8818,9 +9832,10 @@
    "sinopse": "Delacruz, o Pagode do Adame e DJ Saddam na série Noites de Verão, no alto do Morro da Urca.",
    "fonte": "Riotur (Calendário Oficial)",
    "link": "https://riotur.rio/evento-calendario/noites-de-verao-morro-da-urca-5/",
-   "trecho_fonte": "Local: Morro da Urca Endereço: Av. Pasteur, 520 – Morro da Urca Horário: 22h || 19/12: Delacruz, Pagode do Adame, DJ Saddam",
+   "trecho_fonte": "Local: Morro da Urca Endereço: Av. Pasteur, 520 – Morro da Urca Horário: 22h || 19/12: Delacruz, Pagode do Adame, DJ Saddam || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M22|Música|Noites de Verão (Delacruz e 2ZDinizz; Pagode do Adame; DJ Saddam)|Morro da Urca|Sáb 22h|Ingresso + bondinho: a partir de R$ 290 (9º lote, com 1kg de alimento)|",
    "id": "f-9ffbd2d5c8",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -8854,6 +9869,39 @@
    "trecho_fonte": "2026-12-19 22:00 | Especial MTV Rock -Banda Aero | Drunks Pub - Campo Grande · Campo Grande | Rock | a partir de R$ 19 | https://tasendo.com.br/rio-de-janeiro/festas/especial-mtv-rock-banda-aero | endereço: Estrada Rio do A, 695 | organizador: FABRICIO MOTTA",
    "id": "f-a8cfa7e1ac",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "23:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link: página do evento no Tá Sendo. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Dadá Joãozinho: O laço da cobra",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Acervo Bar",
+   "endereco": "Praça Mauá, 10 (Edifício Touring)",
+   "bairro": "Saúde",
+   "regiao": "Centro",
+   "sinopse": "O artista apresenta o álbum \"O laço da cobra\". Das 23h às 3h.",
+   "fonte": "Tá Sendo (agenda) e Rio Show",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/dada-joaozinho-apresenta-o-laco-da-cobra",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M08|Música|Dadá Joãozinho: \"O laço da cobra\"|Acervo Bar, Edifício Touring, Praça Mauá|Sáb 23h-3h|A partir de R$ 25| || Tá Sendo: 2026-12-19 23:00 | Dadá Joãozinho Apresenta: O Laço Da Cobra | Acervo Bar · Saúde | a partir de R$ 25 | endereço: Praça Mauá, 10",
+   "id": "f-babd78b56e",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -9033,14 +10081,14 @@
      "hora": "11:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Os corais participantes não são informados.",
+   "nota_redacao": "A listagem da Sympla só dá título, dia, hora e lugar; não informa preço nem classificação. Organizador: órgão público (Município do Rio). Os corais participantes não são informados. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "tipo": "evento",
    "titulo": "Clássicos Domingos: Encontro Natalino de Corais",
@@ -9054,9 +10102,10 @@
    "fonte": "Sympla (extração do Todos os Rios)",
    "sinopse": "Encontro natalino de corais na série Clássicos Domingos, no Centro da Música Carioca, na Tijuca.",
    "link": "https://bileto.sympla.com.br/event/131210",
-   "trecho_fonte": "2026-12-20 11:00 até 2026-12-20 11:00 | Clássicos Domingos - Encontro Natalino de Corais | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola",
+   "trecho_fonte": "2026-12-20 11:00 até 2026-12-20 11:00 | Clássicos Domingos - Encontro Natalino de Corais | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M10|Música|Encontro Natalino de Corais|Centro da Música Carioca Artur da Távola, Tijuca|Dom 11h|R$ 30|",
    "id": "f-9b2ec964ca",
-   "entrou_em": "2026-12-07"
+   "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -9735,6 +10784,40 @@
      "hora": "15:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Auto do belo amor",
+   "areas": [
+    "Teatro",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Igreja de Nossa Senhora da Saúde → Praça da Harmonia",
+   "endereco": "Saída da Igreja de Nossa Senhora da Saúde em direção à Praça da Harmonia",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Espetáculo-cortejo da Grande Companhia Brasileira de Mystérios e Novidades pelas ruas da Gamboa, com atores, bailarinos e músicos.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V01|Eventos|Auto do belo amor (cortejo)|Gamboa: sai da Igreja de N. S. da Saúde para a Praça da Harmonia|Dom, às 15h|GRÁTIS|Grande Companhia Brasileira de Mystérios e Novidades",
+   "id": "f-c44836542c",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -10185,6 +11268,39 @@
    "sessoes": [
     {
      "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingresso pelo app GoDream)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A partir das 17h. Link: página da Árvore do Rio no calendário da Riotur. Endereço exato do Complexo Lagoon não informado. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Árvore do Rio: Moacyr Luz e Samba do Trabalhador",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Complexo Lagoon",
+   "endereco": "Lagoa Rodrigo de Freitas (Complexo Lagoon)",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "Moacyr Luz e o Samba do Trabalhador tocam na programação de Natal da Árvore do Rio, na Lagoa.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://riotur.rio/evento-calendario/arvore-do-rio-lagoa-rodrigo-de-freitas/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V10|Eventos/Natal|Árvore do Rio (Lagoa): Diogo Nogueira; Moacyr Luz e Samba do Trabalhador|Complexo Lagoon, Lagoa|Sáb a partir das 17h (Diogo); dom a partir das 17h (Moacyr)|GRÁTIS, retirada via app GoDream|até 6/1; árvore acesa diariamente às 19h",
+   "id": "f-bb456cdc4d",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
      "hora": "18:00"
     }
    ],
@@ -10246,6 +11362,73 @@
    "id": "f-784957f848",
    "entrou_em": "2026-12-16",
    "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 45 (na Sympla)",
+   "preco_min": 45,
+   "preco_max": 45,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Rio Show dá a partir de R$ 90; o menor preço da Sympla pode ser meia.",
+   "aviso": "",
+   "titulo": "Night Grooves: clássicos do cinema em jazz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "A banda Night Grooves toca trilhas de clássicos do cinema em versões de jazz.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/129533",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M21|Música|Night Grooves|Teatro Vannucci, Shopping da Gávea|Dom 18h|A partir de R$ 90| || 2026-12-20 18:00 | Trilhas dos Maiores Clássicos do Cinema em Jazz com Banda Night Grooves | https://bileto.sympla.com.br/event/129533 | a partir de R$ 45,00",
+   "id": "f-8237da7b28",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "De R$ 55 (entrada até 19h30) a R$ 70 (a noite toda), com 1 kg de alimento",
+   "preco_min": 55,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Classificação geral da casa (16 anos, menores acompanhados). Link: site da casa. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Domingo Divino: Djavaneio e Divino Maravilhoso",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Brava Arena Jockey",
+   "endereco": "Praça Santos Dumont, 31 (Jockey Club Brasileiro)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "As festas Djavaneio, do DJ Nyack, em homenagem a Djavan, e Divino Maravilhoso dividem o domingo na área externa da arena.",
+   "fonte": "Brava Arena Jockey (site da casa) e Rio Show",
+   "link": "https://bravaarenajockey.com.br",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: B04|Brava Arena|Domingo Divino (Djavaneio e Divino Maravilhoso)|Brava Arena Jockey, área externa|Dom 18h|De R$ 55 a R$ 70, com 1kg| || Site da Brava Arena Jockey (ronda de 17/12): 20 dez 2026 DJAVANEIO e Divino Maravilhoso",
+   "id": "f-dbe4e238ce",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -10415,6 +11598,73 @@
    "fonte": "Tá Sendo (agenda)",
    "trecho_fonte": "2026-12-20 19:00 | Os Duartes, Melvin & Os Inoxidáveis e Don Robalo - Final de ano na Rebel | Audio Rebel · Botafogo | Rock | a partir de R$ 25 | https://tasendo.com.br/rio-de-janeiro/festas/os-duartes-melvin-os-inoxidaveis-e-don-robalo-final-de-ano-na-rebel | endereço: Rua Visconde de Silva, 55 | organizador: Audio Rebel",
    "id": "f-9149b8866b",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Esgotado",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora: o Rio Show diz 19h; a página da Riotur (da data extra de 13/11/2027) diz 20h, com portões às 16h. Ficou 19h, a confirmar. Esgotado. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Xuxa: O último voo da nave",
+   "areas": [
+    "Música",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Maracanã",
+   "endereco": "Avenida Presidente Castelo Branco",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "Show de despedida de Xuxa, com sucessos de mais de 40 anos de carreira, looks icônicos e a presença das paquitas.",
+   "fonte": "Riotur (Calendário Oficial) e Rio Show",
+   "link": "https://riotur.rio/evento-calendario/xuxa-o-ultimo-voo-da-nave-no-maracana-data-extra/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M38|Música|Xuxa: \"O último voo da nave\"|Maracanã|Dom 19h|Esgotado| || Riotur: datas citadas: 2026-12-20, 2027-11-13 | Xuxa – O Último Voo da Nave no Maracanã (Data extra) [...] Local: Maracanã Endereço: Avenida Presidente Castelo Branco – Maracanã Abertura dos portões: 16h | Horário: 20h",
+   "id": "f-99896bab66",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Esgotado",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ingressos esgotados segundo o Rio Show. Link: página do evento no Tá Sendo (a página da casa não tinha endereço próprio na ronda). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Rodrigo Teaser: Tributo ao Rei do Pop",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Qualistage",
+   "endereco": "Av. Ayrton Senna, 3.000 (Via Parque Shopping)",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Sessão extra do espetáculo de Rodrigo Teaser em homenagem a Michael Jackson.",
+   "fonte": "Qualistage (site da casa) e Rio Show",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/rodrigo-teaser-no-qualistage-rio-de-janeiro-20-12-2026",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M27|Música|Rodrigo Teaser: \"Tributo ao Rei do pop\"|Qualistage, Via Parque, Barra|Dom 19h|Esgotado| || Site do Qualistage (ronda de 17/12): RODRIGO TEASER - DATA EXTRA 2 [...] sessão extra do espetáculo “Tributo ao Rei do Pop” no Qualistage || Tá Sendo: 2026-12-20 19:00 | Rodrigo Teaser no Qualistage | Qualistage · Barra da Tijuca",
+   "id": "f-9bf6c0e86f",
    "entrou_em": "2026-12-17"
   },
   {
@@ -10778,14 +12028,14 @@
      "hora": "19:30"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 112 (com 1 kg de alimento) a R$ 170",
+   "preco_min": 112,
+   "preco_max": 170,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Samba in Rio – Sons & Vozes das Damas do Samba",
    "areas": [
@@ -10799,9 +12049,10 @@
    "sinopse": "Encontro de dez damas do samba, entre elas Ana Tozatto, Mariza Sorriso, Selma Rios e Neumara Coelho, no show \"Samba in Rio\", no Teatro Rival.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/127892",
-   "trecho_fonte": "2026-12-21 19:30 até 2026-12-21 19:30 | SAMBA IN RIO – Sons & Vozes das Damas do Samba com Ana Tozatto, Gina Teixeira, Izabel Costa, Lu Costa, Lucia Sons, Mara Soto, Mariza Sorriso, Maurah Ramos, Neumara Coelho E Selma Rios | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/127892",
+   "trecho_fonte": "2026-12-21 19:30 até 2026-12-21 19:30 | SAMBA IN RIO – Sons & Vozes das Damas do Samba com Ana Tozatto, Gina Teixeira, Izabel Costa, Lu Costa, Lucia Sons, Mara Soto, Mariza Sorriso, Maurah Ramos, Neumara Coelho E Selma Rios | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/127892 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M28|Música|Samba in Rio: \"Sons & vozes das damas do samba\"|Teatro Rival Petrobras, Cinelândia|Seg 19h30|De R$ 112 (com 1kg de alimento) a R$ 170|",
    "id": "f-6f0af60fe5",
-   "entrou_em": "2026-11-23"
+   "entrou_em": "2026-11-23",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -11146,6 +12397,39 @@
    "trecho_fonte": "2026-12-22 18:00 | Reggae da Vitória | Mara Club · Lapa | MPB, Reggae | a partir de R$ 19 | https://tasendo.com.br/rio-de-janeiro/festas/reggae-da-vitoria | endereço: Rua do Lavradio, 190 | organizador: Clécio Santos",
    "id": "f-85464dfe91",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40 (na Sympla)",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Rio Show dá de R$ 40 (com uma lata de leite em pó) a R$ 100.",
+   "aviso": "",
+   "titulo": "Golden Boys: especial de Natal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "O grupo recebe convidados num show de Natal em benefício do Retiro dos Artistas.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131270",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M13|Música|Golden Boys (especial de Natal)|Teatro Vannucci, Shopping da Gávea|Ter 19h|De R$ 40 a R$ 100| || 2026-12-22 19:00 | Golden Boys | https://bileto.sympla.com.br/event/131270 | a partir de R$ 40,00",
+   "id": "f-1b235e7f98",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -11546,6 +12830,39 @@
     {
      "data": "2026-12-23",
      "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis (retirada de ingresso na segunda, pela Ticketmaster, e no dia, na bilheteria, a partir das 16h)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Classificação geral da casa. Link: site da casa (o baile não aparece lá). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "O Baile da Música Brasileira: Monobloco recebe Jota.pê e Manoel Cordeiro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Brava Arena Jockey",
+   "endereco": "Praça Santos Dumont, 31 (Jockey Club Brasileiro)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Encerramento da temporada do baile do Monobloco, com Jota.pê e Manoel Cordeiro como convidados, na área externa da arena.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://bravaarenajockey.com.br",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: B05|Brava Arena|O Baile da Música Brasileira (Monobloco recebe Jota.pê e Manoel Cordeiro)|Brava Arena Jockey, área externa|Qua (23) 18h|GRÁTIS, retirada seg via TicketMaster e no dia, na bilheteria, às 16h|encerramento da temporada",
+   "id": "f-5497b0a08a",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "18:00"
     },
     {
      "data": "2026-12-23",
@@ -11617,6 +12934,44 @@
    "sessoes": [
     {
      "data": "2026-12-23",
+     "hora": "18:30"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "De R$ 128 (com 1 kg de alimento) a R$ 170",
+   "preco_min": 128,
+   "preco_max": 170,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur dá os fatos na ronda; preço não informado (a página remete à venda). Abertura do teatro às 20h. Classificação não informada. Sessão das 18h30 e preço pelo Rio Show e pela Sympla.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Serial Funkers se apresenta no Teatro Rival Petrobras, no Centro.",
+   "titulo": "Serial Funkers no Teatro Rival",
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/",
+   "trecho_fonte": "datas citadas: 2026-12-23 | Serial Funkers no Teatro Rival Petrobras | 1 página(s) | serviço segundo a Riotur: https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/ :: Serviço Horário : 21h (abertura do teatro às 20h) Local : Teatro Rival Petrobras Endereço : Rua Álvaro Alvim, 33 – Subsolo – Centro Ingresso : Saiba como adquirir aqui . || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M29|Música|Serial Funkers: \"Clássicos – Especial de Natal\"|Teatro Rival Petrobras, Cinelândia|Qua 18h30 e 21h|De R$ 128 (com 1kg de alimento) a R$ 170| || Sympla: 2026-12-23 18:30 | SERIAL FUNKERS EM \"CLÁSSICOS – ESPECIAL DE NATAL\" | https://bileto.sympla.com.br/event/130055",
+   "id": "f-f6625955ba",
+   "entrou_em": "2026-12-17",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
      "hora": "19:00"
     }
    ],
@@ -11678,6 +13033,40 @@
    "trecho_fonte": "2026-12-23 19:00 até 2026-12-23 19:00 | GRUPO SÓ DAMAS NO RIO SCENARIUM | 23.12 | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/130727 | a partir de R$ 20,00",
    "id": "f-8d12c1ab99",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Endereço do parque completado pela redação. Classificação não informada. Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
+   "aviso": "",
+   "titulo": "Auto da Alegria – Uma comédia musical de Natal",
+   "areas": [
+    "Teatro",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Praça Garota de Ipanema (Arpoador)",
+   "endereco": "Av. Francisco Bhering, s/nº (Arpoador)",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Uma trupe circense conta o nascimento de Cristo numa montagem ao ar livre que junta humor, poesia e música.",
+   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
+   "link": "https://oglobo.globo.com/rioshow/",
+   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I01|Infantil/Teatro|Auto da Alegria – Uma comédia musical de Natal|Praça Garota de Ipanema, Arpoador|Qua, às 19h|GRÁTIS|trupe circense; nascimento de Cristo",
+   "id": "f-c371c52c7d",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -11845,39 +13234,6 @@
    "trecho_fonte": "2026-12-23 21:00 | Texas Scream | Coordenadas Bar · Botafogo | Pop, Rock | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/texas-scream | endereço: Rua da Passagem, 19 | organizador: Coordenadas Bar",
    "id": "f-61f1f2cb37",
    "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-23",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Só a Riotur dá os fatos na ronda; preço não informado (a página remete à venda). Abertura do teatro às 20h. Classificação não informada.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "sinopse": "Serial Funkers se apresenta no Teatro Rival Petrobras, no Centro.",
-   "titulo": "Serial Funkers no Teatro Rival",
-   "local": "Teatro Rival Petrobras",
-   "endereco": "Rua Álvaro Alvim, 33, subsolo",
-   "bairro": "Cinelândia",
-   "regiao": "Centro",
-   "fonte": "Riotur (Calendário Oficial)",
-   "link": "https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/",
-   "trecho_fonte": "datas citadas: 2026-12-23 | Serial Funkers no Teatro Rival Petrobras | 1 página(s) | serviço segundo a Riotur: https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/ :: Serviço Horário : 21h (abertura do teatro às 20h) Local : Teatro Rival Petrobras Endereço : Rua Álvaro Alvim, 33 – Subsolo – Centro Ingresso : Saiba como adquirir aqui .",
-   "id": "f-f6625955ba",
-   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -13617,14 +14973,14 @@
      "hora": "20:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "De R$ 180 (1º lote, pista, com 1 kg de alimento) a R$ 240 (camarote)",
+   "preco_min": 180,
+   "preco_max": 240,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.",
+   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. Preço/classificação completados pelo Rio Show de 17/12.",
    "aviso": "",
    "titulo": "Elba Ramalho e Geraldo Azevedo",
    "areas": [
@@ -13638,9 +14994,10 @@
    "sinopse": "Elba Ramalho e Geraldo Azevedo dividem o palco na Brava Arena, no Jockey Club; portões abrem às 18h.",
    "fonte": "Riotur (Calendário Oficial)",
    "link": "https://riotur.rio/evento-calendario/elba-ramalho-e-geraldo-azevedo-na-brava-arena-jockey/",
-   "trecho_fonte": "Horário: 20h (abertura dos portões às 18h Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Lagoa",
+   "trecho_fonte": "Horário: 20h (abertura dos portões às 18h Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Lagoa || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: B07|Brava Arena|Elba Ramalho e Geraldo Azevedo: \"Um encontro inesquecível\"|Brava Arena Jockey|Dia 27, 18h (show 20h)|De R$ 180 (1º lote, pista, com 1kg de alimento) a R$ 240 (camarote)|",
    "id": "f-3f48af07d4",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
