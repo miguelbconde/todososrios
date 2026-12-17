@@ -240,9 +240,9 @@
 ## Destaques (A boa)
 
 - **17/12**: OSB e OSB Jovem: encerramento da temporada; Vidal Assis: Emílio Santiago – 80 anos; Fábrica Mágica de Natal
-- **18/12**: Lenine; O Natal da Gente; Murilo Couto – Novo Show
+- **18/12**: Lenine; Murilo Couto – Novo Show
 - **19/12**: Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico; Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam; Feira das Yabás
-- **20/12**: Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita; O Natal da Gente; Fabinho e Santo de Casa na Batuq
+- **20/12**: Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita; Fabinho e Santo de Casa na Batuq
 - **21/12**: Samba in Rio – Sons & Vozes das Damas do Samba; Como sobrevivem as democracias? Os impactos globais das eleições no Brasil; Dois Irmões em: Aí Cê Me Quebra – Especial de Natal
 - **22/12**: Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby; Vozerê: Que tal o impossível; O Quebra-Nozes
 - **23/12**: Revelação no Bar da Lapa; Samba do Surubar; O Quebra-Nozes – versão de Thiago Soares
@@ -295,7 +295,9 @@
 
 Regras de curadoria:
 - ⚠️ 17/12 — Falta um destaque na rua (o dia oferecia)
+- ⚠️ 18/12 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 19/12 — Falta a seção da vez: Artes Visuais
+- ⚠️ 20/12 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 20/12 — Falta a seção da vez: Cinema
 - ⚠️ 21/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/12 — Falta um destaque na rua (o dia oferecia)

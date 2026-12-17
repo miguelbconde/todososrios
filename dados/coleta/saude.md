@@ -20,13 +20,13 @@
 ## Redação (tarefa do Claude, segundas e quintas)
 
 - Última entrega: 2026-12-17
-  - 2026-12-17: 17 novas, 1 corrigidas, 0 recusadas — Redação de 17/12, lote 2: Corte do Carnaval, teatro, Uhuu, Sympla e Carioca da Gema
   - 2026-12-17: 13 novas, 4 corrigidas, 0 recusadas — Redação de 17/12, lote 3: PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027.pdf (fichas novas e prorrogações; o resto do PDF já estava na base ou é apresentação de alunos)
   - 2026-12-17: 8 novas, 4 corrigidas, 0 recusadas — Redação de 17/12, lote 4: noite carioca da virada do ano (Sympla e Tá Sendo)
   - 2026-12-17: 7 novas, 2 corrigidas, 0 recusadas — Redação de 17/12, lote 5 (conversa com Miguel): oficinas infantis e ações de leitura do PDF PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027 que faltavam; 2 sessões novas; A boa de 18 e 20/12 com O Natal da Gente na rua
   - 2026-12-17: 5 novas, 2 corrigidas, 0 recusadas — Leitura extra de 17/12 (conversa): Shotgun e CidadeCULT, 18 a 20/12
   - 2026-12-17: 37 novas, 32 corrigidas, 0 recusadas — Conversa de 17/12: cotejo com o Rio Show (O Globo) de 17/12 enviado pela coordenação — fichas novas e complementos
   - 2026-12-17: 0 novas, 0 corrigidas, 0 recusadas — Traduções das fichas do cotejo com o Rio Show de 17/12
+  - 2026-12-17: 0 novas, 0 corrigidas, 0 recusadas — A pedido da coordenação (17/12): O Natal da Gente sai de A boa de 18 e 20/12, sem confirmação além do PDF da Secretaria.
 
 ## Edição no ar
 
