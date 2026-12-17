@@ -301,7 +301,7 @@
    "sessoes": [],
    "cartaz": {
     "inicio": null,
-    "fim": "2026-12-06",
+    "fim": "2027-01-17",
     "horario": "Quarta a domingo, 10h–17h"
    },
    "preco_texto": "Grátis",
@@ -314,11 +314,11 @@
    "sinopse": "Ilustrações e pinturas inéditas em que o artista, homem branco e pai de duas crianças negras, trata da paternidade e das questões afrodiaspóricas da sua família.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/116177",
-   "trecho_fonte": "\"Pai – Pretos no Branco\", de Diogo Brozoski Quarta-feira a domingo, das 10h às 17h. Até 06/12 . Grátis. Livre",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz).",
+   "trecho_fonte": "\"Pai – Pretos no Branco\", de Diogo Brozoski Quarta-feira a domingo, das 10h às 17h. Até 06/12 . Grátis. Livre || (PDF 17/12–03/01) Exposição \"Pai – Pretos no Branco\", de Diogo Brozoski [...] Quarta-feira a domingo, das 10h às 17h. Até 17/01",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Prorrogada até 17/01 segundo o PDF de 17/12.",
    "id": "2026-11-19-009",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-17"
   },
   {
    "titulo": "CORPO: onde a memória e os processos se inscrevem",
@@ -365,7 +365,7 @@
    "sessoes": [],
    "cartaz": {
     "inicio": null,
-    "fim": "2026-12-06",
+    "fim": "2027-01-17",
     "horario": "Quarta a domingo, 10h–17h"
    },
    "preco_texto": "Grátis",
@@ -378,11 +378,11 @@
    "sinopse": "A artista leva para o bordado os traços e as curvas do imaginário do Rio, em diálogo com croquis de Niemeyer e Le Corbusier.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/116177",
-   "trecho_fonte": "Exposição \"Uma vida à beira-mar sob o olhar do arquiteto\", de Gisele Nossar Quarta-feira a domingo, das 10h às 17h. Até 06/12 . Grátis. Livre",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz).",
+   "trecho_fonte": "Exposição \"Uma vida à beira-mar sob o olhar do arquiteto\", de Gisele Nossar Quarta-feira a domingo, das 10h às 17h. Até 06/12 . Grátis. Livre || (PDF 17/12–03/01) Exposição \"Uma vida à beira-mar sob o olhar do arquiteto\", de Gisele [...] Quarta-feira a domingo, das 10h às 17h. Até 17/01",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Prorrogada até 17/01 segundo o PDF de 17/12.",
    "id": "2026-11-19-011",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-17"
   },
   {
    "titulo": "Exposição permanente Getúlio Vargas",
@@ -1273,6 +1273,10 @@
     {
      "data": "2026-11-26",
      "hora": "15:00"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "15:00"
     }
    ],
    "cartaz": null,
@@ -1286,11 +1290,11 @@
    "sinopse": "Encontro semanal de leitura de livros infantis sobre inclusão e diversidade.",
    "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
    "link": "https://cultura.prefeitura.rio/agendacultural/",
-   "trecho_fonte": "Clube literário infantil Quintas-feiras, às 15h. Grátis. Livre.",
-   "nota_redacao": "Correção de 26/11: acrescentada a quinta 26/11. O mesmo trecho está no PDF SMC 19–25/11 e no de 26/11–02/12. Encontro semanal sem data de fim; só pus as quintas cobertas pelos PDFs, sem presumir as seguintes.",
+   "trecho_fonte": "Clube literário infantil Quintas-feiras, às 15h. Grátis. Livre. || (PDF 17/12–03/01) Clube literário infantil [...] Quintas-feiras, às 15h. Grátis. Livre.",
+   "nota_redacao": "Correção de 26/11: acrescentada a quinta 26/11. O mesmo trecho está no PDF SMC 19–25/11 e no de 26/11–02/12. Encontro semanal sem data de fim; só pus as quintas cobertas pelos PDFs, sem presumir as seguintes. Bibliotecas fecham de 20/12 a 04/01; só a quinta 17/12 nesta edição.",
    "id": "2026-11-19-039",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-26"
+   "atualizado_em": "2026-12-17"
   },
   {
    "titulo": "Mesa-redonda: O Mundo que se Quer Esconder das Crianças",
@@ -10407,6 +10411,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 a R$ 60",
+   "preco_min": 30,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link: venda na Sympla (Bileto), que dá a mesma data e hora.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O coletivo PreparaVoz estreia nos palcos cariocas com repertório de MPB sobre o povo, o trabalho, a ancestralidade e a identidade brasileira.",
+   "titulo": "Coletivo PreparaVoz: Isto Aqui, o Que É?",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "link": "https://bileto.sympla.com.br/event/131283",
+   "trecho_fonte": "Coletivo PreparaVoz – Voz em Canto apresenta \"Isto aqui, o que é?\" [...] Sexta-feira (18/12), às 19h. R$ 30 a R$ 60. Livre. [...] Estreia do coletivo nos palcos cariocas, que celebra sete anos com um repertório de MPB sobre o povo, o trabalho, a ancestralidade e a identidade brasileira.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "id": "f-1dab0037ca",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-29",
      "hora": "19:30"
     }
@@ -11342,6 +11379,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "sinopse": "Roda de leitura do clássico infantil Pluft, o Fantasminha, de Maria Clara Machado, na Areninha Hermeto Pascoal, em Bangu.",
+   "titulo": "Roda de Leitura: Pluft, o Fantasminha",
+   "local": "Areninha Cultural Hermeto Pascoal",
+   "endereco": "Praça Primeiro de Maio, s/nº",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "trecho_fonte": "Roda de Leitura – Pluft, o Fantasminha [...] Sábado (19/12), às 12h30. Grátis. Livre. [...] Roda de leitura mensal da Areninha, que neste mês lê o clássico infantil de Maria Clara Machado.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-25813f584f",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-30",
      "hora": "21:00"
     }
@@ -11863,6 +11934,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O PDF da Secretaria diz 'Grátis'; a Sympla vende ingresso a partir de R$ 18,99. Ficamos com a Sympla (venda oficial). Classificação do PDF.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Pagode da Gigi recebe a Estação Primeira de Mangueira no Muhcab, na Gamboa.",
+   "titulo": "Pagode da Gigi convida Mangueira",
+   "local": "Muhcab – Museu da História e da Cultura Afro-Brasileira",
+   "endereco": "Rua Pedro Ernesto, 80",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-gigi-convida-g-r-e-s-estacao-primeira-de-magueira-muhcab/3682975",
+   "trecho_fonte": "2026-12-27 12:00 até 2026-12-27 12:00 | PAGODE DA GIGI CONVIDA G.R.E.S. ESTAÇÃO PRIMEIRA DE MAGUEIRA - MUHCAB | MUHCAB - Museu da História e da Cultura Afro-Brasileira, Rua Pedro Ernesto, 80 | organizador: CMC EVENTOS | https://www.sympla.com.br/evento/pagode-da-gigi-convida-g-r-e-s-estacao-primeira-de-magueira-muhcab/3682975 | a partir de R$ 18,99 || Pagode da Gigi [...] Domingo (27/12), às 12h. Grátis. Livre.",
+   "id": "f-29716e3734",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-11",
      "hora": "17:00"
     }
@@ -11991,6 +12095,39 @@
    "trecho_fonte": "2026-11-25 21:00 até 2026-11-25 21:00 | Starlight Concert - Concertos de Natal | Teatro Bangu Shopping | Espetáculo | de R$ 60,00 a R$ 180,00 (o menor pode ser meia) | classificação: Livre || STARLIGHT CONCERT - CONCERTOS DE NATAL || Com um quarteto de altíssima qualidade, formado por músicos das mais renomadas orquestras do estado de São Paulo",
    "id": "f-29952d850d",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Encontro do projeto Vozes que Encantam, dedicado ao canto coral polifônico, em programa de Natal na Praça Seca.",
+   "titulo": "Encontro de Corais de Natal",
+   "local": "Centro Cultural Professora Dyla Sylvia de Sá",
+   "endereco": "Rua Barão, 1.180",
+   "bairro": "Praça Seca",
+   "regiao": "Zona Sudoeste",
+   "trecho_fonte": "Encontro de Corais de Natal [...] Sábado (19/12), às 17h. Grátis. Livre. [...] Encontro do Projeto Vozes que Encantam, que busca dar mais visibilidade ao canto coral polifônico.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-2a0645ff84",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -17254,6 +17391,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "sinopse": "Espetáculo teatral infantil na Areninha Renato Russo, na Ilha do Governador. Grátis.",
+   "titulo": "Carona na Estrada da Imaginação",
+   "local": "Areninha Cultural Renato Russo",
+   "endereco": "Parque Poeta Manuel Bandeira, s/nº",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "trecho_fonte": "Carona na Estrada da Imaginação [...] Sexta-feira (18/12), às 14h. Grátis. Livre [...] Espetáculo teatral infantil.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-505ee8f750",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-05",
      "hora": "16:00"
     },
@@ -19852,6 +20023,10 @@
     {
      "data": "2026-11-26",
      "hora": "14:30"
+    },
+    {
+     "data": "2026-12-17",
+     "hora": "14:30"
     }
    ],
    "preco_texto": "Grátis",
@@ -19875,9 +20050,10 @@
    "sinopse": "Sessão em que se narram contos do repertório popular, narrativas antigas e textos de autoria própria, para estimular o gosto pela leitura.",
    "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
    "link": "https://cultura.prefeitura.rio/agendacultural/",
-   "trecho_fonte": "Biblioteca Municipal Marques Rebelo Rua Guapeni 61, Tijuca [...] Contação de histórias “Canteiro de Palavras” Quinta-feira (26/11), às 14h30. Grátis. 18 anos.",
+   "trecho_fonte": "Biblioteca Municipal Marques Rebelo Rua Guapeni 61, Tijuca [...] Contação de histórias “Canteiro de Palavras” Quinta-feira (26/11), às 14h30. Grátis. 18 anos. || (PDF 17/12–03/01) Canteiro de Palavras [...] Quinta-feira (17/12), às 14h30. Grátis. 18 anos. [...] foi antecipada pelas festas de fim de ano.",
    "id": "f-63d65f766a",
-   "entrou_em": "2026-11-26"
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -24436,6 +24612,48 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "sinopse": "Ocupação natalina do Teatro Carlos Gomes e da Praça Tiradentes, com cortejo, oficinas, feira, concerto, instalações e ceia coletiva gratuita.",
+   "titulo": "O Natal da Gente",
+   "local": "Teatro Municipal Carlos Gomes",
+   "endereco": "Praça Tiradentes, s/nº",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "trecho_fonte": "Teatro Municipal Carlos Gomes [...] O Natal da Gente [...] Sexta-feira a domingo, às 14h. De 18 a 20/12. Grátis. Livre. [...] Ocupação natalina do teatro e da Praça Tiradentes, com cortejo, oficinas, feira, concerto, instalações, ações de cuidado e ceia coletiva gratuita.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-865e782abd",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-21",
      "hora": "20:00"
     }
@@ -24496,6 +24714,40 @@
    "trecho_fonte": "em cartaz na edição que termina em 2026-11-25 | aberta de 2026-11-03 até 2027-02-28 | “Pluralidades Insulares” no Museu de Arte do Rio | Museu de Arte do Rio, Praça Mauá, 5 - Centro, Rio de Janeiro | preço não informado | https://artequeacontece.com.br/evento/pluralidades-insulares-no-museu-de-arte-do-rio/ || O Museu de Arte do Rio (MAR) abre o seu espaço para a mostra “Pluralidades Insulares: arte latino-americana e caribenha da Coleção de arte do BID (Grupo Banco Interamericano de Desenvolvimento)” . O Brasil é o primeiro país a receber esta coleção de 115 obras de 28 países, originalmente abrigada na sede do Grupo BID em Washington",
    "id": "f-870b74aa68",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O PDF situa o espaço na Areninha Sandra Sá (Rua Doze 1). Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "sinopse": "Contação de história especial de Natal com a Chapeuzinho Vermelho, para crianças, em Santa Cruz.",
+   "titulo": "Clube do Livro: O Natal da Chapeuzinho",
+   "local": "Espaço de Leitura Moacyr Teixeira",
+   "endereco": "Rua Doze, 1",
+   "bairro": "Santa Cruz",
+   "regiao": "Zona Oeste",
+   "trecho_fonte": "Clube do Livro – Contação de histórias: O Natal da Chapeuzinho [...] Quinta-feira (17/12) às 14h. Grátis. Livre.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-87414906e9",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -25724,6 +25976,39 @@
    "trecho_fonte": "2027-01-19 22:00 até 2027-01-19 22:00 | Pablo | Espaço Hall | Show | de R$ 60,00 a R$ 6.000,00 (o menor pode ser meia) | classificação: 18 Anos || Abertura da casa: 22h00 Show previsto para: 01h00 || Terça, dia 19 de janeiro, véspera de feriado, quem retorna ao Espaço Hall é o cantor Pablo, a partir das 22h, em única apresentação. || Ele é o criador do “Arrocha”.",
    "id": "f-8f0838eb43",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "09:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Infantil"
+   ],
+   "sinopse": "Especial de Natal do Criançadaria, com Papai Noel, exibição audiovisual, pintura, recreação, pipoca e guaraná na Arena Jovelina Pérola Negra.",
+   "titulo": "Criançadaria: especial de Natal",
+   "local": "Arena Cultural Jovelina Pérola Negra",
+   "endereco": "Praça Ênio, s/nº",
+   "bairro": "Pavuna",
+   "regiao": "Zona Norte",
+   "trecho_fonte": "Criançadaria - especial de Natal [...] Sábado (19/12), às 9h. Grátis. Livre. [...] presença do Papai Noel na Arena Jovelina",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-8f2cf08ca0",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -28192,6 +28477,43 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 20 a R$ 40",
+   "preco_min": 20,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link: venda na Sympla (Bileto).",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Espetáculo de dança de salão com elenco multidiverso, com cadeirantes, pessoas com síndrome de Down, 60+ e plus size, em tango, bolero, valsa, samba, forró e salsa.",
+   "titulo": "Corpos que Dançam II",
+   "local": "Centro Coreográfico da Cidade do Rio de Janeiro",
+   "endereco": "Rua José Higino, 115",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "link": "https://bileto.sympla.com.br/event/130506",
+   "trecho_fonte": "Espetáculo “Corpos que Dançam II” [...] Sábado (19/12) às 19h, e domingo (20/12), às 18h. R$ 20 a R$ 40. Livre.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "id": "f-9f359d3cd2",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "22:00"
     }
    ],
@@ -28776,6 +29098,43 @@
    "trecho_fonte": "2026-12-18 17:00 até 2026-12-19 00:30 | Terreiro de Crioulo - Veste Branco | Quintal da Clementina, Rua do Senado, 20 | organizador: Terreiro de Crioulo | https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3678076 | a partir de R$ 27,50 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-a3e1714de2",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "10:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Das 10h às 18h. Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "sinopse": "Feira de artesanato de empreendedoras de Santa Teresa no Parque Glória Maria.",
+   "titulo": "Feira Varandas de Santa",
+   "local": "Parque Glória Maria",
+   "endereco": "Rua Murtinho Nobre, 169",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "trecho_fonte": "Feira Varandas de Santa [...] Sábado e domingo (19 a 20/12), das 10h às 18h. Grátis. Livre. [...] Feira de artesanato de empreendedoras de Santa Teresa.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-a3e4468aaf",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -33821,6 +34180,38 @@
    "entrou_em": "2026-12-15"
   },
   {
+   "cartaz": {
+    "inicio": null,
+    "fim": "2027-02-21",
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h)"
+   },
+   "sessoes": [],
+   "preco_texto": "R$ 10 a R$ 20 (terças, grátis)",
+   "preco_min": 10,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O PDF diz que a mostra abriu em 18 de setembro. Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "sinopse": "Primeira individual de Guilherme Kid no MAR: terreiros, quintais, rodas e agremiações de samba como lugares de formação e memória das culturas negras.",
+   "titulo": "Guilherme Kid: Quem Me Ensinou Sabia",
+   "local": "Museu de Arte do Rio (MAR)",
+   "endereco": "Praça Mauá, 5",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "trecho_fonte": "Exposição “Quem me ensinou sabia” [...] Quinta a terça-feira, das 11h às 18h (última entrada às 17h). Até 21/02/2027. [...] Terreiros, quintais, rodas e agremiações de samba aparecem nas narrativas",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-ca3c94d327",
+   "entrou_em": "2026-12-17"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -36624,6 +37015,38 @@
    "trecho_fonte": "Palácio Tiradentes – Luzes da Guanabara [...] Serviço: Temporada: 2 de dezembro de 2026 a 2 de janeiro de 2027 Local: Palácio Tiradentes – Rua Primeiro de Março, s/nº, Praça XV, Centro Acendimento: 2 de dezembro, às 18h Entrada: gratuita",
    "id": "f-db242e7700",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": {
+    "inicio": null,
+    "fim": "2027-02-28",
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h)"
+   },
+   "sessoes": [],
+   "preco_texto": "R$ 10 a R$ 20 (terças, grátis)",
+   "preco_min": 10,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Data de abertura não informada. Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "cartaz",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "sinopse": "Pinturas do povo Huni Kuin, guardião de tradições ancestrais da Amazônia, em mostra inédita no Museu de Arte do Rio. Terças, entrada gratuita.",
+   "titulo": "Cipó",
+   "local": "Museu de Arte do Rio (MAR)",
+   "endereco": "Praça Mauá, 5",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "trecho_fonte": "Exposição “Cipó” [...] Quinta a terça-feira, das 11h às 18h (última entrada às 17h). Até 28/02/2027. [...] R$ 10 a R$ 20 (terças-feiras são gratuitas). Livre.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-db2452f744",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -39534,6 +39957,43 @@
    "trecho_fonte": "2026-12-17 20:00 | Orquestra Sinfônica Brasileira | Cidade das Artes Grande Sala (1238 lugares) e Teatro de Câmara (439 lugares) — Av. das Américas, 5300 – Barra da Tijuca – Tel. (21) 3325-0102. Ingressos: Tel. (21) 4003-2051 – https://www.sympla.com.br/ - http://cidadedasartes.rio.rj.gov.br/. | ingressos: R$ 30 a R$ 60. [...] programa segundo a revista: Série Mundo – Alemanha. Integração OSB e OSB Jovem. Encerramento da temporada. Marcelo Lehninger – regente. Programa: Brahms – Abertura Festival Acadêmico op. 80; Radamés Gnattali – Brasiliana nº 3; e R. Strauss – O cavaleiro da rosa: Suíte. || 2026-12-18 20:00 | Orquestra Sinfônica Brasileira | Cidade das Artes Grande Sala (1238 lugares) e Teatro de Câmara (439 lugares) — Av. das Américas, 5300 – Barra da Tijuca – Tel. (21) 3325-0102. Ingressos: Tel. (21) 4003-2051 – https://www.sympla.com.br/ - http://cidadedasartes.rio.rj.gov.br/. | ingressos: R$ 30 a R$ 60.",
    "id": "f-f043ec01d6",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "10:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Link da Secretaria: não achamos página própria do evento na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "sinopse": "Feira que celebra dez anos de valorização da cultura afro-brasileira e do empreendedorismo negro, com cerimônia, premiação, exposição fotográfica e música.",
+   "titulo": "Feira Crespa – 10 anos",
+   "local": "Muhcab – Museu da História e da Cultura Afro-Brasileira",
+   "endereco": "Rua Pedro Ernesto, 80",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "trecho_fonte": "Feira Crespa – Celebração de 10 anos [...] Sexta-feira e sábado (18 e 19/12), às 10h. Grátis. Livre.",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-f051f01c8e",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
