@@ -5,7 +5,7 @@
   "fim": "2027-02-15",
   "titulo": "Programação de hoje até 15 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-17T05:48-03:00",
+ "atualizado_em": "2026-12-17T05:52-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -2739,6 +2739,42 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "sinopse": "Final do concurso da Corte LGBT+ do Carnaval 2027, que elege Muso, Musa e Pessoa Não Binária, com show de Marvvila. Entrada gratuita.",
+   "titulo": "Finais da Corte do Carnaval: Corte LGBT+, com show de Marvvila",
+   "local": "Cidade do Samba",
+   "endereco": "R. Rivadávia Corrêa, 60",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Riotur (notícias de Carnaval)",
+   "link": "https://riotur.rio/editorial/finais-da-corte-do-carnaval-2027-terao-shows-de-marvvila-e-dilsinho-na-cidade-do-samba/",
+   "id": "f-9544310b4f",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Final of the Carnival 2027 LGBT+ Court contest, electing Muso, Musa and Non-Binary Person, with a show by Marvvila. Free admission.",
+   "sinopse_es": "Final del concurso de la Corte LGBT+ del Carnaval 2027, que elige Muso, Musa y Persona No Binaria, con show de Marvvila. Entrada gratuita.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 35",
    "preco_min": 35.0,
    "preco_max": 35.0,
@@ -3885,6 +3921,41 @@
    "sessoes": [
     {
      "data": "2026-12-18",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "sinopse": "O Museu Histórico Nacional comemora o Dia da Pessoa Museóloga com um encontro e dois lançamentos, no lugar onde nasceu, em 1932, o Curso de Museus.",
+   "titulo": "Dia da Pessoa Museóloga no MHN",
+   "local": "Museu Histórico Nacional (MHN)",
+   "endereco": "Praça Marechal Âncora, s/nº",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Museu Histórico Nacional (site oficial)",
+   "link": "https://mhn.museus.gov.br/dia-da-pessoa-museologa-venha-festejar-conosco/",
+   "id": "f-4c1b17a815",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The National Historical Museum celebrates Museologist's Day with a gathering and two launches, where the Museums Course was born in 1932.",
+   "sinopse_es": "El Museo Histórico Nacional celebra el Día de la Persona Museóloga con un encuentro y dos lanzamientos, donde nació en 1932 el Curso de Museos.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
      "hora": "16:00"
     },
     {
@@ -4874,6 +4945,42 @@
    "sinopse_en": "\"Cantos de Força\" celebrates 10 years of Afrotelúricos at Teatro Municipal Ruth de Souza, in Santa Teresa.",
    "sinopse_es": "\"Cantos de Força\" celebra los 10 años de Afrotelúricos en el Teatro Municipal Ruth de Souza, en Santa Teresa.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "sinopse": "Final do concurso da Corte Real do Carnaval 2027, que escolhe Rei Momo, Rainha e Princesas, com show de Dilsinho no encerramento. Entrada gratuita.",
+   "titulo": "Finais da Corte do Carnaval: Corte Real, com show de Dilsinho",
+   "local": "Cidade do Samba",
+   "endereco": "R. Rivadávia Corrêa, 60",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Riotur (notícias de Carnaval)",
+   "link": "https://riotur.rio/editorial/finais-da-corte-do-carnaval-2027-terao-shows-de-marvvila-e-dilsinho-na-cidade-do-samba/",
+   "id": "f-df15591449",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Final of the Carnival 2027 Royal Court contest, choosing King Momo, Queen and Princesses, closing with a show by Dilsinho. Free admission.",
+   "sinopse_es": "Final del concurso de la Corte Real del Carnaval 2027, que elige al Rey Momo, la Reina y las Princesas, con show de Dilsinho al cierre. Entrada gratuita.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -6264,6 +6371,45 @@
    "entrou_em": "2026-12-15",
    "sinopse_en": "Samba circle with Alvorada at Hostel Jo&Joe (Largo do Boticário), Cosme Velho.",
    "sinopse_es": "Rueda de samba con Alvorada en Hostel Jo&Joe (Largo do Boticário), Cosme Velho.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "15:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Espetáculo da Cia Sei Lá o Quê de Teatro no palco principal do Teatro Glauce Rocha, no Centro.",
+   "titulo": "(PAR)QUINHO",
+   "local": "Teatro Glauce Rocha",
+   "endereco": "Avenida Rio Branco, 179",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/par-quinho/3649964",
+   "id": "f-4448e73e60",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A show by Cia Sei Lá o Quê de Teatro on the main stage of Teatro Glauce Rocha, downtown.",
+   "sinopse_es": "Espectáculo de la Cia Sei Lá o Quê de Teatro en el escenario principal del Teatro Glauce Rocha, en el Centro.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -11265,6 +11411,41 @@
     {
      "data": "2026-12-23",
      "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Serial Funkers se apresenta no Teatro Rival Petrobras, no Centro.",
+   "titulo": "Serial Funkers no Teatro Rival",
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/",
+   "id": "f-f6625955ba",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Serial Funkers performs at Teatro Rival Petrobras, downtown.",
+   "sinopse_es": "Serial Funkers se presenta en el Teatro Rival Petrobras, en el Centro.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "21:00"
     },
     {
      "data": "2026-12-30",
@@ -12642,6 +12823,41 @@
      "hora": "22:00"
     }
    ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "18 anos (menores acompanhados dos pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Pré-réveillon com JP Silva no Carioca da Gema, na Lapa; antes, show de happy hour com Marcos Novatto.",
+   "titulo": "Pré-Réveillon do JP Silva",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/pre-reveillon-do-jp-silva-2612",
+   "id": "f-a964609fee",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Pre-New Year's Eve night with JP Silva at Carioca da Gema, in Lapa; before that, a happy hour show by Marcos Novatto.",
+   "sinopse_es": "Previa de Año Nuevo con JP Silva en Carioca da Gema, en Lapa; antes, show de happy hour con Marcos Novatto.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -13761,6 +13977,41 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,99 (na Sympla)",
+   "preco_min": 15.99,
+   "preco_max": 15.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Encontro de samba com a Estação Primeira de Mangueira, a Mocidade Independente de Padre Miguel e puxadores do samba, no Quintal da Lapa.",
+   "titulo": "Abram Alas! Mangueira, Mocidade e puxadores do samba",
+   "local": "Quintal da Lapa",
+   "endereco": "Rua do Lavradio, 75",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/abram-alas-estacao-primeira-de-mangueira-mocidade-independente-padre-miguel-puxadores-do-samba/3680164",
+   "id": "f-123c0d86df",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A samba gathering with Estação Primeira de Mangueira, Mocidade Independente de Padre Miguel and samba lead singers, at Quintal da Lapa.",
+   "sinopse_es": "Encuentro de samba con Estação Primeira de Mangueira, Mocidade Independente de Padre Miguel y cantores de samba, en Quintal da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "18:00"
     },
     {
@@ -13973,6 +14224,41 @@
      "hora": "19:30"
     }
    ],
+   "preco_texto": "A partir de R$ 20,99 (na Sympla)",
+   "preco_min": 20.99,
+   "preco_max": 20.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Samba dos Guimarães recebe o Pé de Samba e Nanda Monteiro no Mercado das Pulgas, em Santa Teresa.",
+   "titulo": "Samba dos Guimarães com Pé de Samba e Nanda Monteiro",
+   "local": "Mercado das Pulgas",
+   "endereco": "Rua Almirante Alexandrino, 501",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-dos-guimaraes-com-pe-de-samba-nanda-monteiro/3657763",
+   "id": "f-7657b43e7e",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Samba dos Guimarães welcomes Pé de Samba and Nanda Monteiro at Mercado das Pulgas, in Santa Teresa.",
+   "sinopse_es": "El Samba dos Guimarães recibe a el Pé de Samba y Nanda Monteiro en Mercado das Pulgas, en Santa Teresa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:30"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -13999,6 +14285,41 @@
    "sinopse_en": "A musical about Clara Nunes with Clara Santhana, at Teatro Rival.",
    "sinopse_es": "Musical sobre Clara Nunes con Clara Santhana, en el Teatro Rival.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66 (na Sympla)",
+   "preco_min": 66,
+   "preco_max": 66,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Rosário Nicolaci e Georgiana de Moraes apresentam o show Eu Não Existo Sem Você no Vinícius Show Bar, em Ipanema.",
+   "titulo": "Rosário Nicolaci e Georgiana de Moraes: Eu Não Existo Sem Você",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "fonte": "Vinícius Show Bar (venda na Sympla)",
+   "link": "https://www.sympla.com.br/evento/rosario-nicolaci-e-georgiana-de-moraes-no-show-eu-nao-existo-sem-voce/3680635",
+   "id": "f-00aba23aea",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Rosário Nicolaci and Georgiana de Moraes present the show Eu Não Existo Sem Você at Vinícius Show Bar, in Ipanema.",
+   "sinopse_es": "Rosário Nicolaci y Georgiana de Moraes presentan el show Eu Não Existo Sem Você en Vinícius Show Bar, en Ipanema.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -15007,6 +15328,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66 (na Sympla)",
+   "preco_min": 66,
+   "preco_max": 66,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Júlia Borges apresenta o show Elis Encontra Tom no Vinícius Show Bar, em Ipanema.",
+   "titulo": "Júlia Borges: Elis Encontra Tom",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "fonte": "Vinícius Show Bar (venda na Sympla)",
+   "link": "https://www.sympla.com.br/evento/julia-borges-no-show-elis-encontra-tom/3680652",
+   "id": "f-a2743b814c",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Júlia Borges presents the show Elis Encontra Tom at Vinícius Show Bar, in Ipanema.",
+   "sinopse_es": "Júlia Borges presenta el show Elis Encontra Tom en Vinícius Show Bar, en Ipanema.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-09",
      "hora": "15:00"
     },
@@ -15087,6 +15443,41 @@
    "sinopse_en": "Samba da Volta performs at Cacique de Ramos, in Olaria, from 3 pm to 11 pm.",
    "sinopse_es": "El Samba da Volta se presenta en el Cacique de Ramos, en Olaria, de 15 h a 23 h.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Canela de Velho abre o ano com samba no Quintal de Benfica.",
+   "titulo": "Canela de Velho: o primeiro samba do ano",
+   "local": "Quintal de Benfica",
+   "endereco": "Rua Doutor Rodrigues de Santana, 76",
+   "bairro": "Benfica",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/canela-de-velho-o-primeiro-samba-do-ano/3674964",
+   "id": "f-2c8c93bc83",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Canela de Velho opens the year with samba at Quintal de Benfica.",
+   "sinopse_es": "Canela de Velho abre el año con samba en Quintal de Benfica.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -15283,6 +15674,41 @@
    "sinopse_en": "Quintal da Quintão – Revive at Pagode da Tia Doca, in Madureira, from 7 pm.",
    "sinopse_es": "Quintal da Quintão – Revive en el Pagode da Tia Doca, en Madureira, desde las 19 h.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,99 (na Sympla)",
+   "preco_min": 20.99,
+   "preco_max": 20.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Samba dos Guimarães recebe o Samba da Constituição no Mercado das Pulgas, em Santa Teresa.",
+   "titulo": "Samba dos Guimarães com Samba da Constituição",
+   "local": "Mercado das Pulgas",
+   "endereco": "Rua Almirante Alexandrino, 501",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-dos-guimaraes-com-samba-da-constituicao/3676914",
+   "id": "f-ce94d06b9f",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Samba dos Guimarães welcomes Samba da Constituição at Mercado das Pulgas, in Santa Teresa.",
+   "sinopse_es": "El Samba dos Guimarães recibe a el Samba da Constituição en Mercado das Pulgas, en Santa Teresa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -15662,6 +16088,10 @@
     {
      "data": "2027-01-11",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-02-15",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "de R$ 25 a R$ 140",
@@ -15686,6 +16116,7 @@
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/nany-encanta-17108",
    "id": "f-5fdc8179d2",
    "entrou_em": "2026-11-25",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Nany People sings Brazilian music and the many forms of love, welcoming guest artists at each edition.",
    "sinopse_es": "Nany People canta la música brasileña y las formas del amor, recibiendo artistas invitados en cada edición.",
    "faixa": "acima80",
@@ -15760,6 +16191,69 @@
    "sinopse_en": "A night of Rio samba at the CasaBloco festival: Moacyr Luz and Samba do Trabalhador, Diogo Nogueira with Marina Íris, and the Cacique de Ramos ball.",
    "sinopse_es": "Noche de samba carioca en el festival CasaBloco: Moacyr Luz y Samba do Trabalhador, Diogo Nogueira con Marina Íris y el baile del Cacique de Ramos.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 40 (plateia) e R$ 30 (balcão), inteira; meia R$ 20 e R$ 15",
+   "preco_min": 30,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "Intérprete de Libras nas sessões de sábado (16 e 23/1)",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Celso Frateschi e Zécarlos Machado vivem o Papa Bento XVI e o cardeal Jorge Bergoglio no texto de Anthony McCarten, com direção de Munir Kanaan.",
+   "titulo": "Dois Papas",
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "endereco": "Av. República do Paraguai, 230",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/dois-papas-19h-14-de-janeiro",
+   "id": "f-b9233ae8e4",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Celso Frateschi and Zécarlos Machado play Pope Benedict XVI and Cardinal Jorge Bergoglio in Anthony McCarten's play, directed by Munir Kanaan.",
+   "sinopse_es": "Celso Frateschi y Zécarlos Machado interpretan al papa Benedicto XVI y al cardenal Jorge Bergoglio en el texto de Anthony McCarten, con dirección de Munir Kanaan.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -17077,6 +17571,77 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-22",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "de R$ 15 a R$ 4.000 (o menor pode ser meia)",
+   "preco_min": 15,
+   "preco_max": 4000,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Orochi, DJ Xande da CDD e Bernini fazem três shows completos numa mesma noite no Espaço Hall, na Barra da Tijuca.",
+   "titulo": "Orochi, DJ Xande e Bernini",
+   "local": "Espaço Hall",
+   "endereco": "Av. Ayrton Senna, 5.850",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297",
+   "id": "f-84d36d3daf",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Orochi, DJ Xande da CDD and Bernini play three full shows in one night at Espaço Hall, in Barra da Tijuca.",
+   "sinopse_es": "Orochi, DJ Xande da CDD y Bernini hacen tres shows completos en una misma noche en Espaço Hall, en Barra da Tijuca.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "09:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "sinopse": "A companhia de teatro de bonecos Papa Vento apresenta Como Nasceu a Noite, com musicalização e canções, na EcoVilla Ri Happy.",
+   "titulo": "Sábado Musical, com Papa Vento – Como Nasceu a Noite",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "EcoVilla Ri Happy (site oficial) e Ingresso.com",
+   "link": "https://www.ingresso.com/espetaculos/sabado-musical-com-papa-vento-como-nasceu-a-noite",
+   "id": "f-63bcdc46fd",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The puppet theater company Papa Vento presents Como Nasceu a Noite, with music and songs, at EcoVilla Ri Happy.",
+   "sinopse_es": "La compañía de teatro de títeres Papa Vento presenta Como Nasceu a Noite, con musicalización y canciones, en EcoVilla Ri Happy.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-23",
      "hora": "16:00"
     }
@@ -17766,6 +18331,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-25",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 25 a R$ 80 (o menor pode ser meia)",
+   "preco_min": 25,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Felipe Ferreira, humorista da Pavuna, grava seu especial de stand-up no Teatro Claro MAIS RJ, em Copacabana.",
+   "titulo": "Felipe Ferreira: Desfazendo Ideias",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/desfazendo-ideias-17302",
+   "id": "f-5b5c86ca14",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Felipe Ferreira, a comedian from Pavuna, records his stand-up special at Teatro Claro MAIS RJ, in Copacabana.",
+   "sinopse_es": "Felipe Ferreira, humorista de Pavuna, graba su especial de stand-up en el Teatro Claro MAIS RJ, en Copacabana.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-26",
      "hora": "19:30"
     }
@@ -18360,6 +18960,41 @@
    "sinopse_en": "The band Black Circle plays Pearl Jam's songbook at Rio Scenarium, on Rua do Lavradio.",
    "sinopse_es": "La banda Black Circle toca el repertorio de Pearl Jam en el Rio Scenarium, en la Rua do Lavradio.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 45 a R$ 90 (o menor pode ser meia)",
+   "preco_min": 45,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Flávio Andradde leva ao palco situações de família, como os almoços de domingo e as festas, no espetáculo de humor Como Sobreviver à Própria Família?.",
+   "titulo": "Flávio Andradde: Como Sobreviver à Própria Família?",
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/flavio-andrade-como-sobreviver-a-propria-familia-17133",
+   "id": "f-7b05e1eef4",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Flávio Andradde brings family situations, like Sunday lunches and parties, to the stage in the comedy show Como Sobreviver à Própria Família?.",
+   "sinopse_es": "Flávio Andradde lleva al escenario situaciones familiares, como los almuerzos de domingo y las fiestas, en el espectáculo de humor Como Sobreviver à Própria Família?.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {

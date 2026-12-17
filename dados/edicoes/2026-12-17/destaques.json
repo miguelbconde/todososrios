@@ -73,43 +73,36 @@
   ],
   "2026-12-22": [
    {
-    "id": "f-25c9de2d70",
-    "porque": "A preço popular, em Lapa.",
-    "automatico": true
-   },
-   {
-    "id": "f-e7300b7d46",
-    "porque": "A preço popular, em Centro (Cinelândia).",
-    "automatico": true
+    "id": "f-8e9e8ccc42",
+    "porque": "Lucio Mauro Filho e Pedro Baby num palco de bar, perto do público."
    },
    {
     "id": "f-783a4cae0e",
-    "porque": "Em Tijuca.",
-    "automatico": true
+    "porque": "Programa de música no Sesc Tijuca, na Zona Norte."
+   },
+   {
+    "id": "f-e7300b7d46",
+    "porque": "O balé de Natal do Theatro Municipal, com ingressos a partir de R$ 10."
    }
   ],
   "2026-12-23": [
    {
     "id": "f-0b9491a0cf",
-    "porque": "Em Lapa.",
-    "automatico": true
+    "porque": "O Revelação, grupo de pagode de grandes sucessos, no palco do Bar da Lapa."
+   },
+   {
+    "id": "f-c6af10110c",
+    "porque": "Samba de graça no Centro, na antevéspera do Natal."
    },
    {
     "id": "f-33ab9caca1",
-    "porque": "Em Barra da Tijuca.",
-    "automatico": true
-   },
-   {
-    "id": "f-e7300b7d46",
-    "porque": "A preço popular, em Centro (Cinelândia).",
-    "automatico": true
+    "porque": "O Quebra-Nozes de Thiago Soares, na Barra, em duas sessões no dia."
    }
   ],
   "2026-12-24": [
    {
     "id": "f-cb0c65c306",
-    "porque": "A preço popular, em Botafogo.",
-    "automatico": true
+    "porque": "Forró na véspera de Natal, em Botafogo, com preço baixo."
    }
   ],
   "2026-12-25": [
@@ -255,8 +248,8 @@
     "automatico": true
    },
    {
-    "id": "f-ee9fdd6c71",
-    "porque": "Em Centro.",
+    "id": "f-123c0d86df",
+    "porque": "A preço popular, em Lapa.",
     "automatico": true
    }
   ],
@@ -327,8 +320,8 @@
     "automatico": true
    },
    {
-    "id": "f-fdea4298cb",
-    "porque": "Em Madureira.",
+    "id": "f-2c8c93bc83",
+    "porque": "A preço popular, em Benfica.",
     "automatico": true
    }
   ],
@@ -496,13 +489,13 @@
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
+    "id": "f-b9233ae8e4",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-3e2475e823",
-    "porque": "Em Glória.",
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
     "automatico": true
    }
   ],
@@ -535,8 +528,8 @@
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-b9233ae8e4",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -552,12 +545,17 @@
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-b9233ae8e4",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
   "2027-01-25": [
+   {
+    "id": "f-5b5c86ca14",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   },
    {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
@@ -693,6 +691,13 @@
     "porque": "Em Cidade Nova.",
     "automatico": true
    }
+  ],
+  "2027-02-15": [
+   {
+    "id": "f-5fdc8179d2",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
   ]
  },
  "mes": [
@@ -730,9 +735,6 @@
   }
  ],
  "automaticos": [
-  "2026-12-22",
-  "2026-12-23",
-  "2026-12-24",
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
@@ -773,6 +775,7 @@
   "2027-02-01",
   "2027-02-02",
   "2027-02-04",
-  "2027-02-12"
+  "2027-02-12",
+  "2027-02-15"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T05:48-03:00",
+ "atualizado_em": "2026-12-17T05:52-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -219,17 +219,17 @@
   },
   {
    "data": "2026-12-22",
-   "hora": "18:00",
-   "titulo": "Resenha Délcio Luiz",
-   "local": "Beco do Rato",
-   "bairro": "Lapa",
-   "porque": "Low-priced, in Lapa.",
+   "hora": "19:00",
+   "titulo": "Vozerê: Que tal o impossível",
+   "local": "Sesc Tijuca",
+   "bairro": "Tijuca",
+   "porque": "A music program at Sesc Tijuca, in the North Zone.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-25c9de2d70&dia=2026-12-22"
+   "pagina": "https://todososrios.com.br/en/#evento=f-783a4cae0e&dia=2026-12-22"
   },
   {
    "data": "2026-12-22",
@@ -237,7 +237,7 @@
    "titulo": "O Quebra-Nozes",
    "local": "Theatro Municipal do Rio de Janeiro",
    "bairro": "Centro (Cinelândia)",
-   "porque": "Low-priced, in Centro (Cinelândia).",
+   "porque": "Theatro Municipal's Christmas ballet, with tickets from R$ 10.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -247,17 +247,17 @@
   },
   {
    "data": "2026-12-22",
-   "hora": "19:00",
-   "titulo": "Vozerê: Que tal o impossível",
-   "local": "Sesc Tijuca",
-   "bairro": "Tijuca",
-   "porque": "In Tijuca.",
+   "hora": "20:00",
+   "titulo": "Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby",
+   "local": "Bosque Bar",
+   "bairro": "Gávea",
+   "porque": "Lucio Mauro Filho and Pedro Baby on a bar stage, close to the audience.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-783a4cae0e&dia=2026-12-22"
+   "pagina": "https://todososrios.com.br/en/#evento=f-8e9e8ccc42&dia=2026-12-22"
   },
   {
    "data": "2026-12-23",
@@ -265,7 +265,7 @@
    "titulo": "O Quebra-Nozes – versão de Thiago Soares",
    "local": "Teatro Multiplan",
    "bairro": "Barra da Tijuca",
-   "porque": "In Barra da Tijuca.",
+   "porque": "Thiago Soares's Nutcracker, in Barra, with two performances that day.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -279,7 +279,7 @@
    "titulo": "Revelação no Bar da Lapa",
    "local": "Bar da Lapa",
    "bairro": "Lapa",
-   "porque": "In Lapa.",
+   "porque": "Revelação, a pagode group with big hits, on the Bar da Lapa stage.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -290,16 +290,16 @@
   {
    "data": "2026-12-23",
    "hora": "19:00",
-   "titulo": "O Quebra-Nozes",
-   "local": "Theatro Municipal do Rio de Janeiro",
-   "bairro": "Centro (Cinelândia)",
-   "porque": "Low-priced, in Centro (Cinelândia).",
-   "gratis": false,
+   "titulo": "Samba do Surubar",
+   "local": "Suru Bar",
+   "bairro": "Lapa",
+   "porque": "Free samba downtown, two days before Christmas.",
+   "gratis": true,
    "na_rua": false,
    "areas": [
-    "Teatro"
+    "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-23"
+   "pagina": "https://todososrios.com.br/en/#evento=f-c6af10110c&dia=2026-12-23"
   },
   {
    "data": "2026-12-24",
@@ -307,7 +307,7 @@
    "titulo": "Forró às quintas no TLT Bar",
    "local": "TLT Bar",
    "bairro": "Botafogo",
-   "porque": "Low-priced, in Botafogo.",
+   "porque": "Forró on Christmas Eve, in Botafogo, at a low price.",
    "gratis": false,
    "na_rua": false,
    "areas": [
