@@ -8282,6 +8282,14 @@
     {
      "data": "2026-12-21",
      "hora": "15:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "15:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -8305,9 +8313,10 @@
    "sinopse": "Samba e pagode no Clube 4 Linhas, em Bento Ribeiro.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26",
-   "trecho_fonte": "2026-12-21 15:00 | Resenha Pagode e Chinelo - 21/12/26 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo",
+   "trecho_fonte": "2026-12-21 15:00 | Resenha Pagode e Chinelo - 21/12/26 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo || (ronda de 16/12) 2026-12-28 15:00 | Resenha Pagode e Chinelo - 28/12/26 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-28-12-26 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo || 2027-01-04 15:00 | Resenha Pagode e Chinelo - 04/01/27 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-04-01-27 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo",
    "id": "f-0f4cb1cf21",
-   "entrou_em": "2026-12-16"
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -11247,6 +11256,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Tá Sendo marca grátis, mas a Sympla vende a partir de R$ 13,99: vale a Sympla. Estilos pelo Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Tarde de samba e pagode no Boteco na Rua, em Campo Grande.",
+   "titulo": "Nada Mal pra uma Segunda",
+   "local": "Boteco na Rua",
+   "endereco": "Rua Itatitara, 355",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/nada-mal-pra-uma-segunda/3683377",
+   "trecho_fonte": "2026-12-27 16:00 até 2026-12-28 00:30 | Nada mal pra uma segunda | Boteco na Rua, Rua Itatitara, 355 Campo Grande | organizador: Boteco na Rua | https://www.sympla.com.br/evento/nada-mal-pra-uma-segunda/3683377 | a partir de R$ 13,99 || 2026-12-27 16:00 | Nada mal pra uma segunda | Boteco na Rua · Campo Grande | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/nada-mal-pra-uma-segunda-2026-12-27 | endereço: Rua Itatitara, 355 | organizador: Boteco na Rua",
+   "id": "f-2494ec7775",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-20",
      "hora": "17:00"
     }
@@ -12857,6 +12899,39 @@
    "trecho_fonte": "Junta Local – Edição Especial de Natal no CCBB 17/12/26 L Classificação Livre 12h às 19h Área externa Entrada franca. Não há necessidade de retirar ingresso. || No dia 17 de dezembro, a feira ocupa o Centro do Rio com uma programação musical comandada pelos DJs Julio Rodrigues, Will Ow e Risoflora, do projeto REF Musical, além do DJ Tabul [...] a criançada ganha uma programação especial com o Bolhas Mágicas, que apresenta um espetáculo seguido de uma oficina de bolhas de sabão.",
    "id": "f-2e734741de",
    "entrou_em": "2026-12-14"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Organizador na Sympla: Renascença Clube. Estilos pelo Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Terreiro de Crioulo abre o ano no Renascença Clube, no Andaraí, com samba e pagode.",
+   "titulo": "Abrindo Caminhos: Terreiro de Crioulo no Renascença",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/abrindo-caminhos-terreiro-de-crioulo-no-renascenca-clube/3672704",
+   "trecho_fonte": "2027-01-01 15:00 até 2027-01-01 15:00 | Abrindo Caminhos | Terreiro de Crioulo no Renascença Clube | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Renascença Clube | https://www.sympla.com.br/evento/abrindo-caminhos-terreiro-de-crioulo-no-renascenca-clube/3672704 | a partir de R$ 23,99 || 2027-01-01 15:00 | Abrindo Caminhos | Terreiro de Crioulo no Renascença Clube | Renascença Clube · Andaraí | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/abrindo-caminhos-terreiro-de-crioulo-no-renascenca-clube | endereço: Rua Barão de São Francisco, 54 | organizador: Renascença Clube",
+   "id": "f-2e7d7d7aa9",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -18309,6 +18384,10 @@
     {
      "data": "2026-12-26",
      "hora": "14:00"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "14:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -18332,10 +18411,10 @@
    "sinopse": "Samba no Bar Mercadores, no Centro.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26",
-   "trecho_fonte": "2026-12-26 14:00 | Mal de Raiz - 26/12/26 | Bar Mercadores · Centro | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26 | endereço: Rua do Ouvidor, 21 | organizador: Mal de Raiz",
+   "trecho_fonte": "2026-12-26 14:00 | Mal de Raiz - 26/12/26 | Bar Mercadores · Centro | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26 | endereço: Rua do Ouvidor, 21 | organizador: Mal de Raiz || (ronda de 16/12) 2027-01-02 14:00 | Mal de Raiz - 02/01/27 | Bar Mercadores · Centro | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-02-01-27 | endereço: Rua do Ouvidor, 21 | organizador: Mal de Raiz",
    "id": "f-563268df51",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16"
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -19533,7 +19612,15 @@
    "sessoes": [
     {
      "data": "2026-12-21",
-     "hora": "18:00"
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -19543,7 +19630,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 21/12 corrigida para 19h, como no Tá Sendo.",
    "aviso": "",
    "titulo": "Forró no Hops Rio",
    "areas": [
@@ -19557,9 +19644,10 @@
    "sinopse": "Forró no Hops Rio, no Centro.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26",
-   "trecho_fonte": "2026-12-21 18:00 | Forró no Hops Rio - 21/12/26 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio",
+   "trecho_fonte": "2026-12-21 18:00 | Forró no Hops Rio - 21/12/26 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio || (ronda de 16/12) 2026-12-28 19:00 | Forró no Hops Rio - 28/12/26 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-28-12-26 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio || 2027-01-04 19:00 | Forró no Hops Rio - 04/01/27 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-04-01-27 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio",
    "id": "f-5fa054c855",
-   "entrou_em": "2026-12-16"
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -20346,6 +20434,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,5 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda pela Sympla; também no Tá Sendo (a partir de R$ 23). Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Terreiro de Crioulo recebe Paulinho Mocidade no Quintal do Terreiro, em Realengo.",
+   "titulo": "Terreiro de Crioulo convida Paulinho Mocidade",
+   "local": "Quintal do Terreiro",
+   "endereco": "Rua do Imperador, 1075",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-convida-paulinho-mocidade/3677483",
+   "trecho_fonte": "2027-01-02 16:00 até 2027-01-02 23:30 | Terreiro de Crioulo - convida Paulinho Mocidade | Quintal do Terreiro, Rua do Imperador, 1075 Realengo | organizador: Terreiro de Crioulo | https://www.sympla.com.br/evento/terreiro-de-crioulo-convida-paulinho-mocidade/3677483 | a partir de R$ 22,50",
+   "id": "f-663bd30b9c",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-10",
      "hora": "20:15"
     }
@@ -20926,6 +21047,39 @@
    "trecho_fonte": "2026-12-20 13:00 | Baile das Passistas no Alto Vidigal 20-12 | Alto Vidigal Brasil · Vidigal | Samba, Pagode, Funk | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/baile-das-passistas-no-alto-vidigal-20-12 | endereço: Rua Armando Almeida Lima, 2 | organizador: Alto Vidigal Brasil",
    "id": "f-6aca0b6ff6",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Tá Sendo dá 14h; vale a Sympla (15h). Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Roda do grupo Bom Gosto no Renascença Clube, no Andaraí.",
+   "titulo": "Roda de Samba do Bom Gosto no Renascença",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-bom-gosto-renascenca/3674995",
+   "trecho_fonte": "2027-01-03 15:00 até 2027-01-03 15:00 | Roda de Samba do Bom Gosto - Renascença | Renascença Clube, Rua Barão de São Francisco, 54 Andarai | organizador: Equipe Bom Gosto | https://www.sympla.com.br/evento/roda-de-samba-do-bom-gosto-renascenca/3674995 | a partir de R$ 18,99 || 2027-01-03 14:00 | Roda de Samba do Bom Gosto - Renascença | Renascença Clube · Andaraí | Samba, Pagode | a partir de R$ 29 | https://tasendo.com.br/rio-de-janeiro/festas/roda-de-samba-do-bom-gosto-renascenca-2027-01-03 | endereço: Rua Barão de São Francisco, 54 | organizador: Equipe Bom Gosto | atrações: Bom Gosto",
+   "id": "f-6b1992b7f0",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -24307,6 +24461,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite; não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Grátis segundo o Tá Sendo.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Tarde de samba e pagode no Sunset Gigóia, com Bernini, Tentasamba e Di Propósito entre as atrações. Grátis, segundo a agenda.",
+   "titulo": "Feliz no Simples",
+   "local": "Sunset Gigóia",
+   "endereco": "Ilha da Gigóia, 250",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feliz-no-simples-2027-01-02",
+   "trecho_fonte": "2027-01-02 13:00 | Feliz no Simples | Sunset Gigóia · Barra da Tijuca | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/feliz-no-simples-2027-01-02 | endereço: Ilha da Gigóia, 250 | organizador: Sunset Gigóia | atrações: Bernini, Tentasamba, Di Propósito",
+   "id": "f-837cc11943",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-08",
      "hora": "20:00"
     }
@@ -26862,6 +27049,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-03",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 45",
+   "preco_min": 45.0,
+   "preco_max": 45.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite; não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Show Arlindinho canta Arlindo, com samba e pagode, no Parque Bar, na Lagoa.",
+   "titulo": "Arlindinho canta Arlindo",
+   "local": "Parque Bar",
+   "endereco": "Avenida Borges de Medeiros, s/n",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/parque-arlindinho-canta-arlindo-03-01",
+   "trecho_fonte": "2027-01-03 18:00 | PARQUE | Arlindinho canta Arlindo [03/01] | Parque Bar · Lagoa | Samba, Pagode | a partir de R$ 45 | https://tasendo.com.br/rio-de-janeiro/festas/parque-arlindinho-canta-arlindo-03-01 | endereço: Avenida Borges de Medeiros, s/n | organizador: PARQUE | atrações: Arlindinho",
+   "id": "f-9336500e32",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-06",
      "hora": "17:00"
     }
@@ -27879,6 +28099,43 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 99 (na Sympla)",
+   "preco_min": 99.0,
+   "preco_max": 99.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "27/12 pela Sympla; 3/1 pelo Tá Sendo (mesmo organizador e endereço), com o mesmo preço. Nome do lugar pelo Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Feyjão faz o Réveillon dos Apressados e um ensaio em 3 de janeiro na Casa Horto, no Jardim Botânico.",
+   "titulo": "Feyjão no Horto",
+   "local": "Casa Horto",
+   "endereco": "Rua Pacheco Leão, 696",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/feyjao-no-horto-27-12-reveillon-dos-apressados/3681957",
+   "trecho_fonte": "2026-12-27 16:00 até 2026-12-27 16:00 | Feyjão no Horto - 27/12 - Réveillon dos Apressados | Rua Pacheco Leão, 696, Rua Pacheco Leão, 696 Jardim Botanico | organizador: Dupla Ent Com Ltda | https://www.sympla.com.br/evento/feyjao-no-horto-27-12-reveillon-dos-apressados/3681957 | a partir de R$ 99,00 || 2027-01-03 16:00 | ENSAIOS DO FEYJÃO 03/01/2027 - Casa Horto | Casa Horto · Jardim Botânico | Samba | a partir de R$ 99 | https://tasendo.com.br/rio-de-janeiro/festas/ensaios-do-feyjao-03-01-2027-casa-horto | endereço: Rua Pacheco Leão, 696 | organizador: Dupla Ent Com Ltda",
+   "id": "f-9a227340b6",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-05",
      "hora": "20:00"
     }
@@ -28278,6 +28535,10 @@
     {
      "data": "2026-12-25",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -28301,10 +28562,10 @@
    "sinopse": "Forró na Rua Santo Amaro, 110, na Glória.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26",
-   "trecho_fonte": "2026-12-25 20:00 | Forró da Glória - 25/12/26 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória",
+   "trecho_fonte": "2026-12-25 20:00 | Forró da Glória - 25/12/26 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória || (ronda de 16/12) 2027-01-01 20:00 | Forró da Glória - 01/01/27 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-01-01-27 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória",
    "id": "f-9c32f4fcb4",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16"
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -41497,6 +41758,39 @@
    "trecho_fonte": "2026-12-20 18:00 até 2026-12-20 18:00 | Forró do Barba com por do Sol | Céu Beach Club, Estrada Roberto Burle Marx, 9348 Barra de Guaratiba | organizador: Gabriel Pitanga | https://www.sympla.com.br/evento/forro-do-barba-com-por-do-sol/3681054 | a partir de R$ 18,99",
    "id": "f-f9f02adfa6",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30,8 (na Sympla)",
+   "preco_min": 30.8,
+   "preco_max": 30.8,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Atrações pelo Tá Sendo; a Sympla situa o lugar na Barra da Tijuca, o Tá Sendo no Itanhangá. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Primeiro Sambinha da Gigóia do ano, com Thiago Soares e Arlindinho entre as atrações, na Ilha Itanhangá.",
+   "titulo": "Sambinha da Gigóia: o primeiro do ano",
+   "local": "Ilha Itanhangá",
+   "endereco": "Estrada da Barra da Tijuca, 793",
+   "bairro": "Itanhangá",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/sambinha-da-gigoia-o-primeiro-do-ano/3625912",
+   "trecho_fonte": "2027-01-02 15:00 até 2027-01-03 01:00 | Sambinha da Gigóia | O Primeiro do Ano | Ilha Itanhangá, Estrada da Barra da Tijuca, 793 Barra da Tijuca | organizador: Sambinha da Gigóia | https://www.sympla.com.br/evento/sambinha-da-gigoia-o-primeiro-do-ano/3625912 | a partir de R$ 30,80 || 2027-01-02 15:00 | Sambinha da Gigóia | O Primeiro do Ano | Ilha Itanhangá · Itanhangá | Samba, Pagode | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/sambinha-da-gigoia-o-primeiro-do-ano-2027-01-02 | endereço: Estrada da Barra da Tijuca, 793 | organizador: Sambinha da Gigóia | atrações: Thiago Soares, Arlindinho",
+   "id": "f-f9f33f2428",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
