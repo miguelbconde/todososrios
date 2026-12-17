@@ -8,6 +8,7 @@ on:
       - "ferramentas/coleta/coletar.py"
       - "ferramentas/coleta/plataformas.py"
       - "ferramentas/coleta/triagem_sympla.py"
+      - "ferramentas/coleta/bileto.py"
       - "ferramentas/coleta/agendas.py"
       - "ferramentas/coleta/cinematecas.py"
       - ".github/workflows/coleta.yml"
@@ -31,8 +32,14 @@ jobs:
       - run: python3 ferramentas/coleta/coletar.py
       - name: Extração das plataformas de ingresso (Ingresso.com, Sympla, Fever e Uhuu)
         run: |
-          python3 ferramentas/coleta/plataformas.py coleta-bruta && python3 ferramentas/coleta/triagem_sympla.py coleta-bruta || echo "extração das plataformas falhou; a ronda segue"
-      - name: Agendas dedicadas (Sesc RJ, Arte que Acontece, Revista CONCERTO, Riotur, Bilheteria Digital, AllEvents, Visit Rio e Tá Sendo)
+          python3 ferramentas/coleta/plataformas.py coleta-bruta || echo "extração das plataformas falhou; a ronda segue"
+      - name: Local dos eventos vendidos pelo Bileto (Sympla), lido num navegador sem tela
+        run: |
+          (pip install -q playwright && python3 -m playwright install --with-deps chromium > /dev/null && python3 ferramentas/coleta/bileto.py coleta-bruta) || echo "leitura do Bileto falhou; a ronda segue sem o local desses eventos"
+      - name: Triagem da Sympla
+        run: |
+          python3 ferramentas/coleta/triagem_sympla.py coleta-bruta || echo "triagem da Sympla falhou; a ronda segue"
+      - name: Agendas dedicadas (Sesc RJ, Arte que Acontece, Revista CONCERTO, Riotur, Bilheteria Digital, AllEvents, Visit Rio, Tá Sendo e Diário do Rio)
         run: |
           python3 ferramentas/coleta/agendas.py coleta-bruta || echo "ALARME: as agendas dedicadas (Sesc, Arte que Acontece, CONCERTO) falharam" >> alarmes.txt
       - name: Grade da Cinemateca do MAM e das mostras de cinema do CCBB (sessão por sessão)

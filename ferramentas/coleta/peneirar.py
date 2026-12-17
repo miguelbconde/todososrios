@@ -102,12 +102,32 @@ def ano_de_outra_epoca(linha, inicio, fim):
         return False
     return True
 
+# Manchetes novas sem data (decisão de 17/12/2026, cotejo com o Rio Show): sites de museus e casas anunciam
+# atrações em títulos sem data ("Espetáculo infantil Big Bang chega ao Petrobras Futuros em dezembro",
+# "Museu Nacional de Belas Artes apresenta 'Abolicionistas Brasileiras'"). A peneira não as via. Agora, nos
+# sites das casas (F*.txt, fora das agendas e plataformas), a linha curta com cara de anúncio que nunca apareceu
+# antes vai para um bloco à parte no fim do arquivo, para a redação abrir a página e achar os dias.
+_ANUNCIO = re.compile(r"\b(apresenta|estreia|estreiam|chega|chegam|abre|inaugura|recebe|exposi[çc][ãa]o|mostra|espet[áa]culo|"
+                      r"show|concerto|festival|temporada|em cartaz|sarau|lan[çc]amento|ocupa[çc][ãa]o|programa[çc][ãa]o de|"
+                      r"retrospectiva|individual|coletiva|musical|pe[çc]a)\b", re.I)
+_NAO_ANUNCIO = re.compile(r"\b(edital|inscri[çc]|vaga|licita|concurso|curso|oficina de forma|newsletter|cookies?|privacidade|"
+                          r"compre|comprar|ingressos?$|saiba mais|leia mais|ver mais|menu|login|foto|cortesia|search|acesse|conhe[çc]a)\b", re.I)
+
+def manchete(l):
+    l = l.strip()
+    return (20 <= len(l) <= 140 and not l.startswith(("#", "http", "-", "|")) and _ANUNCIO.search(l)
+            and not _NAO_ANUNCIO.search(l) and len(l.split()) >= 4)
+
 def cod(fonte, linha):
     return hashlib.sha1((fonte + "|" + re.sub(r"\s+", " ", linha.strip())).encode("utf-8")).hexdigest()[:12]
 
 def peneirar(pasta, inicio, fim, saida, contexto=4, vistos=None):
     pad = padroes(inicio, fim)
     antigos = set(json.load(open(vistos, encoding="utf-8")).get("linhas", [])) if vistos and os.path.exists(vistos) else set()
+    dados_vistos = json.load(open(vistos, encoding="utf-8")) if vistos and os.path.exists(vistos) else {}
+    manchetes_antes = set(dados_vistos.get("manchetes", []))
+    primeira_vez = vistos and "manchetes" not in dados_vistos   # a primeira rodada só registra, para não despejar o arquivo inteiro
+    manchetes_agora, manchetes_novas = set(), []
     agora = set(); fontes_novas = 0
     with open(saida, "w", encoding="utf-8") as out:
         for caminho in sorted(glob.glob(os.path.join(pasta, "F*.txt"))):
@@ -119,6 +139,10 @@ def peneirar(pasta, inicio, fim, saida, contexto=4, vistos=None):
             for i, l in enumerate(linhas):
                 if l.startswith("## "): atual = l
                 pagina[i] = atual
+                if fonte.startswith("F") and not fonte.startswith(("FAGENDA", "FPLAT")) and manchete(l):
+                    cm = cod(fonte, "manchete|" + l); manchetes_agora.add(cm)
+                    if not primeira_vez and cm not in manchetes_antes and (cab, l.strip()) not in [(a, b) for a, b, _ in manchetes_novas]:
+                        manchetes_novas.append((cab, l.strip(), atual))
                 if (pad.search(l) or cobre_janela(l, inicio, fim)) and not ano_de_outra_epoca(l, inicio, fim):
                     c = cod(fonte, l); agora.add(c)
                     if vistos and c in antigos: continue
@@ -136,10 +160,16 @@ def peneirar(pasta, inicio, fim, saida, contexto=4, vistos=None):
                     out.write("\n%s\n" % pagina[i]); pag_ult = pagina[i]
                 elif i - ult > 1: out.write("  ...\n")
                 out.write(("★ " if vistos and i in novas else "") + l[:1200] + "\n"); ult = i
+        if manchetes_novas:
+            out.write("\n\n=================== MANCHETES NOVAS NOS SITES DAS CASAS (sem data no texto: abrir a página e achar os dias)\n")
+            for cab, l, pag in manchetes_novas:
+                out.write("★ %s | %s | %s\n" % (cab[:80], l, pag[3:][:160]))
     if vistos:
-        json.dump({"edicao": [str(inicio), str(fim)], "linhas": sorted(antigos | agora)},
+        json.dump({"edicao": [str(inicio), str(fim)], "linhas": sorted(antigos | agora),
+                   "manchetes": sorted(manchetes_antes | manchetes_agora)},
                   open(saida + ".vistos", "w", encoding="utf-8"))
-    print(f"{fontes_novas} fonte(s) com trechos" + (" novos" if vistos else ""), "->", saida)
+    print(f"{fontes_novas} fonte(s) com trechos" + (" novos" if vistos else ""),
+          f"· {len(manchetes_novas)} manchete(s) nova(s) sem data" + (" (primeira rodada: só registradas)" if primeira_vez else ""), "->", saida)
 
 if __name__ == "__main__":
     pasta, ini, fim, saida = sys.argv[1:5]

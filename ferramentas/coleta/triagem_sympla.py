@@ -68,7 +68,8 @@ def main(pasta):
                 motivo = "período longo, sem data precisa"
         if motivo:
             fora.append((motivo, e)); continue
-        prio = 2 if re.search(PUBLICO, alvo) else 1 if re.search(CULTURA, alvo) or re.search(r"\bteatro\b", alvo) or e.get("infantil") else 0
+        bileto_com_local = "bileto.sympla.com.br" in e.get("link", "") and e.get("local")   # teatros e casas (desde 17/12/2026)
+        prio = 2 if re.search(PUBLICO, alvo) or bileto_com_local else 1 if re.search(CULTURA, alvo) or re.search(r"\bteatro\b", alvo) or e.get("infantil") else 0
         cand.append((prio, e))
     cand.sort(key=lambda x: (-x[0], x[1]["inicio"]))
     rotulo = {2: "PRIORIDADE: equipamento público ou espaço cultural", 1: "cultural", 0: "verificar"}
@@ -86,7 +87,8 @@ def main(pasta):
                 temporada = f" | TEMPORADA em cartaz na semana até {quarta.isoformat()}: dias não informados" if di < hoje.isoformat() and df > di else ""
                 lugar = f"{e['local']}, {e['endereco']} {e['bairro']}".strip(" ,") or "local na página do evento"
                 f.write(f"{di} {hi} até {df} {hf} | {e['titulo']} | {lugar} | "
-                        f"organizador: {e['organizador']} | {e['link']}{' | a partir de ' + e['a_partir_de'] if e.get('a_partir_de') else ''}{temporada}"
+                        f"organizador: {e['organizador']} | {e['link']}{' | a partir de ' + e['a_partir_de'] if e.get('a_partir_de') else ''}"
+                        f"{' | página do Bileto: ingressos ' + e['preco_bileto'] if e.get('preco_bileto') else ''}{temporada}"
                         f"{' | INFANTIL (categoria infantil da Sympla)' if e.get('infantil') else ''}\n")
     with open(os.path.join(pasta, "sympla-descartados.txt"), "w", encoding="utf-8") as f:
         for m, e in sorted(fora, key=lambda x: x[0]):

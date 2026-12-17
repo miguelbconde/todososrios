@@ -771,6 +771,63 @@ def cidadecult(pasta):
     return {"materias_lidas": len(itens), "com_datas_a_frente": len(escopo), "falhas": falhas[:20]}
 
 
+# ------------------------------------------------------------------ Diário do Rio (desde 17/12/2026)
+# Cotejo com o Rio Show de 17/12/2026: a programação de rua e comunitária sem bilheteria (cortejos, feiras de
+# Natal em praças, rodas, mostras em centros culturais pequenos) só aparece na imprensa. O Diário do Rio publica
+# várias matérias de agenda por dia, com serviço (dia, hora, local). Radar de fatos, como o CidadeCULT.
+DIARIODORIO_FEEDS = ["https://diariodorio.com/agenda/feed/", "https://diariodorio.com/feed/"]
+DIARIODORIO_PAGINAS = 4
+_DR_ESCOPO = re.compile(r"diariodorio\.com/(agenda|cultura)/", re.I)
+
+
+def diariodorio(pasta):
+    """Matérias das seções Agenda e Cultura do Diário do Rio, com a matéria inteira e as datas citadas.
+    Tenta o feed da seção Agenda; se não existir, o feed geral, filtrado pelas seções."""
+    falhas, itens = [], {}
+    for feed in DIARIODORIO_FEEDS:
+        lidas = 0
+        for n in range(1, DIARIODORIO_PAGINAS + 1):
+            st, xml = baixar(feed + (f"?paged={n}" if n > 1 else ""))
+            time.sleep(PAUSA)
+            if st != 200 or "<item>" not in (xml or ""):
+                if n == 1:
+                    falhas.append(f"{feed} (código {st})")
+                break
+            for it in re.findall(r"<item>(.*?)</item>", xml, re.S):
+                link = re.search(r"<link>([^<]+)</link>", it)
+                titulo = re.search(r"<title>(.*?)</title>", it, re.S)
+                data = re.search(r"<pubDate>[^,]*,\s*(\d{1,2}) (\w{3}) (\d{4})", it)
+                corpo = re.search(r"<content:encoded><!\[CDATA\[(.*?)\]\]>", it, re.S) or re.search(r"<description>(.*?)</description>", it, re.S)
+                if not (link and titulo) or not _DR_ESCOPO.search(link.group(1)):
+                    continue
+                try:
+                    pub = dt.datetime.strptime(" ".join(data.groups()), "%d %b %Y").date() if data else HOJE
+                except ValueError:
+                    pub = HOJE
+                itens[link.group(1).strip()] = (limpo(re.sub(r"<!\[CDATA\[|\]\]>", "", titulo.group(1))), pub,
+                                                limpo(re.sub(r"<!\[CDATA\[|\]\]>", "", corpo.group(1)) if corpo else "", 3000))
+                lidas += 1
+        if lidas:
+            break
+    if itens:
+        falhas = []   # o feed geral serviu
+    escopo, fora = [], []
+    for url, (titulo, pub, texto) in itens.items():
+        futuras = [d for d in _datas_cidadecult(titulo + " " + texto, pub) if HOJE <= d <= HOJE + dt.timedelta(days=62)]
+        linha = (f"publicada em {pub.isoformat()} | {titulo} | {url} | datas citadas: "
+                 f"{', '.join(d.isoformat() for d in futuras) or 'nenhuma à frente'} | {texto}")
+        (escopo if futuras else fora).append(linha)
+    with open(os.path.join(pasta, "FAGENDA_diariodorio.txt"), "w", encoding="utf-8") as f:
+        f.write("FAGENDA_diariodorio | Diário do Rio — Agenda e Cultura (radar de fatos, imprensa: confirme na fonte oficial; "
+                "texto sempre próprio) | https://diariodorio.com/\n")
+        f.write("## matérias com datas nos próximos dois meses\n" + "\n".join(escopo) + "\n")
+        f.write("## matérias sem data à frente reconhecida: leia só os títulos\n")
+        f.write("\n".join(l.split(" | datas citadas")[0] for l in fora) + "\n")
+    if not itens and len(falhas) < len(DIARIODORIO_FEEDS):
+        falhas.append("feed sem matérias de Agenda ou Cultura (o formato do site pode ter mudado)")
+    return {"materias_lidas": len(itens), "com_datas_a_frente": len(escopo), "falhas": falhas[:20]}
+
+
 # ------------------------------------------------------------------ Tá Sendo (desde 16/12/2026)
 # Agenda carioca da noite e das rodas (tasendo.com.br), que junta plataformas de ingresso e agendas de produtores
 # e traz também as rodas de rua gratuitas, os ensaios de escola de samba e as festas que vendem pela Shotgun.
@@ -905,7 +962,7 @@ def main(pasta):
     os.makedirs(pasta, exist_ok=True)
     resumo = {"feito_em": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     for nome, func in (("sesc", sesc), ("arte_que_acontece", arte_que_acontece), ("concerto", concerto), ("riotur", riotur),
-                       ("riotur_carnaval", riotur_carnaval), ("bilheteria_digital", bilheteria_digital), ("allevents", allevents), ("visitrio", visitrio), ("tasendo", tasendo)):
+                       ("riotur_carnaval", riotur_carnaval), ("bilheteria_digital", bilheteria_digital), ("allevents", allevents), ("visitrio", visitrio), ("tasendo", tasendo), ("diariodorio", diariodorio)):
         try:
             resumo[nome] = func(pasta)
         except Exception as erro:  # uma agenda nunca derruba a ronda

@@ -40,6 +40,12 @@ def main(plat=None):
     if plat:
         linhas += [f"- Ingresso.com: {n_cine} sessões de cinema", f"- Sympla: {n_sym} eventos no Rio",
                    f"- Fever: {len(p.get('fever', {}).get('eventos', []))} eventos no Rio"]
+        bil = p.get("sympla", {}).get("bileto")
+        if bil:
+            linhas.append(f"- Bileto (Sympla): {bil.get('eventos', 0)} eventos, {bil.get('com_local', 0)} com local lido; "
+                          f"{bil.get('lidas_hoje', 0)} páginas abertas hoje" + (f"; falhas: {len(bil.get('falhas', []))}" if bil.get('falhas') else ""))
+            if bil.get("eventos", 0) > 20 and not bil.get("com_local") and bil.get("falhas"):
+                alarmes.append("a leitura do local dos eventos do Bileto falhou (navegador sem tela)")
     else:  # rodada só de publicação (entrega da redação): não há extração nova para contar
         linhas += ["- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`."]
     if plat and n_cine == 0:
