@@ -2,7 +2,7 @@
 """Agendas dedicadas da ronda diária (desde 22/11/2026): Sesc RJ, Arte que Acontece, (desde 24/11/2026) Revista CONCERTO
 e (desde 25/11/2026) o calendário oficial da Riotur (FAGENDA_riotur.txt, radar de fatos; cache em riotur-cache.json),
 a Bilheteria Digital (FPLAT_bilheteriadigital.txt), o AllEvents (FAGENDA_allevents.txt, radar), o feed do Visit Rio
-(FAGENDA_visitrio.txt, radar) e (desde 17/12/2026) o feed da Agenda Rio do CidadeCULT (FAGENDA_cidadecult.txt, radar).
+(FAGENDA_visitrio.txt, radar). O leitor do CidadeCULT (cidadecult) está pronto, mas fora da ronda: o site barra o GitHub.
 
 Por decisão editorial, os eventos dessas duas fontes entram por padrão na rotina da redação.
 Este programa comum (sem IA) lê as agendas e grava, na pasta da ronda, dois arquivos que a
@@ -729,7 +729,9 @@ def _datas_cidadecult(texto, publicada):
 
 
 def cidadecult(pasta):
-    """Portal CidadeCULT, categoria Agenda Rio (radar de fatos, imprensa). O feed traz a matéria inteira, com o bloco
+    """FORA DA RONDA desde 17/12/2026: o site responde 403 às visitas vindas do GitHub (bloqueio pelo endereço da nuvem;
+    não contornamos). O feed é lido pela redação, com a ferramenta de leitura de páginas do Claude (protocolo, seção 2.3).
+    Fica aqui para voltar à ronda se o bloqueio cair. Portal CidadeCULT, categoria Agenda Rio (radar de fatos, imprensa). O feed traz a matéria inteira, com o bloco
     "Serviço" (dia, hora, local, endereço, preço). As regras para robôs do site liberam a leitura."""
     falhas, itens = [], {}
     for n in range(1, CIDADECULT_PAGINAS + 1):
@@ -903,8 +905,7 @@ def main(pasta):
     os.makedirs(pasta, exist_ok=True)
     resumo = {"feito_em": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     for nome, func in (("sesc", sesc), ("arte_que_acontece", arte_que_acontece), ("concerto", concerto), ("riotur", riotur),
-                       ("riotur_carnaval", riotur_carnaval), ("bilheteria_digital", bilheteria_digital), ("allevents", allevents), ("visitrio", visitrio), ("cidadecult", cidadecult),
-                       ("tasendo", tasendo)):
+                       ("riotur_carnaval", riotur_carnaval), ("bilheteria_digital", bilheteria_digital), ("allevents", allevents), ("visitrio", visitrio), ("tasendo", tasendo)):
         try:
             resumo[nome] = func(pasta)
         except Exception as erro:  # uma agenda nunca derruba a ronda
