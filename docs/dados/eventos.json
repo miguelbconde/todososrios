@@ -5,7 +5,7 @@
   "fim": "2027-02-15",
   "titulo": "Programação de hoje até 15 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-17T05:55-03:00",
+ "atualizado_em": "2026-12-17T05:56-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -5836,6 +5836,10 @@
     {
      "data": "2026-12-25",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -5860,7 +5864,7 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26",
    "id": "f-9c32f4fcb4",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Forró at Forró da Glória.",
    "sinopse_es": "Forró en Forró da Glória.",
    "faixa": "gratis",
@@ -6782,6 +6786,10 @@
     {
      "data": "2026-12-26",
      "hora": "14:00"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "14:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -6806,7 +6814,7 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26",
    "id": "f-563268df51",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Samba at Bar Mercadores, Centro.",
    "sinopse_es": "Samba en Bar Mercadores, Centro.",
    "faixa": "gratis",
@@ -10607,6 +10615,14 @@
     {
      "data": "2026-12-21",
      "hora": "15:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "15:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -10631,6 +10647,7 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26",
    "id": "f-0f4cb1cf21",
    "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17",
    "sinopse_en": "Samba and pagode at Clube 4 Linhas, Bento Ribeiro.",
    "sinopse_es": "Samba y pagode en Clube 4 Linhas, Bento Ribeiro.",
    "faixa": "gratis",
@@ -10754,41 +10771,6 @@
      "hora": "18:00"
     }
    ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Forró no Hops Rio",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Hops Rio",
-   "endereco": "Travessa do Comércio, 20",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Forró no Hops Rio, no Centro.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26",
-   "id": "f-5fa054c855",
-   "entrou_em": "2026-12-16",
-   "sinopse_en": "Forró at Hops Rio, Centro.",
-   "sinopse_es": "Forró en Hops Rio, Centro.",
-   "faixa": "gratis",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "18:00"
-    }
-   ],
    "preco_texto": "A partir de R$ 24",
    "preco_min": 24.0,
    "preco_max": 24.0,
@@ -10849,6 +10831,50 @@
    "sinopse_en": "Marcelo Freixo, Jamil Chade and state representative Renata Souza discuss the paths of democracy, the international political scene and the impact of Brazil's elections.",
    "sinopse_es": "Marcelo Freixo, Jamil Chade y la diputada Renata Souza debaten los rumbos de la democracia, el escenario político internacional y el impacto de las elecciones brasileñas.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró no Hops Rio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Hops Rio",
+   "endereco": "Travessa do Comércio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Forró no Hops Rio, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26",
+   "id": "f-5fa054c855",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "Forró at Hops Rio, Centro.",
+   "sinopse_es": "Forró en Hops Rio, Centro.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -13650,6 +13676,41 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Tarde de samba e pagode no Boteco na Rua, em Campo Grande.",
+   "titulo": "Nada Mal pra uma Segunda",
+   "local": "Boteco na Rua",
+   "endereco": "Rua Itatitara, 355",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/nada-mal-pra-uma-segunda/3683377",
+   "id": "f-2494ec7775",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A samba and pagode afternoon at Boteco na Rua, in Campo Grande.",
+   "sinopse_es": "Tarde de samba y pagode en Boteco na Rua, en Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "de R$ 20 a R$ 4.000",
    "preco_min": 20,
    "preco_max": 4000,
@@ -13745,6 +13806,45 @@
    "sinopse_en": "Pagode show with the series O Povo Canta Rei at Quintal da Clementina, Centro.",
    "sinopse_es": "Show de pagode con el proyecto O Povo Canta Rei en Quintal da Clementina, Centro.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 99 (na Sympla)",
+   "preco_min": 99.0,
+   "preco_max": 99.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Feyjão faz o Réveillon dos Apressados e um ensaio em 3 de janeiro na Casa Horto, no Jardim Botânico.",
+   "titulo": "Feyjão no Horto",
+   "local": "Casa Horto",
+   "endereco": "Rua Pacheco Leão, 696",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/feyjao-no-horto-27-12-reveillon-dos-apressados/3681957",
+   "id": "f-9a227340b6",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Feyjão hosts the 'Réveillon dos Apressados' and a rehearsal on January 3 at Casa Horto, in Jardim Botânico.",
+   "sinopse_es": "Feyjão hace el 'Réveillon dos Apressados' y un ensayo el 3 de enero en Casa Horto, en el Jardim Botânico.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -14488,6 +14588,41 @@
    "sessoes": [
     {
      "data": "2027-01-01",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Terreiro de Crioulo abre o ano no Renascença Clube, no Andaraí, com samba e pagode.",
+   "titulo": "Abrindo Caminhos: Terreiro de Crioulo no Renascença",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/abrindo-caminhos-terreiro-de-crioulo-no-renascenca-clube/3672704",
+   "id": "f-2e7d7d7aa9",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Terreiro de Crioulo opens the year at Renascença Clube, in Andaraí, with samba and pagode.",
+   "sinopse_es": "El Terreiro de Crioulo abre el año en el Renascença Clube, en Andaraí, con samba y pagode.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
      "hora": "17:00"
     }
    ],
@@ -14559,6 +14694,41 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Tarde de samba e pagode no Sunset Gigóia, com Bernini, Tentasamba e Di Propósito entre as atrações. Grátis, segundo a agenda.",
+   "titulo": "Feliz no Simples",
+   "local": "Sunset Gigóia",
+   "endereco": "Ilha da Gigóia, 250",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feliz-no-simples-2027-01-02",
+   "id": "f-837cc11943",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A samba and pagode afternoon at Sunset Gigóia, with Bernini, Tentasamba and Di Propósito among the attractions. Free, according to the listing.",
+   "sinopse_es": "Tarde de samba y pagode en Sunset Gigóia, con Bernini, Tentasamba y Di Propósito entre las atracciones. Gratis, según la agenda.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "15:00"
     }
    ],
@@ -14594,6 +14764,41 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30,8 (na Sympla)",
+   "preco_min": 30.8,
+   "preco_max": 30.8,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Primeiro Sambinha da Gigóia do ano, com Thiago Soares e Arlindinho entre as atrações, na Ilha Itanhangá.",
+   "titulo": "Sambinha da Gigóia: o primeiro do ano",
+   "local": "Ilha Itanhangá",
+   "endereco": "Estrada da Barra da Tijuca, 793",
+   "bairro": "Itanhangá",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/sambinha-da-gigoia-o-primeiro-do-ano/3625912",
+   "id": "f-f9f33f2428",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The year's first Sambinha da Gigóia, with Thiago Soares and Arlindinho among the attractions, at Ilha Itanhangá.",
+   "sinopse_es": "El primer Sambinha da Gigóia del año, con Thiago Soares y Arlindinho entre las atracciones, en la Ilha Itanhangá.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "16:00"
     }
    ],
@@ -14621,6 +14826,41 @@
    "entrou_em": "2026-12-17",
    "sinopse_en": "A samba gathering with Estação Primeira de Mangueira, Mocidade Independente de Padre Miguel and samba lead singers, at Quintal da Lapa.",
    "sinopse_es": "Encuentro de samba con Estação Primeira de Mangueira, Mocidade Independente de Padre Miguel y cantores de samba, en Quintal da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,5 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Terreiro de Crioulo recebe Paulinho Mocidade no Quintal do Terreiro, em Realengo.",
+   "titulo": "Terreiro de Crioulo convida Paulinho Mocidade",
+   "local": "Quintal do Terreiro",
+   "endereco": "Rua do Imperador, 1075",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-convida-paulinho-mocidade/3677483",
+   "id": "f-663bd30b9c",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Terreiro de Crioulo welcomes Paulinho Mocidade at Quintal do Terreiro, in Realengo.",
+   "sinopse_es": "El Terreiro de Crioulo recibe a Paulinho Mocidade en el Quintal do Terreiro, en Realengo.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -14944,6 +15184,41 @@
    "sessoes": [
     {
      "data": "2027-01-03",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Roda do grupo Bom Gosto no Renascença Clube, no Andaraí.",
+   "titulo": "Roda de Samba do Bom Gosto no Renascença",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-bom-gosto-renascenca/3674995",
+   "id": "f-6b1992b7f0",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A samba session by the group Bom Gosto at Renascença Clube, in Andaraí.",
+   "sinopse_es": "Rueda del grupo Bom Gosto en el Renascença Clube, en Andaraí.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
      "hora": "16:00"
     }
    ],
@@ -14973,6 +15248,41 @@
    "sinopse_en": "Closing of the Festival de Verão do Rio at Museu do Amanhã with S.O.S. – Sound of Sunset, with Mochakk, from 4 p.m.",
    "sinopse_es": "Cierre del Festival de Verão do Rio en el Museu do Amanhã con S.O.S. – Sound of Sunset, con Mochakk, desde las 16 h.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 45",
+   "preco_min": 45.0,
+   "preco_max": 45.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Show Arlindinho canta Arlindo, com samba e pagode, no Parque Bar, na Lagoa.",
+   "titulo": "Arlindinho canta Arlindo",
+   "local": "Parque Bar",
+   "endereco": "Avenida Borges de Medeiros, s/n",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/parque-arlindinho-canta-arlindo-03-01",
+   "id": "f-9336500e32",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The show Arlindinho canta Arlindo, with samba and pagode, at Parque Bar, in Lagoa.",
+   "sinopse_es": "Show Arlindinho canta Arlindo, con samba y pagode, en Parque Bar, en Lagoa.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {

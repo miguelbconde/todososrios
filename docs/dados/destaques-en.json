@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T05:55-03:00",
+ "atualizado_em": "2026-12-17T05:56-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -403,20 +403,6 @@
   {
    "data": "2026-12-27",
    "hora": "15:00",
-   "titulo": "Puro Suco do Samba",
-   "local": "Badalado Isla Club",
-   "bairro": "Barra da Tijuca",
-   "porque": "In Barra da Tijuca.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2642cfefce&dia=2026-12-27"
-  },
-  {
-   "data": "2026-12-27",
-   "hora": "15:00",
    "titulo": "Pré do Revela: Revelação, BokaLoka e Alvorada",
    "local": "Quintal da Lapa",
    "bairro": "Lapa",
@@ -427,6 +413,20 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-594b0671fd&dia=2026-12-27"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "16:00",
+   "titulo": "Nada Mal pra uma Segunda",
+   "local": "Boteco na Rua",
+   "bairro": "Campo Grande",
+   "porque": "Low-priced, in Campo Grande.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2494ec7775&dia=2026-12-27"
   },
   {
    "data": "2026-12-27",
