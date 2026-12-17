@@ -5416,6 +5416,39 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "Preço não informado; ingressos pela Sympla",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do feed do CidadeCULT lido em 17/12/2026; preço não informado (venda pela Sympla, página não aberta para poupar o limite de uso). Conferir na Sympla na próxima rodada.",
+   "aviso": "",
+   "titulo": "Celebrando Ivan Lins: Jane Duboc e Gilson Peranzzetta",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Acaso Cultural",
+   "endereco": "Rua Vicente de Sousa, 16",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Jane Duboc e Gilson Peranzzetta apresentam \"Celebrando Ivan Lins\", homenagem ao compositor, na programação de fim de ano do Acaso Cultural.",
+   "fonte": "CidadeCULT (Agenda Rio)",
+   "link": "https://cidadecult.com.br/acaso-cultural-encerra-o-ano-com-recital-de-piano-e-homenagem-a-ivan-lins/",
+   "trecho_fonte": "Sexta, 18/12, 20h (Jane Duboc e Gilson Peranzzetta, \"Celebrando Ivan Lins\") | Acaso Cultural | Rua Vicente de Sousa, 16, Botafogo",
+   "id": "f-2944acecff",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 16,99 (na Sympla)",
    "preco_min": 16.99,
    "preco_max": 16.99,
@@ -6906,32 +6939,37 @@
     {
      "data": "2026-12-19",
      "hora": "15:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
     }
    ],
-   "preco_texto": "Grátis",
+   "preco_texto": "Ingresso antecipado gratuito (entrada sem fila até as 19h) ou \"Colaborativo com Copo\"; na lista da Shotgun, a partir de R$ 20",
    "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
+   "preco_max": 20,
+   "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Grátis segundo o Tá Sendo; nenhuma venda na ronda.",
+   "nota_redacao": "Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Hora da ficha é a do samba (17h); casa abre às 15h. A página não dá os valores dos ingressos; R$ 20 é o 'a partir de' da lista. Classificação não informada.",
    "aviso": "",
-   "tipo": "evento",
+   "titulo": "Cozinha Arrumada na Quadra do Cardosão",
    "areas": [
     "Música"
    ],
-   "titulo": "Cozinha Arrumada na Quadra do Cardosão",
+   "tipo": "evento",
    "local": "Quadra do Cardosão",
    "endereco": "Rua Cardoso Júnior, 420",
    "bairro": "Laranjeiras",
    "regiao": "Zona Sul",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/cozinha-arrumada-na-quadra-do-cardosao-19-de-dezembro",
-   "sinopse": "Tarde de samba na quadra do Cardosão, em Laranjeiras, com entrada grátis segundo a agenda.",
-   "fonte": "Tá Sendo (agenda)",
-   "trecho_fonte": "2026-12-19 15:00 | Cozinha Arrumada Na Quadra Do Cardosão • 19 De Dezembro | Quadra do Cardosão · Laranjeiras | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/cozinha-arrumada-na-quadra-do-cardosao-19-de-dezembro | endereço: Rua Cardoso Júnior, 420 | organizador: Corcovado Rio Produções",
+   "sinopse": "O grupo Cozinha Arrumada faz três sets de samba na quadra do Cardosão, com a DJ May nos intervalos. A casa abre às 15h e o samba começa às 17h.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/cozinha-arrumada-na-quadra-do-cardosao-19-12",
+   "trecho_fonte": "sáb 19/12 | 15:00 | Cozinha Arrumada Na Quadra Do Cardosão • 19 De Dezembro | Quadra do Cardosão | R$ 20,00 || 15h às 23h; o samba começa às 17h || Rua Cardoso Júnior, 420, Laranjeiras || ingresso antecipado gratuito, com entrada sem fila até as 19h, ou \"Colaborativo com Copo\"",
    "id": "f-f25cda0fe4",
-   "entrou_em": "2026-12-17"
+   "entrou_em": "2026-12-17",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -7635,6 +7673,40 @@
    "trecho_fonte": "2026-12-19 19:00 até 2026-12-20 01:30 | PAGODE DA CASINHA  com LUCCA  -  ÚLTIMO DO ANO! | CENTRO CULTURAL CAPIBERIBE 27, Rua Capiberibe, 27 Santo Cristo | organizador: CENTRO CULTUTAL CAPIBERIBE 27 | https://www.sympla.com.br/evento/pagode-da-casinha-com-lucca-ultimo-do-ano/3682877 | a partir de R$ 23,99 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-1ef4a83f32",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10 (na Shotgun)",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Ballroom Rio Awards + Bailexxie",
+   "areas": [
+    "Teatro",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Sunset Night",
+   "endereco": "Praia Belo Jardim, 11",
+   "bairro": "Galeão (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "Cerimônia de premiação da comunidade ballroom do Rio, seguida de festa com DJ Lexxie, b o u t e Klay e pocket show de Cesanne e Beatriz Pimenta.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/ballroom-rio-awards-bail-exxie",
+   "trecho_fonte": "sáb 19/12 | 19:00 | Ballroom Rio Awards + Bailexxie | Sunset Night | R$ 10,00 || 19:00 às 07:00 || Praia Belo Jardim, 11, Galeão || premiação da comunidade ballroom, seguida de um after com DJs e show",
+   "id": "f-2631aacddc",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -8788,6 +8860,39 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "23:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 80 (na Shotgun)",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Preço é o 'a partir de' da lista; a página não dá inteira e meia. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Noise Democracy: Dina Summer (live), Local Suicide e Subterrânea DJs",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Clube dos Democráticos",
+   "endereco": "Rua Riachuelo, 91",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Noite de eletrônica sombria da Noise Democracy com Dina Summer ao vivo, set do Local Suicide e os DJs da Subterrânea: dark wave, italo disco, techno e EBM. Até as 6h.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/noise-democracy-dina-summer-live-local-suicide-dj-set",
+   "trecho_fonte": "sáb 19/12 | 23:00 | Dina Summer (Live) + Local Suicide (Dj) + Subterrânea Djs | Clube dos Democráticos | R$ 80,00 || 23h às 6h || Rua Riachuelo, 91, Lapa || Dark Wave, Italo Disco, Electronica, Techno e EBM",
+   "id": "f-bb0f4d31ed",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "23:55"
     }
    ],
@@ -9283,6 +9388,40 @@
    "trecho_fonte": "2026-12-20 13:00 | Baile das Passistas no Alto Vidigal 20-12 | Alto Vidigal Brasil · Vidigal | Samba, Pagode, Funk | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/baile-das-passistas-no-alto-vidigal-20-12 | endereço: Rua Armando Almeida Lima, 2 | organizador: Alto Vidigal Brasil",
    "id": "f-6aca0b6ff6",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Encontro gratuito com ingresso colaborativo a partir de R$ 10 (na Shotgun)",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. A página fala em encontro gratuito com ingresso colaborativo; não marquei grátis porque a venda é a partir de R$ 10. Classificação não informada.",
+   "aviso": "",
+   "titulo": "R.U.A. – Resistência Underground Antifascista",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Praça Mauá",
+   "endereco": "Praça Mauá, s/n",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "DJs ocupam a Praça Mauá com funk, techno, breakbeat, grime, bass e house, entre eles Glau Tavares, Quimera, NORA e CUCA. Das 14h à meia-noite.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/r-u-a-resistencia-underground-antifascista-na-rua",
+   "trecho_fonte": "dom 20/12 | 14:00 | R.U.A — Resistência Underground Antifascista | Praça Mauá | R$ 10,00 || 14:00 às 00:00 || Praça Mauá, s/n, Centro || evento de rua, realizado na praça pública || ingressos colaborativos",
+   "id": "f-5bd0d82fdc",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -9949,6 +10088,40 @@
      "hora": "17:00"
     }
    ],
+   "preco_texto": "A partir de R$ 25 (na Shotgun)",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Line-up ainda 'em breve' na página. Seções: performance (Teatro) e festa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Reino de Ophidia: 7 anos da House of Mamba Negra",
+   "areas": [
+    "Teatro",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Gafieira Elite",
+   "endereco": "Rua Frei Caneca, 4",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Baile de vogue e passarela que comemora os 7 anos da House of Mamba Negra, com tema de répteis e categorias de competição, inclusive para iniciantes. Das 17h às 22h.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/reino-de-ophidia",
+   "trecho_fonte": "dom 20/12 | 17:00 | Reino De Ophidia | Gafieira Elite | R$ 25,00 || 17h às 22h || Rua Frei Caneca, 4 - Centro || baile de vogue e passarela com temática de répteis, comemorando os 7 anos da House of Mamba Negra",
+   "id": "f-5fb6eff3e5",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": 0,
    "preco_max": 0,
@@ -10048,16 +10221,16 @@
      "hora": "18:00"
     }
    ],
-   "preco_texto": "A partir de R$ 20",
-   "preco_min": 20.0,
-   "preco_max": 20.0,
+   "preco_texto": "A partir de R$ 25 (na Shotgun)",
+   "preco_min": 25,
+   "preco_max": 25,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "nota_redacao": "Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Preço é o 'a partir de' da lista; a página remete à venda em casasavana.com.br. Classificação não informada.",
    "aviso": "",
-   "titulo": "Terreiro De Crioulo Na Savana",
+   "titulo": "Terreiro de Crioulo na Savana",
    "areas": [
     "Música"
    ],
@@ -10066,12 +10239,13 @@
    "endereco": "Rua Camerino, 162",
    "bairro": "Centro",
    "regiao": "Centro",
-   "sinopse": "Samba na Casa Savana, no Centro.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/terreiro-de-crioulo-na-savana",
-   "trecho_fonte": "2026-12-20 18:00 | Terreiro De Crioulo Na Savana | Casa Savana · Centro | Samba | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/terreiro-de-crioulo-na-savana | endereço: Rua Camerino, 162 | organizador: Casa Savana",
+   "sinopse": "Roda de samba e pagode do Terreiro de Crioulo na Casa Savana, num encontro dedicado à ancestralidade que encerra 2026. Vai até a 1h.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/terreiro-de-crioulo-na-savana",
+   "trecho_fonte": "dom 20/12 | 18:00 | Terreiro De Crioulo Na Savana | Casa Savana | R$ 25,00 || das 18:00 à 01:00 || Rua Camerino, 162 - Centro || Pagode e Samba",
    "id": "f-784957f848",
-   "entrou_em": "2026-12-16"
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,

@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-17 09:28 UTC",
- "segundos": 299,
+ "feito_em": "2026-12-17 10:03 UTC",
+ "segundos": 260,
  "fontes": [
   {
    "ids": [
@@ -78,9 +78,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 12 página(s)"
+    "texto de 11 página(s)"
    ],
-   "caracteres": 51252,
+   "caracteres": 50578,
    "url_final": "https://www.gov.br/arquivonacional/pt-br",
    "paginas": [
     "https://www.gov.br/arquivonacional/pt-br",
@@ -90,13 +90,12 @@
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/bases-de-dados-e-instrumentos-de-pesquisa",
     "https://www.gov.br/arquivonacional/pt-br/acesso-a-informacao/institucional/acervo",
     "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/satisfacao",
-    "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/reproducao-de-documentos-e-emissao-de-certidoes",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/decreto",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/orientacao-tecnica-1",
     "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/legislacao"
    ],
-   "mencoes_de_data": 77,
+   "mencoes_de_data": 76,
    "situacao": "coletada",
    "arquivo": "F005.txt"
   },
@@ -130,7 +129,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30321,
+   "caracteres": 30332,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -170,7 +169,7 @@
     "dados estruturados (11 eventos)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 30338,
+   "caracteres": 29934,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -187,7 +186,7 @@
     "https://zig.tickets/evento/pedro-menezes-2912",
     "https://zig.tickets/evento/flavia-saolli-3012"
    ],
-   "mencoes_de_data": 189,
+   "mencoes_de_data": 190,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -224,7 +223,7 @@
    "degraus": [
     "texto de 20 página(s)"
    ],
-   "caracteres": 71304,
+   "caracteres": 71343,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -248,7 +247,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 264,
+   "mencoes_de_data": 263,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -264,13 +263,14 @@
    "degraus": [
     "feed (15 itens)",
     "feed (15 itens)",
-    "texto de 12 página(s)"
+    "texto de 13 página(s)"
    ],
-   "caracteres": 67339,
+   "caracteres": 71207,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
     "https://www.correios.com.br/acesso-a-informacao/acoes-e-programas",
+    "https://www.correios.com.br/central-de-informacoes/boletim-aos-clientes/programa-de-renegociacao-de-dividas-dos-correios",
     "https://www.correios.com.br/enviar/encomendas/nacional/nacional",
     "https://www.correios.com.br/enviar/encomendas/nacional",
     "https://www.correios.com.br/enviar/encomendas/internacional",
@@ -282,7 +282,7 @@
     "https://www.correios.com.br/enviar/precisa-de-ajuda/guia-de-enderecamento/guia-de-enderecamento",
     "https://www.correios.com.br/enviar/precisa-de-ajuda/correios-de-a-a-z"
    ],
-   "mencoes_de_data": 54,
+   "mencoes_de_data": 55,
    "situacao": "coletada",
    "arquivo": "F020.txt"
   },
@@ -538,9 +538,29 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 13 página(s)"
+   ],
+   "caracteres": 28238,
+   "url_final": "https://liesa.com.br/noticias/",
+   "paginas": [
+    "https://liesa.com.br/noticias/",
+    "https://www.riocarnaval.com/",
+    "https://liesa.com.br/ingressos/",
+    "https://liesa.com.br/sustentabilidade/faq.html",
+    "https://liesa.com.br/carnaval/mapa-do-sambodromo.html",
+    "https://liesa.com.br/carnaval/escolas.html",
+    "https://liesa.com.br/ingressos/camarotes.html",
+    "https://liesa.com.br/ingressos/frisas.html",
+    "https://liesa.com.br/carnaval/horario-dos-desfiles.html",
+    "https://liesa.com.br/memoria/outros-carnavais/",
+    "https://liesa.com.br/carnaval/ranking.html",
+    "https://liesa.com.br/memoria/colocacoes.html",
+    "https://liesa.com.br/carnaval/justificativa-dos-jurados.html"
+   ],
+   "mencoes_de_data": 148,
+   "situacao": "coletada",
+   "arquivo": "F037.txt"
   },
   {
    "ids": [
@@ -608,18 +628,17 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 5 página(s)"
+    "texto de 4 página(s)"
    ],
-   "caracteres": 15798,
+   "caracteres": 13218,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial",
     "https://www.gov.br/iphan/pt-br/assuntos/programa-conviver",
-    "https://www.gov.br/iphan/pt-br/acesso-a-informacao/acoes-e-programas",
     "https://www.gov.br/iphan/pt-br/composicao"
    ],
-   "mencoes_de_data": 19,
+   "mencoes_de_data": 18,
    "situacao": "coletada",
    "arquivo": "F046.txt"
   },
@@ -632,9 +651,28 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error timed out>"
+   "degraus": [
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 31493,
+   "url_final": "https://www.realgabinete.com.br",
+   "paginas": [
+    "https://www.realgabinete.com.br",
+    "https://www.realgabinete.com.br/Agenda",
+    "https://www.realgabinete.com.br/O-RGPL/Associe-se",
+    "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Sobre-o-Real-Gabinete/Historia",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Breve-Cronologia",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Presidentes",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Cooperadores",
+    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Estatuto-Social",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
+    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
+   ],
+   "mencoes_de_data": 9,
+   "situacao": "coletada",
+   "arquivo": "F049.txt"
   },
   {
    "ids": [
@@ -667,9 +705,25 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error timed out>"
+   "degraus": [
+    "texto de 9 página(s)"
+   ],
+   "caracteres": 16675,
+   "url_final": "https://salaceciliameireles.rj.gov.br",
+   "paginas": [
+    "https://salaceciliameireles.rj.gov.br",
+    "https://salaceciliameireles.rj.gov.br/programacao-2/",
+    "https://salaceciliameireles.rj.gov.br/programacao/teste-1-en/",
+    "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versailles/",
+    "https://salaceciliameireles.rj.gov.br/salas/sala-cecilia-meireles/",
+    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-ufrj-xxix-panorama-da-musica-brasileira-atual/",
+    "https://salaceciliameireles.rj.gov.br/programacao/centre-de-musique-baroque-de-versaille-a-lopera/",
+    "https://salaceciliameireles.rj.gov.br/programacao/30-anos-da-academia-brasileira-de-literatura-de-cordel/",
+    "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-unirio/"
+   ],
+   "mencoes_de_data": 82,
+   "situacao": "coletada",
+   "arquivo": "F051.txt"
   },
   {
    "ids": [
@@ -724,22 +778,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 6 página(s)"
-   ],
-   "caracteres": 8238,
-   "url_final": "https://teatrorivalrefit.com.br",
-   "paginas": [
-    "https://teatrorivalrefit.com.br",
-    "https://teatrorivalrefit.com.br/eventos/",
-    "https://teatrorivalrefit.com.br/",
-    "https://teatrorivalrefit.com.br/page/2/",
-    "https://teatrorivalrefit.com.br/page/3/",
-    "https://teatrorivalrefit.com.br/page/60/"
-   ],
-   "mencoes_de_data": 43,
-   "situacao": "coletada",
-   "arquivo": "F062.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 503)"
   },
   {
    "ids": [
@@ -784,9 +825,28 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "recusou a visita (código 403)"
+   "degraus": [
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 87638,
+   "url_final": "https://www.anitaschwartz.com.br/",
+   "paginas": [
+    "https://www.anitaschwartz.com.br/",
+    "https://www.anitaschwartz.com.br/exposicoes/",
+    "https://www.anitaschwartz.com.br/exposicoes/nuas-e-vestidas-de-cristina-salgado/",
+    "https://www.anitaschwartz.com.br/2026/10/save-the-date-quintal-de-rosana-palazyan/",
+    "https://www.anitaschwartz.com.br/2026/08/save-the-date-nuas-e-vestidas-de-cristina-saldago/",
+    "https://www.anitaschwartz.com.br/2026/04/luciano-figueiredo-inaugura-a-individual-por-toda-parte-escreverei-o-teu-nome/",
+    "https://www.anitaschwartz.com.br/2026/04/michelle-rosset-participa-da-exposicao-coletiva-espacotempo/",
+    "https://www.anitaschwartz.com.br/2026/04/veludo-exposicao-coletiva-abre-dia-14-04-2026-com-curadoria-de-ulisses-carrilho/",
+    "https://www.anitaschwartz.com.br/2026/03/cristina-salgado-inaugura-instalacao-no-octogono-da-pinacote-da-sao-paulo/",
+    "https://www.anitaschwartz.com.br/2026/02/marjo-mizumoto-inaugura-aonde-eu-queria-estar/",
+    "https://www.anitaschwartz.com.br/2025/11/apresentando-abertura-da-exposicao-gas-25-26/",
+    "https://www.anitaschwartz.com.br/2025/11/visita-guiada-com-pedro-valera/"
+   ],
+   "mencoes_de_data": 384,
+   "situacao": "coletada",
+   "arquivo": "F065.txt"
   },
   {
    "ids": [
@@ -853,7 +913,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 4754,
+   "caracteres": 4647,
    "url_final": "https://bluenoterio.com.br/shows/",
    "paginas": [
     "https://bluenoterio.com.br/shows/",
@@ -1262,20 +1322,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 4 página(s)"
-   ],
-   "caracteres": 6109,
-   "url_final": "https://www.gov.br/jbrj/pt-br",
-   "paginas": [
-    "https://www.gov.br/jbrj/pt-br",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
-    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
-   ],
-   "mencoes_de_data": 16,
-   "situacao": "coletada",
-   "arquivo": "F093.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
@@ -1723,9 +1772,28 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 31699,
+   "url_final": "https://vivorio.com.br",
+   "paginas": [
+    "https://vivorio.com.br",
+    "https://vivorio.com.br/ingressos/",
+    "https://vivorio.com.br/no-dia-do-show/",
+    "https://vivorio.com.br/faca-seu-evento/",
+    "https://vivorio.com.br/eventos/paulinho-da-viola-2/",
+    "https://vivorio.com.br/eventos/leandro-karnal/",
+    "https://vivorio.com.br/eventos/pitty/",
+    "https://vivorio.com.br/eventos/rick-wakeman/",
+    "https://vivorio.com.br/eventos/vanessa-da-mata-2027/",
+    "https://vivorio.com.br/eventos/tarja-turunen/",
+    "https://vivorio.com.br/eventos/jorge-vercillo-2027/",
+    "https://vivorio.com.br/eventos/mundo-torajo/"
+   ],
+   "mencoes_de_data": 109,
+   "situacao": "coletada",
+   "arquivo": "F126.txt"
   },
   {
    "ids": [
@@ -1839,9 +1907,32 @@
    "regioes": [
     "Zona Sudoeste"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error timed out>"
+   "degraus": [
+    "feed (10 itens)",
+    "venda oficial (1 páginas)",
+    "texto de 14 página(s)"
+   ],
+   "caracteres": 20245,
+   "url_final": "https://museudopontal.org.br",
+   "paginas": [
+    "https://museudopontal.org.br",
+    "https://museudopontal.org.br/exposicoes/",
+    "https://museudopontal.org.br/programacao/",
+    "https://museudopontal.org.br/exposicoes-anteriores/",
+    "https://museudopontal.org.br/exposicao/festas-sambas-e-outros-carnavais/",
+    "https://museudopontal.org.br/exposicao/veio-a-escuta-do-sertao/",
+    "https://museudopontal.org.br/exposicao/roraimarte-iii/",
+    "https://museudopontal.org.br/exposicao/jose-bezerra-e-artistas-do-vale-do-catimbau-1/",
+    "https://museudopontal.org.br/exposicao/jacques-100-anos/",
+    "https://museudopontal.org.br/exposicao/novos-ares-pontal-reinventado/",
+    "https://museudopontal.org.br/programacao/comunicado-20-de-dezembro-e-o-ultimo-dia-do-ano-para-visitar-o-museu-do-pontal/",
+    "https://museudopontal.org.br/programacao/dezembro/",
+    "https://museudopontal.org.br/eventos/novasexposicoes/",
+    "https://bileto.sympla.com.br/event/69316/d/111449"
+   ],
+   "mencoes_de_data": 23,
+   "situacao": "coletada",
+   "arquivo": "F136.txt"
   },
   {
    "ids": [
@@ -2044,7 +2135,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -2058,7 +2149,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 37989,
+   "caracteres": 38026,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2076,7 +2167,7 @@
     "https://www.travessa.com.br/dvds/filmes",
     "https://www.travessa.com.br/dvds/show"
    ],
-   "mencoes_de_data": 28,
+   "mencoes_de_data": 29,
    "situacao": "coletada",
    "arquivo": "F189.txt"
   },
@@ -2112,7 +2203,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "ids": [
@@ -2123,9 +2214,24 @@
    "regioes": [
     "Várias"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error timed out>"
+   "degraus": [
+    "venda oficial (1 páginas)",
+    "texto de 7 página(s)"
+   ],
+   "caracteres": 40275,
+   "url_final": "https://www.osb.com.br/",
+   "paginas": [
+    "https://www.osb.com.br/",
+    "https://www.osb.com.br/osb-jovem/",
+    "https://www.osb.com.br/programacao/",
+    "https://www.osb.com.br/conexoes-musicais/",
+    "https://www.osb.com.br/programa-de-amigos-da-osb/",
+    "https://www.osb.com.br/orquestra-sinfonica-brasileira-anuncia-temporada-2026-com-programas-inspirados-na-literatura-e-nas-artes-visuais/",
+    "https://bileto.sympla.com.br/event/130271?share_id=1-copiarlink"
+   ],
+   "mencoes_de_data": 30,
+   "situacao": "coletada",
+   "arquivo": "F192.txt"
   },
   {
    "ids": [
@@ -2314,9 +2420,18 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 2 página(s)"
+   ],
+   "caracteres": 5280,
+   "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
+   "paginas": [
+    "https://galeriapatriciacosta.com.br/exposicoes/",
+    "https://galeriapatriciacosta.com.br/galvao-exposicao/"
+   ],
+   "mencoes_de_data": 29,
+   "situacao": "coletada",
+   "arquivo": "F284.txt"
   },
   {
    "ids": [

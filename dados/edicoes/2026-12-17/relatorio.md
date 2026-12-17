@@ -1,15 +1,15 @@
 # Relatório da edição — Programação de hoje até 15 de fevereiro de 2027
 
-- Eventos e exposições: **815** (754 eventos com 7177 sessões; 61 em cartaz)
-- Grátis: **139** · preço popular (até R$ 40): **185**
-- Conferidos sem ressalva: **811** · a confirmar: **4**
+- Eventos e exposições: **820** (759 eventos com 7183 sessões; 61 em cartaz)
+- Grátis: **138** · preço popular (até R$ 40): **189**
+- Conferidos sem ressalva: **816** · a confirmar: **4**
 
 ## Distribuição por região
 
-- Centro: 257
-- Zona Sul: 271
+- Centro: 260
+- Zona Sul: 272
 - Zona Sudoeste: 103
-- Zona Norte: 126
+- Zona Norte: 127
 - Zona Oeste: 58
 
 ## Conferente independente (IA)
@@ -125,6 +125,7 @@
 - [baixa] **Lenine** (f-0267941c28) — Preço não informado na fonte
 - [baixa] **A Vida Passou por Aqui** (f-0405b8de0e) — Preço não informado na fonte
 - [baixa] **Luau Indoor, com Lobão** (f-179d4ac6a4) — Preço não informado na fonte
+- [baixa] **Celebrando Ivan Lins: Jane Duboc e Gilson Peranzzetta** (f-2944acecff) — Preço não informado na fonte
 - [baixa] **Minha Kueca Ama Kalcinha** (f-47ad45ff6b) — Preço não informado na fonte
 - [baixa] **Azul Limão e Taurus: 40 anos de "Vingança" e "Signo de Taurus"** (f-5cf3c97343) — Preço não informado na fonte
 - [baixa] **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) — Preço não informado na fonte
@@ -479,6 +480,7 @@ Regras de curadoria:
 - **Lenine** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
 - **A Vida Passou por Aqui** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Luau Indoor, com Lobão** — Só a Riotur tem o show na ronda (a Sympla, onde o teatro vende, veio vazia nesta ronda). Data pela Riotur (18/12). A fonte não informa preço nem classificação.
+- **Celebrando Ivan Lins: Jane Duboc e Gilson Peranzzetta** — Fatos do feed do CidadeCULT lido em 17/12/2026; preço não informado (venda pela Sympla, página não aberta para poupar o limite de uso). Conferir na Sympla na próxima rodada.
 - **Jazz do Beco convida Afrojazz** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Fátima Regina: "Minha Praia é a Bossa"** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Minha Kueca Ama Kalcinha** — A listagem da Sympla não informa preço nem classificação. O gênero (comédia) foi deduzido do título; elenco não informado.
@@ -521,7 +523,7 @@ Regras de curadoria:
 - **Encontro das Mães Boêmias** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Pagode com Molho** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca.
 - **Zarafa** — A fonte não dá rua e número da Biblioteca Euclides da Cunha; ficou só o bairro (Cocotá). Sessão audiovisual gratuita fora da grade comercial.
-- **Cozinha Arrumada na Quadra do Cardosão** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Grátis segundo o Tá Sendo; nenhuma venda na ronda.
+- **Cozinha Arrumada na Quadra do Cardosão** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Hora da ficha é a do samba (17h); casa abre às 15h. A página não dá os valores dos ingressos; R$ 20 é o 'a partir de' da lista. Classificação não informada.
 - **Délcio no Quintal** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **FOGO NO PARQUINHO no Mirante do Arvrão** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Bom Gosto e Palitto na Batuq !** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -543,6 +545,7 @@ Regras de curadoria:
 - **Candlelight: Tributo a Chris Cornell** — Preço 'a partir de' da Fever; a inteira não é informada.
 - **Último samba do ano: Pagode da Garagem e Samba do Xoxó** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Pagode da Casinha com Lucca** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Ballroom Rio Awards + Bailexxie** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Classificação não informada.
 - **Roda de samba do Ricardo Negrão** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Bernini no Bar da Lapa** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Natal de Luz em Fátima: concerto de Natal com Álvaro Siviero** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Grátis segundo o Tá Sendo. 'Tarde com Maria' aparece junto ao nome do lugar na agenda; tratamos como parte do evento do santuário.
@@ -577,6 +580,7 @@ Regras de curadoria:
 - **Jam de Fim de Ano** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. A data (19/12) é a única citada no texto da página da Riotur. Acesso pelo bondinho (não informado o custo).
 - **Especial MTV Rock -Banda Aero** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Noise Democracy: Dina Summer (live), Local Suicide e Subterrânea DJs** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Preço é o 'a partir de' da lista; a página não dá inteira e meia. Classificação não informada.
 - **Dandara Alves no Rio Scenarium** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Domingo recreativo para crianças** — Correção: acrescentado o domingo 29/11, que o PDF desta semana repete. O PDF diz "todos os domingos do mês" sem data final; só entrou o domingo da semana do PDF. A Sympla (event/118973) dá o mesmo evento às 16h, até 29/11; mantido o horário do PDF (10h). Link trocado em 28/11: a página da Secretaria deu lugar à página do evento, achada em a Sympla (DOMINGO RECREATIVO).
 - **Brincar é Ciência: Pequenos Terráqueos** — Fatos do PDF da Secretaria (17 a 03/01). Link: página do projeto Brincar é Ciência no site do Museu do Amanhã (versão em inglês; achada numa busca). Inscrição prévia: a fonte não diz onde.
@@ -592,6 +596,7 @@ Regras de curadoria:
 - **Gloriosa Roda de Samba** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba Colinda com Adilson Da Vila** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Baile das Passistas no Alto Vidigal** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **R.U.A. – Resistência Underground Antifascista** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. A página fala em encontro gratuito com ingresso colaborativo; não marquei grátis porque a venda é a partir de R$ 10. Classificação não informada.
 - **Brincar é Ciência: Amanhã de Histórias** — Fatos do PDF da Secretaria (17 a 03/01). Link: página do projeto Brincar é Ciência no site do Museu do Amanhã (versão em inglês; achada numa busca). Inscrição prévia: a fonte não diz onde.
 - **Samba do Tijolinho: Pagode da Garagem e Arruda** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **T2K - 10 anos** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -611,10 +616,11 @@ Regras de curadoria:
 - **Temporada de Encontros e Memórias: Grupo CRIA** — Classificação não informada.
 - **Natal Comedy** — A listagem da Sympla não informa preço nem classificação. Comédia, pelo título; Teatro. A Sympla tem outra página do mesmo espetáculo (Natal Comedy 2026, Triumphant Produções): https://www.sympla.com.br/evento/natal-comedy-2026/3655981.
 - **Pagode do DG** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Reino de Ophidia: 7 anos da House of Mamba Negra** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Line-up ainda 'em breve' na página. Seções: performance (Teatro) e festa. Classificação não informada.
 - **Koió Sessions** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Memórias do Samba: Teresa Cristina e Velha Guarda da Mangueira** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Seu Domingo de Verão com Chininha** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Terreiro De Crioulo Na Savana** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Terreiro de Crioulo na Savana** — Fatos lidos na Shotgun (lista do Rio e página do evento) pela ferramenta de leitura de páginas em 17/12/2026. Preço é o 'a partir de' da lista; a página remete à venda em casasavana.com.br. Classificação não informada.
 - **Forró do Barba** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Ocidentais, Margem E Parmegianos** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Tiago Santineli** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio). A listagem não diz o nome do show; Tiago Santineli é humorista (classificado em Teatro).

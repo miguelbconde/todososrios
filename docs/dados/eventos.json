@@ -5,7 +5,7 @@
   "fim": "2027-02-15",
   "titulo": "Programação de hoje até 15 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-17T06:58-03:00",
+ "atualizado_em": "2026-12-17T07:37-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -5728,6 +5728,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "Preço não informado; ingressos pela Sympla",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Celebrando Ivan Lins: Jane Duboc e Gilson Peranzzetta",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Acaso Cultural",
+   "endereco": "Rua Vicente de Sousa, 16",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Jane Duboc e Gilson Peranzzetta apresentam \"Celebrando Ivan Lins\", homenagem ao compositor, na programação de fim de ano do Acaso Cultural.",
+   "fonte": "CidadeCULT (Agenda Rio)",
+   "link": "https://cidadecult.com.br/acaso-cultural-encerra-o-ano-com-recital-de-piano-e-homenagem-a-ivan-lins/",
+   "id": "f-2944acecff",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Jane Duboc and Gilson Peranzzetta present \"Celebrando Ivan Lins\", a tribute to the composer, as part of Acaso Cultural's year-end program.",
+   "sinopse_es": "Jane Duboc y Gilson Peranzzetta presentan \"Celebrando Ivan Lins\", homenaje al compositor, en la programación de fin de año del Acaso Cultural.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 16,99 (na Sympla)",
    "preco_min": 16.99,
    "preco_max": 16.99,
@@ -7302,33 +7337,38 @@
     {
      "data": "2026-12-19",
      "hora": "15:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
     }
    ],
-   "preco_texto": "Grátis",
+   "preco_texto": "Ingresso antecipado gratuito (entrada sem fila até as 19h) ou \"Colaborativo com Copo\"; na lista da Shotgun, a partir de R$ 20",
    "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
+   "preco_max": 20,
+   "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
-   "tipo": "evento",
+   "titulo": "Cozinha Arrumada na Quadra do Cardosão",
    "areas": [
     "Música"
    ],
-   "titulo": "Cozinha Arrumada na Quadra do Cardosão",
+   "tipo": "evento",
    "local": "Quadra do Cardosão",
    "endereco": "Rua Cardoso Júnior, 420",
    "bairro": "Laranjeiras",
    "regiao": "Zona Sul",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/cozinha-arrumada-na-quadra-do-cardosao-19-de-dezembro",
-   "sinopse": "Tarde de samba na quadra do Cardosão, em Laranjeiras, com entrada grátis segundo a agenda.",
-   "fonte": "Tá Sendo (agenda)",
+   "sinopse": "O grupo Cozinha Arrumada faz três sets de samba na quadra do Cardosão, com a DJ May nos intervalos. A casa abre às 15h e o samba começa às 17h.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/cozinha-arrumada-na-quadra-do-cardosao-19-12",
    "id": "f-f25cda0fe4",
    "entrou_em": "2026-12-17",
-   "sinopse_en": "A samba afternoon at the Cardosão court, in Laranjeiras, free of charge according to the listing.",
-   "sinopse_es": "Tarde de samba en la cancha del Cardosão, en Laranjeiras, con entrada gratuita según la agenda.",
-   "faixa": "gratis",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "The group Cozinha Arrumada plays three samba sets at the Cardosão court, with DJ May between sets. Doors open at 3 pm and the samba starts at 5 pm.",
+   "sinopse_es": "El grupo Cozinha Arrumada toca tres sets de samba en la cancha del Cardosão, con DJ May en los intervalos. La casa abre a las 15 h y el samba empieza a las 17 h.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -8073,6 +8113,42 @@
    "entrou_em": "2026-12-15",
    "sinopse_en": "Pagode show with Pagode da Casinha and guest Lucca, in its last edition of the year, at Centro Cultural Capiberibe 27, Santo Cristo.",
    "sinopse_es": "Show de pagode con el Pagode da Casinha y el invitado Lucca, en su última edición del año, en Centro Cultural Capiberibe 27, Santo Cristo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10 (na Shotgun)",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ballroom Rio Awards + Bailexxie",
+   "areas": [
+    "Teatro",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Sunset Night",
+   "endereco": "Praia Belo Jardim, 11",
+   "bairro": "Galeão (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "sinopse": "Cerimônia de premiação da comunidade ballroom do Rio, seguida de festa com DJ Lexxie, b o u t e Klay e pocket show de Cesanne e Beatriz Pimenta.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/ballroom-rio-awards-bail-exxie",
+   "id": "f-2631aacddc",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Awards ceremony of Rio's ballroom community, followed by a party with DJ Lexxie, b o u t and Klay and a pocket show by Cesanne and Beatriz Pimenta.",
+   "sinopse_es": "Ceremonia de premiación de la comunidad ballroom de Río, seguida de fiesta con DJ Lexxie, b o u t y Klay y pocket show de Cesanne y Beatriz Pimenta.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -9296,6 +9372,41 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "23:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 80 (na Shotgun)",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Noise Democracy: Dina Summer (live), Local Suicide e Subterrânea DJs",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Clube dos Democráticos",
+   "endereco": "Rua Riachuelo, 91",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Noite de eletrônica sombria da Noise Democracy com Dina Summer ao vivo, set do Local Suicide e os DJs da Subterrânea: dark wave, italo disco, techno e EBM. Até as 6h.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/noise-democracy-dina-summer-live-local-suicide-dj-set",
+   "id": "f-bb0f4d31ed",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Noise Democracy's night of dark electronic music with Dina Summer live, a Local Suicide set and the Subterrânea DJs: dark wave, italo disco, techno and EBM. Until 6 am.",
+   "sinopse_es": "Noche de electrónica oscura de Noise Democracy con Dina Summer en vivo, set de Local Suicide y los DJs de Subterrânea: dark wave, italo disco, techno y EBM. Hasta las 6 h.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "23:55"
     }
    ],
@@ -9820,6 +9931,42 @@
    "sinopse_en": "Samba, pagode and funk at Alto Vidigal Brasil.",
    "sinopse_es": "Samba, pagode y funk en Alto Vidigal Brasil.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Encontro gratuito com ingresso colaborativo a partir de R$ 10 (na Shotgun)",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "R.U.A. – Resistência Underground Antifascista",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Praça Mauá",
+   "endereco": "Praça Mauá, s/n",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "DJs ocupam a Praça Mauá com funk, techno, breakbeat, grime, bass e house, entre eles Glau Tavares, Quimera, NORA e CUCA. Das 14h à meia-noite.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/r-u-a-resistencia-underground-antifascista-na-rua",
+   "id": "f-5bd0d82fdc",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "DJs take over Praça Mauá with funk, techno, breakbeat, grime, bass and house, among them Glau Tavares, Quimera, NORA and CUCA. From 2 pm to midnight.",
+   "sinopse_es": "DJs ocupan la Praça Mauá con funk, techno, breakbeat, grime, bass y house, entre ellos Glau Tavares, Quimera, NORA y CUCA. De 14 h a medianoche.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -10525,6 +10672,42 @@
      "hora": "17:00"
     }
    ],
+   "preco_texto": "A partir de R$ 25 (na Shotgun)",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Reino de Ophidia: 7 anos da House of Mamba Negra",
+   "areas": [
+    "Teatro",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Gafieira Elite",
+   "endereco": "Rua Frei Caneca, 4",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Baile de vogue e passarela que comemora os 7 anos da House of Mamba Negra, com tema de répteis e categorias de competição, inclusive para iniciantes. Das 17h às 22h.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/reino-de-ophidia",
+   "id": "f-5fb6eff3e5",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Vogue and runway ball celebrating 7 years of the House of Mamba Negra, with a reptile theme and competition categories, including for beginners. From 5 pm to 10 pm.",
+   "sinopse_es": "Baile de vogue y pasarela que celebra los 7 años de la House of Mamba Negra, con temática de reptiles y categorías de competición, incluso para principiantes. De 17 h a 22 h.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": 0,
    "preco_max": 0,
@@ -10630,15 +10813,15 @@
      "hora": "18:00"
     }
    ],
-   "preco_texto": "A partir de R$ 20",
-   "preco_min": 20.0,
-   "preco_max": 20.0,
+   "preco_texto": "A partir de R$ 25 (na Shotgun)",
+   "preco_min": 25,
+   "preco_max": 25,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
-   "titulo": "Terreiro De Crioulo Na Savana",
+   "titulo": "Terreiro de Crioulo na Savana",
    "areas": [
     "Música"
    ],
@@ -10647,13 +10830,14 @@
    "endereco": "Rua Camerino, 162",
    "bairro": "Centro",
    "regiao": "Centro",
-   "sinopse": "Samba na Casa Savana, no Centro.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/terreiro-de-crioulo-na-savana",
+   "sinopse": "Roda de samba e pagode do Terreiro de Crioulo na Casa Savana, num encontro dedicado à ancestralidade que encerra 2026. Vai até a 1h.",
+   "fonte": "Shotgun (leitura da redação)",
+   "link": "https://shotgun.live/pt-br/events/terreiro-de-crioulo-na-savana",
    "id": "f-784957f848",
    "entrou_em": "2026-12-16",
-   "sinopse_en": "Samba at Casa Savana, Centro.",
-   "sinopse_es": "Samba en Casa Savana, Centro.",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "Samba and pagode roda by Terreiro de Crioulo at Casa Savana, a gathering devoted to ancestry that closes out 2026. Runs until 1 am.",
+   "sinopse_es": "Rueda de samba y pagode de Terreiro de Crioulo en la Casa Savana, en un encuentro dedicado a la ancestralidad que cierra 2026. Hasta la 1 h.",
    "faixa": "popular",
    "status": "conferido"
   },
