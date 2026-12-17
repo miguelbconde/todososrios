@@ -1,51 +1,9 @@
 {
- "atualizado_em": "2026-12-16T16:59-03:00",
+ "atualizado_em": "2026-12-17T05:48-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-16",
-   "hora": "18:00",
-   "titulo": "Embarcação Perdue",
-   "local": "Teatro Gláucio Gill",
-   "bairro": "Copacabana",
-   "porque": "A short run, only on Wednesdays in December, at a public theatre in Copacabana.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-76daacf063&dia=2026-12-16"
-  },
-  {
-   "data": "2026-12-16",
-   "hora": "19:00",
-   "titulo": "Leila Pinheiro – Viva Meu Samba",
-   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
-   "bairro": "Centro",
-   "porque": "Leila Pinheiro marks 45 years of career with a show devoted to samba.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-7396c5aa96&dia=2026-12-16"
-  },
-  {
-   "data": "2026-12-16",
-   "hora": "19:00",
-   "titulo": "O Quebra-Nozes",
-   "local": "Theatro Municipal do Rio de Janeiro",
-   "bairro": "Centro (Cinelândia)",
-   "porque": "The Theatro Municipal's Christmas ballet, with tickets from R$ 10.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-16"
-  },
   {
    "data": "2026-12-17",
    "hora": "15:00",
@@ -500,9 +458,9 @@
   },
   {
    "data": "2026-12-28",
-   "hora": "19:00",
-   "titulo": "Samba do Rico no Bar da Lapa",
-   "local": "Bar da Lapa",
+   "hora": "18:00",
+   "titulo": "Arlindinho das Antigas",
+   "local": "Beco do Rato",
    "bairro": "Lapa",
    "porque": "Low-priced, in Lapa.",
    "gratis": false,
@@ -510,7 +468,7 @@
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-acbd30f8cb&dia=2026-12-28"
+   "pagina": "https://todososrios.com.br/en/#evento=f-0d9f7c5f68&dia=2026-12-28"
   },
   {
    "data": "2026-12-28",
@@ -528,45 +486,87 @@
   },
   {
    "data": "2026-12-29",
-   "hora": "20:00",
-   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
-   "local": "Beco das Garrafas – Little Club",
-   "bairro": "Copacabana",
-   "porque": "In Copacabana.",
+   "hora": "17:00",
+   "titulo": "Todo Mundo Canta Fundo no Quintal",
+   "local": "Quintal da Clementina",
+   "bairro": "Centro",
+   "porque": "Low-priced, in Centro.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-368d6eb05e&dia=2026-12-29"
+   "pagina": "https://todososrios.com.br/en/#evento=f-137801d1b3&dia=2026-12-29"
   },
   {
    "data": "2026-12-29",
-   "hora": "21:00",
-   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "bairro": "Copacabana",
-   "porque": "In Copacabana.",
+   "hora": "18:00",
+   "titulo": "Feyjão canta Jorge Aragão",
+   "local": "Casa Savana",
+   "bairro": "Centro",
+   "porque": "Low-priced, in Centro.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-a8d323e860&dia=2026-12-29"
+   "pagina": "https://todososrios.com.br/en/#evento=f-309c14f52a&dia=2026-12-29"
   },
   {
    "data": "2026-12-29",
-   "hora": "21:30",
-   "titulo": "Pedro Menezes",
-   "local": "Carioca da Gema",
+   "hora": "19:00",
+   "titulo": "Mar de Choro",
+   "local": "Labuta Mar",
+   "bairro": "Glória",
+   "porque": "Free, in Glória.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-35cd4b3c3d&dia=2026-12-29"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "17:00",
+   "titulo": "Samba do Velho Preto",
+   "local": "Casa Savana",
+   "bairro": "Centro",
+   "porque": "Low-priced, in Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-595593c774&dia=2026-12-30"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "18:00",
+   "titulo": "Resenha Délcio Luiz",
+   "local": "Beco do Rato",
    "bairro": "Lapa",
-   "porque": "In Lapa.",
+   "porque": "Low-priced, in Lapa.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-74a44fe294&dia=2026-12-29"
+   "pagina": "https://todososrios.com.br/en/#evento=f-25c9de2d70&dia=2026-12-30"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "19:30",
+   "titulo": "O Xaxadinho no Severyna",
+   "local": "Severyna",
+   "bairro": "Laranjeiras",
+   "porque": "Free, in Laranjeiras.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-a57e2fbc16&dia=2026-12-30"
   }
  ]
 }
