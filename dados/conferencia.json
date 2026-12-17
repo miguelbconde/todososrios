@@ -1640,6 +1640,14 @@
    "veredito": "diverge",
    "detalhe": "Sinopse com fato fora da fonte; classificação estava vazia.",
    "resolucao": "Corrigido: sinopse pelo texto da Riotur e classificação 16 anos (Open Bar 18)."
+  },
+  {
+   "id": "f-a57e2fbc16",
+   "titulo": "O Xaxadinho no Severyna",
+   "campo": "sessoes",
+   "veredito": "diverge",
+   "detalhe": "A ficha dizia 20h em 22/12; a agenda diz 19h30.",
+   "resolucao": "Corrigido: 19h30, como no Tá Sendo."
   }
  ]
 }

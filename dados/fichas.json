@@ -8011,6 +8011,10 @@
     {
      "data": "2026-12-21",
      "hora": "18:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:00"
     }
    ],
    "preco_texto": "A partir de R$ 38,99 (na Sympla)",
@@ -8020,7 +8024,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 28/12 na Sympla (página própria).",
    "aviso": "",
    "titulo": "Arlindinho das Antigas",
    "areas": [
@@ -8034,9 +8038,10 @@
    "sinopse": "Show de samba com Arlindinho, em repertório de sambas antigos, no Beco do Rato, na Lapa.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035",
-   "trecho_fonte": "2026-12-21 18:00 até 2026-12-22 01:00 | Arlindinho das Antigas | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035 | a partir de R$ 38,99 | INFANTIL (categoria infantil da Sympla)",
+   "trecho_fonte": "2026-12-21 18:00 até 2026-12-22 01:00 | Arlindinho das Antigas | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035 | a partir de R$ 38,99 | INFANTIL (categoria infantil da Sympla) || (ronda de 16/12) 2026-12-28 18:00 até 2026-12-29 01:00 | Arlindinho das Antigas | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/arlindinho-das-antigas/3682556 | a partir de R$ 38,99",
    "id": "f-0d9f7c5f68",
-   "entrou_em": "2026-12-15"
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -8911,6 +8916,39 @@
    "id": "f-132c6ce110",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Sympla tem a venda; o Tá Sendo marca grátis, mas a Sympla dá preço: vale a Sympla. Preço 'a partir de'. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Todo Mundo Canta Fundo no Quintal",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "link": "https://www.sympla.com.br/evento/todo-mundo-canta-fundo-no-quintal/3683548",
+   "sinopse": "Noite de samba e pagode com o Fundo de Quintal anunciado entre as atrações, no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "trecho_fonte": "2026-12-29 17:00 até 2026-12-30 00:45 | Todo mundo canta Fundo no Quintal | R. do Senado, 20, Rua do Senado, 20 | organizador: Quintal da Clementina | https://www.sympla.com.br/evento/todo-mundo-canta-fundo-no-quintal/3683548 | a partir de R$ 33,99",
+   "id": "f-137801d1b3",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -11273,6 +11311,10 @@
     {
      "data": "2026-12-22",
      "hora": "18:00"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:00"
     }
    ],
    "preco_texto": "A partir de R$ 33,99 (na Sympla)",
@@ -11282,7 +11324,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 30/12 na Sympla (página própria).",
    "aviso": "",
    "titulo": "Resenha Délcio Luiz",
    "areas": [
@@ -11296,9 +11338,10 @@
    "sinopse": "Show de samba com Délcio Luiz no Beco do Rato, na Lapa.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080",
-   "trecho_fonte": "2026-12-22 18:00 até 2026-12-23 01:00 | Resenha Délcio Luiz no Beco do Rato 22/12 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
+   "trecho_fonte": "2026-12-22 18:00 até 2026-12-23 01:00 | Resenha Délcio Luiz no Beco do Rato 22/12 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla) || (ronda de 16/12) 2026-12-30 18:00 até 2026-12-31 01:00 | Resenha Délcio Luiz no Beco do Rato 30/12/2026 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-30-12-2026/3678092 | a partir de R$ 33,99",
    "id": "f-25c9de2d70",
-   "entrou_em": "2026-12-15"
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -12682,6 +12725,43 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 125",
+   "preco_min": 125.0,
+   "preco_max": 125.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Em 25/12 o Tá Sendo tem duas páginas, às 19h e às 20h; ficamos com 19h. Preço 'a partir de', pode não ser a inteira.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Pretinho da Serrinha no Jockey",
+   "local": "Jockey Club Brasileiro",
+   "endereco": "Praça Santos Dumont, 31",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pretinho-da-serrinha-rio-de-janeiro-2026-12-17-19h00",
+   "sinopse": "Pretinho da Serrinha comanda noite de samba no Jockey Club, na Gávea.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-17 19:00 | Pretinho da Serrinha | Rio de Janeiro | Jockey Club Brasileiro · Gávea | Samba | a partir de R$ 125 | https://tasendo.com.br/rio-de-janeiro/festas/pretinho-da-serrinha-rio-de-janeiro-2026-12-17-19h00 | endereço: Praça Santos Dumont, 31 | organizador: ? | atrações: Pretinho da Serrinha || 2026-12-25 19:00 | Pretinho da Serrinha | Rio de Janeiro | Jockey Club Brasileiro · Gávea | Samba | a partir de R$ 125 | https://tasendo.com.br/rio-de-janeiro/festas/pretinho-da-serrinha-rio-de-janeiro-2026-12-25-19h00 | endereço: Praça Santos Dumont, 31 | organizador: ? | atrações: Pretinho da Serrinha",
+   "id": "f-2f773c7d0a",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-28",
      "hora": "19:30"
     }
@@ -12987,6 +13067,39 @@
    "trecho_fonte": "2026-12-15 19:00 | Favela Orquestra | Casa de Cultura Laura Alvim (70 lugares) — Av. Vieira Souto, 176 - Ipanema [...] | ingressos: Entrada franca, retirada dos ingressos a partir das 16h no dia do concerto. | programa segundo a revista: O samba que elas fazem – Uma celebração às mulheres, ao samba e à Consciência Negra. Jeferson Souza - regente. Participação: Coro Juvenil do Rio de Janeiro. Programas: músicas de Aldir Blanc, Paulinho da Viola, Chico Buarque e Dona Ivone, entre outros.",
    "id": "f-30451acfe4",
    "entrou_em": "2026-12-14"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40",
+   "preco_min": 40.0,
+   "preco_max": 40.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Feyjão canta Jorge Aragão",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feyjao-canta-jorge-aragao-2-edicao",
+   "sinopse": "Feyjão interpreta o repertório de Jorge Aragão na Casa Savana, no Centro. Segunda edição.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-29 18:00 | Feyjão Canta Jorge Aragão - 2 Edição | Casa Savana · Centro | Samba | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/feyjao-canta-jorge-aragao-2-edicao | endereço: Rua Camerino, 162 | organizador: Casa Savana",
+   "id": "f-309c14f52a",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -13766,6 +13879,14 @@
     {
      "data": "2026-12-22",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -13789,9 +13910,10 @@
    "sinopse": "Samba e jazz/blues no Labuta Mar, na Glória.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26",
-   "trecho_fonte": "2026-12-22 19:00 | Mar de Choro - 22/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro",
+   "trecho_fonte": "2026-12-22 19:00 | Mar de Choro - 22/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || (ronda de 16/12) 2026-12-29 19:00 | Mar de Choro - 29/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-29-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || 2027-01-05 19:00 | Mar de Choro - 05/01/27 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-05-01-27 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro",
    "id": "f-35cd4b3c3d",
-   "entrou_em": "2026-12-16"
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": {
@@ -18313,6 +18435,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-30",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Samba do Velho Preto",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-velho-preto-2-edicao",
+   "sinopse": "Segunda edição do Samba do Velho Preto, na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-30 17:00 | Samba Do Velho Preto - 2 Edição | Casa Savana · Centro | Samba | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-velho-preto-2-edicao | endereço: Rua Camerino, 162 | organizador: Casa Savana",
+   "id": "f-595593c774",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-12",
      "hora": "15:00"
     }
@@ -19070,6 +19225,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Grátis segundo o Tá Sendo. 'Tarde com Maria' aparece junto ao nome do lugar na agenda; tratamos como parte do evento do santuário.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Natal de Luz em Fátima: concerto de Natal com Álvaro Siviero",
+   "local": "Santuário de Nossa Senhora de Fátima",
+   "endereco": "Avenida Alfredo Balthazar da Silveira, 900",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/natal-de-luz-em-fatima-concerto-de-natal-com-alvaro-siviero",
+   "sinopse": "Álvaro Siviero faz concerto de Natal no Santuário de Nossa Senhora de Fátima, no Recreio. Entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-19 19:00 | Natal de luz em Fátima - Concerto de Natal com Álvaro Siviero | Santuário de Nossa Senhora de Fátima | Tarde com Maria · Recreio dos Bandeirantes | Música Clássica | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/natal-de-luz-em-fatima-concerto-de-natal-com-alvaro-siviero | endereço: Avenida Alfredo Balthazar da Silveira, 900 | organizador: Grupo Anima",
+   "id": "f-60d577afdc",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-20",
      "hora": "20:00"
     }
@@ -19270,6 +19458,10 @@
     {
      "data": "2026-12-22",
      "hora": "19:00"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 22,50 (na Sympla)",
@@ -19279,7 +19471,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria).",
    "aviso": "",
    "titulo": "Fabinho Carioca no Bar da Lapa",
    "areas": [
@@ -19293,9 +19485,10 @@
    "sinopse": "Show de pagode com Fabinho Carioca no Bar da Lapa.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
-   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50",
+   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50 || (ronda de 16/12) 2026-12-29 19:00 até 2026-12-30 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668521 | a partir de R$ 22,50",
    "id": "f-62135ee059",
-   "entrou_em": "2026-12-15"
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -21678,6 +21871,10 @@
     {
      "data": "2026-12-25",
      "hora": "18:00"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "18:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -21701,10 +21898,10 @@
    "sinopse": "Forró na Praça São Salvador, em Laranjeiras.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26",
-   "trecho_fonte": "2026-12-25 18:00 | Forró da Praça - 25/12/26 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26 | endereço: Praça São Salvador | organizador: Forró da Praça",
+   "trecho_fonte": "2026-12-25 18:00 | Forró da Praça - 25/12/26 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26 | endereço: Praça São Salvador | organizador: Forró da Praça || (ronda de 16/12) 2027-01-01 18:00 | Forró da Praça - 01/01/27 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-01-01-27 | endereço: Praça São Salvador | organizador: Forró da Praça",
    "id": "f-75a18cd8c7",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16"
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -25093,6 +25290,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-22",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby",
+   "local": "Bosque Bar",
+   "endereco": "Avenida Bartolomeu Mitre, 1314",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/22-12-manifesto-tropical-com-lucio-mauro-filho-e-pedro-baby",
+   "sinopse": "Lucio Mauro Filho e Pedro Baby apresentam o show Manifesto Tropical no Bosque Bar, na Gávea.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-22 20:00 | 22.12 | Manifesto Tropical com Lucio Mauro Filho e Pedro Baby | Bosque Bar · Gávea |  | a partir de R$ 55 | https://tasendo.com.br/rio-de-janeiro/festas/22-12-manifesto-tropical-com-lucio-mauro-filho-e-pedro-baby | endereço: Avenida Bartolomeu Mitre, 1314 | organizador: Bosque Bar",
+   "id": "f-8e9e8ccc42",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "15:00"
     }
@@ -25591,6 +25821,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Os Duartes, Melvin & Os Inoxidáveis e Don Robalo",
+   "local": "Audio Rebel",
+   "endereco": "Rua Visconde de Silva, 55",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/os-duartes-melvin-os-inoxidaveis-e-don-robalo-final-de-ano-na-rebel",
+   "sinopse": "Três bandas de rock se revezam no palco da Audio Rebel, em Botafogo, numa noite de fim de ano.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-20 19:00 | Os Duartes, Melvin & Os Inoxidáveis e Don Robalo - Final de ano na Rebel | Audio Rebel · Botafogo | Rock | a partir de R$ 25 | https://tasendo.com.br/rio-de-janeiro/festas/os-duartes-melvin-os-inoxidaveis-e-don-robalo-final-de-ano-na-rebel | endereço: Rua Visconde de Silva, 55 | organizador: Audio Rebel",
+   "id": "f-9149b8866b",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "20:00"
     }
@@ -26035,6 +26298,39 @@
    "trecho_fonte": "2027-01-24 12:00 até 2027-01-24 23:00 | Lavagem Do Rio ao Bonfim | Sarau da Lapa, Avenida Mem de Sá Lapa | organizador: Vitor Ferreira de Jesus",
    "id": "f-9356acd839",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 90",
+   "preco_min": 90.0,
+   "preco_max": 90.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. O Tá Sendo tem duas páginas no mesmo dia (19h, a partir de R$ 90; 20h, a partir de R$ 70): ficamos com 19h e o preço dessa página.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Ensaio de bateria do Monobloco",
+   "local": "Jockey Club Brasileiro",
+   "endereco": "Praça Santos Dumont, 31",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ensaio-de-bateria-do-monobloco-rio-de-janeiro-2026-12-26",
+   "sinopse": "Ensaio da bateria do Monobloco no Jockey Club, na Gávea.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-26 19:00 | Ensaio de Bateria do Monobloco | Rio de Janeiro | Jockey Club Brasileiro · Gávea | Samba | a partir de R$ 90 | https://tasendo.com.br/rio-de-janeiro/festas/ensaio-de-bateria-do-monobloco-rio-de-janeiro-2026-12-26 | endereço: Praça Santos Dumont, 31 | organizador: ? | atrações: Monobloco || 2026-12-26 20:00 | Ensaio de Bateria do Monobloco | Rio de Janeiro | Jockey Club Brasileiro · Gávea | Samba | a partir de R$ 70 | https://tasendo.com.br/rio-de-janeiro/festas/ensaio-de-bateria-do-monobloco-rio-de-janeiro | endereço: Praça Santos Dumont, 31 | organizador: ? | atrações: Monobloco",
+   "id": "f-93a026a4e9",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -26572,6 +26868,39 @@
    "trecho_fonte": "2026-11-27 18:00 até 2026-11-28 02:00 | Samba que Elas Querem | Beco do Rato, Rua Joaquim Silva Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/samba-que-elas-querem/3645078",
    "id": "f-96fb924318",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Samba da Virada com Serginho Picciani e convidados",
+   "local": "Soulbrado",
+   "endereco": "Estrada de Jacarepaguá, 6860",
+   "bairro": "Anil",
+   "regiao": "Zona Sudoeste",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-da-virada-com-serginho-picciani-e-convidados",
+   "sinopse": "Serginho Picciani e convidados fazem tarde de samba e pagode no Soulbrado, no Anil, com entrada grátis segundo a agenda.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-27 12:00 | SAMBA DA VIRADA com Serginho Picciani e Convidados | Soulbrado · Anil | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-da-virada-com-serginho-picciani-e-convidados | endereço: Estrada de Jacarepaguá, 6860 | organizador: MULTIFUN",
+   "id": "f-9721ae372d",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -27197,6 +27526,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40",
+   "preco_min": 40.0,
+   "preco_max": 40.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Go Blues, com abertura do Berimbau Imaginário",
+   "local": "Audio Rebel",
+   "endereco": "Rua Visconde de Silva, 55",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/go-blues-se-apresenta-na-audio-rebel-com-abertura-do-berimbau-imaginario",
+   "sinopse": "Show de blues do Go Blues na Audio Rebel, em Botafogo, com abertura do Berimbau Imaginário.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-28 20:00 | Go Blues se apresenta na Audio Rebel com abertura do Berimbau Imaginário | Audio Rebel · Botafogo | Jazz e Blues | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/go-blues-se-apresenta-na-audio-rebel-com-abertura-do-berimbau-imaginario | endereço: Rua Visconde de Silva, 55 | organizador: Audio Rebel",
+   "id": "f-9b77f01c59",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "19:00"
     },
@@ -27317,6 +27679,39 @@
    "trecho_fonte": "2026-12-19 16:00 | FOGO NO PARQUINHO no Mirante do Arvrão | Mirante do Arvrão · Vidigal | Samba, Pagode | a partir de R$ 44 | https://tasendo.com.br/rio-de-janeiro/festas/fogo-no-parquinho-no-mirante-do-arvrao | endereço: Rua Armando de Almeida Lima, 8 | organizador: ? | atrações: Nego Damoé",
    "id": "f-9cd7c67469",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 77",
+   "preco_min": 77.0,
+   "preco_max": 77.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Estilos pelas etiquetas do Tá Sendo.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Pascoal Meirelles Trio convida Ilka Villardo",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pascoal-meirelles-trio-convida-ilka-villardo",
+   "sinopse": "O Pascoal Meirelles Trio recebe Ilka Villardo no Vinícius Show Bar, em Ipanema, entre samba, MPB e jazz.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-28 20:00 | Pascoal Meirelles Trio convida Ilka Villardo | Vinícius Show Bar · Ipanema | Samba, MPB, Jazz e Blues | a partir de R$ 77 | https://tasendo.com.br/rio-de-janeiro/festas/pascoal-meirelles-trio-convida-ilka-villardo | endereço: Rua Vinícius de Moraes, 35 | organizador: Vinicius Show Bar",
+   "id": "f-9d02f093ec",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -27979,6 +28374,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Outra Noite em Júpiter: tributo a Júpiter Maçã",
+   "local": "Audio Rebel",
+   "endereco": "Rua Visconde de Silva, 55",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/outra-noite-em-jupiter-tributo-a-jupiter-maca-na-audio-rebel",
+   "sinopse": "Noite de tributo a Júpiter Maçã na Audio Rebel, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-17 19:00 | Outra noite em Júpiter - Tributo a Júpiter Maçã na Audio Rebel | Audio Rebel · Botafogo |  | a partir de R$ 35 | https://tasendo.com.br/rio-de-janeiro/festas/outra-noite-em-jupiter-tributo-a-jupiter-maca-na-audio-rebel | endereço: Rua Visconde de Silva, 55 | organizador: Audio Rebel",
+   "id": "f-a40797e267",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-24",
      "hora": "20:00"
     }
@@ -28090,7 +28518,15 @@
    "sessoes": [
     {
      "data": "2026-12-22",
-     "hora": "20:00"
+     "hora": "19:30"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "19:30"
     }
    ],
    "preco_texto": "Grátis",
@@ -28100,7 +28536,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 22/12 corrigida para 19h30, como na agenda.",
    "aviso": "",
    "titulo": "O Xaxadinho no Severyna",
    "areas": [
@@ -28114,9 +28550,10 @@
    "sinopse": "Forró no Severyna, em Laranjeiras.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26",
-   "trecho_fonte": "2026-12-22 20:00 | O Xaxadinho no Severyna - 22/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna",
+   "trecho_fonte": "2026-12-22 20:00 | O Xaxadinho no Severyna - 22/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || (ronda de 16/12) 2026-12-22 19:30 | O Xaxadinho no Severyna - 22/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || 2026-12-30 19:30 | O Xaxadinho no Severyna - 30/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-29-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || 2027-01-05 19:30 | O Xaxadinho no Severyna - 05/01/27 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-05-01-27 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna",
    "id": "f-a57e2fbc16",
-   "entrou_em": "2026-12-16"
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -32083,6 +32520,39 @@
    "trecho_fonte": "Piaf - Eu Não Me Arrependo TEATRO | 10 DE OUTUBRO ATÉ 29 DE NOVEMBRO [...] acompanha a jornada de Piaf desde a infância marcada pela pobreza até a consagração mundial [...] Acompanhada por uma orquestra (com direção musical de Claudia Elizeu) e 12 atores em cena, Laila Garin encara o desafio de dar voz a canções icônicas, como ‘La Vie en Rose’ [...] e ‘Non, Je Ne Regrette Rien’. || (Ingresso.com) Temporada de 10/10/2026 a 29/11/2026 [...] Domingo: às 15h00 | classificação: Não recomendado para menores de 12 anos || Todas as sessões dos espetáculos possuem recursos de acessibilidade como Audiodescrição, Libras e Legendagem.",
    "id": "f-c32aaebd7a",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Sympla tem o evento; estilo pelo Tá Sendo. Preço 'a partir de'. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Terça Feira Maneira",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "link": "https://www.sympla.com.br/evento/terca-feira-maneira/3682233",
+   "sinopse": "Noite de samba no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "trecho_fonte": "2026-12-29 20:00 até 2026-12-29 20:00 | Terça Feira Maneira | R. do Senado, 20, Rua do Senado, 20 Centro | organizador: Marcos Alexandre | https://www.sympla.com.br/evento/terca-feira-maneira/3682233 | a partir de R$ 33,99",
+   "id": "f-c35351e075",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -38832,6 +39302,39 @@
    "trecho_fonte": "2026-12-20 11:00 | Farias e Chininha na Praia | Praia da Reserva, Ilha 24 - Quiosque Miramar · Barra da Tijuca | Samba, Pagode | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/farias-e-chininha-na-praia | endereço: Avenida Lúcio Costa, 24 | organizador: ? | atrações: Farias",
    "id": "f-f259503bd1",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Grátis segundo o Tá Sendo; nenhuma venda na ronda.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "titulo": "Cozinha Arrumada na Quadra do Cardosão",
+   "local": "Quadra do Cardosão",
+   "endereco": "Rua Cardoso Júnior, 420",
+   "bairro": "Laranjeiras",
+   "regiao": "Zona Sul",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/cozinha-arrumada-na-quadra-do-cardosao-19-de-dezembro",
+   "sinopse": "Tarde de samba na quadra do Cardosão, em Laranjeiras, com entrada grátis segundo a agenda.",
+   "fonte": "Tá Sendo (agenda)",
+   "trecho_fonte": "2026-12-19 15:00 | Cozinha Arrumada Na Quadra Do Cardosão • 19 De Dezembro | Quadra do Cardosão · Laranjeiras | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/cozinha-arrumada-na-quadra-do-cardosao-19-de-dezembro | endereço: Rua Cardoso Júnior, 420 | organizador: Corcovado Rio Produções",
+   "id": "f-f25cda0fe4",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
