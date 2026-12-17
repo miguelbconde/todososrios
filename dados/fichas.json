@@ -6105,6 +6105,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66 (na Sympla)",
+   "preco_min": 66,
+   "preco_max": 66,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O organizador na Sympla é o próprio Vinícius Show Bar. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Rosário Nicolaci e Georgiana de Moraes apresentam o show Eu Não Existo Sem Você no Vinícius Show Bar, em Ipanema.",
+   "titulo": "Rosário Nicolaci e Georgiana de Moraes: Eu Não Existo Sem Você",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "fonte": "Vinícius Show Bar (venda na Sympla)",
+   "link": "https://www.sympla.com.br/evento/rosario-nicolaci-e-georgiana-de-moraes-no-show-eu-nao-existo-sem-voce/3680635",
+   "trecho_fonte": "2027-01-02 21:00 até 2027-01-02 22:45 | Rosário Nicolaci e Georgiana de Moraes no show “Eu Não Existo Sem Você” | Vinícius Show Bar, Rua Vinícius de Moraes, 35, 2º Andar, Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/rosario-nicolaci-e-georgiana-de-moraes-no-show-eu-nao-existo-sem-voce/3680635 | a partir de R$ 66,00",
+   "id": "f-00aba23aea",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-29",
      "hora": "14:00"
     }
@@ -8680,6 +8713,39 @@
    "trecho_fonte": "2026-12-13 11:00 | Natal Pelo Mundo | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro [...] | a partir de R$ 31.58 | [...] Ingressos para o Natal Pelo Mundo na Escadaria Interna do Theatro Municipal do Rio de Janeiro [...] Domingo 13 de Dezembro de 2026 às 11h - Abertura das Portas 10h30 ⏳ Duração: 70 minutos. [...] Idade: Livre ♿ Acessibilidade: local acessível para cadeirantes [...] O recital \"Natal pelo Mundo\"",
    "id": "f-1238e3cb32",
    "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,99 (na Sympla)",
+   "preco_min": 15.99,
+   "preco_max": 15.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Sympla tem o evento; o título não diz se são as baterias ou os cantores das escolas. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Encontro de samba com a Estação Primeira de Mangueira, a Mocidade Independente de Padre Miguel e puxadores do samba, no Quintal da Lapa.",
+   "titulo": "Abram Alas! Mangueira, Mocidade e puxadores do samba",
+   "local": "Quintal da Lapa",
+   "endereco": "Rua do Lavradio, 75",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/abram-alas-estacao-primeira-de-mangueira-mocidade-independente-padre-miguel-puxadores-do-samba/3680164",
+   "trecho_fonte": "2027-01-02 16:00 até 2027-01-03 02:30 | ABRAM ALAS! Estação Primeira de Mangueira + Mocidade Independente Padre Miguel + Puxadores do Samba | QUINTAL DA LAPA, Rua do Lavradio, 75 | organizador: DIOGO CALIANO | https://www.sympla.com.br/evento/abram-alas-estacao-primeira-de-mangueira-mocidade-independente-padre-miguel-puxadores-do-samba/3680164 | a partir de R$ 15,99",
+   "id": "f-123c0d86df",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -12394,6 +12460,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Sympla tem o evento. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Canela de Velho abre o ano com samba no Quintal de Benfica.",
+   "titulo": "Canela de Velho: o primeiro samba do ano",
+   "local": "Quintal de Benfica",
+   "endereco": "Rua Doutor Rodrigues de Santana, 76",
+   "bairro": "Benfica",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/canela-de-velho-o-primeiro-samba-do-ano/3674964",
+   "trecho_fonte": "2027-01-09 15:00 até 2027-01-09 23:30 | Canela de Velho -  O PRIMEIRO SAMBA DO ANO! | QUINTAL DE BENFICA, Rua Doutor Rodrigues de Santana, 76 Benfica | organizador: CM Produções e Eventos | https://www.sympla.com.br/evento/canela-de-velho-o-primeiro-samba-do-ano/3674964 | a partir de R$ 8,99",
+   "id": "f-2c8c93bc83",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-23",
      "hora": "20:00"
     }
@@ -15756,6 +15855,43 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-19",
+     "hora": "15:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Sympla tem o evento, com uma página por sessão; a listagem não traz sinopse nem classificação.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Espetáculo da Cia Sei Lá o Quê de Teatro no palco principal do Teatro Glauce Rocha, no Centro.",
+   "titulo": "(PAR)QUINHO",
+   "local": "Teatro Glauce Rocha",
+   "endereco": "Avenida Rio Branco, 179",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/par-quinho/3649964",
+   "trecho_fonte": "2026-12-19 15:00 até 2026-12-19 16:00 | (PAR)QUINHO | Teatro Glauce Rocha, Avenida Rio Branco, 179, Palco principal. , Centro, Rio de Janeiro - RJ | organizador: Cia Sei Lá o Quê de Teatro | https://www.sympla.com.br/evento/par-quinho/3649964 | a partir de R$ 18,99 || 2026-12-20 15:00 até 2026-12-20 15:00 | (PAR)QUINHO | Teatro Glauce Rocha, Avenida Rio Branco, 179, Palco principal. , Centro, Rio de Janeiro - RJ | organizador: Cia Sei Lá o Quê de Teatro | https://www.sympla.com.br/evento/par-quinho/3651222 | a partir de R$ 18,99",
+   "id": "f-4448e73e60",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "15:00"
     }
@@ -16445,6 +16581,39 @@
    "trecho_fonte": "2026-12-12 15:00 até 2026-12-12 22:00 | KILOUCURA E BILLY SP NO TERRAÇO DA VILA | R. Barão de São Francisco, 236, Rua Barão de São Francisco Vila Isabel | organizador: Terraço da Vila",
    "id": "f-4bab3dec04",
    "entrou_em": "2026-11-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O feed do museu corta a programação; preço e classificação não informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "sinopse": "O Museu Histórico Nacional comemora o Dia da Pessoa Museóloga com um encontro e dois lançamentos, no lugar onde nasceu, em 1932, o Curso de Museus.",
+   "titulo": "Dia da Pessoa Museóloga no MHN",
+   "local": "Museu Histórico Nacional (MHN)",
+   "endereco": "Praça Marechal Âncora, s/nº",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Museu Histórico Nacional (site oficial)",
+   "link": "https://mhn.museus.gov.br/dia-da-pessoa-museologa-venha-festejar-conosco/",
+   "trecho_fonte": "Em 18 de dezembro, Dia da Pessoa Museóloga, a partir das 15h, vamos comemorar [...] Foi no MHN que, em 1932, nasceu o “Curso de Museus” [...] Será um encontro comemorativo desta data com dois lançamentos especiais!",
+   "id": "f-4c1b17a815",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -18635,6 +18804,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-25",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 25 a R$ 80 (o menor pode ser meia)",
+   "preco_min": 25,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Felipe Ferreira, humorista da Pavuna, grava seu especial de stand-up no Teatro Claro MAIS RJ, em Copacabana.",
+   "titulo": "Felipe Ferreira: Desfazendo Ideias",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/desfazendo-ideias-17302",
+   "trecho_fonte": "2027-01-25 20:00 até 2027-01-25 20:00 | Desfazendo Ideias | Teatro Claro MAIS RJ | Comédia | de R$ 25,00 a R$ 80,00 (o menor pode ser meia) | classificação: 16 Anos | https://uhuu.com/evento/rj/rio-de-janeiro/desfazendo-ideias-17302 | texto da página: Abertura da casa: 1h antes da sessão. Não é permitida a entrada após o horário de início do espetaculo. DESFAZENDO IDEIAS: Gravação do especial com Felipe Ferreira Gravação do Especial com Felipe Ferreira Uma das principais revelações do humor brasileiro, Felipe Ferre",
+   "id": "f-5b5c86ca14",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-15",
      "hora": "16:00"
     }
@@ -19194,6 +19396,10 @@
     {
      "data": "2027-01-11",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-02-15",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "de R$ 25 a R$ 140",
@@ -19203,7 +19409,7 @@
    "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A página fala em apresentações mensais; a fonte dá 11/1 e 15/2 (esta fora da janela de 60 dias). Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa.",
+   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A página fala em apresentações mensais; a fonte dá 11/1 e 15/2 (esta fora da janela de 60 dias). Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa. Sessão de 15/2 na Uhuu.",
    "aviso": "",
    "titulo": "Nany (En)canta",
    "areas": [
@@ -19217,9 +19423,10 @@
    "sinopse": "Nany People canta a música brasileira e as formas do amor, recebendo artistas convidados a cada edição.",
    "fonte": "Uhuu (extração do Todos os Rios)",
    "link": "https://uhuu.com/evento/rj/rio-de-janeiro/nany-encanta-17108",
-   "trecho_fonte": "2027-01-11 20:00 até 2027-02-15 20:00 | Nany (En)canta | Teatro Claro MAIS RJ | Espetáculo | de R$ 25,00 a R$ 140,00 (o menor pode ser meia) | classificação: 14 Anos | TEMPORADA: a listagem só dá a primeira e a última apresentação || TEMPORADA: a listagem só dá a primeira e a última apresentação || NANY (EN)CANTA é um projeto musical protagonizado por Nany People || A cada edição, Nany recebe artistas convidados || o projeto terá apresentações mensais",
+   "trecho_fonte": "2027-01-11 20:00 até 2027-02-15 20:00 | Nany (En)canta | Teatro Claro MAIS RJ | Espetáculo | de R$ 25,00 a R$ 140,00 (o menor pode ser meia) | classificação: 14 Anos | TEMPORADA: a listagem só dá a primeira e a última apresentação || TEMPORADA: a listagem só dá a primeira e a última apresentação || NANY (EN)CANTA é um projeto musical protagonizado por Nany People || A cada edição, Nany recebe artistas convidados || o projeto terá apresentações mensais || (ronda de 16/12) 2027-02-15 20:00 até 2027-02-15 20:00 | Nany (En)canta | Teatro Claro MAIS RJ | Espetáculo | de R$ 25,00 a R$ 140,00 (o menor pode ser meia) | classificação: 14 Anos | https://uhuu.com/evento/rj/rio-de-janeiro/nany-encanta-17108 | texto da página: NANY (EN)CANTA é um projeto musical protagonizado po",
    "id": "f-5fdc8179d2",
-   "entrou_em": "2026-11-25"
+   "entrou_em": "2026-11-25",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -19604,6 +19811,40 @@
    "trecho_fonte": "Pré Reveillon do JP Silva 26/12 | início 2026-12-26T19:30:00.000-03:00 | fim 2026-12-27T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 120; Mesa 04 Lugares Salão - - R$ 240; [Inteira] R$ 0 | * A casa abre as 20:30 .- show de happy hour Marcos Novatto 20:0 || * A casa abre as 20:30 .- show de happy hour Marcos Novatto 20:00/21:30 inicio do show principal 22:00 || Classificação 18 anos",
    "id": "f-62d3bcde06",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "09:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço não informado na ronda. O site da EcoVilla diz 'Casa EcoVilla Ri Happy'; usamos o endereço das outras fichas da casa.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "sinopse": "A companhia de teatro de bonecos Papa Vento apresenta Como Nasceu a Noite, com musicalização e canções, na EcoVilla Ri Happy.",
+   "titulo": "Sábado Musical, com Papa Vento – Como Nasceu a Noite",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "EcoVilla Ri Happy (site oficial) e Ingresso.com",
+   "link": "https://www.ingresso.com/espetaculos/sabado-musical-com-papa-vento-como-nasceu-a-noite",
+   "trecho_fonte": "23 de janeiro de 2027, sábado, das 9h30 às 10h30 (Casa EcoVilla Ri Happy) || A companhia de teatro de bonecos Papa Vento, com 36 anos de estrada, apresenta \"Como Nasceu a Noite\", com musicalização e canções de alegria. || quando: 23/01/2027, às 09h30min. | classificação: Livre",
+   "id": "f-63bcdc46fd",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -22006,6 +22247,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,99 (na Sympla)",
+   "preco_min": 20.99,
+   "preco_max": 20.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Sympla tem o evento. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Samba dos Guimarães recebe o Pé de Samba e Nanda Monteiro no Mercado das Pulgas, em Santa Teresa.",
+   "titulo": "Samba dos Guimarães com Pé de Samba e Nanda Monteiro",
+   "local": "Mercado das Pulgas",
+   "endereco": "Rua Almirante Alexandrino, 501",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-dos-guimaraes-com-pe-de-samba-nanda-monteiro/3657763",
+   "trecho_fonte": "2027-01-02 19:30 até 2027-01-03 01:45 | SAMBA DOS GUIMARÃES com Pé de Samba & Nanda Monteiro | Mercado das Pulgas, Rua Almirante Alexandrino, 501 Santa Teresa | organizador: Samba dos Guimarães | https://www.sympla.com.br/evento/samba-dos-guimaraes-com-pe-de-samba-nanda-monteiro/3657763 | a partir de R$ 20,99",
+   "id": "f-7657b43e7e",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-21",
      "hora": "19:00"
     }
@@ -22672,6 +22946,39 @@
    "trecho_fonte": "5 DEZ ARMANDINHO SAIBA MAIS Show || (Riotur) Verão na Fundição Progresso com Armandinho [...] Serviço Horário : A partir das 21h Local : Fundição Progresso Endereço : Rua dos Arcos, 24 – Lapa",
    "id": "f-7af74b85c1",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "de R$ 45 a R$ 90 (o menor pode ser meia)",
+   "preco_min": 45,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Página da Uhuu lida no site do Teatro Bangu Shopping. O nome aparece como Flavio Andrade no título e Flávio Andradde no texto; usamos o do texto. 'A partir de' pode ser meia.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Flávio Andradde leva ao palco situações de família, como os almoços de domingo e as festas, no espetáculo de humor Como Sobreviver à Própria Família?.",
+   "titulo": "Flávio Andradde: Como Sobreviver à Própria Família?",
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/flavio-andrade-como-sobreviver-a-propria-familia-17133",
+   "trecho_fonte": "Flavio Andrade - como sobreviver a própria família || Espetáculo Comprar 29 de Janeiro de 2027 || às 20:00 || Ingressos a partir de R$ 45,00 em até 6x || 29/01/2027 || 12 anos || 90 minutos || No novo show “Como Sobreviver à Própria Família?”, Flávio Andradde transforma as situações cotidianas vividas em família e recria os encontros clássicos que todo mundo já viveu, reuniões de domingo, festas comemorativas",
+   "id": "f-7b05e1eef4",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -23992,6 +24299,39 @@
    "trecho_fonte": "datas citadas: 2026-12-19 | Barão Vermelho no Circo Voador | serviço segundo a Riotur: Horário : A partir das 20h Local : Circo Voador Endereço : Rua dos Arcos, s/nº – Lapa",
    "id": "f-84cc49e77e",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "de R$ 15 a R$ 4.000 (o menor pode ser meia)",
+   "preco_min": 15,
+   "preco_max": 4000,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = abertura da casa (22h); primeiro show previsto para 0h. Faixa de preço inclui camarotes; o menor pode ser meia.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Orochi, DJ Xande da CDD e Bernini fazem três shows completos numa mesma noite no Espaço Hall, na Barra da Tijuca.",
+   "titulo": "Orochi, DJ Xande e Bernini",
+   "local": "Espaço Hall",
+   "endereco": "Av. Ayrton Senna, 5.850",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297",
+   "trecho_fonte": "2027-01-22 22:00 até 2027-01-22 22:00 | Orochi, Dj Xande e Bernini | Espaço Hall | Show | de R$ 15,00 a R$ 4.000,00 (o menor pode ser meia) | classificação: 18 Anos | https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297 | texto da página: Abertura da casa: 22h00 Primeiro Show previsto: 00h00 OROCHI, DJ XANDE e BERNINI no ESPAÇO HALL A sexta-feira, 22 de janeiro, promete ser de muita música, energia e diversão na Barra da Tijuca! A partir das 22h, o Espaço Hall recebe um encontro de peso da cena musical: Orochi, DJ Xande da CDD e Bernini , em um evento que promete movimentar a noite carioca. Serão três shows comp",
+   "id": "f-84d36d3daf",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -26543,6 +26883,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte oficial da Prefeitura (notícia da Riotur de 15/12). Hora 'a partir das 19h' vale para as duas noites. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "sinopse": "Final do concurso da Corte LGBT+ do Carnaval 2027, que elege Muso, Musa e Pessoa Não Binária, com show de Marvvila. Entrada gratuita.",
+   "titulo": "Finais da Corte do Carnaval: Corte LGBT+, com show de Marvvila",
+   "local": "Cidade do Samba",
+   "endereco": "R. Rivadávia Corrêa, 60",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Riotur (notícias de Carnaval)",
+   "link": "https://riotur.rio/editorial/finais-da-corte-do-carnaval-2027-terao-shows-de-marvvila-e-dilsinho-na-cidade-do-samba/",
+   "trecho_fonte": "Na quinta-feira (17), cinco candidatos disputam cada um dos títulos de Muso, Musa e Pessoa Não Binária da Corte LGBT+. A noite terá como atração musical Marvvila, uma das vozes de destaque da nova geração do pagode brasileiro. Natural do Rio de Janeiro, a cant [...] || Horário : a partir das 19h || Local : Cidade do Samba || Ingresso : Entrada gratuita",
+   "id": "f-9544310b4f",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-26",
      "hora": "19:30"
     }
@@ -28117,6 +28491,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66 (na Sympla)",
+   "preco_min": 66,
+   "preco_max": 66,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O organizador na Sympla é o próprio Vinícius Show Bar. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Júlia Borges apresenta o show Elis Encontra Tom no Vinícius Show Bar, em Ipanema.",
+   "titulo": "Júlia Borges: Elis Encontra Tom",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "fonte": "Vinícius Show Bar (venda na Sympla)",
+   "link": "https://www.sympla.com.br/evento/julia-borges-no-show-elis-encontra-tom/3680652",
+   "trecho_fonte": "2027-01-08 21:00 até 2027-01-08 21:00 | Júlia Borges no show “Elis Encontra Tom” | Vinícius Show Bar, Rua Vinícius de Moraes, 35, 2º Andar, Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/julia-borges-no-show-elis-encontra-tom/3680652 | a partir de R$ 66,00",
+   "id": "f-a2743b814c",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "19:30"
     }
@@ -29313,6 +29720,39 @@
    "trecho_fonte": "2026-12-19 20:30 | Forró em Copa 4ª Edição | Copacabana Olympico Club · Copacabana | Forró | a partir de R$ 25 | https://tasendo.com.br/rio-de-janeiro/festas/forro-em-copa-4-edicao | endereço: Rua Pompeu Loureiro, 116 | organizador: ZK PRODUTORA",
    "id": "f-a9613d391b",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 50",
+   "preco_min": 50,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "18 anos (menores acompanhados dos pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão 19h30; a casa abre às 20h30). Mesas: R$ 120 (2 lugares) e R$ 240 (4 lugares). Classificação na página da Zig.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Pré-réveillon com JP Silva no Carioca da Gema, na Lapa; antes, show de happy hour com Marcos Novatto.",
+   "titulo": "Pré-Réveillon do JP Silva",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/pre-reveillon-do-jp-silva-2612",
+   "trecho_fonte": "- Pré Reveillon do JP Silva 26/12 | início 2026-12-26T19:30:00.000-03:00 | fim 2026-12-27T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 120; Mesa 04 Lugares Salão - - R$ 240; [Inteira] R$ 0 | * A casa abre as 20:30 .- show de happy hour Marcos Novatto 20:00/21:30 inicio do sh",
+   "id": "f-a964609fee",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -31049,6 +31489,67 @@
    "trecho_fonte": "Zé Renato apresenta o show “Celebração” no Teatro Rival Petrobras [...] Serviço: Local: Teatro Rival Petrobras Endereço: Rua Álvaro Alvim, 33 – Subsolo, Cinelândia, Rio de Janeiro Abertura da casa: 18h30 | Horário do show: 19h30",
    "id": "f-b85a4680b5",
    "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 40 (plateia) e R$ 30 (balcão), inteira; meia R$ 20 e R$ 15",
+   "preco_min": 30,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "Intérprete de Libras nas sessões de sábado (16 e 23/1)",
+   "na_rua": false,
+   "nota_redacao": "A Bilheteria Digital tem uma página por sessão; o link é o da estreia. Duração: 110 minutos.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Celso Frateschi e Zécarlos Machado vivem o Papa Bento XVI e o cardeal Jorge Bergoglio no texto de Anthony McCarten, com direção de Munir Kanaan.",
+   "titulo": "Dois Papas",
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "endereco": "Av. República do Paraguai, 230",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/dois-papas-19h-14-de-janeiro",
+   "trecho_fonte": "Datas: Dias 14 a 17, e 21 a 24 de janeiro de 2027 (quinta a domingo) · Horários: Quinta e sexta, às 19h. Sábado e domingo, às 18h · Classificação indicativa: 14 anos [...] Ingressos: Plateia - R$ 40 (inteira) e R$ 20 (meia-entrada) / Balcão - R$ 30 (inteira) e R$ 15 (meia-entrada) · Acessibilidade com intérpretes de LIBRAS nas apresentações dos sábados (16 e 23 de janei || Local: Caixa Cultural - Teatro Nelson Rodrigues · Endereço: Av. República do Paraguai, 230 - Centro, RJ",
+   "id": "f-b9233ae8e4",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -34289,6 +34790,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20,99 (na Sympla)",
+   "preco_min": 20.99,
+   "preco_max": 20.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Sympla tem o evento. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Samba dos Guimarães recebe o Samba da Constituição no Mercado das Pulgas, em Santa Teresa.",
+   "titulo": "Samba dos Guimarães com Samba da Constituição",
+   "local": "Mercado das Pulgas",
+   "endereco": "Rua Almirante Alexandrino, 501",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-dos-guimaraes-com-samba-da-constituicao/3676914",
+   "trecho_fonte": "2027-01-09 19:30 até 2027-01-10 01:35 | SAMBA DOS GUIMARÃES com SAMBA DA CONSTITUIÇÃO | Mercado das Pulgas, Rua Almirante Alexandrino, 501 Santa Teresa | organizador: Samba dos Guimarães | https://www.sympla.com.br/evento/samba-dos-guimaraes-com-samba-da-constituicao/3676914 | a partir de R$ 20,99",
+   "id": "f-ce94d06b9f",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-23",
      "hora": "19:00"
     }
@@ -36596,6 +37130,40 @@
    "trecho_fonte": "2026-12-23 19:00 | Pagode 90 - 23/12 | Casa Savana · Centro | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/pagode-90-23-12 | endereço: Rua Camerino, 162 | organizador: Casa Savana",
    "id": "f-de5d2f4e75",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte oficial da Prefeitura (notícia da Riotur de 15/12). Hora 'a partir das 19h' vale para as duas noites. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "sinopse": "Final do concurso da Corte Real do Carnaval 2027, que escolhe Rei Momo, Rainha e Princesas, com show de Dilsinho no encerramento. Entrada gratuita.",
+   "titulo": "Finais da Corte do Carnaval: Corte Real, com show de Dilsinho",
+   "local": "Cidade do Samba",
+   "endereco": "R. Rivadávia Corrêa, 60",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Riotur (notícias de Carnaval)",
+   "link": "https://riotur.rio/editorial/finais-da-corte-do-carnaval-2027-terao-shows-de-marvvila-e-dilsinho-na-cidade-do-samba/",
+   "trecho_fonte": "Na sexta-feira (18), será a vez da escolha da Corte Real. Cinco candidatos concorrem ao título de Rei Momo e dez candidatas disputam os postos de Rainha, Primeira Princesa e Segunda Princesa. As duas princesas serão as candidatas classificadas, respectivamente, em segundo e terceiro lugares na dispu [...] || Horário : a partir das 19h || Local : Cidade do Samba || Ingresso : Entrada gratuita",
+   "id": "f-df15591449",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -39944,6 +40512,39 @@
    "trecho_fonte": "2026-11-22 17:00 até 2026-11-22 23:59 | PÉ DO MEU SAMBA, A RODA (2a edição) | Casa Baixo Gávea, Praça Santos Dumont Gávea | organizador: Ialode Produções Artística | https://www.sympla.com.br/evento/pe-do-meu-samba-a-roda-2a-edicao/3644047",
    "id": "f-f62f029adb",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur dá os fatos na ronda; preço não informado (a página remete à venda). Abertura do teatro às 20h. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Serial Funkers se apresenta no Teatro Rival Petrobras, no Centro.",
+   "titulo": "Serial Funkers no Teatro Rival",
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/",
+   "trecho_fonte": "datas citadas: 2026-12-23 | Serial Funkers no Teatro Rival Petrobras | 1 página(s) | serviço segundo a Riotur: https://riotur.rio/evento-calendario/serial-funkers-no-teatro-rival-petrobras/ :: Serviço Horário : 21h (abertura do teatro às 20h) Local : Teatro Rival Petrobras Endereço : Rua Álvaro Alvim, 33 – Subsolo – Centro Ingresso : Saiba como adquirir aqui .",
+   "id": "f-f6625955ba",
+   "entrou_em": "2026-12-17"
   },
   {
    "cartaz": null,
