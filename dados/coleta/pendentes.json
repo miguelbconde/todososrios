@@ -55,30 +55,6 @@
    "motivo": "a página não traz texto; conferir o formato"
   },
   {
-   "fonte": "FAGENDA_concerto",
-   "titulo": "OSB Especial Harry Potter em 'Teatro Cidade das Artes', Rua Napoleão Conrado, 328 (6/12, 17h); Concerto de Natal Especial no Theatro Municipal (17/12, 12h)",
-   "data": "2026-12-06",
-   "motivo": "endereço estranho no roteiro; a própria revista pede confirmação do evento de 17/12"
-  },
-  {
-   "fonte": "F082 / F092",
-   "titulo": "Danielian Galeria: exposições 'Rio e também posso chorar' (até 9/1) e 'Bandálidas' (até 12/12); IMS: Senzala Hi-Tech (5/12, 17h)",
-   "data": "2026-12-05",
-   "motivo": "falta endereço e horário de visitação da galeria; no IMS, não está claro a unidade nem se é grátis"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Sympla 'cultural' sem dado suficiente: Histórias que a gente canta – Glee (Tijuca Tênis, 28 e 29/11), Grupo Meu Samba é Assim (Rio Scenarium, 3/12, hora 23h59), Roda do Gab (Av. Dom Hélder Câmara, 7775, 5/12), A Lapa é Aqui (Arena Elza Osborne, 16/12)",
-   "data": "2026-11-28",
-   "motivo": "pode ser apresentação de escola, hora ou bairro incertos"
-  },
-  {
-   "fonte": "F002",
-   "titulo": "Atividades sem título da ABL (15/12 às 11h e 13h; 16/12 às 10h e 12h)",
-   "data": "2026-12-15",
-   "motivo": "a fonte não diz o que é: a listagem traz só data e hora com inscrição, sem título nem tipo (podem ser visitas guiadas ou atividades dos 20 anos da Biblioteca Rodolfo Garcia)"
-  },
-  {
    "fonte": "F082",
    "titulo": "Rio e também posso chorar (Danielian Galeria)",
    "data": "2027-01-09",
@@ -115,22 +91,10 @@
    "motivo": "Abre em 14/01, fora da base; fora da lista deste lote, não redigida."
   },
   {
-   "fonte": "FPLAT_sympla",
-   "titulo": "CELEBRA 2026 (Jacob do Bandolim, 5/12); Mostra Final da Arena Dicró (5/12); Espetáculo de dança Essência (Hermeto Pascoal, 19/12)",
-   "data": "2026-12-05",
-   "motivo": "Só o título na fonte; podem ser apresentações de alunos das oficinas ou de escola/academia."
-  },
-  {
    "fonte": "FPLAT_bilheteriadigital",
    "titulo": "Samba e Pagode Festival",
    "data": "2027-01-20",
    "motivo": "Quadra da Mocidade; página sem hora, sem atrações e sem endereço."
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Musical O Milagre do Natal (Igreja Batista Atitude, Barra)",
-   "data": "2026-12-15",
-   "motivo": "Período de 24/8 a 15/12 sem dias nem hora confiáveis; montagem de igreja, pode ser apresentação interna."
   },
   {
    "fonte": "FPLAT_sympla",
@@ -205,52 +169,16 @@
    "motivo": "a ArtRio não dá o ano; pode já ter acabado"
   },
   {
-   "fonte": "F016",
-   "titulo": "Carioca da Gema: 12 shows de 1 a 18/12 (Pedro Alvorada, Samba de Lei, Andrezão do Cacique, Enzo Belmonte, Família Moadir, Alana Valentte, Turbilhão Carioca, Rennan Ribeiro, Samba d'Jorge, Dani Coimbra)",
-   "data": "2026-12-01",
-   "motivo": "a listagem da casa não dá a hora; as páginas de cada noite não vieram na ronda"
-  },
-  {
-   "fonte": "F088",
-   "titulo": "Big Bang, espetáculo infantil (Petrobras Futuros, 5 a 20/12)",
-   "data": "2026-12-05",
-   "motivo": "só o período; sem dias, hora nem preço"
-  },
-  {
    "fonte": "FPLAT_sympla",
    "titulo": "Teatros comerciais com título sem descrição: Pepperband e Times (Brigitte Blair), Fantasy – Uma Viagem Musical (Clara Nunes), Filho da Mãe (Miguel Falabella)",
    "data": "2026-12-18",
    "motivo": "não dá para saber o gênero nem o público pelo título"
   },
   {
-   "fonte": "FPLAT_sympla",
-   "titulo": "grupo 'cultural' da Sympla de 29/11: rodas de samba e bares (Samba Luiz Gama, Glorioso Cultural 7 e 17/12, Batuq 26/12 e 14/1, Pagode do Biro, Samba do Tijolinho e outros)",
-   "data": "2026-12-04",
-   "motivo": "não deu tempo"
-  },
-  {
    "fonte": "F016",
    "titulo": "Carioca da Gema: Dani Coimbra (18/12) e Andrezão do Cacique (19/12)",
    "data": "2026-12-18",
    "motivo": "a fonte não dá a hora"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Sympla só com título, natureza incerta: Onírico (base LABo, 7/12), Quintas Intenções (Casa Savana, 3/12), Cabana da Malandra (Mansão L&D, 9/12), Espetáculo de dança Essência (Areninha Hermeto Pascoal, 19/12); Os Artistas de Oz, A Revolta dos Brinquedos, Histórias de Um Pescador, Árvore de Palavras (CCJF), Quando a Floresta Dança!",
-   "data": "2026-12-03",
-   "motivo": "conferir se é espetáculo aberto, festa ou apresentação de escola"
-  },
-  {
-   "fonte": "F016",
-   "titulo": "Carioca da Gema: shows de 5 a 21/12 (Família Moadir, Alana Valentte, Andrezão do Cacique, Turbilhão Carioca, Rennan Ribeiro, Samba d'Jorge, Samba de Lei, Dani Coimbra, Três a Varejo)",
-   "data": "2026-12-05",
-   "motivo": "a listagem não dá a hora; só 3 e 4/12 tinham hora"
-  },
-  {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "TEM no MIS: Choro na Rua e Grupo Cria Infantil (13 e 20/12)",
-   "data": "2026-12-13",
-   "motivo": "a Riotur não deixa claro qual grupo toca em cada data"
   },
   {
    "fonte": "FAGENDA_riotur",
@@ -265,46 +193,10 @@
    "motivo": "a fonte não dá a hora"
   },
   {
-   "fonte": "F097, F277, F074, F116, F090",
-   "titulo": "agenda do MAM (3 a 6/12), Museu da Vida (5 a 10/12), Casa Firjan (12/12 e janeiro), Teatro das Artes (janeiro), galerias (Nara Roesler e outras)",
-   "data": "2026-12-03",
-   "motivo": "não deu tempo"
-  },
-  {
-   "fonte": "FPLAT_bilheteriadigital, FAGENDA_allevents, FAGENDA_visitrio",
-   "titulo": "Samba e Pagode Festival (Mocidade, 20/1), Notas e Vozes (Theatro Municipal, 7/12), Encontro com a Música Brasileira (Sala Mário Tavares, 10/12), ensaios do Salgueiro, ensaios técnicos do Carnaval (janeiro)",
-   "data": "2026-12-07",
-   "motivo": "confirmar hora e fonte oficial"
-  },
-  {
    "fonte": "FPLAT_sympla",
    "titulo": "Manouche: Liz Rosa (21/1), Arsonicas + Gustavo Benjão & Marcelo Callado (27/1), Quartetinho Beth Carvalho em Jazz (4/2)",
    "data": "2027-01-21",
    "motivo": "não deu tempo"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Areninhas e arenas: Bangu Geek (Hermeto Pascoal, 17/1), Festa Arena Flash Back (23/1) e Bloquinho Seu Tom (30/1) na Jacob do Bandolim, Charminho de Sexta (16/12, cai numa quarta), Tiago Santinelli (20/12), Coro Bloco (Hélio Oiticica, 11/12), Exercícios para inventar mundos (Jovelina, 19/12)",
-   "data": "2026-12-11",
-   "motivo": "não deu tempo / a fonte só dá o título"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Rodas e festas com período sem os dias: Samba da Barão, Roda do Bom Gosto (Renascença), Orla Festival Botafogo, Encontro NHZ (Carlos Zéfiro), Nosso Natal no Downtown; e Golden Boys (Vanucci, 22/12), Bloco Tô de Rolé (31/1), Moenda Velha, Sambotica, Kwanzaa Alagbara",
-   "data": "2026-12-12",
-   "motivo": "dias não informados ou não deu tempo"
-  },
-  {
-   "fonte": "FAGENDA_riotur / FAGENDA_visitrio",
-   "titulo": "Riotur: TEM com Rodrigo Santos (MIS, 12/12), Carol Biazin (Fundição, 12/12), Noites de Verão com Blitz e Nenhum de Nós (Morro da Urca, 12 e 19/12); Visit Rio: desfiles da Sapucaí (fev.)",
-   "data": "2026-12-12",
-   "motivo": "não deu tempo"
-  },
-  {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "Vestígios da Paisagem (Forte de Copacabana)",
-   "data": "2026-12-16",
-   "motivo": "a Riotur não diz o que é a exposição nem o período com clareza"
   },
   {
    "fonte": "FAGENDA_riotur",
@@ -319,22 +211,10 @@
    "motivo": "a listagem não dá a hora"
   },
   {
-   "fonte": "FAGENDA_allevents",
-   "titulo": "Mumuzinho (Espaço Costa Hall, 16/12; Clube dos Aliados, 20/1), Rodrigo Teaser (Qualistage, 20/12), Beatles Love (Brigitte Blair, 7/1), Maz (Jockey, 31/12)",
-   "data": "2026-12-16",
-   "motivo": "só o AllEvents; falta fonte oficial"
-  },
-  {
    "fonte": "F044",
    "titulo": "MHN: Dia da Pessoa Museóloga (18/12, 15h)",
    "data": "2026-12-18",
    "motivo": "texto cortado; parece encontro de profissionais, conferir se é aberto ao público"
-  },
-  {
-   "fonte": "F097 / FAGENDA_arteacontece",
-   "titulo": "Carnaval Como Método (MAM): fim em 29/11 ou 21/2/2027",
-   "data": "2026-12-14",
-   "motivo": "fontes divergem e o site do MAM não veio na ronda"
   },
   {
    "fonte": "Diário do Rio (10/12/2026)",
@@ -347,6 +227,84 @@
    "titulo": "Cordão do Boitatá: ensaio no Circo Voador, 25/1",
    "data": "2027-01-25",
    "motivo": "a fonte confirma a data, mas não dá horário nem convidados; redigir quando a venda ou a Riotur trouxer"
+  },
+  {
+   "fonte": "F034",
+   "titulo": "Fundição Progresso: SIBC de Sábado (26/12 e 2/1)",
+   "data": "2026-12-26",
+   "motivo": "a fonte não dá hora nem preço; o Tá Sendo diz grátis às 21h, sem confirmação"
+  },
+  {
+   "fonte": "F034",
+   "titulo": "Fundição Progresso: ensaio geral Bangalafumenga (8/1)",
+   "data": "2027-01-08",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "F034",
+   "titulo": "Fundição Progresso: ensaios da Orquestra Voadora (10 e 17/1)",
+   "data": "2027-01-10",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Feijoada do Rival com Ito Melodia (10/1)",
+   "data": "2027-01-10",
+   "motivo": "venda no Bileto sem local na ronda; confirmar se é no Teatro Rival"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Leandro Sapucahy: Um Samba que Nem Antigamente (20/1)",
+   "data": "2027-01-20",
+   "motivo": "venda no Bileto sem local na ronda"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Fátima Guedes: Mulheres que Amam Demais (29/1)",
+   "data": "2027-01-29",
+   "motivo": "venda no Bileto sem local na ronda"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Negra Palavra: Poesia do Samba (a partir de 12/1)",
+   "data": "2027-01-12",
+   "motivo": "venda no Bileto sem local nem dias"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Batucada veste branco: Na Ordem do Xirê (Praça Rangel, 27/12)",
+   "data": "2026-12-27",
+   "motivo": "falta o bairro do lugar"
+  },
+  {
+   "fonte": "F092",
+   "titulo": "IMS: sessões de cinema (Filhas da Noite, Retratos da Várzea etc.)",
+   "data": "2026-12-23",
+   "motivo": "a lista do site não diz se as sessões são no IMS Rio ou no de São Paulo"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Família Moadir no Carioca da Gema (1/1)",
+   "data": "2027-01-01",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Demais linhas novas do Tá Sendo (cerca de 150, em boa parte festas de boate)",
+   "data": "2026-12-17",
+   "motivo": "não deu tempo; triagem pela redação de segunda"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Demais linhas novas da Sympla, grupo cultural (cerca de 70)",
+   "data": "2026-12-17",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "F019",
+   "titulo": "CCBB Rio: páginas de programação novas (Palavras em Cena, Magic Meryl, Música no Museu, PT-BR Mostra de Teatro Brasil, Resenha Baile Black Bom)",
+   "data": "2026-12-17",
+   "motivo": "não deu tempo de conferir se já estão na base"
   }
  ]
 }
