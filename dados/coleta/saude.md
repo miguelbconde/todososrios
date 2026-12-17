@@ -10,9 +10,7 @@
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 6340 sessões de cinema
-- Sympla: 1000 eventos no Rio
-- Fever: 56 eventos no Rio
+- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`.
 
 ## Fichas automáticas (sem IA)
 
