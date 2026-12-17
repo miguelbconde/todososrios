@@ -5,7 +5,7 @@
   "fim": "2027-02-15",
   "titulo": "Programação de hoje até 15 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-17T05:52-03:00",
+ "atualizado_em": "2026-12-17T05:55-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -41,6 +41,74 @@
    "atualizado_em": "2026-11-28",
    "sinopse_en": "The museum's main exhibition, in Gávea.",
    "sinopse_es": "La exposición principal del museo, en Gávea.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Pai – Pretos no Branco, de Diogo Brozoski",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Memorial Getúlio Vargas",
+   "endereco": "Praça Luís de Camões, s/nº",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sessoes": [],
+   "cartaz": {
+    "inicio": null,
+    "fim": "2027-01-17",
+    "horario": "Quarta a domingo, 10h–17h"
+   },
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Ilustrações e pinturas inéditas em que o artista, homem branco e pai de duas crianças negras, trata da paternidade e das questões afrodiaspóricas da sua família.",
+   "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
+   "link": "https://bileto.sympla.com.br/event/116177",
+   "id": "2026-11-19-009",
+   "entrou_em": "2026-11-19",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "Previously unseen illustrations and paintings in which the artist, a white man and father of two Black children, addresses fatherhood and the Afro-diasporic questions of his family.",
+   "sinopse_es": "Ilustraciones y pinturas inéditas en las que el artista, hombre blanco y padre de dos niños negros, aborda la paternidad y las cuestiones afrodiaspóricas de su familia.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Uma vida à beira-mar sob o olhar do arquiteto, de Gisele Nossar",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Memorial Getúlio Vargas",
+   "endereco": "Praça Luís de Camões, s/nº",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sessoes": [],
+   "cartaz": {
+    "inicio": null,
+    "fim": "2027-01-17",
+    "horario": "Quarta a domingo, 10h–17h"
+   },
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "A artista leva para o bordado os traços e as curvas do imaginário do Rio, em diálogo com croquis de Niemeyer e Le Corbusier.",
+   "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
+   "link": "https://bileto.sympla.com.br/event/116177",
+   "id": "2026-11-19-011",
+   "entrou_em": "2026-11-19",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "The artist brings the lines and curves of Rio's imagery into embroidery, in dialogue with sketches by Niemeyer and Le Corbusier.",
+   "sinopse_es": "La artista lleva al bordado los trazos y las curvas del imaginario de Río, en diálogo con croquis de Niemeyer y Le Corbusier.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -1709,6 +1777,40 @@
   },
   {
    "cartaz": {
+    "inicio": null,
+    "fim": "2027-02-21",
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h)"
+   },
+   "sessoes": [],
+   "preco_texto": "R$ 10 a R$ 20 (terças, grátis)",
+   "preco_min": 10,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "cartaz",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "sinopse": "Primeira individual de Guilherme Kid no MAR: terreiros, quintais, rodas e agremiações de samba como lugares de formação e memória das culturas negras.",
+   "titulo": "Guilherme Kid: Quem Me Ensinou Sabia",
+   "local": "Museu de Arte do Rio (MAR)",
+   "endereco": "Praça Mauá, 5",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-ca3c94d327",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Guilherme Kid's first solo show at MAR: terreiros, backyards, samba circles and samba schools as places of learning and memory of Black cultures.",
+   "sinopse_es": "Primera individual de Guilherme Kid en el MAR: terreiros, patios, ruedas y escuelas de samba como lugares de formación y memoria de las culturas negras.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-12-05",
     "fim": "2027-02-14",
     "horario": "Abertura no sábado, 5/12, às 10h"
@@ -1844,6 +1946,40 @@
   },
   {
    "cartaz": {
+    "inicio": null,
+    "fim": "2027-02-28",
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h)"
+   },
+   "sessoes": [],
+   "preco_texto": "R$ 10 a R$ 20 (terças, grátis)",
+   "preco_min": 10,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "cartaz",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "sinopse": "Pinturas do povo Huni Kuin, guardião de tradições ancestrais da Amazônia, em mostra inédita no Museu de Arte do Rio. Terças, entrada gratuita.",
+   "titulo": "Cipó",
+   "local": "Museu de Arte do Rio (MAR)",
+   "endereco": "Praça Mauá, 5",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-db2452f744",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Paintings by the Huni Kuin people, guardians of ancestral Amazon traditions, in a new show at Museu de Arte do Rio. Free on Tuesdays.",
+   "sinopse_es": "Pinturas del pueblo Huni Kuin, guardián de tradiciones ancestrales de la Amazonia, en muestra inédita en el Museu de Arte do Rio. Martes, entrada gratuita.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
     "inicio": "2026-11-14",
     "fim": "2027-01-16",
     "horario": "Segunda a sexta, 12h–18h; sábado, 12h–16h, com agendamento prévio"
@@ -1975,6 +2111,114 @@
    "entrou_em": "2026-12-14",
    "sinopse_en": "Junta Local's Christmas fair in the CCBB's outdoor area, with DJs Julio Rodrigues, Will Ow and Risoflora, from the REF Musical project, and DJ Tabul; food from several cultures, handmade gifts, and a show with a soap-bubble workshop for children.",
    "sinopse_es": "Feria de Navidad de Junta Local en el área externa del CCBB, con los DJ Julio Rodrigues, Will Ow y Risoflora, del proyecto REF Musical, y DJ Tabul; comidas de varias culturas, regalos de autor y espectáculo con taller de burbujas de jabón para los niños.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "sinopse": "Contação de história especial de Natal com a Chapeuzinho Vermelho, para crianças, em Santa Cruz.",
+   "titulo": "Clube do Livro: O Natal da Chapeuzinho",
+   "local": "Espaço de Leitura Moacyr Teixeira",
+   "endereco": "Rua Doze, 1",
+   "bairro": "Santa Cruz",
+   "regiao": "Zona Oeste",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-87414906e9",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A special Christmas storytelling session with Little Red Riding Hood, for children, in Santa Cruz.",
+   "sinopse_es": "Cuentacuentos especial de Navidad con Caperucita Roja, para niños, en Santa Cruz.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "14:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Canteiro de Palavras",
+   "areas": [
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Biblioteca Municipal Marques Rebelo",
+   "endereco": "Rua Guapeni, 61",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Sessão em que se narram contos do repertório popular, narrativas antigas e textos de autoria própria, para estimular o gosto pela leitura.",
+   "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-63d65f766a",
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "Session of folk tales, old stories and original texts read aloud, to encourage a taste for reading.",
+   "sinopse_es": "Sesión en la que se narran cuentos del repertorio popular, relatos antiguos y textos de autoría propia, para estimular el gusto por la lectura.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Clube literário infantil",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Biblioteca Municipal José de Alencar",
+   "endereco": "Rua Monte Alegre, 306 (anexo ao Centro Cultural Laurinda Santos Lobo)",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-17",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Encontro semanal de leitura de livros infantis sobre inclusão e diversidade.",
+   "fonte": "Programação Semanal da Cultura Rio 26/11–02/12 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "2026-11-19-039",
+   "entrou_em": "2026-11-19",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "A weekly reading session of children's books on inclusion and diversity.",
+   "sinopse_es": "Encuentro semanal de lectura de libros infantiles sobre inclusión y diversidad.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -3921,6 +4165,125 @@
    "sessoes": [
     {
      "data": "2026-12-18",
+     "hora": "10:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "sinopse": "Feira que celebra dez anos de valorização da cultura afro-brasileira e do empreendedorismo negro, com cerimônia, premiação, exposição fotográfica e música.",
+   "titulo": "Feira Crespa – 10 anos",
+   "local": "Muhcab – Museu da História e da Cultura Afro-Brasileira",
+   "endereco": "Rua Pedro Ernesto, 80",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-f051f01c8e",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A fair celebrating ten years of promoting Afro-Brazilian culture and Black entrepreneurship, with a ceremony, awards, a photo exhibition and music.",
+   "sinopse_es": "Feria que celebra diez años de valorización de la cultura afrobrasileña y del emprendimiento negro, con ceremonia, premiación, exposición fotográfica y música.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "sinopse": "Espetáculo teatral infantil na Areninha Renato Russo, na Ilha do Governador. Grátis.",
+   "titulo": "Carona na Estrada da Imaginação",
+   "local": "Areninha Cultural Renato Russo",
+   "endereco": "Parque Poeta Manuel Bandeira, s/nº",
+   "bairro": "Cocotá (Ilha do Governador)",
+   "regiao": "Zona Norte",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-505ee8f750",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A children's play at Areninha Renato Russo, on Ilha do Governador. Free.",
+   "sinopse_es": "Obra de teatro infantil en la Areninha Renato Russo, en la Ilha do Governador. Gratis.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "sinopse": "Ocupação natalina do Teatro Carlos Gomes e da Praça Tiradentes, com cortejo, oficinas, feira, concerto, instalações e ceia coletiva gratuita.",
+   "titulo": "O Natal da Gente",
+   "local": "Teatro Municipal Carlos Gomes",
+   "endereco": "Praça Tiradentes, s/nº",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-865e782abd",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A Christmas takeover of Teatro Carlos Gomes and Praça Tiradentes, with a parade, workshops, a fair, a concert, installations and a free communal supper.",
+   "sinopse_es": "Ocupación navideña del Teatro Carlos Gomes y de la Praça Tiradentes, con cortejo, talleres, feria, concierto, instalaciones y cena colectiva gratuita.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
      "hora": "15:00"
     }
    ],
@@ -4473,6 +4836,41 @@
    "sinopse_en": "Samba circle with Pc Macabu and guests Davi and Marcelle Motta at Essência do Samba, Cachambi.",
    "sinopse_es": "Rueda de samba con Pc Macabu y los invitados Davi y Marcelle Motta en Essência do Samba, Cachambi.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 a R$ 60",
+   "preco_min": 30,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O coletivo PreparaVoz estreia nos palcos cariocas com repertório de MPB sobre o povo, o trabalho, a ancestralidade e a identidade brasileira.",
+   "titulo": "Coletivo PreparaVoz: Isto Aqui, o Que É?",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "link": "https://bileto.sympla.com.br/event/131283",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "id": "f-1dab0037ca",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "The PreparaVoz collective debuts on Rio stages with an MPB repertoire about the people, work, ancestry and Brazilian identity.",
+   "sinopse_es": "El colectivo PreparaVoz debuta en los escenarios cariocas con un repertorio de MPB sobre el pueblo, el trabajo, la ancestralidad y la identidad brasileña.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -5946,6 +6344,80 @@
    "sessoes": [
     {
      "data": "2026-12-19",
+     "hora": "09:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Infantil"
+   ],
+   "sinopse": "Especial de Natal do Criançadaria, com Papai Noel, exibição audiovisual, pintura, recreação, pipoca e guaraná na Arena Jovelina Pérola Negra.",
+   "titulo": "Criançadaria: especial de Natal",
+   "local": "Arena Cultural Jovelina Pérola Negra",
+   "endereco": "Praça Ênio, s/nº",
+   "bairro": "Pavuna",
+   "regiao": "Zona Norte",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-8f2cf08ca0",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A Christmas edition of Criançadaria, with Santa Claus, screenings, painting, games, popcorn and guaraná at Arena Jovelina Pérola Negra.",
+   "sinopse_es": "Especial de Navidad del Criançadaria, con Papá Noel, proyección audiovisual, pintura, recreación, palomitas y guaraná en la Arena Jovelina Pérola Negra.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "10:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "sinopse": "Feira de artesanato de empreendedoras de Santa Teresa no Parque Glória Maria.",
+   "titulo": "Feira Varandas de Santa",
+   "local": "Parque Glória Maria",
+   "endereco": "Rua Murtinho Nobre, 169",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-a3e4468aaf",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A craft fair by women entrepreneurs from Santa Teresa at Parque Glória Maria.",
+   "sinopse_es": "Feria de artesanía de emprendedoras de Santa Teresa en el Parque Glória Maria.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
      "hora": "11:00"
     },
     {
@@ -6118,6 +6590,42 @@
    "entrou_em": "2026-12-16",
    "sinopse_en": "Samba and pagode at Bar da Laje, Vidigal.",
    "sinopse_es": "Samba y pagode en Bar da Laje, Vidigal.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Livros & Debates",
+    "Infantil"
+   ],
+   "sinopse": "Roda de leitura do clássico infantil Pluft, o Fantasminha, de Maria Clara Machado, na Areninha Hermeto Pascoal, em Bangu.",
+   "titulo": "Roda de Leitura: Pluft, o Fantasminha",
+   "local": "Areninha Cultural Hermeto Pascoal",
+   "endereco": "Praça Primeiro de Maio, s/nº",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-25813f584f",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A reading circle of the children's classic Pluft, o Fantasminha, by Maria Clara Machado, at Areninha Hermeto Pascoal, in Bangu.",
+   "sinopse_es": "Rueda de lectura del clásico infantil Pluft, o Fantasminha, de Maria Clara Machado, en la Areninha Hermeto Pascoal, en Bangu.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -6771,6 +7279,41 @@
    "sinopse_en": "Pagode show with Samba a Bangu, playing 1990s pagode, at Quintal do Terreiro, Realengo.",
    "sinopse_es": "Show de pagode con Samba a Bangu, con repertorio de pagode de los años 1990, en Quintal do Terreiro, Realengo.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Encontro do projeto Vozes que Encantam, dedicado ao canto coral polifônico, em programa de Natal na Praça Seca.",
+   "titulo": "Encontro de Corais de Natal",
+   "local": "Centro Cultural Professora Dyla Sylvia de Sá",
+   "endereco": "Rua Barão, 1.180",
+   "bairro": "Praça Seca",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "link": "https://cultura.prefeitura.rio/agendacultural/",
+   "id": "f-2a0645ff84",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A gathering of the Vozes que Encantam project, devoted to polyphonic choral singing, in a Christmas program in Praça Seca.",
+   "sinopse_es": "Encuentro del proyecto Vozes que Encantam, dedicado al canto coral polifónico, en un programa de Navidad en Praça Seca.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -7480,6 +8023,45 @@
    "entrou_em": "2026-12-15",
    "sinopse_en": "Dance party with Moyseis Marques at Glorioso Cultural, Catete.",
    "sinopse_es": "Baile con Moyseis Marques en Glorioso Cultural, Catete.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 20 a R$ 40",
+   "preco_min": 20,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Teatro"
+   ],
+   "sinopse": "Espetáculo de dança de salão com elenco multidiverso, com cadeirantes, pessoas com síndrome de Down, 60+ e plus size, em tango, bolero, valsa, samba, forró e salsa.",
+   "titulo": "Corpos que Dançam II",
+   "local": "Centro Coreográfico da Cidade do Rio de Janeiro",
+   "endereco": "Rua José Higino, 115",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "link": "https://bileto.sympla.com.br/event/130506",
+   "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
+   "id": "f-9f359d3cd2",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "A ballroom dance show with a diverse cast, including wheelchair users, people with Down syndrome, over-60s and plus-size dancers, in tango, bolero, waltz, samba, forró and salsa.",
+   "sinopse_es": "Espectáculo de baile de salón con elenco diverso, con personas en silla de ruedas, con síndrome de Down, mayores de 60 y de talla grande, en tango, bolero, vals, samba, forró y salsa.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -12919,6 +13501,41 @@
    "sinopse_es": "Show de pagode con el Vai Dar Samba y los invitados Suel y Landim en Estacionamento da G.R.E.S. São Clemente, Cidade Nova.",
    "faixa": "popular",
    "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "O Pagode da Gigi recebe a Estação Primeira de Mangueira no Muhcab, na Gamboa.",
+   "titulo": "Pagode da Gigi convida Mangueira",
+   "local": "Muhcab – Museu da História e da Cultura Afro-Brasileira",
+   "endereco": "Rua Pedro Ernesto, 80",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-gigi-convida-g-r-e-s-estacao-primeira-de-magueira-muhcab/3682975",
+   "id": "f-29716e3734",
+   "entrou_em": "2026-12-17",
+   "sinopse_en": "Pagode da Gigi welcomes Estação Primeira de Mangueira at Muhcab, in Gamboa.",
+   "sinopse_es": "El Pagode da Gigi recibe a la Estação Primeira de Mangueira en el Muhcab, en Gamboa.",
+   "faixa": "popular",
+   "status": "a_confirmar"
   },
   {
    "cartaz": null,
