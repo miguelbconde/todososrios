@@ -1,51 +1,9 @@
 {
- "atualizado_em": "2026-12-17T21:45-03:00",
+ "atualizado_em": "2026-12-18T05:50-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-17",
-   "hora": "15:00",
-   "titulo": "Fábrica Mágica de Natal",
-   "local": "EcoVilla Ri Happy",
-   "bairro": "Jardim Botânico",
-   "porque": "The EcoVilla theater turns into a Christmas factory, with workshops and letters to Santa.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Infantil"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-556068237b&dia=2026-12-17"
-  },
-  {
-   "data": "2026-12-17",
-   "hora": "19:30",
-   "titulo": "Vidal Assis: Emílio Santiago – 80 anos",
-   "local": "Teatro Rival Petrobras",
-   "bairro": "Cinelândia",
-   "porque": "Vidal Assis sings Emílio Santiago in the year he would have turned 80.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-9b0ed0ac57&dia=2026-12-17"
-  },
-  {
-   "data": "2026-12-17",
-   "hora": "20:00",
-   "titulo": "OSB e OSB Jovem: encerramento da temporada",
-   "local": "Cidade das Artes",
-   "bairro": "Barra da Tijuca",
-   "porque": "The OSB and OSB Jovem close the season with Brahms, Radamés Gnattali and Strauss.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-f043ec01d6&dia=2026-12-17"
-  },
   {
    "data": "2026-12-18",
    "hora": "20:00",
@@ -538,6 +496,35 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-a57e2fbc16&dia=2026-12-30"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "20:00",
+   "titulo": "João Gomes",
+   "local": "Brava Arena Jockey",
+   "bairro": "Gávea",
+   "porque": "In Gávea.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-7d1099f28a&dia=2026-12-31"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "21:00",
+   "titulo": "Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove",
+   "local": "Museu do Amanhã",
+   "bairro": "Centro",
+   "porque": "In Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2e3d620019&dia=2026-12-31"
   }
  ]
 }

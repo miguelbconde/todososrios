@@ -1156,42 +1156,6 @@
    "id": "grade-62cef5253a"
   },
   {
-   "titulo": "Agora seremos felizes",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
-   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [
-    {
-     "data": "2026-12-17",
-     "hora": "18:30"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "a confirmar",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Meet Me in St. Louis. Direção de Vincente Minnelli. EUA, 1944, 113 min. Mostra: Incontornáveis.",
-   "sinopse_en": "Original title: Meet Me in St. Louis. Directed by Vincente Minnelli. United States, 1944, 113 min. Series: Incontornáveis.",
-   "sinopse_es": "Título original: Meet Me in St. Louis. Dirección de Vincente Minnelli. Estados Unidos, 1944, 113 min. Ciclo: Incontornáveis.",
-   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
-   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
-   "link_espaco": "https://mam.rio/cinemateca/",
-   "mostra_link": "",
-   "trecho_fonte": "QUI 17 DEZ . 18h30 — Incontornáveis. Agora seremos felizes (Meet Me in St. Louis), de Vincente Minnelli. EUA, 1944. Com Judy Garland, Margaret O’Brien, Lucille Bremer. 113’. Em DCP. Legendas em português. Classificação indicativa livre.",
-   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
-   "origem": "grade da casa",
-   "id": "grade-a146f15167"
-  },
-  {
    "titulo": "Boxe por amor",
    "areas": [
     "Cinema"

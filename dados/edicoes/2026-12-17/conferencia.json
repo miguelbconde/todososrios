@@ -129,14 +129,6 @@
    "resolucao": "Corrigido: sinopse só com o que a fonte diz."
   },
   {
-   "id": "f-8193aa7749",
-   "titulo": "Orquestra Sinfônica da UFRJ e coros: música de Natal (São Francisco de Paula)",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A fonte não dá o número ou a filiação dos grupos.",
-   "resolucao": "Corrigido: sinopse com os nomes dos grupos da fonte."
-  },
-  {
    "id": "f-5fdc8179d2",
    "titulo": "Nany (En)canta",
    "campo": "sessoes",
@@ -431,6 +423,30 @@
    "veredito": "diverge",
    "detalhe": "A ficha dizia 18h em 21/12; o Tá Sendo diz 19h.",
    "resolucao": "Corrigido: 19h."
+  },
+  {
+   "id": "f-f932a3b2ff",
+   "titulo": "Samba Carioca e Rixxa",
+   "campo": "sessoes",
+   "veredito": "diverge",
+   "detalhe": "Página de venda da Zig mudou a hora do show principal de 21h30 para 21h.",
+   "resolucao": "Corrigido: hora 21h."
+  },
+  {
+   "id": "f-74a44fe294",
+   "titulo": "Pedro Menezes",
+   "campo": "sessoes",
+   "veredito": "diverge",
+   "detalhe": "Página de venda da Zig mudou a hora do show principal de 21h30 para 21h.",
+   "resolucao": "Corrigido: hora 21h."
+  },
+  {
+   "id": "f-56f47277e2",
+   "titulo": "Flavia Saolli",
+   "campo": "sessoes",
+   "veredito": "diverge",
+   "detalhe": "Página de venda da Zig mudou a hora do show principal de 21h30 para 21h.",
+   "resolucao": "Corrigido: hora 21h."
   }
  ]
 }
