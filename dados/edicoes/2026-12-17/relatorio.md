@@ -1,13 +1,13 @@
 # Relatório da edição — Programação de hoje até 15 de fevereiro de 2027
 
-- Eventos e exposições: **857** (789 eventos com 7239 sessões; 68 em cartaz)
+- Eventos e exposições: **856** (788 eventos com 7238 sessões; 68 em cartaz)
 - Grátis: **158** · preço popular (até R$ 40): **202**
-- Conferidos sem ressalva: **853** · a confirmar: **4**
+- Conferidos sem ressalva: **852** · a confirmar: **4**
 
 ## Distribuição por região
 
 - Centro: 274
-- Zona Sul: 291
+- Zona Sul: 290
 - Zona Sudoeste: 105
 - Zona Norte: 129
 - Zona Oeste: 58
@@ -117,7 +117,6 @@
 - [baixa] **Festival Contarolando Histórias** (f-dcc73bca1e) — Preço não informado na fonte
 - [baixa] **Mundo Torajo: Uma Viagem ao Mundo de Frutas – Especial de Natal** (f-b3b2ff2cb8) — Preço não informado na fonte
 - [baixa] **Roda de conversa: Quintais do Samba como lugar de resistência étnico-racial** (f-2e459d6746) — Preço não informado na fonte
-- [baixa] **Feijuca com Samba: Grupo Arruda no Largo do Boticário** (f-480cca6d4d) — Preço não informado na fonte
 - [baixa] **Pagode com Molho** (f-a30fd6d928) — Preço não informado na fonte
 - [baixa] **Mesmo Rio** (f-345c3d2ed6) — Preço não informado na fonte
 - [baixa] **VVM: Fidelisx & Evy – show de lançamento** (f-d399d5a429) — Preço não informado na fonte
@@ -515,10 +514,9 @@ Regras de curadoria:
 - **Feira das Yabás** — Das 13h às 20h, na Praça da Pira. A fonte não dá o horário da roda de samba.
 - **Mundo Torajo: Uma Viagem ao Mundo de Frutas – Especial de Natal** — Só a Riotur traz o evento; sem preço nem classificação (a venda é por link externo que a ronda não lê).
 - **Roda de conversa: Quintais do Samba como lugar de resistência étnico-racial** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
-- **Feijuca com Samba: Grupo Arruda no Largo do Boticário** — A listagem da Sympla não informa preço nem classificação. Não marquei "na rua": a fonte não diz se é ao ar livre.
 - **Mal de Raiz** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Mapa da Gameleira** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Feijuca com Samba: Alvorada** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Feijuca com Samba: Alvorada** — Juntada em 17/12/2026 com a ficha "Feijuca com Samba: Grupo Arruda no Largo do Boticário": era a mesma página da Sympla (nº 3662870), cujo produtor trocou a atração de Grupo Arruda para Alvorada; a página atual não cita o Grupo Arruda. Preço = "a partir de" da listagem; a página não dá inteira nem meia. Ingresso não inclui comida e bebida (feijoada R$ 59,90 à parte). Crianças até 6 anos não pagam; sem classificação informada. Tirei a marca de infantil da categoria da Sympla: é roda de samba.
 - **(PAR)QUINHO** — Só a Sympla tem o evento, com uma página por sessão; a listagem não traz sinopse nem classificação.
 - **Samba de Santo Antônio no Terraço da Vila** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Encontro das Mães Boêmias** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.

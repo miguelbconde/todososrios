@@ -17,21 +17,21 @@
 - Fichas automáticas: 0 (desligadas desde 22/11/2026; toda ficha é da redação)
 - Locais da Sympla que o robô ainda não reconhece: nenhum
 
-## Redação (tarefa do Claude, segundas e quintas)
+## Redação (tarefa do Claude, segundas, quartas, quintas e sextas)
 
 - Última entrega: 2026-12-17
-  - 2026-12-17: 13 novas, 4 corrigidas, 0 recusadas — Redação de 17/12, lote 3: PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027.pdf (fichas novas e prorrogações; o resto do PDF já estava na base ou é apresentação de alunos)
   - 2026-12-17: 8 novas, 4 corrigidas, 0 recusadas — Redação de 17/12, lote 4: noite carioca da virada do ano (Sympla e Tá Sendo)
   - 2026-12-17: 7 novas, 2 corrigidas, 0 recusadas — Redação de 17/12, lote 5 (conversa com Miguel): oficinas infantis e ações de leitura do PDF PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027 que faltavam; 2 sessões novas; A boa de 18 e 20/12 com O Natal da Gente na rua
   - 2026-12-17: 5 novas, 2 corrigidas, 0 recusadas — Leitura extra de 17/12 (conversa): Shotgun e CidadeCULT, 18 a 20/12
   - 2026-12-17: 37 novas, 32 corrigidas, 0 recusadas — Conversa de 17/12: cotejo com o Rio Show (O Globo) de 17/12 enviado pela coordenação — fichas novas e complementos
   - 2026-12-17: 0 novas, 0 corrigidas, 0 recusadas — Traduções das fichas do cotejo com o Rio Show de 17/12
   - 2026-12-17: 0 novas, 0 corrigidas, 0 recusadas — A pedido da coordenação (17/12): O Natal da Gente sai de A boa de 18 e 20/12, sem confirmação além do PDF da Secretaria.
+  - 2026-12-17: 0 novas, 1 corrigidas, 0 recusadas — Correção em conversa: duplicata da Feijuca com Samba de 19/12 no Largo do Boticário juntada numa ficha; entregar.py passa a tratar como correção a ficha nova com a mesma página da Sympla
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-02-15: **592**
-- Por região: Centro 236, Zona Sul 190, Zona Norte 80, Zona Sudoeste 48, Zona Oeste 38
+- Fichas da redação de hoje até 2027-02-15: **591**
+- Por região: Centro 236, Zona Sul 189, Zona Norte 80, Zona Sudoeste 48, Zona Oeste 38
 - Fora da Zona Sul: 68%
 - Grátis: 129
 

@@ -5,7 +5,7 @@
   "fim": "2027-02-15",
   "titulo": "Programação de hoje até 15 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-17T18:37-03:00",
+ "atualizado_em": "2026-12-17T21:45-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -7805,41 +7805,6 @@
     {
      "data": "2026-12-19",
      "hora": "14:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Feijuca com Samba: Grupo Arruda no Largo do Boticário",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Largo do Boticário",
-   "endereco": "Beco do Boticário",
-   "bairro": "Cosme Velho",
-   "regiao": "Zona Sul",
-   "sinopse": "O Grupo Arruda comanda a Feijuca com Samba no Largo do Boticário, no Cosme Velho, das 14h às 21h.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-grupo-arruda/3662870",
-   "id": "f-480cca6d4d",
-   "entrou_em": "2026-12-03",
-   "sinopse_en": "Grupo Arruda leads the Feijuca com Samba at Largo do Boticário, in Cosme Velho, from 2 pm to 9 pm.",
-   "sinopse_es": "El Grupo Arruda anima la Feijuca com Samba en el Largo do Boticário, en Cosme Velho, de 14 h a 21 h.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-19",
-     "hora": "14:00"
     },
     {
      "data": "2026-12-26",
@@ -7938,13 +7903,14 @@
    "endereco": "Beco do Boticário, 26",
    "bairro": "Cosme Velho",
    "regiao": "Zona Sul",
-   "sinopse": "Roda de samba com Alvorada no Hostel Jo&Joe (Largo do Boticário), no Cosme Velho.",
+   "sinopse": "Roda de samba com o grupo Alvorada na Feijuca com Samba do Hostel Jo&Joe, no Largo do Boticário. A casa abre ao meio-dia e o samba começa às 14h; a feijoada é servida até as 17h.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-alvorada/3662870",
    "id": "f-dbc8267a35",
    "entrou_em": "2026-12-15",
-   "sinopse_en": "Samba circle with Alvorada at Hostel Jo&Joe (Largo do Boticário), Cosme Velho.",
-   "sinopse_es": "Rueda de samba con Alvorada en Hostel Jo&Joe (Largo do Boticário), Cosme Velho.",
+   "atualizado_em": "2026-12-17",
+   "sinopse_en": "Samba circle with the group Alvorada at the Feijuca com Samba at Hostel Jo&Joe, in Largo do Boticário. Doors open at noon and the samba starts at 2 p.m.; feijoada is served until 5 p.m.",
+   "sinopse_es": "Rueda de samba con el grupo Alvorada en la Feijuca com Samba del Hostel Jo&Joe, en el Largo do Boticário. La casa abre al mediodía y el samba empieza a las 14 h; la feijoada se sirve hasta las 17 h.",
    "faixa": "popular",
    "status": "conferido"
   },
