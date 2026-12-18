@@ -19908,38 +19908,6 @@
    "entrou_em": "2026-12-15"
   },
   {
-   "cartaz": {
-    "inicio": "2026-12-12",
-    "fim": "2027-02-28",
-    "horario": ""
-   },
-   "sessoes": [],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A página da exposição não informa horário de visitação nem preço; campos vazios até a fonte oficial confirmar. Link da página das exposições da Galeria do Lago, a mais específica que há.",
-   "aviso": "",
-   "titulo": "Esther Bonder: Sussurros da Terra",
-   "areas": [
-    "Artes Visuais"
-   ],
-   "tipo": "cartaz",
-   "local": "Museu da República – Galeria do Lago",
-   "endereco": "Rua do Catete, 153",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sinopse": "Pinturas de grandes dimensões em que Esther Bonder parte de fatos históricos e de vivências no Museu da República e em seu jardim para criar universos imaginados. Curadoria de Isabel Portella.",
-   "fonte": "Site do Museu da República",
-   "link": "https://museudarepublica.museus.gov.br/exposicoes-da-galeria-do-lago/",
-   "trecho_fonte": "Exposições da Galeria do Lago Atual SUSSURROS DA TERRA A artista mergulhou no passado e no presente do Museu da República e de seu suntuoso jardim para criar as pinturas da mostra, reunindo obras de grandes dimensões que partem de fatos históricos e vivências no local para criar universos imaginados. Artista: Esther Bonder. Curadoria: Isabel Portella. Período: 12/12/2026 – 28/02/2027.",
-   "id": "f-5b76e192bb",
-   "entrou_em": "2026-12-14"
-  },
-  {
    "cartaz": null,
    "sessoes": [
     {
@@ -26571,6 +26539,38 @@
    "trecho_fonte": "Os eventos são gratuitos e antecipam a atmosfera dos desfiles oficiais [...] 30 de janeiro – sábado A partir das 17h30: Petizes da Penha, Nova Geração do Estácio e Infantes do Lins A partir das 20h: Acadêmicos do Salgueiro, Imperatriz Leopoldinense e Portela",
    "id": "f-8b33a55f33",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-11",
+    "fim": "2027-03-06",
+    "horario": "Segunda a sexta, 10h–19h; sábado, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a agenda da ArtRio traz a exposição na ronda; link da página dela na ArtRio. Início = dia da abertura (11/12).",
+   "aviso": "",
+   "titulo": "Lenora de Barros: Quem é quem",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Anita Schwartz Galeria de Arte",
+   "endereco": "Rua José Roberto Macedo Soares, 30",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Com curadoria de Ulisses Carrilho, Lenora de Barros mostra trabalhos inéditos que retomam, 25 anos depois, a série 'Procuro-me' (2001): imagens de grande formato, intervenções no espaço e sons que usam o próprio rosto para questionar a ideia de identidade fixa.",
+   "fonte": "Agenda da ArtRio",
+   "link": "https://artrio.com/agenda-cultural/lenora-de-barros-quem-e-quem",
+   "trecho_fonte": "Anita Schwartz Galeria de Arte | Quem é quem, de Lenora de Barros [...] Com curadoria de Ulisses Carrilho, a mostra apresenta trabalhos inéditos que retomam, 25 anos depois, questões presentes em Procuro-me (2001) [...] Em imagens de grande formato, intervenções no espaço, com performance vocais e sons, Lenora questiona a ideia de uma identidade fixa, utilizando o próprio rosto como matéria-prima [...] Rua José Roberto Macedo Soares, 30, Gávea, Rio de Janeiro Abertura: 11 de dezembro de 2026, às 18h Encerramento: 6 de março de 2027 Segunda a sexta, das 10h às 19h, e aos sábados das 12h às 18h Entrada gratuita",
+   "id": "f-8b45e6a422",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": null,

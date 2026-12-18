@@ -305,6 +305,48 @@
    "titulo": "CCBB Rio: páginas de programação novas (Palavras em Cena, Magic Meryl, Música no Museu, PT-BR Mostra de Teatro Brasil, Resenha Baile Black Bom)",
    "data": "2026-12-17",
    "motivo": "não deu tempo de conferir se já estão na base"
+  },
+  {
+   "fonte": "F092",
+   "titulo": "IMS Rio: sessões de cinema de 27 e 29/12 (Os demônios, Tudo pode ser visto)",
+   "data": "2026-12-27",
+   "motivo": "calendário sem sinopse; confirmar se a casa entra na agenda de cinema"
+  },
+  {
+   "fonte": "F116",
+   "titulo": "Clô pra Sempre (Teatro das Artes), 2 a 30/1, 17h",
+   "data": "2027-01-02",
+   "motivo": "fonte sem sinopse e sem os dias da semana"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Bileto sem local: EPIC – O Musical Odisseia, O Tempo Dela, Murilo Couto, Upa que Pariu, Quintas Autorais (Diogo Mirandela)",
+   "data": "2027-01-07",
+   "motivo": "local não lido na ronda"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Jane Duboc e Felipe Reis (Rua Mariz e Barros, 685, Tijuca)",
+   "data": "2026-12-18",
+   "motivo": "temporada sem dias e sem nome do espaço; conferir na página"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Morcego do Nordeste, a Origem de Satã (Fundição Progresso, mezanino), até 23/12",
+   "data": "2026-12-18",
+   "motivo": "sem descrição; não se sabe se é peça"
+  },
+  {
+   "fonte": "Shotgun",
+   "titulo": "Leitura da Shotgun (21/12 em diante)",
+   "data": "2026-12-21",
+   "motivo": "leitura de páginas recusada nesta rodada (sem aprovação)"
+  },
+  {
+   "fonte": "CidadeCULT",
+   "titulo": "Leitura do feed do CidadeCULT",
+   "data": "2026-12-18",
+   "motivo": "leitura de páginas recusada nesta rodada (sem aprovação)"
   }
  ]
 }
