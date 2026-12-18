@@ -43,6 +43,15 @@ PADRAO = {"cartaz": None, "sessoes": [], "preco_texto": "", "preco_min": None, "
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
 
 
+SYMPLA = re.compile(r"sympla\.com\.br/(?:evento|bileto/evento)/[^/?#]+/(\d+)")
+
+
+def pagina_sympla(link):
+    """Número da página do evento na Sympla (o mesmo evento muda de nome, mas não de número)."""
+    m = SYMPLA.search(link or "")
+    return m.group(1) if m else None
+
+
 def problemas(f, dia):
     p = []
     for k in OBRIG:
@@ -110,6 +119,15 @@ def main(caminho):
         if p:
             log["recusadas"].append({"titulo": f.get("titulo", "(sem título)"), "motivos": p}); continue
         g["id"] = base.novo_id(g["titulo"], g["local"])
+        mesma_pagina = pagina_sympla(g.get("link")) and next(
+            (x for x in por_id.values() if x["id"] != g["id"] and pagina_sympla(x.get("link")) == pagina_sympla(g.get("link"))), None)
+        if g["id"] not in por_id and mesma_pagina:
+            # mesma página de venda na Sympla com outro título ou local (o produtor trocou a atração ou o nome):
+            # é correção da ficha que já existe, não ficha nova (caso Feijuca com Samba, 17/12/2026)
+            g["id"] = mesma_pagina["id"]
+            g["entrou_em"] = mesma_pagina.get("entrou_em", dia); g["atualizado_em"] = dia
+            por_id[g["id"]] = g; log["corrigidas"] += 1
+            continue
         if g["id"] in por_id:  # já existia: junta as sessões em vez de duplicar
             velho = por_id[g["id"]]
             if g["tipo"] == "evento":

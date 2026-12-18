@@ -17000,39 +17000,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-19",
-     "hora": "14:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Não marquei \"na rua\": a fonte não diz se é ao ar livre.",
-   "aviso": "",
-   "titulo": "Feijuca com Samba: Grupo Arruda no Largo do Boticário",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Largo do Boticário",
-   "endereco": "Beco do Boticário",
-   "bairro": "Cosme Velho",
-   "regiao": "Zona Sul",
-   "sinopse": "O Grupo Arruda comanda a Feijuca com Samba no Largo do Boticário, no Cosme Velho, das 14h às 21h.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-grupo-arruda/3662870",
-   "trecho_fonte": "2026-12-19 14:00 até 2026-12-19 21:00 | Feijuca com Samba apresenta: Grupo Arruda | Largo do Boticário, Beco do Boticário Cosme Velho | organizador: Jo&Joe RIO | https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-grupo-arruda/3662870",
-   "id": "f-480cca6d4d",
-   "entrou_em": "2026-12-03"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2027-01-20",
      "hora": "20:00"
     }
@@ -39029,7 +38996,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "nota_redacao": "Juntada em 17/12/2026 com a ficha \"Feijuca com Samba: Grupo Arruda no Largo do Boticário\": era a mesma página da Sympla (nº 3662870), cujo produtor trocou a atração de Grupo Arruda para Alvorada; a página atual não cita o Grupo Arruda. Preço = \"a partir de\" da listagem; a página não dá inteira nem meia. Ingresso não inclui comida e bebida (feijoada R$ 59,90 à parte). Crianças até 6 anos não pagam; sem classificação informada. Tirei a marca de infantil da categoria da Sympla: é roda de samba.",
    "aviso": "",
    "titulo": "Feijuca com Samba: Alvorada",
    "areas": [
@@ -39040,12 +39007,13 @@
    "endereco": "Beco do Boticário, 26",
    "bairro": "Cosme Velho",
    "regiao": "Zona Sul",
-   "sinopse": "Roda de samba com Alvorada no Hostel Jo&Joe (Largo do Boticário), no Cosme Velho.",
+   "sinopse": "Roda de samba com o grupo Alvorada na Feijuca com Samba do Hostel Jo&Joe, no Largo do Boticário. A casa abre ao meio-dia e o samba começa às 14h; a feijoada é servida até as 17h.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-alvorada/3662870",
-   "trecho_fonte": "2026-12-19 14:00 até 2026-12-19 21:00 | Feijuca com Samba apresenta: Alvorada | Largo do Boticário, Beco do Boticário, 26, Hostel Jo&Joe, Cosme Velho | organizador: Jo&Joe RIO | https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-alvorada/3662870 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
+   "trecho_fonte": "2026-12-19 14:00 até 2026-12-19 21:00 | Feijuca com Samba apresenta: Alvorada | Largo do Boticário, Beco do Boticário, 26, Hostel Jo&Joe, Cosme Velho | organizador: Jo&Joe RIO | https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-alvorada/3662870 | a partir de R$ 33,99 || página do evento (17/12/2026): Casa abre às 12h, samba a partir das 14h, feijoada das 12h às 17h",
    "id": "f-dbc8267a35",
-   "entrou_em": "2026-12-15"
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
