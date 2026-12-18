@@ -54,7 +54,7 @@ Confira em `/home/claude/bruta/resumo.json` (campo `feito_em`, em UTC) se a rond
 
 Para completar hora, preço, endereço ou classificação, faça buscas pontuais no arquivo da fonte (`grep`). Não leia arquivos inteiros.
 
-**Antes de redigir, veja se já existe:** procure título e local em `dados/fichas.json`. Se existir, é correção (com o `id`), não ficha nova.
+**Antes de redigir, veja se já existe:** procure título e local em `dados/fichas.json`. Se existir, é correção (com o `id`), não ficha nova. Procure também pelo **link**: o produtor às vezes troca a atração ou o nome do evento na mesma página de venda (caso da Feijuca com Samba no Largo do Boticário, 17/12/2026, que virou duas fichas no mesmo dia e hora). Desde então o `entregar.py` trata sozinho como correção a ficha nova com o mesmo número de página da Sympla.
 
 ### 2.3 Critérios (resumo da seção 4 do plano diretor)
 
