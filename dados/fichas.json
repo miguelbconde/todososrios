@@ -6179,6 +6179,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 82",
+   "preco_min": 82,
+   "preco_max": 82,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só o Tá Sendo traz o evento na ronda (a venda é da casa, pelo Bileto). Não se sabe se o preço inclui a feijoada. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Samba & Feijoada com Nando do Cavaco no Rio Scenarium",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Almoço de sábado com feijoada e samba de Nando do Cavaco no Rio Scenarium, na Rua do Lavradio.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-feijoada-com-nando-do-cavaco-no-rio-scenarium-02-01",
+   "trecho_fonte": "2027-01-02 12:00 | Samba & Feijoada com Nando do Cavaco no Rio Scenarium 02.01 | Rio Scenarium · Centro | Samba | a partir de R$ 82 | https://tasendo.com.br/rio-de-janeiro/festas/samba-feijoada-com-nando-do-cavaco-no-rio-scenarium-02-01 | endereço: Rua do Lavradio, 20 | organizador: Rio Scenarium (taxa) | atrações: Nando do Cavaco",
+   "id": "f-00d968324d",
+   "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-18",
      "hora": "19:00"
     },
@@ -6734,6 +6767,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-30",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur na ronda; hora 'a partir das 16h' (provável abertura dos portões). Sem preço e sem classificação. Confirmar na venda oficial.",
+   "aviso": "",
+   "titulo": "Rush no Estádio Nilton Santos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Estádio Nilton Santos",
+   "endereco": "Rua José dos Reis, 425",
+   "bairro": "Engenho de Dentro",
+   "regiao": "Zona Norte",
+   "sinopse": "A banda Rush faz show no Estádio Nilton Santos, no Engenho de Dentro.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/rush-no-estadio-nilton-santos/",
+   "trecho_fonte": "datas citadas: 2027-01-30 | Rush no Estádio Nilton Santos | serviço segundo a Riotur: Serviço Horário : A partir das 16h Local : Estádio Nilton Santos Endereço : Rua José dos Reis, 425 – Engenho de Dentro",
+   "id": "f-04193a071b",
+   "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-22",
      "hora": "18:00"
     }
@@ -6926,6 +6992,38 @@
    "trecho_fonte": "2026-11-22 15:00 até 2026-11-22 15:00 | Brincando com Bento e Totó | Teatro Clara Nunes, Rua Marquês de São Vicente,52 - Loja 370  | organizador: Teatro Clara Nunes | https://bileto.sympla.com.br/event/115633",
    "id": "f-05a34eb9f9",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-12",
+    "fim": "2027-02-28",
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h); fechado às quartas"
+   },
+   "sessoes": [],
+   "preco_texto": "R$ 20 (inteira) e R$ 10 (meia); terças gratuitas",
+   "preco_min": 20,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Página própria da exposição no site do MAR não encontrada na ronda; link da página da ArtRio.",
+   "aviso": "",
+   "titulo": "Vivências do Morro: experimentações fotográficas na Pequena África",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Museu de Arte do Rio (MAR)",
+   "endereco": "Praça Mauá, 5",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Coletiva de fotografias feitas em oficinas inspiradas na exposição 'Tião, um fotógrafo da Providência', que juntam fotografia documental e saberes populares da Pequena África. Curadoria dos fotógrafos e moradores Beatriz Gimenes, Douglas Dobby e Maurício Hora.",
+   "fonte": "Agenda da ArtRio; Arte que Acontece (radar)",
+   "link": "https://artrio.com/agenda-cultural/museu-de-arte-do-rio-vivencias-do-morro",
+   "trecho_fonte": "ArtRio: 12.DEC - 28.FEB Museu de Arte do Rio | Vivências do Morro, coletiva . Exposição reúne registros fotográficos produzidos a partir de uma experiência coletiva que conecta fotografia documental, saberes populares… Museu de Arte do Rio (MAR) | Praça Mauá, 5 - Centro Visitação das 11h às 18h (última entrada às 17h). Fechado às quartas-feiras. Terças gratuitas. || Arte que Acontece: aberta de 2026-12-12 até 2027-02-28 [...] A mostra apresenta registros produzidos durante oficinas inspiradas na exposição Tião, um fotógrafo da Providência || Realizadas a partir do Programa de Vizinhos da Escola do Olhar, as oficinas foram desenvolvidas em colaboração com os fotógrafos e moradores locais Beatriz Gimenes, Douglas Dobby e Maurício Hora, que também atuaram como mediadores e que assinam a curadoria da exposição. [...] De 12 de dezembro de 2026 a 28 de fevereiro de 2027 Fechado às quartas-feiras. Terças gratuitas Visitação das 11h às 18h (última entrada às 17h) Ingressos: R$ 20,00 (inteira) e R$ 10,00 (meia)",
+   "id": "f-0609938601",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -9178,6 +9276,38 @@
    "trecho_fonte": "2026-12-26 17:00 até 2026-12-27 17:00 | O Grinch - Uma História de Natal | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371  | organizador: Teatro Vanucci | https://bileto.sympla.com.br/event/113784",
    "id": "f-13a08de757",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-16",
+    "fim": "2027-02-21",
+    "horario": "Terça a domingo, 13h–19h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a agenda da ArtRio traz a exposição; link da página dela na ArtRio. Início: 16/12 (a abertura foi em 15/12).",
+   "aviso": "",
+   "titulo": "Marina Ryfer: Entre Frequências",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Casa de Cultura Laura Alvim",
+   "endereco": "Av. Vieira Souto, 176",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "Primeira individual institucional da artista carioca Marina Ryfer: cerca de 20 trabalhos, entre eles esculturas, que partem da frequência como grandeza física presente na luz, no som e nas vibrações.",
+   "fonte": "Agenda da ArtRio",
+   "link": "https://artrio.com/agenda-cultural/casa-de-cultura-laura-alvim-marina-ryfer",
+   "trecho_fonte": "15.DEC - 21.FEB Casa de Cultura Laura Alvim | Entre Frequências, de Marina Ryfer Em sua primeira individual institucional, a artista carioca apresenta 20 trabalhos, entre esculturas de diferentes escalas e uma… Casa de Cultura Laura Alvim | Av. Vieira Souto, 176 - Ipanema Abertura: 15 de dezembro, das 18h às 21h - De terça a domingo das 13h às 19h || Entre Frequências, de Marina Ryfer Casa de Cultura Laura Alvim | Av. Vieira Souto, 176 Abertura: 15 de dezembro, das 18h às 21h De 16 de dezembro de 2026 a 21 de fevereiro de 2027 De terça a domingo das 13h às 19h Entrada gratuita",
+   "id": "f-1473afa360",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -19080,7 +19210,7 @@
    "sessoes": [
     {
      "data": "2026-12-30",
-     "hora": "21:30"
+     "hora": "21:00"
     }
    ],
    "preco_texto": "Pista R$ 50",
@@ -19090,7 +19220,7 @@
    "classificacao": "18 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Ronda de 17/12: a página de venda mudou a hora do show principal para 21h.",
    "aviso": "",
    "titulo": "Flavia Saolli",
    "areas": [
@@ -19101,12 +19231,13 @@
    "endereco": "Av. Mem de Sá, 79",
    "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Show de samba com Flavia Saolli no Carioca da Gema, na Lapa.",
+   "sinopse": "Flavia Saolli se apresenta no Carioca da Gema, na Lapa; antes, show de abertura de Pedro Holanda.",
    "fonte": "Carioca da Gema (site oficial e venda na Zig)",
    "link": "https://zig.tickets/evento/flavia-saolli-3012",
-   "trecho_fonte": "Flavia Saolli 30/12 | início 2026-12-30T18:30:00.000-03:00 | fim 2026-12-31T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 18:30 .- inicio do sh || * A casa abre as 18:30 .- inicio do show happy hour Pedro Holanda 19:00 e show principal 21:30 || Classificação 18 anos",
+   "trecho_fonte": "Flavia Saolli 30/12 | início 2026-12-30T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] | * A casa abre as 18:30 .- show de abertura Pedro Holanda 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
    "id": "f-56f47277e2",
-   "entrou_em": "2026-12-15"
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -21810,6 +21941,39 @@
    "entrou_em": "2026-12-16"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla); o Tá Sendo indica grátis",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Preço: a Sympla dá 'a partir de R$ 8,99'; o Tá Sendo diz grátis. Ficou o da Sympla, sem marcar grátis. Na rua: o Passeio Público é jardim público.",
+   "aviso": "",
+   "titulo": "Samba do Passeio canta Revelação",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Passeio Público",
+   "endereco": "Rua do Passeio",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba de domingo no Passeio Público, com set especial dedicado ao repertório do grupo Revelação.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-passeio-canta-revelacao-set-especial/3684727",
+   "trecho_fonte": "2026-12-20 12:00 até 2026-12-20 12:00 | Samba do Passeio - Canta Revelação (Set Especial) | Passeio Público, Rua do Passeio Lapa | organizador: Samba do Passeio | https://www.sympla.com.br/evento/samba-do-passeio-canta-revelacao-set-especial/3684727 | a partir de R$ 8,99 || Tá Sendo: Samba, Pagode | GRÁTIS",
+   "id": "f-6b85c74689",
+   "entrou_em": "2026-12-18"
+  },
+  {
    "cartaz": {
     "inicio": "2026-12-01",
     "fim": "2026-12-31",
@@ -21840,6 +22004,39 @@
    "trecho_fonte": "2026-12-01 00:00 até 2026-12-31 00:00 | Exposição Nova Maré 95 | Areninha Cultural Herbert Vianna - Maré, R. Evanildo Alves, s/nº  | organizador: Município de Rio de Janeiro - Areninha Cultural Herbert Vianna | https://bileto.sympla.com.br/event/117243 | TEMPORADA em cartaz na semana até 2026-12-09: dias não informados",
    "id": "f-6babff2888",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-16",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Data pelo site do Qualistage; hora pela Riotur (portões 18h30, abertura 19h45). Preço não informado nas fontes da ronda (venda pela Livepass). Classificação não informada.",
+   "aviso": "",
+   "titulo": "Jack Johnson: SURFILMUSIC Tour",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Qualistage",
+   "endereco": "Av. Ayrton Senna, 3.000 (Via Parque Shopping)",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "O cantor, compositor e surfista americano Jack Johnson traz a turnê do documentário SURFILMUSIC, com canções novas, gravações de arquivo e clássicos como 'Banana Pancakes' e 'Better Together'. Abertura de Donavon Frankenreiter & G. Love.",
+   "fonte": "Qualistage (site oficial) e Riotur (Calendário Oficial)",
+   "link": "https://qualistage.com.br/evento/426/jack-johnson",
+   "trecho_fonte": "Jack Johnson retorna ao Brasil para três performances: no Qualistage, no Rio de Janeiro, em 16 de fevereiro de 2027; com abertura de Donavon Frankenreiter & G. Love. [...] No repertório, clássicos como “Bubble Toes”, “Flake”, “Banana Pancakes”, “Better Together”, “Upside Down” e “Times Like These” || Riotur: Serviço Horário : 21h (abertura dos portões às 18h30; show de Donavon Frankenreiter & G. Love às 19h45) Local : Qualistage Endereço : Av. Ayrton Senna, 3.000 – Barra da Tijuca",
+   "id": "f-6bf602a71e",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -22078,16 +22275,20 @@
     {
      "data": "2026-12-06",
      "hora": "15:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "16:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa.",
+   "nota_redacao": "Nova data (3/1/2027, 16h) em outra página da Sympla; link trocado para ela. Preço da listagem da sessão de 3/1. Classificação não informada.",
    "aviso": "",
    "titulo": "Samba das Rosalinas na Batuq",
    "areas": [
@@ -22095,15 +22296,16 @@
    ],
    "tipo": "evento",
    "local": "Batuq Casa de Samba",
-   "endereco": "Rua Belizário Pena",
+   "endereco": "Rua Belizário Pena, 1141",
    "bairro": "Penha",
    "regiao": "Zona Norte",
    "sinopse": "O Samba das Rosalinas se apresenta na Batuq, casa de samba da Penha.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-das-rosalinas-na-batuq/3654477",
-   "trecho_fonte": "2026-12-06 15:00 até 2026-12-06 23:59 | SAMBA DAS ROSALINAS na BATUQ | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/samba-das-rosalinas-na-batuq/3654477",
+   "link": "https://www.sympla.com.br/evento/samba-das-rosalinas-na-batuq/3683053",
+   "trecho_fonte": "2026-12-06 15:00 até 2026-12-06 23:59 | SAMBA DAS ROSALINAS na BATUQ | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/samba-das-rosalinas-na-batuq/3654477 || 2027-01-03 16:00 até 2027-01-03 16:00 | SAMBA DAS ROSALINAS na BATUQ | BATUQ Casa de samba, Rua Belizário Pena, 1141 Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/samba-das-rosalinas-na-batuq/3683053 | a partir de R$ 27,50",
    "id": "f-6dcd487bb1",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -23034,7 +23236,7 @@
    "sessoes": [
     {
      "data": "2026-12-29",
-     "hora": "21:30"
+     "hora": "21:00"
     }
    ],
    "preco_texto": "Pista R$ 50",
@@ -23044,7 +23246,7 @@
    "classificacao": "18 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Ronda de 17/12: a página de venda mudou a hora do show principal para 21h.",
    "aviso": "",
    "titulo": "Pedro Menezes",
    "areas": [
@@ -23055,12 +23257,13 @@
    "endereco": "Av. Mem de Sá, 79",
    "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Show de samba com Pedro Menezes no Carioca da Gema, na Lapa.",
+   "sinopse": "Pedro Menezes se apresenta no Carioca da Gema, na Lapa; antes, show de abertura de Marcelo Santana.",
    "fonte": "Carioca da Gema (site oficial e venda na Zig)",
    "link": "https://zig.tickets/evento/pedro-menezes-2912",
-   "trecho_fonte": "Pedro Menezes 29/12 | início 2026-12-29T18:30:00.000-03:00 | fim 2026-12-30T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 18:30 .- inicio do sh || * A casa abre as 18:30 .- inicio do show happy hour Marcelo Santana 19:00 e show principal 21:30 || Classificação 18 anos",
+   "trecho_fonte": "Pedro Menezes 29/12 | início 2026-12-29T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] | * A casa abre as 18:30 .- show de abertura Marcelo Santana 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
    "id": "f-74a44fe294",
-   "entrou_em": "2026-12-15"
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -25531,6 +25734,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-18",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não diz quem toca nem a classificação. Em bar, a hora pode ser a abertura da casa. Gênero (samba, pagode) pelo Tá Sendo.",
+   "aviso": "",
+   "titulo": "Samba das Seis",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Ferreirinha Bar",
+   "endereco": "Rua Jardim Botânico, 650",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba no happy hour de sexta do Ferreirinha, no Jardim Botânico.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-das-seis-o-happy-hour-de-sexta-tem-samba/3683930",
+   "trecho_fonte": "2026-12-18 18:00 até 2026-12-18 18:00 | SAMBA DAS SEIS | O Happy Hour de sexta tem samba! | FERREIRINHA JB, Rua Jardim Botânico, 650 | organizador: Renascer Produções e Eventos | https://www.sympla.com.br/evento/samba-das-seis-o-happy-hour-de-sexta-tem-samba/3683930 | a partir de R$ 23,99 || Tá Sendo: Samba, Pagode",
+   "id": "f-85ad076cb3",
+   "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-03",
      "hora": "19:00"
     }
@@ -25592,6 +25828,39 @@
    "trecho_fonte": "2026-12-06 16:00 até 2026-12-06 23:59 | Casuarina 25 Anos + João Cavalcanti e Moyseis Marques no Quintal da Clementina -  06/12 domingo! | Quintal da Clementina, Rua do Senado Centro | organizador: Cola Comigo que Tu Samba | https://www.sympla.com.br/evento/casuarina-25-anos-joao-cavalcanti-e-moyseis-marques-no-quintal-da-clementina-06-12-domingo/3662766",
    "id": "f-864ff362e9",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem não detalha a programação nem a classificação; 'Alvorada' sem mais informação na fonte. Hora pode ser a abertura da quadra.",
+   "aviso": "",
+   "titulo": "Pré-Réveillon do Cardosão com Acadêmicos do Salgueiro e Alvorada",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra do Cardosão",
+   "endereco": "Rua Cardoso Júnior, 420",
+   "bairro": "Laranjeiras",
+   "regiao": "Zona Sul",
+   "sinopse": "Festa de pré-réveillon na quadra do Cardosão, em Laranjeiras, com Acadêmicos do Salgueiro e Alvorada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pre-reveillon-do-cardosao-academicos-do-salgueiro-e-alvorada/3684936",
+   "trecho_fonte": "2026-12-26 16:00 até 2026-12-26 23:00 | PRÉ-REVEILLON DO CARDOSÃO - Acadêmicos do Salgueiro e Alvorada | Quadra do Cardosão, Rua Cardoso Júnior, 420 | organizador: Luca Amaral | https://www.sympla.com.br/evento/pre-reveillon-do-cardosao-academicos-do-salgueiro-e-alvorada/3684936 | a partir de R$ 23,99",
+   "id": "f-865009fad1",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -26933,6 +27202,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 90",
+   "preco_min": 90,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só o Tá Sendo traz o evento nesta data; venda oficial não encontrada na ronda. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Ensaios do Feyjão no Villa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Villa, Planetário Gávea",
+   "endereco": "Rua Vice-Governador Rúbens Berardo, 100",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Ensaio do Feyjão, com samba, no Villa, no Planetário da Gávea.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ensaios-do-feyjao",
+   "trecho_fonte": "2026-12-20 17:00 | Ensaios do Feyjão | Villa, Planetário Gávea · Gávea | Samba | a partir de R$ 90 | https://tasendo.com.br/rio-de-janeiro/festas/ensaios-do-feyjao | endereço: Rua Vice-Governador Rúbens Berardo, 100",
+   "id": "f-8eaa6d95ef",
+   "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "15:00"
     }
@@ -28248,6 +28550,39 @@
    "trecho_fonte": "Na quinta-feira (17), cinco candidatos disputam cada um dos títulos de Muso, Musa e Pessoa Não Binária da Corte LGBT+. A noite terá como atração musical Marvvila, uma das vozes de destaque da nova geração do pagode brasileiro. Natural do Rio de Janeiro, a cant [...] || Horário : a partir das 19h || Local : Cidade do Samba || Ingresso : Entrada gratuita",
    "id": "f-9544310b4f",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur na ronda. Sem preço e sem classificação. Confirmar na venda oficial.",
+   "aviso": "",
+   "titulo": "BK' no Maracanã",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Maracanã",
+   "endereco": "Avenida Presidente Castelo Branco (Portão 3)",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "O rapper BK' faz show no Estádio do Maracanã.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/bk-no-maracana/",
+   "trecho_fonte": "datas citadas: 2027-01-16 | BK’ no Maracanã | serviço segundo a Riotur: Serviço Horário : 19h30 Local: Estádio do Maracanã Endereço: Av. Presidente Castelo Branco, Portão 3 – Maracanã",
+   "id": "f-956a5ceb9f",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -31356,39 +31691,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-26",
-     "hora": "22:00"
-    }
-   ],
-   "preco_texto": "Pista R$ 50",
-   "preco_min": 50,
-   "preco_max": 50,
-   "gratis": false,
-   "classificacao": "18 anos (menores acompanhados dos pais ou responsáveis)",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão 19h30; a casa abre às 20h30). Mesas: R$ 120 (2 lugares) e R$ 240 (4 lugares). Classificação na página da Zig.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "sinopse": "Pré-réveillon com JP Silva no Carioca da Gema, na Lapa; antes, show de happy hour com Marcos Novatto.",
-   "titulo": "Pré-Réveillon do JP Silva",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
-   "link": "https://zig.tickets/evento/pre-reveillon-do-jp-silva-2612",
-   "trecho_fonte": "- Pré Reveillon do JP Silva 26/12 | início 2026-12-26T19:30:00.000-03:00 | fim 2026-12-27T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 120; Mesa 04 Lugares Salão - - R$ 240; [Inteira] R$ 0 | * A casa abre as 20:30 .- show de happy hour Marcos Novatto 20:00/21:30 inicio do sh",
-   "id": "f-a964609fee",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2027-01-02",
      "hora": "19:30"
     }
@@ -34375,6 +34677,39 @@
    "trecho_fonte": "2026-11-22 16:00 até 2026-11-22 23:59 | SAIDEIRAS CASUAIS + MARCELLE MOTTA + MARINA IRIS + QUILOMBO DE IRAJÁ na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba",
    "id": "f-bed416f1da",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 17,49 (na Sympla)",
+   "preco_min": 17.49,
+   "preco_max": 17.49,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem não dá o nome do espaço, só o endereço; o local ficou como o endereço. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Roda de Samba Embalaê: primeira do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rua Campo Grande, 8",
+   "endereco": "Rua Campo Grande, 8",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Primeira Roda de Samba Embalaê de 2027, em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-embalae-primeiro-do-ano/3684383",
+   "trecho_fonte": "2027-01-17 14:00 até 2027-01-17 14:00 | Roda de Samba Embalaê - Primeiro do Ano | R. Campo Grande, 8, Rua Campo Grande, 8 Campo Grande | organizador: Diego Jesus | https://www.sympla.com.br/evento/roda-de-samba-embalae-primeiro-do-ano/3684383 | a partir de R$ 17,49",
+   "id": "f-bee55a081a",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": {
@@ -38299,6 +38634,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Gênero (samba, pagode) pelo Tá Sendo. 'Festa do branco' entendida como traje branco. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Da Favela pro Asfalto: festa do branco com Renan Oliveira e Paulinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Associação de Rocha Miranda",
+   "endereco": "Avenida dos Italianos, 629",
+   "bairro": "Rocha Miranda",
+   "regiao": "Zona Norte",
+   "sinopse": "Festa com traje branco e pagode de Renan Oliveira e Paulinho, na associação de Rocha Miranda.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/da-favela-pro-asfalto-festa-do-branco-com-renan-oliveira-e-paulinho/3668886",
+   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 01:30 | da favela pro asfalto - festa do branco com renan oliveira e paulinho | Av. dos Italianos, 629, Avenida dos Italianos, 629, associação de rocha miranda, rocha miranda | organizador: DUFF PRODUÇÕES | [...] | a partir de R$ 13,99 || Tá Sendo: Samba, Pagode | atrações: Renan Oliveira",
+   "id": "f-d7b86501be",
+   "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-30",
      "hora": "19:00"
     },
@@ -39362,6 +39730,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Riotur na ronda; hora 'a partir das 16h' (provável abertura dos portões). Sem preço, sem classificação e sem ordem das bandas. Confirmar na venda oficial.",
+   "aviso": "",
+   "titulo": "System of a Down e Faith No More",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Maracanã",
+   "endereco": "Avenida Presidente Castelo Branco (Portão 3)",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "System of a Down e Faith No More dividem o palco do Estádio do Maracanã, a partir das 16h.",
+   "fonte": "Riotur (Calendário Oficial)",
+   "link": "https://riotur.rio/evento-calendario/system-of-a-down-e-faith-no-more-no-maracana/",
+   "trecho_fonte": "datas citadas: 2027-01-15 | System of a Down e Faith no More no Maracanã | serviço segundo a Riotur: Serviço Horário : A partir das 16h Local : Estádio do Maracanã Endereço : Av. Presidente Castelo Branco, Portão 3 – Maracanã",
+   "id": "f-ddf1bb86cb",
+   "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-18",
      "hora": "20:00"
     }
@@ -39456,6 +39857,39 @@
    "trecho_fonte": "2026-12-23 19:00 | Pagode 90 - 23/12 | Casa Savana · Centro | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/pagode-90-23-12 | endereço: Rua Camerino, 162 | organizador: Casa Savana",
    "id": "f-de5d2f4e75",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só o Tá Sendo traz o evento; venda oficial não encontrada na ronda. Hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Liomar no Prainha Club",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Prainha Club",
+   "endereco": "Rua Caroen, 171",
+   "bairro": "Penha Circular",
+   "regiao": "Zona Norte",
+   "sinopse": "Tarde de samba e pagode com Liomar no Prainha Club, na Penha Circular.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/prainha-club-recebe-liomar",
+   "trecho_fonte": "2026-12-20 14:00 | Prainha Club recebe LIOMAR | Prainha Club · Penha Circular | Samba, Pagode | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/prainha-club-recebe-liomar | endereço: Rua Caroen, 171",
+   "id": "f-dec1779e09",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -40585,6 +41019,39 @@
    "trecho_fonte": "2026-12-12 16:00 até 2026-12-12 16:00 | Cores Sonoras | Centro Municipal de Arte Hélio Oiticica, Rua Luís de Camões, 68 | organizador: Município de Rio de Janeiro - Centro Municipal de Arte Hélio Oiticica | https://bileto.sympla.com.br/event/130102",
    "id": "f-e5752a0029",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-18",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só o Tá Sendo traz o evento; venda oficial não encontrada na ronda. A fonte não diz o gênero; 'bandas independentes' pelo formato da noite. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Kakodevydro, Edifício Central e Cumulonimbus",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Estúdio Mutante",
+   "endereco": "Rua Professor Alfredo Gomes, 33",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite com Kakodevydro, Edifício Central e Cumulonimbus no Estúdio Mutante, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/kakodevydro-edificio-central-e-cumulonimbus-18-12",
+   "trecho_fonte": "2026-12-18 20:00 | Kakodevydro, Edifício Central e Cumulonimbus 18/12 | Estúdio Mutante · Botafogo |  | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/kakodevydro-edificio-central-e-cumulonimbus-18-12 | endereço: Rua Professor Alfredo Gomes, 33 | organizador: Kakodevydro",
+   "id": "f-e5804f527c",
+   "entrou_em": "2026-12-18"
   },
   {
    "cartaz": null,
@@ -43220,8 +43687,42 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-26",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla); o título e o Tá Sendo dizem gratuito",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço: o título diz 'Evento Gratuito' e o Tá Sendo também, mas a Sympla mostra 'a partir de R$ 18,99' (talvez lote pago com vantagens). Não marquei grátis. Bairro Gamboa pelo Tá Sendo; região Centro. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Kilariô Afro Baile: último baile do ano",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Arena Samol",
+   "endereco": "Rua Costa Barros, 34",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Último Kilariô Afro Baile do ano, na Arena Samol, na Gamboa, com o tema 'O Futuro É Preto'.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/kilario-afro-baile-ultimo-baile-do-ano-evento-gratuito-o-futuro-e-preto/3684597",
+   "trecho_fonte": "2026-12-26 22:00 até 2026-12-27 06:00 | Kilariô Afro Baile| Último Baile do Ano | Evento Gratuito | O Futuro É Preto | Arena Samol, Rua Costa Barros, 34 | organizador: Kilariô Afro Baile | [...] | a partir de R$ 18,99 || Tá Sendo: Arena Samol · Gamboa | Funk | GRÁTIS",
+   "id": "f-f915b1c440",
+   "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-28",
-     "hora": "21:30"
+     "hora": "21:00"
     }
    ],
    "preco_texto": "Pista R$ 50",
@@ -43231,9 +43732,9 @@
    "classificacao": "18 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Ronda de 17/12: a página de venda mudou a hora do show principal para 21h e o título para 'Samba Carioca e Rixxa'.",
    "aviso": "",
-   "titulo": "Rixxa",
+   "titulo": "Samba Carioca e Rixxa",
    "areas": [
     "Música"
    ],
@@ -43242,12 +43743,13 @@
    "endereco": "Av. Mem de Sá, 79",
    "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Show de samba com Rixxa no Carioca da Gema, na Lapa.",
+   "sinopse": "Noite com Samba Carioca e Rixxa no Carioca da Gema, na Lapa; antes, show de abertura de Paulo Ney.",
    "fonte": "Carioca da Gema (site oficial e venda na Zig)",
    "link": "https://zig.tickets/evento/rixxa-2812",
-   "trecho_fonte": "Rixxa 28/12 | início 2026-12-28T18:30:00.000-03:00 | fim 2026-12-29T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 18:30 .- inicio do show happy || * A casa abre as 18:30 .- inicio do show happy hour Paulo Ney 19:00 e show principal 21:30 || Classificação 18 anos",
+   "trecho_fonte": "Samba Carioca e Rixxa 28/12 | início 2026-12-28T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] | * A casa abre as 18:30 .- show de abertura Paulo Ney 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
    "id": "f-f932a3b2ff",
-   "entrou_em": "2026-12-15"
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-18"
   },
   {
    "cartaz": null,
