@@ -1,7 +1,7 @@
 # Relatório da edição — Programação de hoje até 16 de fevereiro de 2027
 
 - Eventos e exposições: **835** (766 eventos com 6517 sessões; 69 em cartaz)
-- Grátis: **146** · preço popular (até R$ 40): **198**
+- Grátis: **147** · preço popular (até R$ 40): **198**
 - Conferidos sem ressalva: **831** · a confirmar: **4**
 
 ## Distribuição por região
@@ -61,7 +61,6 @@
 - **Ana Carolina: 25 Anas** (f-da095602e6) · sessoes · *duvida* — 20h é a abertura da casa; show previsto para 23h. → **Corrigido: hora do show (23h), abertura na nota.**
 - **Dia de Jogo** (f-176da8f5f3) · sessoes · *duvida* — O site do CCJF anuncia recesso de 20/12 a 6/1; a ficha tem sessão em 20/12 (Sympla). → **Mantido: a página do espetáculo na Sympla dava sessões até 20/12; o aviso de recesso do CCJF fala sobretudo da biblioteca. Conferir na próxima ronda.**
 - **Djavan – O Musical: Vidas pra contar** (f-50b9a79c90) · sessoes/preco_min · *diverge* — Sessão de 20/12 às 18h (Riotur) contra 19h (Uhuu); preço mínimo de R$ 25 pode ser meia. → **Corrigido: fica 20/12 às 19h (Uhuu, venda oficial) e sem preço mínimo.**
-- **Esther Bonder: Sussurros da Terra** (f-5b76e192bb) · cartaz.horario · *nao_encontrado* — Horário e gratuidade vinham de outra ficha do museu, sem confirmação na fonte. → **Corrigido: horário e preço deixados em branco.**
 - **Feira das Yabás** (f-6eef315109) · sinopse · *diverge* — A página do CCBB traz as atrações (Marquinhos de Oswaldo Cruz, Grupo Arruda, João Bosco). → **Corrigido: atrações na sinopse.**
 - **Ensaios da Anitta 2027** (f-33351f4ec3) · sinopse/classificacao · *diverge* — Sinopse com fato fora da fonte; classificação estava vazia. → **Corrigido: sinopse pelo texto da Riotur e classificação 16 anos (Open Bar 18).**
 - **O Xaxadinho no Severyna** (f-a57e2fbc16) · sessoes · *diverge* — A ficha dizia 20h em 22/12; a agenda diz 19h30. → **Corrigido: 19h30, como no Tá Sendo.**
@@ -80,7 +79,6 @@
 - [baixa] **Infâncias** (f-33ccd17d21) — Preço não informado na fonte
 - [baixa] **Borda, de Mateu Velasco** (f-514938dd7f) — Preço não informado na fonte
 - [baixa] **Feitiço e Conspiração: Para Sonhar Outros Planos de Paz** (f-54b1c001c4) — Preço não informado na fonte
-- [baixa] **Esther Bonder: Sussurros da Terra** (f-5b76e192bb) — Preço não informado na fonte
 - [baixa] **D. João VI, 200 anos no Real Gabinete** (f-6987db6e4c) — Preço não informado na fonte
 - [baixa] **Nova Maré 95** (f-6babff2888) — Preço não informado na fonte
 - [baixa] **Puro torpor de um transe de sol** (f-775df88afb) — Preço não informado na fonte
@@ -241,12 +239,12 @@
 
 - **18/12**: Lenine; Murilo Couto – Novo Show
 - **19/12**: Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico; Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam; Feira das Yabás
-- **20/12**: Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita; Fabinho e Santo de Casa na Batuq
+- **20/12**: Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita; Fabinho e Santo de Casa na Batuq; Samba do Passeio canta Revelação
 - **21/12**: Samba in Rio – Sons & Vozes das Damas do Samba; Como sobrevivem as democracias? Os impactos globais das eleições no Brasil; Dois Irmões em: Aí Cê Me Quebra – Especial de Natal
 - **22/12**: Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby; Vozerê: Que tal o impossível; O Quebra-Nozes
 - **23/12**: Revelação no Bar da Lapa; Samba do Surubar; O Quebra-Nozes – versão de Thiago Soares
 - **24/12**: Forró às quintas no TLT Bar
-- **25/12**: BANHO DE FÉ + NESSA VIBE o baile; Samba do Senado: edição de Natal; A Vida Passou por Aqui
+- **25/12**: Pretinho da Serrinha no Jockey; Lapa do Meu Samba; O Quebra-Nozes – versão de Thiago Soares
 - **26/12**: Jay Vaquer; Baile Charme do Viaduto de Madureira: último do ano; Temporada de Encontros e Memórias: Luiz Antonio Simas
 - **27/12**: Nada Mal pra uma Segunda; O Quebra-Nozes; Pré do Revela: Revelação, BokaLoka e Alvorada
 - **28/12**: Yayá do Cavaco: De Raiz em Flor; O Quebra-Nozes – versão de Thiago Soares; Arlindinho das Antigas
@@ -296,7 +294,6 @@
 Regras de curadoria:
 - ⚠️ 18/12 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 19/12 — Falta a seção da vez: Artes Visuais
-- ⚠️ 20/12 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 20/12 — Falta a seção da vez: Cinema
 - ⚠️ 21/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/12 — Falta um destaque na rua (o dia oferecia)
@@ -306,7 +303,7 @@ Regras de curadoria:
 
 ## Traduções
 
-- Sem tradução (aparece em português no site em inglês e espanhol): Vivências do Morro: experimentações fotográficas na Pequena África, Marina Ryfer: Entre Frequências, Samba das Seis, Kakodevydro, Edifício Central e Cumulonimbus, Samba do Passeio canta Revelação, Liomar no Prainha Club, Ensaios do Feyjão no Villa, Pré-Réveillon do Cardosão com Acadêmicos do Salgueiro e Alvorada, Kilariô Afro Baile: último baile do ano, Da Favela pro Asfalto: festa do branco com Renan Oliveira e Paulinho, Samba Carioca e Rixxa, Pedro Menezes, Flavia Saolli, Samba & Feijoada com Nando do Cavaco no Rio Scenarium, System of a Down e Faith No More, BK' no Maracanã, Roda de Samba Embalaê: primeira do ano, Rush no Estádio Nilton Santos, Jack Johnson: SURFILMUSIC Tour
+- Todas as sinopses têm versão em inglês e espanhol.
 
 ## Notas de redação
 
@@ -345,7 +342,6 @@ Regras de curadoria:
 - **Borda, de Mateu Velasco** — Período só na ArtRio (07.NOV a 09.JAN; a mostra aparece também na lista de janeiro de 2027, por isso o fim é 9/1/2027). Horário igual nas duas fontes. O site da galeria não tem página própria da exposição: link da página de exposições. Preço não informado (galerias costumam ser grátis, mas nenhuma fonte diz).
 - **Feitiço e Conspiração: Para Sonhar Outros Planos de Paz** — Nenhuma fonte oficial do espaço na ronda; fatos do Arte que Acontece. Horário de visitação e preço não informados; o nome completo do espaço não aparece na fonte.
 - **Fôlego, das irmãs Gabi e Alice Gelli** — Encerramento pelo Rio Show (as mostras do Paço vão até 28/2). Link: programa de exposições do Paço. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
-- **Esther Bonder: Sussurros da Terra** — A página da exposição não informa horário de visitação nem preço; campos vazios até a fonte oficial confirmar. Link da página das exposições da Galeria do Lago, a mais específica que há.
 - **D. João VI, 200 anos no Real Gabinete** — A fonte não informa preço nem classificação. Horário: o de funcionamento da casa (segunda a sexta, 10h–17h); a página não dá um horário próprio da exposição. Não há página própria da exposição na ronda; o link é a página inicial da casa, onde ela aparece.
 - **Nova Maré 95** — A listagem da Sympla só dá o período (1 a 31/12) e o título; horário de visitação, preço e conteúdo da mostra não informados. Organizador: órgão público (Município do Rio).
 - **Puro torpor de um transe de sol** — Período e link da página da exposição no site da galeria; endereço e descrição das obras do Arte que Acontece. Horário de visitação e preço não informados.
@@ -353,6 +349,7 @@ Regras de curadoria:
 - **Festas, Sambas e Outros Carnavais** — Exposição de longa duração, sem data de fim (fim vazio, aparece como "Em cartaz"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).
 - **Sussurro da Terra, de Esther Bonder** — Fatos da agenda da ArtRio; o site do Museu da República não está na ronda. O texto da ArtRio grafa o título ora "Sussurro da terra", ora "Sussurros da terra"; ficou o do serviço. Classificação não informada.
 - **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** — Nenhuma fonte oficial do MAR na ronda; fatos do portal Arte que Acontece. Horário de visitação e preço não informados pela fonte (o MAR costuma abrir de quinta a terça; conferir).
+- **Lenora de Barros: Quem é quem** — Só a agenda da ArtRio traz a exposição na ronda; link da página dela na ArtRio. Início = dia da abertura (11/12).
 - **Abolicionistas brasileiras** — Data de abertura não informada. Acaba no sábado, 19/12. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Picasso – A Construção de um Gênio** — Pedido da coordenação editorial (30/11). Link provisório: a notícia do Sesc; trocar pela página do evento (Sesc ou Ingresso.com) quando sair. Exposição nas boas do mês por exceção aberta em 30/11 (período e horário confirmados).
 - **Santídio Pereira: A natureza do Olhar** — O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada.

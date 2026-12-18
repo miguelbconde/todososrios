@@ -5,7 +5,7 @@
   "fim": "2027-02-16",
   "titulo": "Programação de hoje até 16 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-18T05:50-03:00",
+ "atualizado_em": "2026-12-18T05:56-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -813,6 +813,8 @@
    "link": "https://artrio.com/agenda-cultural/museu-de-arte-do-rio-vivencias-do-morro",
    "id": "f-0609938601",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "Group show of photographs made in workshops inspired by the exhibition 'Tião, um fotógrafo da Providência', bringing together documentary photography and popular knowledge from Pequena África. Curated by photographers and residents Beatriz Gimenes, Douglas Dobby and Maurício Hora.",
+   "sinopse_es": "Colectiva de fotografías hechas en talleres inspirados en la exposición 'Tião, um fotógrafo da Providência', que unen fotografía documental y saberes populares de la Pequena África. Curaduría de los fotógrafos y vecinos Beatriz Gimenes, Douglas Dobby y Maurício Hora.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -947,6 +949,8 @@
    "link": "https://artrio.com/agenda-cultural/casa-de-cultura-laura-alvim-marina-ryfer",
    "id": "f-1473afa360",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "First institutional solo show by Rio artist Marina Ryfer: about 20 works, sculptures among them, that start from frequency as a physical quantity present in light, sound and vibration.",
+   "sinopse_es": "Primera individual institucional de la artista carioca Marina Ryfer: unas 20 obras, entre ellas esculturas, que parten de la frecuencia como magnitud física presente en la luz, el sonido y las vibraciones.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -1364,40 +1368,6 @@
   },
   {
    "cartaz": {
-    "inicio": "2026-12-12",
-    "fim": "2027-02-28",
-    "horario": ""
-   },
-   "sessoes": [],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Esther Bonder: Sussurros da Terra",
-   "areas": [
-    "Artes Visuais"
-   ],
-   "tipo": "cartaz",
-   "local": "Museu da República – Galeria do Lago",
-   "endereco": "Rua do Catete, 153",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sinopse": "Pinturas de grandes dimensões em que Esther Bonder parte de fatos históricos e de vivências no Museu da República e em seu jardim para criar universos imaginados. Curadoria de Isabel Portella.",
-   "fonte": "Site do Museu da República",
-   "link": "https://museudarepublica.museus.gov.br/exposicoes-da-galeria-do-lago/",
-   "id": "f-5b76e192bb",
-   "entrou_em": "2026-12-14",
-   "sinopse_en": "Large-scale paintings in which Esther Bonder draws on historical facts and experiences at the Museu da República and its garden to create imagined worlds. Curated by Isabel Portella.",
-   "sinopse_es": "Pinturas de gran formato en las que Esther Bonder parte de hechos históricos y vivencias en el Museu da República y su jardín para crear universos imaginados. Curaduría de Isabel Portella.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": {
     "inicio": "2026-12-14",
     "fim": "2027-03-12",
     "horario": "Segunda a sexta, 10h–17h"
@@ -1634,6 +1604,40 @@
    "sinopse_en": "MAR hosts 115 works from 28 countries from the IDB Group's Latin American and Caribbean art collection, originally housed at the group's headquarters in Washington; Brazil is the first country to receive it.",
    "sinopse_es": "El MAR recibe 115 obras de 28 países de la colección de arte latinoamericano y caribeño del Grupo BID, originalmente albergada en la sede del grupo en Washington; Brasil es el primer país en recibirla.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": {
+    "inicio": "2026-12-11",
+    "fim": "2027-03-06",
+    "horario": "Segunda a sexta, 10h–19h; sábado, 12h–18h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Lenora de Barros: Quem é quem",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "local": "Anita Schwartz Galeria de Arte",
+   "endereco": "Rua José Roberto Macedo Soares, 30",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Com curadoria de Ulisses Carrilho, Lenora de Barros mostra trabalhos inéditos que retomam, 25 anos depois, a série 'Procuro-me' (2001): imagens de grande formato, intervenções no espaço e sons que usam o próprio rosto para questionar a ideia de identidade fixa.",
+   "fonte": "Agenda da ArtRio",
+   "link": "https://artrio.com/agenda-cultural/lenora-de-barros-quem-e-quem",
+   "id": "f-8b45e6a422",
+   "entrou_em": "2026-12-18",
+   "sinopse_en": "Curated by Ulisses Carrilho, Lenora de Barros shows new works that revisit, 25 years later, the series 'Procuro-me' (2001): large-format images, spatial interventions and sounds that use her own face to question the idea of a fixed identity.",
+   "sinopse_es": "Con curaduría de Ulisses Carrilho, Lenora de Barros muestra obras inéditas que retoman, 25 años después, la serie 'Procuro-me' (2001): imágenes de gran formato, intervenciones en el espacio y sonidos que usan su propio rostro para cuestionar la idea de identidad fija.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -3094,6 +3098,8 @@
    "link": "https://www.sympla.com.br/evento/samba-das-seis-o-happy-hour-de-sexta-tem-samba/3683930",
    "id": "f-85ad076cb3",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "Samba circle at Ferreirinha's Friday happy hour, in Jardim Botânico.",
+   "sinopse_es": "Rueda de samba en el happy hour de los viernes del Ferreirinha, en Jardim Botânico.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -5516,6 +5522,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/kakodevydro-edificio-central-e-cumulonimbus-18-12",
    "id": "f-e5804f527c",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "A night with Kakodevydro, Edifício Central and Cumulonimbus at Estúdio Mutante, in Botafogo.",
+   "sinopse_es": "Noche con Kakodevydro, Edifício Central y Cumulonimbus en el Estúdio Mutante, en Botafogo.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -9442,6 +9450,8 @@
    "link": "https://www.sympla.com.br/evento/samba-do-passeio-canta-revelacao-set-especial/3684727",
    "id": "f-6b85c74689",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "Sunday samba circle at Passeio Público, with a special set devoted to the repertoire of the group Revelação.",
+   "sinopse_es": "Rueda de samba dominical en el Passeio Público, con un set especial dedicado al repertorio del grupo Revelação.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -9757,6 +9767,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/prainha-club-recebe-liomar",
    "id": "f-dec1779e09",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "An afternoon of samba and pagode with Liomar at Prainha Club, in Penha Circular.",
+   "sinopse_es": "Tarde de samba y pagode con Liomar en el Prainha Club, en Penha Circular.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -10592,6 +10604,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/ensaios-do-feyjao",
    "id": "f-8eaa6d95ef",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "Feyjão rehearsal, with samba, at Villa, at the Gávea Planetarium.",
+   "sinopse_es": "Ensayo de Feyjão, con samba, en el Villa, en el Planetario de Gávea.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -13598,6 +13612,8 @@
    "link": "https://www.sympla.com.br/evento/pre-reveillon-do-cardosao-academicos-do-salgueiro-e-alvorada/3684936",
    "id": "f-865009fad1",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "Pre-New Year's party at the Cardosão court, in Laranjeiras, with Acadêmicos do Salgueiro and Alvorada.",
+   "sinopse_es": "Fiesta previa al Año Nuevo en la cancha del Cardosão, en Laranjeiras, con Acadêmicos do Salgueiro y Alvorada.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -14373,6 +14389,8 @@
    "link": "https://www.sympla.com.br/evento/kilario-afro-baile-ultimo-baile-do-ano-evento-gratuito-o-futuro-e-preto/3684597",
    "id": "f-f915b1c440",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "The year's last Kilariô Afro Baile, at Arena Samol, in Gamboa, under the theme 'O Futuro É Preto'.",
+   "sinopse_es": "Último Kilariô Afro Baile del año, en la Arena Samol, en Gamboa, con el tema 'O Futuro É Preto'.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -14760,6 +14778,8 @@
    "link": "https://www.sympla.com.br/evento/da-favela-pro-asfalto-festa-do-branco-com-renan-oliveira-e-paulinho/3668886",
    "id": "f-d7b86501be",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "A dress-in-white party with pagode by Renan Oliveira and Paulinho, at the Rocha Miranda association.",
+   "sinopse_es": "Fiesta de traje blanco con pagode de Renan Oliveira y Paulinho, en la asociación de Rocha Miranda.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -15040,6 +15060,8 @@
    "id": "f-f932a3b2ff",
    "entrou_em": "2026-12-15",
    "atualizado_em": "2026-12-18",
+   "sinopse_en": "A night with Samba Carioca and Rixxa at Carioca da Gema, in Lapa; opening set by Paulo Ney.",
+   "sinopse_es": "Noche con Samba Carioca y Rixxa en el Carioca da Gema, en Lapa; antes, show de apertura de Paulo Ney.",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -15214,6 +15236,8 @@
    "id": "f-74a44fe294",
    "entrou_em": "2026-12-15",
    "atualizado_em": "2026-12-18",
+   "sinopse_en": "Pedro Menezes performs at Carioca da Gema, in Lapa; opening set by Marcelo Santana.",
+   "sinopse_es": "Pedro Menezes se presenta en el Carioca da Gema, en Lapa; antes, show de apertura de Marcelo Santana.",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -15318,6 +15342,8 @@
    "id": "f-56f47277e2",
    "entrou_em": "2026-12-15",
    "atualizado_em": "2026-12-18",
+   "sinopse_en": "Flavia Saolli performs at Carioca da Gema, in Lapa; opening set by Pedro Holanda.",
+   "sinopse_es": "Flavia Saolli se presenta en el Carioca da Gema, en Lapa; antes, show de apertura de Pedro Holanda.",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -15598,6 +15624,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-feijoada-com-nando-do-cavaco-no-rio-scenarium-02-01",
    "id": "f-00d968324d",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "Saturday lunch with feijoada and samba by Nando do Cavaco at Rio Scenarium, on Rua do Lavradio.",
+   "sinopse_es": "Almuerzo de sábado con feijoada y samba de Nando do Cavaco en el Rio Scenarium, en la Rua do Lavradio.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -18502,6 +18530,8 @@
    "link": "https://riotur.rio/evento-calendario/system-of-a-down-e-faith-no-more-no-maracana/",
    "id": "f-ddf1bb86cb",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "System of a Down and Faith No More share the stage at Maracanã Stadium, from 4 pm.",
+   "sinopse_es": "System of a Down y Faith No More comparten el escenario del Estadio Maracanã, a partir de las 16 h.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -18752,6 +18782,8 @@
    "link": "https://riotur.rio/evento-calendario/bk-no-maracana/",
    "id": "f-956a5ceb9f",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "Rapper BK' performs at Maracanã Stadium.",
+   "sinopse_es": "El rapero BK' se presenta en el Estadio Maracanã.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -18960,6 +18992,8 @@
    "link": "https://www.sympla.com.br/evento/roda-de-samba-embalae-primeiro-do-ano/3684383",
    "id": "f-bee55a081a",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "The first Roda de Samba Embalaê of 2027, in Campo Grande.",
+   "sinopse_es": "Primera Roda de Samba Embalaê de 2027, en Campo Grande.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -21212,6 +21246,8 @@
    "link": "https://riotur.rio/evento-calendario/rush-no-estadio-nilton-santos/",
    "id": "f-04193a071b",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "Rush plays at Nilton Santos Stadium, in Engenho de Dentro.",
+   "sinopse_es": "La banda Rush se presenta en el Estadio Nilton Santos, en Engenho de Dentro.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -21640,6 +21676,8 @@
    "link": "https://qualistage.com.br/evento/426/jack-johnson",
    "id": "f-6bf602a71e",
    "entrou_em": "2026-12-18",
+   "sinopse_en": "American singer, songwriter and surfer Jack Johnson brings the tour of the documentary SURFILMUSIC, with new songs, archive recordings and classics such as 'Banana Pancakes' and 'Better Together'. Opening act: Donavon Frankenreiter & G. Love.",
+   "sinopse_es": "El cantante, compositor y surfista estadounidense Jack Johnson trae la gira del documental SURFILMUSIC, con canciones nuevas, grabaciones de archivo y clásicos como 'Banana Pancakes' y 'Better Together'. Abren Donavon Frankenreiter & G. Love.",
    "faixa": "nao_informado",
    "status": "conferido"
   },

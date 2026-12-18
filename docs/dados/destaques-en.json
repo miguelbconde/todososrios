@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T05:50-03:00",
+ "atualizado_em": "2026-12-18T05:56-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -74,6 +74,20 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-9ffbd2d5c8&dia=2026-12-19"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "12:00",
+   "titulo": "Samba do Passeio canta Revelação",
+   "local": "Passeio Público",
+   "bairro": "Centro",
+   "porque": "Open-air Sunday samba circle at Passeio Público, with Revelação's repertoire and cheap tickets.",
+   "gratis": false,
+   "na_rua": true,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-6b85c74689&dia=2026-12-20"
   },
   {
    "data": "2026-12-20",
@@ -246,45 +260,45 @@
   },
   {
    "data": "2026-12-25",
-   "hora": "16:00",
-   "titulo": "Samba do Senado: edição de Natal",
-   "local": "Praça Tiradentes",
-   "bairro": "Centro",
-   "porque": "Low-priced, in Centro.",
+   "hora": "19:00",
+   "titulo": "Pretinho da Serrinha no Jockey",
+   "local": "Jockey Club Brasileiro",
+   "bairro": "Gávea",
+   "porque": "Pretinho da Serrinha, one of today's great names in samba, on Christmas night at the Jockey.",
    "gratis": false,
-   "na_rua": true,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-1815e1c01a&dia=2026-12-25"
-  },
-  {
-   "data": "2026-12-25",
-   "hora": "17:00",
-   "titulo": "BANHO DE FÉ + NESSA VIBE o baile",
-   "local": "Toka do Samba",
-   "bairro": "Vista Alegre",
-   "porque": "Free, in Vista Alegre.",
-   "gratis": true,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-058ceb9c4c&dia=2026-12-25"
+   "pagina": "https://todososrios.com.br/en/#evento=f-2f773c7d0a&dia=2026-12-25"
+  },
+  {
+   "data": "2026-12-25",
+   "hora": "19:00",
+   "titulo": "Lapa do Meu Samba",
+   "local": "Arcos da Lapa",
+   "bairro": "Lapa",
+   "porque": "Free samba and pagode under the Arcos da Lapa on Christmas night.",
+   "gratis": true,
+   "na_rua": true,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-8cdd42aa6b&dia=2026-12-25"
   },
   {
    "data": "2026-12-25",
    "hora": "20:00",
-   "titulo": "A Vida Passou por Aqui",
-   "local": "Teatro Fashion Mall",
-   "bairro": "São Conrado",
-   "porque": "In São Conrado.",
+   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
+   "local": "Teatro Multiplan",
+   "bairro": "Barra da Tijuca",
+   "porque": "Thiago Soares's new version of \"O Quebra-Nozes\", in Barra, in a Christmas performance.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Teatro"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-0405b8de0e&dia=2026-12-25"
+   "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-25"
   },
   {
    "data": "2026-12-26",
