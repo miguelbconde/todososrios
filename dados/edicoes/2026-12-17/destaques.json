@@ -372,6 +372,11 @@
   ],
   "2027-01-12": [
    {
+    "id": "grade-ff4d8b786c",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
     "automatico": true
@@ -478,6 +483,11 @@
    {
     "id": "f-8f0838eb43",
     "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "grade-26658b9e9d",
+    "porque": "Em Centro.",
     "automatico": true
    },
    {

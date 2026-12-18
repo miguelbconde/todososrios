@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 16 de fevereiro de 2027
 
-- Eventos e exposições: **835** (766 eventos com 6517 sessões; 69 em cartaz)
-- Grátis: **147** · preço popular (até R$ 40): **198**
-- Conferidos sem ressalva: **831** · a confirmar: **4**
+- Eventos e exposições: **874** (805 eventos com 7150 sessões; 69 em cartaz)
+- Grátis: **147** · preço popular (até R$ 40): **203**
+- Conferidos sem ressalva: **870** · a confirmar: **4**
 
 ## Distribuição por região
 
-- Centro: 259
-- Zona Sul: 285
-- Zona Sudoeste: 105
-- Zona Norte: 130
-- Zona Oeste: 56
+- Centro: 296
+- Zona Sul: 288
+- Zona Sudoeste: 104
+- Zona Norte: 129
+- Zona Oeste: 57
 
 ## Conferente independente (IA)
 
@@ -228,12 +228,49 @@
 - [baixa] **Noites de Verão: Vanessa da Mata** (f-16e50dce3a) — Preço não informado na fonte
 - [baixa] **Mulheres de Chico no baile "Noite dos Mascarados"** (f-a92a19f25d) — Preço não informado na fonte
 - [baixa] **Jack Johnson: SURFILMUSIC Tour** (f-6bf602a71e) — Preço não informado na fonte
+- [baixa] **2 ou 3 coisas que eu sei dela** (grade-c3af2f9940) — Preço não informado na fonte
+- [baixa] **A morte de Maria Malibran** (grade-df74bc9a28) — Preço não informado na fonte
+- [baixa] **A princesa de Clèves** (grade-f585c30097) — Preço não informado na fonte
+- [baixa] **A sua imagem na minha caixa de correio + Lança-Foguete** (grade-005ef809da) — Preço não informado na fonte
+- [baixa] **A trilha da lâmina quebrada** (grade-80e1d5f891) — Preço não informado na fonte
+- [baixa] **Anatomia de uma relação** (grade-655aee4fc9) — Preço não informado na fonte
+- [baixa] **Avanti! Amantes à italiana** (grade-a79f23b0df) — Preço não informado na fonte
+- [baixa] **Bandidos em Orgosolo** (grade-36c102e9c5) — Preço não informado na fonte
 - [baixa] **Boxe por amor** (grade-c5164df363) — Preço não informado na fonte
 - [baixa] **Cine Magma: 6 filmes** (grade-34e6a19ca5) — Preço não informado na fonte
+- [baixa] **Como conquistar as mulheres** (grade-fa0f3722bd) — Preço não informado na fonte
+- [baixa] **Contos da lua vaga** (grade-4ade2eca8e) — Preço não informado na fonte
+- [baixa] **Cruzada** (grade-bf4caf2f96) — Preço não informado na fonte
 - [baixa] **Custom** (grade-c611c6cd69) — Preço não informado na fonte
-- [baixa] **Fúria estilhaçada** (grade-2fc448b4b0) — Preço não informado na fonte
+- [baixa] **Eles vivem** (grade-39245aa438) — Preço não informado na fonte
+- [baixa] **Esconde-esconde + Picumã + Procuro teu auxílio para enterrar um homem** (grade-6edb7a31b6) — Preço não informado na fonte
+- [baixa] **Golpe de misericórdia** (grade-21326c54a2) — Preço não informado na fonte
+- [baixa] **Jamary + Cilene e o mar + Procuro teu auxílio para enterrar um homem** (grade-5da61103a9) — Preço não informado na fonte
+- [baixa] **Jurado nº2** (grade-ee7a986b84) — Preço não informado na fonte
+- [baixa] **Juventude em marcha** (grade-8447763e0d) — Preço não informado na fonte
+- [baixa] **Maria Vitoria** (grade-5ab0fabc60) — Preço não informado na fonte
+- [baixa] **Mestras + O mundo de Arlindo** (grade-ff4d8b786c) — Preço não informado na fonte
+- [baixa] **Moacyr Luz, o embaixador dessa cidade** (grade-b312aae1b7) — Preço não informado na fonte
+- [baixa] **Morte em Veneza** (grade-1eb69d87f6) — Preço não informado na fonte
+- [baixa] **Noli me tangere** (grade-d7eb616fcb) — Preço não informado na fonte
+- [baixa] **O ano em que o frevo não foi pra rua** (grade-f151a1ee82) — Preço não informado na fonte
+- [baixa] **O carnaval é de Pelé + Memória das águas** (grade-ac25903a47) — Preço não informado na fonte
 - [baixa] **O expresso Maine Ocean** (grade-9eb7fd94d6) — Preço não informado na fonte
+- [baixa] **O mensageiro do diabo** (grade-64ddc7549f) — Preço não informado na fonte
 - [baixa] **Os náufragos da Ilha da Tartaruga** (grade-2d4dec3c6c) — Preço não informado na fonte
+- [baixa] **Os portugueses do Soho – uma história que mudou a geografia** (grade-26658b9e9d) — Preço não informado na fonte
+- [baixa] **Os pássaros** (grade-eda49d38d9) — Preço não informado na fonte
+- [baixa] **Parintins – Jungle Magic** (grade-cda8840396) — Preço não informado na fonte
+- [baixa] **Playtime – Tempo de diversão** (grade-cf9386fc54) — Preço não informado na fonte
+- [baixa] **Quando a mulher sobe a escada** (grade-baa911fe04) — Preço não informado na fonte
+- [baixa] **Sou carnaval de São Salvador** (grade-e003ee858f) — Preço não informado na fonte
+- [baixa] **Sétimo Céu** (grade-1c26a67531) — Preço não informado na fonte
+- [baixa] **Terra** (grade-ba4121aee2) — Preço não informado na fonte
+- [baixa] **Uma mulher livre** (grade-f375f38ac8) — Preço não informado na fonte
+- [baixa] **Vida e nada mais (E a vida continua)** (grade-2343430eb9) — Preço não informado na fonte
+- [baixa] **Vive l’amour** (grade-0d381f77d0) — Preço não informado na fonte
+- [baixa] **Vozes em mutirão – Uma história do Balanço Ético Global** (grade-e835001223) — Preço não informado na fonte
+- [baixa] **Wanda** (grade-be734d3b53) — Preço não informado na fonte
 
 ## Destaques (A boa)
 
@@ -262,14 +299,14 @@
 - **09/01**: Samba da Volta no Cacique de Ramos; Eles Não Usam Black Tie; Canela de Velho: o primeiro samba do ano
 - **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; Eles Não Usam Black Tie
 - **11/01**: Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados; O Formigueiro; Nany (En)canta
-- **12/01**: O Formigueiro
+- **12/01**: Mestras + O mundo de Arlindo; O Formigueiro
 - **13/01**: O Rio Selvagem; Suzy Brasil em Massagem Tântrica; Aurora – O Despertar da Mulher Exausta
 - **14/01**: Tributo a Tim Maia, com André Marçal; CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos; Marcelo Duque: Sem Filtro
 - **15/01**: Muato – DERÊ: Concerto sobre o Pagode; Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá; CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença
 - **16/01**: Péricles; Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari; Miraculous – O Show Oficial da Ladybug
 - **17/01**: Céu na Terra: ensaio aberto na Fundição Progresso; Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel; Dr. Felipe Arthur: Nos Anais da Justiça
 - **18/01**: Sob o Domínio do Mal; O Formigueiro
-- **19/01**: Pablo; O Formigueiro
+- **19/01**: Pablo; Os portugueses do Soho – uma história que mudou a geografia; O Formigueiro
 - **20/01**: Iron Maiden Symphonic – The Beast Experience; Aurora – O Despertar da Mulher Exausta; Nilze Carvalho: Nos Combates da Vida
 - **21/01**: Theo Bial: da Bossa ao Samba; Dois Papas; Aurora – O Despertar da Mulher Exausta
 - **22/01**: The Wailers e Pato Banton; Miraculous – O Show Oficial da Ladybug; Diego Besou em Upa que Pariu
@@ -933,7 +970,6 @@ Regras de curadoria:
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Última Praia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Alucinação** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **As Provadoras De Hitler** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -998,7 +1034,9 @@ Regras de curadoria:
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Fausto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Hausu** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Kopenawa: Sonhar A Terra-Floresta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **La Haine** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Milagre Na Rua 34** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Minha Noite Com Ela** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1007,10 +1045,13 @@ Regras de curadoria:
 - **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **O Sertão Das Nossas Memórias** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Demônios** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Possessão** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Programa De Curtas Animados Natalinos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Rei Lear** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Southland Tales** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo O Que o Céu Permite** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Sobre Lily Chou-Chou** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1044,7 +1085,6 @@ Regras de curadoria:
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1074,7 +1114,6 @@ Regras de curadoria:
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1092,10 +1131,10 @@ Regras de curadoria:
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna - Parte 2 (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1131,9 +1170,46 @@ Regras de curadoria:
 - **Ricki and the Flash: De Volta pra Casa** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
 - **Sob o Domínio do Mal** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
 - **The Post: A Guerra Secreta** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **2 ou 3 coisas que eu sei dela** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A morte de Maria Malibran** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A princesa de Clèves** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A sua imagem na minha caixa de correio + Lança-Foguete** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A trilha da lâmina quebrada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Anatomia de uma relação** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Avanti! Amantes à italiana** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Bandidos em Orgosolo** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
 - **Boxe por amor** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
 - **Cine Magma: 6 filmes** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Como conquistar as mulheres** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Contos da lua vaga** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Cruzada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
 - **Custom** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
-- **Fúria estilhaçada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Eles vivem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Esconde-esconde + Picumã + Procuro teu auxílio para enterrar um homem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Golpe de misericórdia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Jamary + Cilene e o mar + Procuro teu auxílio para enterrar um homem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Jurado nº2** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Juventude em marcha** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Maria Vitoria** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Mestras + O mundo de Arlindo** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Moacyr Luz, o embaixador dessa cidade** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Morte em Veneza** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Noli me tangere** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O ano em que o frevo não foi pra rua** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O carnaval é de Pelé + Memória das águas** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
 - **O expresso Maine Ocean** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O mensageiro do diabo** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
 - **Os náufragos da Ilha da Tartaruga** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Os portugueses do Soho – uma história que mudou a geografia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Os pássaros** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Parintins – Jungle Magic** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Playtime – Tempo de diversão** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Quando a mulher sobe a escada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Sou carnaval de São Salvador** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Sétimo Céu** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Terra** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Uma mulher livre** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Vida e nada mais (E a vida continua)** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Vive l’amour** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Vozes em mutirão – Uma história do Balanço Ético Global** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Wanda** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.

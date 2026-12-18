@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-12-17T09:12-03:00",
+ "feito_em": "2026-12-18T08:36-03:00",
  "mostras_cobertas": [
   {
    "titulo": "Magic Meryl",
@@ -1156,6 +1156,294 @@
    "id": "grade-62cef5253a"
   },
   {
+   "titulo": "2 ou 3 coisas que eu sei dela",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: 2 ou 3 choses que je sais d’elle. Direção de Jean-Luc Godard. França/Itália, 1967, 87 min. Mostra: Homenagem a Marina Vlady.",
+   "sinopse_en": "Original title: 2 ou 3 choses que je sais d’elle. Directed by Jean-Luc Godard. France, Italy, 1967, 87 min. Series: Homenagem a Marina Vlady.",
+   "sinopse_es": "Título original: 2 ou 3 choses que je sais d’elle. Dirección de Jean-Luc Godard. Francia, Italia, 1967, 87 min. Ciclo: Homenagem a Marina Vlady.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 23 JAN . 16h20 — Homenagem a Marina Vlady. 2 ou 3 coisas que eu sei dela (2 ou 3 choses que je sais d’elle), de Jean-Luc Godard. França/Itália, 1967. Com Marina Vlady, Anny Duperey, Juliet Berto. 87’. Em DCP. Legendas em português. Classificação indicativa 16 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-c3af2f9940"
+  },
+  {
+   "titulo": "A morte de Maria Malibran",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "18:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Der Tod der Maria Malibran. Direção de Werner Schroeter. Alemanha Ocidental, 1972, 104 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Der Tod der Maria Malibran. Directed by Werner Schroeter. Alemanha Ocidental, 1972, 104 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Der Tod der Maria Malibran. Dirección de Werner Schroeter. Alemanha Ocidental, 1972, 104 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 24 JAN . 18h10 — Janeiro incontornável. A morte de Maria Malibran (Der Tod der Maria Malibran), de Werner Schroeter. Alemanha Ocidental, 1972. Com Magdalena Montezuma, Christine Kaufmann, Candy Darling. 104’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-df74bc9a28"
+  },
+  {
+   "titulo": "A princesa de Clèves",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: La Princesse de Clèves. Direção de Jean Delannoy. França/Itália, 1961, 101 min. Mostra: Homenagem a Marina Vlady.",
+   "sinopse_en": "Original title: La Princesse de Clèves. Directed by Jean Delannoy. France, Italy, 1961, 101 min. Series: Homenagem a Marina Vlady.",
+   "sinopse_es": "Título original: La Princesse de Clèves. Dirección de Jean Delannoy. Francia, Italia, 1961, 101 min. Ciclo: Homenagem a Marina Vlady.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 22 JAN . 18h30 — Homenagem a Marina Vlady. A princesa de Clèves (La Princesse de Clèves), de Jean Delannoy. França/Itália, 1961. Com Marina Vlady, Jean Marais, Jean-François Poron. 101’. Em DCP. Legendas em português. Classificação indicativa livre.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-f585c30097"
+  },
+  {
+   "titulo": "A sua imagem na minha caixa de correio + Lança-Foguete",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 2 filmes: A sua imagem na minha caixa de correio (Silvino Mendonça, 2024, 17 min); Lança-Foguete (Will Oliveira, 16 min). Mostra: Sessão acessível – Panorama aberto.",
+   "sinopse_en": "A programme of 2 films: A sua imagem na minha caixa de correio (Silvino Mendonça, 2024, 17 min); Lança-Foguete (Will Oliveira, 16 min). Series: Sessão acessível – Panorama aberto.",
+   "sinopse_es": "Sesión con 2 películas: A sua imagem na minha caixa de correio (Silvino Mendonça, 2024, 17 min); Lança-Foguete (Will Oliveira, 16 min). Ciclo: Sessão acessível – Panorama aberto.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 9 JAN . 15h — Sessão acessível – Panorama aberto. A sua imagem na minha caixa de correio , de Silvino Mendonça. Brasil, 2024. 17’. Com Alessandro Oliveira. + Lança-Foguete , de Will Oliveira. 16’. Brasil, 2025. Com Greyce Braga, William Oliveira, Aura do Nascimento, Getúlio Abelha, Meiry Lannunce. Classificação indicativa 14 anos. Sessão com legenda para surdos e ensurdecidos (legenda descritiva).",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-005ef809da"
+  },
+  {
+   "titulo": "A trilha da lâmina quebrada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Duan chang jian. Direção de Chang Cheh. Hong Kong, 1967, 104 min. Mostra: Gêneros ao redor do mundo.",
+   "sinopse_en": "Original title: Duan chang jian. Directed by Chang Cheh. Hong Kong, 1967, 104 min. Series: Gêneros ao redor do mundo.",
+   "sinopse_es": "Título original: Duan chang jian. Dirección de Chang Cheh. Hong Kong, 1967, 104 min. Ciclo: Gêneros ao redor do mundo.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 8 JAN . 16h20 — Gêneros ao redor do mundo. A trilha da lâmina quebrada (Duan chang jian), de Chang Cheh. Hong Kong, 1967. Com Wang Yu, Ching Ping, Chuang Chiao. 104’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-80e1d5f891"
+  },
+  {
+   "titulo": "Anatomia de uma relação",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Anatomie d’un rapport. Direção de Luc Moullet e Antonietta Pizzorno. França, 1976, 82 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Anatomie d’un rapport. Directed by Luc Moullet e Antonietta Pizzorno. France, 1976, 82 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Anatomie d’un rapport. Dirección de Luc Moullet e Antonietta Pizzorno. Francia, 1976, 82 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 30 JAN . 16h20 — Janeiro incontornável. Anatomia de uma relação (Anatomie d’un rapport), de Luc Moullet e Antonietta Pizzorno. França, 1976. Com Luc Moullet, Marie-Christine Questerbert, Antonietta Pizzorno. 82’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-655aee4fc9"
+  },
+  {
+   "titulo": "Avanti! Amantes à italiana",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Avanti!. Direção de Billy Wilder. EUA/Itália, 1972, 144 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Avanti!. Directed by Billy Wilder. United States, Italy, 1972, 144 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Avanti!. Dirección de Billy Wilder. Estados Unidos, Italia, 1972, 144 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUI 28 JAN . 18h30 — Janeiro incontornável. Avanti! Amantes à italiana (Avanti!), de Billy Wilder. EUA/Itália, 1972. Com Jack Lemmon, Juliet Mills, Clive Revill. 144’. Em DCP. Legendas em português. Classificação indicativa 16 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-a79f23b0df"
+  },
+  {
+   "titulo": "Bandidos em Orgosolo",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Banditi a Orgosolo. Direção de Vittorio De Seta. Itália, 1961, 95 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Banditi a Orgosolo. Directed by Vittorio De Seta. Italy, 1961, 95 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Banditi a Orgosolo. Dirección de Vittorio De Seta. Italia, 1961, 95 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 17 JAN . 16h — Janeiro incontornável. Bandidos em Orgosolo (Banditi a Orgosolo), de Vittorio De Seta. Itália, 1961. Com Michele Cossu, Peppeddu Cuccu, Vittorina Pisano. 95’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-36c102e9c5"
+  },
+  {
    "titulo": "Boxe por amor",
    "areas": [
     "Cinema"
@@ -1228,6 +1516,114 @@
    "id": "grade-34e6a19ca5"
   },
   {
+   "titulo": "Como conquistar as mulheres",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Alfie. Direção de Lewis Gilbert. Reino Unido, 1966, 114 min. Mostra: Homenagem a Michael Caine.",
+   "sinopse_en": "Original title: Alfie. Directed by Lewis Gilbert. United Kingdom, 1966, 114 min. Series: Homenagem a Michael Caine.",
+   "sinopse_es": "Título original: Alfie. Dirección de Lewis Gilbert. Reino Unido, 1966, 114 min. Ciclo: Homenagem a Michael Caine.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 16 JAN . 18h — Homenagem a Michael Caine. Como conquistar as mulheres (Alfie), de Lewis Gilbert. Reino Unido, 1966. Com Michael Caine, Shelley Winters, Millicent Martin. 114’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-fa0f3722bd"
+  },
+  {
+   "titulo": "Contos da lua vaga",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Ugetsu monogatari. Direção de Kenji Mizoguchi. Japão, 1953, 96 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Ugetsu monogatari. Directed by Kenji Mizoguchi. Japan, 1953, 96 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Ugetsu monogatari. Dirección de Kenji Mizoguchi. Japón, 1953, 96 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 8 JAN . 18h30 — Janeiro incontornável. Contos da lua vaga (Ugetsu monogatari), de Kenji Mizoguchi. Japão, 1953. Com Masayuki Mori, Machiko Kyo, Kinuyo Tanaka. 96’ Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-4ade2eca8e"
+  },
+  {
+   "titulo": "Cruzada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Kingdom of Heaven. Direção de Ridley Scott. Reino Unido/Alemanha/Espanha/Marrocos/EUA/Itália/França, 2005, 144 min. Mostra: Cineclube Odeon-CineHistória. Debate com Jonathas Ribeiro dos Santos Campos de Oliveira (História/Estácio de Sá).",
+   "sinopse_en": "Original title: Kingdom of Heaven. Directed by Ridley Scott. United Kingdom, Germany, Spain, Marrocos, United States, Italy, France, 2005, 144 min. Series: Cineclube Odeon-CineHistória.",
+   "sinopse_es": "Título original: Kingdom of Heaven. Dirección de Ridley Scott. Reino Unido, Alemania, España, Marrocos, Estados Unidos, Italia, Francia, 2005, 144 min. Ciclo: Cineclube Odeon-CineHistória.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 15 JAN . 14h — Cineclube Odeon-CineHistória. Cruzada (Kingdom of Heaven), de Ridley Scott. Reino Unido/Alemanha/Espanha/Marrocos/EUA/Itália/França, 2005. Com Orlando Bloom, Eva Green, Liam Neeson. 144’. Em DCP. Legendas em português. Classificação indicativa 14 anos. + debate com Jonathas Ribeiro dos Santos Campos de Oliveira (História/Estácio de Sá).",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-bf4caf2f96"
+  },
+  {
    "titulo": "Custom",
    "areas": [
     "Cinema"
@@ -1264,7 +1660,7 @@
    "id": "grade-c611c6cd69"
   },
   {
-   "titulo": "Fúria estilhaçada",
+   "titulo": "Eles vivem",
    "areas": [
     "Cinema"
    ],
@@ -1275,8 +1671,44 @@
    "regiao": "Centro",
    "sessoes": [
     {
-     "data": "2026-12-20",
-     "hora": "16:10"
+     "data": "2027-01-20",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: They Live. Direção de John Carpenter. EUA, 1988, 94 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: They Live. Directed by John Carpenter. United States, 1988, 94 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: They Live. Dirección de John Carpenter. Estados Unidos, 1988, 94 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUA 20 JAN . 16h — Janeiro incontornável. Eles vivem (They Live), de John Carpenter. EUA, 1988. Com Roddy Piper, Keith David, Meg Foster. 94’. Em DCP. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-39245aa438"
+  },
+  {
+   "titulo": "Esconde-esconde + Picumã + Procuro teu auxílio para enterrar um homem",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "15:00"
     }
    ],
    "cartaz": null,
@@ -1287,17 +1719,413 @@
    "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "sinopse": "Título original: Broken Rage. Direção de Takeshi Kitano. Japão, 2024, 62 min. Mostra: Inéditos contemporâneos.",
-   "sinopse_en": "Original title: Broken Rage. Directed by Takeshi Kitano. Japan, 2024, 62 min. Series: Inéditos contemporâneos.",
-   "sinopse_es": "Título original: Broken Rage. Dirección de Takeshi Kitano. Japón, 2024, 62 min. Ciclo: Inéditos contemporâneos.",
+   "sinopse": "Sessão com 3 filmes: Esconde-esconde (Vitória Vasconcellos, 2024, 9 min); Picumã (Sladká Meduza, 2025, 19 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Mostra: Panorama Aberto Acessível.",
+   "sinopse_en": "A programme of 3 films: Esconde-esconde (Vitória Vasconcellos, 2024, 9 min); Picumã (Sladká Meduza, 2025, 19 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Series: Panorama Aberto Acessível.",
+   "sinopse_es": "Sesión con 3 películas: Esconde-esconde (Vitória Vasconcellos, 2024, 9 min); Picumã (Sladká Meduza, 2025, 19 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Ciclo: Panorama Aberto Acessível.",
    "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
    "link": "https://mam.rio/cinemateca/agenda/este-mes/",
    "link_espaco": "https://mam.rio/cinemateca/",
    "mostra_link": "",
-   "trecho_fonte": "DOM 20 DEZ . 16h10 — Inéditos contemporâneos. Fúria estilhaçada (Broken Rage), de Takeshi Kitano. Japão, 2024. Com Takeshi Kitano, Tadanobu Asano, Nao Omori. 62’. Em DCP. Legendas em português. Classificação indicativa 16 anos.",
+   "trecho_fonte": "SÁB 23 JAN . 15h — Panorama Aberto Acessível. Esconde-esconde , de Vitória Vasconcellos. Brasil, 2024. Com Vitória Vasconcellos, Lívia Verneque, Glória Maciel, Marcela de Barros. 9’. Em DCP. + Picumã , de Sladká Meduza. Brasil, 2025. Com Kiara Felippe, Veronica Valenttino, Gabriel Lodi, Lui Castanho, Leona Jhovs. 19’. Em DCP. + Procuro teu auxílio para enterrar um homem , de Anderson Bardot. Brasil, 2023. Com Leona Jhovs, Erik Martincues, Margareth Galvão, Higor Campagnaro, Fagner Soares, Miguel Muhd. 20’. Classificação indicativa 16 anos. Sessão com Libras.",
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
-   "id": "grade-2fc448b4b0"
+   "id": "grade-6edb7a31b6"
+  },
+  {
+   "titulo": "Golpe de misericórdia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Colorado Territory. Direção de Raoul Walsh. EUA, 1949, 94 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Colorado Territory. Directed by Raoul Walsh. United States, 1949, 94 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Colorado Territory. Dirección de Raoul Walsh. Estados Unidos, 1949, 94 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 9 JAN . 16h20 — Janeiro incontornável. Golpe de misericórdia (Colorado Territory), de Raoul Walsh. EUA, 1949. Com Joel McCrea, Virginia Mayo, Dorothy Malone. 94’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-21326c54a2"
+  },
+  {
+   "titulo": "Jamary + Cilene e o mar + Procuro teu auxílio para enterrar um homem",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 3 filmes: Jamary (Begê Muniz, 2021, 18 min); Cilene e o mar (Giulia Boccaletti, 2025, 18 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Mostra: Sessão acessível – Panorama aberto.",
+   "sinopse_en": "A programme of 3 films: Jamary (Begê Muniz, 2021, 18 min); Cilene e o mar (Giulia Boccaletti, 2025, 18 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Series: Sessão acessível – Panorama aberto.",
+   "sinopse_es": "Sesión con 3 películas: Jamary (Begê Muniz, 2021, 18 min); Cilene e o mar (Giulia Boccaletti, 2025, 18 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Ciclo: Sessão acessível – Panorama aberto.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 30 JAN . 15h — Sessão acessível – Panorama aberto. Jamary , de Begê Muniz. Brasil, 2021. Com Julia Cabral, Rosa Malagueta, Elisa Telles, Isabela Catão, Clara de Sousa Leonel, Eduardo Sousa, Alex Lima, Valderes Souza, Moacy Freitas, Jôce Mendes, Begê Muniz. 18’. Em DCP. + Cilene e o mar, de Giulia Boccaletti. Brasil, 2025. Com Elis Lessa, Gui Ventura, Fernanda Botelho, Clara Mask, Alvaro Menezes. 18’. + Procuro teu auxílio para enterrar um homem , de Anderson Bardot. Brasil, 2023. Com Leona Jhovs, Erik Martincues, Margareth Galvão, Higor Campagnaro, Fagner Soares, Miguel Muhd. 20’. Classificação indicativa 16 anos. Sessão com audiodescrição",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-5da61103a9"
+  },
+  {
+   "titulo": "Jurado nº2",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Juror #2. Direção de Clint Eastwood. EUA, 2024, 114 min. Mostra: Inéditos contemporâneos.",
+   "sinopse_en": "Original title: Juror #2. Directed by Clint Eastwood. United States, 2024, 114 min. Series: Inéditos contemporâneos.",
+   "sinopse_es": "Título original: Juror #2. Dirección de Clint Eastwood. Estados Unidos, 2024, 114 min. Ciclo: Inéditos contemporâneos.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 30 JAN . 18h — Inéditos contemporâneos. Jurado nº2 (Juror #2), de Clint Eastwood. EUA, 2024. Com Nicholas Hoult, Toni Collette, J.K. Simmons. 114’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-ee7a986b84"
+  },
+  {
+   "titulo": "Juventude em marcha",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-21",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Pedro Costa. Portugal/França/Suíça, 2006, 156 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Directed by Pedro Costa. Portugal, France, Switzerland, 2006, 156 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Dirección de Pedro Costa. Portugal, Francia, Suiza, 2006, 156 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUI 21 JAN . 18h30 — Janeiro incontornável. Juventude em marcha , de Pedro Costa. Portugal/França/Suíça, 2006. Com Ventura, Vanda Duarte, Alberto ‘Lento’ Barros. 156’. Em DCP. Legendas em português. Classificação indicativa 16 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-8447763e0d"
+  },
+  {
+   "titulo": "Maria Vitoria",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-26",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mário Patrocinio. Portugal, 2025, 113 min. Mostra: Portugal contemporâneo.",
+   "sinopse_en": "Directed by Mário Patrocinio. Portugal, 2025, 113 min. Series: Portugal contemporâneo.",
+   "sinopse_es": "Dirección de Mário Patrocinio. Portugal, 2025, 113 min. Ciclo: Portugal contemporâneo.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "TER 26 JAN . 18h30 — Portugal contemporâneo. Maria Vitoria , de Mário Patrocinio. Portugal, 2025. Documentário. 113’. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-5ab0fabc60"
+  },
+  {
+   "titulo": "Mestras + O mundo de Arlindo",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-12",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 2 filmes: Mestras (Aíla e Roberta Carvalho, 2024, 54 min); O mundo de Arlindo (André Bonatte e Lourenço Marques, 2022, 37 min). Mostra: VI Mostra de Cinema Petrobras CasaBloco. Debate com André Bonatte, Lourenço Marques, Laissa Lima e Manu da Cuíca (a confirmar).",
+   "sinopse_en": "A programme of 2 films: Mestras (Aíla e Roberta Carvalho, 2024, 54 min); O mundo de Arlindo (André Bonatte e Lourenço Marques, 2022, 37 min). Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Sesión con 2 películas: Mestras (Aíla e Roberta Carvalho, 2024, 54 min); O mundo de Arlindo (André Bonatte e Lourenço Marques, 2022, 37 min). Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "TER 12 JAN . 18h — VI Mostra de Cinema Petrobras CasaBloco. Mestras , de Aíla e Roberta Carvalho. Brasil, 2024. Documentário. 54′. + O mundo de Arlindo , de André Bonatte e Lourenço Marques. Brasil, 2022. Documentário. 37’. Em DCP. Classificação indicativa livre. + debate com André Bonatte, Lourenço Marques, Laissa Lima e Manu da Cuíca (a confirmar).",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-ff4d8b786c"
+  },
+  {
+   "titulo": "Moacyr Luz, o embaixador dessa cidade",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Tarsilla Alves. Brasil, 2024, 95 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco. Conversa com Moacyr Luz, Pedro Gui e Tarsilla Alves.",
+   "sinopse_en": "Directed by Tarsilla Alves. Brazil, 2024, 95 min. Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Dirección de Tarsilla Alves. Brasil, 2024, 95 min. Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUA 13 JAN . 18h — VI Mostra de Cinema Petrobras CasaBloco. Moacyr Luz, o embaixador dessa cidade , de Tarsilla Alves. Brasil, 2024. Documentário. 95′. Legendas em inglês. Em DCP. + conversa com Moacyr Luz, Pedro Gui e Tarsilla Alves.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-b312aae1b7"
+  },
+  {
+   "titulo": "Morte em Veneza",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Morte a Venezia. Direção de Luchino Visconti. Itália/França, 1971, 130 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Morte a Venezia. Directed by Luchino Visconti. Italy, France, 1971, 130 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Morte a Venezia. Dirección de Luchino Visconti. Italia, Francia, 1971, 130 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUA 20 JAN . 18h — Janeiro incontornável. Morte em Veneza (Morte a Venezia), de Luchino Visconti. Itália/França, 1971. Com Dirk Bogarde, Romolo Valli, Björn Andresen, Silvana Mangano. 130’. Em DCP. Legendas em português. Classificação indicativa 16 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-1eb69d87f6"
+  },
+  {
+   "titulo": "Noli me tangere",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Ghassan Salhab. Líbano, 2026, 72 min. Mostra: Sessão Babel.",
+   "sinopse_en": "Directed by Ghassan Salhab. Líbano, 2026, 72 min. Series: Sessão Babel.",
+   "sinopse_es": "Dirección de Ghassan Salhab. Líbano, 2026, 72 min. Ciclo: Sessão Babel.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 15 JAN . 18h30 — Sessão Babel. Noli me tangere , de Ghassan Salhab. Líbano, 2026. Filme ensaio. 72’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-d7eb616fcb"
+  },
+  {
+   "titulo": "O ano em que o frevo não foi pra rua",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mariana Soares e Bruno Mazzoco. Brasil, 2024, 71 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_en": "Directed by Mariana Soares e Bruno Mazzoco. Brazil, 2024, 71 min. Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Dirección de Mariana Soares e Bruno Mazzoco. Brasil, 2024, 71 min. Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUA 13 JAN . 16h — VI Mostra de Cinema Petrobras CasaBloco. O ano em que o frevo não foi pra rua , de Mariana Soares e Bruno Mazzoco. Brasil, 2024. Documentário. 71’. Em DCP. Classificação indicativa 10 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-f151a1ee82"
+  },
+  {
+   "titulo": "O carnaval é de Pelé + Memória das águas",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 2 filmes: O carnaval é de Pelé (Daniele Leite e Lucas Santos, 2024, 20 min); Memória das águas (Catu Rizo, 2025, 23 min). Mostra: Sessão acessível – Panorama aberto.",
+   "sinopse_en": "A programme of 2 films: O carnaval é de Pelé (Daniele Leite e Lucas Santos, 2024, 20 min); Memória das águas (Catu Rizo, 2025, 23 min). Series: Sessão acessível – Panorama aberto.",
+   "sinopse_es": "Sesión con 2 películas: O carnaval é de Pelé (Daniele Leite e Lucas Santos, 2024, 20 min); Memória das águas (Catu Rizo, 2025, 23 min). Ciclo: Sessão acessível – Panorama aberto.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 16 JAN . 15h — Sessão acessível – Panorama aberto. O carnaval é de Pelé , de Daniele Leite e Lucas Santos. Brasil, 2024. Com Pelé. 20’. + Memória das águas , de Catu Rizo. Brasil, 2025. Com Lorre Motta, Wilson Rabelo, Simone Cerqueira, Mariah da Penha, Saulo Benício, Maurício Maia, Julia Pierezan. 23’. Classificação indicativa Livre. Sessão com legenda para surdos e ensurdecidos (legenda descritiva).",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-ac25903a47"
   },
   {
    "titulo": "O expresso Maine Ocean",
@@ -1336,6 +2164,42 @@
    "id": "grade-9eb7fd94d6"
   },
   {
+   "titulo": "O mensageiro do diabo",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "18:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Night of the Hunter. Direção de Charles Laughton. EUA, 1955, 92 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: The Night of the Hunter. Directed by Charles Laughton. United States, 1955, 92 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: The Night of the Hunter. Dirección de Charles Laughton. Estados Unidos, 1955, 92 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 23 JAN . 18h10 — Janeiro incontornável. O mensageiro do diabo (The Night of the Hunter), de Charles Laughton. EUA, 1955. Com Robert Mitchum, Shelley Winters, Lillian Gish. 92’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-64ddc7549f"
+  },
+  {
    "titulo": "Os náufragos da Ilha da Tartaruga",
    "areas": [
     "Cinema"
@@ -1370,6 +2234,474 @@
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-2d4dec3c6c"
+  },
+  {
+   "titulo": "Os portugueses do Soho – uma história que mudou a geografia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-19",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Ana Ventura Miranda. Portugal, 2016, 50 min. Mostra: Portugal contemporâneo.",
+   "sinopse_en": "Directed by Ana Ventura Miranda. Portugal, 2016, 50 min. Series: Portugal contemporâneo.",
+   "sinopse_es": "Dirección de Ana Ventura Miranda. Portugal, 2016, 50 min. Ciclo: Portugal contemporâneo.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "TER 19 JAN . 18h30 — Portugal contemporâneo. Os portugueses do Soho – uma história que mudou a geografia , de Ana Ventura Miranda. Portugal, 2016. Documentário. 50’. Classificação indicativa livre.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-26658b9e9d"
+  },
+  {
+   "titulo": "Os pássaros",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "16:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Birds. Direção de Alfred Hitchcock. EUA, 1963, 115 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: The Birds. Directed by Alfred Hitchcock. United States, 1963, 115 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: The Birds. Dirección de Alfred Hitchcock. Estados Unidos, 1963, 115 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 10 JAN . 16h10 — Janeiro incontornável. Os pássaros (The Birds), de Alfred Hitchcock. EUA, 1963. Com Rod Taylor, Tippi Hedren, Jessica Tandy. 115’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-eda49d38d9"
+  },
+  {
+   "titulo": "Parintins – Jungle Magic",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Simon Brook. Brasil, 2006, 71 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco. Conversa com Luciana Boal Marinho.",
+   "sinopse_en": "Directed by Simon Brook. Brazil, 2006, 71 min. Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Dirección de Simon Brook. Brasil, 2006, 71 min. Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUI 14 JAN . 18h — VI Mostra de Cinema Petrobras CasaBloco. Parintins – Jungle Magic , de Simon Brook. Brasil, 2006. Documentário. 71’. Em DCP. + conversa com Luciana Boal Marinho. Classificação indicativa livre.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-cda8840396"
+  },
+  {
+   "titulo": "Playtime – Tempo de diversão",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Playtime. Direção de Jacques Tati. França/Itália, 1967, 124 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Playtime. Directed by Jacques Tati. France, Italy, 1967, 124 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Playtime. Dirección de Jacques Tati. Francia, Italia, 1967, 124 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUI 7 JAN . 18h30 — Janeiro incontornável. Playtime – Tempo de diversão (Playtime), de Jacques Tati. França/Itália, 1967. Com Jacques Tati, Barbara Dennek, Rita Maiden .124’ Em DCP. Legendas em português. Classificação indicativa livre.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-cf9386fc54"
+  },
+  {
+   "titulo": "Quando a mulher sobe a escada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Onna ga kaidan wo agaru toki. Direção de Mikio Naruse. Japão, 1960, 111 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Onna ga kaidan wo agaru toki. Directed by Mikio Naruse. Japan, 1960, 111 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Onna ga kaidan wo agaru toki. Dirección de Mikio Naruse. Japón, 1960, 111 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 29 JAN . 18h30 — Janeiro incontornável. Quando a mulher sobe a escada (Onna ga kaidan wo agaru toki), de Mikio Naruse. Japão, 1960. Com Hideko Takamine, Tatsuya Nakadai, Masayuki Mori. 111’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-baa911fe04"
+  },
+  {
+   "titulo": "Sou carnaval de São Salvador",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Marcio Cavalcante. Brasil, 2019, 112 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_en": "Directed by Marcio Cavalcante. Brazil, 2019, 112 min. Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Dirección de Marcio Cavalcante. Brasil, 2019, 112 min. Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUI 14 JAN . 16h — VI Mostra de Cinema Petrobras CasaBloco. Sou carnaval de São Salvador , de Marcio Cavalcante. Brasil, 2019. Documentário. 112’. Em DCP. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-e003ee858f"
+  },
+  {
+   "titulo": "Sétimo Céu",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: 7th Heaven. Direção de Frank Borzage. EUA, 1927, 110 min. Mostra: Aconteceu 100 anos atrás.",
+   "sinopse_en": "Original title: 7th Heaven. Directed by Frank Borzage. United States, 1927, 110 min. Series: Aconteceu 100 anos atrás.",
+   "sinopse_es": "Título original: 7th Heaven. Dirección de Frank Borzage. Estados Unidos, 1927, 110 min. Ciclo: Aconteceu 100 anos atrás.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 24 JAN . 16h — Aconteceu 100 anos atrás. Sétimo Céu (7th Heaven), de Frank Borzage. EUA, 1927. Com Janet Gaynor, Charles Farrell, Ben Bard. 110’. Em DCP. Legendas em português. Classificação indicativa livre.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-1c26a67531"
+  },
+  {
+   "titulo": "Terra",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Zemlya. Direção de Aleksandr Dovjenko. União Soviética, 1930, 75 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Zemlya. Directed by Aleksandr Dovjenko. União Soviética, 1930, 75 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Zemlya. Dirección de Aleksandr Dovjenko. União Soviética, 1930, 75 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 16 JAN . 16h20 — Janeiro incontornável. Terra (Zemlya), de Aleksandr Dovjenko. União Soviética, 1930. Com Stepan Shkurat, Semyon Svashenko, Yuliya Solntseva. 75’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-ba4121aee2"
+  },
+  {
+   "titulo": "Uma mulher livre",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "16:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Una donna libera. Direção de Vittorio Cottafavi. Itália/França, 1954, 93 min. Mostra: Gêneros ao redor do mundo.",
+   "sinopse_en": "Original title: Una donna libera. Directed by Vittorio Cottafavi. Italy, France, 1954, 93 min. Series: Gêneros ao redor do mundo.",
+   "sinopse_es": "Título original: Una donna libera. Dirección de Vittorio Cottafavi. Italia, Francia, 1954, 93 min. Ciclo: Gêneros ao redor do mundo.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 29 JAN . 16h30 — Gêneros ao redor do mundo. Uma mulher livre (Una donna libera), de Vittorio Cottafavi. Itália/França, 1954. Com Françoise Christophe, Pierre Cressoy, Gino Cervi. 93’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-f375f38ac8"
+  },
+  {
+   "titulo": "Vida e nada mais (E a vida continua)",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "18:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Zendegi va digar hich. Direção de Abbas Kiarostami. Irã, 1992, 95 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Zendegi va digar hich. Directed by Abbas Kiarostami. Iran, 1992, 95 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Zendegi va digar hich. Dirección de Abbas Kiarostami. Irán, 1992, 95 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SÁB 9 JAN . 18h20 — Janeiro incontornável. Vida e nada mais (E a vida continua) (Zendegi va digar hich), de Abbas Kiarostami. Irã, 1992. Com Farhad Kheradmand, Pouya Payvar, Behrouz Abedini. 95’. Em DCP. Legendas em português. Classificação indicativa livre.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-2343430eb9"
+  },
+  {
+   "titulo": "Vive l’amour",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Ai qing wan sui. Direção de Tsai Ming-Liang. Taiwan, 1994, 118 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Ai qing wan sui. Directed by Tsai Ming-Liang. Taiwan, 1994, 118 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Ai qing wan sui. Dirección de Tsai Ming-Liang. Taiwan, 1994, 118 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 31 JAN . 18h — Janeiro incontornável. Vive l’amour (Ai qing wan sui), de Tsai Ming-Liang. Taiwan, 1994. Com Lee Kang-sheng, Yang Kuei-Mei, Chen Chao-jung. 118’. Em DCP. Legendas em português. Classificação indicativa 18 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-0d381f77d0"
+  },
+  {
+   "titulo": "Vozes em mutirão – Uma história do Balanço Ético Global",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Leonardo Menezes e Eduardo Carvalho. Brasil, 2026, 82 min. Sessão especial. Conversa com os diretores e com Ana Toni (a confirmar).",
+   "sinopse_en": "Directed by Leonardo Menezes e Eduardo Carvalho. Brazil, 2026, 82 min. Special screening.",
+   "sinopse_es": "Dirección de Leonardo Menezes e Eduardo Carvalho. Brasil, 2026, 82 min. Sesión especial.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "QUA 27 JAN . 18h30 — Sessão especial. Vozes em mutirão – Uma história do Balanço Ético Global , de Leonardo Menezes e Eduardo Carvalho. Brasil, 2026. Documentário. 82’. Classificação indicativa 12 anos. Sessão seguida de conversa com os diretores e com Ana Toni (a confirmar).",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-e835001223"
+  },
+  {
+   "titulo": "Wanda",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Barbara Loden. EUA, 1970, 102 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Directed by Barbara Loden. United States, 1970, 102 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Dirección de Barbara Loden. Estados Unidos, 1970, 102 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 31 JAN . 16h — Janeiro incontornável. Wanda , de Barbara Loden. EUA, 1970. Com Barbara Loden, Michael Higgins, Dorothy Shupenes. 102’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-be734d3b53"
   }
  ]
 }

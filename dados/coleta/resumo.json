@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-17 11:35 UTC",
- "segundos": 246,
+ "feito_em": "2026-12-18 11:06 UTC",
+ "segundos": 195,
  "fontes": [
   {
    "ids": [
@@ -48,7 +48,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 33638,
+   "caracteres": 33811,
    "url_final": "https://academia.org.br/eventos",
    "paginas": [
     "https://academia.org.br/eventos",
@@ -64,7 +64,7 @@
     "https://www.academia.org.br/academia/academias-estaduais",
     "https://academia.org.br/compliance/manual-de-conduta"
    ],
-   "mencoes_de_data": 31,
+   "mencoes_de_data": 33,
    "situacao": "coletada",
    "arquivo": "F002.txt"
   },
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30324,
+   "caracteres": 30342,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -170,14 +170,14 @@
     "dados estruturados (11 eventos)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 29934,
+   "caracteres": 30634,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
     "https://www.barcariocadagema.com.br/shows",
-    "https://zig.tickets/evento/samba-de-lei-1712",
     "https://zig.tickets/evento/dani-coimbra-1812",
     "https://zig.tickets/evento/andrezao-do-cacique-1912",
+    "https://zig.tickets/evento/samba-de-lei-1712",
     "https://zig.tickets/evento/tres-a-varejo-2112",
     "https://zig.tickets/evento/fernando-jovem-e-samba-trombonado-2212",
     "https://zig.tickets/evento/gabriel-teixeira-2312",
@@ -224,7 +224,7 @@
    "degraus": [
     "texto de 20 página(s)"
    ],
-   "caracteres": 71283,
+   "caracteres": 71229,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -248,7 +248,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 268,
+   "mencoes_de_data": 255,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -266,7 +266,7 @@
     "feed (15 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 71207,
+   "caracteres": 71602,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
@@ -300,7 +300,7 @@
     "venda oficial (1 páginas)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 32553,
+   "caracteres": 32502,
    "url_final": "https://ccjf.trf2.jus.br",
    "paginas": [
     "https://ccjf.trf2.jus.br",
@@ -359,14 +359,13 @@
    ],
    "degraus": [
     "feed (10 itens)",
-    "texto de 13 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 40850,
+   "caracteres": 35649,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
     "http://www.abi.org.br/tabela-de-eventos-alugueis-de-auditorios/",
-    "https://www.abi.org.br/exposicao-na-onu-mostra-roupas-de-mulheres-assassinadas-por-parceiros/",
     "http://www.abi.org.br/institucional/historia/",
     "http://www.abi.org.br/institucional/historia/presidentes/",
     "http://www.abi.org.br/institucional/datas-da-abi/",
@@ -378,7 +377,7 @@
     "http://www.abi.org.br/institucional/direcao/conselho-fiscal/",
     "http://www.abi.org.br/institucional/direcao/comissoes/"
    ],
-   "mencoes_de_data": 10,
+   "mencoes_de_data": 6,
    "situacao": "coletada",
    "arquivo": "F028.txt"
   },
@@ -395,7 +394,7 @@
     "venda oficial (8 páginas)",
     "texto de 16 página(s)"
    ],
-   "caracteres": 48223,
+   "caracteres": 47823,
    "url_final": "https://circocrescereviver.org.br",
    "paginas": [
     "https://circocrescereviver.org.br",
@@ -415,7 +414,7 @@
     "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643723",
     "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643748"
    ],
-   "mencoes_de_data": 52,
+   "mencoes_de_data": 56,
    "situacao": "coletada",
    "arquivo": "F029.txt"
   },
@@ -495,7 +494,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28369,
+   "caracteres": 28476,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -513,7 +512,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 213,
+   "mencoes_de_data": 216,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -599,7 +598,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 33200,
+   "caracteres": 33192,
    "url_final": "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
    "paginas": [
     "https://www.gov.br/museus/pt-br/museus-ibram/mnba",
@@ -875,7 +874,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 49527,
+   "caracteres": 49260,
    "url_final": "https://artrio.com",
    "paginas": [
     "https://artrio.com",
@@ -891,7 +890,7 @@
     "https://artrio.com/agenda-cultural/lenora-de-barros-quem-e-quem",
     "https://artrio.com/agenda-cultural/pinakotheke-sao-paulo-revolta-em-preto-e-branco"
    ],
-   "mencoes_de_data": 542,
+   "mencoes_de_data": 532,
    "situacao": "coletada",
    "arquivo": "F066.txt"
   },
@@ -907,12 +906,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 2837,
+   "caracteres": 2700,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 60,
+   "mencoes_de_data": 56,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -928,7 +927,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 4647,
+   "caracteres": 4754,
    "url_final": "https://bluenoterio.com.br/shows/",
    "paginas": [
     "https://bluenoterio.com.br/shows/",
@@ -977,9 +976,19 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error timed out>"
+   "degraus": [
+    "texto de 3 página(s)"
+   ],
+   "caracteres": 14080,
+   "url_final": "https://casadaciencia.ufrj.br",
+   "paginas": [
+    "https://casadaciencia.ufrj.br",
+    "https://casadaciencia.ufrj.br/?page_id=518",
+    "https://casadaciencia.ufrj.br/?programacao=floresta-em-jogo"
+   ],
+   "mencoes_de_data": 24,
+   "situacao": "coletada",
+   "arquivo": "F072.txt"
   },
   {
    "ids": [
@@ -1003,9 +1012,28 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "recusou a visita (código 500)"
+   "degraus": [
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 24290,
+   "url_final": "https://www.evaklabin.org.br/pt",
+   "paginas": [
+    "https://www.evaklabin.org.br/pt",
+    "https://www.evaklabin.org.br/pt/eventos",
+    "https://www.evaklabin.org.br/pt/programacao/prog-musical/carol-panesi",
+    "https://www.evaklabin.org.br/pt/sobre/eva-klabin",
+    "https://www.evaklabin.org.br/pt/sobre/quem-somos",
+    "https://www.evaklabin.org.br/pt/sobre/fale-conosco",
+    "https://www.evaklabin.org.br/pt/sobre/duvidas",
+    "https://www.evaklabin.org.br/pt/programacao",
+    "https://www.evaklabin.org.br/pt/explore/colecao",
+    "https://www.evaklabin.org.br/pt/explore/pesquisa-e-conservacao",
+    "https://www.evaklabin.org.br/pt/explore/educacao",
+    "https://www.evaklabin.org.br/pt/explore/musica"
+   ],
+   "mencoes_de_data": 54,
+   "situacao": "coletada",
+   "arquivo": "F075.txt"
   },
   {
    "ids": [
@@ -1019,12 +1047,13 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 51889,
+   "caracteres": 50439,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/642?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/641?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/640?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
@@ -1032,10 +1061,9 @@
     "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/635?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/634?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/633?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/634?locale=pt-BR"
    ],
-   "mencoes_de_data": 705,
+   "mencoes_de_data": 721,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1162,7 +1190,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 41836,
+   "caracteres": 40410,
    "url_final": "https://petrobrasfuturos.com.br/",
    "paginas": [
     "https://petrobrasfuturos.com.br/",
@@ -1173,12 +1201,12 @@
     "https://petrobrasfuturos.com.br/programacoes/programa-educativo/",
     "https://petrobrasfuturos.com.br/programacoes/eventos/",
     "https://petrobrasfuturos.com.br/programa-educativo/",
+    "https://petrobrasfuturos.com.br/programacao/festival-formas-breves/",
     "https://petrobrasfuturos.com.br/programacao/exposicao-escrevendo-com-a-luz-zumvi/",
     "https://petrobrasfuturos.com.br/programacao/exposicao-de-onde-venho-priscila-rooxo/",
-    "https://petrobrasfuturos.com.br/programacao/imunidade-instalacao-multimidia/",
-    "https://petrobrasfuturos.com.br/programacao/nhee-se-desejo-de-fala-exposicao-arte-indigena-contemporanea/"
+    "https://petrobrasfuturos.com.br/programacao/imunidade-instalacao-multimidia/"
    ],
-   "mencoes_de_data": 248,
+   "mencoes_de_data": 270,
    "situacao": "coletada",
    "arquivo": "F088.txt"
   },
@@ -1214,28 +1242,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 69861,
-   "url_final": "https://nararoesler.art/",
-   "paginas": [
-    "https://nararoesler.art/",
-    "https://nararoesler.art/exhibitions/",
-    "https://nararoesler.art/exhibitions/300/",
-    "https://nararoesler.art/en/exhibitions/",
-    "https://nararoesler.art/exhibitions/312/",
-    "https://nararoesler.art/exhibitions/317/",
-    "https://nararoesler.art/exhibitions/318/",
-    "https://nararoesler.art/exhibitions/319/",
-    "https://nararoesler.art/exhibitions/320/",
-    "https://nararoesler.art/exhibitions/321/",
-    "https://nararoesler.art/exhibitions/315/",
-    "https://nararoesler.art/exhibitions/316/"
-   ],
-   "mencoes_de_data": 207,
-   "situacao": "coletada",
-   "arquivo": "F090.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "ids": [
@@ -1250,7 +1259,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 37622,
+   "caracteres": 36323,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1265,10 +1274,10 @@
     "https://grupoestacao.com.br/cinemas/estacao-claro-rio/",
     "https://grupoestacao.com.br/filme/vingadores-doutor-destino/",
     "https://grupoestacao.com.br/filme/duna-parte-3/",
-    "https://grupoestacao.com.br/filme/behemoth-uma-vida-composta-em-pecas/",
-    "https://grupoestacao.com.br/filme/shrek-25o-aniversario/"
+    "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/",
+    "https://grupoestacao.com.br/filme/behemoth-uma-vida-composta-em-pecas/"
    ],
-   "mencoes_de_data": 209,
+   "mencoes_de_data": 207,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1286,7 +1295,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 69047,
+   "caracteres": 69003,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1357,7 +1366,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 9527,
+   "caracteres": 9654,
    "url_final": "https://blooks.com.br",
    "paginas": [
     "https://blooks.com.br"
@@ -1393,7 +1402,7 @@
     "venda oficial (2 páginas)",
     "texto de 16 página(s)"
    ],
-   "caracteres": 85987,
+   "caracteres": 75484,
    "url_final": "https://mam.rio",
    "paginas": [
     "https://mam.rio",
@@ -1413,7 +1422,7 @@
     "https://www.sympla.com.br/evento/sessao-o-ebrio/3629512?share_id=copiarlink",
     "https://www.sympla.com.br/evento/sessao-ate-onde-pode-chegar-um-filme-de-familia/3629513"
    ],
-   "mencoes_de_data": 193,
+   "mencoes_de_data": 157,
    "situacao": "coletada",
    "arquivo": "F097.txt"
   },
@@ -1602,7 +1611,7 @@
    "degraus": [
     "texto de 6 página(s)"
    ],
-   "caracteres": 13663,
+   "caracteres": 13707,
    "url_final": "https://portasvilaseca.com.br/pt",
    "paginas": [
     "https://portasvilaseca.com.br/pt",
@@ -1612,7 +1621,7 @@
     "https://portasvilaseca.com.br/pt/exposicao/o-tempo-da-cor-kika-carvalho",
     "https://portasvilaseca.com.br/pt/exposicao/das-promessas-que-a-gente-fez-kika-carvalho"
    ],
-   "mencoes_de_data": 32,
+   "mencoes_de_data": 33,
    "situacao": "coletada",
    "arquivo": "F107.txt"
   },
@@ -1626,14 +1635,15 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 1 página(s)"
+    "texto de 2 página(s)"
    ],
-   "caracteres": 357,
+   "caracteres": 666,
    "url_final": "https://silviacintra.com.br/exposicoes/",
    "paginas": [
-    "https://silviacintra.com.br/exposicoes/"
+    "https://silviacintra.com.br/exposicoes/",
+    "https://silviacintra.com.br/exposicoes/o-silencio/"
    ],
-   "mencoes_de_data": 0,
+   "mencoes_de_data": 2,
    "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
    "arquivo": "F112.txt"
   },
@@ -1708,19 +1718,6 @@
   },
   {
    "ids": [
-    "F118"
-   ],
-   "nome": "Teatro dos Quatro",
-   "url": "https://teatrodos4.com.br",
-   "regioes": [
-    "Zona Sul"
-   ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
-  },
-  {
-   "ids": [
     "F123"
    ],
    "nome": "Teatro Poeira & Poeirinha",
@@ -1732,7 +1729,7 @@
     "venda oficial (2 páginas)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 17845,
+   "caracteres": 17645,
    "url_final": "https://www.teatropoeira.com.br/",
    "paginas": [
     "https://www.teatropoeira.com.br/",
@@ -1742,7 +1739,7 @@
     "https://bileto.sympla.com.br/event/128652/d/421681?algoliaID=0a8476513899d77ab4d0e4459a76b993&_gl=1*1vxcxai*_gcl_au*OTI1ODk5OTY0LjE3OTI2MTM4MzY.*_ga*OTYxODU1MzguMTc5MjYxMzgzNg..*_ga_KXH10SQTZF*czE3OTI2MTc0NTEkbzIkZzEkdDE3OTI2MTg5NTUkajI4JGwwJGgzNDAyOTAzNTM.",
     "https://bileto.sympla.com.br/event/128003/d/419189/s/2719646?algoliaID=c9dc8bd7a369eb5061996f2ce1ab5e5e&_gl=1*1xwcys1*_gcl_au*OTI1ODk5OTY0LjE3OTI2MTM4MzY.*_ga*OTYxODU1MzguMTc5MjYxMzgzNg..*_ga_KXH10SQTZF*czE3OTI2MTc0NTEkbzIkZzEkdDE3OTI2MTc0NTYkajU1JGwwJGgzNDAyOTAzNTM."
    ],
-   "mencoes_de_data": 50,
+   "mencoes_de_data": 52,
    "situacao": "coletada",
    "arquivo": "F123.txt"
   },
@@ -1781,7 +1778,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 31699,
+   "caracteres": 31861,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1797,7 +1794,7 @@
     "https://vivorio.com.br/eventos/jorge-vercillo-2027/",
     "https://vivorio.com.br/eventos/mundo-torajo/"
    ],
-   "mencoes_de_data": 109,
+   "mencoes_de_data": 111,
    "situacao": "coletada",
    "arquivo": "F126.txt"
   },
@@ -1824,10 +1821,10 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "venda oficial (14 páginas)",
-    "texto de 16 página(s)"
+    "venda oficial (15 páginas)",
+    "texto de 17 página(s)"
    ],
-   "caracteres": 91417,
+   "caracteres": 97617,
    "url_final": "https://espacohall.com.br",
    "paginas": [
     "https://espacohall.com.br",
@@ -1841,13 +1838,14 @@
     "https://uhuu.com/evento/rj/rio-de-janeiro/simone-mendes-17162",
     "https://uhuu.com/evento/rj/rio-de-janeiro/alexandre-pires-17106",
     "https://uhuu.com/evento/rj/rio-de-janeiro/elymar-santos-17094",
+    "https://uhuu.com/evento/rj/rio-de-janeiro/vitinho-revelacao-e-davi-quaresma-17324",
     "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297",
     "https://uhuu.com/evento/rj/rio-de-janeiro/leilao-rio-marcha-picada-com-natanzinho-lima-17240",
     "https://uhuu.com/evento/rj/rio-de-janeiro/ze-vaqueiro-e-nattan-17234",
     "https://uhuu.com/evento/rj/rio-de-janeiro/jorge-vercillo-17285",
     "https://uhuu.com/evento/rj/rio-de-janeiro/raphael-ganhem-17023"
    ],
-   "mencoes_de_data": 203,
+   "mencoes_de_data": 218,
    "situacao": "coletada",
    "arquivo": "F133.txt"
   },
@@ -1890,7 +1888,7 @@
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 16333,
+   "caracteres": 16034,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -1918,7 +1916,7 @@
     "venda oficial (1 páginas)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 20187,
+   "caracteres": 20621,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -1931,12 +1929,12 @@
     "https://museudopontal.org.br/exposicao/jose-bezerra-e-artistas-do-vale-do-catimbau-1/",
     "https://museudopontal.org.br/exposicao/jacques-100-anos/",
     "https://museudopontal.org.br/exposicao/novos-ares-pontal-reinventado/",
+    "https://museudopontal.org.br/programacao/um-natal-a-brasileira-20-de-dezembro-16h/",
+    "https://museudopontal.org.br/programacao/canto-e-contos-natalinos-19-de-dezembro-16h/",
     "https://museudopontal.org.br/programacao/comunicado-20-de-dezembro-e-o-ultimo-dia-do-ano-para-visitar-o-museu-do-pontal/",
-    "https://museudopontal.org.br/programacao/dezembro/",
-    "https://museudopontal.org.br/eventos/novasexposicoes/",
     "https://bileto.sympla.com.br/event/69316/d/111449"
    ],
-   "mencoes_de_data": 23,
+   "mencoes_de_data": 32,
    "situacao": "coletada",
    "arquivo": "F136.txt"
   },
@@ -1985,7 +1983,7 @@
     "venda oficial (6 páginas)",
     "texto de 15 página(s)"
    ],
-   "caracteres": 24389,
+   "caracteres": 23789,
    "url_final": "https://teatromultiplan.com.br",
    "paginas": [
     "https://teatromultiplan.com.br",
@@ -2004,7 +2002,7 @@
     "https://bileto.sympla.com.br/event/130298",
     "https://bileto.sympla.com.br/event/131063"
    ],
-   "mencoes_de_data": 33,
+   "mencoes_de_data": 39,
    "situacao": "coletada",
    "arquivo": "F138.txt"
   },
@@ -2022,7 +2020,7 @@
     "feed (10 itens)",
     "texto de 12 página(s)"
    ],
-   "caracteres": 55983,
+   "caracteres": 56047,
    "url_final": "https://www.uerj.br",
    "paginas": [
     "https://www.uerj.br",
@@ -2139,9 +2137,29 @@
    "regioes": [
     "Várias"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error timed out>"
+   "degraus": [
+    "feed (4 itens)",
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 37323,
+   "url_final": "https://forum.ufrj.br",
+   "paginas": [
+    "https://forum.ufrj.br",
+    "https://forum.ufrj.br/eventos/",
+    "https://forum.ufrj.br/o-forum/historia/",
+    "https://forum.ufrj.br/o-forum/equipe/",
+    "https://forum.ufrj.br/o-forum/organograma/",
+    "https://forum.ufrj.br/o-forum/regimento/",
+    "https://forum.ufrj.br/o-forum/conselho-diretor/",
+    "https://forum.ufrj.br/patrimonio-cultural/patrimonio-tombado/",
+    "https://forum.ufrj.br/patrimonio-cultural/acervos/",
+    "https://forum.ufrj.br/o-forum/sistema-eletronico-de-informacoes/",
+    "https://forum.ufrj.br/o-forum/identidade-visual/",
+    "https://forum.ufrj.br/comunicacao/radio-ufrj/"
+   ],
+   "mencoes_de_data": 35,
+   "situacao": "coletada",
+   "arquivo": "F186.txt"
   },
   {
    "ids": [
@@ -2155,7 +2173,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 38025,
+   "caracteres": 34000,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2173,7 +2191,7 @@
     "https://www.travessa.com.br/dvds/filmes",
     "https://www.travessa.com.br/dvds/show"
    ],
-   "mencoes_de_data": 28,
+   "mencoes_de_data": 24,
    "situacao": "coletada",
    "arquivo": "F189.txt"
   },
@@ -2224,7 +2242,7 @@
     "venda oficial (1 páginas)",
     "texto de 7 página(s)"
    ],
-   "caracteres": 40275,
+   "caracteres": 40164,
    "url_final": "https://www.osb.com.br/",
    "paginas": [
     "https://www.osb.com.br/",
@@ -2235,7 +2253,7 @@
     "https://www.osb.com.br/orquestra-sinfonica-brasileira-anuncia-temporada-2026-com-programas-inspirados-na-literatura-e-nas-artes-visuais/",
     "https://bileto.sympla.com.br/event/130271?share_id=1-copiarlink"
    ],
-   "mencoes_de_data": 30,
+   "mencoes_de_data": 31,
    "situacao": "coletada",
    "arquivo": "F192.txt"
   },
@@ -2429,7 +2447,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5295,
+   "caracteres": 5277,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2487,6 +2505,38 @@
    "mencoes_de_data": 11,
    "situacao": "coletada",
    "arquivo": "F291.txt"
+  },
+  {
+   "ids": [
+    "F294"
+   ],
+   "nome": "Funarte – teatros do Rio (Cacilda Becker, Glauce Rocha, Dulcina)",
+   "url": "https://gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
+   "regioes": [
+    "Centro"
+   ],
+   "degraus": [
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 83549,
+   "url_final": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
+   "paginas": [
+    "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
+    "https://www.gov.br/funarte/pt-br/assuntos/eventos",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/institucional",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/estrutura-organizacional-1",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/quem-e-quem",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/competencias-2",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/competencias",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/horario-de-atendimento",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/governanca-institucional",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/comites-e-comissoes",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/acoes-e-programas",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/auditorias/processos-de-contas-anuais-1"
+   ],
+   "mencoes_de_data": 105,
+   "situacao": "coletada",
+   "arquivo": "F294.txt"
   }
  ]
 }

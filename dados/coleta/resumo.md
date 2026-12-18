@@ -1,14 +1,14 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-12-17 11:35 UTC, em 246 segundos, no serviço de automação do GitHub.
+Feita em 2026-12-18 11:06 UTC, em 195 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
 
-- coletada: **64**
-- não respondeu: **14**
+- coletada: **67**
 - coletada, mas sem datas à vista: **12**
-- recusou a visita: **8**
+- não respondeu: **12**
+- recusou a visita: **7**
 
 ## Fonte a fonte
 
@@ -26,24 +26,27 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | CCBB Rio | coletada | texto de 20 página(s) |
 | Carioca da Gema | coletada | feed (20 itens), venda oficial (11 páginas), dados estruturados (11 eventos), texto de 13 página(s) |
 | Carpintaria (Fortes D'Aloia & Gabriel) | coletada | texto de 10 página(s) |
+| Casa Museu Eva Klabin | coletada | texto de 12 página(s) |
 | Casa Roberto Marinho | coletada | texto de 12 página(s) |
+| Casa da Ciência da UFRJ | coletada | texto de 3 página(s) |
 | Centro Cultural Correios RJ | coletada | feed (15 itens), feed (15 itens), texto de 13 página(s) |
 | Centro Cultural Justiça Federal (CCJF) | coletada | venda oficial (1 páginas), texto de 14 página(s) |
 | Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | coletada | feed (10 itens), feed (10 itens), texto de 12 página(s) |
-| Cineclube Macunaíma (ABI) | coletada | feed (10 itens), texto de 13 página(s) |
+| Cineclube Macunaíma (ABI) | coletada | feed (10 itens), texto de 12 página(s) |
 | Circo Crescer e Viver | coletada | venda oficial (8 páginas), texto de 16 página(s) |
 | D-Edge Rio | coletada | feed (3 itens), venda oficial (7 páginas), texto de 8 página(s) |
 | Danielian Galeria | coletada | texto de 2 página(s) |
 | EAV Parque Lage | coletada | texto de 12 página(s) |
 | EcoVilla Ri Happy | coletada | texto de 3 página(s) |
-| Espaço Hall | coletada | venda oficial (14 páginas), texto de 16 página(s) |
+| Espaço Hall | coletada | venda oficial (15 páginas), texto de 17 página(s) |
 | FGV Arte | coletada | texto de 13 página(s) |
 | Farmasi Arena | coletada | texto de 5 página(s) |
+| Funarte – teatros do Rio (Cacilda Becker, Glauce Rocha, Dulcina) | coletada | texto de 12 página(s) |
 | Fundição Progresso | coletada | texto de 14 página(s) |
 | Futuros – Arte e Tecnologia (Oi Futuro) | coletada | texto de 12 página(s) |
+| Fórum de Ciência e Cultura da UFRJ | coletada | feed (4 itens), texto de 12 página(s) |
 | Galeria Athena | coletada | texto de 3 página(s) |
 | Galeria Cavalo | coletada | texto de 7 página(s) |
-| Galeria Nara Roesler | coletada | texto de 12 página(s) |
 | Galeria Patricia Costa | coletada | texto de 2 página(s) |
 | Galeria da Gávea | coletada | texto de 7 página(s) |
 | Grupo Estação (Botafogo, Gávea, Rio) | coletada | feed (10 itens), texto de 14 página(s) |
@@ -88,27 +91,24 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Marina da Glória | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
 | Museu Villa-Lobos | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 4 página(s) |
 | Museu da Imagem e do Som (MIS RJ) | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
-| Silvia Cintra + Box 4 | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
+| Silvia Cintra + Box 4 | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 2 página(s) |
 | Theatro Municipal do Rio de Janeiro | coletada, mas sem datas à vista (a programação pode ser carregada depois) | texto de 1 página(s) |
 | Centro Cultural Light | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Cine Santa Teresa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Livraria Martins Fontes / Prefácio | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Museus Castro Maya (Chácara do Céu / Açude) | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
-| Teatro dos Quatro | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Trapiche Gamboa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Z42 Arte | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
+| Galeria Nara Roesler | não respondeu: URLError: <urlopen error [Errno -5] No address associated with hostname> |  |
 | Lapa 40 Graus | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lapa40graus. |  |
 | Livraria Argumento | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.livrariaargu |  |
 | Superliga Carnavalesca do Brasil | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)> |  |
 | É Tudo Verdade | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)> |  |
 | Imperator (Centro Cultural João Nogueira) | não respondeu: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)> |  |
-| Casa da Ciência da UFRJ | não respondeu: URLError: <urlopen error timed out> |  |
-| Fórum de Ciência e Cultura da UFRJ | não respondeu: URLError: <urlopen error timed out> |  |
 | Biblioteca Nacional | recusou a visita (código 403) |  |
 | Caixa Cultural Rio de Janeiro | recusou a visita (código 403) |  |
 | Solar de Botafogo | recusou a visita (código 403) |  |
 | Casa Firjan | recusou a visita (código 404) |  |
 | Fundação Casa de Rui Barbosa | recusou a visita (código 404) |  |
 | Teatros Firjan SESI | recusou a visita (código 404) |  |
-| Casa Museu Eva Klabin | recusou a visita (código 500) |  |
 | Teatro João Caetano; Teatro Glaucio Gill; Teatro Armando Gonzaga; Teat | recusou a visita (código 503) |  |

@@ -5,7 +5,7 @@
   "fim": "2027-02-16",
   "titulo": "Programação de hoje até 16 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-18T05:56-03:00",
+ "atualizado_em": "2026-12-18T08:36-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -31582,11 +31582,6 @@
     },
     {
      "data": "2026-12-18",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87945792"
-    },
-    {
-     "data": "2026-12-18",
      "hora": "21:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87956450"
     },
@@ -31642,11 +31637,6 @@
     },
     {
      "data": "2026-12-20",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87945788"
-    },
-    {
-     "data": "2026-12-20",
      "hora": "21:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87956399"
     },
@@ -31669,11 +31659,6 @@
      "data": "2026-12-21",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87956403"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87945793"
     },
     {
      "data": "2026-12-21",
@@ -31702,11 +31687,6 @@
     },
     {
      "data": "2026-12-22",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87945756"
-    },
-    {
-     "data": "2026-12-22",
      "hora": "21:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87956447"
     },
@@ -31732,19 +31712,14 @@
     },
     {
      "data": "2026-12-23",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87945735"
-    },
-    {
-     "data": "2026-12-23",
      "hora": "21:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87956407"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 52,44 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 59,27 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 52.44,
+   "preco_max": 59.27,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -31876,9 +31851,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 52,44 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 59,27 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 52.44,
+   "preco_max": 59.27,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -31975,6 +31950,11 @@
      "data": "2026-12-18",
      "hora": "20:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87945765"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974516"
     },
     {
      "data": "2026-12-18",
@@ -32138,6 +32118,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974504"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "21:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87251519"
     },
@@ -32215,6 +32200,11 @@
      "data": "2026-12-21",
      "hora": "20:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87945708"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974513"
     },
     {
      "data": "2026-12-21",
@@ -32298,6 +32288,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974515"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "21:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87251528"
     },
@@ -32378,6 +32373,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974496"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "21:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87251197"
     },
@@ -32385,6 +32385,486 @@
      "data": "2026-12-23",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87256295"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976270"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976280"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976128"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976279"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976242"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975961"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976229"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976282"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976291"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975938"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976274"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976232"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976001"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976251"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976235"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976247"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976275"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976127"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976036"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976008"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976108"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975968"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976263"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975987"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976273"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976007"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976070"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976256"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976003"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976019"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975951"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976299"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976089"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976262"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976041"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976236"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976265"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975986"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976013"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976231"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975730"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975858"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976233"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976254"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976264"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976067"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976124"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976044"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976313"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975985"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976328"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975990"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975728"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976288"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975731"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975983"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976085"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976066"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976250"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976297"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976125"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976259"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976285"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975726"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976257"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976255"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976266"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976234"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976307"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976304"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975710"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975724"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975965"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975717"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976277"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975732"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976246"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976308"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976287"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975711"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975712"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976295"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975741"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976267"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976260"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976310"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976309"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975745"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975719"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976268"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976327"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975729"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975743"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975713"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976018"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975751"
     }
    ],
    "cartaz": null,
@@ -32435,11 +32915,6 @@
     },
     {
      "data": "2026-12-19",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955869"
-    },
-    {
-     "data": "2026-12-19",
      "hora": "17:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87955872"
     },
@@ -32447,11 +32922,6 @@
      "data": "2026-12-19",
      "hora": "20:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87955750"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955786"
     },
     {
      "data": "2026-12-20",
@@ -32620,7 +33090,7 @@
     {
      "data": "2026-12-19",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956024"
+     "compra": "https://checkout.ingresso.com/?sessionId=87977878"
     },
     {
      "data": "2026-12-20",
@@ -32756,6 +33226,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "11:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977881"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "12:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87246893"
     },
@@ -32763,6 +33238,11 @@
      "data": "2026-12-19",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87246847"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "13:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974511"
     },
     {
      "data": "2026-12-19",
@@ -32836,6 +33316,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "11:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974512"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "12:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87946129"
     },
@@ -32843,6 +33328,11 @@
      "data": "2026-12-20",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87246661"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "13:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974507"
     },
     {
      "data": "2026-12-20",
@@ -33148,6 +33638,431 @@
      "data": "2026-12-23",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87246891"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975883"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975822"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975780"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975882"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975830"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975790"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975715"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975889"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976006"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975885"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975953"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975842"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975608"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975778"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975631"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975893"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975767"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975798"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975867"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975769"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975802"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975547"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "12:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975847"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975466"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975746"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975920"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975879"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975774"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975781"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975914"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975779"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975888"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975697"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975897"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975890"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975814"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976010"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975908"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975913"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975940"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975770"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975775"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975892"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975783"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975850"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975871"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975887"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975886"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975813"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975844"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975894"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975763"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975762"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975777"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975919"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975921"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975817"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975670"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975583"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975809"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975782"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975923"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975747"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975911"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975906"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975687"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975962"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975788"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975620"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975856"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975928"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975689"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975936"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975895"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975981"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975910"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975900"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976030"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975846"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975944"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975976"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976045"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975937"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975918"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975618"
     }
    ],
    "cartaz": null,
@@ -33291,43 +34206,6 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1606-33754",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "As Provadoras De Hitler",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinesystem Belas Artes Botafogo",
-   "endereco": "Praia de Botafogo 316",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-19",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956298"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 54,72 (preço da plataforma)",
-   "preco_min": 54.72,
-   "preco_max": 54.72,
-   "gratis": false,
-   "classificacao": "Verifique a Classificação",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Le Assaggiatrici. Direção de Silvio Soldini. Itália, Bélgica, Suíça, 2025, 123 min.",
-   "sinopse_en": "Original title: Le Assaggiatrici. Directed by Silvio Soldini. Italy, Belgium, Switzerland, 2025, 123 min.",
-   "sinopse_es": "Título original: Le Assaggiatrici. Dirección de Silvio Soldini. Italia, Bélgica, Suiza, 2025, 123 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/as-provadoras-de-hitler?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-30898",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -33681,31 +34559,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-18",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955383"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955560"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955667"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955687"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955510"
-    },
-    {
      "data": "2026-12-21",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87955703"
@@ -33737,9 +34590,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -33860,36 +34713,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-18",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955531"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955362"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955704"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955504"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955519"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955688"
-    },
-    {
      "data": "2026-12-21",
      "hora": "13:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87955707"
@@ -33921,9 +34744,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -34476,6 +35299,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "11:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974471"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "12:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87163222"
     },
@@ -34523,6 +35351,11 @@
      "data": "2026-12-19",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87163111"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974494"
     },
     {
      "data": "2026-12-20",
@@ -34723,6 +35556,301 @@
      "data": "2026-12-23",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87163022"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975922"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975627"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975543"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975559"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975530"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975672"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975590"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975464"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975898"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975548"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975561"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975585"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975752"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975482"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975773"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975483"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975564"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975479"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975425"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975491"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975588"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975617"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975904"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975645"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975601"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975532"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975518"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975756"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975609"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975517"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975600"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975594"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975891"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975792"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975625"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975646"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975615"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975660"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975546"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975764"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975551"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975793"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975759"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975787"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975784"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975637"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975760"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975560"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975768"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975515"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975671"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975480"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975610"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975626"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975664"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975647"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975544"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975459"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975611"
     }
    ],
    "cartaz": null,
@@ -35680,6 +36808,566 @@
      "data": "2026-12-23",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87163749"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976648"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977007"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "13:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976994"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976694"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976711"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976864"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976637"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976958"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976969"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976836"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976686"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976712"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977010"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976489"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "19:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976535"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976587"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976666"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976491"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976718"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976644"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976533"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976853"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976978"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977008"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976683"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976490"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976721"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976866"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976664"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976655"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976719"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976487"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976845"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976493"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976990"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977003"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977006"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976640"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976825"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976622"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976689"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976743"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976715"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977159"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976832"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976852"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976964"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976861"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976724"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976720"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976961"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977011"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976716"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976847"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977001"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976868"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976710"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976830"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976965"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976653"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976492"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976783"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976782"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976517"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976880"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976488"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976989"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976538"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976520"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976662"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976794"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976871"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976659"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976784"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976985"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976714"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976625"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977014"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976518"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976862"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976991"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976690"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976975"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976796"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976857"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976495"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976814"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976873"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976795"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976785"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976496"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976956"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976992"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976532"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976539"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977021"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976536"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976834"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976886"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976534"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977004"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977161"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976660"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977059"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976531"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976815"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977026"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977162"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976987"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976896"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976789"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976788"
     }
    ],
    "cartaz": null,
@@ -35715,63 +37403,33 @@
    "sessoes": [
     {
      "data": "2026-12-18",
-     "hora": "16:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956041"
-    },
-    {
-     "data": "2026-12-18",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87962372"
     },
     {
      "data": "2026-12-19",
-     "hora": "16:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955855"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87962378"
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975758"
     },
     {
      "data": "2026-12-20",
-     "hora": "16:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955877"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87962403"
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975833"
     },
     {
      "data": "2026-12-21",
-     "hora": "16:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956023"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87962474"
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975771"
     },
     {
      "data": "2026-12-22",
-     "hora": "16:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956025"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87962219"
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975723"
     },
     {
      "data": "2026-12-23",
-     "hora": "16:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87955910"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87962455"
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975628"
     }
    ],
    "cartaz": null,
@@ -35812,6 +37470,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975805"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "16:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87247769"
     },
@@ -35839,6 +37502,11 @@
      "data": "2026-12-19",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87944673"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975740"
     },
     {
      "data": "2026-12-19",
@@ -35872,6 +37540,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975623"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87247738"
     },
@@ -35899,6 +37572,11 @@
      "data": "2026-12-21",
      "hora": "19:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87247705"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975831"
     },
     {
      "data": "2026-12-21",
@@ -35932,6 +37610,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975794"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87247781"
     },
@@ -35962,8 +37645,208 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975924"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87247790"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976480"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976942"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976731"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976512"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976726"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976679"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976633"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "19:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976610"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976597"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976809"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976722"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976740"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976777"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "19:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976661"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976630"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976645"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976591"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976938"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976775"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976588"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976798"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976801"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976628"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976936"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976508"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "19:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976780"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976934"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976932"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976797"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976803"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976665"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "19:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976615"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976799"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976639"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976611"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976805"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976787"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "19:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976658"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976811"
     }
    ],
    "cartaz": null,
@@ -36697,6 +38580,476 @@
      "data": "2026-12-23",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87163346"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976671"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976623"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976460"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976607"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976733"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "15:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976642"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976595"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976680"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976778"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976807"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976606"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976585"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976612"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976802"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976732"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976651"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976501"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976626"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976687"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976826"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976601"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976593"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976810"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976599"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976616"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976949"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976800"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976835"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976614"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976598"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976933"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976698"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976522"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976930"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976605"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976529"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976594"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976603"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976816"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976620"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976824"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976806"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976675"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976629"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976786"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976737"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976818"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976663"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976632"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976602"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976841"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976678"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976604"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976804"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976808"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976592"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976618"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976634"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976820"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976631"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976839"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976812"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976643"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976619"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976838"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976833"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976952"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976950"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976613"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976514"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976837"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976954"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976727"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976528"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976646"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977158"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976821"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976617"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "12:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976530"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976943"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976829"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976844"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976527"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976525"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976600"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976822"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976843"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976609"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976621"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976523"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976840"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976624"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976779"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976647"
     }
    ],
    "cartaz": null,
@@ -36926,27 +39279,27 @@
    "sessoes": [
     {
      "data": "2026-12-18",
-     "hora": "12:55",
+     "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87952574"
     },
     {
      "data": "2026-12-20",
-     "hora": "12:55",
+     "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87952489"
     },
     {
      "data": "2026-12-21",
-     "hora": "12:55",
+     "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87952483"
     },
     {
      "data": "2026-12-22",
-     "hora": "12:55",
+     "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87952479"
     },
     {
      "data": "2026-12-23",
-     "hora": "12:55",
+     "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87952612"
     }
    ],
@@ -37616,13 +39969,28 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975563"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "15:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87957405"
     },
     {
      "data": "2026-12-22",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975565"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "15:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87957368"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87975619"
     },
     {
      "data": "2026-12-23",
@@ -37785,11 +40153,6 @@
     },
     {
      "data": "2026-12-21",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87957305"
-    },
-    {
-     "data": "2026-12-21",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87872615"
     },
@@ -37800,11 +40163,6 @@
     },
     {
      "data": "2026-12-22",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87957378"
-    },
-    {
-     "data": "2026-12-22",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87872765"
     },
@@ -37812,11 +40170,6 @@
      "data": "2026-12-22",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87872712"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87957280"
     },
     {
      "data": "2026-12-23",
@@ -39345,6 +41698,43 @@
    "status": "conferido"
   },
   {
+   "titulo": "Hausu",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974692"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 22,80 (preço da plataforma)",
+   "preco_min": 22.8,
+   "preco_max": 22.8,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Nobuhiko Obayashi. Japão, 1977, 88 min.",
+   "sinopse_en": "Directed by Nobuhiko Obayashi. Japan, 1977, 88 min.",
+   "sinopse_es": "Dirección de Nobuhiko Obayashi. Japón, 1977, 88 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/hausu?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-34-25692",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
    "titulo": "Kopenawa: Sonhar A Terra-Floresta",
    "areas": [
     "Cinema"
@@ -39378,6 +41768,43 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-28797",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "La Haine",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974727"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 22,80 (preço da plataforma)",
+   "preco_min": 22.8,
+   "preco_max": 22.8,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mathieu Kassovitz. França, 1995, 98 min.",
+   "sinopse_en": "Directed by Mathieu Kassovitz. France, 1995, 98 min.",
+   "sinopse_es": "Dirección de Mathieu Kassovitz. Francia, 1995, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/la-haine?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-34-30415",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -39753,6 +42180,43 @@
    "status": "conferido"
   },
   {
+   "titulo": "Possessão",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974696"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 22,80 (preço da plataforma)",
+   "preco_min": 22.8,
+   "preco_max": 22.8,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Possession. Direção de Andrzej Zulawski. França, 1981, 124 min.",
+   "sinopse_en": "Original title: Possession. Directed by Andrzej Zulawski. France, 1981, 124 min.",
+   "sinopse_es": "Título original: Possession. Dirección de Andrzej Zulawski. Francia, 1981, 124 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/possessao?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-34-7492",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
    "titulo": "Programa De Curtas Animados Natalinos",
    "areas": [
     "Cinema"
@@ -39828,6 +42292,43 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-34334",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Southland Tales",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974782"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 22,80 (preço da plataforma)",
+   "preco_min": 22.8,
+   "preco_max": 22.8,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Richard Kelly. Estados Unidos, 2006, 144 min.",
+   "sinopse_en": "Directed by Richard Kelly. United States, 2006, 144 min.",
+   "sinopse_es": "Dirección de Richard Kelly. Estados Unidos, 2006, 144 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/southland-tales?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-34-34426",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -39958,6 +42459,43 @@
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-34336",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Tudo Sobre Lily Chou-Chou",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974743"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 22,80 (preço da plataforma)",
+   "preco_min": 22.8,
+   "preco_max": 22.8,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: All About Lily Chou-Chou. Direção de Shunji Iwai. Japão, 2001, 146 min.",
+   "sinopse_en": "Original title: All About Lily Chou-Chou. Directed by Shunji Iwai. Japan, 2001, 146 min.",
+   "sinopse_es": "Título original: All About Lily Chou-Chou. Dirección de Shunji Iwai. Japón, 2001, 146 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/tudo-sobre-lily-chou-chou?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-34-27810",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -46017,43 +48555,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Enfeitiçadas: Bem-Vindos A Hexe",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Kinoplex Shopping Leblon",
-   "endereco": "Av. Afrânio de Melo Franco 290",
-   "bairro": "Leblon",
-   "regiao": "Zona Sul",
-   "sessoes": [
-    {
-     "data": "2026-12-19",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972580"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 98,03 (preço da plataforma)",
-   "preco_min": 98.03,
-   "preco_max": 98.03,
-   "gratis": false,
-   "classificacao": "10 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Hexed. Direção de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
-   "sinopse_en": "Original title: Hexed. Directed by Josie Trinidad, Jason Hand, Fawn Veerasunthorn. United States, 2026, 103 min.",
-   "sinopse_es": "Título original: Hexed. Dirección de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-423-32983",
-   "faixa": "acima80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Nosso Lar 3 - Vida Eterna",
    "areas": [
     "Cinema"
@@ -46244,6 +48745,21 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87962574"
     },
     {
+     "data": "2026-12-18",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974185"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974192"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974197"
+    },
+    {
      "data": "2026-12-19",
      "hora": "12:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87972611"
@@ -46297,6 +48813,16 @@
      "data": "2026-12-19",
      "hora": "22:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87811113"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974191"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "23:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974198"
     },
     {
      "data": "2026-12-20",
@@ -51230,9 +53756,19 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87486649"
     },
     {
+     "data": "2026-12-18",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977493"
+    },
+    {
      "data": "2026-12-19",
      "hora": "20:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87486635"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977527"
     },
     {
      "data": "2026-12-20",
@@ -51240,9 +53776,19 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87486640"
     },
     {
+     "data": "2026-12-20",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977517"
+    },
+    {
      "data": "2026-12-21",
      "hora": "20:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87486645"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977497"
     },
     {
      "data": "2026-12-22",
@@ -51250,9 +53796,19 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87486624"
     },
     {
+     "data": "2026-12-22",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977542"
+    },
+    {
      "data": "2026-12-23",
      "hora": "20:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87486644"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977510"
     }
    ],
    "cartaz": null,
@@ -51288,93 +53844,33 @@
    "sessoes": [
     {
      "data": "2026-12-18",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951735"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951555"
-    },
-    {
-     "data": "2026-12-18",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951522"
+     "hora": "21:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977528"
     },
     {
      "data": "2026-12-19",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951727"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951561"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951486"
+     "hora": "21:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977548"
     },
     {
      "data": "2026-12-20",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951488"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951728"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951709"
+     "hora": "21:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977509"
     },
     {
      "data": "2026-12-21",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951564"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951489"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951753"
+     "hora": "21:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977511"
     },
     {
      "data": "2026-12-22",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951525"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951521"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951726"
+     "hora": "21:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977532"
     },
     {
      "data": "2026-12-23",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951577"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951732"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951733"
+     "hora": "21:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977541"
     }
    ],
    "cartaz": null,
@@ -51526,19 +54022,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87951740"
     },
     {
-     "data": "2026-12-18",
-     "hora": "21:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951716"
-    },
-    {
      "data": "2026-12-19",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87951719"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "21:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951705"
     },
     {
      "data": "2026-12-20",
@@ -51546,19 +54032,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87951717"
     },
     {
-     "data": "2026-12-20",
-     "hora": "21:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951713"
-    },
-    {
      "data": "2026-12-21",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87951734"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "21:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951739"
     },
     {
      "data": "2026-12-22",
@@ -51566,19 +54042,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87951743"
     },
     {
-     "data": "2026-12-22",
-     "hora": "21:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951479"
-    },
-    {
      "data": "2026-12-23",
      "hora": "16:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87951707"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "21:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951524"
     }
    ],
    "cartaz": null,
@@ -51598,68 +54064,6 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-433-30202",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
-   "titulo": "Verão Da Lata",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI Kinoplex Norte Shopping",
-   "endereco": "Av. Dom Helder Camara 5080",
-   "bairro": "Cachambi",
-   "regiao": "Zona Norte",
-   "sessoes": [
-    {
-     "data": "2026-12-18",
-     "hora": "12:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951741"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "12:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951711"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "12:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951729"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "12:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951706"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "12:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951751"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "12:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87951731"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
-   "preco_min": 29.64,
-   "preco_max": 50.16,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Santiago Dellape. Brasil, 2026, 85 min.",
-   "sinopse_en": "Directed by Santiago Dellape. Brazil, 2026, 85 min.",
-   "sinopse_es": "Dirección de Santiago Dellape. Brasil, 2026, 85 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-33717",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -51711,6 +54115,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977519"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87170654"
     },
@@ -51743,6 +54152,11 @@
      "data": "2026-12-18",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951712"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977513"
     },
     {
      "data": "2026-12-18",
@@ -51821,6 +54235,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977557"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87170673"
     },
@@ -51853,6 +54272,11 @@
      "data": "2026-12-19",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951777"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977495"
     },
     {
      "data": "2026-12-19",
@@ -51931,6 +54355,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977530"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87170748"
     },
@@ -51963,6 +54392,11 @@
      "data": "2026-12-20",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951782"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977500"
     },
     {
      "data": "2026-12-20",
@@ -52041,6 +54475,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977520"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87170700"
     },
@@ -52073,6 +54512,11 @@
      "data": "2026-12-21",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951750"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977558"
     },
     {
      "data": "2026-12-21",
@@ -52151,6 +54595,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977521"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87170653"
     },
@@ -52183,6 +54632,11 @@
      "data": "2026-12-22",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951775"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977522"
     },
     {
      "data": "2026-12-22",
@@ -52261,6 +54715,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977549"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87170731"
     },
@@ -52293,6 +54752,11 @@
      "data": "2026-12-23",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951610"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977518"
     },
     {
      "data": "2026-12-23",
@@ -52333,6 +54797,201 @@
      "data": "2026-12-23",
      "hora": "22:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87170710"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976565"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976467"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976464"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "21:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976448"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976580"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976474"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976713"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976446"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976451"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976462"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976472"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976466"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976709"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976608"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976706"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976485"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976455"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976507"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976479"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976468"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976704"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976504"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976471"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976567"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976596"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976566"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976684"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976481"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976584"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976475"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976465"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976589"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976478"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976503"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976581"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976688"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976577"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976583"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87976483"
     }
    ],
    "cartaz": null,
@@ -53358,6 +56017,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335814"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951680"
     },
@@ -53413,6 +56077,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335846"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "17:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87403288"
     },
@@ -53458,6 +56127,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335851"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87403266"
     },
@@ -53498,6 +56172,16 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "11:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977470"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977471"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "12:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87336147"
     },
@@ -53510,6 +56194,11 @@
      "data": "2026-12-19",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87336483"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335850"
     },
     {
      "data": "2026-12-19",
@@ -53568,6 +56257,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335852"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "17:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87403095"
     },
@@ -53613,6 +56307,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335820"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87403613"
     },
@@ -53653,6 +56352,16 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "11:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977467"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977468"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "12:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87336137"
     },
@@ -53665,6 +56374,11 @@
      "data": "2026-12-20",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87336437"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335824"
     },
     {
      "data": "2026-12-20",
@@ -53718,6 +56432,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335836"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "17:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87403617"
     },
@@ -53760,6 +56479,11 @@
      "data": "2026-12-20",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87336454"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335832"
     },
     {
      "data": "2026-12-20",
@@ -53818,6 +56542,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335833"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951699"
     },
@@ -53873,6 +56602,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335847"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "17:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87403263"
     },
@@ -53915,6 +56649,11 @@
      "data": "2026-12-21",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87336446"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335840"
     },
     {
      "data": "2026-12-21",
@@ -53973,6 +56712,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335839"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951805"
     },
@@ -54028,6 +56772,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335827"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "17:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87403632"
     },
@@ -54070,6 +56819,11 @@
      "data": "2026-12-22",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87336436"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335837"
     },
     {
      "data": "2026-12-22",
@@ -54128,6 +56882,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335843"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87951810"
     },
@@ -54183,6 +56942,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "16:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335844"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "17:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87403611"
     },
@@ -54225,6 +56989,11 @@
      "data": "2026-12-23",
      "hora": "19:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87336482"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87335853"
     },
     {
      "data": "2026-12-23",
@@ -54687,11 +57456,6 @@
     },
     {
      "data": "2026-12-19",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956832"
-    },
-    {
-     "data": "2026-12-19",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87956677"
     },
@@ -54737,11 +57501,6 @@
     },
     {
      "data": "2026-12-22",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956768"
-    },
-    {
-     "data": "2026-12-22",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87956664"
     },
@@ -54754,11 +57513,6 @@
      "data": "2026-12-22",
      "hora": "21:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87956737"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956789"
     },
     {
      "data": "2026-12-23",
@@ -55093,6 +57847,48 @@
    "status": "conferido"
   },
   {
+   "titulo": "Os Farofeiros 3",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "UCI Park Campo Grande",
+   "endereco": "Estrada do Monteiro 1200",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sessoes": [
+    {
+     "data": "2026-12-19",
+     "hora": "11:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974465"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974484"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 47,88 (preço da plataforma)",
+   "preco_min": 47.88,
+   "preco_max": 47.88,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Roberto Santucci. Brasil, 2026, 102 min.",
+   "sinopse_en": "Directed by Roberto Santucci. Brazil, 2026, 102 min.",
+   "sinopse_es": "Dirección de Roberto Santucci. Brasil, 2026, 102 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-1062-30202",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
    "titulo": "Verão Da Lata",
    "areas": [
     "Cinema"
@@ -55177,13 +57973,43 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974466"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247048"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246121"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87426044"
     },
     {
      "data": "2026-12-18",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974499"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "16:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87248461"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "17:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245816"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247037"
     },
     {
      "data": "2026-12-18",
@@ -55202,8 +58028,23 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245821"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245924"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "22:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87426046"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "11:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974311"
     },
     {
      "data": "2026-12-19",
@@ -55217,13 +58058,48 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974492"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245867"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247006"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87426026"
     },
     {
      "data": "2026-12-19",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974486"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "16:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87248451"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247040"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245934"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "19:05",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974247"
     },
     {
      "data": "2026-12-19",
@@ -55237,8 +58113,23 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246001"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246129"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "22:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87426047"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "11:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974314"
     },
     {
      "data": "2026-12-20",
@@ -55252,13 +58143,43 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974475"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245919"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246134"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87426039"
     },
     {
      "data": "2026-12-20",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974493"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "16:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87248468"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "17:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247050"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247055"
     },
     {
      "data": "2026-12-20",
@@ -55277,6 +58198,16 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246124"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245776"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "22:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87425981"
     },
@@ -55292,13 +58223,43 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974452"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246201"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246006"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87425992"
     },
     {
      "data": "2026-12-21",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974503"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "16:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87248464"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "17:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245826"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247045"
     },
     {
      "data": "2026-12-21",
@@ -55317,6 +58278,16 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246050"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245922"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "22:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87426045"
     },
@@ -55332,13 +58303,43 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974491"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246132"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245862"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87426037"
     },
     {
      "data": "2026-12-22",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974477"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "16:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87248467"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "17:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247010"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246133"
     },
     {
      "data": "2026-12-22",
@@ -55357,6 +58358,16 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246010"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245831"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "22:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87426029"
     },
@@ -55372,8 +58383,18 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974485"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87246015"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87247008"
     },
     {
      "data": "2026-12-23",
@@ -55382,8 +58403,23 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974476"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "16:35",
      "compra": "https://checkout.ingresso.com/?sessionId=87248466"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "17:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245936"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=87246119"
     },
     {
      "data": "2026-12-23",
@@ -55399,6 +58435,16 @@
      "data": "2026-12-23",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87248460"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245876"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "21:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87245874"
     },
     {
      "data": "2026-12-23",
@@ -55659,68 +58705,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Duna - Parte 2 (Relançamento)",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "UCI Park Jacarepagua",
-   "endereco": "Estrada de Jacarepagua 6069",
-   "bairro": "Jacarepaguá",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-18",
-     "hora": "22:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972272"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "22:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972249"
-    },
-    {
-     "data": "2026-12-20",
-     "hora": "22:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972257"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "22:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972262"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "22:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972248"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "22:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972250"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 57 a R$ 66,11 (preço da plataforma)",
-   "preco_min": 57.0,
-   "preco_max": 66.11,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Dune - Part Two. Direção de Denis Villeneuve. Estados Unidos, 2024, 176 min.",
-   "sinopse_en": "Original title: Dune - Part Two. Directed by Denis Villeneuve. United States, 2024, 176 min.",
-   "sinopse_es": "Título original: Dune - Part Two. Dirección de Denis Villeneuve. Estados Unidos, 2024, 176 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/duna-parte-2-relancamento?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-34468",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Duna - Parte 3",
    "areas": [
     "Cinema"
@@ -55738,11 +58722,6 @@
     },
     {
      "data": "2026-12-18",
-     "hora": "18:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950656"
-    },
-    {
-     "data": "2026-12-18",
      "hora": "21:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87950673"
     },
@@ -55750,11 +58729,6 @@
      "data": "2026-12-19",
      "hora": "15:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87950794"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "18:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950672"
     },
     {
      "data": "2026-12-19",
@@ -55768,11 +58742,6 @@
     },
     {
      "data": "2026-12-20",
-     "hora": "18:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950816"
-    },
-    {
-     "data": "2026-12-20",
      "hora": "21:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87950740"
     },
@@ -55780,11 +58749,6 @@
      "data": "2026-12-21",
      "hora": "15:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87950651"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "18:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950661"
     },
     {
      "data": "2026-12-21",
@@ -55798,11 +58762,6 @@
     },
     {
      "data": "2026-12-22",
-     "hora": "18:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950717"
-    },
-    {
-     "data": "2026-12-22",
      "hora": "21:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87950647"
     },
@@ -55810,11 +58769,6 @@
      "data": "2026-12-23",
      "hora": "15:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87950812"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "18:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950664"
     },
     {
      "data": "2026-12-23",
@@ -55855,23 +58809,23 @@
    "sessoes": [
     {
      "data": "2026-12-18",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972274"
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974498"
     },
     {
      "data": "2026-12-19",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972253"
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974502"
     },
     {
      "data": "2026-12-20",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972276"
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974442"
     },
     {
      "data": "2026-12-21",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972273"
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974438"
     },
     {
      "data": "2026-12-22",
@@ -55880,8 +58834,8 @@
     },
     {
      "data": "2026-12-23",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972270"
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974440"
     }
    ],
    "cartaz": null,
@@ -55921,19 +58875,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87950655"
     },
     {
-     "data": "2026-12-18",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950669"
-    },
-    {
      "data": "2026-12-19",
      "hora": "13:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87950643"
-    },
-    {
-     "data": "2026-12-19",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950775"
     },
     {
      "data": "2026-12-20",
@@ -55941,19 +58885,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87950668"
     },
     {
-     "data": "2026-12-20",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950657"
-    },
-    {
      "data": "2026-12-21",
      "hora": "13:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87950746"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950660"
     },
     {
      "data": "2026-12-22",
@@ -55961,19 +58895,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87950738"
     },
     {
-     "data": "2026-12-22",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950799"
-    },
-    {
      "data": "2026-12-23",
      "hora": "13:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87950813"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950714"
     }
    ],
    "cartaz": null,
@@ -56081,13 +59005,18 @@
    "sessoes": [
     {
      "data": "2026-12-18",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974645"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "13:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87950658"
     },
     {
-     "data": "2026-12-18",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972268"
+     "data": "2026-12-19",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974638"
     },
     {
      "data": "2026-12-19",
@@ -56095,9 +59024,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87950653"
     },
     {
-     "data": "2026-12-19",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972258"
+     "data": "2026-12-20",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974642"
     },
     {
      "data": "2026-12-20",
@@ -56105,9 +59034,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87950649"
     },
     {
-     "data": "2026-12-20",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972264"
+     "data": "2026-12-21",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974648"
     },
     {
      "data": "2026-12-21",
@@ -56115,9 +59044,9 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87950759"
     },
     {
-     "data": "2026-12-21",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972251"
+     "data": "2026-12-22",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974550"
     },
     {
      "data": "2026-12-22",
@@ -56131,13 +59060,13 @@
     },
     {
      "data": "2026-12-23",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87950766"
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974621"
     },
     {
      "data": "2026-12-23",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87972275"
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87950766"
     }
    ],
    "cartaz": null,
@@ -56188,6 +59117,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974434"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87410367"
     },
@@ -56208,6 +59142,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "18:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974672"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "18:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87972254"
     },
@@ -56218,6 +59157,11 @@
     },
     {
      "data": "2026-12-18",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974437"
+    },
+    {
+     "data": "2026-12-18",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87402593"
     },
@@ -56225,6 +59169,11 @@
      "data": "2026-12-18",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87403732"
+    },
+    {
+     "data": "2026-12-18",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974433"
     },
     {
      "data": "2026-12-18",
@@ -56248,6 +59197,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974454"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87410680"
     },
@@ -56268,6 +59222,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "18:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974533"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "18:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87972256"
     },
@@ -56278,6 +59237,11 @@
     },
     {
      "data": "2026-12-19",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974428"
+    },
+    {
+     "data": "2026-12-19",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87402599"
     },
@@ -56285,6 +59249,11 @@
      "data": "2026-12-19",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87403679"
+    },
+    {
+     "data": "2026-12-19",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974505"
     },
     {
      "data": "2026-12-19",
@@ -56308,6 +59277,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974441"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87410635"
     },
@@ -56328,6 +59302,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "18:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974629"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "18:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87972255"
     },
@@ -56338,6 +59317,11 @@
     },
     {
      "data": "2026-12-20",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974455"
+    },
+    {
+     "data": "2026-12-20",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87402632"
     },
@@ -56345,6 +59329,11 @@
      "data": "2026-12-20",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87403400"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974456"
     },
     {
      "data": "2026-12-20",
@@ -56368,6 +59357,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974439"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87410398"
     },
@@ -56388,6 +59382,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "18:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974570"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "18:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87972252"
     },
@@ -56398,6 +59397,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974500"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87402622"
     },
@@ -56405,6 +59409,11 @@
      "data": "2026-12-21",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87403756"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974430"
     },
     {
      "data": "2026-12-21",
@@ -56448,6 +59457,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "18:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974543"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "18:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87972263"
     },
@@ -56458,6 +59472,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974427"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87402630"
     },
@@ -56465,6 +59484,11 @@
      "data": "2026-12-22",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87403388"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974435"
     },
     {
      "data": "2026-12-22",
@@ -56488,6 +59512,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974444"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87410325"
     },
@@ -56508,6 +59537,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "18:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974534"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "18:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87972279"
     },
@@ -56518,6 +59552,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974457"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87402627"
     },
@@ -56525,6 +59564,11 @@
      "data": "2026-12-23",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87403757"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87974446"
     },
     {
      "data": "2026-12-23",
@@ -57916,6 +60960,294 @@
    "status": "conferido"
   },
   {
+   "titulo": "2 ou 3 coisas que eu sei dela",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: 2 ou 3 choses que je sais d’elle. Direção de Jean-Luc Godard. França/Itália, 1967, 87 min. Mostra: Homenagem a Marina Vlady.",
+   "sinopse_en": "Original title: 2 ou 3 choses que je sais d’elle. Directed by Jean-Luc Godard. France, Italy, 1967, 87 min. Series: Homenagem a Marina Vlady.",
+   "sinopse_es": "Título original: 2 ou 3 choses que je sais d’elle. Dirección de Jean-Luc Godard. Francia, Italia, 1967, 87 min. Ciclo: Homenagem a Marina Vlady.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-c3af2f9940",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A morte de Maria Malibran",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "18:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Der Tod der Maria Malibran. Direção de Werner Schroeter. Alemanha Ocidental, 1972, 104 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Der Tod der Maria Malibran. Directed by Werner Schroeter. Alemanha Ocidental, 1972, 104 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Der Tod der Maria Malibran. Dirección de Werner Schroeter. Alemanha Ocidental, 1972, 104 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-df74bc9a28",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A princesa de Clèves",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: La Princesse de Clèves. Direção de Jean Delannoy. França/Itália, 1961, 101 min. Mostra: Homenagem a Marina Vlady.",
+   "sinopse_en": "Original title: La Princesse de Clèves. Directed by Jean Delannoy. France, Italy, 1961, 101 min. Series: Homenagem a Marina Vlady.",
+   "sinopse_es": "Título original: La Princesse de Clèves. Dirección de Jean Delannoy. Francia, Italia, 1961, 101 min. Ciclo: Homenagem a Marina Vlady.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-f585c30097",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A sua imagem na minha caixa de correio + Lança-Foguete",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 2 filmes: A sua imagem na minha caixa de correio (Silvino Mendonça, 2024, 17 min); Lança-Foguete (Will Oliveira, 16 min). Mostra: Sessão acessível – Panorama aberto.",
+   "sinopse_en": "A programme of 2 films: A sua imagem na minha caixa de correio (Silvino Mendonça, 2024, 17 min); Lança-Foguete (Will Oliveira, 16 min). Series: Sessão acessível – Panorama aberto.",
+   "sinopse_es": "Sesión con 2 películas: A sua imagem na minha caixa de correio (Silvino Mendonça, 2024, 17 min); Lança-Foguete (Will Oliveira, 16 min). Ciclo: Sessão acessível – Panorama aberto.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-005ef809da",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A trilha da lâmina quebrada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Duan chang jian. Direção de Chang Cheh. Hong Kong, 1967, 104 min. Mostra: Gêneros ao redor do mundo.",
+   "sinopse_en": "Original title: Duan chang jian. Directed by Chang Cheh. Hong Kong, 1967, 104 min. Series: Gêneros ao redor do mundo.",
+   "sinopse_es": "Título original: Duan chang jian. Dirección de Chang Cheh. Hong Kong, 1967, 104 min. Ciclo: Gêneros ao redor do mundo.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-80e1d5f891",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Anatomia de uma relação",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Anatomie d’un rapport. Direção de Luc Moullet e Antonietta Pizzorno. França, 1976, 82 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Anatomie d’un rapport. Directed by Luc Moullet e Antonietta Pizzorno. France, 1976, 82 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Anatomie d’un rapport. Dirección de Luc Moullet e Antonietta Pizzorno. Francia, 1976, 82 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-655aee4fc9",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Avanti! Amantes à italiana",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Avanti!. Direção de Billy Wilder. EUA/Itália, 1972, 144 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Avanti!. Directed by Billy Wilder. United States, Italy, 1972, 144 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Avanti!. Dirección de Billy Wilder. Estados Unidos, Italia, 1972, 144 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-a79f23b0df",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Bandidos em Orgosolo",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Banditi a Orgosolo. Direção de Vittorio De Seta. Itália, 1961, 95 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Banditi a Orgosolo. Directed by Vittorio De Seta. Italy, 1961, 95 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Banditi a Orgosolo. Dirección de Vittorio De Seta. Italia, 1961, 95 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-36c102e9c5",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
    "titulo": "Boxe por amor",
    "areas": [
     "Cinema"
@@ -57988,6 +61320,114 @@
    "status": "conferido"
   },
   {
+   "titulo": "Como conquistar as mulheres",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Alfie. Direção de Lewis Gilbert. Reino Unido, 1966, 114 min. Mostra: Homenagem a Michael Caine.",
+   "sinopse_en": "Original title: Alfie. Directed by Lewis Gilbert. United Kingdom, 1966, 114 min. Series: Homenagem a Michael Caine.",
+   "sinopse_es": "Título original: Alfie. Dirección de Lewis Gilbert. Reino Unido, 1966, 114 min. Ciclo: Homenagem a Michael Caine.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-fa0f3722bd",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Contos da lua vaga",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Ugetsu monogatari. Direção de Kenji Mizoguchi. Japão, 1953, 96 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Ugetsu monogatari. Directed by Kenji Mizoguchi. Japan, 1953, 96 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Ugetsu monogatari. Dirección de Kenji Mizoguchi. Japón, 1953, 96 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-4ade2eca8e",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Cruzada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "14:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Kingdom of Heaven. Direção de Ridley Scott. Reino Unido/Alemanha/Espanha/Marrocos/EUA/Itália/França, 2005, 144 min. Mostra: Cineclube Odeon-CineHistória. Debate com Jonathas Ribeiro dos Santos Campos de Oliveira (História/Estácio de Sá).",
+   "sinopse_en": "Original title: Kingdom of Heaven. Directed by Ridley Scott. United Kingdom, Germany, Spain, Marrocos, United States, Italy, France, 2005, 144 min. Series: Cineclube Odeon-CineHistória.",
+   "sinopse_es": "Título original: Kingdom of Heaven. Dirección de Ridley Scott. Reino Unido, Alemania, España, Marrocos, Estados Unidos, Italia, Francia, 2005, 144 min. Ciclo: Cineclube Odeon-CineHistória.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-bf4caf2f96",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
    "titulo": "Custom",
    "areas": [
     "Cinema"
@@ -58024,7 +61464,7 @@
    "status": "conferido"
   },
   {
-   "titulo": "Fúria estilhaçada",
+   "titulo": "Eles vivem",
    "areas": [
     "Cinema"
    ],
@@ -58035,8 +61475,44 @@
    "regiao": "Centro",
    "sessoes": [
     {
-     "data": "2026-12-20",
-     "hora": "16:10"
+     "data": "2027-01-20",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: They Live. Direção de John Carpenter. EUA, 1988, 94 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: They Live. Directed by John Carpenter. United States, 1988, 94 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: They Live. Dirección de John Carpenter. Estados Unidos, 1988, 94 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-39245aa438",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Esconde-esconde + Picumã + Procuro teu auxílio para enterrar um homem",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "15:00"
     }
    ],
    "cartaz": null,
@@ -58047,15 +61523,411 @@
    "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "sinopse": "Título original: Broken Rage. Direção de Takeshi Kitano. Japão, 2024, 62 min. Mostra: Inéditos contemporâneos.",
-   "sinopse_en": "Original title: Broken Rage. Directed by Takeshi Kitano. Japan, 2024, 62 min. Series: Inéditos contemporâneos.",
-   "sinopse_es": "Título original: Broken Rage. Dirección de Takeshi Kitano. Japón, 2024, 62 min. Ciclo: Inéditos contemporâneos.",
+   "sinopse": "Sessão com 3 filmes: Esconde-esconde (Vitória Vasconcellos, 2024, 9 min); Picumã (Sladká Meduza, 2025, 19 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Mostra: Panorama Aberto Acessível.",
+   "sinopse_en": "A programme of 3 films: Esconde-esconde (Vitória Vasconcellos, 2024, 9 min); Picumã (Sladká Meduza, 2025, 19 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Series: Panorama Aberto Acessível.",
+   "sinopse_es": "Sesión con 3 películas: Esconde-esconde (Vitória Vasconcellos, 2024, 9 min); Picumã (Sladká Meduza, 2025, 19 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Ciclo: Panorama Aberto Acessível.",
    "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
    "link": "https://mam.rio/cinemateca/agenda/este-mes/",
    "link_espaco": "https://mam.rio/cinemateca/",
    "mostra_link": "",
    "origem": "grade da casa",
-   "id": "grade-2fc448b4b0",
+   "id": "grade-6edb7a31b6",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Golpe de misericórdia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Colorado Territory. Direção de Raoul Walsh. EUA, 1949, 94 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Colorado Territory. Directed by Raoul Walsh. United States, 1949, 94 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Colorado Territory. Dirección de Raoul Walsh. Estados Unidos, 1949, 94 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-21326c54a2",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Jamary + Cilene e o mar + Procuro teu auxílio para enterrar um homem",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 3 filmes: Jamary (Begê Muniz, 2021, 18 min); Cilene e o mar (Giulia Boccaletti, 2025, 18 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Mostra: Sessão acessível – Panorama aberto.",
+   "sinopse_en": "A programme of 3 films: Jamary (Begê Muniz, 2021, 18 min); Cilene e o mar (Giulia Boccaletti, 2025, 18 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Series: Sessão acessível – Panorama aberto.",
+   "sinopse_es": "Sesión con 3 películas: Jamary (Begê Muniz, 2021, 18 min); Cilene e o mar (Giulia Boccaletti, 2025, 18 min); Procuro teu auxílio para enterrar um homem (Anderson Bardot, 2023, 20 min). Ciclo: Sessão acessível – Panorama aberto.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-5da61103a9",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Jurado nº2",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Juror #2. Direção de Clint Eastwood. EUA, 2024, 114 min. Mostra: Inéditos contemporâneos.",
+   "sinopse_en": "Original title: Juror #2. Directed by Clint Eastwood. United States, 2024, 114 min. Series: Inéditos contemporâneos.",
+   "sinopse_es": "Título original: Juror #2. Dirección de Clint Eastwood. Estados Unidos, 2024, 114 min. Ciclo: Inéditos contemporâneos.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-ee7a986b84",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Juventude em marcha",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-21",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Pedro Costa. Portugal/França/Suíça, 2006, 156 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Directed by Pedro Costa. Portugal, France, Switzerland, 2006, 156 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Dirección de Pedro Costa. Portugal, Francia, Suiza, 2006, 156 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-8447763e0d",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Maria Vitoria",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-26",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mário Patrocinio. Portugal, 2025, 113 min. Mostra: Portugal contemporâneo.",
+   "sinopse_en": "Directed by Mário Patrocinio. Portugal, 2025, 113 min. Series: Portugal contemporâneo.",
+   "sinopse_es": "Dirección de Mário Patrocinio. Portugal, 2025, 113 min. Ciclo: Portugal contemporâneo.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-5ab0fabc60",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Mestras + O mundo de Arlindo",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-12",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 2 filmes: Mestras (Aíla e Roberta Carvalho, 2024, 54 min); O mundo de Arlindo (André Bonatte e Lourenço Marques, 2022, 37 min). Mostra: VI Mostra de Cinema Petrobras CasaBloco. Debate com André Bonatte, Lourenço Marques, Laissa Lima e Manu da Cuíca (a confirmar).",
+   "sinopse_en": "A programme of 2 films: Mestras (Aíla e Roberta Carvalho, 2024, 54 min); O mundo de Arlindo (André Bonatte e Lourenço Marques, 2022, 37 min). Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Sesión con 2 películas: Mestras (Aíla e Roberta Carvalho, 2024, 54 min); O mundo de Arlindo (André Bonatte e Lourenço Marques, 2022, 37 min). Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-ff4d8b786c",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Moacyr Luz, o embaixador dessa cidade",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Tarsilla Alves. Brasil, 2024, 95 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco. Conversa com Moacyr Luz, Pedro Gui e Tarsilla Alves.",
+   "sinopse_en": "Directed by Tarsilla Alves. Brazil, 2024, 95 min. Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Dirección de Tarsilla Alves. Brasil, 2024, 95 min. Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-b312aae1b7",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Morte em Veneza",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Morte a Venezia. Direção de Luchino Visconti. Itália/França, 1971, 130 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Morte a Venezia. Directed by Luchino Visconti. Italy, France, 1971, 130 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Morte a Venezia. Dirección de Luchino Visconti. Italia, Francia, 1971, 130 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-1eb69d87f6",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Noli me tangere",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Ghassan Salhab. Líbano, 2026, 72 min. Mostra: Sessão Babel.",
+   "sinopse_en": "Directed by Ghassan Salhab. Líbano, 2026, 72 min. Series: Sessão Babel.",
+   "sinopse_es": "Dirección de Ghassan Salhab. Líbano, 2026, 72 min. Ciclo: Sessão Babel.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-d7eb616fcb",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "O ano em que o frevo não foi pra rua",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Mariana Soares e Bruno Mazzoco. Brasil, 2024, 71 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_en": "Directed by Mariana Soares e Bruno Mazzoco. Brazil, 2024, 71 min. Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Dirección de Mariana Soares e Bruno Mazzoco. Brasil, 2024, 71 min. Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-f151a1ee82",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "O carnaval é de Pelé + Memória das águas",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 2 filmes: O carnaval é de Pelé (Daniele Leite e Lucas Santos, 2024, 20 min); Memória das águas (Catu Rizo, 2025, 23 min). Mostra: Sessão acessível – Panorama aberto.",
+   "sinopse_en": "A programme of 2 films: O carnaval é de Pelé (Daniele Leite e Lucas Santos, 2024, 20 min); Memória das águas (Catu Rizo, 2025, 23 min). Series: Sessão acessível – Panorama aberto.",
+   "sinopse_es": "Sesión con 2 películas: O carnaval é de Pelé (Daniele Leite e Lucas Santos, 2024, 20 min); Memória das águas (Catu Rizo, 2025, 23 min). Ciclo: Sessão acessível – Panorama aberto.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-ac25903a47",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -58096,6 +61968,42 @@
    "status": "conferido"
   },
   {
+   "titulo": "O mensageiro do diabo",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "18:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Night of the Hunter. Direção de Charles Laughton. EUA, 1955, 92 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: The Night of the Hunter. Directed by Charles Laughton. United States, 1955, 92 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: The Night of the Hunter. Dirección de Charles Laughton. Estados Unidos, 1955, 92 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-64ddc7549f",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
    "titulo": "Os náufragos da Ilha da Tartaruga",
    "areas": [
     "Cinema"
@@ -58128,6 +62036,474 @@
    "mostra_link": "",
    "origem": "grade da casa",
    "id": "grade-2d4dec3c6c",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Os portugueses do Soho – uma história que mudou a geografia",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-19",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Ana Ventura Miranda. Portugal, 2016, 50 min. Mostra: Portugal contemporâneo.",
+   "sinopse_en": "Directed by Ana Ventura Miranda. Portugal, 2016, 50 min. Series: Portugal contemporâneo.",
+   "sinopse_es": "Dirección de Ana Ventura Miranda. Portugal, 2016, 50 min. Ciclo: Portugal contemporâneo.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-26658b9e9d",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Os pássaros",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "16:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Birds. Direção de Alfred Hitchcock. EUA, 1963, 115 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: The Birds. Directed by Alfred Hitchcock. United States, 1963, 115 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: The Birds. Dirección de Alfred Hitchcock. Estados Unidos, 1963, 115 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-eda49d38d9",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Parintins – Jungle Magic",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Simon Brook. Brasil, 2006, 71 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco. Conversa com Luciana Boal Marinho.",
+   "sinopse_en": "Directed by Simon Brook. Brazil, 2006, 71 min. Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Dirección de Simon Brook. Brasil, 2006, 71 min. Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-cda8840396",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Playtime – Tempo de diversão",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Playtime. Direção de Jacques Tati. França/Itália, 1967, 124 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Playtime. Directed by Jacques Tati. France, Italy, 1967, 124 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Playtime. Dirección de Jacques Tati. Francia, Italia, 1967, 124 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-cf9386fc54",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Quando a mulher sobe a escada",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Onna ga kaidan wo agaru toki. Direção de Mikio Naruse. Japão, 1960, 111 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Onna ga kaidan wo agaru toki. Directed by Mikio Naruse. Japan, 1960, 111 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Onna ga kaidan wo agaru toki. Dirección de Mikio Naruse. Japón, 1960, 111 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-baa911fe04",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Sou carnaval de São Salvador",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Marcio Cavalcante. Brasil, 2019, 112 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_en": "Directed by Marcio Cavalcante. Brazil, 2019, 112 min. Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Dirección de Marcio Cavalcante. Brasil, 2019, 112 min. Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-e003ee858f",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Sétimo Céu",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-24",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: 7th Heaven. Direção de Frank Borzage. EUA, 1927, 110 min. Mostra: Aconteceu 100 anos atrás.",
+   "sinopse_en": "Original title: 7th Heaven. Directed by Frank Borzage. United States, 1927, 110 min. Series: Aconteceu 100 anos atrás.",
+   "sinopse_es": "Título original: 7th Heaven. Dirección de Frank Borzage. Estados Unidos, 1927, 110 min. Ciclo: Aconteceu 100 anos atrás.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-1c26a67531",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Terra",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "16:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Zemlya. Direção de Aleksandr Dovjenko. União Soviética, 1930, 75 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Zemlya. Directed by Aleksandr Dovjenko. União Soviética, 1930, 75 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Zemlya. Dirección de Aleksandr Dovjenko. União Soviética, 1930, 75 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-ba4121aee2",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Uma mulher livre",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "16:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Una donna libera. Direção de Vittorio Cottafavi. Itália/França, 1954, 93 min. Mostra: Gêneros ao redor do mundo.",
+   "sinopse_en": "Original title: Una donna libera. Directed by Vittorio Cottafavi. Italy, France, 1954, 93 min. Series: Gêneros ao redor do mundo.",
+   "sinopse_es": "Título original: Una donna libera. Dirección de Vittorio Cottafavi. Italia, Francia, 1954, 93 min. Ciclo: Gêneros ao redor do mundo.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-f375f38ac8",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Vida e nada mais (E a vida continua)",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "18:20"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Zendegi va digar hich. Direção de Abbas Kiarostami. Irã, 1992, 95 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Zendegi va digar hich. Directed by Abbas Kiarostami. Iran, 1992, 95 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Zendegi va digar hich. Dirección de Abbas Kiarostami. Irán, 1992, 95 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-2343430eb9",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Vive l’amour",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Ai qing wan sui. Direção de Tsai Ming-Liang. Taiwan, 1994, 118 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Ai qing wan sui. Directed by Tsai Ming-Liang. Taiwan, 1994, 118 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Ai qing wan sui. Dirección de Tsai Ming-Liang. Taiwan, 1994, 118 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-0d381f77d0",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Vozes em mutirão – Uma história do Balanço Ético Global",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Leonardo Menezes e Eduardo Carvalho. Brasil, 2026, 82 min. Sessão especial. Conversa com os diretores e com Ana Toni (a confirmar).",
+   "sinopse_en": "Directed by Leonardo Menezes e Eduardo Carvalho. Brazil, 2026, 82 min. Special screening.",
+   "sinopse_es": "Dirección de Leonardo Menezes e Eduardo Carvalho. Brasil, 2026, 82 min. Sesión especial.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-e835001223",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Wanda",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-31",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Barbara Loden. EUA, 1970, 102 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Directed by Barbara Loden. United States, 1970, 102 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Dirección de Barbara Loden. Estados Unidos, 1970, 102 min. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-be734d3b53",
    "faixa": "nao_informado",
    "status": "conferido"
   }
