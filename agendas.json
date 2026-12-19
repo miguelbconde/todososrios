@@ -1,0 +1,75 @@
+{
+ "feito_em": "2026-12-19T10:52:12Z",
+ "sesc": {
+  "paginas": 61,
+  "eventos_no_rio_em_cartaz": 1,
+  "eventos_no_rio_ja_encerrados": 288,
+  "linhas": 1,
+  "fora": {
+   "já passou": 32
+  },
+  "falhas": []
+ },
+ "arte_que_acontece": {
+  "exposicoes_no_rio": 0,
+  "falhas": [
+   "página 1 (código 403)"
+  ]
+ },
+ "concerto": {
+  "dias_lidos": 63,
+  "dias_com_rio": 8,
+  "apresentacoes_no_rio": 18,
+  "falhas": []
+ },
+ "riotur": {
+  "paginas_no_site": 0,
+  "paginas_do_ultimo_ano": 0,
+  "baixadas_hoje": 0,
+  "adiadas_para_a_proxima_ronda": 0,
+  "sem_data_no_texto": 0,
+  "eventos_na_janela": 0,
+  "provavelmente_fora": 0,
+  "falhas": [
+   "índice do site sem os mapas do calendário (código 200)"
+  ]
+ },
+ "riotur_carnaval": {
+  "falhas": [
+   "mapa do editorial indisponível (código 404)"
+  ]
+ },
+ "bilheteria_digital": {
+  "eventos_no_rj": 49,
+  "na_cidade_do_rio": 37,
+  "lidos": 37,
+  "falhas": []
+ },
+ "allevents": {
+  "eventos_lidos": 135,
+  "na_janela": 64,
+  "provavelmente_fora": 10,
+  "ja_lidos_pela_fever": 16,
+  "fora_da_cidade": 1,
+  "falhas": []
+ },
+ "visitrio": {
+  "materias_lidas": 40,
+  "com_datas_a_frente": 11,
+  "falhas": []
+ },
+ "tasendo": {
+  "eventos": 817,
+  "falhas": [],
+  "detalhes_lidos": 35,
+  "segundos": 106
+ },
+ "diariodorio": {
+  "materias_lidas": 0,
+  "com_datas_a_frente": 0,
+  "falhas": [
+   "https://diariodorio.com/agenda/feed/ (código 403)",
+   "https://diariodorio.com/feed/ (código 403)"
+  ]
+ }
+}
