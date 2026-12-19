@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-12-18T08:36-03:00",
+ "feito_em": "2026-12-19T08:07-03:00",
  "mostras_cobertas": [
   {
    "titulo": "Magic Meryl",
@@ -1240,7 +1240,7 @@
    "sessoes": [
     {
      "data": "2027-01-22",
-     "hora": "18:30"
+     "hora": "16:30"
     }
    ],
    "cartaz": null,
@@ -1258,7 +1258,7 @@
    "link": "https://mam.rio/cinemateca/agenda/este-mes/",
    "link_espaco": "https://mam.rio/cinemateca/",
    "mostra_link": "",
-   "trecho_fonte": "SEX 22 JAN . 18h30 — Homenagem a Marina Vlady. A princesa de Clèves (La Princesse de Clèves), de Jean Delannoy. França/Itália, 1961. Com Marina Vlady, Jean Marais, Jean-François Poron. 101’. Em DCP. Legendas em português. Classificação indicativa livre.",
+   "trecho_fonte": "SEX 22 JAN . 16h30 — Homenagem a Marina Vlady. A princesa de Clèves (La Princesse de Clèves), de Jean Delannoy. França/Itália, 1961. Com Marina Vlady, Jean Marais, Jean-François Poron. 101’. Em DCP. Legendas em português. Classificação indicativa livre.",
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-f585c30097"
@@ -1480,42 +1480,6 @@
    "id": "grade-c5164df363"
   },
   {
-   "titulo": "Cine Magma: 6 filmes",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
-   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [
-    {
-     "data": "2026-12-18",
-     "hora": "18:30"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "a confirmar",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Sessão com 6 filmes: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Mostra: Cine Magma. Conversa com Hermano Callou, Lucas Honorato e Maria Bogado.",
-   "sinopse_en": "A programme of 6 films: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Series: Cine Magma.",
-   "sinopse_es": "Sesión con 6 películas: Cena de origem (Mayana Redin, 2022, 10 min); Astronauta Cosmonauta (Mayana Redin, 2023, 17 min); Não é difícil para um investigador da natureza simular seus fenômenos (Letícia Ramos, 2018, 7 min); Grão (Letícia Ramos, 2007, 7 min); Zona abissal (Darks Miranda, 2020, 13 min); Uma noite perigosa na ilha de Vulcano (Darks Miranda, 2022, 40 min). Ciclo: Cine Magma.",
-   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
-   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
-   "link_espaco": "https://mam.rio/cinemateca/",
-   "mostra_link": "",
-   "trecho_fonte": "SEX 18 DEZ . 18h30 — Cine Magma. Cena de origem , de Mayana Redin. Brasil, 2022. Experimental. 10’. + Astronauta Cosmonauta , de Mayana Redin. Brasil, 2023. Experimental. 17’. + Não é difícil para um investigador da natureza simular seus fenômenos , de Letícia Ramos. Brasil, 2018. Experimental. 7’. + Grão , de Letícia Ramos. Brasil, 2007. Experimental. 7’. + Zona abissal , de Darks Miranda. Brasil, 2020. Experimental. 13′. + Uma noite perigosa na ilha de Vulcano , de Darks Miranda. Brasil, 2022. Experimental. 40’. Em DCP Classificação indicativa livre. + conversa com Hermano Callou, Lucas Honorato e Maria Bogado.",
-   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
-   "origem": "grade da casa",
-   "id": "grade-34e6a19ca5"
-  },
-  {
    "titulo": "Como conquistar as mulheres",
    "areas": [
     "Cinema"
@@ -1730,6 +1694,42 @@
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-6edb7a31b6"
+  },
+  {
+   "titulo": "Fogo contra fogo",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "18:30"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Heat. Direção de Michael Mann. EUA, 1995. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Heat. Directed by Michael Mann. United States, 1995. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Heat. Dirección de Michael Mann. Estados Unidos, 1995. Ciclo: Janeiro incontornável.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "SEX 22 JAN . 18h30 — Janeiro incontornável. Fogo contra fogo (Heat), de Michael Mann. EUA, 1995. Com Al Pacino, Robert De Niro, Val Kilmer. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-f6cdea8fa8"
   },
   {
    "titulo": "Golpe de misericórdia",
@@ -1968,7 +1968,7 @@
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
    "sinopse": "Direção de Tarsilla Alves. Brasil, 2024, 95 min. Mostra: VI Mostra de Cinema Petrobras CasaBloco. Conversa com Moacyr Luz, Pedro Gui e Tarsilla Alves.",
@@ -1978,7 +1978,7 @@
    "link": "https://mam.rio/cinemateca/agenda/este-mes/",
    "link_espaco": "https://mam.rio/cinemateca/",
    "mostra_link": "",
-   "trecho_fonte": "QUA 13 JAN . 18h — VI Mostra de Cinema Petrobras CasaBloco. Moacyr Luz, o embaixador dessa cidade , de Tarsilla Alves. Brasil, 2024. Documentário. 95′. Legendas em inglês. Em DCP. + conversa com Moacyr Luz, Pedro Gui e Tarsilla Alves.",
+   "trecho_fonte": "QUA 13 JAN . 18h — VI Mostra de Cinema Petrobras CasaBloco. Moacyr Luz, o embaixador dessa cidade , de Tarsilla Alves. Brasil, 2024. Documentário. 95′. Legendas em inglês. Em DCP. Classificação indicativa livre + conversa com Moacyr Luz, Pedro Gui e Tarsilla Alves.",
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-b312aae1b7"

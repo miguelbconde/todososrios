@@ -1,37 +1,9 @@
 {
- "atualizado_em": "2026-12-18T08:36-03:00",
+ "atualizado_em": "2026-12-19T08:07-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-18",
-   "hora": "20:00",
-   "titulo": "Lenine",
-   "local": "Brava Arena Jockey",
-   "bairro": "Gávea",
-   "porque": "Lenine in a Friday show at Brava Arena, at the Jockey Club.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-0267941c28&dia=2026-12-18"
-  },
-  {
-   "data": "2026-12-18",
-   "hora": "20:00",
-   "titulo": "Murilo Couto – Novo Show",
-   "local": "Teatro Bangu Shopping",
-   "bairro": "Bangu",
-   "porque": "Murilo Couto tries out new material for his next stand-up special in Bangu.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-6d88fb718b&dia=2026-12-18"
-  },
   {
    "data": "2026-12-19",
    "hora": "13:00",
@@ -539,6 +511,49 @@
     "Festas & Feiras"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-2e3d620019&dia=2026-12-31"
+  },
+  {
+   "data": "2027-01-01",
+   "hora": "15:00",
+   "titulo": "Abrindo Caminhos: Terreiro de Crioulo no Renascença",
+   "local": "Renascença Clube",
+   "bairro": "Andaraí",
+   "porque": "Low-priced, in Andaraí.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2e7d7d7aa9&dia=2027-01-01"
+  },
+  {
+   "data": "2027-01-01",
+   "hora": "18:00",
+   "titulo": "Forró da Praça",
+   "local": "Praça São Salvador",
+   "bairro": "Laranjeiras",
+   "porque": "Free, in Laranjeiras.",
+   "gratis": true,
+   "na_rua": true,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-75a18cd8c7&dia=2027-01-01"
+  },
+  {
+   "data": "2027-01-01",
+   "hora": "19:00",
+   "titulo": "Festival de Verão do Rio: Festa RARO",
+   "local": "Museu do Amanhã",
+   "bairro": "Centro",
+   "porque": "In Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-b72825cc62&dia=2027-01-01"
   }
  ]
 }
