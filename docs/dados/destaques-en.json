@@ -1,52 +1,9 @@
 {
- "atualizado_em": "2026-12-19T08:07-03:00",
+ "atualizado_em": "2026-12-20T08:14-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-19",
-   "hora": "13:00",
-   "titulo": "Feira das Yabás",
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "bairro": "Centro",
-   "porque": "Marquinhos de Oswaldo Cruz's samba circle with João Bosco and Grupo Arruda, free and outdoors downtown.",
-   "gratis": true,
-   "na_rua": true,
-   "areas": [
-    "Festas & Feiras",
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-6eef315109&dia=2026-12-19"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "22:00",
-   "titulo": "Di Ferrero e Thiago Castanho & Marcão Britto: Charlie Brown Jr. Acústico",
-   "local": "Qualistage",
-   "bairro": "Barra da Tijuca",
-   "porque": "A double bill in Barra: Charlie Brown Jr. unplugged and Di Ferrero with NX Zero classics.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2c504191d5&dia=2026-12-19"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "22:00",
-   "titulo": "Noites de Verão: Delacruz, Pagode do Adame e DJ Saddam",
-   "local": "Morro da Urca (Parque Bondinho Pão de Açúcar)",
-   "bairro": "Urca",
-   "porque": "Delacruz and Pagode do Adame atop Morro da Urca on a summer night.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-9ffbd2d5c8&dia=2026-12-19"
-  },
   {
    "data": "2026-12-20",
    "hora": "12:00",
@@ -554,6 +511,49 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-b72825cc62&dia=2027-01-01"
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "16:00",
+   "titulo": "Terreiro de Crioulo convida Paulinho Mocidade",
+   "local": "Quintal do Terreiro",
+   "bairro": "Realengo",
+   "porque": "Low-priced, in Realengo.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-663bd30b9c&dia=2027-01-02"
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "16:00",
+   "titulo": "Abram Alas! Mangueira, Mocidade e puxadores do samba",
+   "local": "Quintal da Lapa",
+   "bairro": "Lapa",
+   "porque": "Low-priced, in Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-123c0d86df&dia=2027-01-02"
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "19:30",
+   "titulo": "Deixa Clarear, musical sobre Clara Nunes",
+   "local": "Teatro Rival Petrobras",
+   "bairro": "Cinelândia",
+   "porque": "In Cinelândia.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-a9adb52cda&dia=2027-01-02"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-12-19T08:07-03:00",
+ "feito_em": "2026-12-20T08:14-03:00",
  "mostras_cobertas": [
   {
    "titulo": "Magic Meryl",
@@ -1444,42 +1444,6 @@
    "id": "grade-36c102e9c5"
   },
   {
-   "titulo": "Boxe por amor",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
-   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [
-    {
-     "data": "2026-12-19",
-     "hora": "15:50"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "a confirmar",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Battling Butler. Direção de Buster Keaton. EUA, 1926, 77 min. Mostra: Aconteceu 100 anos atrás.",
-   "sinopse_en": "Original title: Battling Butler. Directed by Buster Keaton. United States, 1926, 77 min. Series: Aconteceu 100 anos atrás.",
-   "sinopse_es": "Título original: Battling Butler. Dirección de Buster Keaton. Estados Unidos, 1926, 77 min. Ciclo: Aconteceu 100 anos atrás.",
-   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
-   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
-   "link_espaco": "https://mam.rio/cinemateca/",
-   "mostra_link": "",
-   "trecho_fonte": "SÁB 19 DEZ . 15h50 — Aconteceu 100 anos atrás. Boxe por amor (Battling Butler), de Buster Keaton. EUA, 1926. Com Buster Keaton, Snitz Edwards, Sally O’Neill. 77’. Em DCP. Legendas em português. Classificação indicativa livre.",
-   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
-   "origem": "grade da casa",
-   "id": "grade-c5164df363"
-  },
-  {
    "titulo": "Como conquistar as mulheres",
    "areas": [
     "Cinema"
@@ -1586,42 +1550,6 @@
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-bf4caf2f96"
-  },
-  {
-   "titulo": "Custom",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
-   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [
-    {
-     "data": "2026-12-19",
-     "hora": "20:15"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "a confirmar",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Direção de Tiago Teixeira. Reino Unido, 2024, 76 min. Sessão especial. Sessão com presença do diretor.",
-   "sinopse_en": "Directed by Tiago Teixeira. United Kingdom, 2024, 76 min. Special screening.",
-   "sinopse_es": "Dirección de Tiago Teixeira. Reino Unido, 2024, 76 min. Sesión especial.",
-   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
-   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
-   "link_espaco": "https://mam.rio/cinemateca/",
-   "mostra_link": "",
-   "trecho_fonte": "SÁB 19 DEZ . 20h15 — Sessão especial. Custom , de Tiago Teixeira. Reino Unido, 2024. Com Abigail Hardingham, Rowan Polonski, Brad Moore. 76′. Em DCP. Legendas em português. Classificação indicativa 16 anos. Sessão com presença do diretor.",
-   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
-   "origem": "grade da casa",
-   "id": "grade-c611c6cd69"
   },
   {
    "titulo": "Eles vivem",
@@ -2198,42 +2126,6 @@
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-64ddc7549f"
-  },
-  {
-   "titulo": "Os náufragos da Ilha da Tartaruga",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
-   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [
-    {
-     "data": "2026-12-19",
-     "hora": "17:30"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "a confirmar",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Les Naufragés de l’île de la Tortue. Direção de Jacques Rozier. França, 1976, 145 min. Mostra: Centenário Jacques Rozier.",
-   "sinopse_en": "Original title: Les Naufragés de l’île de la Tortue. Directed by Jacques Rozier. France, 1976, 145 min. Series: Centenário Jacques Rozier.",
-   "sinopse_es": "Título original: Les Naufragés de l’île de la Tortue. Dirección de Jacques Rozier. Francia, 1976, 145 min. Ciclo: Centenário Jacques Rozier.",
-   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
-   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
-   "link_espaco": "https://mam.rio/cinemateca/",
-   "mostra_link": "",
-   "trecho_fonte": "SÁB 19 DEZ . 17h30 — Centenário Jacques Rozier. Os náufragos da Ilha da Tartaruga (Les Naufragés de l’île de la Tortue), de Jacques Rozier. França, 1976. Com Pierre Richard, Jacques Villeret, Maurice Risch, Naná Vasconcelos. 145’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
-   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
-   "origem": "grade da casa",
-   "id": "grade-2d4dec3c6c"
   },
   {
    "titulo": "Os portugueses do Soho – uma história que mudou a geografia",

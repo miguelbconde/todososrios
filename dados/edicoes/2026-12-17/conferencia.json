@@ -105,14 +105,6 @@
    "id": "f-870b74aa68"
   },
   {
-   "titulo": "Andrezão do Cacique",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
-   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
-   "id": "f-25e6d54419"
-  },
-  {
    "id": "f-dfa1349655",
    "titulo": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho",
    "campo": "sinopse",
@@ -127,14 +119,6 @@
    "veredito": "diverge",
    "detalhe": "As apresentações são mensais; 18/1 não existe.",
    "resolucao": "Corrigido: só 11/1 na janela, sem aviso."
-  },
-  {
-   "id": "f-60fc1e13de",
-   "titulo": "Concerto Harmonia, Amor e Voz – tributo a Solange P. Mendonça",
-   "campo": "titulo",
-   "veredito": "diverge",
-   "detalhe": "A fonte não liga este concerto à Uerj Sem Muros.",
-   "resolucao": "Corrigido: retirado do título."
   },
   {
    "id": "f-270310ea16",
@@ -321,14 +305,6 @@
    "id": "f-b954da38f8"
   },
   {
-   "id": "f-e0b397fe73",
-   "titulo": "Zarafa",
-   "campo": "endereco",
-   "veredito": "nao_encontrado",
-   "detalhe": "A fonte não dá rua e número da Biblioteca Euclides da Cunha.",
-   "resolucao": "Mantido: endereço só com o bairro (Cocotá), dito na nota."
-  },
-  {
    "id": "f-3efac883d1",
    "titulo": "Feliz Ano Velho – O Musical",
    "campo": "sessoes",
@@ -359,14 +335,6 @@
    "veredito": "diverge",
    "detalhe": "Sessão de 20/12 às 18h (Riotur) contra 19h (Uhuu); preço mínimo de R$ 25 pode ser meia.",
    "resolucao": "Corrigido: fica 20/12 às 19h (Uhuu, venda oficial) e sem preço mínimo."
-  },
-  {
-   "id": "f-6eef315109",
-   "titulo": "Feira das Yabás",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "A página do CCBB traz as atrações (Marquinhos de Oswaldo Cruz, Grupo Arruda, João Bosco).",
-   "resolucao": "Corrigido: atrações na sinopse."
   },
   {
    "id": "f-33351f4ec3",
