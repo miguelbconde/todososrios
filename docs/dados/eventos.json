@@ -5,7 +5,7 @@
   "fim": "2027-02-19",
   "titulo": "Programação de hoje até 19 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-21T05:54-03:00",
+ "atualizado_em": "2026-12-21T06:00-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -6050,6 +6050,54 @@
     {
      "data": "2027-01-10",
      "hora": "19:30"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:30"
     }
    ],
    "preco_texto": "R$ 35 (meia-entrada)",
@@ -6075,7 +6123,7 @@
    "link": "https://bileto.sympla.com.br/event/129506",
    "id": "f-44d3abbad6",
    "entrou_em": "2026-11-26",
-   "atualizado_em": "2026-12-17",
+   "atualizado_em": "2026-12-21",
    "sinopse_en": "Patati Patatá Circo Show in the Carrefour Barra parking lot, on Avenida das Américas, in Barra da Tijuca, from December 4 to January 10.",
    "sinopse_es": "Patati Patatá Circo Show en el estacionamiento del Carrefour Barra, en la Avenida das Américas, en Barra da Tijuca, del 4 de diciembre al 10 de enero.",
    "faixa": "nao_informado",
@@ -10867,6 +10915,39 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "evento",
+   "titulo": "Entre Territórios: abertura da exposição",
+   "local": "Estúdio Entre",
+   "endereco": "Rua Maria Calmon, 100",
+   "bairro": "Méier",
+   "regiao": "Zona Norte",
+   "sinopse": "Abertura da exposição \"Entre Territórios\" no Estúdio Entre, no Méier.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/abertura-exposicao-entre-territorios/3680265",
+   "id": "f-60e4eaa09c",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "19:00"
     }
    ],
@@ -11232,6 +11313,40 @@
    "id": "f-d3b59b8f29",
    "entrou_em": "2026-12-21",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Baile Charme do Viaduto de Madureira",
+   "local": "Viaduto de Madureira",
+   "endereco": "Rua Carvalho de Souza (embaixo do viaduto)",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Baile charme embaixo do Viaduto de Madureira, numa noite de sábado.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-charme-do-viaduto-de-madureira-09-01-27",
+   "id": "f-46785edcd0",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -12698,6 +12813,39 @@
    "id": "f-c696bf1394",
    "entrou_em": "2026-12-21",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "R$ 40 (inteira) e R$ 20 (meia)",
+   "preco_min": 20,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Concertinhos de Eva: Carol Panesi em Alquimista Universal",
+   "local": "Casa Museu Eva Klabin",
+   "endereco": "Av. Epitácio Pessoa, 2.480",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "A violinista e multi-instrumentista Carol Panesi, que tocou 13 anos com Itiberê Zwarg, apresenta \"Alquimista Universal\", entre música, poesia e improviso, com participação da saxofonista Daniela Spielmann.",
+   "fonte": "Casa Museu Eva Klabin (site oficial)",
+   "link": "https://www.evaklabin.org.br/pt/programacao/prog-musical/carol-panesi",
+   "id": "f-b883ecbb1b",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
    "status": "conferido"
   },
   {

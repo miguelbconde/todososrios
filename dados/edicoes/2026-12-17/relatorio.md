@@ -1,15 +1,15 @@
 # Relatório da edição — Programação de hoje até 19 de fevereiro de 2027
 
-- Eventos e exposições: **691** (623 eventos com 4781 sessões; 68 em cartaz)
-- Grátis: **103** · preço popular (até R$ 40): **131**
-- Conferidos sem ressalva: **689** · a confirmar: **2**
+- Eventos e exposições: **694** (626 eventos com 4796 sessões; 68 em cartaz)
+- Grátis: **103** · preço popular (até R$ 40): **132**
+- Conferidos sem ressalva: **692** · a confirmar: **2**
 
 ## Distribuição por região
 
 - Centro: 233
-- Zona Sul: 217
+- Zona Sul: 218
 - Zona Sudoeste: 91
-- Zona Norte: 105
+- Zona Norte: 107
 - Zona Oeste: 45
 
 ## Conferente independente (IA)
@@ -132,11 +132,13 @@
 - [baixa] **Musical Etc e Tal...** (f-15772e4709) — Preço não informado na fonte
 - [baixa] **Samba da Volta no Cacique de Ramos** (f-18a1ba88c5) — Preço não informado na fonte
 - [baixa] **Fantasy – Uma Viagem Musical** (f-dc378f41e7) — Preço não informado na fonte
+- [baixa] **Entre Territórios: abertura da exposição** (f-60e4eaa09c) — Preço não informado na fonte
 - [baixa] **Isabella Marano em Filho da Mãe** (f-73dd77b7f7) — Preço não informado na fonte
 - [baixa] **Quintal da Quintão – Revive** (f-fdea4298cb) — Preço não informado na fonte
 - [baixa] **Tô Só Desabafando – Rafael Portugal** (f-31f3aefc12) — Preço não informado na fonte
 - [baixa] **Josephine Baker – A Vênus Negra** (f-2c61aaae5f) — Preço não informado na fonte
 - [baixa] **Zé Renato e Conexão Rio: NewTom** (f-35140a47c3) — Preço não informado na fonte
+- [baixa] **Baile Charme do Viaduto de Madureira** (f-46785edcd0) — Preço não informado na fonte
 - [baixa] **Prainha com Ferrugem** (f-19c782114d) — Preço não informado na fonte
 - [baixa] **Roda de samba com 5 Banjos e Grupo Origem** (f-cf2ee5e7dc) — Preço não informado na fonte
 - [baixa] **O Formigueiro** (f-d3cd20fe6a) — Preço não informado na fonte
@@ -254,7 +256,7 @@
 - **06/01**: Dominic Miller in Concert, com participação de Ritchie; Kramer vs. Kramer; Aurora – O Despertar da Mulher Exausta
 - **07/01**: Unidos da Tijuca: festa de 95 anos; Plenty – O Mundo de uma Mulher; Quintas Autorais: Diogo Mirandela apresenta Animal Político
 - **08/01**: Elymar Santos: Estrela Luminosa; Forró da Praça; Ensaio geral do Bangalafumenga
-- **09/01**: Violeta de Outono; Bloco do Silva; Canela de Velho: o primeiro samba do ano
+- **09/01**: Violeta de Outono; Baile Charme do Viaduto de Madureira; Bloco do Silva
 - **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; A Partilha
 - **11/01**: Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados; O Formigueiro; Nany (En)canta
 - **12/01**: Mestras + O mundo de Arlindo; O Formigueiro
@@ -298,7 +300,7 @@ Regras de curadoria:
 
 ## Traduções
 
-- Sem tradução (aparece em português no site em inglês e espanhol): Festival Formas Breves: mostra de videoarte com inteligência artificial, Um desastre, três (ou quatro) versões, Laura Canabrava e Mazuli: Pra curar o coração, Choro Batucada, Junta Local – Edição Especial de Natal, Pago Pec solidário de Natal, Samba do Pasmado: Lado B de Natal, Valeu natalina! Samba de Natal na rua com Papo de Quintal, O último encontro do ano: Pc Macabu convida Renan Oliveira, Natal com Batuq: Pagode do Pig e convidados, Samba da Quinzena: último do ano, Nanan ao vivo, Sambotica no Beco: último do ano, SIBC de Sábado na Fundição, Quintal dos Viannas: última roda de samba do ano (Festa do Branco), Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz, Pagode do Pretensão, Menage Musical: especial de fim de ano, Fruta do Pé: última do ano, Ivan Lins: 80 anos, Réveillon com o Baile Charme do Guto DJ, Família Moadir, Feijoada da Família Portelense, Samba de Arerê: Galocantô e Roda de Santa, Samba do Xoxó e Wander Pires no Terraço da Vila, De Boa na Lagoa, Andrezão do Cacique, Nosso Pagode no Terraço da Vila, Dominic Miller in Concert, com participação de Ritchie, Unidos da Tijuca: festa de 95 anos, A Partilha, Quintas Autorais: Diogo Mirandela apresenta Animal Político, Helena Beltrão em Ella Fitzgerald canta Tom Jobim, Pedra do Sal no Mirante do Arvrão, Samba: Varanda de Vó, Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira, Edmilson dos Teclados in Concert, Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel, Bailão da Mart'nália, Ensaio geral do Bangalafumenga, Gávea Samba Clube, Feijuca com Samba: Grupo Arruda, Pandeirodê: Cris Barulins, Violeta de Outono, Bloco do Silva, Noites de Verão: Ferrugem e Farias, Roda de samba com 5 Banjos e Grupo Origem, Vitinho, Revelação e Davi Quaresma, Sábado Musical com Batuca Jardim: especial Carnaval, Samba de Caboclo: primeiro Quintal do ano, Hora do Blec, Tom Menor, Almoço de Domingo, O Grande Bailinho: Bloco Maria Clara & JP, Serial Funkers: Clássicos
+- Sem tradução (aparece em português no site em inglês e espanhol): Festival Formas Breves: mostra de videoarte com inteligência artificial, Um desastre, três (ou quatro) versões, Laura Canabrava e Mazuli: Pra curar o coração, Choro Batucada, Junta Local – Edição Especial de Natal, Pago Pec solidário de Natal, Samba do Pasmado: Lado B de Natal, Valeu natalina! Samba de Natal na rua com Papo de Quintal, O último encontro do ano: Pc Macabu convida Renan Oliveira, Natal com Batuq: Pagode do Pig e convidados, Samba da Quinzena: último do ano, Nanan ao vivo, Sambotica no Beco: último do ano, SIBC de Sábado na Fundição, Quintal dos Viannas: última roda de samba do ano (Festa do Branco), Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz, Pagode do Pretensão, Menage Musical: especial de fim de ano, Fruta do Pé: última do ano, Ivan Lins: 80 anos, Réveillon com o Baile Charme do Guto DJ, Família Moadir, Feijoada da Família Portelense, Samba de Arerê: Galocantô e Roda de Santa, Samba do Xoxó e Wander Pires no Terraço da Vila, De Boa na Lagoa, Andrezão do Cacique, Nosso Pagode no Terraço da Vila, Dominic Miller in Concert, com participação de Ritchie, Unidos da Tijuca: festa de 95 anos, A Partilha, Quintas Autorais: Diogo Mirandela apresenta Animal Político, Helena Beltrão em Ella Fitzgerald canta Tom Jobim, Pedra do Sal no Mirante do Arvrão, Samba: Varanda de Vó, Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira, Edmilson dos Teclados in Concert, Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel, Bailão da Mart'nália, Ensaio geral do Bangalafumenga, Gávea Samba Clube, Feijuca com Samba: Grupo Arruda, Pandeirodê: Cris Barulins, Entre Territórios: abertura da exposição, Violeta de Outono, Bloco do Silva, Baile Charme do Viaduto de Madureira, Noites de Verão: Ferrugem e Farias, Roda de samba com 5 Banjos e Grupo Origem, Vitinho, Revelação e Davi Quaresma, Sábado Musical com Batuca Jardim: especial Carnaval, Samba de Caboclo: primeiro Quintal do ano, Hora do Blec, Concertinhos de Eva: Carol Panesi em Alquimista Universal, Tom Menor, Almoço de Domingo, O Grande Bailinho: Bloco Maria Clara & JP, Serial Funkers: Clássicos
 
 ## Notas de redação
 
@@ -465,7 +467,7 @@ Regras de curadoria:
 - **Aniversário do boteco na rua** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba dos Guimarães com Samba do Xoxó** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Jay Vaquer** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
-- **Patati Patatá Circo Show** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1).
+- **Patati Patatá Circo Show** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1). Em 21/12/2026 a venda no Bileto ("Patati Patatá Circo Show - Barra da Tijuca") passou a ir até 31/1: sessões presumidas estendidas de quinta a domingo.
 - **Último Pagode da Nicole do ano** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Carlos Evanney - Especial fim de ano** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Carol Saboya no show “Bossas e outros Sons”** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -579,6 +581,7 @@ Regras de curadoria:
 - **Samba da Volta no Cacique de Ramos** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço; local como nas outras fichas da casa.
 - **Canela de Velho: o primeiro samba do ano** — Só a Sympla tem o evento. Classificação não informada.
 - **Fantasy – Uma Viagem Musical** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação.
+- **Entre Territórios: abertura da exposição** — A listagem não dá preço, artistas nem o período da exposição; só a abertura, das 17h às 23h.
 - **Isabella Marano em Filho da Mãe** — A listagem da Sympla não informa preço nem classificação. Gênero não informado.
 - **Durval e Valcylange – com Cacau Protasio e Rômulo Bellotti** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A listagem dá só a primeira (9/1) e a última (10/1) sessão, ambas às 19h; como são dias seguidos, não há outros dias a presumir.
 - **Quintal da Quintão – Revive** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizadora: Renata Quintão.
@@ -588,6 +591,7 @@ Regras de curadoria:
 - **Josephine Baker – A Vênus Negra** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (9/1, 21h, a 31/1, 20h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 21h e domingo às 20h.
 - **Zé Renato e Conexão Rio: NewTom** — A listagem da Sympla não informa preço nem classificação.
 - **Bloco do Silva** — Hora e preço pelo Tá Sendo (o site da Fundição não dá a hora).
+- **Baile Charme do Viaduto de Madureira** — Fatos só no Tá Sendo, que diz grátis; preço deixado em branco porque a última edição, de 26/12, era vendida na Sympla (a partir de R$ 44).
 - **Noites de Verão: Ferrugem e Farias** — Fatos só no Tá Sendo; venda oficial não lida.
 - **Céu na Terra: ensaio aberto na Fundição Progresso** — Fonte de imprensa, sem link de venda; os ensaios de dezembro já passaram. Conferir na Fundição Progresso quando a venda aparecer na ronda.
 - **Prainha com Ferrugem** — Só a Riotur dá os fatos na ronda. Hora = abertura dos portões. A Riotur diz 'a partir de R$95', mas o protocolo pede confirmação do preço da Riotur: deixei sem preço. Classificação não informada.
@@ -623,6 +627,7 @@ Regras de curadoria:
 - **Raphael Ghanem em A Carne Só Cai no Prato do Vegano** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Roda de Samba Embalaê: primeira do ano** — A listagem não dá o nome do espaço, só o endereço; o local ficou como o endereço. Classificação não informada.
 - **Hora do Blec** — Preço não informado.
+- **Concertinhos de Eva: Carol Panesi em Alquimista Universal** — A página diz "Domingo, 17 de janeiro de 2026"; 17/1 cai num domingo em 2027, e a série está em "Programação em cartaz": lido como 2027. Ingressos limitados.
 - **The Jazz Room: Marvin Gaye em uma noite de soul** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A página não traz texto; sinopse só pelo título.
 - **Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
 - **Dr. Felipe Arthur: Nos Anais da Justiça** — A listagem da Sympla só dá título, dia, hora e lugar; não diz o gênero (provavelmente humor, pelo formato do título), o preço nem a classificação. Teatro presumido. Organizador: órgão público (Município do Rio).
