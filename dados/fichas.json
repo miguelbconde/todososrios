@@ -7062,6 +7062,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 110 (na Sympla)",
+   "preco_min": 110,
+   "preco_max": 110,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O Tá Sendo dava grátis; a Sympla cobra a partir de R$ 110. Atrações não informadas.",
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Unidos da Tijuca: festa de 95 anos",
+   "local": "Quadra da Unidos da Tijuca",
+   "endereco": "Av. Francisco Bicalho, 47",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "A Unidos da Tijuca comemora 95 anos com festa de samba na quadra da escola, no Santo Cristo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/gres-unidos-da-tijuca-festa-de-95-anos/3683449",
+   "trecho_fonte": "2027-01-07 19:00 até 2027-01-08 03:00 | GRES UNIDOS DA TIJUCA - FESTA DE 95 ANOS | Unidos da Tijuca, Avenida Francisco Bicalho, 47 Santo Cristo | organizador: Unidos da Tijuca | https://www.sympla.com.br/evento/gres-unidos-da-tijuca-festa-de-95-anos/3683449 | a partir de R$ 110,00",
+   "id": "f-06dd475720",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-28",
      "hora": "20:00"
     }
@@ -9313,6 +9347,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30 (no Bileto)",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Local e gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Edmilson dos Teclados in Concert",
+   "local": "Dolores Club",
+   "endereco": "Rua do Lavradio, 10",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de forró de Edmilson dos Teclados no Dolores Club, na Rua do Lavradio.",
+   "fonte": "Sympla/Bileto (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131136",
+   "trecho_fonte": "2027-01-08 19:00 até 2027-01-08 19:00 | EDMILSON DOS TECLADOS IN CONCERT | 08.01 | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/131136 | a partir de R$ 30,00 || 2027-01-08 19:00 | Edmilson dos Teclados in Concert 08.01 | Dolores Club · Lapa | Forró | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/edmilson-dos-teclados-in-concert-08-01 | endereço: Rua do Lavradio, 10 | organizador: Rio Scenarium (taxa)",
+   "id": "f-1496a81406",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-30",
      "hora": "20:00"
     },
@@ -10411,6 +10478,39 @@
    "trecho_fonte": "2026-12-06 11:00 até 2026-12-06 11:00 | Música no Assyrio - Orquestra Strings&Co. | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro, Rio de Janeiro, 20031-050 | a partir de R$ 26.31 [...] 📅 Domingo 06 de Dezembro de 2026 às 11h - Abertura das Portas 10h30 ⏳ Duração: 60 minutos. 📍 Local: Theatro Municipal do Rio de Janeiro 👤 Idade: Livre ♿ Acessibilidade: local acessível para cadeirantes [...] Com concepção e direção artística assinadas por Glauco Fernandes, a Orquestra StringsCo. sobe ao palco do histórico Salão Assyrio, no Theatro Municipal do Rio de Janeiro, para apresentar o espetáculo &quot;Cinema in",
    "id": "f-1a0f7b7c6d",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; gratuidade não confirmada em venda oficial.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba de Arerê: Galocantô e Roda de Santa",
+   "local": "Casa Aprazível",
+   "endereco": "Rua Aprazível, 5",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "Tarde de samba com o grupo Galocantô e a Roda de Santa na Casa Aprazível, em Santa Teresa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-de-arere-galocanto-e-roda-de-santa",
+   "trecho_fonte": "2027-01-02 15:00 | Samba de Arerê - Galocantô e Roda de Santa | Casa Aprazível · Santa Teresa | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-de-arere-galocanto-e-roda-de-santa | endereço: Rua Aprazível, 5 | organizador: AGRS | atrações: Galocantô",
+   "id": "f-1a9ace19a1",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -16488,6 +16588,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos no Tá Sendo; gênero não informado.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel",
+   "local": "Audio Rebel",
+   "endereco": "Rua Visconde de Silva, 55",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Heitor Luz e a banda Bastardos de João fazem show na Audio Rebel, em Botafogo, em noite de 15 anos na Audio Rebel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/heitor-luz-os-bastardos-de-joao-15-anos-na-audio-rebel",
+   "trecho_fonte": "2027-01-08 19:00 | Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel | Audio Rebel · Botafogo |  | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/heitor-luz-os-bastardos-de-joao-15-anos-na-audio-rebel | endereço: Rua Visconde de Silva, 55 | organizador: Audio Rebel | atrações: Heitor Luz",
+   "id": "f-434298c746",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-15",
      "hora": "16:00"
     },
@@ -19208,6 +19341,10 @@
     {
      "data": "2027-01-02",
      "hora": "14:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "14:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -19231,10 +19368,10 @@
    "sinopse": "Samba no Bar Mercadores, no Centro.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26",
-   "trecho_fonte": "2026-12-26 14:00 | Mal de Raiz - 26/12/26 | Bar Mercadores · Centro | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26 | endereço: Rua do Ouvidor, 21 | organizador: Mal de Raiz || (ronda de 16/12) 2027-01-02 14:00 | Mal de Raiz - 02/01/27 | Bar Mercadores · Centro | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-02-01-27 | endereço: Rua do Ouvidor, 21 | organizador: Mal de Raiz",
+   "trecho_fonte": "2026-12-26 14:00 | Mal de Raiz - 26/12/26 | Bar Mercadores · Centro | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26 | endereço: Rua do Ouvidor, 21 | organizador: Mal de Raiz || (ronda de 16/12) 2027-01-02 14:00 | Mal de Raiz - 02/01/27 | Bar Mercadores · Centro | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-02-01-27 | endereço: Rua do Ouvidor, 21 | organizador: Mal de Raiz || 2027-01-09 14:00 | Mal de Raiz - 09/01/27 | Bar Mercadores · Centro | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-09-01-27 | endereço: Rua do Ouvidor, 21 | organizador: Mal de Raiz",
    "id": "f-563268df51",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -23646,6 +23783,10 @@
     {
      "data": "2027-01-01",
      "hora": "18:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "18:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -23669,10 +23810,10 @@
    "sinopse": "Forró na Praça São Salvador, em Laranjeiras.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26",
-   "trecho_fonte": "2026-12-25 18:00 | Forró da Praça - 25/12/26 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26 | endereço: Praça São Salvador | organizador: Forró da Praça || (ronda de 16/12) 2027-01-01 18:00 | Forró da Praça - 01/01/27 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-01-01-27 | endereço: Praça São Salvador | organizador: Forró da Praça",
+   "trecho_fonte": "2026-12-25 18:00 | Forró da Praça - 25/12/26 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26 | endereço: Praça São Salvador | organizador: Forró da Praça || (ronda de 16/12) 2027-01-01 18:00 | Forró da Praça - 01/01/27 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-01-01-27 | endereço: Praça São Salvador | organizador: Forró da Praça || 2027-01-08 18:00 | Forró da Praça - 08/01/27 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-08-01-27 | endereço: Praça São Salvador | organizador: Forró da Praça",
    "id": "f-75a18cd8c7",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -23884,6 +24025,39 @@
    "id": "f-76daacf063",
    "entrou_em": "2026-11-26",
    "atualizado_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba: Varanda de Vó",
+   "local": "Espaço Cultural Márcio Conde",
+   "endereco": "Rua H Iapi, 1-91",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Roda de samba e pagode Varanda de Vó no Espaço Cultural Márcio Conde, em Bangu.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-varanda-de-vo/3679709",
+   "trecho_fonte": "2027-01-08 17:00 até 2027-01-09 01:00 | Samba - Varanda de Vó | Espaco Cultural E Gastronomico Marcio Conde, Rua H Iapi, 1-91 Bangu | organizador: Caetano Lindesay | https://www.sympla.com.br/evento/samba-varanda-de-vo/3679709 | a partir de R$ 13,99",
+   "id": "f-770182af35",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -25530,6 +25704,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-06",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 70 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Local pelo Tá Sendo (a ronda não leu o local no Bileto).",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Dominic Miller in Concert, com participação de Ritchie",
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "O guitarrista Dominic Miller faz show no Clube Manouche, com participação do cantor Ritchie.",
+   "fonte": "Sympla/Bileto (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130737",
+   "trecho_fonte": "2027-01-06 20:00 até 2027-01-06 20:00 | Dominic Miller in Concert | Part. Ritchie | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/130737 | a partir de R$ 70,00 || 2027-01-06 20:00 | Dominic Miller in Concert Part. Ritchie | Clube Manouche · Jardim Botânico | Pop, Jazz e Blues | a partir de R$ 70 | https://tasendo.com.br/rio-de-janeiro/festas/dominic-miller-in-concert-part-ritchie | endereço: Rua Jardim Botânico, 983 | organizador: MIRANDA RESTAURANTE E EVENTOS | atrações: Ritchie",
+   "id": "f-8191bbf8ba",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-17",
      "hora": "18:00"
     }
@@ -26616,32 +26823,37 @@
     {
      "data": "2026-12-13",
      "hora": "15:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "15:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Duas páginas na Sympla (uma por data); o link é o da primeira. A do dia 13 é https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3669888. Preço e classificação não informados.",
+   "nota_redacao": "A Sympla não dá preço na listagem; o Tá Sendo diz grátis. Hora pode ser a abertura.",
    "aviso": "",
+   "areas": [
+    "Música"
+   ],
    "tipo": "evento",
    "titulo": "Nosso Pagode no Terraço da Vila",
    "local": "Terraço da Vila",
    "endereco": "Rua Barão de São Francisco, 236",
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
-   "areas": [
-    "Música"
-   ],
+   "sinopse": "Roda de pagode do Nosso Pagode no Terraço da Vila, no 6º piso do Shopping Boulevard, em Vila Isabel.",
+   "trecho_fonte": "2027-01-03 15:00 até 2027-01-03 15:00 | NOSSO PAGODE NO TERRAÇO DA VILA | R. Barão de São Francisco, 236, Rua Barão de São Francisco, 236, 6º Piso - Shopping Boulevard Rio, Vila Isabel | organizador: Terraço da Vila | https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3686763 || 2027-01-03 15:00 | Nosso Pagode no Terraço da Vila | Terraço da Vila · Vila Isabel | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/nosso-pagode-no-terraco-da-vila-2027-01-03 | endereço: Rua Barão de São Francisco, 236 | organizador: ",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "sinopse": "Roda de pagode no Terraço da Vila, em Vila Isabel: na sexta 4/12, das 17h às 22h; no domingo 13/12, das 15h às 22h.",
-   "link": "https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3669871",
-   "trecho_fonte": "2026-12-04 17:00 até 2026-12-04 22:00 | NOSSO PAGODE NO TERRAÇO DA VILA | R. Barão de São Francisco, 236 [...] Vila Isabel | organizador: Terraço da Vila || 2026-12-13 15:00 até 2026-12-13 22:00 | NOSSO PAGODE NO TERRAÇO DA VILA [...] https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3669888",
+   "link": "https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3686763",
    "id": "f-89134a5874",
-   "entrou_em": "2026-11-30"
+   "entrou_em": "2026-11-30",
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -28156,6 +28368,39 @@
    "trecho_fonte": "2026-12-04 20:30 até 2026-12-04 20:30 | JHORDAN MATHEUS - Passando de Fase | Areninha Cultural Municipal Jacob do Bandolim, Praça do Barro Vermelho | organizador: Município de Rio de Janeiro - Areninha Cultural Municipal Jacob do Bandolim | https://bileto.sympla.com.br/event/129895",
    "id": "f-90cb83d106",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos no Tá Sendo; atrações não informadas.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Gávea Samba Clube",
+   "local": "Villa, Planetário Gávea",
+   "endereco": "Rua Vice-Governador Rubens Berardo, 100",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite de samba e pagode do Gávea Samba Clube no espaço Villa, no Planetário da Gávea.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/gavea-samba-clube-2027-01-08-22h00",
+   "trecho_fonte": "2027-01-08 22:00 | Gávea Samba Clube | Villa, Planetário Gávea · Gávea | Samba, Pagode | a partir de R$ 60 | https://tasendo.com.br/rio-de-janeiro/festas/gavea-samba-clube-2027-01-08-22h00 | endereço: Rua Vice-Governador Rúbens Berardo, 100 | organizador: ?",
+   "id": "f-90eca3695c",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -30335,6 +30580,10 @@
     {
      "data": "2027-01-01",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -30358,10 +30607,10 @@
    "sinopse": "Forró na Rua Santo Amaro, 110, na Glória.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26",
-   "trecho_fonte": "2026-12-25 20:00 | Forró da Glória - 25/12/26 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória || (ronda de 16/12) 2027-01-01 20:00 | Forró da Glória - 01/01/27 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-01-01-27 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória",
+   "trecho_fonte": "2026-12-25 20:00 | Forró da Glória - 25/12/26 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória || (ronda de 16/12) 2027-01-01 20:00 | Forró da Glória - 01/01/27 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-01-01-27 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória || 2027-01-08 20:00 | Forró da Glória - 08/01/27 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-08-01-27 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória",
    "id": "f-9c32f4fcb4",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -33667,6 +33916,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 90",
+   "preco_min": 90,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos no Tá Sendo; hora pode ser a abertura dos portões. Venda oficial não lida.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Bailão da Mart'nália",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Mart'nália leva seu bailão de samba ao Circo Voador, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bailao-da-mart-nalia-no-circo-voador",
+   "trecho_fonte": "2027-01-08 20:00 | Bailão da mart'nália no circo voador | Circo Voador · Lapa | Samba, Funk, Hip-hop | a partir de R$ 90 | https://tasendo.com.br/rio-de-janeiro/festas/bailao-da-mart-nalia-no-circo-voador | endereço: Rua dos Arcos, s/n | organizador: ? | atrações: Mart'nália",
+   "id": "f-b4ffe9e4f4",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "20:00"
     }
@@ -36545,6 +36827,40 @@
    "trecho_fonte": "2026-11-27 19:00 até 2026-11-27 23:30 | MulheRio do Samba | Glorioso Cultural, Rua do Catete Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/mulherio-do-samba/3640787",
    "id": "f-c7ada106b3",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora e preço pelo Tá Sendo (o site da Fundição não dá a hora). Venda oficial não lida.",
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio geral do Bangalafumenga",
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O bloco Bangalafumenga faz seu ensaio geral de 2027 na Fundição Progresso.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ensaio-geral-bangalafumenga-2027-na-fundicao",
+   "trecho_fonte": "2027-01-08 21:00 | Ensaio Geral Bangalafumenga 2027 Na Fundição | Fundição Progresso · Lapa |  | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/ensaio-geral-bangalafumenga-2027-na-fundicao | endereço: Rua dos Arcos, 24 | organizador: Fundição Progresso",
+   "id": "f-c7bdc6243a",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -40592,6 +40908,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; preço não informado.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Pedra do Sal no Mirante do Arvrão",
+   "local": "Mirante do Arvrão",
+   "endereco": "Rua Armando de Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "O samba da Pedra do Sal sobe o Vidigal para uma tarde no Mirante do Arvrão.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pedra-do-sal-no-mirante-do-arvrao-2027-01-08",
+   "trecho_fonte": "2027-01-08 16:00 | Pedra do Sal no Mirante do Arvrão | Mirante do Arvrão · Vidigal | Samba, Funk | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/pedra-do-sal-no-mirante-do-arvrao-2027-01-08 | endereço: Rua Armando de Almeida Lima, 8 | organizador: ?",
+   "id": "f-df96909a5a",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-20",
      "hora": "15:30"
     },
@@ -41022,6 +41371,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; gratuidade não confirmada em venda oficial.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba do Xoxó e Wander Pires no Terraço da Vila",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda do Samba do Xoxó com o cantor Wander Pires no Terraço da Vila, em Vila Isabel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-xoxo-e-wander-pires-no-terraco-da-vila",
+   "trecho_fonte": "2027-01-02 15:00 | Samba do Xoxó e Wander Pires no Terraço da Vila | Terraço da Vila · Vila Isabel | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-xoxo-e-wander-pires-no-terraco-da-vila | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila | atrações: Samba do Xoxó",
+   "id": "f-e229c449e9",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-20",
      "hora": "14:30"
     }
@@ -41443,6 +41825,39 @@
    "trecho_fonte": "2026-12-03 20:30 até 2026-12-03 20:30 | Jhordan Matheus - Passando de Fase | Areninha Cultural João Bosco de Vista Alegre, Av São Felix, 601 | organizador: Município de Rio de Janeiro - Areninha Cultural João Bosco | https://bileto.sympla.com.br/event/129797",
    "id": "f-e4798b7411",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25 (no Bileto)",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Local pelo Tá Sendo; organizador: Município do Rio (Centro de Referência da Música Carioca).",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Quintas Autorais: Diogo Mirandela apresenta Animal Político",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Na série Quintas Autorais, Diogo Mirandela apresenta o show \"Animal Político\" no Centro da Música Carioca Artur da Távola, equipamento municipal da Tijuca.",
+   "fonte": "Sympla/Bileto (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131588",
+   "trecho_fonte": "2027-01-07 19:00 até 2027-01-07 19:00 | Quintas Autorais - Diogo Mirandela apresenta ANIMAL POLÍTICO | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/131588 | a partir de R$ 25,00 || 2027-01-07 19:00 | Quintas Autorais - Diogo Mirandela apresenta ANIMAL POLÍTICO | Centro da Música Carioca Artur da Távola · Tijuca | MPB, Jazz e Blues | a partir de R$ 25 | https://tasendo.com.br/rio-de-janeiro/festas/quintas-autorais-diogo-mirandela-apresenta-animal-politico | endereço: Rua Conde de Bonfim, 824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Ar",
+   "id": "f-e485b64c04",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -42334,6 +42749,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; hora 10h como está lá (pode ser a abertura). Venda oficial não lida.",
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Feijoada da Família Portelense",
+   "local": "Quadra da Portela",
+   "endereco": "Rua Clara Nunes, 81",
+   "bairro": "Oswaldo Cruz",
+   "regiao": "Zona Norte",
+   "sinopse": "Feijoada com samba na quadra da Portela, em Oswaldo Cruz.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/02-01-feijoada-da-familia-portelense",
+   "trecho_fonte": "2027-01-02 10:00 | 02/01 - Feijoada da Familia Portelense | Quadra da Portela · Osvaldo Cruz | Samba | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/02-01-feijoada-da-familia-portelense | endereço: Rua Clara Nunes, 81 | organizador: ?",
+   "id": "f-ea98e2a46e",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-03",
      "hora": "19:00"
     }
@@ -42895,6 +43344,14 @@
     {
      "data": "2026-12-26",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "A partir de R$ 15",
@@ -42918,10 +43375,10 @@
    "sinopse": "Forró no Baixo Copa Pub, em Copacabana.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-de-roda-no-baixo-copa-pub-26-12-26",
-   "trecho_fonte": "2026-12-26 20:00 | Forró de Roda no Baixo Copa Pub - 26/12/26 | Baixo Copa Pub · Copacabana | Forró | a partir de R$ 15 | https://tasendo.com.br/rio-de-janeiro/festas/forro-de-roda-no-baixo-copa-pub-26-12-26 | endereço: Rua Aires Saldanha, 13 D | organizador: Forró de Roda no Baixo Copa Pub",
+   "trecho_fonte": "2026-12-26 20:00 | Forró de Roda no Baixo Copa Pub - 26/12/26 | Baixo Copa Pub · Copacabana | Forró | a partir de R$ 15 | https://tasendo.com.br/rio-de-janeiro/festas/forro-de-roda-no-baixo-copa-pub-26-12-26 | endereço: Rua Aires Saldanha, 13 D | organizador: Forró de Roda no Baixo Copa Pub || 2027-01-09 20:00 | Forró de Roda no Baixo Copa Pub - 09/01/27 | Baixo Copa Pub · Copacabana | Forró | a partir de R$ 15 | https://tasendo.com.br/rio-de-janeiro/festas/forro-de-roda-no-baixo-copa-pub-09-01-27 | endereço: Rua Aires Saldanha, 13 D | organizador: Forró de Roda no Baixo Copa Pub || 2027-01-02 20:00 | Forró de Roda no Baixo Copa Pub - 02/01/27 | Baixo Copa Pub · Copacabana | Forró | a partir de R$ 15 | https://tasendo.com.br/rio-de-janeiro/festas/forro-de-roda-no-baixo-copa-pub-02-01-27 | endereço: Rua Aires Saldanha, 13 D | organizador: Forró de Roda no Baixo Copa Pub",
    "id": "f-efddb2fa1c",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16"
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -43952,6 +44409,39 @@
    "trecho_fonte": "Areninha Cultural Municipal João Bosco Av. São Félix 601, Vista Alegre [...] Espetáculo “De Repente 40”, com Arianna Nutt Quinta-feira(26/11), às 20h. R$ 45 a R$ 90. 16 anos.",
    "id": "f-f58b661900",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66",
+   "preco_min": 66,
+   "preco_max": 66,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos no Tá Sendo; venda oficial não lida.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Helena Beltrão em Ella Fitzgerald canta Tom Jobim",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "A cantora Helena Beltrão revisita o encontro de Ella Fitzgerald com a obra de Tom Jobim no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/helena-beltrao-em-ella-fitzgerald-canta-tom-jobim",
+   "trecho_fonte": "2027-01-07 21:00 | Helena Beltrão em Ella Fitzgerald Canta Tom Jobim | Vinícius Show Bar · Ipanema | Samba, MPB, Jazz e Blues | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/helena-beltrao-em-ella-fitzgerald-canta-tom-jobim | endereço: Rua Vinícius de Moraes, 35 | organizador: Vinicius Show Bar",
+   "id": "f-f5be97a67b",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -45314,6 +45804,39 @@
    "id": "f-ff7d8023dc",
    "entrou_em": "2026-11-24",
    "atualizado_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos no Tá Sendo; organização Jo&Joe Rio. Venda oficial não lida.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Feijuca com Samba: Grupo Arruda",
+   "local": "Largo do Boticário",
+   "endereco": "Beco do Boticário, 26",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Feijoada com roda de samba do Grupo Arruda no Largo do Boticário, no Cosme Velho.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijuca-com-samba-apresenta-grupo-arruda-2027-01-09",
+   "trecho_fonte": "2027-01-09 14:00 | Feijuca com Samba apresenta: Grupo Arruda | Largo do Boticário · Cosme Velho | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/feijuca-com-samba-apresenta-grupo-arruda-2027-01-09 | endereço: Beco do Boticário, 26 | organizador: Jo&Joe RIO | atrações: Grupo Arruda",
+   "id": "f-ff87cc80c1",
+   "entrou_em": "2026-12-21"
   }
  ]
 }
