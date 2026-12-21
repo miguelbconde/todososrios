@@ -17052,6 +17052,54 @@
     {
      "data": "2027-01-10",
      "hora": "19:30"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:30"
     }
    ],
    "preco_texto": "R$ 35 (meia-entrada)",
@@ -17061,7 +17109,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1).",
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1). Em 21/12/2026 a venda no Bileto (\"Patati Patatá Circo Show - Barra da Tijuca\") passou a ir até 31/1: sessões presumidas estendidas de quinta a domingo.",
    "aviso": "dias",
    "titulo": "Patati Patatá Circo Show",
    "areas": [
@@ -17076,10 +17124,10 @@
    "sinopse": "Patati Patatá Circo Show no estacionamento do Carrefour Barra, na Avenida das Américas, na Barra da Tijuca, de 4 de dezembro a 10 de janeiro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/129506",
-   "trecho_fonte": "2026-12-04 19:30 até 2027-01-10 19:30 | Patati Patatá Circo Show - Barra da Tijuca | Estacionamento do Carrefour Barra, Av. das Américas, 5150  | organizador: Igor Farias atividades circenses | https://bileto.sympla.com.br/event/129506 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I04|Infantil/Teatro|Patati Patatá Circo Show|Carrefour Barra, Av. das Américas 5.150, Barra|Sex 19h30; sáb e dom 14h30, 17h e 19h30|R$ 35 (meia)|Até domingo",
+   "trecho_fonte": "2026-12-04 19:30 até 2027-01-10 19:30 | Patati Patatá Circo Show - Barra da Tijuca | Estacionamento do Carrefour Barra, Av. das Américas, 5150  | organizador: Igor Farias atividades circenses | https://bileto.sympla.com.br/event/129506 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I04|Infantil/Teatro|Patati Patatá Circo Show|Carrefour Barra, Av. das Américas 5.150, Barra|Sex 19h30; sáb e dom 14h30, 17h e 19h30|R$ 35 (meia)|Até domingo || 2026-12-18 00:00 até 2027-01-31 23:59 | Patati Patatá Circo Show - Barra da Tijuca | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/129506 | a partir de R$ 35,00 | TEMPORADA em cartaz na semana até 2026-12-23: dias não informados",
    "id": "f-44d3abbad6",
    "entrou_em": "2026-11-26",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -17151,6 +17199,40 @@
    "trecho_fonte": "05/12 . SÁBADO [...] Ipanema | 15:00 LUPI E BADUKI: O COLAR PERDIDO DA CORAGEM Autor(a): Reynaldo Marchesini AUTÓGRAFOS [...] Lupi é uma jovem loba-guará curiosa, corajosa e apaixonada por aventuras. Baduki é um bicho-preguiça reservado, que ama os livros [...] os dois embarcam em uma jornada extraordinária, repleta de florestas, lendas",
    "id": "f-45fb2bf979",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Fatos só no Tá Sendo, que diz grátis; preço deixado em branco porque a última edição, de 26/12, era vendida na Sympla (a partir de R$ 44).",
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Baile Charme do Viaduto de Madureira",
+   "local": "Viaduto de Madureira",
+   "endereco": "Rua Carvalho de Souza (embaixo do viaduto)",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Baile charme embaixo do Viaduto de Madureira, numa noite de sábado.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-charme-do-viaduto-de-madureira-09-01-27",
+   "trecho_fonte": "2027-01-09 22:00 | Baile Charme do Viaduto de Madureira - 09/01/27 | Viaduto de Madureira · Madureira | Funk, Hip-hop | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/baile-charme-do-viaduto-de-madureira-09-01-27 | endereço: Rua Carvalho de Souza, 211 | organizador: Baile Charme do Viaduto de Madureira",
+   "id": "f-46785edcd0",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -21087,6 +21169,39 @@
    "trecho_fonte": "2027-01-20 20:00 até 2027-01-20 20:00 | Nilze Carvalho  'Nos combates da vida' | Manouche, R. Jardim Botânico,983 | organizador: MIRANDA RESTAURANTE E EVENTOS",
    "id": "f-60dff9236a",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem não dá preço, artistas nem o período da exposição; só a abertura, das 17h às 23h.",
+   "aviso": "",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "evento",
+   "titulo": "Entre Territórios: abertura da exposição",
+   "local": "Estúdio Entre",
+   "endereco": "Rua Maria Calmon, 100",
+   "bairro": "Méier",
+   "regiao": "Zona Norte",
+   "sinopse": "Abertura da exposição \"Entre Territórios\" no Estúdio Entre, no Méier.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/abertura-exposicao-entre-territorios/3680265",
+   "trecho_fonte": "2027-01-09 17:00 até 2027-01-09 23:00 | Abertura exposição: Entre Territórios | Estúdio Entre, Rua Maria Calmon, 100 Méier | organizador: Estúdio Entre | https://www.sympla.com.br/evento/abertura-exposicao-entre-territorios/3680265",
+   "id": "f-60e4eaa09c",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -34777,6 +34892,39 @@
    "trecho_fonte": "Zé Renato apresenta o show “Celebração” no Teatro Rival Petrobras [...] Serviço: Local: Teatro Rival Petrobras Endereço: Rua Álvaro Alvim, 33 – Subsolo, Cinelândia, Rio de Janeiro Abertura da casa: 18h30 | Horário do show: 19h30",
    "id": "f-b85a4680b5",
    "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "R$ 40 (inteira) e R$ 20 (meia)",
+   "preco_min": 20,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A página diz \"Domingo, 17 de janeiro de 2026\"; 17/1 cai num domingo em 2027, e a série está em \"Programação em cartaz\": lido como 2027. Ingressos limitados.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Concertinhos de Eva: Carol Panesi em Alquimista Universal",
+   "local": "Casa Museu Eva Klabin",
+   "endereco": "Av. Epitácio Pessoa, 2.480",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "A violinista e multi-instrumentista Carol Panesi, que tocou 13 anos com Itiberê Zwarg, apresenta \"Alquimista Universal\", entre música, poesia e improviso, com participação da saxofonista Daniela Spielmann.",
+   "fonte": "Casa Museu Eva Klabin (site oficial)",
+   "link": "https://www.evaklabin.org.br/pt/programacao/prog-musical/carol-panesi",
+   "trecho_fonte": "O Ministério da Cultura e a Casa Museu Eva Klabin apresentam o espetáculo \"Alquimista Universal\", de Carol Panesi, com participação de Daniela Spielmann, na série Concertinhos de Eva com curadoria de Chico Dub || Discípula de Hermeto Pascoal e com uma trajetória de 13 anos ao lado de Itiberê Zwarg [...] apresenta um espetáculo que entrelaça música, poesia e improvisação || Serviço Carol Panesi Abertura: Domingo, 17 de janeiro de 2026 Período: 16h [...] Ingressos: R$40 (inteira) e R$20 Classificação livre (meia)",
+   "id": "f-b883ecbb1b",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": {
