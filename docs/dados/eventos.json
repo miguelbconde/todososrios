@@ -5,7 +5,7 @@
   "fim": "2027-02-19",
   "titulo": "Programação de hoje até 19 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-21T06:02-03:00",
+ "atualizado_em": "2026-12-21T10:20-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -15950,6 +15950,147 @@
    "status": "conferido"
   },
   {
+   "titulo": "Feito Pipa",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cine Santa Teresa",
+   "endereco": "Rua Paschoal Carlos Magno 136",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977550"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977506"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "15:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977490"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 31,92 a R$ 34,20 (preço da plataforma)",
+   "preco_min": 31.92,
+   "preco_max": 34.2,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Allan Deberton. Brasil, 2026, 93 min.",
+   "sinopse_en": "Directed by Allan Deberton. Brazil, 2026, 93 min.",
+   "sinopse_es": "Dirección de Allan Deberton. Brasil, 2026, 93 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/feito-pipa?city=rio-de-janeiro",
+   "link_espaco": "https://www.cinesantateresa.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-1463-32251",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Minotauro",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cine Santa Teresa",
+   "endereco": "Rua Paschoal Carlos Magno 136",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87978521"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87978525"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87978522"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 31,92 a R$ 34,20 (preço da plataforma)",
+   "preco_min": 31.92,
+   "preco_max": 34.2,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Minotaur. Direção de Andrey Zvyagintsev. França, Letônia, Alemanha, Rússia, 2026, 135 min.",
+   "sinopse_en": "Original title: Minotaur. Directed by Andrey Zvyagintsev. France, Letônia, Germany, Russia, 2026, 135 min.",
+   "sinopse_es": "Título original: Minotaur. Dirección de Andrey Zvyagintsev. Francia, Letônia, Alemania, Rusia, 2026, 135 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/minotauro?city=rio-de-janeiro",
+   "link_espaco": "https://www.cinesantateresa.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-1463-33687",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Tudo Pode Ser Visto",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cine Santa Teresa",
+   "endereco": "Rua Paschoal Carlos Magno 136",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977534"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977525"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87977508"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 31,92 a R$ 34,20 (preço da plataforma)",
+   "preco_min": 31.92,
+   "preco_max": 34.2,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: You Can See Everything. Direção de Nathan Fielder, Lance Oppenheim. Estados Unidos, 2026, 174 min.",
+   "sinopse_en": "Original title: You Can See Everything. Directed by Nathan Fielder, Lance Oppenheim. United States, 2026, 174 min.",
+   "sinopse_es": "Título original: You Can See Everything. Dirección de Nathan Fielder, Lance Oppenheim. Estados Unidos, 2026, 174 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro",
+   "link_espaco": "https://www.cinesantateresa.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-1463-34336",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
    "titulo": "Alucinação",
    "areas": [
     "Cinema"
@@ -15977,9 +16118,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 41.04,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -15993,7 +16134,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1627-33754",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16024,9 +16165,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 41.04,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -16040,7 +16181,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1627-34141",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16071,9 +16212,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 41.04,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -16087,7 +16228,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1627-32251",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16118,9 +16259,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 41.04,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -16134,7 +16275,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1627-25476",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16165,9 +16306,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 41.04,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -16181,7 +16322,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1627-34108",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16212,9 +16353,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 41.04,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -16228,7 +16369,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1627-33687",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16259,9 +16400,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 41.04,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -16275,7 +16416,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1627-34395",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16306,9 +16447,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 41.04,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -16322,7 +16463,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1627-34336",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16383,9 +16524,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 23,20 a R$ 37,12 (preço da plataforma)",
+   "preco_texto": "R$ 23,20 (preço da plataforma)",
    "preco_min": 23.2,
-   "preco_max": 37.12,
+   "preco_max": 23.2,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -16944,9 +17085,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 a R$ 57 (preço da plataforma)",
+   "preco_texto": "R$ 45,60 (preço da plataforma)",
    "preco_min": 45.6,
-   "preco_max": 57.0,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -17111,9 +17252,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 a R$ 72,95 (preço da plataforma)",
+   "preco_texto": "R$ 45,60 a R$ 66,11 (preço da plataforma)",
    "preco_min": 45.6,
-   "preco_max": 72.95,
+   "preco_max": 66.11,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -17310,8 +17451,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 50,16 (preço da plataforma)",
-   "preco_min": 41.04,
+   "preco_texto": "R$ 43,32 a R$ 50,16 (preço da plataforma)",
+   "preco_min": 43.32,
    "preco_max": 50.16,
    "gratis": false,
    "classificacao": "14 anos",
@@ -17469,9 +17610,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 87,77 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 a R$ 61,55 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 87.77,
+   "preco_max": 61.55,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -17485,7 +17626,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-4-31537",
-   "faixa": "acima80",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -17516,9 +17657,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 59,27 a R$ 85,49 (preço da plataforma)",
+   "preco_texto": "R$ 59,27 a R$ 61,55 (preço da plataforma)",
    "preco_min": 59.27,
-   "preco_max": 85.49,
+   "preco_max": 61.55,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -17532,7 +17673,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-4-32983",
-   "faixa": "acima80",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -17563,9 +17704,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 57 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 a R$ 41,04 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 57.0,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -17682,9 +17823,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 59,27 a R$ 85,49 (preço da plataforma)",
+   "preco_texto": "R$ 59,27 a R$ 61,55 (preço da plataforma)",
    "preco_min": 59.27,
-   "preco_max": 85.49,
+   "preco_max": 61.55,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -17698,7 +17839,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-4-33422",
-   "faixa": "acima80",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -18483,9 +18624,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 44,46 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 39,90 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 44.46,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -18499,7 +18640,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-354-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -18530,9 +18671,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 39,90 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
    "preco_min": 39.9,
-   "preco_max": 47.88,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -18546,7 +18687,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-354-32983",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -18572,9 +18713,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 39,90 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
    "preco_min": 39.9,
-   "preco_max": 47.88,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -18588,7 +18729,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-354-29919",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -19605,9 +19746,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 70,67 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 54,72 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 70.67,
+   "preco_max": 54.72,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -19652,9 +19793,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 45,60 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 45.6,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -19668,7 +19809,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-3-32983",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -19699,9 +19840,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 54,72 a R$ 57 (preço da plataforma)",
+   "preco_texto": "R$ 54,72 (preço da plataforma)",
    "preco_min": 54.72,
-   "preco_max": 57.0,
+   "preco_max": 54.72,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -19746,9 +19887,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 45,60 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 45.6,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -19762,7 +19903,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-3-29919",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -21019,6 +21160,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965226"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87418043"
     },
@@ -21026,6 +21172,11 @@
      "data": "2026-12-21",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87418104"
+    },
+    {
+     "data": "2026-12-21",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965216"
     },
     {
      "data": "2026-12-21",
@@ -21039,6 +21190,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965218"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87418035"
     },
@@ -21046,6 +21202,11 @@
      "data": "2026-12-22",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87418046"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965247"
     },
     {
      "data": "2026-12-22",
@@ -21059,6 +21220,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965229"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "16:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87418045"
     },
@@ -21069,14 +21235,19 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "22:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965233"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "23:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87965250"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 49,02 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 49.02,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -21090,7 +21261,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1210-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -21121,9 +21292,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 47.88,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -21137,7 +21308,54 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1210-32983",
-   "faixa": "ate80",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemark Metropolitano Barra",
+   "endereco": "Av. Abelardo Bueno 1300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-21",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965230"
+    },
+    {
+     "data": "2026-12-22",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965235"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "11:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965231"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
+   "preco_min": 36.48,
+   "preco_max": 36.48,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
+   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
+   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-17-cine-1210-29919",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -21285,6 +21503,11 @@
     },
     {
      "data": "2026-12-21",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965227"
+    },
+    {
+     "data": "2026-12-21",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87237588"
     },
@@ -21390,6 +21613,11 @@
     },
     {
      "data": "2026-12-22",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965222"
+    },
+    {
+     "data": "2026-12-22",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87237591"
     },
@@ -21492,6 +21720,11 @@
      "data": "2026-12-23",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87243163"
+    },
+    {
+     "data": "2026-12-23",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87965246"
     },
     {
      "data": "2026-12-23",
@@ -22054,9 +22287,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 86,63 a R$ 99,17 (preço da plataforma)",
+   "preco_texto": "R$ 86,63 (preço da plataforma)",
    "preco_min": 86.63,
-   "preco_max": 99.17,
+   "preco_max": 86.63,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -22173,9 +22406,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 86,63 a R$ 98,03 (preço da plataforma)",
+   "preco_texto": "R$ 86,63 (preço da plataforma)",
    "preco_min": 86.63,
-   "preco_max": 98.03,
+   "preco_max": 86.63,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -22754,9 +22987,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 45,60 (preço da plataforma)",
    "preco_min": 45.6,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -22873,9 +23106,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 45,60 (preço da plataforma)",
    "preco_min": 45.6,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -22903,26 +23136,6 @@
    "bairro": "Recreio",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "16:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87978721"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "17:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87978723"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "18:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87978792"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "19:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87978727"
-    },
     {
      "data": "2026-12-23",
      "hora": "16:30",
@@ -22976,16 +23189,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-22",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87978724"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "18:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87978725"
-    },
-    {
      "data": "2026-12-23",
      "hora": "17:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87978771"
@@ -22997,9 +23200,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 37,45 a R$ 41,73 (preço da plataforma)",
+   "preco_texto": "R$ 37,45 (preço da plataforma)",
    "preco_min": 37.45,
-   "preco_max": 41.73,
+   "preco_max": 37.45,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -23013,7 +23216,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1280-22791",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -23049,11 +23252,6 @@
     },
     {
      "data": "2026-12-21",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251597"
-    },
-    {
-     "data": "2026-12-21",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87256288"
     },
@@ -23071,11 +23269,6 @@
      "data": "2026-12-21",
      "hora": "17:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87945797"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "18:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251588"
     },
     {
      "data": "2026-12-21",
@@ -23101,11 +23294,6 @@
      "data": "2026-12-21",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87974513"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87251275"
     },
     {
      "data": "2026-12-21",
@@ -23841,9 +24029,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 50.16,
+   "preco_max": 38.76,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -23857,7 +24045,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-502-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -23960,9 +24148,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 50.16,
+   "preco_max": 38.76,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -23976,7 +24164,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-502-30202",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -24704,9 +24892,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -24751,9 +24939,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -24798,9 +24986,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -24890,9 +25078,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -24937,9 +25125,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -24999,9 +25187,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -25061,9 +25249,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -25108,9 +25296,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -25245,9 +25433,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -25359,9 +25547,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 54.72,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -26022,9 +26210,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 43,32 a R$ 52,44 (preço da plataforma)",
+   "preco_texto": "R$ 43,32 (preço da plataforma)",
    "preco_min": 43.32,
-   "preco_max": 52.44,
+   "preco_max": 43.32,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -26141,9 +26329,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 52,44 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 52.44,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -26188,9 +26376,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 52,44 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 52.44,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -27112,9 +27300,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 43,32 a R$ 57 (preço da plataforma)",
+   "preco_texto": "R$ 43,32 (preço da plataforma)",
    "preco_min": 43.32,
-   "preco_max": 57.0,
+   "preco_max": 43.32,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -27528,9 +27716,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 50.16,
+   "preco_max": 38.76,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -27544,7 +27732,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-901-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -27575,9 +27763,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 50.16,
+   "preco_max": 38.76,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -27591,7 +27779,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-901-30202",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -28384,9 +28572,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 84,35 a R$ 109,43 (preço da plataforma)",
+   "preco_texto": "R$ 84,35 a R$ 88,91 (preço da plataforma)",
    "preco_min": 84.35,
-   "preco_max": 109.43,
+   "preco_max": 88.91,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -28503,9 +28691,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 84,35 a R$ 100,31 (preço da plataforma)",
+   "preco_texto": "R$ 84,35 (preço da plataforma)",
    "preco_min": 84.35,
-   "preco_max": 100.31,
+   "preco_max": 84.35,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -28635,9 +28823,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 84,35 a R$ 109,43 (preço da plataforma)",
+   "preco_texto": "R$ 84,35 a R$ 88,91 (preço da plataforma)",
    "preco_min": 84.35,
-   "preco_max": 109.43,
+   "preco_max": 88.91,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -28729,9 +28917,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 60,41 a R$ 79,79 (preço da plataforma)",
+   "preco_texto": "R$ 60,41 (preço da plataforma)",
    "preco_min": 60.41,
-   "preco_max": 79.79,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -28776,9 +28964,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 60,41 a R$ 79,79 (preço da plataforma)",
+   "preco_texto": "R$ 60,41 (preço da plataforma)",
    "preco_min": 60.41,
-   "preco_max": 79.79,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -28823,9 +29011,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 60,41 a R$ 79,79 (preço da plataforma)",
+   "preco_texto": "R$ 60,41 (preço da plataforma)",
    "preco_min": 60.41,
-   "preco_max": 79.79,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -28885,9 +29073,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 a R$ 79,79 (preço da plataforma)",
-   "preco_min": 22.8,
-   "preco_max": 79.79,
+   "preco_texto": "R$ 60,41 (preço da plataforma)",
+   "preco_min": 60.41,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -28942,9 +29130,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 79,79 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 a R$ 60,41 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 79.79,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -28999,9 +29187,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 79,79 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 a R$ 60,41 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 79.79,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -29056,9 +29244,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 a R$ 79,79 (preço da plataforma)",
-   "preco_min": 22.8,
-   "preco_max": 79.79,
+   "preco_texto": "R$ 60,41 (preço da plataforma)",
+   "preco_min": 60.41,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -29133,9 +29321,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 60,41 a R$ 79,79 (preço da plataforma)",
+   "preco_texto": "R$ 60,41 (preço da plataforma)",
    "preco_min": 60.41,
-   "preco_max": 79.79,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -29244,9 +29432,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 79,79 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 79.79,
+   "preco_max": 19.38,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -29260,7 +29448,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-506-34336",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -29316,9 +29504,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 79,79 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 a R$ 60,41 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 79.79,
+   "preco_max": 60.41,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -29405,9 +29593,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 39,90 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
    "preco_min": 39.9,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -29421,7 +29609,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-33331",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -29442,9 +29630,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 a R$ 22,80 (preço da plataforma)",
+   "preco_texto": "R$ 20,52 (preço da plataforma)",
    "preco_min": 20.52,
-   "preco_max": 22.8,
+   "preco_max": 20.52,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -29479,9 +29667,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 a R$ 22,80 (preço da plataforma)",
+   "preco_texto": "R$ 20,52 (preço da plataforma)",
    "preco_min": 20.52,
-   "preco_max": 22.8,
+   "preco_max": 20.52,
    "gratis": false,
    "classificacao": "Livre",
    "acessibilidade": "",
@@ -29521,8 +29709,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 a R$ 39,90 (preço da plataforma)",
-   "preco_min": 22.8,
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
+   "preco_min": 39.9,
    "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
@@ -29605,9 +29793,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 39,90 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
    "preco_min": 39.9,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -29621,7 +29809,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-33218",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -29699,9 +29887,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 a R$ 39,90 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -29715,7 +29903,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-32597",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -29761,9 +29949,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 39,90 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
    "preco_min": 39.9,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -29777,7 +29965,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-34141",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -29892,9 +30080,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 a R$ 39,90 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -29908,7 +30096,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -29954,9 +30142,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 39,90 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
    "preco_min": 39.9,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -29970,7 +30158,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-32251",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -30149,9 +30337,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 39,90 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
    "preco_min": 39.9,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -30165,7 +30353,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-33687",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -30233,9 +30421,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 39,90 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 39,90 (preço da plataforma)",
    "preco_min": 39.9,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -30249,7 +30437,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-34395",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -30443,9 +30631,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 a R$ 39,90 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -30459,7 +30647,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-34336",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -30552,9 +30740,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 a R$ 53,58 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 a R$ 39,90 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 53.58,
+   "preco_max": 39.9,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -30568,7 +30756,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-34-25347",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -30636,9 +30824,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 50,16 a R$ 75,23 (preço da plataforma)",
+   "preco_texto": "R$ 50,16 (preço da plataforma)",
    "preco_min": 50.16,
-   "preco_max": 75.23,
+   "preco_max": 50.16,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -30698,9 +30886,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 88,91 a R$ 102,59 (preço da plataforma)",
+   "preco_texto": "R$ 88,91 (preço da plataforma)",
    "preco_min": 88.91,
-   "preco_max": 102.59,
+   "preco_max": 88.91,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -31164,9 +31352,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 98,03 a R$ 116,27 (preço da plataforma)",
+   "preco_texto": "R$ 98,03 (preço da plataforma)",
    "preco_min": 98.03,
-   "preco_max": 116.27,
+   "preco_max": 98.03,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -31403,9 +31591,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 38,76 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 38.76,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -32166,9 +32354,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 30,78 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 30,78 a R$ 41,04 (preço da plataforma)",
    "preco_min": 30.78,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -32213,9 +32401,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 30,78 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 30,78 a R$ 41,04 (preço da plataforma)",
    "preco_min": 30.78,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -32452,9 +32640,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 30,78 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 30,78 a R$ 41,04 (preço da plataforma)",
    "preco_min": 30.78,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -33028,9 +33216,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 93,47 a R$ 102,59 (preço da plataforma)",
+   "preco_texto": "R$ 93,47 (preço da plataforma)",
    "preco_min": 93.47,
-   "preco_max": 102.59,
+   "preco_max": 93.47,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -33065,9 +33253,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 43,32 a R$ 61,55 (preço da plataforma)",
+   "preco_texto": "R$ 43,32 (preço da plataforma)",
    "preco_min": 43.32,
-   "preco_max": 61.55,
+   "preco_max": 43.32,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -33825,9 +34013,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 36,48 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 47.88,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -33841,7 +34029,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-9-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -33872,9 +34060,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 36,48 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 47.88,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -33888,7 +34076,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-9-32983",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -34071,9 +34259,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 36,48 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 47.88,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -34087,7 +34275,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-9-33717",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -34772,9 +34960,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 66,11 a R$ 98,03 (preço da plataforma)",
+   "preco_texto": "R$ 66,11 (preço da plataforma)",
    "preco_min": 66.11,
-   "preco_max": 98.03,
+   "preco_max": 66.11,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -34788,7 +34976,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-423-31537",
-   "faixa": "acima80",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -34901,9 +35089,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 98,03 a R$ 116,27 (preço da plataforma)",
+   "preco_texto": "R$ 98,03 (preço da plataforma)",
    "preco_min": 98.03,
-   "preco_max": 116.27,
+   "preco_max": 98.03,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -35138,9 +35326,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 66,11 a R$ 116,27 (preço da plataforma)",
+   "preco_texto": "R$ 66,11 a R$ 98,03 (preço da plataforma)",
    "preco_min": 66.11,
-   "preco_max": 116.27,
+   "preco_max": 98.03,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -35252,9 +35440,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 52,44 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 38,76 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 52.44,
+   "preco_max": 38.76,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -35268,7 +35456,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-18-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -35887,9 +36075,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 61,55 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 61.55,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -35934,9 +36122,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 61,55 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 61.55,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -36852,9 +37040,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 25,08 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 25,08 a R$ 29,64 (preço da plataforma)",
    "preco_min": 25.08,
-   "preco_max": 41.04,
+   "preco_max": 29.64,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -36868,7 +37056,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1273-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -37091,9 +37279,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 25,08 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 25,08 a R$ 29,64 (preço da plataforma)",
    "preco_min": 25.08,
-   "preco_max": 41.04,
+   "preco_max": 29.64,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -37107,7 +37295,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1273-34336",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -37720,9 +37908,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 27,36 a R$ 45,60 (preço da plataforma)",
+   "preco_texto": "R$ 27,36 a R$ 34,20 (preço da plataforma)",
    "preco_min": 27.36,
-   "preco_max": 45.6,
+   "preco_max": 34.2,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -37736,7 +37924,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-855-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -38528,9 +38716,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 41,04 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -38590,9 +38778,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 28,50 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 28,50 a R$ 41,04 (preço da plataforma)",
    "preco_min": 28.5,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -38637,9 +38825,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 41,04 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -38684,9 +38872,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 41,04 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -38843,9 +39031,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 41,04 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -38890,9 +39078,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 41,04 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 50.16,
+   "preco_max": 41.04,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -39477,9 +39665,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 54.72,
+   "preco_max": 50.16,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -39681,9 +39869,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 33,06 a R$ 91,19 (preço da plataforma)",
+   "preco_texto": "R$ 33,06 a R$ 77,51 (preço da plataforma)",
    "preco_min": 33.06,
-   "preco_max": 91.19,
+   "preco_max": 77.51,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -39697,7 +39885,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-25-31537",
-   "faixa": "acima80",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -39743,9 +39931,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 45,60 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -39790,9 +39978,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 45,60 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -39837,9 +40025,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 45,60 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -39914,9 +40102,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 30,78 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 30,78 a R$ 45,60 (preço da plataforma)",
    "preco_min": 30.78,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -40073,9 +40261,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 45,60 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -40120,9 +40308,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 45,60 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -40167,9 +40355,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 45,60 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -40214,9 +40402,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 59,27 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 45,60 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 59.27,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -41159,19 +41347,9 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-21",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956662"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956701"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "21:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956665"
+     "data": "2026-12-22",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87982075"
     },
     {
      "data": "2026-12-22",
@@ -41190,6 +41368,11 @@
     },
     {
      "data": "2026-12-23",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87982064"
+    },
+    {
+     "data": "2026-12-23",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87956707"
     },
@@ -41205,9 +41388,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
-   "preco_min": 29.64,
-   "preco_max": 47.88,
+   "preco_texto": "R$ 26,22 a R$ 36,48 (preço da plataforma)",
+   "preco_min": 26.22,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -41221,7 +41404,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1062-31537",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -41252,9 +41435,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 36,48 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 47.88,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -41268,7 +41451,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1062-32983",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -41329,9 +41512,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 36,48 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 47.88,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -41345,7 +41528,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1062-29919",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -41480,17 +41663,12 @@
      "data": "2026-12-22",
      "hora": "12:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87957002"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "12:05",
-     "compra": "https://checkout.ingresso.com/?sessionId=87956998"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 36,48 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 47.88,
+   "preco_max": 36.48,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -41504,7 +41682,7 @@
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-17-cine-1062-33717",
-   "faixa": "ate80",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -41535,11 +41713,6 @@
     },
     {
      "data": "2026-12-21",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246201"
-    },
-    {
-     "data": "2026-12-21",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87425992"
     },
@@ -41555,11 +41728,6 @@
     },
     {
      "data": "2026-12-21",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245826"
-    },
-    {
-     "data": "2026-12-21",
      "hora": "19:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87426028"
     },
@@ -41572,11 +41740,6 @@
      "data": "2026-12-21",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87248456"
-    },
-    {
-     "data": "2026-12-21",
-     "hora": "20:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246050"
     },
     {
      "data": "2026-12-21",
@@ -41600,11 +41763,6 @@
     },
     {
      "data": "2026-12-22",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246132"
-    },
-    {
-     "data": "2026-12-22",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87426037"
     },
@@ -41620,11 +41778,6 @@
     },
     {
      "data": "2026-12-22",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87247010"
-    },
-    {
-     "data": "2026-12-22",
      "hora": "19:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87426059"
     },
@@ -41637,11 +41790,6 @@
      "data": "2026-12-22",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87248463"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246010"
     },
     {
      "data": "2026-12-22",
@@ -41665,11 +41813,6 @@
     },
     {
      "data": "2026-12-23",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87246015"
-    },
-    {
-     "data": "2026-12-23",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87426003"
     },
@@ -41685,11 +41828,6 @@
     },
     {
      "data": "2026-12-23",
-     "hora": "17:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245936"
-    },
-    {
-     "data": "2026-12-23",
      "hora": "19:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87426063"
     },
@@ -41702,11 +41840,6 @@
      "data": "2026-12-23",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87248460"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "20:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=87245876"
     },
     {
      "data": "2026-12-23",
@@ -42009,9 +42142,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 57 a R$ 66,11 (preço da plataforma)",
+   "preco_texto": "R$ 57 (preço da plataforma)",
    "preco_min": 57.0,
-   "preco_max": 66.11,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -42056,9 +42189,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 57 a R$ 66,11 (preço da plataforma)",
+   "preco_texto": "R$ 57 (preço da plataforma)",
    "preco_min": 57.0,
-   "preco_max": 66.11,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -42103,9 +42236,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 57 a R$ 66,11 (preço da plataforma)",
+   "preco_texto": "R$ 57 (preço da plataforma)",
    "preco_min": 57.0,
-   "preco_max": 66.11,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -42242,9 +42375,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 57 a R$ 66,11 (preço da plataforma)",
+   "preco_texto": "R$ 57 (preço da plataforma)",
    "preco_min": 57.0,
-   "preco_max": 66.11,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -44144,6 +44277,42 @@
    "status": "conferido"
   },
   {
+   "titulo": "Azougue Nazaré + Maracatu, maracatus",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-12",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 2 filmes: Azougue Nazaré (Tiago Melo, 2018, 85 min); Maracatu, maracatus (Marcelo Gomes, 1995, 14 min). Mostra: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_en": "A programme of 2 films: Azougue Nazaré (Tiago Melo, 2018, 85 min); Maracatu, maracatus (Marcelo Gomes, 1995, 14 min). Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Sesión con 2 películas: Azougue Nazaré (Tiago Melo, 2018, 85 min); Maracatu, maracatus (Marcelo Gomes, 1995, 14 min). Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-5e0dc5eb51",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
    "titulo": "Bandidos em Orgosolo",
    "areas": [
     "Cinema"
@@ -44383,9 +44552,9 @@
    "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "sinopse": "Título original: Heat. Direção de Michael Mann. EUA, 1995. Mostra: Janeiro incontornável.",
-   "sinopse_en": "Original title: Heat. Directed by Michael Mann. United States, 1995. Series: Janeiro incontornável.",
-   "sinopse_es": "Título original: Heat. Dirección de Michael Mann. Estados Unidos, 1995. Ciclo: Janeiro incontornável.",
+   "sinopse": "Título original: Heat. Direção de Michael Mann. EUA, 1995, 170 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Heat. Directed by Michael Mann. United States, 1995, 170 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Heat. Dirección de Michael Mann. Estados Unidos, 1995, 170 min. Ciclo: Janeiro incontornável.",
    "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
    "link": "https://mam.rio/cinemateca/agenda/este-mes/",
    "link_espaco": "https://mam.rio/cinemateca/",
@@ -44428,6 +44597,42 @@
    "mostra_link": "",
    "origem": "grade da casa",
    "id": "grade-21326c54a2",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Inferno no deserto",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Play Dirty. Direção de André De Toth. Reino Unido, 1969, 118 min. Mostra: Homenagem a Michael Caine.",
+   "sinopse_en": "Original title: Play Dirty. Directed by André De Toth. United Kingdom, 1969, 118 min. Series: Homenagem a Michael Caine.",
+   "sinopse_es": "Título original: Play Dirty. Dirección de André De Toth. Reino Unido, 1969, 118 min. Ciclo: Homenagem a Michael Caine.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-10e5e0a73f",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -44720,6 +44925,42 @@
    "status": "conferido"
   },
   {
+   "titulo": "Não amarás",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "16:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Krótki film o milosci. Direção de Krzysztof Kieslowski. Polônia, 1988, 87 min. Mostra: Circuito aberto.",
+   "sinopse_en": "Original title: Krótki film o milosci. Directed by Krzysztof Kieslowski. Poland, 1988, 87 min. Series: Circuito aberto.",
+   "sinopse_es": "Título original: Krótki film o milosci. Dirección de Krzysztof Kieslowski. Polonia, 1988, 87 min. Ciclo: Circuito aberto.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "origem": "grade da casa",
+   "id": "grade-d4e5e57960",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
    "titulo": "O ano em que o frevo não foi pra rua",
    "areas": [
     "Cinema"
@@ -44876,7 +45117,7 @@
    "sessoes": [
     {
      "data": "2027-01-10",
-     "hora": "16:10"
+     "hora": "18:00"
     }
    ],
    "cartaz": null,

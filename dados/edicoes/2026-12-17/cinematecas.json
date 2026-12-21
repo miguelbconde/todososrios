@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-12-20T08:14-03:00",
+ "feito_em": "2026-12-21T10:20-03:00",
  "mostras_cobertas": [
   {
    "titulo": "Magic Meryl",
@@ -1408,6 +1408,42 @@
    "id": "grade-a79f23b0df"
   },
   {
+   "titulo": "Azougue Nazaré + Maracatu, maracatus",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-12",
+     "hora": "16:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Sessão com 2 filmes: Azougue Nazaré (Tiago Melo, 2018, 85 min); Maracatu, maracatus (Marcelo Gomes, 1995, 14 min). Mostra: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_en": "A programme of 2 films: Azougue Nazaré (Tiago Melo, 2018, 85 min); Maracatu, maracatus (Marcelo Gomes, 1995, 14 min). Series: VI Mostra de Cinema Petrobras CasaBloco.",
+   "sinopse_es": "Sesión con 2 películas: Azougue Nazaré (Tiago Melo, 2018, 85 min); Maracatu, maracatus (Marcelo Gomes, 1995, 14 min). Ciclo: VI Mostra de Cinema Petrobras CasaBloco.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "TER 12 JAN . 16h — VI Mostra de Cinema Petrobras CasaBloco. Azougue Nazaré , de Tiago Melo. Brasil, 2018. 85’. + Maracatu, maracatus , de Marcelo Gomes. Brasil, 1995. Documentário. 14′. Em DCP. Legendas em inglês. Classificação indicativa 14 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-5e0dc5eb51"
+  },
+  {
    "titulo": "Bandidos em Orgosolo",
    "areas": [
     "Cinema"
@@ -1647,14 +1683,14 @@
    "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "sinopse": "Título original: Heat. Direção de Michael Mann. EUA, 1995. Mostra: Janeiro incontornável.",
-   "sinopse_en": "Original title: Heat. Directed by Michael Mann. United States, 1995. Series: Janeiro incontornável.",
-   "sinopse_es": "Título original: Heat. Dirección de Michael Mann. Estados Unidos, 1995. Ciclo: Janeiro incontornável.",
+   "sinopse": "Título original: Heat. Direção de Michael Mann. EUA, 1995, 170 min. Mostra: Janeiro incontornável.",
+   "sinopse_en": "Original title: Heat. Directed by Michael Mann. United States, 1995, 170 min. Series: Janeiro incontornável.",
+   "sinopse_es": "Título original: Heat. Dirección de Michael Mann. Estados Unidos, 1995, 170 min. Ciclo: Janeiro incontornável.",
    "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
    "link": "https://mam.rio/cinemateca/agenda/este-mes/",
    "link_espaco": "https://mam.rio/cinemateca/",
    "mostra_link": "",
-   "trecho_fonte": "SEX 22 JAN . 18h30 — Janeiro incontornável. Fogo contra fogo (Heat), de Michael Mann. EUA, 1995. Com Al Pacino, Robert De Niro, Val Kilmer. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "trecho_fonte": "SEX 22 JAN . 18h30 — Janeiro incontornável. Fogo contra fogo (Heat), de Michael Mann. EUA, 1995. Com Al Pacino, Robert De Niro, Val Kilmer. 170′. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-f6cdea8fa8"
@@ -1694,6 +1730,42 @@
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-21326c54a2"
+  },
+  {
+   "titulo": "Inferno no deserto",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Play Dirty. Direção de André De Toth. Reino Unido, 1969, 118 min. Mostra: Homenagem a Michael Caine.",
+   "sinopse_en": "Original title: Play Dirty. Directed by André De Toth. United Kingdom, 1969, 118 min. Series: Homenagem a Michael Caine.",
+   "sinopse_es": "Título original: Play Dirty. Dirección de André De Toth. Reino Unido, 1969, 118 min. Ciclo: Homenagem a Michael Caine.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 17 JAN . 18h — Homenagem a Michael Caine. Inferno no deserto (Play Dirty), de André De Toth. Reino Unido, 1969. Com Michael Caine, Nigel Davenport, Nigel Green. 118’. Em DCP. Legendas em português. Classificação indicativa 16 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-10e5e0a73f"
   },
   {
    "titulo": "Jamary + Cilene e o mar + Procuro teu auxílio para enterrar um homem",
@@ -1984,6 +2056,42 @@
    "id": "grade-d7eb616fcb"
   },
   {
+   "titulo": "Não amarás",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
+   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "16:10"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "a confirmar",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Krótki film o milosci. Direção de Krzysztof Kieslowski. Polônia, 1988, 87 min. Mostra: Circuito aberto.",
+   "sinopse_en": "Original title: Krótki film o milosci. Directed by Krzysztof Kieslowski. Poland, 1988, 87 min. Series: Circuito aberto.",
+   "sinopse_es": "Título original: Krótki film o milosci. Dirección de Krzysztof Kieslowski. Polonia, 1988, 87 min. Ciclo: Circuito aberto.",
+   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
+   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
+   "link_espaco": "https://mam.rio/cinemateca/",
+   "mostra_link": "",
+   "trecho_fonte": "DOM 10 JAN . 16h10 — Circuito aberto. Não amarás (Krótki film o milosci), de Krzysztof Kieslowski. Polônia, 1988. Com Grazyna Szapolowska, Olaf Lubaszenko, Stefania Iwinska. 87’. Em DCP. Legendas em português. Classificação indicativa 16 anos.",
+   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
+   "origem": "grade da casa",
+   "id": "grade-d4e5e57960"
+  },
+  {
    "titulo": "O ano em que o frevo não foi pra rua",
    "areas": [
     "Cinema"
@@ -2140,7 +2248,7 @@
    "sessoes": [
     {
      "data": "2027-01-10",
-     "hora": "16:10"
+     "hora": "18:00"
     }
    ],
    "cartaz": null,
@@ -2158,7 +2266,7 @@
    "link": "https://mam.rio/cinemateca/agenda/este-mes/",
    "link_espaco": "https://mam.rio/cinemateca/",
    "mostra_link": "",
-   "trecho_fonte": "DOM 10 JAN . 16h10 — Janeiro incontornável. Os pássaros (The Birds), de Alfred Hitchcock. EUA, 1963. Com Rod Taylor, Tippi Hedren, Jessica Tandy. 115’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
+   "trecho_fonte": "DOM 10 JAN . 18h — Janeiro incontornável. Os pássaros (The Birds), de Alfred Hitchcock. EUA, 1963. Com Rod Taylor, Tippi Hedren, Jessica Tandy. 115’. Em DCP. Legendas em português. Classificação indicativa 14 anos.",
    "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
    "origem": "grade da casa",
    "id": "grade-eda49d38d9"
