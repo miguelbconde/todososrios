@@ -5,7 +5,7 @@
   "fim": "2027-02-19",
   "titulo": "Programação de hoje até 19 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-21T05:49-03:00",
+ "atualizado_em": "2026-12-21T05:51-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -4657,6 +4657,10 @@
     {
      "data": "2027-01-01",
      "hora": "18:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "18:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -4681,7 +4685,7 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26",
    "id": "f-75a18cd8c7",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17",
+   "atualizado_em": "2026-12-21",
    "sinopse_en": "Forró at Praça São Salvador, Laranjeiras.",
    "sinopse_es": "Forró en Praça São Salvador, Laranjeiras.",
    "faixa": "gratis",
@@ -4882,6 +4886,10 @@
     {
      "data": "2027-01-01",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -4906,7 +4914,7 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26",
    "id": "f-9c32f4fcb4",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17",
+   "atualizado_em": "2026-12-21",
    "sinopse_en": "Forró at Forró da Glória.",
    "sinopse_es": "Forró en Forró da Glória.",
    "faixa": "gratis",
@@ -5133,6 +5141,10 @@
     {
      "data": "2027-01-02",
      "hora": "14:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "14:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -5157,7 +5169,7 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/mal-de-raiz-26-12-26",
    "id": "f-563268df51",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17",
+   "atualizado_em": "2026-12-21",
    "sinopse_en": "Samba at Bar Mercadores, Centro.",
    "sinopse_es": "Samba en Bar Mercadores, Centro.",
    "faixa": "gratis",
@@ -6182,6 +6194,14 @@
     {
      "data": "2026-12-26",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "A partir de R$ 15",
@@ -6206,7 +6226,7 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-de-roda-no-baixo-copa-pub-26-12-26",
    "id": "f-efddb2fa1c",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16",
+   "atualizado_em": "2026-12-21",
    "sinopse_en": "Forró at Baixo Copa Pub, Copacabana.",
    "sinopse_es": "Forró en Baixo Copa Pub, Copacabana.",
    "faixa": "popular",
@@ -7905,6 +7925,40 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "10:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Feijoada da Família Portelense",
+   "local": "Quadra da Portela",
+   "endereco": "Rua Clara Nunes, 81",
+   "bairro": "Oswaldo Cruz",
+   "regiao": "Zona Norte",
+   "sinopse": "Feijoada com samba na quadra da Portela, em Oswaldo Cruz.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/02-01-feijoada-da-familia-portelense",
+   "id": "f-ea98e2a46e",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "12:00"
     }
    ],
@@ -7978,6 +8032,39 @@
      "hora": "15:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba de Arerê: Galocantô e Roda de Santa",
+   "local": "Casa Aprazível",
+   "endereco": "Rua Aprazível, 5",
+   "bairro": "Santa Teresa",
+   "regiao": "Centro",
+   "sinopse": "Tarde de samba com o grupo Galocantô e a Roda de Santa na Casa Aprazível, em Santa Teresa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-de-arere-galocanto-e-roda-de-santa",
+   "id": "f-1a9ace19a1",
+   "entrou_em": "2026-12-21",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "15:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -8003,6 +8090,39 @@
    "sinopse_en": "Leandro Sapucahy presents \"Que Nem Antigamente\" at Cacique de Ramos.",
    "sinopse_es": "Leandro Sapucahy presenta \"Que Nem Antigamente\" en el Cacique de Ramos.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba do Xoxó e Wander Pires no Terraço da Vila",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda do Samba do Xoxó com o cantor Wander Pires no Terraço da Vila, em Vila Isabel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-xoxo-e-wander-pires-no-terraco-da-vila",
+   "id": "f-e229c449e9",
+   "entrou_em": "2026-12-21",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -8499,6 +8619,40 @@
    "sessoes": [
     {
      "data": "2027-01-03",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Nosso Pagode no Terraço da Vila",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de pagode do Nosso Pagode no Terraço da Vila, no 6º piso do Shopping Boulevard, em Vila Isabel.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3686763",
+   "id": "f-89134a5874",
+   "entrou_em": "2026-11-30",
+   "atualizado_em": "2026-12-21",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
      "hora": "16:00"
     }
    ],
@@ -8760,6 +8914,39 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "A partir de R$ 70 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Dominic Miller in Concert, com participação de Ritchie",
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "O guitarrista Dominic Miller faz show no Clube Manouche, com participação do cantor Ritchie.",
+   "fonte": "Sympla/Bileto (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130737",
+   "id": "f-8191bbf8ba",
+   "entrou_em": "2026-12-21",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "de R$ 80 a R$ 280",
    "preco_min": 80.0,
    "preco_max": 280.0,
@@ -8784,6 +8971,40 @@
    "entrou_em": "2026-11-25",
    "sinopse_en": "An ABBA tribute show, revamped, with the pop hits of the 1970s and 80s.",
    "sinopse_es": "Show de tributo a ABBA, renovado, con los éxitos pop de los años 70 y 80.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 110 (na Sympla)",
+   "preco_min": 110,
+   "preco_max": 110,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Unidos da Tijuca: festa de 95 anos",
+   "local": "Quadra da Unidos da Tijuca",
+   "endereco": "Av. Francisco Bicalho, 47",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "A Unidos da Tijuca comemora 95 anos com festa de samba na quadra da escola, no Santo Cristo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/gres-unidos-da-tijuca-festa-de-95-anos/3683449",
+   "id": "f-06dd475720",
+   "entrou_em": "2026-12-21",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -8840,6 +9061,39 @@
    "sinopse_en": "\"Tebas Iguaçu\" runs at Teatro Municipal Gonzaguinha, in Praça XI, from January 7 to 15.",
    "sinopse_es": "\"Tebas Iguaçu\" está en temporada en el Teatro Municipal Gonzaguinha, en Praça XI, del 7 al 15 de enero.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25 (no Bileto)",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Quintas Autorais: Diogo Mirandela apresenta Animal Político",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Na série Quintas Autorais, Diogo Mirandela apresenta o show \"Animal Político\" no Centro da Música Carioca Artur da Távola, equipamento municipal da Tijuca.",
+   "fonte": "Sympla/Bileto (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131588",
+   "id": "f-e485b64c04",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -9036,6 +9290,105 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-07",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66",
+   "preco_min": 66,
+   "preco_max": 66,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Helena Beltrão em Ella Fitzgerald canta Tom Jobim",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "A cantora Helena Beltrão revisita o encontro de Ella Fitzgerald com a obra de Tom Jobim no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/helena-beltrao-em-ella-fitzgerald-canta-tom-jobim",
+   "id": "f-f5be97a67b",
+   "entrou_em": "2026-12-21",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Pedra do Sal no Mirante do Arvrão",
+   "local": "Mirante do Arvrão",
+   "endereco": "Rua Armando de Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "O samba da Pedra do Sal sobe o Vidigal para uma tarde no Mirante do Arvrão.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pedra-do-sal-no-mirante-do-arvrao-2027-01-08",
+   "id": "f-df96909a5a",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba: Varanda de Vó",
+   "local": "Espaço Cultural Márcio Conde",
+   "endereco": "Rua H Iapi, 1-91",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Roda de samba e pagode Varanda de Vó no Espaço Cultural Márcio Conde, em Bangu.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-varanda-de-vo/3679709",
+   "id": "f-770182af35",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-08",
      "hora": "18:00"
     },
@@ -9138,6 +9491,72 @@
    "sinopse_en": "New run of the musical based on Maria Mariana's work, with script, direction and songs by Matheus Souza. Flor Gil makes her stage debut in the lead role.",
    "sinopse_es": "Nueva temporada del musical basado en la obra de Maria Mariana, con texto, dirección y canciones de Matheus Souza. Flor Gil debuta en los escenarios en el papel principal.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30 (no Bileto)",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Edmilson dos Teclados in Concert",
+   "local": "Dolores Club",
+   "endereco": "Rua do Lavradio, 10",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Show de forró de Edmilson dos Teclados no Dolores Club, na Rua do Lavradio.",
+   "fonte": "Sympla/Bileto (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131136",
+   "id": "f-1496a81406",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel",
+   "local": "Audio Rebel",
+   "endereco": "Rua Visconde de Silva, 55",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Heitor Luz e a banda Bastardos de João fazem show na Audio Rebel, em Botafogo, em noite de 15 anos na Audio Rebel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/heitor-luz-os-bastardos-de-joao-15-anos-na-audio-rebel",
+   "id": "f-434298c746",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -9502,6 +9921,39 @@
     {
      "data": "2027-01-08",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 90",
+   "preco_min": 90,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Bailão da Mart'nália",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Mart'nália leva seu bailão de samba ao Circo Voador, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bailao-da-mart-nalia-no-circo-voador",
+   "id": "f-b4ffe9e4f4",
+   "entrou_em": "2026-12-21",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
     },
     {
      "data": "2027-01-09",
@@ -9733,6 +10185,106 @@
    "sinopse_en": "Júlia Borges presents the show Elis Encontra Tom at Vinícius Show Bar, in Ipanema.",
    "sinopse_es": "Júlia Borges presenta el show Elis Encontra Tom en Vinícius Show Bar, en Ipanema.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Ensaio geral do Bangalafumenga",
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O bloco Bangalafumenga faz seu ensaio geral de 2027 na Fundição Progresso.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ensaio-geral-bangalafumenga-2027-na-fundicao",
+   "id": "f-c7bdc6243a",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Gávea Samba Clube",
+   "local": "Villa, Planetário Gávea",
+   "endereco": "Rua Vice-Governador Rubens Berardo, 100",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite de samba e pagode do Gávea Samba Clube no espaço Villa, no Planetário da Gávea.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/gavea-samba-clube-2027-01-08-22h00",
+   "id": "f-90eca3695c",
+   "entrou_em": "2026-12-21",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Feijuca com Samba: Grupo Arruda",
+   "local": "Largo do Boticário",
+   "endereco": "Beco do Boticário, 26",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Feijoada com roda de samba do Grupo Arruda no Largo do Boticário, no Cosme Velho.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijuca-com-samba-apresenta-grupo-arruda-2027-01-09",
+   "id": "f-ff87cc80c1",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
    "status": "conferido"
   },
   {

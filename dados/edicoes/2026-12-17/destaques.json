@@ -184,8 +184,8 @@
     "automatico": true
    },
    {
-    "id": "f-663bd30b9c",
-    "porque": "A preço popular, em Realengo.",
+    "id": "f-ea98e2a46e",
+    "porque": "A preço popular, em Oswaldo Cruz.",
     "automatico": true
    },
    {
@@ -237,8 +237,8 @@
   ],
   "2027-01-06": [
    {
-    "id": "f-ba91d53c2a",
-    "porque": "Em Copacabana.",
+    "id": "f-8191bbf8ba",
+    "porque": "Em Jardim Botânico.",
     "automatico": true
    },
    {
@@ -254,13 +254,18 @@
   ],
   "2027-01-07": [
    {
+    "id": "f-06dd475720",
+    "porque": "Em Santo Cristo.",
+    "automatico": true
+   },
+   {
     "id": "grade-b0b665d02f",
     "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
+    "id": "f-e485b64c04",
+    "porque": "A preço popular, em Tijuca.",
     "automatico": true
    }
   ],
@@ -271,13 +276,13 @@
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-75a18cd8c7",
+    "porque": "De graça, em Laranjeiras.",
     "automatico": true
    },
    {
-    "id": "2026-11-19-142",
-    "porque": "Em Jardim Botânico.",
+    "id": "f-c7bdc6243a",
+    "porque": "A preço popular, em Lapa.",
     "automatico": true
    }
   ],
