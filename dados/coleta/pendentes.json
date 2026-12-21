@@ -43,12 +43,6 @@
    "motivo": "horário a definir na fonte"
   },
   {
-   "fonte": "F034",
-   "titulo": "Fundição Progresso: Bloco do Silva (9/1)",
-   "data": "2027-01-09",
-   "motivo": "a fonte não dá a hora; sem release"
-  },
-  {
    "fonte": "FPLAT_fever",
    "titulo": "Edgar Allan Poe Speakeasy, Solar de Botafogo, 9 e 16/1",
    "data": "2027-01-09",
@@ -125,12 +119,6 @@
    "titulo": "Edgar Allan Poe Speakeasy (Solar de Botafogo)",
    "data": "2027-01-09",
    "motivo": "Fever confirma datas e horas (9 e 16/1), mas a página continua sem texto; formato e inteira não conferidos (já estava em pendentes)"
-  },
-  {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "Noites de Verão: Ferrugem, Farias e DJ Tartaruga",
-   "data": "2027-01-09",
-   "motivo": "a data só aparece nas datas citadas da Riotur; confirmar"
   },
   {
    "fonte": "FAGENDA_riotur",
@@ -230,18 +218,6 @@
   },
   {
    "fonte": "F034",
-   "titulo": "Fundição Progresso: SIBC de Sábado (26/12 e 2/1)",
-   "data": "2026-12-26",
-   "motivo": "a fonte não dá hora nem preço; o Tá Sendo diz grátis às 21h, sem confirmação"
-  },
-  {
-   "fonte": "F034",
-   "titulo": "Fundição Progresso: ensaio geral Bangalafumenga (8/1)",
-   "data": "2027-01-08",
-   "motivo": "a fonte não dá a hora"
-  },
-  {
-   "fonte": "F034",
    "titulo": "Fundição Progresso: ensaios da Orquestra Voadora (10 e 17/1)",
    "data": "2027-01-10",
    "motivo": "a fonte não dá a hora"
@@ -283,24 +259,6 @@
    "motivo": "a lista do site não diz se as sessões são no IMS Rio ou no de São Paulo"
   },
   {
-   "fonte": "FAGENDA_tasendo",
-   "titulo": "Família Moadir no Carioca da Gema (1/1)",
-   "data": "2027-01-01",
-   "motivo": "não deu tempo"
-  },
-  {
-   "fonte": "FAGENDA_tasendo",
-   "titulo": "Demais linhas novas do Tá Sendo (cerca de 150, em boa parte festas de boate)",
-   "data": "2026-12-17",
-   "motivo": "não deu tempo; triagem pela redação de segunda"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Demais linhas novas da Sympla, grupo cultural (cerca de 70)",
-   "data": "2026-12-17",
-   "motivo": "não deu tempo"
-  },
-  {
    "fonte": "F019",
    "titulo": "CCBB Rio: páginas de programação novas (Palavras em Cena, Magic Meryl, Música no Museu, PT-BR Mostra de Teatro Brasil, Resenha Baile Black Bom)",
    "data": "2026-12-17",
@@ -320,7 +278,7 @@
   },
   {
    "fonte": "FPLAT_sympla",
-   "titulo": "Bileto sem local: EPIC – O Musical Odisseia, O Tempo Dela, Murilo Couto, Upa que Pariu, Quintas Autorais (Diogo Mirandela)",
+   "titulo": "Bileto sem local: EPIC – O Musical Odisseia, O Tempo Dela, Murilo Couto, Upa que Pariu",
    "data": "2027-01-07",
    "motivo": "local não lido na ronda"
   },
@@ -340,13 +298,55 @@
    "fonte": "Shotgun",
    "titulo": "Leitura da Shotgun (21/12 em diante)",
    "data": "2026-12-21",
-   "motivo": "leitura de páginas recusada nesta rodada (sem aprovação)"
+   "motivo": "leitura de páginas recusada nesta rodada (pedido de permissão sem resposta)"
   },
   {
    "fonte": "CidadeCULT",
    "titulo": "Leitura do feed do CidadeCULT",
-   "data": "2026-12-18",
-   "motivo": "leitura de páginas recusada nesta rodada (sem aprovação)"
+   "data": "2026-12-21",
+   "motivo": "leitura de páginas recusada nesta rodada (pedido de permissão sem resposta)"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Bileto sem local: Memórias do Samba com Teresa Cristina e Velha Guarda da Mangueira (21/12), Canto de Rainha (27/1), Rhana Abreu – Tributo a Cássia Eller (13/1), Darwin Del Fabro (18/2), As Coisas que me Tiram o Sono (12/1 a 23/2)",
+   "data": "2026-12-21",
+   "motivo": "local não lido na ronda (leitura do Bileto falhou)"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Rio Scenarium: Samba & Feijoada com Priscila Gouvêa (23/1) e shows de 2, 6, 7, 8 e 9/1 (Sarah Sih, Grupo Arruda, Enzo Belmonte, Diana Rose, Raoni e Dandara)",
+   "data": "2027-01-02",
+   "motivo": "a fonte não dá a hora real (23h59 é hora padrão)"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Encontro de Rodas na Roda Gigante Yup Star (26/12) e Mel Veste Branco no Beco da Cultura (27/12)",
+   "data": "2026-12-26",
+   "motivo": "falta endereço (Yup Star) ou gênero (Mel)"
+  },
+  {
+   "fonte": "FPLAT_bilheteriadigital",
+   "titulo": "De Boa na Lagoa, 16 e 30/1",
+   "data": "2027-01-16",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "FPLAT_uhuu",
+   "titulo": "Por Dentro dos Livros (Teatro Bangu Shopping, 16/1)",
+   "data": "2027-01-16",
+   "motivo": "página sem descrição do espetáculo"
+  },
+  {
+   "fonte": "F092",
+   "titulo": "IMS: sessões de cinema de 29/12 a 5/1",
+   "data": "2026-12-29",
+   "motivo": "a lista do site não diz se as sessões são no IMS Rio ou no de São Paulo"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Demais linhas novas do Tá Sendo (cerca de 100, quase todas festas de boate, open bar ou com preço/hora duvidosos)",
+   "data": "2026-12-21",
+   "motivo": "triadas e deixadas de fora nesta rodada"
   }
  ]
 }
