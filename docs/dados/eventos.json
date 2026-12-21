@@ -5,7 +5,7 @@
   "fim": "2027-02-19",
   "titulo": "Programação de hoje até 19 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-21T05:51-03:00",
+ "atualizado_em": "2026-12-21T05:54-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -5359,6 +5359,39 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 41,25 (na Sympla)",
+   "preco_min": 41.25,
+   "preco_max": 41.25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba da Quinzena: último do ano",
+   "local": "Shopping Metropolitano",
+   "endereco": "Av. Embaixador Abelardo Bueno, 1.300",
+   "bairro": "Barra Olímpica",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Última roda do ano do Samba da Quinzena, no Shopping Metropolitano, na Barra Olímpica.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-da-quinzena-26-12-ultimo-sdq-do-ano/3684127",
+   "id": "f-3082e5d206",
+   "entrou_em": "2026-12-21",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 28",
    "preco_min": 28.0,
    "preco_max": 28.0,
@@ -6698,6 +6731,39 @@
      "hora": "15:00"
     }
    ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz",
+   "local": "Quadra do Império Serrano",
+   "endereco": "Av. Ministro Edgard Romero, 114",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Arlindinho e o Samba de Caboclo cantam a obra de Arlindo Cruz na quadra do Império Serrano, em Madureira.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-mercado-velho-arlindinho-e-samba-de-caboclo-canta-para-arlindo-cruz/3683565",
+   "id": "f-58f060e964",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "15:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 18,99 (na Sympla)",
    "preco_min": 18.99,
    "preco_max": 18.99,
@@ -6977,6 +7043,39 @@
    "sessoes": [
     {
      "data": "2026-12-27",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Menage Musical: especial de fim de ano",
+   "local": "Mad Brew",
+   "endereco": "Rua Capitão Salomão, 43",
+   "bairro": "Humaitá",
+   "regiao": "Zona Sul",
+   "sinopse": "Show do Menage Musical, com repertório que passa por samba, pop, rock, reggae e blues, no bar Mad Brew, no Humaitá.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/menage-musical-especial-de-fim-de-ano-mad-brew/3685308",
+   "id": "f-be9f269362",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
      "hora": "18:00"
     }
    ],
@@ -7214,6 +7313,39 @@
    "entrou_em": "2026-12-15",
    "sinopse_en": "Pagode show with Samba do Rico at Bar da Lapa.",
    "sinopse_es": "Show de pagode con el Samba do Rico en Bar da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Plateia R$ 40 (inteira) e R$ 20 (meia); balcão R$ 30 (inteira) e R$ 15 (meia)",
+   "preco_min": 15,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Ivan Lins: 80 anos",
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "endereco": "Av. República do Paraguai, 230",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Ivan Lins comemora 80 anos de vida e 55 de carreira num show que percorre sua trajetória, de \"Madalena\" e \"Começar de Novo\" a canções que ele mesmo escolheu pelo que significam em sua obra.",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/ivan-lins-80-anos-28-de-dezembro",
+   "id": "f-bf9ffe8670",
+   "entrou_em": "2026-12-21",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -7750,6 +7882,40 @@
    "sessoes": [
     {
      "data": "2026-12-31",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Réveillon com o Baile Charme do Guto DJ",
+   "local": "Elandre Casa de Festas",
+   "endereco": "Rua Alcina, 107",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Baile charme de Réveillon do Guto DJ, em Madureira, com entrada gratuita.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/31-dez-20h-reveillon-baile-charme-do-guto-dj-entrada-gratuita/3686132",
+   "id": "f-af2c20d966",
+   "entrou_em": "2026-12-21",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-31",
      "hora": "21:00"
     }
    ],
@@ -8228,6 +8394,39 @@
    "sinopse_en": "Terreiro de Crioulo welcomes Paulinho Mocidade at Quintal do Terreiro, in Realengo.",
    "sinopse_es": "El Terreiro de Crioulo recibe a Paulinho Mocidade en el Quintal do Terreiro, en Realengo.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 50 (individual masculino R$ 70)",
+   "preco_min": 50,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "De Boa na Lagoa",
+   "local": "Quiosque 5 – Lagoa Rodrigo de Freitas",
+   "endereco": "Av. Borges de Medeiros, 5 (perto do Parque dos Patins)",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "Pagode de verão num quiosque da Lagoa Rodrigo de Freitas, perto do Parque dos Patins.",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/de-boa-na-lagoa-02-de-janeiro",
+   "id": "f-6959084c75",
+   "entrou_em": "2026-12-21",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -9021,6 +9220,99 @@
     },
     {
      "data": "2027-01-09",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "17:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "titulo": "A Partilha",
+   "local": "Teatro Sesc Ginástico",
+   "endereco": "Av. Graça Aranha, 187",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Depois da morte da mãe, quatro irmãs se reencontram para dividir a herança da família.",
+   "fonte": "Ingresso.com (venda oficial)",
+   "link": "https://www.ingresso.com/espetaculos/a-partilha",
+   "id": "f-ae87c0f6a3",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-09",
      "hora": "19:00"
     },
     {
@@ -9383,6 +9675,43 @@
    "id": "f-770182af35",
    "entrou_em": "2026-12-21",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-12",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira",
+   "local": "Circo Crescer e Viver",
+   "endereco": "Rua Carmo Neto, 143",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "sinopse": "A Velha Guarda Musical da Mangueira celebra 70 anos em apresentações no Circo Crescer e Viver, na Cidade Nova.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643748",
+   "id": "f-c921dcbea8",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -10297,6 +10626,44 @@
     {
      "data": "2027-01-10",
      "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Pandeirodê: Cris Barulins",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Ingresso.com (venda oficial)",
+   "sinopse": "Cris Barulins e a Banda do Barulho apresentam canções autorais sobre o mundo dos pandeiros, passeando por coco, capoeira, forró, samba e rock.",
+   "link": "https://www.ingresso.com/espetaculos/pandeirode-cris-barulins",
+   "id": "f-0530b63d4b",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
     },
     {
      "data": "2027-01-14",
@@ -10644,6 +11011,39 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 80",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Violeta de Outono",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "A banda de rock Violeta de Outono faz show no Circo Voador, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/violeta-de-outono-no-circo-voador",
+   "id": "f-8847506f1b",
+   "entrou_em": "2026-12-21",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "20:30"
     },
     {
@@ -10804,6 +11204,73 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 110",
+   "preco_min": 110,
+   "preco_max": 110,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Bloco do Silva",
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Bloco do Silva, com axé e MPB, na Fundição Progresso, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bloco-do-silva-na-fundicao",
+   "id": "f-d3b59b8f29",
+   "entrou_em": "2026-12-21",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 140",
+   "preco_min": 140,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Noites de Verão: Ferrugem e Farias",
+   "local": "Morro da Urca (Parque Bondinho Pão de Açúcar)",
+   "endereco": "Av. Pasteur, 520",
+   "bairro": "Urca",
+   "regiao": "Zona Sul",
+   "sinopse": "Ferrugem e Farias se apresentam no projeto Noites de Verão, no alto do Morro da Urca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/ferrugem-noites-de-verao",
+   "id": "f-a597652e7e",
+   "entrou_em": "2026-12-21",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-10",
      "hora": "11:00"
     },
@@ -10872,6 +11339,39 @@
    "entrou_em": "2026-12-07",
    "sinopse_en": "Ferrugem brings the Prainha event to Riocentro, in Barra Olímpica, with gates opening at 2 p.m.",
    "sinopse_es": "Ferrugem lleva el evento Prainha al Riocentro, en Barra Olímpica, con apertura de puertas a las 14 h.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Roda de samba com 5 Banjos e Grupo Origem",
+   "local": "Base do Samba",
+   "endereco": "Rua Joaquim Palhares, 497",
+   "bairro": "Praça da Bandeira",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba \"Pra beber, cantar e lembrar\", com os grupos 5 Banjos e Origem, na Base do Samba.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pra-beber-cantar-e-lembra-roda-de-samba-com-chopp-0800-5-banjos-e-grupo-origem-no-comando/3672737",
+   "id": "f-cf2ee5e7dc",
+   "entrou_em": "2026-12-21",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -11704,6 +12204,40 @@
    "sessoes": [
     {
      "data": "2027-01-16",
+     "hora": "09:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Sábado Musical com Batuca Jardim: especial Carnaval",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Ingresso.com (venda oficial)",
+   "sinopse": "Atividade de percussão brasileira para crianças e adultos, do projeto Balanço com a EcoVilla Ri Happy, nesta edição com tema de Carnaval.",
+   "link": "https://www.ingresso.com/espetaculos/sabado-musical-com-batuca-jardim-especial-carnaval",
+   "id": "f-8f89db8437",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
      "hora": "15:00"
     },
     {
@@ -12072,6 +12606,39 @@
      "hora": "14:00"
     }
    ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba de Caboclo: primeiro Quintal do ano",
+   "local": "Quintal do Terreiro",
+   "endereco": "Rua do Imperador, 1075",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Primeira roda do ano do Samba de Caboclo no Quintal do Terreiro, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-de-caboclo-primeiro-quintal-do-ano-realengo/3685809",
+   "id": "f-48fb8d4aff",
+   "entrou_em": "2026-12-21",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "14:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 17,49 (na Sympla)",
    "preco_min": 17.49,
    "preco_max": 17.49,
@@ -12097,6 +12664,40 @@
    "sinopse_en": "The first Roda de Samba Embalaê of 2027, in Campo Grande.",
    "sinopse_es": "Primera Roda de Samba Embalaê de 2027, en Campo Grande.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "titulo": "Hora do Blec",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Ingresso.com (venda oficial)",
+   "sinopse": "Hora do Blec, sucesso do YouTube, sai da tela para o palco num musical interativo.",
+   "link": "https://www.ingresso.com/espetaculos/hora-do-blec",
+   "id": "f-c696bf1394",
+   "entrou_em": "2026-12-21",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -12745,6 +13346,44 @@
    "entrou_em": "2026-12-17",
    "sinopse_en": "The puppet theater company Papa Vento presents Como Nasceu a Noite, with music and songs, at EcoVilla Ri Happy.",
    "sinopse_es": "La compañía de teatro de títeres Papa Vento presenta Como Nasceu a Noite, con musicalización y canciones, en EcoVilla Ri Happy.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Tom Menor",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Ingresso.com (venda oficial)",
+   "sinopse": "A Palhaça Begônia faz um brinde a Tom Jobim e canta suas bossas novas para novos ouvidos.",
+   "link": "https://www.ingresso.com/espetaculos/tom-menor",
+   "id": "f-aa2d813011",
+   "entrou_em": "2026-12-21",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -13645,6 +14284,39 @@
    "sinopse_en": "Comedy roast created by Bruno Motta with the drag scene: Suzy Brasil, Shannon Scarllet, Chanel, Ravena Creole, Pahby and Ariel Jah Jah make jokes about the honoree, Natty Hills, a character by Reinaldo Montalvão, and about each other.",
    "sinopse_es": "Roast de comedia creado por Bruno Motta con la escena drag: Suzy Brasil, Shannon Scarllet, Chanel, Ravena Creole, Pahby y Ariel Jah Jah hacen chistes sobre la homenajeada, Natty Hills, personaje de Reinaldo Montalvão, y entre ellos.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 50 a R$ 140 (o menor pode ser meia)",
+   "preco_min": 50,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "titulo": "Almoço de Domingo",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Comédia sobre duas irmãs muito diferentes, Donna e Igna, que vivem brigando e precisam se reencontrar depois da morte da avó.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/almoco-de-domingo-17284",
+   "id": "f-c2408cbecc",
+   "entrou_em": "2026-12-21",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -14855,6 +15527,39 @@
    "sinopse_en": "American singer, songwriter and surfer Jack Johnson brings the tour of the documentary SURFILMUSIC, with new songs, archive recordings and classics such as 'Banana Pancakes' and 'Better Together'. Opening act: Donavon Frankenreiter & G. Love.",
    "sinopse_es": "El cantante, compositor y surfista estadounidense Jack Johnson trae la gira del documental SURFILMUSIC, con canciones nuevas, grabaciones de archivo y clásicos como 'Banana Pancakes' y 'Better Together'. Abren Donavon Frankenreiter & G. Love.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-17",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 50 a R$ 160 (o menor pode ser meia)",
+   "preco_min": 50,
+   "preco_max": 160,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Serial Funkers: Clássicos",
+   "local": "Teatro Claro MAIS RJ",
+   "endereco": "Rua Siqueira Campos, 143",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "A banda Serial Funkers dá novos arranjos a sucessos de rádio, novela e cinema, com repertório de Stevie Wonder, Emílio Santiago, The Stylistics e Ivan Lins.",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/serial-funkers-17305",
+   "id": "f-bef357aab7",
+   "entrou_em": "2026-12-21",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {

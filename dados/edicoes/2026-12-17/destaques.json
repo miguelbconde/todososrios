@@ -155,6 +155,11 @@
     "automatico": true
    },
    {
+    "id": "f-af2c20d966",
+    "porque": "De graça, em Madureira.",
+    "automatico": true
+   },
+   {
     "id": "f-7d1099f28a",
     "porque": "Em Gávea.",
     "automatico": true
@@ -288,13 +293,13 @@
   ],
   "2027-01-09": [
    {
-    "id": "f-18a1ba88c5",
-    "porque": "Em Olaria.",
+    "id": "f-8847506f1b",
+    "porque": "Em Lapa.",
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
-    "porque": "Em Centro.",
+    "id": "f-d3b59b8f29",
+    "porque": "Em Lapa.",
     "automatico": true
    },
    {
@@ -315,7 +320,7 @@
     "automatico": true
    },
    {
-    "id": "f-cbf54625b4",
+    "id": "f-ae87c0f6a3",
     "porque": "Em Centro.",
     "automatico": true
    }
@@ -492,7 +497,7 @@
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
+    "id": "f-ae87c0f6a3",
     "porque": "Em Centro.",
     "automatico": true
    }
@@ -611,8 +616,8 @@
     "automatico": true
    },
    {
-    "id": "f-0332d6f066",
-    "porque": "Em Cachambi.",
+    "id": "f-ae87c0f6a3",
+    "porque": "Em Centro.",
     "automatico": true
    }
   ],
@@ -711,7 +716,7 @@
   ],
   "2027-02-12": [
    {
-    "id": "f-cc466cac8b",
+    "id": "f-c921dcbea8",
     "porque": "Em Cidade Nova.",
     "automatico": true
    }
@@ -727,6 +732,13 @@
    {
     "id": "f-6bf602a71e",
     "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   }
+  ],
+  "2027-02-17": [
+   {
+    "id": "f-bef357aab7",
+    "porque": "Em Copacabana.",
     "automatico": true
    }
   ]
@@ -811,6 +823,7 @@
   "2027-02-07",
   "2027-02-12",
   "2027-02-15",
-  "2027-02-16"
+  "2027-02-16",
+  "2027-02-17"
  ]
 }
