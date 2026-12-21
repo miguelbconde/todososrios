@@ -11791,6 +11791,38 @@
    "entrou_em": "2026-11-29"
   },
   {
+   "cartaz": {
+    "inicio": "2026-12-18",
+    "fim": "2026-12-30",
+    "horario": "Quarta a domingo, 11h–20h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O serviço diz 18 a 30/12 e o texto diz \"a partir de 19 de dezembro\"; usado o serviço. As palestras de 17 e 18/12 já passaram.",
+   "aviso": "",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "titulo": "Festival Formas Breves: mostra de videoarte com inteligência artificial",
+   "local": "Petrobras Futuros – Arte e Tecnologia",
+   "endereco": "Rua Dois de Dezembro, 63",
+   "bairro": "Flamengo",
+   "regiao": "Zona Sul",
+   "sinopse": "A 8ª edição do festival, feita com a Escola de Artes da Celso Lisboa, ocupa a Galeria 3 com dez videoartes criadas com inteligência artificial, sobre ancestralidade negra, corpo e gênero, exílio, luto, vigilância e identidade.",
+   "fonte": "Petrobras Futuros (site oficial)",
+   "link": "https://petrobrasfuturos.com.br/programacao/festival-formas-breves/",
+   "trecho_fonte": "A partir de 19 de dezembro, o público poderá visitar, na Galeria 3, a exposição com dez videoartes selecionadas pela curadoria do festival [...] || 18 a 30/12 | Galeria 3 || Quarta a domingo, de 11h às 20h – Mostra de videoarte com inteligência artificial. || Programação gratuita",
+   "id": "f-25783353df",
+   "entrou_em": "2026-12-21"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -11909,33 +11941,37 @@
     {
      "data": "2026-12-19",
      "hora": "22:00"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "22:00"
     }
    ],
-   "preco_texto": "Pista R$ 25",
-   "preco_min": 25.0,
-   "preco_max": 25.0,
+   "preco_texto": "Pista R$ 40; mesas de R$ 100 a R$ 200",
+   "preco_min": 40,
+   "preco_max": 40,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
+   "nota_redacao": "Hora = show principal, pelo texto da página de venda (a casa abre às 19h30). Preço da pista.",
    "aviso": "",
-   "titulo": "Andrezão do Cacique",
    "areas": [
     "Música"
    ],
    "tipo": "evento",
+   "titulo": "Andrezão do Cacique",
    "local": "Carioca da Gema",
    "endereco": "Av. Mem de Sá, 79",
    "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Show de samba com Andrezão do Cacique no Carioca da Gema, na Lapa.",
    "fonte": "Carioca da Gema (site oficial e venda na Zig)",
-   "link": "https://zig.tickets/evento/andrezao-do-cacique-1912",
-   "trecho_fonte": "Andrezão do Cacique 19/12 | início 2026-12-19T19:30:00.000-03:00 | fim 2026-12-20T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 25; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 70; Mesa 03 Lugares Salão - - R$ 105; Mesa 04 Lugares Salão - - R$ 140 | * A casa abre as 20:30 .- inicio do show 22:00 * As m || * A casa abre as 20:30 .- inicio do show 22:00 || Classificação 18 anos",
+   "sinopse": "Show de Andrezão do Cacique no Carioca da Gema, na Lapa, com show de abertura a partir das 20h.",
+   "link": "https://zig.tickets/evento/andrezao-do-cacique-02012027",
+   "trecho_fonte": "Andrezão do Cacique 02/01/2027 | início 2027-01-02T19:30:00.000-03:00 | fim 2027-01-03T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 40; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 19:30 .- show de abertura 20:00/21:30 show principal 22:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de aniversário e reservas entrar em contato por WhatsApp (21) 98556-0834 Classificação etária: 18 anos. Menores entram acompanhados dos pais ou responsáveis lega",
    "id": "f-25e6d54419",
    "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-12-15"
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": {
@@ -13310,7 +13346,7 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-17",
+     "data": "2026-12-23",
      "hora": "12:00"
     }
    ],
@@ -13321,7 +13357,7 @@
    "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": true,
-   "nota_redacao": "Das 12h às 19h. Marcada 'na rua' por ser na área externa do CCBB.",
+   "nota_redacao": "A página do CCBB passou a dar 23/12 (antes dava 17/12): data corrigida em 21/12/2026. Feira das 12h às 19h.",
    "aviso": "",
    "titulo": "Junta Local – Edição Especial de Natal",
    "areas": [
@@ -13333,12 +13369,13 @@
    "endereco": "Rua Primeiro de Março, 66",
    "bairro": "Centro",
    "regiao": "Centro",
-   "sinopse": "Feira de Natal da Junta Local na área externa do CCBB, com os DJs Julio Rodrigues, Will Ow e Risoflora, do projeto REF Musical, e DJ Tabul; comidas de várias culturas, presentes autorais e espetáculo com oficina de bolhas de sabão para as crianças.",
+   "sinopse": "Edição de Natal da feira Junta Local na área externa do CCBB, com DJs do projeto REF Musical e DJ Tabul, comida de várias culturas, presentes autorais e, às 17h, a oficina infantil Brincar é Urgente.",
    "fonte": "Site do CCBB Rio",
    "link": "https://ccbb.com.br/rio-de-janeiro/programacao/junta-local/",
-   "trecho_fonte": "Junta Local – Edição Especial de Natal no CCBB 17/12/26 L Classificação Livre 12h às 19h Área externa Entrada franca. Não há necessidade de retirar ingresso. || No dia 17 de dezembro, a feira ocupa o Centro do Rio com uma programação musical comandada pelos DJs Julio Rodrigues, Will Ow e Risoflora, do projeto REF Musical, além do DJ Tabul [...] a criançada ganha uma programação especial com o Bolhas Mágicas, que apresenta um espetáculo seguido de uma oficina de bolhas de sabão.",
+   "trecho_fonte": "Junta Local – Edição Especial de Natal no CCBB 23/12/26 L Classificação Livre 12h às 19h Área externa Entrada franca. Não há necessidade de retirar ingresso. No dia 23 de dezembro, a feira ocupa o Centro do Rio com uma programação musical comandada pelos DJs Julio Rodrigues, Will Ow e Risoflora, do projeto REF Musical, além do DJ Tabul || a criançada participa da oficina Brincar é Urgente. || 17h – Oficina Brincar é Urgente",
    "id": "f-2e734741de",
-   "entrou_em": "2026-12-14"
+   "entrou_em": "2026-12-14",
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -15392,6 +15429,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-26",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33 (na Sympla)",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Gênero não informado na fonte.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Nanan ao vivo",
+   "local": "Centro Cultural Infinito",
+   "endereco": "Rua Barão de Petrópolis, 897",
+   "bairro": "Rio Comprido",
+   "regiao": "Centro",
+   "sinopse": "Show de Nanan no Centro Cultural Infinito, no Rio Comprido.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/nanan-ao-vivo-no-centro-cultural-infinito/3686128",
+   "trecho_fonte": "2026-12-26 19:00 até 2026-12-27 01:00 | Nanan ao vivo no Centro Cultural Infinito | Centro Cultural Infinito, Rua Barão de Petrópolis, 897 Rio Comprido | organizador: Centro Cultural Infinito | https://www.sympla.com.br/evento/nanan-ao-vivo-no-centro-cultural-infinito/3686128 | a partir de R$ 33,00",
+   "id": "f-3bb9500fe0",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "14:30"
     }
@@ -17297,6 +17367,38 @@
    "entrou_em": "2026-11-22"
   },
   {
+   "cartaz": {
+    "inicio": "2026-12-15",
+    "fim": "2027-03-05",
+    "horario": "Segunda a sexta, 11h–17h"
+   },
+   "sessoes": [],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte é a galeria de uma das artistas; não dá a data de abertura (usada a data da notícia, 15/12, quando já estava em cartaz). Não achei a página da exposição no site do museu.",
+   "aviso": "",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "cartaz",
+   "titulo": "Um desastre, três (ou quatro) versões",
+   "local": "Museu da Justiça – Centro Cultural do Poder Judiciário",
+   "endereco": "Rua Dom Manuel, 29",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Coletiva com curadoria de Lisette Lagnado e cerca de 40 obras de 15 artistas, como Cildo Meireles, Claudia Andujar, Regina Silveira e Denilson Baniwa, a partir de três casos da Justiça brasileira: Inês Etienne Romeu, a morte de JK e a Chacina da Candelária.",
+   "fonte": "Portas Vilaseca Galeria (notícia de 15/12/2026)",
+   "link": "https://portasvilaseca.com.br/pt/noticia/emilia-estrada-participa-da-exposicao-um-desastre-tres-ou-quatro-versoes-em-cartaz-no-museu-da-justica",
+   "trecho_fonte": "A artista Emilia Estrada é uma das 15 participantes da exposição “ Um desastre, três (ou quatro) versões ”, em cartaz no Museu da Justiça do Estado do Rio de Janeiro. A mostra tem curadoria de Lisette Lagnado e reúne cerca de 40 obras [...] A exposição parte de três casos emblemáticos da justiça brasileira: o processo de Inês Etienne Romeu (1971-1979), a morte do ex-presidente Juscelino Kubitschek (1976) e a Chacina da Candelária (1993). || Quando : até 5 de março de 2027, de segunda a sexta, das 11h às 17h || Onde : Museu da Justiça do Estado do Rio de Janeiro (3º andar) – Rua Dom Manuel, 29, Centro || Entrada gratuita",
+   "id": "f-4b8452c66b",
+   "entrou_em": "2026-12-21"
+  },
+  {
    "cartaz": null,
    "sessoes": [
     {
@@ -17652,6 +17754,39 @@
    "trecho_fonte": "2026-12-20 13:00 | Gloriosa Roda de Samba - 20/12/26 | Praça Edson Cortes :: Pista Central · Glória | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/gloriosa-roda-de-samba-20-12-26 | endereço: Avenida Augusto Severo | organizador: Gloriosa Roda de Samba",
    "id": "f-4dc15eb857",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos no Tá Sendo; venda oficial não lida.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Fruta do Pé: última do ano",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Última roda do ano do grupo Fruta do Pé na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/fruta-do-pe-ultima-do-ano",
+   "trecho_fonte": "2026-12-27 18:00 | Fruta Do Pé - Última Do Ano | Casa Savana · Centro | Samba | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/fruta-do-pe-ultima-do-ano | endereço: Rua Camerino, 162 | organizador: Casa Savana | atrações: Fruta do Pé",
+   "id": "f-4dcf606970",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -18404,6 +18539,39 @@
    "id": "f-5157b0c813",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Quintal dos Viannas: última roda de samba do ano (Festa do Branco)",
+   "local": "Baviera Anchieta",
+   "endereco": "Av. Cipriano Barata, 1216",
+   "bairro": "Anchieta",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba do Quintal dos Viannas em Anchieta, na última edição do ano, com pedido de roupa branca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/quintal-dos-viannas-a-ultima-roda-de-samba-do-ano-festa-do-branco/3685924",
+   "trecho_fonte": "2026-12-27 15:00 até 2026-12-28 01:00 | QUINTAL DOS VIANNAS  A Última Roda de Samba do Ano (Festa do Branco) | BAVIERA ANCHIETA, Avenida Cipriano Barata, 1216, PRAÇA GRANITO, PARQUE ANCHIETA | organizador: QUINTAL DOS VIANNAS | https://www.sympla.com.br/evento/quintal-dos-viannas-a-ultima-roda-de-samba-do-ano-festa-do-branco/3685924 | a partir de R$ 18,99",
+   "id": "f-51b1c172e9",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -19309,6 +19477,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-01",
+     "hora": "21:30"
+    }
+   ],
+   "preco_texto": "Pista R$ 50; mesas de R$ 120 a R$ 240",
+   "preco_min": 50,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = show principal, pelo texto da página de venda (a casa abre às 19h). Preço da pista; mesas para 2 a 4 pessoas à parte.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Família Moadir",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "sinopse": "Show da Família Moadir no Carioca da Gema, na Lapa, na noite de 1º de janeiro, com show de abertura antes.",
+   "link": "https://zig.tickets/evento/familia-moadir-010127",
+   "trecho_fonte": "Familia Moadir 01/01/27 | início 2027-01-01T19:00:00.000-03:00 | fim 2027-01-02T01:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 120; Mesa 03 Lugares Salão - - R$ 180; Mesa 04 Lugares Salão - - R$ 240 | * A casa abre as 19:00 .- show de abertura 19:00/21:00 show principal 21:30 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de aniversário e reservas entrar em contato por WhatsApp (21) 98556-0834 Classificação etária: 18 anos. Menores entram acompanhados dos pais ou responsáveis legais.",
+   "id": "f-575fb6a71c",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-05",
      "hora": "16:00"
     }
@@ -20044,6 +20245,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-25",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Valeu natalina! Samba de Natal na rua com Papo de Quintal",
+   "local": "Areninha Cultural João Bosco de Vista Alegre",
+   "endereco": "Av. São Félix, 601",
+   "bairro": "Vista Alegre",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba na rua com o grupo Papo de Quintal, ao lado da Lona de Vista Alegre, na tarde de Natal.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/valeu-natalina-samba-de-natal-na-rua-com-papo-de-quintal/3686481",
+   "trecho_fonte": "2026-12-25 16:00 até 2026-12-25 16:00 | Valeu natalina! Samba de Natal na rua com Papo de Quintal | Av. São Félix, 601 - Ao lado da Lona, Avenida São Félix, 601 | organizador: Bigode Buço | Casa de Samba e Cultura | https://www.sympla.com.br/evento/valeu-natalina-samba-de-natal-na-rua-com-papo-de-quintal/3686481 | a partir de R$ 13,99",
+   "id": "f-5cb0c61974",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-05",
      "hora": "21:00"
     }
@@ -20480,6 +20714,39 @@
    "id": "f-5fdc8179d2",
    "entrou_em": "2026-11-25",
    "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Choro Batucada",
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Choro Batucada no Glorioso Cultural Bar, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/choro-batucada-22-12/3686105",
+   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 00:00 | Choro Batucada 22/12 | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Choro Batucada | https://www.sympla.com.br/evento/choro-batucada-22-12/3686105 | a partir de R$ 33,99",
+   "id": "f-6097a4d0b2",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -21057,6 +21324,39 @@
    "id": "f-649d9ea0b4",
    "entrou_em": "2026-12-15",
    "atualizado_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,99 (na Sympla)",
+   "preco_min": 15.99,
+   "preco_max": 15.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba do Pasmado: Lado B de Natal",
+   "local": "Pasmado",
+   "endereco": "Praça Engenheiro Bernardo Saião, 517",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba e pagode do Samba do Pasmado, em Botafogo, na tarde de Natal.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-pasmado-lado-b-de-natal/3686034",
+   "trecho_fonte": "2026-12-25 15:00 até 2026-12-25 15:00 | Samba do Pasmado - Lado B de Natal | Pasmado, Praça Engenheiro Bernardo Saião, 517 Botafogo | organizador: Hard Ent. | https://www.sympla.com.br/evento/samba-do-pasmado-lado-b-de-natal/3686034 | a partir de R$ 15,99",
+   "id": "f-64c9cd7665",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -22513,6 +22813,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-22",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Sympla dá início e fim às 17h: a hora pode ser a abertura. Gênero não informado. O Tá Sendo dá \"a partir de R$ 34\"; vale a Sympla.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Laura Canabrava e Mazuli: Pra curar o coração",
+   "local": "Beise Arte Bar",
+   "endereco": "Praia de Botafogo, 454",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de Laura Canabrava e Mazuli, \"Pra curar o coração\", no Beise Arte Bar, em Botafogo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/laura-canabrava-e-mazuli-pra-curar-o-coracao/3682640",
+   "trecho_fonte": "2026-12-22 17:00 até 2026-12-22 17:00 | Laura Canabrava e Mazuli - Pra curar o coração | Beise Arte Bar, Praia de Botafogo, 454 Botafogo | organizador: Beise Arte Bar | https://www.sympla.com.br/evento/laura-canabrava-e-mazuli-pra-curar-o-coracao/3682640 | a partir de R$ 23,99",
+   "id": "f-7086ad5ec0",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-16",
      "hora": "20:00"
     }
@@ -23942,6 +24275,39 @@
    "trecho_fonte": "2026-12-25 18:00 até 2026-12-26 02:00 | Samba de Natal do Beco com Arruda e Bota Dendê | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Arruda | https://www.sympla.com.br/evento/samba-de-natal-do-beco-com-arruda-e-bota-dende/3682108 | a partir de R$ 38,99",
    "id": "f-786e1cad70",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Pagode do Pretensão",
+   "local": "Essência do Samba",
+   "endereco": "Rua Honório, 1258",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de pagode do Pretensão na Essência do Samba, no Cachambi.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-do-pretensao-27-12-essencia-do-samba/3686333",
+   "trecho_fonte": "2026-12-27 17:00 até 2026-12-28 02:00 | Pagode do Pretensão 27/12 - Essência do Samba | ESSENCIA DO SAMBA, Rua Honório, 1258 Cachambi | organizador: Rafael caus Azevedo | https://www.sympla.com.br/evento/pagode-do-pretensao-27-12-essencia-do-samba/3686333 | a partir de R$ 23,99",
+   "id": "f-78900007d2",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -26211,6 +26577,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-26",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Sambotica no Beco: último do ano",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba do Sambotica no Beco da Cultura, no Centro, na última edição do ano.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/sambotica-no-beco-ultimo-do-ano/3685840",
+   "trecho_fonte": "2026-12-26 19:00 até 2026-12-27 03:00 | SAMBOTICA NO BECO - ÚLTIMO DO ANO !!!! | Beco da cultura RJ, Rua do Mercado, 51 | organizador: Beco da Cultura Rj | https://www.sympla.com.br/evento/sambotica-no-beco-ultimo-do-ano/3685840 | a partir de R$ 18,99",
+   "id": "f-88c18feeb7",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-04",
      "hora": "17:00"
     },
@@ -26727,6 +27126,40 @@
    "trecho_fonte": "2027-01-02 18:00 até 2027-01-31 17:00 | DORA E THEO — 2ª TEMPORADA | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371 | organizador: Teatro Vanucci || (Ingresso.com, 1ª temporada no Sesc Copacabana) Dora deixa seu passado para trás. Theo tem um futuro pela frente. Avó e neto juntos, se encontram na interseção de seus caminhos.",
    "id": "f-8ba6415706",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-07",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 95",
+   "preco_min": 95,
+   "preco_max": 95,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço \"a partir de\"; a inteira não está na página.",
+   "aviso": "",
+   "areas": [
+    "Infantil",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "O Grande Bailinho: Bloco Maria Clara & JP",
+   "local": "Qualistage",
+   "endereco": "Av. Ayrton Senna, 3.000 (Via Parque Shopping)",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Tarde de carnaval para famílias, das 14h às 19h, com o espetáculo dos bonecos Maria Clara & JP, bandinha de marchinhas, brincadeiras no foyer e a Bateria Mirim da Portela.",
+   "fonte": "Qualistage (site oficial)",
+   "link": "https://qualistage.com.br/evento/464/o-grande-bailinho",
+   "trecho_fonte": "A partir de R$ 95.00 Domingo - 07 | FEVEREIRO 14h00 Livre [...] A folia infantil ganha palco no Qualistage, com a participação especial da Bateria Mirim da Portela [...] apresenta O Grande Bailinho, uma tarde dedicada à folia em família, das 14h às 19h. [...] o “Bloco Maria Clara & JP – Folia e Diversão”",
+   "id": "f-8bbab245cf",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -27504,6 +27937,66 @@
     {
      "data": "2027-01-23",
      "hora": "21:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-04",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-02-05",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-02-06",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-02-07",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-11",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-02-12",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-02-13",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-02-14",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-18",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-02-19",
+     "hora": "21:00"
     }
    ],
    "preco_texto": "",
@@ -27513,7 +28006,7 @@
    "classificacao": "14 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A fonte dá o período (8/1 a 28/2) e 'Horário 21h e 20h', sem dizer os dias. Dias presumidos de quinta a domingo, 21h, e 20h aos domingos, até o fim da janela. Preço não informado.",
+   "nota_redacao": "A fonte dá o período (8/1 a 28/2) e \"Horário 21h e 20h\", sem dizer os dias. Dias presumidos de quinta a domingo, 21h, e 20h aos domingos, até o fim da janela de 60 dias (estendida em 21/12/2026). Preço não informado.",
    "aviso": "dias",
    "local": "Teatro das Artes",
    "endereco": "Rua Marquês de São Vicente, 52 (Shopping da Gávea)",
@@ -27529,7 +28022,8 @@
    "sinopse": "Comédia com Silvia Pfeifer, Adriana Garambone e Helena Fernandes: três amigas que dividiram um apartamento em Paris como modelos nos anos 1990 se reencontram uma vez por ano.",
    "trecho_fonte": "Três amigas são intimas desde a juventude nos anos 1990, quando dividiam sonhos, dificuldades e um quarto e sala em Paris, trabalhando como modelos. Desde então, elas cumprem o ritual de se encontrar uma vez por ano [...] Gilda (Silvia Pfeifer) [...] Yasmin (Adriana Garambone) [...] Renée (Helena Fernandes) [...] Gênero: Comédia [...] Data 08 jan 2027 - 28 fev 2027 Horário 21h e 20h [...] Categoria 14 anos",
    "id": "f-9022a91c92",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -35451,6 +35945,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "23:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10 (na Uhuu)",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = primeiro show previsto (a casa abre às 21h), pela Uhuu. Preço: a Uhuu dá de R$ 10 a R$ 4.000; o menor pode ser meia ou lote promocional, inteira não conferida.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Vitinho, Revelação e Davi Quaresma",
+   "local": "Espaço Hall",
+   "endereco": "Av. Ayrton Senna, 5.850",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Noite de samba e pagode no Espaço Hall com o Grupo Revelação e os cantores Vitinho e Davi Quaresma.",
+   "fonte": "Espaço Hall (site oficial e venda na Uhuu)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/vitinho-revelacao-e-davi-quaresma-17324",
+   "trecho_fonte": "Vitinho, Revelação e Davi Quaresma Show Comprar 15 de Janeiro de 2027 às 21:00 Ingressos a partir de R$ 10,00 em até 6x Espaço Hall || Sexta, dia 15 de janeiro, o Espaço hall recebe os cantores Vitinho e Davi Quaresma, além do Grupo Revelação, em uma grande noite de muito Samba e Pagode, a partir das 21h. || Hora: 21h abertura da casa / Primeiro Show previsto para às 23h || classificação: 18 Anos",
+   "id": "f-c3e7dac2a1",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-18",
      "hora": "19:00"
     }
@@ -37418,6 +37945,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-25",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "O último encontro do ano: Pc Macabu convida Renan Oliveira",
+   "local": "Essência do Samba",
+   "endereco": "Rua Honório, 1258",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Último encontro do ano de Pc Macabu na Essência do Samba, no Cachambi, com Renan Oliveira de convidado.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/o-ultimo-encontro-do-ano-pc-macabu-convid-renan-oliveira/3685461",
+   "trecho_fonte": "2026-12-25 17:00 até 2026-12-26 02:30 | O ÚLTIMO ENCONTRO DO ANO - Pc Macabu convid. Renan Oliveira | Essência do samba, Rua Honório, 1258 Cachambi | organizador: ALVARO MONTEIRO DE SOUZA | https://www.sympla.com.br/evento/o-ultimo-encontro-do-ano-pc-macabu-convid-renan-oliveira/3685461 | a partir de R$ 23,99",
+   "id": "f-cf949af5df",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-02",
      "hora": "15:00"
     }
@@ -37961,6 +38521,43 @@
    "trecho_fonte": "2026-12-06 14:00 até 2026-12-06 21:00 | Feijuca com Samba apresenta: Samba do Xoxó | Largo do Boticário, Beco do Boticário Cosme Velho | organizador: Jo&Joe RIO | https://www.sympla.com.br/evento/feijuca-com-samba-apresenta-samba-do-xoxo/3662872",
    "id": "f-d22d4a7643",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora e preço só no Tá Sendo (antes ele dava grátis); o site da Fundição não dá hora nem preço. Venda oficial não lida.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "SIBC de Sábado na Fundição",
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Samba Independente dos Bons Costumes (SIBC) faz suas rodas de sábado na Fundição Progresso, na Lapa.",
+   "trecho_fonte": "2026-12-26 21:00 | Sibc De Sábado 26/12 Na Fundição | Fundição Progresso · Lapa | Samba, Pagode | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/sibc-de-sabado-26-12-na-fundicao | endereço: Rua dos Arcos, 24 | organizador: Fundição Progresso | atrações: SIBC - Samba Independente dos Bons Costumes || 2027-01-02 21:00 | Sibc De Sábado 02/01 Na Fundição | Fundição Progresso · Lapa | Samba, Pagode | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/sibc-de-sabado-02-01-na-fundicao | endereço: Rua dos Arcos, 24 | organizador: Fundição Progresso | atrações: SIBC - Samba Independente do",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sibc-de-sabado-26-12-na-fundicao",
+   "id": "f-d2ad83699b",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -42259,6 +42856,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-25",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Natal com Batuq: Pagode do Pig e convidados",
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Pagode do Pig e convidados na noite de Natal da Batuq, casa de samba da Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-do-pig-de-natal-e-convidados/3665540",
+   "trecho_fonte": "2026-12-25 17:00 até 2026-12-25 17:00 | PAGODE DO PIG DE NATAL e CONVIDADOS!!! | BATUQ Casa de samba, Rua Belizário Pena, 1141 Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/pagode-do-pig-de-natal-e-convidados/3665540 | a partir de R$ 27,50",
+   "id": "f-efbc31015f",
+   "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "20:00"
     },
@@ -44216,6 +44846,39 @@
    "trecho_fonte": "Dani Coimbra 18/12 | início 2026-12-18T19:30:00.000-03:00 | fim 2026-12-19T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 30; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Niver Mezanino - Isabelle Lins Carvalho R$ 25 | * A casa abre as 19:30 .- * Gabriel Versiani - voz e violão 20:00/21:30 - inicio d || 20:00/21:30 - inicio do show principal 22:00",
    "id": "f-fbabc05b17",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Pago Pec solidário de Natal",
+   "local": "Casa do Pago Pec",
+   "endereco": "Rua Silva Teles, 100",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Pagode de Natal na Casa do Pago Pec, no Andaraí, em edição solidária.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pago-pec-solidario-de-natal/3685944",
+   "trecho_fonte": "2026-12-25 14:00 até 2026-12-25 14:00 | Pago Pec solidário de Natal | Casa do Pago Pec, Rua Silva Teles, 100 Andarai | organizador: POSITIVIDADE PRODUÇÕES | https://www.sympla.com.br/evento/pago-pec-solidario-de-natal/3685944 | a partir de R$ 8,99",
+   "id": "f-fbcbe42648",
+   "entrou_em": "2026-12-21"
   },
   {
    "cartaz": null,
