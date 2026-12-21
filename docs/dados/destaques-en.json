@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T06:00-03:00",
+ "atualizado_em": "2026-12-21T06:02-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -119,16 +119,17 @@
   {
    "data": "2026-12-23",
    "hora": "19:00",
-   "titulo": "Samba do Surubar",
-   "local": "Suru Bar",
-   "bairro": "Lapa",
-   "porque": "Free samba downtown, two days before Christmas.",
+   "titulo": "Auto da Alegria – Uma comédia musical de Natal",
+   "local": "Praça Garota de Ipanema (Arpoador)",
+   "bairro": "Ipanema",
+   "porque": "Open-air circus nativity play, free, in Ipanema: an outing for the whole family.",
    "gratis": true,
-   "na_rua": false,
+   "na_rua": true,
    "areas": [
-    "Música"
+    "Teatro",
+    "Infantil"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-c6af10110c&dia=2026-12-23"
+   "pagina": "https://todososrios.com.br/en/#evento=f-c371c52c7d&dia=2026-12-23"
   },
   {
    "data": "2026-12-24",
@@ -192,7 +193,7 @@
    "titulo": "Temporada de Encontros e Memórias: Luiz Antonio Simas",
    "local": "Museu da Imagem e do Som (MIS) – Terraço",
    "bairro": "Copacabana",
-   "porque": "Free, in Copacabana.",
+   "porque": "Luiz Antonio Simas, a great storyteller of Rio, free on the MIS terrace.",
    "gratis": true,
    "na_rua": false,
    "areas": [
@@ -202,17 +203,17 @@
   },
   {
    "data": "2026-12-26",
-   "hora": "19:30",
-   "titulo": "Jay Vaquer",
-   "local": "Teatro Rival Petrobras",
-   "bairro": "Cinelândia",
-   "porque": "In Cinelândia.",
-   "gratis": false,
-   "na_rua": false,
+   "hora": "17:00",
+   "titulo": "Encontro de Natal: Zeca Pagodinho, Alcione e Jorge Aragão",
+   "local": "Praia de Copacabana",
+   "bairro": "Copacabana",
+   "porque": "Zeca Pagodinho, Alcione and Jorge Aragão together, free, on the sand of Copacabana.",
+   "gratis": true,
+   "na_rua": true,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2feb9d5fbf&dia=2026-12-26"
+   "pagina": "https://todososrios.com.br/en/#evento=f-963d93ff48&dia=2026-12-26"
   },
   {
    "data": "2026-12-26",
@@ -220,7 +221,7 @@
    "titulo": "Baile Charme do Viaduto de Madureira: último do ano",
    "local": "Viaduto de Madureira",
    "bairro": "Madureira",
-   "porque": "In Madureira.",
+   "porque": "The last dance of the year under the Madureira overpass, temple of Rio's charm scene.",
    "gratis": false,
    "na_rua": true,
    "areas": [
@@ -231,17 +232,17 @@
   },
   {
    "data": "2026-12-27",
-   "hora": "16:00",
-   "titulo": "Nada Mal pra uma Segunda",
-   "local": "Boteco na Rua",
-   "bairro": "Campo Grande",
-   "porque": "Low-priced, in Campo Grande.",
+   "hora": "15:00",
+   "titulo": "Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz",
+   "local": "Quadra do Império Serrano",
+   "bairro": "Madureira",
+   "porque": "Arlindinho sings the songs of his father, Arlindo Cruz, at the Império Serrano hall.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2494ec7775&dia=2026-12-27"
+   "pagina": "https://todososrios.com.br/en/#evento=f-58f060e964&dia=2026-12-27"
   },
   {
    "data": "2026-12-27",
@@ -249,7 +250,7 @@
    "titulo": "O Quebra-Nozes",
    "local": "Theatro Municipal do Rio de Janeiro",
    "bairro": "Centro (Cinelândia)",
-   "porque": "Low-priced, in Centro (Cinelândia).",
+   "porque": "Last chance to see the Theatro Municipal's \"O Quebra-Nozes\" this season.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -259,17 +260,31 @@
   },
   {
    "data": "2026-12-27",
-   "hora": "18:00",
-   "titulo": "Fruta do Pé: última do ano",
-   "local": "Casa Savana",
-   "bairro": "Centro",
-   "porque": "Low-priced, in Centro.",
+   "hora": "20:00",
+   "titulo": "Elba Ramalho e Geraldo Azevedo",
+   "local": "Brava Arena Jockey",
+   "bairro": "Gávea",
+   "porque": "Elba Ramalho and Geraldo Azevedo, two giants of the Northeast, on the same stage.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-4dcf606970&dia=2026-12-27"
+   "pagina": "https://todososrios.com.br/en/#evento=f-3f48af07d4&dia=2026-12-27"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "16:30",
+   "titulo": "Samba do Trabalhador com Moacyr Luz: último samba do ano",
+   "local": "Renascença Clube",
+   "bairro": "Andaraí",
+   "porque": "The last Samba do Trabalhador of the year, with Moacyr Luz, at Renascença.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-e2ecc04e3c&dia=2026-12-28"
   },
   {
    "data": "2026-12-28",
@@ -277,7 +292,7 @@
    "titulo": "O Quebra-Nozes – versão de Thiago Soares",
    "local": "Teatro Multiplan",
    "bairro": "Barra da Tijuca",
-   "porque": "In Barra da Tijuca.",
+   "porque": "\"O Quebra-Nozes\" in Thiago Soares's version, at a theater in Barra.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -287,31 +302,17 @@
   },
   {
    "data": "2026-12-28",
-   "hora": "18:00",
-   "titulo": "Arlindinho das Antigas",
-   "local": "Beco do Rato",
-   "bairro": "Lapa",
-   "porque": "Low-priced, in Lapa.",
+   "hora": "19:00",
+   "titulo": "Ivan Lins: 80 anos",
+   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
+   "bairro": "Centro",
+   "porque": "Ivan Lins celebrates his 80th birthday with his classics, in a small theater with cheap tickets.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-0d9f7c5f68&dia=2026-12-28"
-  },
-  {
-   "data": "2026-12-28",
-   "hora": "19:30",
-   "titulo": "Yayá do Cavaco: De Raiz em Flor",
-   "local": "Teatro Rival Petrobras",
-   "bairro": "Cinelândia",
-   "porque": "In Cinelândia.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-e05e6a72a2&dia=2026-12-28"
+   "pagina": "https://todososrios.com.br/en/#evento=f-bf9ffe8670&dia=2026-12-28"
   },
   {
    "data": "2026-12-29",

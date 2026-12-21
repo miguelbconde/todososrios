@@ -35,8 +35,8 @@
     "porque": "O Revelação, grupo de pagode de grandes sucessos, no palco do Bar da Lapa."
    },
    {
-    "id": "f-c6af10110c",
-    "porque": "Samba de graça no Centro, na antevéspera do Natal."
+    "id": "f-c371c52c7d",
+    "porque": "Auto de Natal circense ao ar livre, de graça, em Ipanema: programa para a família."
    },
    {
     "id": "f-33ab9caca1",
@@ -65,53 +65,44 @@
   ],
   "2026-12-26": [
    {
-    "id": "f-2feb9d5fbf",
-    "porque": "Em Cinelândia.",
-    "automatico": true
+    "id": "f-963d93ff48",
+    "porque": "Zeca Pagodinho, Alcione e Jorge Aragão juntos, de graça, na areia de Copacabana."
    },
    {
     "id": "f-2b386e182f",
-    "porque": "Em Madureira.",
-    "automatico": true
+    "porque": "O último baile do ano embaixo do Viaduto de Madureira, templo do charme carioca."
    },
    {
     "id": "f-26755276bf",
-    "porque": "De graça, em Copacabana.",
-    "automatico": true
+    "porque": "Luiz Antonio Simas, grande contador de histórias do Rio, de graça no terraço do MIS."
    }
   ],
   "2026-12-27": [
    {
-    "id": "f-2494ec7775",
-    "porque": "A preço popular, em Campo Grande.",
-    "automatico": true
+    "id": "f-3f48af07d4",
+    "porque": "Elba Ramalho e Geraldo Azevedo, dois gigantes do Nordeste, no mesmo palco."
+   },
+   {
+    "id": "f-58f060e964",
+    "porque": "Arlindinho canta o repertório do pai, Arlindo Cruz, na quadra do Império Serrano."
    },
    {
     "id": "f-e7300b7d46",
-    "porque": "A preço popular, em Centro (Cinelândia).",
-    "automatico": true
-   },
-   {
-    "id": "f-4dcf606970",
-    "porque": "A preço popular, em Centro.",
-    "automatico": true
+    "porque": "Última chance de ver \"O Quebra-Nozes\" do Theatro Municipal nesta temporada."
    }
   ],
   "2026-12-28": [
    {
-    "id": "f-e05e6a72a2",
-    "porque": "Em Cinelândia.",
-    "automatico": true
+    "id": "f-bf9ffe8670",
+    "porque": "Ivan Lins comemora 80 anos com os clássicos, num teatro pequeno e com ingresso barato."
+   },
+   {
+    "id": "f-e2ecc04e3c",
+    "porque": "O último Samba do Trabalhador do ano, com Moacyr Luz, no Renascença."
    },
    {
     "id": "f-33ab9caca1",
-    "porque": "Em Barra da Tijuca.",
-    "automatico": true
-   },
-   {
-    "id": "f-0d9f7c5f68",
-    "porque": "A preço popular, em Lapa.",
-    "automatico": true
+    "porque": "\"O Quebra-Nozes\" na versão de Thiago Soares, numa sala da Barra."
    }
   ],
   "2026-12-29": [
@@ -749,8 +740,8 @@
    "porque": "Paulinho da Viola no Vivo Rio em janeiro: ingresso disputado, vale garantir já."
   },
   {
-   "id": "f-e7300b7d46",
-   "porque": "\"O Quebra-Nozes\" no Theatro Municipal costuma esgotar em dezembro."
+   "id": "f-bf9ffe8670",
+   "porque": "Ivan Lins aos 80 anos num teatro de 417 lugares e ingresso a R$ 40: deve esgotar."
   },
   {
    "id": "f-162e3eb0a9",
@@ -778,9 +769,6 @@
   }
  ],
  "automaticos": [
-  "2026-12-26",
-  "2026-12-27",
-  "2026-12-28",
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",

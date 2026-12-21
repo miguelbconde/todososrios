@@ -239,12 +239,12 @@
 
 - **21/12**: Samba in Rio – Sons & Vozes das Damas do Samba; Como sobrevivem as democracias? Os impactos globais das eleições no Brasil; Dois Irmões em: Aí Cê Me Quebra – Especial de Natal
 - **22/12**: Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby; Vozerê: Que tal o impossível; O Quebra-Nozes
-- **23/12**: Revelação no Bar da Lapa; Samba do Surubar; O Quebra-Nozes – versão de Thiago Soares
+- **23/12**: Revelação no Bar da Lapa; Auto da Alegria – Uma comédia musical de Natal; O Quebra-Nozes – versão de Thiago Soares
 - **24/12**: Forró às quintas no TLT Bar
 - **25/12**: Pretinho da Serrinha no Jockey; Lapa do Meu Samba; O Quebra-Nozes – versão de Thiago Soares
-- **26/12**: Jay Vaquer; Baile Charme do Viaduto de Madureira: último do ano; Temporada de Encontros e Memórias: Luiz Antonio Simas
-- **27/12**: Nada Mal pra uma Segunda; O Quebra-Nozes; Fruta do Pé: última do ano
-- **28/12**: Yayá do Cavaco: De Raiz em Flor; O Quebra-Nozes – versão de Thiago Soares; Arlindinho das Antigas
+- **26/12**: Encontro de Natal: Zeca Pagodinho, Alcione e Jorge Aragão; Baile Charme do Viaduto de Madureira: último do ano; Temporada de Encontros e Memórias: Luiz Antonio Simas
+- **27/12**: Elba Ramalho e Geraldo Azevedo; Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz; O Quebra-Nozes
+- **28/12**: Ivan Lins: 80 anos; Samba do Trabalhador com Moacyr Luz: último samba do ano; O Quebra-Nozes – versão de Thiago Soares
 - **29/12**: Todo Mundo Canta Fundo no Quintal; Feyjão canta Jorge Aragão; Mar de Choro
 - **30/12**: Resenha Délcio Luiz; Samba do Velho Preto; O Xaxadinho no Severyna
 - **31/12**: Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove; Réveillon com o Baile Charme do Guto DJ; João Gomes
@@ -292,15 +292,13 @@
 
 Regras de curadoria:
 - ⚠️ 21/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
-- ⚠️ 23/12 — Falta um destaque na rua (o dia oferecia)
-- ⚠️ 23/12 — Falta a seção da vez: Infantil
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 
 ## Traduções
 
-- Sem tradução (aparece em português no site em inglês e espanhol): Festival Formas Breves: mostra de videoarte com inteligência artificial, Um desastre, três (ou quatro) versões, Laura Canabrava e Mazuli: Pra curar o coração, Choro Batucada, Junta Local – Edição Especial de Natal, Pago Pec solidário de Natal, Samba do Pasmado: Lado B de Natal, Valeu natalina! Samba de Natal na rua com Papo de Quintal, O último encontro do ano: Pc Macabu convida Renan Oliveira, Natal com Batuq: Pagode do Pig e convidados, Samba da Quinzena: último do ano, Nanan ao vivo, Sambotica no Beco: último do ano, SIBC de Sábado na Fundição, Quintal dos Viannas: última roda de samba do ano (Festa do Branco), Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz, Pagode do Pretensão, Menage Musical: especial de fim de ano, Fruta do Pé: última do ano, Ivan Lins: 80 anos, Réveillon com o Baile Charme do Guto DJ, Família Moadir, Feijoada da Família Portelense, Samba de Arerê: Galocantô e Roda de Santa, Samba do Xoxó e Wander Pires no Terraço da Vila, De Boa na Lagoa, Andrezão do Cacique, Nosso Pagode no Terraço da Vila, Dominic Miller in Concert, com participação de Ritchie, Unidos da Tijuca: festa de 95 anos, A Partilha, Quintas Autorais: Diogo Mirandela apresenta Animal Político, Helena Beltrão em Ella Fitzgerald canta Tom Jobim, Pedra do Sal no Mirante do Arvrão, Samba: Varanda de Vó, Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira, Edmilson dos Teclados in Concert, Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel, Bailão da Mart'nália, Ensaio geral do Bangalafumenga, Gávea Samba Clube, Feijuca com Samba: Grupo Arruda, Pandeirodê: Cris Barulins, Entre Territórios: abertura da exposição, Violeta de Outono, Bloco do Silva, Baile Charme do Viaduto de Madureira, Noites de Verão: Ferrugem e Farias, Roda de samba com 5 Banjos e Grupo Origem, Vitinho, Revelação e Davi Quaresma, Sábado Musical com Batuca Jardim: especial Carnaval, Samba de Caboclo: primeiro Quintal do ano, Hora do Blec, Concertinhos de Eva: Carol Panesi em Alquimista Universal, Tom Menor, Almoço de Domingo, O Grande Bailinho: Bloco Maria Clara & JP, Serial Funkers: Clássicos
+- Sem tradução (aparece em português no site em inglês e espanhol): Nosso Pagode no Terraço da Vila
 
 ## Notas de redação
 
