@@ -1,4 +1,4 @@
-# Boletim de saúde — 2026-12-20
+# Boletim de saúde — 2026-12-21
 
 ## Ronda das fontes
 
@@ -10,10 +10,7 @@
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 4745 sessões de cinema
-- Sympla: 1000 eventos no Rio
-- Fever: 57 eventos no Rio
-- Bileto (Sympla): 269 eventos, 0 com local lido; 0 páginas abertas hoje; falhas: 6
+- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`.
 
 ## Fichas automáticas (sem IA)
 
@@ -22,22 +19,22 @@
 
 ## Redação (tarefa do Claude, segundas, quartas, quintas e sextas)
 
-- Última entrega: 2026-12-18
-  - 2026-12-17: 37 novas, 32 corrigidas, 0 recusadas — Conversa de 17/12: cotejo com o Rio Show (O Globo) de 17/12 enviado pela coordenação — fichas novas e complementos
+- Última entrega: 2026-12-21
   - 2026-12-17: 0 novas, 0 corrigidas, 0 recusadas — Traduções das fichas do cotejo com o Rio Show de 17/12
   - 2026-12-17: 0 novas, 0 corrigidas, 0 recusadas — A pedido da coordenação (17/12): O Natal da Gente sai de A boa de 18 e 20/12, sem confirmação além do PDF da Secretaria.
   - 2026-12-17: 0 novas, 1 corrigidas, 0 recusadas — Correção em conversa: duplicata da Feijuca com Samba de 19/12 no Largo do Boticário juntada numa ficha; entregar.py passa a tratar como correção a ficha nova com a mesma página da Sympla
   - 2026-12-18: 16 novas, 4 corrigidas, 0 recusadas — Redação de 18/12, lote 1: noite carioca (Sympla e Tá Sendo), shows de estádio e Qualistage (Riotur), 2 exposições (ArtRio), horas do Carioca da Gema corrigidas, duplicata removida
   - 2026-12-18: 1 novas, 0 corrigidas, 0 recusadas — Redação de 18/12, lote 2: exposição de Lenora de Barros (ArtRio), duplicata de Esther Bonder removida, traduções do lote 1
   - 2026-12-18: 0 novas, 0 corrigidas, 0 recusadas — Redação de 18/12, revisão dos destaques: rua grátis/barata em 20/12 (Samba do Passeio), 25/12 preenchido; boas do mês: saem Barão Vermelho (19/12) e Nelson Cavaquinho (termina 20/12), entram Jack Johnson e System of a Down + Faith No More
+  - 2026-12-21: 18 novas, 3 corrigidas, 0 recusadas — Redação de 21/12, lote 1: Carioca da Gema (1 e 2/1), Petrobras Futuros, Museu da Justiça, Qualistage, Espaço Hall, rodas de Natal e fim de ano (Tá Sendo e Sympla); Junta Local mudou para 23/12; Uma Vida de Amizade estendida
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-02-18: **437**
-- Por região: Centro 173, Zona Sul 141, Zona Norte 60, Zona Sudoeste 37, Zona Oeste 26
-- Fora da Zona Sul: 68%
-- Grátis: 90
+- Fichas da redação de hoje até 2027-02-19: **374**
+- Por região: Centro 153, Zona Sul 115, Zona Norte 51, Zona Sudoeste 32, Zona Oeste 23
+- Fora da Zona Sul: 69%
+- Grátis: 70
 
 ## Alarmes
 
-- a leitura do local dos eventos do Bileto falhou (navegador sem tela)
+- a ronda das fontes não rodou hoje (a última é de 2026-12-20 10:43 UTC)

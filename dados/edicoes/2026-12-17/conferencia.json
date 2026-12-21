@@ -65,14 +65,6 @@
    "resolucao": "Corrigido: acrescentado “grátis às quartas”."
   },
   {
-   "id": "2026-11-19-151",
-   "titulo": "Adorável Face de Andronieva Petrosa",
-   "campo": "classificacao",
-   "veredito": "diverge",
-   "detalhe": "A ficha deixa vazio. F123 traz \"CLASSIFICAÇÃO: Livre\" (e \"DURAÇÃO: 50 minutos\").",
-   "resolucao": "Corrigido: Livre."
-  },
-  {
    "id": "2026-11-19-136",
    "titulo": "ECOS – coletiva",
    "campo": "sinopse",
@@ -105,6 +97,14 @@
    "id": "f-870b74aa68"
   },
   {
+   "titulo": "Andrezão do Cacique",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "A sinopse afirmava algo que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse reescrita só com o que a fonte diz.",
+   "id": "f-25e6d54419"
+  },
+  {
    "id": "f-dfa1349655",
    "titulo": "An Idiot's Guide to Wine: Uma Comédia sobre Vinho",
    "campo": "sinopse",
@@ -119,14 +119,6 @@
    "veredito": "diverge",
    "detalhe": "As apresentações são mensais; 18/1 não existe.",
    "resolucao": "Corrigido: só 11/1 na janela, sem aviso."
-  },
-  {
-   "id": "f-270310ea16",
-   "titulo": "Tiago Santineli",
-   "campo": "areas",
-   "veredito": "duvida",
-   "detalhe": "A fonte só dá o nome; humor e área Teatro são julgamento da redação.",
-   "resolucao": ""
   },
   {
    "id": "f-6dad32d7c9",
@@ -265,14 +257,6 @@
    "id": "f-bcc6780966"
   },
   {
-   "id": "2026-11-19-086",
-   "titulo": "Domingo recreativo",
-   "campo": "sessoes.hora",
-   "veredito": "diverge",
-   "detalhe": "a Sympla dá 16h, mas como hora padrão de temporada sem dias (16h até 16h); o PDF dá 10h",
-   "resolucao": "Mantido: 10h do PDF, porque a hora da Sympla é a padrão"
-  },
-  {
    "titulo": "Canto de Rainha – Homenagem à Dona Ivone Lara",
    "campo": "sinopse",
    "veredito": "diverge",
@@ -319,22 +303,6 @@
    "veredito": "duvida",
    "detalhe": "20h é a abertura da casa; show previsto para 23h.",
    "resolucao": "Corrigido: hora do show (23h), abertura na nota."
-  },
-  {
-   "id": "f-176da8f5f3",
-   "titulo": "Dia de Jogo",
-   "campo": "sessoes",
-   "veredito": "duvida",
-   "detalhe": "O site do CCJF anuncia recesso de 20/12 a 6/1; a ficha tem sessão em 20/12 (Sympla).",
-   "resolucao": "Mantido: a página do espetáculo na Sympla dava sessões até 20/12; o aviso de recesso do CCJF fala sobretudo da biblioteca. Conferir na próxima ronda."
-  },
-  {
-   "id": "f-50b9a79c90",
-   "titulo": "Djavan – O Musical: Vidas pra contar",
-   "campo": "sessoes/preco_min",
-   "veredito": "diverge",
-   "detalhe": "Sessão de 20/12 às 18h (Riotur) contra 19h (Uhuu); preço mínimo de R$ 25 pode ser meia.",
-   "resolucao": "Corrigido: fica 20/12 às 19h (Uhuu, venda oficial) e sem preço mínimo."
   },
   {
    "id": "f-33351f4ec3",

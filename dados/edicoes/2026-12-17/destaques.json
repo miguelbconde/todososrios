@@ -1,20 +1,6 @@
 {
  "criterios_versao": "2026-11-15",
  "dias": {
-  "2026-12-20": [
-   {
-    "id": "f-5aa91aa5df",
-    "porque": "A Petrobras Sinfônica e o Mundo Bita num concerto de Natal para crianças."
-   },
-   {
-    "id": "f-09c39fc3aa",
-    "porque": "Fabinho e Santo de Casa numa tarde de samba na Penha."
-   },
-   {
-    "id": "f-6b85c74689",
-    "porque": "Roda de domingo ao ar livre no Passeio Público, com repertório do Revelação e ingresso barato."
-   }
-  ],
   "2026-12-21": [
    {
     "id": "f-6f0af60fe5",
@@ -106,8 +92,8 @@
     "automatico": true
    },
    {
-    "id": "f-594b0671fd",
-    "porque": "A preço popular, em Lapa.",
+    "id": "f-4dcf606970",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -711,6 +697,13 @@
     "automatico": true
    }
   ],
+  "2027-02-07": [
+   {
+    "id": "f-8bbab245cf",
+    "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   }
+  ],
   "2027-02-12": [
    {
     "id": "f-cc466cac8b",
@@ -810,6 +803,7 @@
   "2027-02-03",
   "2027-02-04",
   "2027-02-05",
+  "2027-02-07",
   "2027-02-12",
   "2027-02-15",
   "2027-02-16"

@@ -2056,42 +2056,6 @@
    "id": "grade-ac25903a47"
   },
   {
-   "titulo": "O expresso Maine Ocean",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemateca do MAM (Auditório Cosme Alves Netto)",
-   "endereco": "Avenida Infante Dom Henrique, 85 (Parque do Flamengo)",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [
-    {
-     "data": "2026-12-20",
-     "hora": "17:40"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "a confirmar",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Maine Ocean. Direção de Jacques Rozier. França, 1986, 136 min. Mostra: Centenário Jacques Rozier.",
-   "sinopse_en": "Original title: Maine Ocean. Directed by Jacques Rozier. France, 1986, 136 min. Series: Centenário Jacques Rozier.",
-   "sinopse_es": "Título original: Maine Ocean. Dirección de Jacques Rozier. Francia, 1986, 136 min. Ciclo: Centenário Jacques Rozier.",
-   "fonte": "Cinemateca do MAM (programação publicada em mam.rio)",
-   "link": "https://mam.rio/cinemateca/agenda/este-mes/",
-   "link_espaco": "https://mam.rio/cinemateca/",
-   "mostra_link": "",
-   "trecho_fonte": "DOM 20 DEZ . 17h40 — Centenário Jacques Rozier. O expresso Maine Ocean (Maine Ocean), de Jacques Rozier. França, 1986. Com Bernard Menez, Yves Alfonso, Pedro Armendáriz Jr., Rosa-Maria Gomes. 136’. Em DCP. Legendas em português. Classificação indicativa 12 anos.",
-   "nota_redacao": "Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.",
-   "origem": "grade da casa",
-   "id": "grade-9eb7fd94d6"
-  },
-  {
    "titulo": "O mensageiro do diabo",
    "areas": [
     "Cinema"

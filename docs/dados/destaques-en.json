@@ -1,52 +1,9 @@
 {
- "atualizado_em": "2026-12-20T08:14-03:00",
+ "atualizado_em": "2026-12-21T05:49-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-20",
-   "hora": "12:00",
-   "titulo": "Samba do Passeio canta Revelação",
-   "local": "Passeio Público",
-   "bairro": "Centro",
-   "porque": "Open-air Sunday samba circle at Passeio Público, with Revelação's repertoire and cheap tickets.",
-   "gratis": false,
-   "na_rua": true,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-6b85c74689&dia=2026-12-20"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "15:00",
-   "titulo": "Natal do Bita – Orquestra Petrobras Sinfônica e Mundo Bita",
-   "local": "Vivo Rio",
-   "bairro": "Glória (Aterro do Flamengo)",
-   "porque": "Petrobras Sinfônica and Mundo Bita in a Christmas concert for children.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música",
-    "Infantil"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-5aa91aa5df&dia=2026-12-20"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "16:00",
-   "titulo": "Fabinho e Santo de Casa na Batuq",
-   "local": "Batuq Casa de Samba",
-   "bairro": "Penha",
-   "porque": "Fabinho and Santo de Casa for an afternoon of samba in Penha.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-09c39fc3aa&dia=2026-12-20"
-  },
   {
    "data": "2026-12-21",
    "hora": "19:00",
@@ -274,20 +231,6 @@
   },
   {
    "data": "2026-12-27",
-   "hora": "15:00",
-   "titulo": "Pré do Revela: Revelação, BokaLoka e Alvorada",
-   "local": "Quintal da Lapa",
-   "bairro": "Lapa",
-   "porque": "Low-priced, in Lapa.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-594b0671fd&dia=2026-12-27"
-  },
-  {
-   "data": "2026-12-27",
    "hora": "16:00",
    "titulo": "Nada Mal pra uma Segunda",
    "local": "Boteco na Rua",
@@ -313,6 +256,20 @@
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-27"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "18:00",
+   "titulo": "Fruta do Pé: última do ano",
+   "local": "Casa Savana",
+   "bairro": "Centro",
+   "porque": "Low-priced, in Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-4dcf606970&dia=2026-12-27"
   },
   {
    "data": "2026-12-28",
@@ -554,6 +511,49 @@
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-a9adb52cda&dia=2027-01-02"
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "15:00",
+   "titulo": "Roda de Samba do Bom Gosto no Renascença",
+   "local": "Renascença Clube",
+   "bairro": "Andaraí",
+   "porque": "Low-priced, in Andaraí.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-6b1992b7f0&dia=2027-01-03"
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "16:00",
+   "titulo": "Festival de Verão do Rio: Sound of Sunset, com Mochakk",
+   "local": "Museu do Amanhã",
+   "bairro": "Centro",
+   "porque": "In Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-ff2363c326&dia=2027-01-03"
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "16:00",
+   "titulo": "Samba das Rosalinas na Batuq",
+   "local": "Batuq Casa de Samba",
+   "bairro": "Penha",
+   "porque": "Low-priced, in Penha.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-6dcd487bb1&dia=2027-01-03"
   }
  ]
 }
