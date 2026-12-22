@@ -47,7 +47,7 @@ Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataf
 - Falhou: Festival do Rio (código 404)
 - Falhou: Instituto Moreira Salles RJ (código 404)
 
-## Sympla: 1000 eventos no Rio (43 páginas lidas; 0 na categoria infantil; 41 páginas de evento lidas hoje)
+## Sympla: 1000 eventos no Rio (43 páginas lidas; 0 na categoria infantil; 0 páginas de evento lidas hoje)
 
 - Falhou: https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj: página 43 (código 400)
 - Falhou: a categoria infantil da Sympla não foi encontrada no site novo; etiqueta INFANTIL desligada

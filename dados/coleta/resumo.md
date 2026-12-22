@@ -1,13 +1,13 @@
 # Ronda das fontes — resumo
 
-Feita em 2026-12-22 10:49 UTC, em 194 segundos, no serviço de automação do GitHub.
+Feita em 2026-12-22 12:33 UTC, em 204 segundos, no serviço de automação do GitHub.
 O texto recolhido dos sites não entra na linha principal do repositório nem no site: fica num ramo temporário (coleta-bruta), substituído a cada ronda, só para a redação das fichas.
 
 ## Situação
 
-- coletada: **69**
+- coletada: **68**
+- não respondeu: **12**
 - coletada, mas sem datas à vista: **11**
-- não respondeu: **11**
 - recusou a visita: **7**
 
 ## Fonte a fonte
@@ -31,7 +31,6 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Casa da Ciência da UFRJ | coletada | texto de 2 página(s) |
 | Centro Cultural Correios RJ | coletada | feed (15 itens), feed (15 itens), texto de 13 página(s) |
 | Centro Cultural Justiça Federal (CCJF) | coletada | venda oficial (1 páginas), texto de 14 página(s) |
-| Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | coletada | feed (10 itens), feed (10 itens), texto de 12 página(s) |
 | Cineclube Macunaíma (ABI) | coletada | feed (10 itens), texto de 13 página(s) |
 | Circo Crescer e Viver | coletada | venda oficial (8 páginas), texto de 16 página(s) |
 | D-Edge Rio | coletada | feed (3 itens), venda oficial (7 páginas), texto de 8 página(s) |
@@ -100,6 +99,7 @@ O texto recolhido dos sites não entra na linha principal do repositório nem no
 | Museus Castro Maya (Chácara do Céu / Açude) | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Trapiche Gamboa | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
 | Z42 Arte | não respondeu: URLError: <urlopen error [Errno -2] Name or service not known> |  |
+| Centro Cultural da UERJ (Teatro Odylo Costa Filho e outros) | não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer> |  |
 | Lapa 40 Graus | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lapa40graus. |  |
 | Livraria Argumento | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.livrariaargu |  |
 | Superliga Carnavalesca do Brasil | não respondeu: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)> |  |
