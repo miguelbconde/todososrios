@@ -1,16 +1,16 @@
-# Relatório da edição — Programação de hoje até 19 de fevereiro de 2027
+# Relatório da edição — Programação de hoje até 20 de fevereiro de 2027
 
-- Eventos e exposições: **701** (633 eventos com 4800 sessões; 68 em cartaz)
-- Grátis: **103** · preço popular (até R$ 40): **178**
-- Conferidos sem ressalva: **699** · a confirmar: **2**
+- Eventos e exposições: **703** (635 eventos com 4825 sessões; 68 em cartaz)
+- Grátis: **102** · preço popular (até R$ 40): **175**
+- Conferidos sem ressalva: **701** · a confirmar: **2**
 
 ## Distribuição por região
 
-- Centro: 239
-- Zona Sul: 218
-- Zona Sudoeste: 92
+- Centro: 236
+- Zona Sul: 216
+- Zona Sudoeste: 97
 - Zona Norte: 107
-- Zona Oeste: 45
+- Zona Oeste: 47
 
 ## Conferente independente (IA)
 
@@ -82,9 +82,6 @@
 - [baixa] **Romain Dumesnil: EXORAMA** (f-dbb5dba5a3) — Preço não informado na fonte
 - [baixa] **Andréa Hygino: Projeto parquinho** (f-f3b05f223f) — Preço não informado na fonte
 - [baixa] **Fernanda Gomes** (f-f54e6935b5) — Preço não informado na fonte
-- [baixa] **Como sobrevivem as democracias? Os impactos globais das eleições no Brasil** (f-263eacb3f2) — Preço não informado na fonte
-- [baixa] **Marcos Ariel Trio e convidados** (f-029ea1fa36) — Preço não informado na fonte
-- [baixa] **Concerto – O Natal pelo Mundo** (f-e4534366d8) — Preço não informado na fonte
 - [baixa] **Vozerê: Que tal o impossível** (f-783a4cae0e) — Preço não informado na fonte
 - [baixa] **Embarcação Perdue** (f-76daacf063) — Preço não informado na fonte
 - [baixa] **A Vida Passou por Aqui** (f-0405b8de0e) — Preço não informado na fonte
@@ -240,7 +237,6 @@
 
 ## Destaques (A boa)
 
-- **21/12**: Samba in Rio – Sons & Vozes das Damas do Samba; Como sobrevivem as democracias? Os impactos globais das eleições no Brasil; Dois Irmões em: Aí Cê Me Quebra – Especial de Natal
 - **22/12**: Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby; Vozerê: Que tal o impossível; O Quebra-Nozes
 - **23/12**: Revelação no Bar da Lapa; Auto da Alegria – Uma comédia musical de Natal; O Quebra-Nozes – versão de Thiago Soares
 - **24/12**: Forró às quintas no TLT Bar
@@ -294,7 +290,6 @@
 - **17/02**: Serial Funkers: Clássicos
 
 Regras de curadoria:
-- ⚠️ 21/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
@@ -369,24 +364,6 @@ Regras de curadoria:
 - **Romain Dumesnil: EXORAMA** — Preço não informado. Achada pelo radar do Arte que Acontece; fatos do site da galeria.
 - **Andréa Hygino: Projeto parquinho** — Nenhuma fonte oficial do MAM na ronda; fatos do Arte que Acontece. Horário é o geral do museu, dado pela ArtRio. Preço não informado.
 - **Fernanda Gomes** — Candidata indicada (12 Nov–30 Jan) era de duas mostras na FDAG Barra Funda, em São Paulo (Sarah Morris e João Maria Gusmão): ficaram de fora. A única mostra listada na Carpintaria é esta, em "Próximas", sem título nem página própria: link para a página de próximas exposições; título = nome da artista. Primeira ficha da Carpintaria na base: endereço e bairro do site da galeria. Preço e classificação não informados. A fonte não traz título nem texto da mostra.
-- **Resenha Pagode e Chinelo** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Samba do Trabalhador com Moacyr Luz: Samba de Natal** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
-- **Segunda de Pagode do Zayya** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Arlindinho das Antigas** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 28/12 na Sympla (página própria).
-- **Natal Anti-Capital!!!** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Como sobrevivem as democracias? Os impactos globais das eleições no Brasil** — A fonte não informa preço, classificação nem endereço; endereço da Sala Funarte Sidney Miller (Palácio Capanema) acrescentado pela redação. Link sem os códigos de rastreio do feed.
-- **Forró no Hops Rio** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 21/12 corrigida para 19h, como no Tá Sendo.
-- **Samba in Rio – Sons & Vozes das Damas do Samba** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival. Preço/classificação completados pelo Rio Show de 17/12.
-- **Marcos Ariel Trio e convidados** — A listagem da Sympla não informa preço nem classificação. A sessão de 21/12 tem outra página (…/3656469). A fonte não dá o número do endereço nem quem são os convidados.
-- **Carioquinha: Lu Oliveira e Rogério Guimarães** — A fonte não explica as condições da "meia carioca". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
-- **Memórias do Samba - Teresa Cristina e Velha Guarda da Portela** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
-- **Samba Livre, Leve e Solto, com Paulão 7 Cordas** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
-- **Dois Irmões em: Aí Cê Me Quebra – Especial de Natal** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não está no texto. Endereço como nas outras fichas da casa.
-- **Vestido de Noiva – A Genealogia do Ódio** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base. Dias corrigidos pelo Rio Show (qui e dom a ter, 20h; a Sympla vai até 22/12); sexta e sábado eram presumidos.
-- **Sofá e dois corpos** — O Rio Show diz que a temporada vai até segunda (21/12). Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
-- **Concerto – O Natal pelo Mundo** — A listagem só dá o título; intérpretes e preço não informados. 'Shopping da Gávea' pelo endereço.
-- **Leandro Freixo Trio** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
-- **Três a Varejo** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
 - **Laura Canabrava e Mazuli: Pra curar o coração** — Sympla dá início e fim às 17h: a hora pode ser a abertura. Gênero não informado. O Tá Sendo dá "a partir de R$ 34"; vale a Sympla.
 - **Resenha Délcio Luiz** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 30/12 na Sympla (página própria).
 - **Reggae da Vitória** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -398,6 +375,7 @@ Regras de curadoria:
 - **O Xaxadinho no Severyna** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 22/12 corrigida para 19h30, como na agenda.
 - **Forró do Vuvu** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Carioquinha: Flávia Dantas & Bernardo Dantas** — A fonte não explica as condições da "meia carioca". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
+- **Vestido de Noiva – A Genealogia do Ódio** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base. Dias corrigidos pelo Rio Show (qui e dom a ter, 20h; a Sympla vai até 22/12); sexta e sábado eram presumidos.
 - **Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.
 - **Marcos Ariel: "Rio Bossa Nova"** — Não há sessão em 08/12 na fonte. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Fernando Jovem e Samba Trombonado** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
@@ -502,11 +480,16 @@ Regras de curadoria:
 - **Da Favela pro Asfalto: festa do branco com Renan Oliveira e Paulinho** — Gênero (samba, pagode) pelo Tá Sendo. 'Festa do branco' entendida como traje branco. Classificação não informada.
 - **Elba Ramalho e Geraldo Azevedo** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. Preço/classificação completados pelo Rio Show de 17/12.
 - **Leonardo Bessa** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
+- **Resenha Pagode e Chinelo** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba do Trabalhador com Moacyr Luz: último samba do ano** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Arlindinho das Antigas** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 28/12 na Sympla (página própria).
+- **Forró no Hops Rio** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 21/12 corrigida para 19h, como no Tá Sendo.
 - **Samba do Rico no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Yayá do Cavaco: De Raiz em Flor** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
+- **Carioquinha: Lu Oliveira e Rogério Guimarães** — A fonte não explica as condições da "meia carioca". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Go Blues, com abertura do Berimbau Imaginário** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.
 - **Pascoal Meirelles Trio convida Ilka Villardo** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Estilos pelas etiquetas do Tá Sendo.
+- **Leandro Freixo Trio** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Samba Carioca e Rixxa** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Ronda de 17/12: a página de venda mudou a hora do show principal para 21h e o título para 'Samba Carioca e Rixxa'.
 - **Matuê + LeaLL: Pré-Réveillon no MAM** — Só a Sympla tem o evento; a listagem não informa preço nem classificação. Organizador: produtora particular. Show com horário de festa (22h às 4h): mantive por ser apresentação de artista, não festa de boate; confirmar.
 - **Todo Mundo Canta Fundo no Quintal** — Só a Sympla tem a venda; o Tá Sendo marca grátis, mas a Sympla dá preço: vale a Sympla. Preço 'a partir de'. Classificação não informada.
@@ -760,13 +743,18 @@ Regras de curadoria:
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cinco Julias** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Pânico Do Expresso Do Oriente - Escape Route** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Quarto 66 E Os Segredos Templários - Escape Route** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -780,22 +768,27 @@ Regras de curadoria:
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Talismã** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 2 (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -810,14 +803,14 @@ Regras de curadoria:
 - **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Programa De Curtas Animados Natalinos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Tudo O Que o Céu Permite** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Ceia Dos Acusados** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Terra Do Meu Pai** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **A Vida De Brian** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Anastasia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Antes Do Amanhecer (Relançamento)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Ascensor Para O Cadafalso** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Batman, O Retorno** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Behemoth! Uma Vida Composta Em Peças** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Brazil, O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -829,14 +822,19 @@ Regras de curadoria:
 - **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Hausu** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **La Haine** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Lúcio Flávio, O Passageiro Da Agonia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Metrópolis** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Milagre Na Rua 34** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Minha Noite Com Ela** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Mulher Tentada** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Natal Sangrento** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Deserto Vermelho** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Possessão** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Programa De Curtas Animados Natalinos** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Rei Lear** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Southland Tales** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo O Que o Céu Permite** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Tudo Sobre Lily Chou-Chou** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -859,7 +857,6 @@ Regras de curadoria:
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.

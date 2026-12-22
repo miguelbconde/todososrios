@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-12-17",
-  "inicio": "2026-12-21",
-  "fim": "2027-02-19",
-  "titulo": "Programação de hoje até 19 de fevereiro de 2027"
+  "inicio": "2026-12-22",
+  "fim": "2027-02-20",
+  "titulo": "Programação de hoje até 20 de fevereiro de 2027"
  },
  "eventos": [
   {
@@ -2185,638 +2185,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-21",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "15:00"
-    },
-    {
-     "data": "2027-01-04",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Resenha Pagode e Chinelo",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Clube 4 Linhas",
-   "endereco": "Rua João Vicente, 1231",
-   "bairro": "Bento Ribeiro",
-   "regiao": "Zona Norte",
-   "sinopse": "Samba e pagode no Clube 4 Linhas, em Bento Ribeiro.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26",
-   "trecho_fonte": "2026-12-21 15:00 | Resenha Pagode e Chinelo - 21/12/26 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo || (ronda de 16/12) 2026-12-28 15:00 | Resenha Pagode e Chinelo - 28/12/26 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-28-12-26 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo || 2027-01-04 15:00 | Resenha Pagode e Chinelo - 04/01/27 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-04-01-27 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo",
-   "id": "f-0f4cb1cf21",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "16:30"
-    }
-   ],
-   "preco_texto": "A partir de R$ 44,00 (na Sympla)",
-   "preco_min": 44.0,
-   "preco_max": 44.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Samba do Trabalhador com Moacyr Luz: Samba de Natal",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Renascença Clube",
-   "endereco": "Rua Barão de São Francisco, 54",
-   "bairro": "Andaraí",
-   "regiao": "Zona Norte",
-   "sinopse": "Roda de samba com Moacyr Luz e o Samba do Trabalhador, em edição de Natal, no Renascença Clube, no Andaraí.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-21-de-dezembro-samba-do-natal/3675716",
-   "trecho_fonte": "2026-12-21 16:30 até 2026-12-21 16:30 | Moacyr Luz e Samba do Trabalhador - 21 de Dezembro - Samba do Natal!!!! | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-21-de-dezembro-samba-do-natal/3675716 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
-   "id": "f-353ebc2bd4",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 20",
-   "preco_min": 20.0,
-   "preco_max": 20.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Segunda de Pagode do Zayya",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Zayya Rio Steakhouse",
-   "endereco": "Estrada Benvindo de Novaes, 1820",
-   "bairro": "Recreio dos Bandeirantes",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Samba e pagode no Zayya Rio Steakhouse, no Recreio dos Bandeirantes, com Farias.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/segunda-de-pagode-do-zayya-21-12-26",
-   "trecho_fonte": "2026-12-21 17:00 | Segunda de Pagode do Zayya - 21/12/26 | Zayya Rio Steakhouse · Recreio dos Bandeirantes | Samba, Pagode | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/segunda-de-pagode-do-zayya-21-12-26 | endereço: Estrada Benvindo de Novaes, 1820 | organizador: Segunda de Pagode do Zayya | atrações: Farias",
-   "id": "f-994a6c2d77",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "18:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
-   "preco_min": 38.99,
-   "preco_max": 38.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 28/12 na Sympla (página própria).",
-   "aviso": "",
-   "titulo": "Arlindinho das Antigas",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco do Rato",
-   "endereco": "Rua Joaquim Silva, 11",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de samba com Arlindinho, em repertório de sambas antigos, no Beco do Rato, na Lapa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035",
-   "trecho_fonte": "2026-12-21 18:00 até 2026-12-22 01:00 | Arlindinho das Antigas | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035 | a partir de R$ 38,99 | INFANTIL (categoria infantil da Sympla) || (ronda de 16/12) 2026-12-28 18:00 até 2026-12-29 01:00 | Arlindinho das Antigas | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/arlindinho-das-antigas/3682556 | a partir de R$ 38,99",
-   "id": "f-0d9f7c5f68",
-   "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 24",
-   "preco_min": 24.0,
-   "preco_max": 24.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Natal Anti-Capital!!!",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Estúdio Mutante",
-   "endereco": "Rua Professor Alfredo Gomes, 33",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Rock no Estúdio Mutante, em Botafogo.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/natal-anti-capital",
-   "trecho_fonte": "2026-12-21 18:00 | Natal Anti-Capital!!! | Estúdio Mutante · Botafogo | Rock, LGBT friendly | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/natal-anti-capital | endereço: Rua Professor Alfredo Gomes, 33 | organizador: Antonio Nogueira de Barros Favaro",
-   "id": "f-676fedd02e",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não informa preço, classificação nem endereço; endereço da Sala Funarte Sidney Miller (Palácio Capanema) acrescentado pela redação. Link sem os códigos de rastreio do feed.",
-   "aviso": "",
-   "titulo": "Como sobrevivem as democracias? Os impactos globais das eleições no Brasil",
-   "areas": [
-    "Livros & Debates"
-   ],
-   "tipo": "evento",
-   "local": "Sala Funarte Sidney Miller",
-   "endereco": "Rua da Imprensa, 16",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Marcelo Freixo, Jamil Chade e a deputada Renata Souza debatem os rumos da democracia, o cenário político internacional e os impactos das eleições brasileiras.",
-   "fonte": "Associação Brasileira de Imprensa (site)",
-   "link": "https://www.abi.org.br/como-sobrevivem-as-democracias-os-impactos-globais-das-eleicoes-no-brasil/",
-   "trecho_fonte": "Esse será o tema do encontro que reunirá Marcelo Freixo, Jamil Chade e a deputada Renata Souza, na segunda-feira, 21 de dezembro, às 19h, na Sala Funarte Sidney Miller, no Rio de Janeiro. O debate propõe uma reflexão sobre os rumos da democracia, o cenário político internacional e os desafios que se colocam para o Brasil",
-   "id": "f-263eacb3f2",
-   "entrou_em": "2026-12-14"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-04",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 21/12 corrigida para 19h, como no Tá Sendo.",
-   "aviso": "",
-   "titulo": "Forró no Hops Rio",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Hops Rio",
-   "endereco": "Travessa do Comércio, 20",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Forró no Hops Rio, no Centro.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26",
-   "trecho_fonte": "2026-12-21 18:00 | Forró no Hops Rio - 21/12/26 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio || (ronda de 16/12) 2026-12-28 19:00 | Forró no Hops Rio - 28/12/26 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-28-12-26 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio || 2027-01-04 19:00 | Forró no Hops Rio - 04/01/27 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-04-01-27 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio",
-   "id": "f-5fa054c855",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "19:30"
-    }
-   ],
-   "preco_texto": "De R$ 112 (com 1 kg de alimento) a R$ 170",
-   "preco_min": 112,
-   "preco_max": 170,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival. Preço/classificação completados pelo Rio Show de 17/12.",
-   "aviso": "",
-   "titulo": "Samba in Rio – Sons & Vozes das Damas do Samba",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Rival Petrobras",
-   "endereco": "Rua Álvaro Alvim, 33, subsolo",
-   "bairro": "Cinelândia",
-   "regiao": "Centro",
-   "sinopse": "Encontro de dez damas do samba, entre elas Ana Tozatto, Mariza Sorriso, Selma Rios e Neumara Coelho, no show \"Samba in Rio\", no Teatro Rival.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/127892",
-   "trecho_fonte": "2026-12-21 19:30 até 2026-12-21 19:30 | SAMBA IN RIO – Sons & Vozes das Damas do Samba com Ana Tozatto, Gina Teixeira, Izabel Costa, Lu Costa, Lucia Sons, Mara Soto, Mariza Sorriso, Maurah Ramos, Neumara Coelho E Selma Rios | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo  | organizador: TEATRO RIVAL | https://bileto.sympla.com.br/event/127892 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M28|Música|Samba in Rio: \"Sons & vozes das damas do samba\"|Teatro Rival Petrobras, Cinelândia|Seg 19h30|De R$ 112 (com 1kg de alimento) a R$ 170|",
-   "id": "f-6f0af60fe5",
-   "entrou_em": "2026-11-23",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A sessão de 21/12 tem outra página (…/3656469). A fonte não dá o número do endereço nem quem são os convidados.",
-   "aviso": "",
-   "titulo": "Marcos Ariel Trio e convidados",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Vinícius Show Bar",
-   "endereco": "Rua Vinícius de Moraes",
-   "bairro": "Ipanema",
-   "regiao": "Zona Sul",
-   "sinopse": "Marcos Ariel toca com seu trio e convidados no Vinícius Show Bar, em Ipanema.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3654385",
-   "trecho_fonte": "2026-12-07 20:00 até 2026-12-07 22:00 | Marcos Ariel Trio e Convidados | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3654385 || 2026-12-21 20:00 até 2026-12-21 22:00 | Marcos Ariel Trio e Convidados | Vinícius Show Bar, Rua Vinícius de Moraes Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/marcos-ariel-trio-e-convidados/3656469",
-   "id": "f-029ea1fa36",
-   "entrou_em": "2026-12-03"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
-   "preco_min": 40,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Little Club",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Lu Oliveira e Rogério Guimarães tocam na série Carioquinha, às segundas, no Little Club do Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "30 / nov || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-153694e465",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Memórias do Samba - Teresa Cristina e Velha Guarda da Portela",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Areninha Cultural Renato Russo",
-   "endereco": "Parque Poeta Manuel Bandeira, SN - Aterro do Cocotá - Cocotá, Rio de Janeiro - RJ, 21910-296, Brasil",
-   "bairro": "Cocotá",
-   "regiao": "Zona Norte",
-   "sinopse": "Samba na Areninha Cultural Renato Russo, no Cocotá, com Teresa Cristina.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/memorias-do-samba-teresa-cristina-e-velha-guarda-da-portela",
-   "trecho_fonte": "2026-12-21 20:00 | Memórias do Samba - Teresa Cristina e Velha Guarda da Portela | Areninha Cultural Renato Russo · Cocotá | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/memorias-do-samba-teresa-cristina-e-velha-guarda-da-portela | endereço: Parque Poeta Manuel Bandeira, SN - Aterro do Cocotá - Cocotá, Rio de Janeiro - RJ, 21910-296, Brasil | organizador: Município de Rio de Janeiro - Areninha Cultural Renato Russo | atrações: Teresa Cristina",
-   "id": "f-2795088d85",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
-   "preco_min": 28.99,
-   "preco_max": 28.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Samba Livre, Leve e Solto, com Paulão 7 Cordas",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Glorioso Cultural",
-   "endereco": "Rua do Catete, 97",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sinopse": "Roda de samba com Paulão 7 Cordas no Glorioso Cultural, no Catete.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3682213",
-   "trecho_fonte": "2026-12-21 20:00 até 2026-12-21 20:00 | Samba, Livre, Leve e Solto  - comandado por Paulão 7 Cordas | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3682213 | a partir de R$ 28,99 | INFANTIL (categoria infantil da Sympla)",
-   "id": "f-54fb9840fe",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "de R$ 45 a R$ 150",
-   "preco_min": 45,
-   "preco_max": 150,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não está no texto. Endereço como nas outras fichas da casa.",
-   "aviso": "",
-   "titulo": "Dois Irmões em: Aí Cê Me Quebra – Especial de Natal",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Claro MAIS RJ",
-   "endereco": "Rua Siqueira Campos, 143",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Lucas Milhomem e Bruno Areneiro levam ao palco, em edição de Natal, o show de comédia nascido das esquetes que viralizaram nas redes com o bordão \"Aí Cê Me Quebra\". Duração de cerca de 90 minutos.",
-   "fonte": "Uhuu (extração do Todos os Rios)",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/dois-irmoes-em-ai-ce-me-quebra-especial-de-natal-17236",
-   "trecho_fonte": "2026-12-21 20:00 até 2026-12-21 20:00 | Dois Irmões em: Aí Cê Me Quebra - Especial de Natal | Teatro Claro MAIS RJ | Comédia | de R$ 45,00 a R$ 150,00 (o menor pode ser meia) | classificação: Livre [...] Lucas Milhomem e Bruno Areneiro apresentam o show de comédia \"Aí Cê Me Quebra\" edição ESPECIAL DE NATAL! O bordão viralizou nas redes sociais [...] Duração aproximada: 90 minutos",
-   "id": "f-8704a639c4",
-   "entrou_em": "2026-12-03"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-22",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 60",
-   "preco_min": 60,
-   "preco_max": 60,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base. Dias corrigidos pelo Rio Show (qui e dom a ter, 20h; a Sympla vai até 22/12); sexta e sábado eram presumidos.",
-   "aviso": "",
-   "tipo": "evento",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "titulo": "Vestido de Noiva – A Genealogia do Ódio",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Teatro Henriqueta Brieba (Tijuca Tênis Clube)",
-   "endereco": "Rua Conde de Bonfim",
-   "bairro": "Tijuca",
-   "regiao": "Zona Norte",
-   "sinopse": "O espetáculo \"Vestido de Noiva – A Genealogia do Ódio\" faz temporada curta no Teatro Henriqueta Brieba, na Tijuca, até 22 de dezembro.",
-   "link": "https://www.sympla.com.br/evento/vestido-de-noiva-a-genealogia-do-odio/3677000",
-   "trecho_fonte": "2026-12-17 20:00 até 2026-12-22 20:00 | Vestido de Noiva - A Genealogia do Ódio | Teatro Henriqueta Brieba, Rua Conde de Bonfim Tijuca | organizador: LaborArte Produções || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T07|Teatro|Vestido de noiva — A genealogia do ódio|Teatro Henriqueta Brieba, Tijuca Tênis Clube|Qui e dom a ter, 20h|R$ 60|16 anos; únicas apresentações; Grupo Ânima",
-   "id": "f-8a5175284c",
-   "entrou_em": "2026-12-07",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 40",
-   "preco_min": 40,
-   "preco_max": 40,
-   "gratis": false,
-   "classificacao": "12 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O Rio Show diz que a temporada vai até segunda (21/12). Não achamos página própria do evento: o link leva ao Rio Show on-line. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.",
-   "aviso": "",
-   "titulo": "Sofá e dois corpos",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Gláucio Gill",
-   "endereco": "Praça Cardeal Arcoverde, s/nº",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Julia Fajardo e Pedro Gracindo vivem um casal que revisita diferentes fases da relação. Texto de Mariano Rochman, direção de Daniel Dias da Silva.",
-   "fonte": "Enviado à coordenação editorial em 17/12 (Rio Show, O Globo, edição impressa de 17/12/2026)",
-   "link": "https://oglobo.globo.com/rioshow/",
-   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T04|Teatro|Sofá e dois corpos|Teatro Gláucio Gill, Copacabana|Sáb a seg, 20h|R$ 40|12 anos; até segunda",
-   "id": "f-bb0d68a229",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem só dá o título; intérpretes e preço não informados. 'Shopping da Gávea' pelo endereço.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Concerto – O Natal pelo Mundo",
-   "areas": [
-    "Música"
-   ],
-   "local": "Teatro Clara Nunes",
-   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sinopse": "Concerto de Natal \"O Natal pelo Mundo\" no Teatro Clara Nunes, no Shopping da Gávea.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/130843",
-   "trecho_fonte": "2026-12-21 20:00 até 2026-12-21 20:00 | CONCERTO - O NATAL PELO MUNDO | Teatro Clara Nunes, Rua Marquês de São Vicente,52 - Loja 370 | organizador: Teatro Clara Nunes",
-   "id": "f-e4534366d8",
-   "entrou_em": "2026-11-29"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Leandro Freixo Trio",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "O Leandro Freixo Trio toca às segundas no Bottle's Bar, no Beco das Garrafas, em Copacabana. Cinco noites até o fim de dezembro.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "30 / nov || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-d16cc368ee",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-21",
-     "hora": "21:30"
-    }
-   ],
-   "preco_texto": "Pista R$ 25",
-   "preco_min": 25.0,
-   "preco_max": 25.0,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
-   "aviso": "",
-   "titulo": "Três a Varejo",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de samba com Três a Varejo no Carioca da Gema, na Lapa.",
-   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
-   "link": "https://zig.tickets/evento/tres-a-varejo-2112",
-   "trecho_fonte": "Tres a Varejo 21/12 | início 2026-12-21T18:30:00.000-03:00 | fim 2026-12-22T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 25; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 60; Mesa 03 Lugares Salão - - R$ 90; Mesa 04 Lugares Salão - - R$ 120 | * A casa abre as 18:30 .- show happy hour com Paulo Ney as 1 || * A casa abre as 18:30 .- show happy hour com Paulo Ney as 18:30 inicio do show principal 21:30 || Classificação 18 anos",
-   "id": "f-d48c1554ed",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2026-12-22",
      "hora": "17:00"
     }
@@ -3253,6 +2621,40 @@
    "trecho_fonte": "01 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 08 / dez [...] 15 / dez [...] 22 / dez [...] 29 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-368d6eb05e",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-22",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 60",
+   "preco_min": 60,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base. Dias corrigidos pelo Rio Show (qui e dom a ter, 20h; a Sympla vai até 22/12); sexta e sábado eram presumidos.",
+   "aviso": "",
+   "tipo": "evento",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "titulo": "Vestido de Noiva – A Genealogia do Ódio",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Henriqueta Brieba (Tijuca Tênis Clube)",
+   "endereco": "Rua Conde de Bonfim",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "O espetáculo \"Vestido de Noiva – A Genealogia do Ódio\" faz temporada curta no Teatro Henriqueta Brieba, na Tijuca, até 22 de dezembro.",
+   "link": "https://www.sympla.com.br/evento/vestido-de-noiva-a-genealogia-do-odio/3677000",
+   "trecho_fonte": "2026-12-17 20:00 até 2026-12-22 20:00 | Vestido de Noiva - A Genealogia do Ódio | Teatro Henriqueta Brieba, Rua Conde de Bonfim Tijuca | organizador: LaborArte Produções || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T07|Teatro|Vestido de noiva — A genealogia do ódio|Teatro Henriqueta Brieba, Tijuca Tênis Clube|Qui e dom a ter, 20h|R$ 60|16 anos; únicas apresentações; Grupo Ânima",
+   "id": "f-8a5175284c",
+   "entrou_em": "2026-12-07",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -6927,6 +6329,44 @@
    "sessoes": [
     {
      "data": "2026-12-28",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Resenha Pagode e Chinelo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Clube 4 Linhas",
+   "endereco": "Rua João Vicente, 1231",
+   "bairro": "Bento Ribeiro",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode no Clube 4 Linhas, em Bento Ribeiro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26",
+   "trecho_fonte": "2026-12-21 15:00 | Resenha Pagode e Chinelo - 21/12/26 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-21-12-26 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo || (ronda de 16/12) 2026-12-28 15:00 | Resenha Pagode e Chinelo - 28/12/26 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-28-12-26 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo || 2027-01-04 15:00 | Resenha Pagode e Chinelo - 04/01/27 | Clube 4 Linhas · Bento Ribeiro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-pagode-e-chinelo-04-01-27 | endereço: Rua João Vicente, 1231 | organizador: Resenha Pagode e Chinelo",
+   "id": "f-0f4cb1cf21",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
      "hora": "16:30"
     }
    ],
@@ -6954,6 +6394,78 @@
    "trecho_fonte": "2026-12-28 16:30 até 2026-12-28 16:30 | Moacyr Luz e Samba do Trabalhador - 28 de Dezembro - Ultimo samba do ano!!!! | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-28-de-dezembro-ultimo-samba-do-ano/3675975 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-e2ecc04e3c",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 28/12 na Sympla (página própria).",
+   "aviso": "",
+   "titulo": "Arlindinho das Antigas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Arlindinho, em repertório de sambas antigos, no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035",
+   "trecho_fonte": "2026-12-21 18:00 até 2026-12-22 01:00 | Arlindinho das Antigas | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/arlindinho-das-antigas/3674035 | a partir de R$ 38,99 | INFANTIL (categoria infantil da Sympla) || (ronda de 16/12) 2026-12-28 18:00 até 2026-12-29 01:00 | Arlindinho das Antigas | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Beco do Rato | https://www.sympla.com.br/evento/arlindinho-das-antigas/3682556 | a partir de R$ 38,99",
+   "id": "f-0d9f7c5f68",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 21/12 corrigida para 19h, como no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Forró no Hops Rio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Hops Rio",
+   "endereco": "Travessa do Comércio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Forró no Hops Rio, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26",
+   "trecho_fonte": "2026-12-21 18:00 | Forró no Hops Rio - 21/12/26 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-21-12-26 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio || (ronda de 16/12) 2026-12-28 19:00 | Forró no Hops Rio - 28/12/26 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-28-12-26 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio || 2027-01-04 19:00 | Forró no Hops Rio - 04/01/27 | Hops Rio · Centro | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-no-hops-rio-04-01-27 | endereço: Travessa do Comércio, 20 | organizador: Forró no Hops Rio",
+   "id": "f-5fa054c855",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
@@ -7062,6 +6574,39 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
+   "preco_min": 40,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Carioquinha: Lu Oliveira e Rogério Guimarães",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Lu Oliveira e Rogério Guimarães tocam na série Carioquinha, às segundas, no Little Club do Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "30 / nov || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || CARIOQUINHA: LU OLIVEIRA E ROGÉRIO GUIMARÃES || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-153694e465",
+   "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 40",
    "preco_min": 40.0,
    "preco_max": 40.0,
@@ -7119,6 +6664,39 @@
    "trecho_fonte": "2026-12-28 20:00 | Pascoal Meirelles Trio convida Ilka Villardo | Vinícius Show Bar · Ipanema | Samba, MPB, Jazz e Blues | a partir de R$ 77 | https://tasendo.com.br/rio-de-janeiro/festas/pascoal-meirelles-trio-convida-ilka-villardo | endereço: Rua Vinícius de Moraes, 35 | organizador: Vinicius Show Bar",
    "id": "f-9d02f093ec",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 80",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Leandro Freixo Trio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "O Leandro Freixo Trio toca às segundas no Bottle's Bar, no Beco das Garrafas, em Copacabana. Cinco noites até o fim de dezembro.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "30 / nov || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || 07 / dez [...] 14 / dez [...] 21 / dez [...] 28 / dez || LEANDRO FREIXO TRIO || 21:00 (SEG) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-d16cc368ee",
+   "entrou_em": "2026-11-26"
   },
   {
    "cartaz": null,

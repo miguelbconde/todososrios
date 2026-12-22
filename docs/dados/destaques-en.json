@@ -1,51 +1,9 @@
 {
- "atualizado_em": "2026-12-21T10:20-03:00",
+ "atualizado_em": "2026-12-22T08:26-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-21",
-   "hora": "19:00",
-   "titulo": "Como sobrevivem as democracias? Os impactos globais das eleições no Brasil",
-   "local": "Sala Funarte Sidney Miller",
-   "bairro": "Centro",
-   "porque": "Marcelo Freixo, Jamil Chade and Renata Souza discuss democracy and elections in a debate downtown.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Livros & Debates"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-263eacb3f2&dia=2026-12-21"
-  },
-  {
-   "data": "2026-12-21",
-   "hora": "19:30",
-   "titulo": "Samba in Rio – Sons & Vozes das Damas do Samba",
-   "local": "Teatro Rival Petrobras",
-   "bairro": "Cinelândia",
-   "porque": "Ten great ladies of samba share the Rival stage on a Monday night.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-6f0af60fe5&dia=2026-12-21"
-  },
-  {
-   "data": "2026-12-21",
-   "hora": "20:00",
-   "titulo": "Dois Irmões em: Aí Cê Me Quebra – Especial de Natal",
-   "local": "Teatro Claro MAIS RJ",
-   "bairro": "Copacabana",
-   "porque": "The duo who went viral with \"Aí Cê Me Quebra\" brings a Christmas edition of their comedy show to the stage.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-8704a639c4&dia=2026-12-21"
-  },
   {
    "data": "2026-12-22",
    "hora": "19:00",
@@ -571,6 +529,34 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-6dcd487bb1&dia=2027-01-03"
+  },
+  {
+   "data": "2027-01-04",
+   "hora": "15:00",
+   "titulo": "Resenha Pagode e Chinelo",
+   "local": "Clube 4 Linhas",
+   "bairro": "Bento Ribeiro",
+   "porque": "Free, in Bento Ribeiro.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-0f4cb1cf21&dia=2027-01-04"
+  },
+  {
+   "data": "2027-01-04",
+   "hora": "19:00",
+   "titulo": "Forró no Hops Rio",
+   "local": "Hops Rio",
+   "bairro": "Centro",
+   "porque": "Free, in Centro.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-5fa054c855&dia=2027-01-04"
   }
  ]
 }

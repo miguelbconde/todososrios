@@ -1,15 +1,15 @@
 # Grade da Cinemateca do MAM e das mostras de cinema do CCBB
 
-Lida em 21/12/2026 10:20 (horário de Brasília) por `ferramentas/coleta/cinematecas.py`, sem IA.
+Lida em 22/12/2026 08:26 (horário de Brasília) por `ferramentas/coleta/cinematecas.py`, sem IA.
 Cada sessão vira ficha automática (uma por filme, com todas as sessões dele), marcada como "grade da casa".
 
-- Cinemateca do MAM, Auditório Cosme Alves Netto: **48** sessões
+- Cinemateca do MAM, Auditório Cosme Alves Netto: **42** sessões
 - Cinemateca do MAM no CCBB: **0** sessões
 - Outras mostras de cinema do CCBB: **55** sessões
 
 ## Cinemateca do MAM (fonte F097)
 
-- https://mam.rio/cinemateca/agenda/este-mes/: 48 sessões lidas (48 novas).
+- https://mam.rio/cinemateca/agenda/este-mes/: 42 sessões lidas (42 novas).
 - https://mam.rio/cinemateca/cinemateca-no-ccbbrj/: 0 sessões lidas (0 novas).
 
 ## CCBB Rio (fonte F019)
