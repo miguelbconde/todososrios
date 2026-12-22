@@ -30,7 +30,7 @@ Meta de longo prazo: cada fonte que o robô aprende a ler sozinho sai da fila do
 - **Alarme:** se a ronda falhar, se as plataformas vierem vazias ou se o Claude passar 4 dias sem entregar (uma rodada pulada), registra no boletim e abre um aviso no GitHub ("Alarme do robô"), que se fecha sozinho quando tudo volta ao normal. Esse aviso não chega por e-mail: quem leva o alarme à coordenação é a notificação de celular da tarefa diária do Claude (ver abaixo).
 - **Não redige nem publica fichas de evento sozinho** (decisão de 22/11/2026: a confiabilidade do site vem primeiro). O leitor automático da rede municipal na Sympla e dos palcos públicos na Fever fica desligado e só volta como último recurso, se o limite de uso tornar a redação inviável. A grade de cinema continua automática, porque vem pronta da Ingresso.com.
 
-### 2. Claude, tarefa da redação (segundas, quartas, quintas e sextas às 5h43, sem conversa)
+### 2. Claude, tarefa da redação (segundas, quartas, quintas e sextas às 10h43, sem conversa; até 21/12/2026, às 5h43)
 
 - Lê só o que é novo na ronda desde ontem, mais as pendências do dia anterior.
 - Às quintas e sextas, incorpora o PDF da Secretaria, se ele estiver na pasta `entrada/`.
@@ -71,7 +71,7 @@ Meta de longo prazo: cada fonte que o robô aprende a ler sozinho sai da fila do
 | Quando | O quê | Quem |
 |---|---|---|
 | Todo dia, 2h07 (o GitHub costuma atrasar até 1h30) | Coleta, montagem da edição, publicação, boletim, alarme | Robô |
-| Segunda, quarta, quinta e sexta, 5h43 | Fichas de texto corrido, conferência, "A boa", relatório | Claude (tarefa) |
+| Segunda, quarta, quinta e sexta, 10h43 | Fichas de texto corrido, conferência, "A boa", relatório | Claude (tarefa) |
 | Logo depois da entrega | Nova publicação, já com as fichas do Claude | Robô |
 | Quinta, 4h37 e 14h37 | Texto do PDF da Secretaria em `entrada/`, pelo Chrome da coordenação | Claude (tarefa agendada) |
 | Quinta | A edição nova abre sozinha; a tarefa do Claude incorpora o PDF | Robô e Claude |

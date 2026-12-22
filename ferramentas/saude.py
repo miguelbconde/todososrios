@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import base  # noqa: E402
 
 MIN_FONTES = 40          # abaixo disso, a ronda quebrou
+HORAS_SEM_RONDA = 30     # o GitHub atrasa a ronda em até 8 horas; mais de 30 horas sem ronda = ela falhou
 DIAS_SEM_REDACAO = 4     # a redação roda às segundas, quartas, quintas e sextas (desde 17/12/2026); o maior intervalo normal é de sexta a segunda (3 dias), então 4 dias sem entrega = pulou uma rodada
 
 
@@ -28,8 +29,15 @@ def main(plat=None):
     linhas += ["## Ronda das fontes", "", f"- Feita em: {r.get('feito_em', '?')}",
                f"- Lidas com datas: **{lidas}** de {len(r.get('fontes', []))} visitadas"]
     linhas += [f"- {k}: {v}" for k, v in sit.most_common() if k != "coletada"]
-    if not r.get("feito_em", "").startswith(dia):
-        alarmes.append(f"a ronda das fontes não rodou hoje (a última é de {r.get('feito_em', '?')})")
+    # O GitHub atrasa a ronda agendada (2h07) em até 8 horas; por isso o alarme só toca
+    # quando a última ronda tem mais de 30 horas (decisão de 22/12/2026), e não mais "se não é de hoje".
+    try:
+        feita = dt.datetime.strptime(r.get("feito_em", "")[:16], "%Y-%m-%d %H:%M")
+        horas = (dt.datetime.utcnow() - feita).total_seconds() / 3600
+    except ValueError:
+        horas = 999
+    if horas > HORAS_SEM_RONDA:
+        alarmes.append(f"a ronda das fontes está parada há mais de {HORAS_SEM_RONDA} horas (a última é de {r.get('feito_em', '?')})")
     elif lidas < MIN_FONTES:
         alarmes.append(f"só {lidas} fontes lidas com datas na ronda de hoje (o normal é mais de {MIN_FONTES})")
 

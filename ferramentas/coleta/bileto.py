@@ -107,15 +107,27 @@ def main(pasta):
                 if seguidas >= 5 or time.time() - inicio > 15 * 60:   # site barrando ou lento: para e tenta amanhã
                     falhas.append("leitura interrompida (5 falhas seguidas ou 15 minutos); o resto fica para a próxima ronda")
                     break
+                resp = None
                 try:
-                    pag.goto(e["link"], timeout=30000, wait_until="domcontentloaded")
-                    pag.wait_for_selector("h1", timeout=15000)
-                    pag.wait_for_timeout(800)
-                    cache[e["link"]] = ler_texto(pag.inner_text("main"))
+                    # Desde 17/12/2026 a espera por um título <h1> nunca deu certo no GitHub (0 páginas lidas).
+                    # Agora: espera a página carregar por completo e lê o texto que houver, de <main> ou do corpo.
+                    resp = pag.goto(e["link"], timeout=45000, wait_until="networkidle")
+                    pag.wait_for_timeout(1500)
+                    txt = pag.inner_text("main") if pag.query_selector("main") else pag.inner_text("body")
+                    det = ler_texto(txt)
+                    if not det.get("local") and not det.get("inicio"):
+                        raise ValueError("página sem local nem data no texto")
+                    cache[e["link"]] = det
                     lidas += 1
                     seguidas = 0
                 except Exception as x:
-                    falhas.append(f"{e['link']}: {type(x).__name__}: {str(x)[:120]}")
+                    # diagnóstico: o que o navegador recebeu (código da resposta, título e começo do texto)
+                    try:
+                        diag = (f"HTTP {resp.status if resp else '?'} | título: {pag.title()[:60]} | "
+                                f"texto: {' '.join(pag.inner_text('body').split())[:160]}")
+                    except Exception:
+                        diag = "sem diagnóstico"
+                    falhas.append(f"{e['link']}: {type(x).__name__}: {str(x)[:80]} || {diag}")
                     seguidas += 1
             nav.close()
     usados, fora = 0, set()
