@@ -329,6 +329,11 @@
   ],
   "2027-01-13": [
    {
+    "id": "f-10d199a515",
+    "porque": "Em Leblon.",
+    "automatico": true
+   },
+   {
     "id": "grade-2748d0fc48",
     "porque": "De graça, em Centro.",
     "automatico": true
@@ -336,11 +341,6 @@
    {
     "id": "f-10fb0dcf98",
     "porque": "Em Copacabana.",
-    "automatico": true
-   },
-   {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
     "automatico": true
    }
   ],
@@ -443,7 +443,7 @@
   ],
   "2027-01-20": [
    {
-    "id": "f-48455faef8",
+    "id": "f-1aadafdfff",
     "porque": "Em Barra da Tijuca.",
     "automatico": true
    },
@@ -453,15 +453,15 @@
     "automatico": true
    },
    {
-    "id": "f-60dff9236a",
-    "porque": "Em Jardim Botânico.",
+    "id": "f-48455faef8",
+    "porque": "Em Barra da Tijuca.",
     "automatico": true
    }
   ],
   "2027-01-21": [
    {
-    "id": "f-767a0fca3d",
-    "porque": "Em Centro.",
+    "id": "f-14b2a2d247",
+    "porque": "Em Jardim Botânico.",
     "automatico": true
    },
    {
@@ -596,8 +596,8 @@
   ],
   "2027-01-29": [
    {
-    "id": "f-066e58ea3f",
-    "porque": "Em Botafogo.",
+    "id": "f-101e3d3164",
+    "porque": "Em Cinelândia.",
     "automatico": true
    },
    {
@@ -714,6 +714,13 @@
     "porque": "Em Copacabana.",
     "automatico": true
    }
+  ],
+  "2027-02-20": [
+   {
+    "id": "f-d055ca3382",
+    "porque": "Em Glória.",
+    "automatico": true
+   }
   ]
  },
  "mes": [
@@ -794,6 +801,7 @@
   "2027-02-12",
   "2027-02-15",
   "2027-02-16",
-  "2027-02-17"
+  "2027-02-17",
+  "2027-02-20"
  ]
 }

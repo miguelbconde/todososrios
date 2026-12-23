@@ -20,19 +20,19 @@
 ## Redação (tarefa do Claude, segundas, quartas, quintas e sextas)
 
 - Última entrega: 2026-12-23
-  - 2026-12-21: 18 novas, 3 corrigidas, 0 recusadas — Redação de 21/12, lote 1: Carioca da Gema (1 e 2/1), Petrobras Futuros, Museu da Justiça, Qualistage, Espaço Hall, rodas de Natal e fim de ano (Tá Sendo e Sympla); Junta Local mudou para 23/12; Uma Vida de Amizade estendida
   - 2026-12-21: 15 novas, 5 corrigidas, 0 recusadas — Redação de 21/12, lote 2: noite e rodas de 2 a 9/1 (Tá Sendo, Sympla e Bileto), forrós e Mal de Raiz com datas novas
   - 2026-12-21: 19 novas, 0 corrigidas, 0 recusadas — Redação de 21/12, lote 3: Ivan Lins 80 anos, teatro e infantil (Ingresso.com e Uhuu), rodas e bailes (Sympla e Tá Sendo), Noites de Verão com Ferrugem
   - 2026-12-21: 3 novas, 1 corrigidas, 0 recusadas — Redação de 21/12, lote 4: Carol Panesi na Eva Klabin, abertura no Estúdio Entre (Méier), Baile Charme de Madureira em 9/1, Patati Patatá estendido
   - 2026-12-21: 0 novas, 1 corrigidas, 0 recusadas — Redação de 21/12, revisão dos destaques: 23/12 troca (rua grátis e infantil), 26 a 28/12 preenchidos; boas do mês: sai O Quebra-Nozes (termina 27/12), entra Ivan Lins 80 anos; traduções dos lotes do dia
   - 2026-12-23: 20 novas, 0 corrigidas, 0 recusadas — Redação de 23/12, lote 1: noite carioca e Natal de 23 a 29/12 (Tá Sendo, Sympla e Bileto)
   - 2026-12-23: 20 novas, 0 corrigidas, 0 recusadas — Redação de 23/12, lote 2: samba e noite de 27/12 a 9/1 (Tá Sendo, Sympla, Bileto), Grito de Carnaval da Mangueira, Carioca da Gema (4 e 5/1)
+  - 2026-12-23: 18 novas, 0 corrigidas, 0 recusadas — Redação de 23/12, lote 3: shows de 8/1 a 20/2 (Bileto, Tá Sendo, Espaço Hall, Teatro TotalEnergies)
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-02-21: **430**
-- Por região: Centro 170, Zona Sul 135, Zona Norte 64, Zona Sudoeste 36, Zona Oeste 25
-- Fora da Zona Sul: 69%
+- Fichas da redação de hoje até 2027-02-21: **448**
+- Por região: Centro 175, Zona Sul 143, Zona Norte 66, Zona Sudoeste 37, Zona Oeste 27
+- Fora da Zona Sul: 68%
 - Grátis: 78
 
 ## Alarmes

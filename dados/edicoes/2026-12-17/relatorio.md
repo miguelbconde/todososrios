@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 21 de fevereiro de 2027
 
-- Eventos e exposições: **770** (703 eventos com 5587 sessões; 67 em cartaz)
-- Grátis: **107** · preço popular (até R$ 40): **173**
-- Conferidos sem ressalva: **768** · a confirmar: **2**
+- Eventos e exposições: **788** (721 eventos com 5605 sessões; 67 em cartaz)
+- Grátis: **107** · preço popular (até R$ 40): **176**
+- Conferidos sem ressalva: **785** · a confirmar: **3**
 
 ## Distribuição por região
 
-- Centro: 246
-- Zona Sul: 248
-- Zona Sudoeste: 112
-- Zona Norte: 115
-- Zona Oeste: 49
+- Centro: 251
+- Zona Sul: 256
+- Zona Sudoeste: 113
+- Zona Norte: 117
+- Zona Oeste: 51
 
 ## Conferente independente (IA)
 
@@ -60,6 +60,7 @@
 - **Flavia Saolli** (f-56f47277e2) · sessoes · *diverge* — Página de venda da Zig mudou a hora do show principal de 21h30 para 21h. → **Corrigido: hora 21h.**
 - **Caju pra Baixo** (f-b97d468b58) · preco · *diverge* — Tá Sendo diz GRÁTIS; Sympla diz a partir de R$ 38,99. → **Corrigido: vale a venda oficial (Sympla).**
 - **Caju pra Baixo** (f-b97d468b58) · bairro · *diverge* — Ficha anterior da Galeria M3 dizia Vila da Penha; as duas fontes desta rodada dizem Vista Alegre. → **Corrigido: Vista Alegre.**
+- **Enzo Belmonte no Carioca da Gema** (f-de93cbcde9) · preco · *duvida* — O Tá Sendo diz GRÁTIS; a venda oficial (Zig) desta data não veio na ronda e a casa costuma cobrar pista. → **pendente (sai como “a confirmar”)**
 
 ## Conferência mecânica (regras)
 
@@ -127,6 +128,7 @@
 - [baixa] **Confissões de Adolescente – o musical** (2026-11-19-142) — Preço não informado na fonte
 - [baixa] **Eles Não Usam Black Tie** (f-cbf54625b4) — Preço não informado na fonte
 - [baixa] **Elymar Santos: Estrela Luminosa** (f-619ec2e94c) — Preço não informado na fonte
+- [baixa] **Enzo Belmonte no Carioca da Gema** (f-de93cbcde9) — Preço não informado na fonte
 - [baixa] **A Gente Mira no Amor e Acerta na Solidão** (f-3e2475e823) — Preço não informado na fonte
 - [baixa] **Como Sobreviver a uma Comédia Romântica** (f-77f5090c12) — Preço não informado na fonte
 - [baixa] **Uma Vida de Amizade** (f-9022a91c92) — Preço não informado na fonte
@@ -197,6 +199,7 @@
 - [baixa] **Noites de Verão: Vanessa da Mata** (f-16e50dce3a) — Preço não informado na fonte
 - [baixa] **Mulheres de Chico no baile "Noite dos Mascarados"** (f-a92a19f25d) — Preço não informado na fonte
 - [baixa] **Jack Johnson: SURFILMUSIC Tour** (f-6bf602a71e) — Preço não informado na fonte
+- [baixa] **Escafandristas** (f-d055ca3382) — Preço não informado na fonte
 - [baixa] **2 ou 3 coisas que eu sei dela** (grade-c3af2f9940) — Preço não informado na fonte
 - [baixa] **A morte de Maria Malibran** (grade-df74bc9a28) — Preço não informado na fonte
 - [baixa] **A princesa de Clèves** (grade-f585c30097) — Preço não informado na fonte
@@ -263,15 +266,15 @@
 - **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; A Partilha
 - **11/01**: Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados; O Formigueiro; Nany (En)canta
 - **12/01**: Azougue Nazaré + Maracatu, maracatus; O Formigueiro
-- **13/01**: O Rio Selvagem; Suzy Brasil em Massagem Tântrica; Aurora – O Despertar da Mulher Exausta
+- **13/01**: Rhana Abreu: Novos Tempos, tributo a Cássia Eller; O Rio Selvagem; Suzy Brasil em Massagem Tântrica
 - **14/01**: Tributo a Tim Maia, com André Marçal; CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos; Marcelo Duque: Sem Filtro
 - **15/01**: Muato – DERÊ: Concerto sobre o Pagode; Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá; CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença
 - **16/01**: Péricles; Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari; Miraculous – O Show Oficial da Ladybug
 - **17/01**: Céu na Terra: ensaio aberto na Fundição Progresso; Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel; Dr. Felipe Arthur: Nos Anais da Justiça
 - **18/01**: Sob o Domínio do Mal; O Formigueiro
 - **19/01**: Pablo; Os portugueses do Soho – uma história que mudou a geografia; O Formigueiro
-- **20/01**: Iron Maiden Symphonic – The Beast Experience; Aurora – O Despertar da Mulher Exausta; Nilze Carvalho: Nos Combates da Vida
-- **21/01**: Theo Bial: da Bossa ao Samba; Dois Papas; A Partilha
+- **20/01**: Yan, Fabinho e Nego Damoé; Aurora – O Despertar da Mulher Exausta; Iron Maiden Symphonic – The Beast Experience
+- **21/01**: Liz Rosa visita Jobim; Dois Papas; A Partilha
 - **22/01**: The Wailers e Pato Banton; Miraculous – O Show Oficial da Ladybug; Diego Besou em Upa que Pariu
 - **23/01**: Baco Exu do Blues; Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti; Dois Papas
 - **24/01**: Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca; Deixe-os Falar; Vila Anime – Edição Verão 2027
@@ -279,7 +282,7 @@
 - **26/01**: Bluchanga: um tributo a João Donato; Flávio Andrade: Sobrevivendo à Própria Família; Tom Jobim: uma biografia orquestrada
 - **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta; Diogo Almeida: Volta às Aulas
 - **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); A Partilha
-- **29/01**: Candlelight: Tributo a Linkin Park; Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá); Fervo da Lud
+- **29/01**: Fátima Guedes: Mulheres que Amam Demais; Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá); Fervo da Lud
 - **30/01**: Rush no Estádio Nilton Santos; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; As Pontes de Madison
 - **31/01**: Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Caminhos da Floresta; Top 10 da Galinha Pintadinha
 - **01/02**: O Formigueiro
@@ -292,6 +295,7 @@
 - **15/02**: Nany (En)canta
 - **16/02**: Jack Johnson: SURFILMUSIC Tour
 - **17/02**: Serial Funkers: Clássicos
+- **20/02**: Escafandristas
 
 Regras de curadoria:
 - ⚠️ 27/12 — Falta a seção da vez: Festas & Feiras
@@ -582,6 +586,7 @@ Regras de curadoria:
 - **Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel** — Fatos no Tá Sendo; gênero não informado.
 - **Eles Não Usam Black Tie** — A listagem da Sympla não informa preço nem classificação. Organizador: Hassis Produções Artísticas. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
 - **Elymar Santos: Estrela Luminosa** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
+- **Enzo Belmonte no Carioca da Gema** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. O Tá Sendo diz GRÁTIS, mas a casa cobra pista nas outras noites: preço deixado em branco. Hora pode ser a abertura da casa.
 - **A Gente Mira no Amor e Acerta na Solidão** — Período e texto do site do teatro; dias e horas da Riotur. Sessões até 24/1 (fim da janela de 60 dias); a temporada vai até 31/1. Sem preço nem classificação na ronda; o site não tem página própria do evento (link para a página inicial).
 - **Baixa Sociedade** — A Uhuu só dá a primeira (8/1, 20h) e a última apresentação (31/1, 19h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 20h (hora da estreia) e domingo às 19h (hora da última). O menor preço pode ser meia-entrada.
 - **Como Sobreviver a uma Comédia Romântica** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A última sessão aparece às 18h ; pus os domingos às 18h. A listagem da Sympla não informa preço nem classificação. Número do endereço e bairro não informados: pus Santa Teresa pela rua.
@@ -614,13 +619,21 @@ Regras de curadoria:
 - **Baile Charme do Viaduto de Madureira** — Fatos só no Tá Sendo, que diz grátis; preço deixado em branco porque a última edição, de 26/12, era vendida na Sympla (a partir de R$ 44).
 - **Noites de Verão: Ferrugem e Farias** — Fatos só no Tá Sendo; venda oficial não lida.
 - **Céu na Terra: ensaio aberto na Fundição Progresso** — Fonte de imprensa, sem link de venda; os ensaios de dezembro já passaram. Conferir na Fundição Progresso quando a venda aparecer na ronda.
+- **Clássicos Domingos: Il Sogno, tributo a Andrea Bocelli** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Equipamento municipal (órgão público). Intérpretes não informados.
+- **Feijoada do Rival com Ito Melodia** — Venda pelo Bileto; o Tá Sendo confirma dia, hora e preço. Sem classificação.
 - **Prainha com Ferrugem** — Só a Riotur dá os fatos na ronda. Hora = abertura dos portões. A Riotur diz 'a partir de R$95', mas o protocolo pede confirmação do preço da Riotur: deixei sem preço. Classificação não informada.
+- **Parayba Rock Fest: Independente Até o Fim** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Organizador: Município do Rio (Areninha Hermeto Pascoal), órgão público. Bandas não informadas; 'rock' vem do nome do festival.
+- **Pagode do Coruja com Suel** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada.
 - **Roda de samba com 5 Banjos e Grupo Origem** — Preço não informado na listagem; o título fala em chope de graça. A Sympla dá o bairro como Estácio; usado o da casa na base.
 - **O Incrível Mago das Megabolhas** — A faixa de preço da Uhuu pode começar na meia-entrada; a inteira não está separada na ronda. Não é permitida a entrada após o início.
+- **Guto Pinaud: O Novo Pop Blues Brasileiro** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados** — Horário é o da abertura da casa. Venda pela Eventim, sem link no texto da fonte. Há ensaios também em 18 e 25/1, ainda sem horário: ficam em pendentes.
 - **O Formigueiro** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período (11/1 a 2/2, 19h); o período começa numa segunda e acaba numa terça, então as sessões podem ser no começo da semana. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Nany (En)canta** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A página fala em apresentações mensais; a fonte dá 11/1 e 15/2 (esta fora da janela de 60 dias). Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa. Sessão de 15/2 na Uhuu.
+- **Gafieira Rio Antigo no Rio Scenarium** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Em casa noturna, a hora pode ser a abertura.
+- **Rhana Abreu: Novos Tempos, tributo a Cássia Eller** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Teatro municipal (órgão público).
 - **Suzy Brasil em Massagem Tântrica** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
+- **Leo Amuedo e Bebê Kramer: Uno a Um** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
 - **Dois Papas** — A Bilheteria Digital tem uma página por sessão; o link é o da estreia. Duração: 110 minutos.
 - **Tributo a Tim Maia, com André Marçal** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
@@ -631,6 +644,8 @@ Regras de curadoria:
 - **CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
 - **System of a Down e Faith No More** — Só a Riotur na ronda; hora 'a partir das 16h' (provável abertura dos portões). Sem preço, sem classificação e sem ordem das bandas. Confirmar na venda oficial.
 - **Muato – DERÊ: Concerto sobre o Pagode** — Nova sessão em 15/1/2027 na Uhuu (ronda de 25/11). O menor preço da Uhuu pode ser meia-entrada.
+- **João Senise: Jobim 100 anos** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Leo Middea: Notícias de Puglia** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
 - **Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
 - **Vitinho, Revelação e Davi Quaresma** — Hora = primeiro show previsto (a casa abre às 21h), pela Uhuu. Preço: a Uhuu dá de R$ 10 a R$ 4.000; o menor pode ser meia ou lote promocional, inteira não conferida.
@@ -653,15 +668,19 @@ Regras de curadoria:
 - **Dr. Felipe Arthur: Nos Anais da Justiça** — A listagem da Sympla só dá título, dia, hora e lugar; não diz o gênero (provavelmente humor, pelo formato do título), o preço nem a classificação. Teatro presumido. Organizador: órgão público (Município do Rio).
 - **Pablo** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 22h; o show está previsto para 1h. Preço máximo é de camarote.
 - **Feijoada do Samba de Caboclo – feriado de São Sebastião** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
+- **Yan, Fabinho e Nego Damoé** — Hora = abertura da casa e início anunciado (16h); o primeiro show está previsto para 18h. 'A partir de R$ 20' pode ser meia ou setor; inteira não informada. Feriado de 20/1 (São Sebastião) conferido no calendário. Faixa de preço e classificação da listagem da Uhuu.
 - **Iron Maiden Symphonic – The Beast Experience** — O site do teatro não dá a hora; as 20h vêm da página de venda oficial na Sympla (bileto). O site só dá o preço inicial.
 - **Nilze Carvalho: Nos Combates da Vida** — A listagem da Sympla não informa preço nem classificação.
 - **Viver é Melhor que Sonhar: Uma Celebração a Belchior** — Preço e intérpretes não informados.
 - **Ballet of Lights: A Bela Adormecida** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A página não traz texto; sinopse só pelo título.
 - **Theo Bial: da Bossa ao Samba** — A listagem da Sympla não informa preço nem classificação.
+- **Liz Rosa visita Jobim** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Candlelight: Os clássicos do rock** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Paulo e Estêvão** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Candlelight: Compositores intemporais** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
+- **Batuquebato: bloco show** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Alegria – Tribute to Sade** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Teatro Rival. É tributo, sem ligação com a artista.
+- **Lara Estelita: Coisas da Cabeça** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Diego Besou em Upa que Pariu** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **The Wailers e Pato Banton** — O release não dá a hora do show; 21h é a abertura da casa. Só o menor preço, de meia-entrada solidária. O release dá dois nomes para a turnê ('Exódus 2027 World Tour' e '50 Years of Positive Vibrations'); deixei fora do título.
 - **Orochi, DJ Xande e Bernini** — Hora = abertura da casa (22h); primeiro show previsto para 0h. Faixa de preço inclui camarotes; o menor pode ser meia.
@@ -704,9 +723,11 @@ Regras de curadoria:
 - **Candlelight: Tributo a Michael Jackson** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira (subiu de R$ 48 para R$ 59,85 na ronda de 30/11). Classificação e acessibilidade não informadas. Sessões de 29/1 entram com a janela; as de fevereiro ficam fora.
 - **Candlelight: Peaky Blinders** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação e acessibilidade não informadas.
 - **Canto de Rainha – Homenagem à Dona Ivone Lara** — A fonte só dá o título; não informa os artistas, preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Fátima Guedes: Mulheres que Amam Demais** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Pearl Jam by Black Circle** — A listagem da Sympla não informa preço nem classificação. 'Repertório do Pearl Jam' sai do título (show tributo).
 - **Flávio Andradde: Como Sobreviver à Própria Família?** — Página da Uhuu lida no site do Teatro Bangu Shopping. O nome aparece como Flavio Andrade no título e Flávio Andradde no texto; usamos o do texto. 'A partir de' pode ser meia.
 - **Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)** — Uhuu e o site do teatro confirmam 29/1, 20h. O menor preço pode ser meia-entrada; a inteira não é informada. Não é permitida a entrada após o início.
+- **Virada Djavânica: 7ª edição** — Fonte: listagem da Sympla; sem descrição, artistas ou classificação. Equipamento municipal (órgão público).
 - **Candlelight: Tributo a Linkin Park** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação e acessibilidade não informadas.
 - **Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá)** — 'Antes de depois' na fonte é erro de digitação de 'Antes e Depois' (nome do espetáculo nas outras fichas da base). Preço e classificação não informados.
 - **Fervo da Lud** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; o maior é de camarote. Hora da ficha é a abertura da casa (22h); o show está previsto para 1h do dia 30.
@@ -728,6 +749,7 @@ Regras de curadoria:
 - **Ficções, com Vera Holtz** — Temporada de 11 a 28/2; a Uhuu dá só a primeira e a última sessão. Dias presumidos de quinta a domingo, às 20h30, dentro da janela de 60 dias (11 e 12/2); nenhuma outra fonte da ronda dá os dias. O menor preço pode ser meia.
 - **Jack Johnson: SURFILMUSIC Tour** — Data pelo site do Qualistage; hora pela Riotur (portões 18h30, abertura 19h45). Preço não informado nas fontes da ronda (venda pela Livepass). Classificação não informada.
 - **Serial Funkers: Clássicos** — Inteira não conferida.
+- **Escafandristas** — Preço não informado no site; link para a página inicial do teatro (a ronda não trouxe a página própria do show).
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.

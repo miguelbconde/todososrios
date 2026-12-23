@@ -5,7 +5,7 @@
   "fim": "2027-02-21",
   "titulo": "Programação de hoje até 21 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-23T10:51-03:00",
+ "atualizado_em": "2026-12-23T10:53-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -10575,6 +10575,41 @@
    "sessoes": [
     {
      "data": "2027-01-08",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Enzo Belmonte no Carioca da Gema",
+   "areas": [
+    "Música"
+   ],
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/enzo-belmonte-08-01-2027",
+   "sinopse": "Samba com Enzo Belmonte no Carioca da Gema, na Lapa.",
+   "id": "f-de93cbcde9",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Samba with Enzo Belmonte at Carioca da Gema, in Lapa.",
+   "sinopse_es": "Samba con Enzo Belmonte en el Carioca da Gema, en Lapa.",
+   "faixa": "nao_informado",
+   "status": "a_confirmar"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
      "hora": "20:00"
     },
     {
@@ -12106,6 +12141,76 @@
    "sessoes": [
     {
      "data": "2027-01-10",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "De R$ 25 a R$ 50 (no Bileto)",
+   "preco_min": 25,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Clássicos Domingos: Il Sogno, tributo a Andrea Bocelli",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131591",
+   "sinopse": "Na série Clássicos Domingos, o espetáculo \"Il Sogno\" homenageia Andrea Bocelli no Centro da Música Carioca, na Tijuca.",
+   "id": "f-788a0d7056",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "In the Clássicos Domingos series, the show \"Il Sogno\" pays tribute to Andrea Bocelli at Centro da Música Carioca, in Tijuca.",
+   "sinopse_es": "En la serie Clássicos Domingos, el espectáculo \"Il Sogno\" homenajea a Andrea Bocelli en el Centro da Música Carioca, en Tijuca.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 70 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Feijoada do Rival com Ito Melodia",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131660",
+   "sinopse": "Ito Melodia e sua roda de samba comandam a feijoada de domingo do Teatro Rival, na Cinelândia.",
+   "id": "f-9bdb5d576f",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Ito Melodia and his samba circle lead Teatro Rival's Sunday feijoada, in Cinelândia.",
+   "sinopse_es": "Ito Melodia y su roda de samba animan la feijoada de domingo del Teatro Rival, en Cinelândia.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
      "hora": "14:00"
     }
    ],
@@ -12134,6 +12239,76 @@
    "sinopse_en": "Ferrugem brings the Prainha event to Riocentro, in Barra Olímpica, with gates opening at 2 p.m.",
    "sinopse_es": "Ferrugem lleva el evento Prainha al Riocentro, en Barra Olímpica, con apertura de puertas a las 14 h.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Parayba Rock Fest: Independente Até o Fim",
+   "areas": [
+    "Música"
+   ],
+   "local": "Areninha Cultural Hermeto Pascoal",
+   "endereco": "Praça Primeiro de Maio, s/nº",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/parayba-rock-fest-independente-ate-o-fim",
+   "sinopse": "Festival de rock independente Parayba Rock Fest na Areninha Cultural Hermeto Pascoal, em Bangu.",
+   "id": "f-27a6adad4b",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Parayba Rock Fest, an independent rock festival, at Areninha Cultural Hermeto Pascoal, in Bangu.",
+   "sinopse_es": "Festival de rock independiente Parayba Rock Fest en la Areninha Cultural Hermeto Pascoal, en Bangu.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Pagode do Coruja com Suel",
+   "areas": [
+    "Música"
+   ],
+   "local": "Prainha Club",
+   "endereco": "Rua Caroen, 171",
+   "bairro": "Penha Circular",
+   "regiao": "Zona Norte",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/temporada-de-verao-prainha-club-pagode-do-coruja-com-suel",
+   "sinopse": "O Pagode do Coruja recebe Suel na temporada de verão do Prainha Club, na Penha Circular.",
+   "id": "f-928584aeb9",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Pagode do Coruja welcomes Suel in Prainha Club's summer season, in Penha Circular.",
+   "sinopse_es": "El Pagode do Coruja recibe a Suel en la temporada de verano del Prainha Club, en Penha Circular.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -12203,6 +12378,41 @@
    "entrou_em": "2026-12-10",
    "sinopse_en": "Show by circus artist Marcelo de Lima, Marcelo Mago, combining theatre, circus and humour with soap bubbles of every size, some filled with smoke and others big enough to fit a person inside. Single performance.",
    "sinopse_es": "Espectáculo del artista circense Marcelo de Lima, Marcelo Mago, que une teatro, circo y humor con pompas de jabón de todos los tamaños, algunas llenas de humo y otras lo bastante grandes para meter a una persona dentro. Función única.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Guto Pinaud: O Novo Pop Blues Brasileiro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/121200",
+   "sinopse": "Guto Pinaud apresenta o show \"O Novo Pop Blues Brasileiro\" no Teatro Brigitte Blair, em Copacabana.",
+   "id": "f-5922f2ac92",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Guto Pinaud presents the show \"O Novo Pop Blues Brasileiro\" at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "Guto Pinaud presenta el show \"O Novo Pop Blues Brasileiro\" en el Teatro Brigitte Blair, en Copacabana.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -12351,6 +12561,77 @@
    "sessoes": [
     {
      "data": "2027-01-13",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "De R$ 35 a R$ 70 (no Bileto)",
+   "preco_min": 35,
+   "preco_max": 70,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Gafieira Rio Antigo no Rio Scenarium",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Rio Scenarium",
+   "endereco": "Rua do Lavradio, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131962",
+   "sinopse": "Noite de gafieira com a Gafieira Rio Antigo no Rio Scenarium, na Rua do Lavradio.",
+   "id": "f-40ca824420",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Gafieira night with Gafieira Rio Antigo at Rio Scenarium, on Rua do Lavradio.",
+   "sinopse_es": "Noche de gafieira con la Gafieira Rio Antigo en el Rio Scenarium, en la Rua do Lavradio.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 30 a R$ 60 (no Bileto)",
+   "preco_min": 30,
+   "preco_max": 60,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Rhana Abreu: Novos Tempos, tributo a Cássia Eller",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131764",
+   "sinopse": "Rhana Abreu canta Cássia Eller no show \"Novos Tempos\", no Teatro Municipal Café Pequeno, no Leblon.",
+   "id": "f-10d199a515",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Rhana Abreu sings Cássia Eller in the show \"Novos Tempos\", at Teatro Municipal Café Pequeno, in Leblon.",
+   "sinopse_es": "Rhana Abreu canta a Cássia Eller en el show \"Novos Tempos\", en el Teatro Municipal Café Pequeno, en Leblon.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
      "hora": "20:00"
     }
    ],
@@ -12378,6 +12659,41 @@
    "entrou_em": "2026-12-03",
    "sinopse_en": "Suzy Brasil's new comedy show, in which she tells the stories she lived venturing into the tantric world after taking an online massage therapy course, with audience participation.",
    "sinopse_es": "Nuevo show de humor de Suzy Brasil, que cuenta las historias que vivió al aventurarse en el universo tántrico tras hacer un curso en línea de masoterapia, con participación del público.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Leo Amuedo e Bebê Kramer: Uno a Um",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130848",
+   "sinopse": "Leo Amuedo e Bebê Kramer lançam o álbum \"Uno a Um\" no Manouche, no Jardim Botânico.",
+   "id": "f-f65c6170fe",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Leo Amuedo and Bebê Kramer launch the album \"Uno a Um\" at Manouche, in Jardim Botânico.",
+   "sinopse_es": "Leo Amuedo y Bebê Kramer lanzan el álbum \"Uno a Um\" en Manouche, en Jardim Botânico.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -12888,6 +13204,76 @@
    "atualizado_em": "2026-11-25",
    "sinopse_en": "Alone on stage, with voice, eight-string guitar, electric guitar, loop pedals and samples, the artist revisits the pagode born in Rio's suburbs in the 90s, between music, manifesto and poetry.",
    "sinopse_es": "Solo en el escenario, con voz, guitarra de ocho cuerdas, guitarra eléctrica, pedales de loop y samples, el artista revisita el pagode nacido en el suburbio carioca en los años 90, entre música, manifiesto y poesía.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 55 a R$ 200 (no Bileto)",
+   "preco_min": 55,
+   "preco_max": 200,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "João Senise: Jobim 100 anos",
+   "areas": [
+    "Música"
+   ],
+   "local": "Acaso Cultural",
+   "endereco": "Rua Vicente de Sousa, 16",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131614",
+   "sinopse": "João Senise celebra o centenário de Tom Jobim em show na Acaso Cultural, em Botafogo.",
+   "id": "f-0bb30cf701",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "João Senise celebrates Tom Jobim's centenary in a concert at Acaso Cultural, in Botafogo.",
+   "sinopse_es": "João Senise celebra el centenario de Tom Jobim en un show en Acaso Cultural, en Botafogo.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Leo Middea: Notícias de Puglia",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131843",
+   "sinopse": "Leo Middea apresenta o show \"Notícias de Puglia\" no Manouche, no Jardim Botânico.",
+   "id": "f-3aa41c47ea",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Leo Middea presents the show \"Notícias de Puglia\" at Manouche, in Jardim Botânico.",
+   "sinopse_es": "Leo Middea presenta el show \"Notícias de Puglia\" en Manouche, en Jardim Botânico.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -13724,6 +14110,41 @@
    "sessoes": [
     {
      "data": "2027-01-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "De R$ 20 a R$ 4.000 (na Uhuu; o menor pode ser meia)",
+   "preco_min": 20,
+   "preco_max": 4000,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Yan, Fabinho e Nego Damoé",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espaço Hall",
+   "endereco": "Av. Ayrton Senna, 5.850",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Espaço Hall (site oficial e venda na Uhuu)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313",
+   "sinopse": "No feriado de São Sebastião, Yan, Fabinho e Nego Damoé fazem três shows de samba e pagode num palco 360 graus no Espaço Hall, na Barra.",
+   "id": "f-1aadafdfff",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "On the São Sebastião holiday, Yan, Fabinho and Nego Damoé play three samba and pagode sets on a 360-degree stage at Espaço Hall, in Barra.",
+   "sinopse_es": "En el feriado de São Sebastião, Yan, Fabinho y Nego Damoé hacen tres shows de samba y pagode en un escenario de 360 grados en el Espaço Hall, en Barra.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
      "hora": "20:00"
     }
    ],
@@ -13902,6 +14323,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-21",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Liz Rosa visita Jobim",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131196",
+   "sinopse": "Liz Rosa apresenta o show \"Liz Rosa visita Jobim\" no Manouche, no Jardim Botânico.",
+   "id": "f-14b2a2d247",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Liz Rosa presents the show \"Liz Rosa visita Jobim\" at Manouche, in Jardim Botânico.",
+   "sinopse_es": "Liz Rosa presenta el show \"Liz Rosa visita Jobim\" en Manouche, en Jardim Botânico.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-22",
      "hora": "17:00"
     },
@@ -14017,6 +14473,41 @@
    "sessoes": [
     {
      "data": "2027-01-22",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "De R$ 25 a R$ 50 (no Bileto)",
+   "preco_min": 25,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Batuquebato: bloco show",
+   "areas": [
+    "Música"
+   ],
+   "local": "Dolores Club",
+   "endereco": "Rua do Lavradio, 10",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131141",
+   "sinopse": "O Batuquebato leva o seu bloco show ao Dolores Club, na Rua do Lavradio.",
+   "id": "f-ca232a9bc9",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Batuquebato brings its bloco show to Dolores Club, on Rua do Lavradio.",
+   "sinopse_es": "Batuquebato lleva su bloco show al Dolores Club, en la Rua do Lavradio.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-22",
      "hora": "19:30"
     }
    ],
@@ -14045,6 +14536,41 @@
    "sinopse_en": "A tribute show to Sade at Teatro Rival Petrobras, in Cinelândia.",
    "sinopse_es": "Show de tributo a Sade en el Teatro Rival Petrobras, en Cinelândia.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Lara Estelita: Coisas da Cabeça",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130851",
+   "sinopse": "Lara Estelita apresenta o show \"Coisas da Cabeça\" no Manouche, no Jardim Botânico.",
+   "id": "f-c263fa4273",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Lara Estelita presents the show \"Coisas da Cabeça\" at Manouche, in Jardim Botânico.",
+   "sinopse_es": "Lara Estelita presenta el show \"Coisas da Cabeça\" en Manouche, en Jardim Botânico.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -15557,6 +16083,41 @@
    "sessoes": [
     {
      "data": "2027-01-29",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "De R$ 50 a R$ 140 (no Bileto)",
+   "preco_min": 50,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Fátima Guedes: Mulheres que Amam Demais",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131371",
+   "sinopse": "Fátima Guedes apresenta o show \"Mulheres que Amam Demais\" no Teatro Rival, na Cinelândia.",
+   "id": "f-101e3d3164",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Fátima Guedes presents the show \"Mulheres que Amam Demais\" at Teatro Rival, in Cinelândia.",
+   "sinopse_es": "Fátima Guedes presenta el show \"Mulheres que Amam Demais\" en el Teatro Rival, en Cinelândia.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
      "hora": "20:00"
     }
    ],
@@ -15655,6 +16216,41 @@
    "sinopse_en": "Flávio Andradde brings grandparents, aunts, parents and other relatives to life in a comedy show about family gatherings such as Sunday lunches and parties.",
    "sinopse_es": "Flávio Andradde da vida a abuelos, tías, padres y otros parientes en un show de comedia sobre encuentros familiares, como reuniones de domingo y fiestas.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30 (na Sympla)",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Virada Djavânica: 7ª edição",
+   "areas": [
+    "Música"
+   ],
+   "local": "Areninha Cultural Hermeto Pascoal",
+   "endereco": "Praça Primeiro de Maio, s/nº",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131996",
+   "sinopse": "Sétima edição da Virada Djavânica, na Areninha Cultural Hermeto Pascoal, em Bangu.",
+   "id": "f-f200a1024b",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Seventh edition of Virada Djavânica, at Areninha Cultural Hermeto Pascoal, in Bangu.",
+   "sinopse_es": "Séptima edición de la Virada Djavânica, en la Areninha Cultural Hermeto Pascoal, en Bangu.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16407,6 +17003,41 @@
    "sinopse_en": "The band Serial Funkers gives new arrangements to radio, soap opera and film hits, with songs by Stevie Wonder, Emílio Santiago, The Stylistics and Ivan Lins.",
    "sinopse_es": "La banda Serial Funkers da nuevos arreglos a éxitos de la radio, las telenovelas y el cine, con repertorio de Stevie Wonder, Emílio Santiago, The Stylistics e Ivan Lins.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-20",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Escafandristas",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro TotalEnergies",
+   "endereco": "Rua do Russel, 804",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "fonte": "Teatro TotalEnergies (site oficial)",
+   "link": "https://teatro.totalenergies.com.br/",
+   "sinopse": "O quarteto Escafandristas, criado para os 80 anos de Chico Buarque, com Alice Passos, Luísa Lacerda, Renato Frazão e Thiago Amud, mergulha no cancioneiro de Chico no Teatro TotalEnergies.",
+   "id": "f-d055ca3382",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "The quartet Escafandristas, created for Chico Buarque's 80th birthday, with Alice Passos, Luísa Lacerda, Renato Frazão and Thiago Amud, dives into Chico's songbook at Teatro TotalEnergies.",
+   "sinopse_es": "El cuarteto Escafandristas, creado para los 80 años de Chico Buarque, con Alice Passos, Luísa Lacerda, Renato Frazão y Thiago Amud, se sumerge en el cancionero de Chico en el Teatro TotalEnergies.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
