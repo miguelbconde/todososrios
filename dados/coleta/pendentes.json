@@ -347,6 +347,54 @@
    "titulo": "Demais linhas novas do Tá Sendo (cerca de 100, quase todas festas de boate, open bar ou com preço/hora duvidosos)",
    "data": "2026-12-21",
    "motivo": "triadas e deixadas de fora nesta rodada"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Temporadas de teatro e infantil do Bileto sem hora (Poeira, Vanucci, Fashion Mall, Miguel Falabella, Ziembinski, Café Pequeno, Clara Nunes, Sérgio Porto, Firjan SESI e outras, cerca de 50)",
+   "data": "2027-01-07",
+   "motivo": "a listagem só dá o período, sem hora nem dias"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Shows de data única do Bileto de 13/1 a 20/2 ainda não redigidos (Brigitte Blair, Manouche, Rival, Fashion Mall, Teatro PRIO e outros)",
+   "data": "2027-01-13",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Rodas e shows do Tá Sendo de 2 a 12/1 ainda não redigidos",
+   "data": "2027-01-02",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "Shotgun",
+   "titulo": "Leitura da Shotgun (lista do Rio)",
+   "data": "2026-12-26",
+   "motivo": "não deu tempo nesta rodada"
+  },
+  {
+   "fonte": "CidadeCULT",
+   "titulo": "Leitura do feed Agenda Rio do CidadeCULT",
+   "data": "2026-12-26",
+   "motivo": "não deu tempo nesta rodada"
+  },
+  {
+   "fonte": "MANCHETES",
+   "titulo": "65 manchetes novas dos sites das casas",
+   "data": "2026-12-26",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Luz nos Olhos de Assayo (Areninha Hermeto Pascoal, 11/1) e Sakamoto 1996 (Teatro Carlos Gomes, 18/1)",
+   "data": "2027-01-11",
+   "motivo": "a fonte não diz o que é (gênero)"
+  },
+  {
+   "fonte": "F092",
+   "titulo": "Sessões do IMS Rio de 3 a 7/1",
+   "data": "2027-01-03",
+   "motivo": "não deu tempo"
   }
  ]
 }
