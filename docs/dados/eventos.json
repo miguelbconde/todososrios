@@ -5,7 +5,7 @@
   "fim": "2027-02-21",
   "titulo": "Programação de hoje até 21 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-23T10:48-03:00",
+ "atualizado_em": "2026-12-23T10:51-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -5961,6 +5961,76 @@
    "sessoes": [
     {
      "data": "2026-12-27",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Feijoada e Samba no Espetto Lounge",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espetto Carioca Lounge",
+   "endereco": "Estrada Intendente Magalhães, 610",
+   "bairro": "Vila Valqueire",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Tarde de feijoada com samba e pagode no Espetto Carioca Lounge, em Vila Valqueire.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijoada-e-samba-no-espetto-lounge-valqueire-27-12-2026",
+   "id": "f-88b4b546e3",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Feijoada afternoon with samba and pagode at Espetto Carioca Lounge, in Vila Valqueire.",
+   "sinopse_es": "Tarde de feijoada con samba y pagode en el Espetto Carioca Lounge, en Vila Valqueire.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 29",
+   "preco_min": 29,
+   "preco_max": 29,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Samba Colinda com Pedro Porto",
+   "areas": [
+    "Música"
+   ],
+   "local": "Boteco Colinda",
+   "endereco": "Avenida das Américas, 5000",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Samba de domingo no Boteco Colinda, na Barra, com feijoada opcional; o anúncio cita Pedro Porto e Adilson da Vila.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-colinda-27-12-com-pedro-porto-feijoada-opcional",
+   "id": "f-df84103666",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Sunday samba at Boteco Colinda, in Barra, with optional feijoada; the listing mentions Pedro Porto and Adilson da Vila.",
+   "sinopse_es": "Samba de domingo en el Boteco Colinda, en Barra, con feijoada opcional; el anuncio menciona a Pedro Porto y Adilson da Vila.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
      "hora": "14:00"
     }
    ],
@@ -5989,6 +6059,41 @@
    "sinopse_en": "Molengotengo Samba Clube at Terraço Sambola Hall, in Piedade.",
    "sinopse_es": "Molengotengo Samba Clube en el Terraço Sambola Hall, en Piedade.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Flow no Samba",
+   "areas": [
+    "Música"
+   ],
+   "local": "Flow Botafogo",
+   "endereco": "Avenida Lauro Sodré, 150, loja E",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Tarde de samba e pagode no Flow, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/flow-no-samba",
+   "id": "f-dcb4059323",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Afternoon of samba and pagode at Flow, in Botafogo.",
+   "sinopse_es": "Tarde de samba y pagode en Flow, en Botafogo.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6491,6 +6596,41 @@
    "sessoes": [
     {
      "data": "2026-12-27",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Viva a Música Brasileira no Viva Leme",
+   "areas": [
+    "Música"
+   ],
+   "local": "Arena Leme Hotel",
+   "endereco": "Avenida Atlântica, 324",
+   "bairro": "Leme",
+   "regiao": "Zona Sul",
+   "sinopse": "Fim de tarde de MPB no Arena Leme Hotel, no Leme, com entrada franca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/viva-a-musica-brasileira-viva-leme",
+   "id": "f-3b22599153",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Late-afternoon MPB at Arena Leme Hotel, in Leme, with free admission.",
+   "sinopse_es": "Atardecer de MPB en el Arena Leme Hotel, en Leme, con entrada libre.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
      "hora": "18:00"
     }
    ],
@@ -6626,6 +6766,41 @@
    "sinopse_en": "Pagode show with Maykon at Bar da Lapa.",
    "sinopse_es": "Show de pagode con Maykon en Bar da Lapa.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Domingueira de Improviso",
+   "areas": [
+    "Música"
+   ],
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Domingo de samba e pagode no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/domingueira-de-improviso-27-12-26",
+   "id": "f-be10cb003c",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Sunday of samba and pagode at Improviso Lounge Bar, in Lapa.",
+   "sinopse_es": "Domingo de samba y pagode en el Improviso Lounge Bar, en Lapa.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -7815,6 +7990,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-30",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sambay: pré-réveillon",
+   "areas": [
+    "Música"
+   ],
+   "local": "Terrasse",
+   "endereco": "Avenida Almirante Silvio de Noronha, 300",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Edição de pré-réveillon do Sambay, noite de samba no Terrasse, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambay-pre-reveillon-30-12",
+   "id": "f-a9b2930f53",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Pre-New Year's Eve edition of Sambay, a samba night at Terrasse, downtown.",
+   "sinopse_es": "Edición de pre-Año Nuevo del Sambay, noche de samba en Terrasse, en el Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-31",
      "hora": "20:00"
     }
@@ -8592,6 +8802,42 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Se Essa Rua Fosse Pop na Praça Tiradentes",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Praça Tiradentes",
+   "endereco": "Praça Tiradentes, 68",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Primeira edição do ano da festa Se Essa Rua Fosse Pop, com pagode e pop na Praça Tiradentes.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/1-se-essa-rua-fosse-pop-do-ano-praca-tiradentes/3688744",
+   "id": "f-eb9e2e57c0",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "First edition of the year of the Se Essa Rua Fosse Pop party, with pagode and pop at Praça Tiradentes.",
+   "sinopse_es": "Primera edición del año de la fiesta Se Essa Rua Fosse Pop, con pagode y pop en la Praça Tiradentes.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -8695,6 +8941,41 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Mario Vitor e banda interpretam Paul McCartney",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Mario Vitor e banda tocam o repertório de Paul McCartney no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/113116",
+   "id": "f-e2f503a537",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Mario Vitor and band play the songs of Paul McCartney at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "Mario Vitor y banda tocan el repertorio de Paul McCartney en el Teatro Brigitte Blair, en Copacabana.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "21:00"
     }
    ],
@@ -8759,6 +9040,42 @@
    "sinopse_en": "Andrezão do Cacique in concert at Carioca da Gema, in Lapa, with an opening act from 8 pm.",
    "sinopse_es": "Show de Andrezão do Cacique en el Carioca da Gema, en Lapa, con show de apertura a partir de las 20 h.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66 (na Sympla)",
+   "preco_min": 66,
+   "preco_max": 66,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "1º Grito de Carnaval da Mangueira",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "G.R.E.S. Estação Primeira de Mangueira",
+   "endereco": "Rua Visconde de Niterói, 1072",
+   "bairro": "Mangueira",
+   "regiao": "Zona Norte",
+   "sinopse": "A Mangueira abre o ano de Carnaval com o primeiro grito na sua quadra, com samba e pagode.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/1-grito-de-carnaval-mangueira/3685974",
+   "id": "f-d999f26f10",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Mangueira opens the Carnival year with its first 'grito' at its samba court, with samba and pagode.",
+   "sinopse_es": "Mangueira abre el año de Carnaval con el primer 'grito' en su quadra, con samba y pagode.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -8941,6 +9258,111 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sambay de janeiro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Terrasse",
+   "endereco": "Avenida Almirante Silvio de Noronha, 300",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Sambay de 3 de janeiro, noite de samba no Terrasse, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambay-03-01",
+   "id": "f-d7e96ee0ce",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Sambay on January 3, a samba night at Terrasse, downtown.",
+   "sinopse_es": "Sambay del 3 de enero, noche de samba en Terrasse, en el Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Gonzaguinha: O Eterno Aprendiz",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo \"Gonzaguinha: O Eterno Aprendiz\" no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/84635",
+   "id": "f-22a835e032",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "The show \"Gonzaguinha: O Eterno Aprendiz\" at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "El espectáculo \"Gonzaguinha: O Eterno Aprendiz\" en el Teatro Brigitte Blair, en Copacabana.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sambogira na Casa Savana com Tião Casemiro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Sambogira recebe Tião Casemiro na segunda-feira de samba da Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambogira-na-casa-savana-comvida-tiao-casemiro-segunda-feira-das-almas",
+   "id": "f-7738e3c2ff",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Sambogira welcomes Tião Casemiro at Casa Savana's Monday samba, downtown.",
+   "sinopse_es": "Sambogira recibe a Tião Casemiro en el lunes de samba de la Casa Savana, en el Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-04",
      "hora": "19:30"
     },
@@ -8974,6 +9396,76 @@
    "sinopse_en": "Comedian Yuri Marçal presents the show \"Macumbeiro\" at Teatro Rival.",
    "sinopse_es": "El humorista Yuri Marçal presenta el espectáculo \"Macumbeiro\" en el Teatro Rival.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35,
+   "preco_max": 35,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Augusto Martins no Carioca da Gema",
+   "areas": [
+    "Música"
+   ],
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de Augusto Martins no Carioca da Gema, na Lapa, com Paulo Ney na abertura.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/augusto-martins-04012027",
+   "id": "f-93d8bd6ca2",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Augusto Martins in concert at Carioca da Gema, in Lapa, with Paulo Ney opening.",
+   "sinopse_es": "Show de Augusto Martins en el Carioca da Gema, en Lapa, con Paulo Ney como apertura.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-05",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35,
+   "preco_max": 35,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Fernando Jovem com Samba Trombonado",
+   "areas": [
+    "Música"
+   ],
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Fernando Jovem e o Samba Trombonado no Carioca da Gema, na Lapa, com Mar Cesar na abertura.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/fernando-jovem-05012027",
+   "id": "f-154540eb84",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Fernando Jovem and Samba Trombonado at Carioca da Gema, in Lapa, with Mar Cesar opening.",
+   "sinopse_es": "Fernando Jovem y el Samba Trombonado en el Carioca da Gema, en Lapa, con Mar Cesar como apertura.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -9131,6 +9623,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "De R$ 45 a R$ 100 (no Bileto)",
+   "preco_min": 45,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ondina, sobre o mar e outras bossas",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo \"Ondina, sobre o mar e outras bossas\" no Teatro Municipal Café Pequeno, no Leblon.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131829",
+   "id": "f-95acc1be60",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "The show \"Ondina, sobre o mar e outras bossas\" at Teatro Municipal Café Pequeno, in Leblon.",
+   "sinopse_es": "El espectáculo \"Ondina, sobre o mar e outras bossas\" en el Teatro Municipal Café Pequeno, en Leblon.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "de R$ 80 a R$ 280",
    "preco_min": 80.0,
    "preco_max": 280.0,
@@ -9192,6 +9719,42 @@
    "sinopse_en": "Unidos da Tijuca celebrates its 95th anniversary with a samba party at the school's hall in Santo Cristo.",
    "sinopse_es": "Unidos da Tijuca celebra sus 95 años con una fiesta de samba en la cancha de la escuela, en Santo Cristo.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19,
+   "preco_max": 19,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Arrasta-pé Latino com Candombaile",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Casa da Glória",
+   "endereco": "Ladeira da Glória, 98",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró e ritmos latinos com o Candombaile, na temporada de verão da Casa da Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/arrasta-pe-latino-com-candombaile-verao-na-casa-da-gloria",
+   "id": "f-5c61a0e5f6",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Forró and Latin rhythms dance with Candombaile, in Casa da Glória's summer season.",
+   "sinopse_es": "Baile de forró y ritmos latinos con Candombaile, en la temporada de verano de la Casa da Glória.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -10256,6 +10819,41 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "De R$ 80 a R$ 160 (no Bileto)",
+   "preco_min": 80,
+   "preco_max": 160,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Inimigos do Rei",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show do Inimigos do Rei no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128467",
+   "id": "f-b303fce315",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Inimigos do Rei in concert at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "Show de Inimigos do Rei en el Teatro Brigitte Blair, en Copacabana.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 90",
    "preco_min": 90,
    "preco_max": 90,
@@ -10353,6 +10951,41 @@
    "sinopse_en": "Companhia Ensaio Aberto stages \"Berlin Kabarett\" at Armazém da Utopia, in Gamboa, Friday to Sunday at 8 pm.",
    "sinopse_es": "La Companhia Ensaio Aberto presenta \"Berlin Kabarett\" en el Armazém da Utopia, en Gamboa, de viernes a domingo a las 20 h.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Altay Veloso: Raízes de Resistência",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Altay Veloso apresenta o show \"Raízes de Resistência\" no Manouche, no Jardim Botânico.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130738",
+   "id": "f-61f5bc6111",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Altay Veloso presents the show \"Raízes de Resistência\" at Manouche, in Jardim Botânico.",
+   "sinopse_es": "Altay Veloso presenta el show \"Raízes de Resistência\" en Manouche, en Jardim Botânico.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -10881,6 +11514,41 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "De R$ 15 a R$ 30 (no Bileto)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Tardes de Sábado: Nicolas de Souza Barros",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "No Sarau da Av Rio, Nicolas de Souza Barros apresenta \"400 Anos de História e Sonoridade de Cordas Dedilhadas\", no Centro da Música Carioca, na Tijuca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131590",
+   "id": "f-f994a581bd",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "At the Sarau da Av Rio, Nicolas de Souza Barros presents \"400 Anos de História e Sonoridade de Cordas Dedilhadas\", at Centro da Música Carioca, in Tijuca.",
+   "sinopse_es": "En el Sarau da Av Rio, Nicolas de Souza Barros presenta \"400 Anos de História e Sonoridade de Cordas Dedilhadas\", en el Centro da Música Carioca, en Tijuca.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "17:00"
     }
    ],
@@ -11018,6 +11686,41 @@
    "sinopse_en": "Quintal da Quintão – Revive at Pagode da Tia Doca, in Madureira, from 7 pm.",
    "sinopse_es": "Quintal da Quintão – Revive en el Pagode da Tia Doca, en Madureira, desde las 19 h.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "De R$ 60 a R$ 140 (no Bileto)",
+   "preco_min": 60,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Moyseis Marques canta Luiz Carlos da Vila",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Moyseis Marques canta o repertório de Luiz Carlos da Vila no Teatro Rival, na Cinelândia.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131310",
+   "id": "f-806bb9537b",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Moyseis Marques sings the songs of Luiz Carlos da Vila at Teatro Rival, in Cinelândia.",
+   "sinopse_es": "Moyseis Marques canta el repertorio de Luiz Carlos da Vila en el Teatro Rival, en Cinelândia.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {

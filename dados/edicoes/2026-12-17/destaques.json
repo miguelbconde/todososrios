@@ -164,8 +164,8 @@
   ],
   "2027-01-03": [
    {
-    "id": "f-6b1992b7f0",
-    "porque": "A preço popular, em Andaraí.",
+    "id": "f-22a835e032",
+    "porque": "Em Copacabana.",
     "automatico": true
    },
    {
@@ -174,8 +174,8 @@
     "automatico": true
    },
    {
-    "id": "f-6dcd487bb1",
-    "porque": "A preço popular, em Penha.",
+    "id": "f-6b1992b7f0",
+    "porque": "A preço popular, em Andaraí.",
     "automatico": true
    }
   ],
@@ -189,9 +189,19 @@
     "id": "f-5fa054c855",
     "porque": "De graça, em Centro.",
     "automatico": true
+   },
+   {
+    "id": "f-7738e3c2ff",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
    }
   ],
   "2027-01-05": [
+   {
+    "id": "f-154540eb84",
+    "porque": "A preço popular, em Lapa.",
+    "automatico": true
+   },
    {
     "id": "f-35cd4b3c3d",
     "porque": "De graça, em Glória.",
@@ -256,8 +266,8 @@
   ],
   "2027-01-09": [
    {
-    "id": "f-8847506f1b",
-    "porque": "Em Lapa.",
+    "id": "f-806bb9537b",
+    "porque": "Em Cinelândia.",
     "automatico": true
    },
    {

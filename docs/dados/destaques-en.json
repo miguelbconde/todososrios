@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T10:48-03:00",
+ "atualizado_em": "2026-12-23T10:51-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -477,17 +477,17 @@
   },
   {
    "data": "2027-01-03",
-   "hora": "16:00",
-   "titulo": "Samba das Rosalinas na Batuq",
-   "local": "Batuq Casa de Samba",
-   "bairro": "Penha",
-   "porque": "Low-priced, in Penha.",
+   "hora": "20:00",
+   "titulo": "Gonzaguinha: O Eterno Aprendiz",
+   "local": "Teatro Brigitte Blair",
+   "bairro": "Copacabana",
+   "porque": "In Copacabana.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-6dcd487bb1&dia=2027-01-03"
+   "pagina": "https://todososrios.com.br/en/#evento=f-22a835e032&dia=2027-01-03"
   },
   {
    "data": "2027-01-04",
@@ -518,6 +518,20 @@
    "pagina": "https://todososrios.com.br/en/#evento=f-5fa054c855&dia=2027-01-04"
   },
   {
+   "data": "2027-01-04",
+   "hora": "19:00",
+   "titulo": "Sambogira na Casa Savana com Tião Casemiro",
+   "local": "Casa Savana",
+   "bairro": "Centro",
+   "porque": "Low-priced, in Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-7738e3c2ff&dia=2027-01-04"
+  },
+  {
    "data": "2027-01-05",
    "hora": "19:00",
    "titulo": "Mar de Choro",
@@ -544,6 +558,20 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-a57e2fbc16&dia=2027-01-05"
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "21:00",
+   "titulo": "Fernando Jovem com Samba Trombonado",
+   "local": "Carioca da Gema",
+   "bairro": "Lapa",
+   "porque": "Low-priced, in Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-154540eb84&dia=2027-01-05"
   }
  ]
 }
