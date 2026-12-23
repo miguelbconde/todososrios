@@ -1,15 +1,15 @@
 # Relatório da edição — Programação de hoje até 21 de fevereiro de 2027
 
-- Eventos e exposições: **730** (663 eventos com 5547 sessões; 67 em cartaz)
-- Grátis: **101** · preço popular (até R$ 40): **155**
-- Conferidos sem ressalva: **728** · a confirmar: **2**
+- Eventos e exposições: **750** (683 eventos com 5567 sessões; 67 em cartaz)
+- Grátis: **106** · preço popular (até R$ 40): **162**
+- Conferidos sem ressalva: **748** · a confirmar: **2**
 
 ## Distribuição por região
 
-- Centro: 233
-- Zona Sul: 233
-- Zona Sudoeste: 108
-- Zona Norte: 107
+- Centro: 238
+- Zona Sul: 240
+- Zona Sudoeste: 110
+- Zona Norte: 113
 - Zona Oeste: 49
 
 ## Conferente independente (IA)
@@ -58,6 +58,8 @@
 - **Samba Carioca e Rixxa** (f-f932a3b2ff) · sessoes · *diverge* — Página de venda da Zig mudou a hora do show principal de 21h30 para 21h. → **Corrigido: hora 21h.**
 - **Pedro Menezes** (f-74a44fe294) · sessoes · *diverge* — Página de venda da Zig mudou a hora do show principal de 21h30 para 21h. → **Corrigido: hora 21h.**
 - **Flavia Saolli** (f-56f47277e2) · sessoes · *diverge* — Página de venda da Zig mudou a hora do show principal de 21h30 para 21h. → **Corrigido: hora 21h.**
+- **Caju pra Baixo** (f-b97d468b58) · preco · *diverge* — Tá Sendo diz GRÁTIS; Sympla diz a partir de R$ 38,99. → **Corrigido: vale a venda oficial (Sympla).**
+- **Caju pra Baixo** (f-b97d468b58) · bairro · *diverge* — Ficha anterior da Galeria M3 dizia Vila da Penha; as duas fontes desta rodada dizem Vista Alegre. → **Corrigido: Vista Alegre.**
 
 ## Conferência mecânica (regras)
 
@@ -82,13 +84,17 @@
 - [baixa] **Andréa Hygino: Projeto parquinho** (f-f3b05f223f) — Preço não informado na fonte
 - [baixa] **Fernanda Gomes** (f-f54e6935b5) — Preço não informado na fonte
 - [baixa] **Embarcação Perdue** (f-76daacf063) — Preço não informado na fonte
+- [baixa] **Pagode Natalino no Improviso** (f-97698adcbf) — Preço não informado na fonte
 - [baixa] **A Vida Passou por Aqui** (f-0405b8de0e) — Preço não informado na fonte
 - [baixa] **Samba do Nobre com Dudu Nobre e convidados** (f-c13cc9123f) — Preço não informado na fonte
+- [baixa] **Margarete Mendes & Banda Mojubá** (f-f5c694a2f8) — Preço não informado na fonte
 - [baixa] **Patrulhinha de Natal** (f-836c624a59) — Preço não informado na fonte
 - [baixa] **Pagode com Molho** (f-a30fd6d928) — Preço não informado na fonte
+- [baixa] **Pré-Réveillon com Mingo e Cordão da Bola Preta** (f-c2ddfc0215) — Preço não informado na fonte
 - [baixa] **O Grinch – Uma História de Natal** (f-13a08de757) — Preço não informado na fonte
 - [baixa] **Jay Vaquer** (f-2feb9d5fbf) — Preço não informado na fonte
 - [baixa] **Patati Patatá Circo Show** (f-44d3abbad6) — Preço não informado na fonte
+- [baixa] **Lucas de Moraes na Taberna da Vila** (f-f911c1ac1e) — Preço não informado na fonte
 - [baixa] **Pagode do Feijão: Veste Branco, o último do ano** (f-b410f180eb) — Preço não informado na fonte
 - [baixa] **Molengotengo Samba Clube** (f-3e37d78e6b) — Preço não informado na fonte
 - [baixa] **Puro Suco do Samba** (f-2642cfefce) — Preço não informado na fonte
@@ -241,7 +247,7 @@
 - **26/12**: Encontro de Natal: Zeca Pagodinho, Alcione e Jorge Aragão; Baile Charme do Viaduto de Madureira: último do ano; Temporada de Encontros e Memórias: Luiz Antonio Simas
 - **27/12**: Elba Ramalho e Geraldo Azevedo; Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz; O Quebra-Nozes
 - **28/12**: Ivan Lins: 80 anos; Samba do Trabalhador com Moacyr Luz: último samba do ano; O Quebra-Nozes – versão de Thiago Soares
-- **29/12**: Todo Mundo Canta Fundo no Quintal; Feyjão canta Jorge Aragão; Mar de Choro
+- **29/12**: Marimbonde na Rua: festa da firma; Todo Mundo Canta Fundo no Quintal; Feyjão canta Jorge Aragão
 - **30/12**: Resenha Délcio Luiz; Samba do Velho Preto; O Xaxadinho no Severyna
 - **31/12**: Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove; Réveillon com o Baile Charme do Guto DJ; João Gomes
 - **01/01**: Abrindo Caminhos: Terreiro de Crioulo no Renascença; Forró da Praça; Festival de Verão do Rio: Festa RARO
@@ -287,6 +293,7 @@
 - **17/02**: Serial Funkers: Clássicos
 
 Regras de curadoria:
+- ⚠️ 27/12 — Falta a seção da vez: Festas & Feiras
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
@@ -361,7 +368,9 @@ Regras de curadoria:
 - **Andréa Hygino: Projeto parquinho** — Nenhuma fonte oficial do MAM na ronda; fatos do Arte que Acontece. Horário é o geral do museu, dado pela ArtRio. Preço não informado.
 - **Fernanda Gomes** — Candidata indicada (12 Nov–30 Jan) era de duas mostras na FDAG Barra Funda, em São Paulo (Sarah Morris e João Maria Gusmão): ficaram de fora. A única mostra listada na Carpintaria é esta, em "Próximas", sem título nem página própria: link para a página de próximas exposições; título = nome da artista. Primeira ficha da Carpintaria na base: endereço e bairro do site da galeria. Preço e classificação não informados. A fonte não traz título nem texto da mostra.
 - **Junta Local – Edição Especial de Natal** — A página do CCBB passou a dar 23/12 (antes dava 17/12): data corrigida em 21/12/2026. Feira das 12h às 19h.
+- **O Natal Mágico do Mickey** — Fonte: listagem da Sympla e página do Bileto; sem descrição, elenco ou classificação. A faixa de preço mistura meia e inteira. Público infantil presumido pelo título.
 - **O Quebra-Nozes – versão de Thiago Soares** — Venda pela Sympla (bileto) ou na bilheteria. O roteiro não diz se R$ 50 é meia nem a classificação.
+- **Natal do Baródromo** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.
 - **O Baile da Música Brasileira: Monobloco recebe Jota.pê e Manoel Cordeiro** — Classificação geral da casa. Link: site da casa (o baile não aparece lá). Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
 - **Embarcação Perdue** — Temporada de 2 a 23/12 pela Riotur (quartas, 18h e 20h); as sessões de 2 e 9/12 já passaram. A Riotur dá R$ 50 (inteira) e R$ 25 (meia), sem confirmação na ronda: ficou sem preço. Classificação não informada.
 - **Forró do Pôr do Sol** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -372,7 +381,11 @@ Regras de curadoria:
 - **Samba do Surubar** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Pagode 90** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **O Quebra-Nozes** — A Fever lista sessões só até 22/12; as de 23, 26 e 27/12 vêm do roteiro da Revista CONCERTO (ronda de 25/11), que dá ingressos de R$ 20 a R$ 100. Preço 'a partir de' da Fever (setor e meia não informados). Classificação não informada. A casa exige traje passeio ou esporte fino.
+- **Quartas de Verão: Léo Moreno e DJ Alle Souza** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Em bar, a hora pode ser a da abertura da casa.
+- **Pagode Natalino no Improviso** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Preço e atrações não informados.
 - **Samba do Xoxó e convidados no Beco do Rato** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Casou? Ferrou!** — Fonte: listagem da Sympla e página do Bileto; sem descrição, elenco ou classificação. A faixa de preço mistura meia e inteira.
+- **Lunar4: O Infinito ou Um Momento?** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Gênero não informado.
 - **Maravilhas de Baile na Vizinha 123** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Link: venda oficial indicada pelo Tá Sendo.
 - **Texas Scream** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Dilma Oliveira** — A fonte repete a linha de 30/12; contei uma sessão só. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
@@ -389,15 +402,18 @@ Regras de curadoria:
 - **Baile do Preto** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Natal do Rena com Fruta do Pé** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **BANHO DE FÉ + NESSA VIBE o baile** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Terreiro de Crioulo canta samba 90** — Venda oficial na Sympla; Tá Sendo confirma (samba, pagode). Hora da Sympla, que pode ser a abertura da casa.
 - **O último encontro do ano: Pc Macabu convida Renan Oliveira** — Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.
 - **Natal com Batuq: Pagode do Pig e convidados** — Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.
 - **Forró da Praça** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba de Natal do Beco com Arruda e Bota Dendê** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Pretinho da Serrinha no Jockey** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Em 25/12 o Tá Sendo tem duas páginas, às 19h e às 20h; ficamos com 19h. Preço 'a partir de', pode não ser a inteira.
 - **Lapa do Meu Samba** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Caju pra Baixo** — O Tá Sendo diz GRÁTIS; vale o preço da venda oficial na Sympla. Bairro como nas duas fontes desta rodada (Vista Alegre); a ficha anterior da Galeria M3 dizia Vila da Penha.
 - **A Vida Passou por Aqui** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Kay Lyra** — Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Forró da Glória** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Pagode e Gelinho de Natal: Robinho e convidados** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Em bar, a hora pode ser a da abertura da casa.
 - **Samba do Poeira Pura** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Samba Entre 4 Paredes de Natal** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Yumi Park – Alma de Artista** — Na noite de 25/12 a hora muda para 21h. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
@@ -406,9 +422,11 @@ Regras de curadoria:
 - **Rock 80 Festival Copacabana** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Mal de Raiz** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba do Nobre com Dudu Nobre e convidados** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Margarete Mendes & Banda Mojubá** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Preço não informado.
 - **Bernini no Terraço da Vila** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Patrulhinha de Natal** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. A Sympla dá 15h como fim no dia 26. Gênero não informado; Teatro presumido pelo espaço. Não marcado Infantil: a fonte não dá classificação nem público. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). A Sympla dá o fim da temporada em 26/12 às 15:00; a última sessão foi ajustada para essa hora. A hora das outras sessões do mesmo dia da semana pode ser a mesma.
 - **Pagode com Molho** — A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca.
+- **Pré-Réveillon com Mingo e Cordão da Bola Preta** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Preço não informado; endereço da ficha anterior do Alfa Bar.
 - **Temporada de Encontros e Memórias: Luiz Antonio Simas** — Classificação não informada. Local: a programação do Projeto TEM é no terraço; a fonte não diz se a palestra também é lá.
 - **SUEL + DINHO LUZ na BATUQ!!!** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Dipropósito no Mirante do Arvrão** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -417,6 +435,7 @@ Regras de curadoria:
 - **Samba do Ferreirinha** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **O Grinch – Uma História de Natal** — A listagem da Sympla não informa preço nem classificação. A Sympla dá de 26/12, 17h, a 27/12, 17h: presumida uma sessão por dia, às 17h. Gênero não informado; Teatro presumido pelo espaço.
 - **Encontro de Natal: Zeca Pagodinho, Alcione e Jorge Aragão** — Programação a partir das 17h; o encontro dos três começa às 19h30 e o encerramento é às 23h. A Riotur não informa o ponto exato da praia. Estava em pendentes por falta de hora.
+- **Last Bones: especial grunge** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada.
 - **Casuarina no Beco do Rato** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Pré do Rio: Mangueira, Ramon Ramos, Arruda e Quintal da Magia** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Tributos a Slipknot e Korn com The Nameless e Make Me Bad** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
@@ -434,8 +453,10 @@ Regras de curadoria:
 - **Carol Saboya no show “Bossas e outros Sons”** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Metallica Tributo - Anesthesia ao Vivo !** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Forró de Roda no Baixo Copa Pub** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Lucas de Moraes na Taberna da Vila** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Preço não informado.
 - **Bossa Mais** — A fonte não diz quem toca. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Yuri Marçal: "Macumbeiro"** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Meu Coração é Samba** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.
 - **SIBC de Sábado na Fundição** — Hora e preço só no Tá Sendo (antes ele dava grátis); o site da Fundição não dá hora nem preço. Venda oficial não lida.
 - **Baile Charme do Viaduto de Madureira: último do ano** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Pré-Réveillon do J.P. Silva** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
@@ -449,18 +470,23 @@ Regras de curadoria:
 - **Quintal dos Viannas: última roda de samba do ano (Festa do Branco)** — Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.
 - **Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz** — A Sympla não dá preço na listagem; hora pode ser a abertura.
 - **Pré do Revela: Revelação, BokaLoka e Alvorada** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Natal Mágico da Casa da Gabby** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. Público infantil presumido pelo título. A faixa de preço mistura meia e inteira.
 - **Nada Mal pra uma Segunda** — O Tá Sendo marca grátis, mas a Sympla vende a partir de R$ 13,99: vale a Sympla. Estilos pelo Tá Sendo. Classificação não informada.
 - **Último Samba do Ano: Fabinho, Thiago Soares e Renan Oliveira** — Hora da ficha: abertura da casa (16h); o primeiro show está previsto para as 18h. A faixa de preço da Uhuu inclui meia e mesas/camarotes; a inteira mais barata não está na ronda.
 - **Quintal da Magia na Batuq** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa. Duas datas, cada uma com sua página na Sympla; link da primeira. Fim às 23h59, que parece horário padrão da Sympla.
 - **O Povo Canta Rei no Quintal da Clementina** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Feyjão no Horto** — 27/12 pela Sympla; 3/1 pelo Tá Sendo (mesmo organizador e endereço), com o mesmo preço. Nome do lugar pelo Tá Sendo. Classificação não informada.
 - **Reencontro da Orquestra Republicana** — Preço não informado. Endereço sem número na fonte.
+- **Lado B de Verão no Espaço Corcovado** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.
 - **Pagode do Pretensão** — Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.
 - **Menage Musical: especial de fim de ano** — Gêneros pelo Tá Sendo.
+- **Forró de Domingo: Baile da Maisinha** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Organização Forró Pass.
 - **Fruta do Pé: última do ano** — Fatos no Tá Sendo; venda oficial não lida.
+- **Sambay no Terrasse** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Organizador e atrações não informados.
 - **Maykon no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
 - **Da Favela pro Asfalto: festa do branco com Renan Oliveira e Paulinho** — Gênero (samba, pagode) pelo Tá Sendo. 'Festa do branco' entendida como traje branco. Classificação não informada.
 - **Elba Ramalho e Geraldo Azevedo** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. Preço/classificação completados pelo Rio Show de 17/12.
+- **Banda Vale a Pena Novelas** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. Repertório de trilhas de novela presumido pelo nome, não escrito na sinopse. A faixa de preço mistura meia e inteira.
 - **Leonardo Bessa** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).
 - **Resenha Pagode e Chinelo** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba do Trabalhador com Moacyr Luz: último samba do ano** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
@@ -478,6 +504,7 @@ Regras de curadoria:
 - **Feyjão canta Jorge Aragão** — Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.
 - **Mar de Choro** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Fabinho Carioca no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria).
+- **Marimbonde na Rua: festa da firma** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Gênero não informado; 'na Rua' é do título, sem confirmação de que acontece na rua.
 - **Carioquinha: Flávia Dantas & Bernardo Dantas** — A fonte não explica as condições da "meia carioca". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.
 - **Terça Feira Maneira** — Só a Sympla tem o evento; estilo pelo Tá Sendo. Preço 'a partir de'. Classificação não informada.
 - **Pedro Menezes** — Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Ronda de 17/12: a página de venda mudou a hora do show principal para 21h.

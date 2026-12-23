@@ -5,7 +5,7 @@
   "fim": "2027-02-21",
   "titulo": "Programação de hoje até 21 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-23T09:40-03:00",
+ "atualizado_em": "2026-12-23T10:48-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -2330,6 +2330,42 @@
     {
      "data": "2026-12-23",
      "hora": "17:00"
+    }
+   ],
+   "preco_texto": "De R$ 30 a R$ 80 (no Bileto)",
+   "preco_min": 30,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "O Natal Mágico do Mickey",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "local": "Teatro Miguel Falabella (Norte Shopping)",
+   "endereco": "Av. Dom Hélder Câmara, 5.474",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Espetáculo infantil de Natal com o Mickey no Teatro Miguel Falabella, no Norte Shopping.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128582",
+   "id": "f-331c538444",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Christmas children's show with Mickey at Teatro Miguel Falabella, in Norte Shopping.",
+   "sinopse_es": "Espectáculo infantil de Navidad con Mickey en el Teatro Miguel Falabella, en el Norte Shopping.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "17:00"
     },
     {
      "data": "2026-12-23",
@@ -2389,6 +2425,41 @@
    "sinopse_en": "A new version of Tchaikovsky's ballet directed and choreographed by Thiago Soares, at Teatro Multiplan, in Barra, from 23 to 28 December.",
    "sinopse_es": "Nueva versión del ballet de Chaikovski con dirección y coreografía de Thiago Soares, en el Teatro Multiplan, en Barra, del 23 al 28 de diciembre.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Natal do Baródromo",
+   "areas": [
+    "Música"
+   ],
+   "local": "Baródromo",
+   "endereco": "Rua Dona Zulmira, 41",
+   "bairro": "Maracanã",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba de Natal no Baródromo, no Maracanã, com entrada franca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/natal-do-barodromo-23-12-26",
+   "id": "f-8db8bfb386",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Christmas samba at Baródromo, in Maracanã, with free admission.",
+   "sinopse_es": "Samba de Navidad en Baródromo, en Maracanã, con entrada libre.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -2772,6 +2843,76 @@
      "hora": "20:00"
     }
    ],
+   "preco_texto": "A partir de R$ 33",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Quartas de Verão: Léo Moreno e DJ Alle Souza",
+   "areas": [
+    "Música"
+   ],
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Pagode com Léo Moreno e DJ Alle Souza nas Quartas de Verão do Bar do Belo, no Recreio.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/quartas-de-verao-leo-moreno-e-dj-alle-souza",
+   "id": "f-88bb88174b",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Pagode with Léo Moreno and DJ Alle Souza at Bar do Belo's Quartas de Verão, in Recreio.",
+   "sinopse_es": "Pagode con Léo Moreno y DJ Alle Souza en las Quartas de Verão del Bar do Belo, en Recreio.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Pagode Natalino no Improviso",
+   "areas": [
+    "Música"
+   ],
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Noite de samba e pagode de Natal no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-natalino-23-12-26",
+   "id": "f-97698adcbf",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Christmas night of samba and pagode at Improviso Lounge Bar, in Lapa.",
+   "sinopse_es": "Noche de samba y pagode de Navidad en el Improviso Lounge Bar, en Lapa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "20:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 28,99 (na Sympla)",
    "preco_min": 28.99,
    "preco_max": 28.99,
@@ -2797,6 +2938,76 @@
    "sinopse_en": "Samba circle with Samba do Xoxó and guests at Beco do Rato, Lapa.",
    "sinopse_es": "Rueda de samba con el Samba do Xoxó y invitados en Beco do Rato, Lapa.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 30 a R$ 80 (no Bileto)",
+   "preco_min": 30,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Casou? Ferrou!",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Teatro Miguel Falabella (Norte Shopping)",
+   "endereco": "Av. Dom Hélder Câmara, 5.474",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "Espetáculo \"Casou? Ferrou!\" em sessão de dezembro no Teatro Miguel Falabella, no Norte Shopping.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/107203",
+   "id": "f-e8f0fdac1a",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "The show \"Casou? Ferrou!\" in a December performance at Teatro Miguel Falabella, in Norte Shopping.",
+   "sinopse_es": "El espectáculo \"Casou? Ferrou!\" en función de diciembre en el Teatro Miguel Falabella, en el Norte Shopping.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Lunar4: O Infinito ou Um Momento?",
+   "areas": [
+    "Música"
+   ],
+   "local": "Audio Rebel",
+   "endereco": "Rua Visconde de Silva, 55",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Lunar4 volta à Audio Rebel com o show \"O Infinito ou Um Momento?\". Entrada franca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lunar4-retorna-a-audio-rebel-com-o-show-o-infinito-ou-um-momento",
+   "id": "f-fe58617a77",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Lunar4 returns to Audio Rebel with the show \"O Infinito ou Um Momento?\". Free admission.",
+   "sinopse_es": "Lunar4 vuelve a Audio Rebel con el show \"O Infinito ou Um Momento?\". Entrada libre.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -3373,6 +3584,41 @@
      "hora": "17:00"
     }
    ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Terreiro de Crioulo canta samba 90",
+   "areas": [
+    "Música"
+   ],
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Terreiro de Crioulo dedica o fim de tarde do dia de Natal ao samba e ao pagode dos anos 1990, no Quintal da Clementina.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-canta-samba-90/3687185",
+   "id": "f-0ab86317fd",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Terreiro de Crioulo devotes Christmas Day evening to 1990s samba and pagode, at Quintal da Clementina.",
+   "sinopse_es": "Terreiro de Crioulo dedica el atardecer del día de Navidad al samba y al pagode de los años 1990, en el Quintal da Clementina.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "17:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 23,99 (na Sympla)",
    "preco_min": 23.99,
    "preco_max": 23.99,
@@ -3590,6 +3836,41 @@
    "sessoes": [
     {
      "data": "2026-12-25",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Caju pra Baixo",
+   "areas": [
+    "Música"
+   ],
+   "local": "Galeria M3",
+   "endereco": "Avenida Brás de Pina, 1772",
+   "bairro": "Vista Alegre",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode com o Caju pra Baixo no dia de Natal, na Galeria M3.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/caju-pra-baixo/3687594",
+   "id": "f-b97d468b58",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Samba and pagode with Caju pra Baixo on Christmas Day, at Galeria M3.",
+   "sinopse_es": "Samba y pagode con Caju pra Baixo el día de Navidad, en la Galeria M3.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
      "hora": "20:00"
     },
     {
@@ -3706,6 +3987,41 @@
    "sinopse_en": "Forró at Forró da Glória.",
    "sinopse_es": "Forró en Forró da Glória.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Pagode e Gelinho de Natal: Robinho e convidados",
+   "areas": [
+    "Música"
+   ],
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Robinho e convidados num pagode de Natal no Bar do Belo, no Recreio.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-e-gelinho-de-natal-robinho-e-convidados",
+   "id": "f-abefc63018",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Robinho and guests in a Christmas pagode at Bar do Belo, in Recreio.",
+   "sinopse_es": "Robinho e invitados en un pagode de Navidad en el Bar do Belo, en Recreio.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -4003,6 +4319,41 @@
    "sessoes": [
     {
      "data": "2026-12-26",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Margarete Mendes & Banda Mojubá",
+   "areas": [
+    "Música"
+   ],
+   "local": "Taberna da Vila",
+   "endereco": "Rua Visconde de Abaeté, 135",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Margarete Mendes e a Banda Mojubá numa tarde de samba na Taberna da Vila, em Vila Isabel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/margarete-mendes-banda-mojuba-26-12-26",
+   "id": "f-f5c694a2f8",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Margarete Mendes and Banda Mojubá in an afternoon of samba at Taberna da Vila, in Vila Isabel.",
+   "sinopse_es": "Margarete Mendes y la Banda Mojubá en una tarde de samba en la Taberna da Vila, en Vila Isabel.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
      "hora": "15:00"
     }
    ],
@@ -4101,6 +4452,42 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Pagode com Molho at Badalado Isla Club, on Ilha do Ipê, in Barra da Tijuca, on Saturdays in December.",
    "sinopse_es": "Pagode com Molho en el Badalado Isla Club, en la Ilha do Ipê, en Barra da Tijuca, los sábados de diciembre.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Pré-Réveillon com Mingo e Cordão da Bola Preta",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Alfa Bar e Cultura",
+   "endereco": "Rua do Mercado, 34",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Tarde de samba de pré-réveillon com Mingo e o Cordão da Bola Preta no Alfa Bar e Cultura, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-com-mingo-e-cordao-da-bola-preta-26-12-26",
+   "id": "f-c2ddfc0215",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Pre-New Year's Eve samba afternoon with Mingo and Cordão da Bola Preta at Alfa Bar e Cultura, downtown.",
+   "sinopse_es": "Tarde de samba de pre-Año Nuevo con Mingo y el Cordão da Bola Preta en el Alfa Bar e Cultura, en el Centro.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -4422,6 +4809,41 @@
    "sinopse_en": "Zeca Pagodinho, Alcione and Jorge Aragão get together for a free show on Copacabana beach. On the same night, Pretinho da Serrinha and DJs Tamy and Júlio Rodrigues.",
    "sinopse_es": "Zeca Pagodinho, Alcione y Jorge Aragão se reúnen en un show gratuito en la playa de Copacabana. La misma noche, Pretinho da Serrinha y los DJ Tamy y Júlio Rodrigues.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Last Bones: especial grunge",
+   "areas": [
+    "Música"
+   ],
+   "local": "Macaco Caolho Rock 'N Drinks",
+   "endereco": "Rua Capitão Salomão, 57",
+   "bairro": "Humaitá",
+   "regiao": "Zona Sul",
+   "sinopse": "A banda Last Bones faz um repertório especial de grunge no Macaco Caolho, no Humaitá.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/last-bones-especial-grunge-sab-26-dez",
+   "id": "f-bab8342543",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "The band Last Bones plays a special grunge set at Macaco Caolho, in Humaitá.",
+   "sinopse_es": "La banda Last Bones hace un repertorio especial de grunge en el Macaco Caolho, en Humaitá.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5112,6 +5534,41 @@
    "sessoes": [
     {
      "data": "2026-12-26",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Lucas de Moraes na Taberna da Vila",
+   "areas": [
+    "Música"
+   ],
+   "local": "Taberna da Vila",
+   "endereco": "Rua Visconde de Abaeté, 135",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode com Lucas de Moraes na Taberna da Vila, em Vila Isabel.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lucas-de-moraes-26-12-26",
+   "id": "f-f911c1ac1e",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Samba and pagode with Lucas de Moraes at Taberna da Vila, in Vila Isabel.",
+   "sinopse_es": "Samba y pagode con Lucas de Moraes en la Taberna da Vila, en Vila Isabel.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
      "hora": "21:00"
     }
    ],
@@ -5175,6 +5632,41 @@
    "sinopse_en": "New show by Yuri Marçal, \"Macumbeiro\", at Teatro de Arena Elza Osborne, Campo Grande.",
    "sinopse_es": "Nuevo show de Yuri Marçal, \"Macumbeiro\", en Teatro de Arena Elza Osborne, Campo Grande.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Meu Coração é Samba",
+   "areas": [
+    "Música"
+   ],
+   "local": "Caza Lagoa",
+   "endereco": "Avenida Borges de Medeiros, 1518",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite de samba Meu Coração é Samba na Caza Lagoa, na Lagoa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/meu-coracao-e-samba-26-12-sabado",
+   "id": "f-bdc85df65d",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Meu Coração é Samba samba night at Caza Lagoa, in Lagoa.",
+   "sinopse_es": "Noche de samba Meu Coração é Samba en Caza Lagoa, en Lagoa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -5644,6 +6136,42 @@
    "sessoes": [
     {
      "data": "2026-12-27",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "De R$ 60 a R$ 120 (no Bileto)",
+   "preco_min": 60,
+   "preco_max": 120,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Natal Mágico da Casa da Gabby",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "local": "Teatro Vanucci",
+   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo infantil de Natal com o universo da Casa da Gabby no Teatro Vanucci, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/129429",
+   "id": "f-c6a013d91a",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Christmas children's show set in the world of Casa da Gabby at Teatro Vanucci, in Gávea.",
+   "sinopse_es": "Espectáculo infantil de Navidad con el universo de la Casa da Gabby en el Teatro Vanucci, en Gávea.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
      "hora": "16:00"
     }
    ],
@@ -5861,6 +6389,41 @@
      "hora": "17:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Lado B de Verão no Espaço Corcovado",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espaço Corcovado",
+   "endereco": "Rua Conselheiro Lampreia, 169",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Pagode Lado B de Verão no Espaço Corcovado, no Cosme Velho, com entrada franca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lado-b-de-verao-27-12-espaco-corcovado",
+   "id": "f-0095b26475",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Lado B de Verão pagode at Espaço Corcovado, in Cosme Velho, with free admission.",
+   "sinopse_es": "Pagode Lado B de Verão en el Espaço Corcovado, en Cosme Velho, con entrada libre.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "17:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 23,99 (na Sympla)",
    "preco_min": 23.99,
    "preco_max": 23.99,
@@ -5931,6 +6494,42 @@
      "hora": "18:00"
     }
    ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Forró de Domingo: Baile da Maisinha",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró de domingo no Glorioso Cultural Bar, no Catete, com o Baile da Maisinha.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-de-domingo-baile-da-maisinha",
+   "id": "f-134da21d4f",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Sunday forró dance at Glorioso Cultural Bar, in Catete, with Baile da Maisinha.",
+   "sinopse_es": "Baile de forró de domingo en el Glorioso Cultural Bar, en Catete, con el Baile da Maisinha.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "18:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 40",
    "preco_min": 40,
    "preco_max": 40,
@@ -5956,6 +6555,41 @@
    "sinopse_en": "Last session of the year of the group Fruta do Pé at Casa Savana, downtown.",
    "sinopse_es": "Última rueda del año del grupo Fruta do Pé en la Casa Savana, en el Centro.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "18:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sambay no Terrasse",
+   "areas": [
+    "Música"
+   ],
+   "local": "Terrasse",
+   "endereco": "Avenida Almirante Silvio de Noronha, 300",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba com o Sambay no Terrasse, no Centro, com entrada franca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambay-27-12",
+   "id": "f-3c86982cf3",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Samba with Sambay at Terrasse, downtown, with free admission.",
+   "sinopse_es": "Samba con Sambay en Terrasse, en el Centro, con entrada libre.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -6062,6 +6696,41 @@
    "atualizado_em": "2026-12-17",
    "sinopse_en": "Elba Ramalho and Geraldo Azevedo share the stage at Brava Arena, at the Jockey Club; gates open at 6 p.m.",
    "sinopse_es": "Elba Ramalho y Geraldo Azevedo comparten el escenario en la Brava Arena, en el Jockey Club; las puertas abren a las 18 h.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 40 a R$ 100 (no Bileto)",
+   "preco_min": 40,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Banda Vale a Pena Novelas",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show da banda Vale a Pena Novelas no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/127555",
+   "id": "f-50c6fea86b",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Concert by the band Vale a Pena Novelas at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "Show de la banda Vale a Pena Novelas en el Teatro Brigitte Blair, en Copacabana.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -6711,6 +7380,42 @@
    "sinopse_en": "Pagode show with Fabinho Carioca at Bar da Lapa.",
    "sinopse_es": "Show de pagode con Fabinho Carioca en Bar da Lapa.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Marimbonde na Rua: festa da firma",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Marimbonde na Rua apresenta a Festa da Firma no Beco da Cultura, no Centro, com entrada franca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marimbonde-na-rua-festa-da-firma",
+   "id": "f-004b971e71",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Marimbonde na Rua presents Festa da Firma at Beco da Cultura, downtown, with free admission.",
+   "sinopse_es": "Marimbonde na Rua presenta la Festa da Firma en el Beco da Cultura, en el Centro, con entrada libre.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {

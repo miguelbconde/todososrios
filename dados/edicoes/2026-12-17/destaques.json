@@ -79,6 +79,11 @@
   ],
   "2026-12-29": [
    {
+    "id": "f-004b971e71",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-137801d1b3",
     "porque": "A preço popular, em Centro.",
     "automatico": true
@@ -86,11 +91,6 @@
    {
     "id": "f-309c14f52a",
     "porque": "A preço popular, em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-35cd4b3c3d",
-    "porque": "De graça, em Glória.",
     "automatico": true
    }
   ],
