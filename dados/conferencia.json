@@ -1688,6 +1688,22 @@
    "veredito": "diverge",
    "detalhe": "Página de venda da Zig mudou a hora do show principal de 21h30 para 21h.",
    "resolucao": "Corrigido: hora 21h."
+  },
+  {
+   "id": "f-b97d468b58",
+   "titulo": "Caju pra Baixo",
+   "campo": "preco",
+   "veredito": "diverge",
+   "detalhe": "Tá Sendo diz GRÁTIS; Sympla diz a partir de R$ 38,99.",
+   "resolucao": "Corrigido: vale a venda oficial (Sympla)."
+  },
+  {
+   "id": "f-b97d468b58",
+   "titulo": "Caju pra Baixo",
+   "campo": "bairro",
+   "veredito": "diverge",
+   "detalhe": "Ficha anterior da Galeria M3 dizia Vila da Penha; as duas fontes desta rodada dizem Vista Alegre.",
+   "resolucao": "Corrigido: Vista Alegre."
   }
  ]
 }
