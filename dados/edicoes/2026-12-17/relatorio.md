@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 21 de fevereiro de 2027
 
-- Eventos e exposições: **788** (721 eventos com 5605 sessões; 67 em cartaz)
-- Grátis: **107** · preço popular (até R$ 40): **176**
-- Conferidos sem ressalva: **785** · a confirmar: **3**
+- Eventos e exposições: **799** (732 eventos com 5617 sessões; 67 em cartaz)
+- Grátis: **114** · preço popular (até R$ 40): **176**
+- Conferidos sem ressalva: **796** · a confirmar: **3**
 
 ## Distribuição por região
 
-- Centro: 251
-- Zona Sul: 256
-- Zona Sudoeste: 113
+- Centro: 257
+- Zona Sul: 259
+- Zona Sudoeste: 114
 - Zona Norte: 117
-- Zona Oeste: 51
+- Zona Oeste: 52
 
 ## Conferente independente (IA)
 
@@ -198,6 +198,8 @@
 - [baixa] **Candlelight: Tributo a System of a Down** (f-25b19ce69b) — Preço não informado na fonte
 - [baixa] **Noites de Verão: Vanessa da Mata** (f-16e50dce3a) — Preço não informado na fonte
 - [baixa] **Mulheres de Chico no baile "Noite dos Mascarados"** (f-a92a19f25d) — Preço não informado na fonte
+- [baixa] **Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco** (f-c9d365f0fe) — Preço não informado na fonte
+- [baixa] **Bruno Procopio no Fima** (f-f5503a18ad) — Preço não informado na fonte
 - [baixa] **Jack Johnson: SURFILMUSIC Tour** (f-6bf602a71e) — Preço não informado na fonte
 - [baixa] **Escafandristas** (f-d055ca3382) — Preço não informado na fonte
 - [baixa] **2 ou 3 coisas que eu sei dela** (grade-c3af2f9940) — Preço não informado na fonte
@@ -272,29 +274,29 @@
 - **16/01**: Péricles; Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari; Miraculous – O Show Oficial da Ladybug
 - **17/01**: Céu na Terra: ensaio aberto na Fundição Progresso; Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel; Dr. Felipe Arthur: Nos Anais da Justiça
 - **18/01**: Sob o Domínio do Mal; O Formigueiro
-- **19/01**: Pablo; Os portugueses do Soho – uma história que mudou a geografia; O Formigueiro
-- **20/01**: Yan, Fabinho e Nego Damoé; Aurora – O Despertar da Mulher Exausta; Iron Maiden Symphonic – The Beast Experience
+- **19/01**: Orquestra Capirando: Alma Carioca de Violas; Os portugueses do Soho – uma história que mudou a geografia; Pablo
+- **20/01**: Yan, Fabinho e Nego Damoé; Aurora – O Despertar da Mulher Exausta; Grupo Sons de Madeira: clássicos do choro
 - **21/01**: Liz Rosa visita Jobim; Dois Papas; A Partilha
 - **22/01**: The Wailers e Pato Banton; Miraculous – O Show Oficial da Ladybug; Diego Besou em Upa que Pariu
-- **23/01**: Baco Exu do Blues; Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti; Dois Papas
+- **23/01**: Baco Exu do Blues; Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na praia de Ipanema; Dois Papas
 - **24/01**: Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca; Deixe-os Falar; Vila Anime – Edição Verão 2027
 - **25/01**: Entre Dois Amores; Felipe Ferreira: Desfazendo Ideias; O Formigueiro
 - **26/01**: Bluchanga: um tributo a João Donato; Flávio Andrade: Sobrevivendo à Própria Família; Tom Jobim: uma biografia orquestrada
-- **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta; Diogo Almeida: Volta às Aulas
+- **27/01**: U2 One Love & Orquestra; Aurora – O Despertar da Mulher Exausta; Alda Leonor, piano
 - **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); A Partilha
 - **29/01**: Fátima Guedes: Mulheres que Amam Demais; Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá); Fervo da Lud
-- **30/01**: Rush no Estádio Nilton Santos; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; As Pontes de Madison
+- **30/01**: Ópera do Sertão; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; As Pontes de Madison
 - **31/01**: Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Caminhos da Floresta; Top 10 da Galinha Pintadinha
 - **01/02**: O Formigueiro
-- **02/02**: O Formigueiro
-- **03/02**: Ricki and the Flash: De Volta pra Casa
+- **02/02**: Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval; O Formigueiro
+- **03/02**: Do outro lado do carnaval: quatro pianos
 - **04/02**: Mulheres de Chico no baile "Noite dos Mascarados"
 - **05/02**: O Diabo Veste Prada 2
 - **07/02**: O Grande Bailinho: Bloco Maria Clara & JP
-- **12/02**: Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira
+- **12/02**: Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco; Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira
 - **15/02**: Nany (En)canta
-- **16/02**: Jack Johnson: SURFILMUSIC Tour
-- **17/02**: Serial Funkers: Clássicos
+- **16/02**: Jack Johnson: SURFILMUSIC Tour; Bruno Procopio no Fima
+- **17/02**: Leandro Turano, piano; Serial Funkers: Clássicos
 - **20/02**: Escafandristas
 
 Regras de curadoria:
@@ -302,6 +304,7 @@ Regras de curadoria:
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 03/02 — Falta a seção da vez: Cinema
 
 ## Traduções
 
@@ -666,7 +669,9 @@ Regras de curadoria:
 - **The Jazz Room: Marvin Gaye em uma noite de soul** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A página não traz texto; sinopse só pelo título.
 - **Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
 - **Dr. Felipe Arthur: Nos Anais da Justiça** — A listagem da Sympla só dá título, dia, hora e lugar; não diz o gênero (provavelmente humor, pelo formato do título), o preço nem a classificação. Teatro presumido. Organizador: órgão público (Município do Rio).
+- **Orquestra Capirando: Alma Carioca de Violas** — Série Música no Museu (30 anos), concertos de verão. Fonte oficial do espaço não lida nesta rodada.
 - **Pablo** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 22h; o show está previsto para 1h. Preço máximo é de camarote.
+- **Grupo Sons de Madeira: clássicos do choro** — Série Música no Museu (30 anos), concertos de verão. Sala de 155 lugares.
 - **Feijoada do Samba de Caboclo – feriado de São Sebastião** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
 - **Yan, Fabinho e Nego Damoé** — Hora = abertura da casa e início anunciado (16h); o primeiro show está previsto para 18h. 'A partir de R$ 20' pode ser meia ou setor; inteira não informada. Feriado de 20/1 (São Sebastião) conferido no calendário. Faixa de preço e classificação da listagem da Uhuu.
 - **Iron Maiden Symphonic – The Beast Experience** — O site do teatro não dá a hora; as 20h vêm da página de venda oficial na Sympla (bileto). O site só dá o preço inicial.
@@ -681,6 +686,7 @@ Regras de curadoria:
 - **Batuquebato: bloco show** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Alegria – Tribute to Sade** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Teatro Rival. É tributo, sem ligação com a artista.
 - **Lara Estelita: Coisas da Cabeça** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Andru Donalds** — Abertura da casa uma hora antes; não é permitida a entrada depois do início.
 - **Diego Besou em Upa que Pariu** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **The Wailers e Pato Banton** — O release não dá a hora do show; 21h é a abertura da casa. Só o menor preço, de meia-entrada solidária. O release dá dois nomes para a turnê ('Exódus 2027 World Tour' e '50 Years of Positive Vibrations'); deixei fora do título.
 - **Orochi, DJ Xande e Bernini** — Hora = abertura da casa (22h); primeiro show previsto para 0h. Faixa de preço inclui camarotes; o menor pode ser meia.
@@ -690,6 +696,7 @@ Regras de curadoria:
 - **A Menina que Não Falava** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Não está claro se é para crianças.
 - **Candlelight: Coldplay & Ed Sheeran** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de fevereiro fora da janela.
 - **Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
+- **Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na praia de Ipanema** — A revista pede para confirmar o horário no site da orquestra (não lido nesta rodada). Ponto exato da praia não informado.
 - **Mais do Mesmo: tributo à Legião Urbana** — A listagem da Sympla não informa preço nem classificação.
 - **Candlelight: Tributo a Phil Collins** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Ricky Vallen – A Voz Mutante** — Preço não informado na listagem.
@@ -712,6 +719,7 @@ Regras de curadoria:
 - **Flávio Andrade: Sobrevivendo à Própria Família** — Preço e gênero não informados na listagem.
 - **Gongada Drag – Gongada de Honra a Natty Hills** — Preço não informado na ronda. Acessibilidade como nas outras fichas do teatro.
 - **Almoço de Domingo** — Inteira não conferida (o menor preço pode ser meia).
+- **Alda Leonor, piano** — Série Música no Museu (30 anos), concertos de verão.
 - **Diogo Almeida: Volta às Aulas** — A listagem da Sympla não informa preço nem classificação.
 - **U2 One Love & Orquestra** — Preço não informado. Classificação 'General Audiences' lida como livre.
 - **Carol Delgado: Energia Feminina** — A Uhuu dá só a faixa de preço; o menor valor pode ser meia, por isso sem preço mínimo.
@@ -735,6 +743,7 @@ Regras de curadoria:
 - **Evy Baddie: Evy, Baddie, Vai! Tour** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
 - **Rush no Estádio Nilton Santos** — Só a Riotur na ronda; hora 'a partir das 16h' (provável abertura dos portões). Sem preço e sem classificação. Confirmar na venda oficial.
 - **Candlelight: O Melhor de Hans Zimmer** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de 30/1 incluídas com o avanço da janela.
+- **Ópera do Sertão** — Venda pelo Bileto (a listagem só traz a sessão das 16h); a segunda sessão, às 19h30, e o programa vêm da Revista CONCERTO. A faixa de preço mistura meia e inteira; sala não definida (a revista cita Grande Sala e Teatro de Câmara).
 - **Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Candlelight: Queen & ABBA** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Nova sessão em 30/1/2027.
 - **Tiãozinho da Mocidade convida** — A listagem da Sympla não diz quem são os convidados, o preço nem a classificação. Música presumida. Organizador: órgão público (Município do Rio).
@@ -744,10 +753,15 @@ Regras de curadoria:
 - **Top 10 da Galinha Pintadinha** — A inteira não aparece separada na fonte.
 - **Candlelight: O Senhor dos Anéis** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação e acessibilidade não informadas. Sessões de 26/2 fora da janela.
 - **Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
+- **Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval** — Série Música no Museu (30 anos), concertos de verão.
+- **Do outro lado do carnaval: quatro pianos** — Série Música no Museu (30 anos), concertos de verão.
 - **Mulheres de Chico no baile "Noite dos Mascarados"** — A listagem da Sympla não informa preço nem classificação.
 - **O Grande Bailinho: Bloco Maria Clara & JP** — Preço "a partir de"; a inteira não está na página.
 - **Ficções, com Vera Holtz** — Temporada de 11 a 28/2; a Uhuu dá só a primeira e a última sessão. Dias presumidos de quinta a domingo, às 20h30, dentro da janela de 60 dias (11 e 12/2); nenhuma outra fonte da ronda dá os dias. O menor preço pode ser meia.
+- **Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco** — Dia confirmado no site da Fundição (que não dá a hora); hora e programa da Revista CONCERTO. Preço não informado; a página de venda não foi lida.
+- **Bruno Procopio no Fima** — A revista pede para confirmar o horário; preço não informado (venda pela Fever do Theatro Municipal, não lida para esta data). Programa não informado.
 - **Jack Johnson: SURFILMUSIC Tour** — Data pelo site do Qualistage; hora pela Riotur (portões 18h30, abertura 19h45). Preço não informado nas fontes da ronda (venda pela Livepass). Classificação não informada.
+- **Leandro Turano, piano** — Série Música no Museu (30 anos), concertos de verão.
 - **Serial Funkers: Clássicos** — Inteira não conferida.
 - **Escafandristas** — Preço não informado no site; link para a página inicial do teatro (a ronda não trouxe a página própria do show).
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.

@@ -426,8 +426,8 @@
   ],
   "2027-01-19": [
    {
-    "id": "f-8f0838eb43",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-79685af7b6",
+    "porque": "De graça, em Flamengo.",
     "automatico": true
    },
    {
@@ -436,8 +436,8 @@
     "automatico": true
    },
    {
-    "id": "f-d3cd20fe6a",
-    "porque": "Em Centro.",
+    "id": "f-8f0838eb43",
+    "porque": "Em Barra da Tijuca.",
     "automatico": true
    }
   ],
@@ -453,8 +453,8 @@
     "automatico": true
    },
    {
-    "id": "f-48455faef8",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-fc37f2a734",
+    "porque": "De graça, em Centro.",
     "automatico": true
    }
   ],
@@ -499,8 +499,8 @@
     "automatico": true
    },
    {
-    "id": "f-8835cafff9",
-    "porque": "De graça, em Cidade Nova.",
+    "id": "f-2d9b647108",
+    "porque": "De graça, em Ipanema.",
     "automatico": true
    },
    {
@@ -572,8 +572,8 @@
     "automatico": true
    },
    {
-    "id": "f-35a73f549f",
-    "porque": "Em Gávea.",
+    "id": "f-ffdd05a4d0",
+    "porque": "De graça, em Centro.",
     "automatico": true
    }
   ],
@@ -613,8 +613,8 @@
   ],
   "2027-01-30": [
    {
-    "id": "f-04193a071b",
-    "porque": "Em Engenho de Dentro.",
+    "id": "f-7f6ca57f3a",
+    "porque": "Em Barra da Tijuca.",
     "automatico": true
    },
    {
@@ -654,6 +654,11 @@
   ],
   "2027-02-02": [
    {
+    "id": "f-919142e92e",
+    "porque": "De graça, em Flamengo.",
+    "automatico": true
+   },
+   {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
     "automatico": true
@@ -661,7 +666,7 @@
   ],
   "2027-02-03": [
    {
-    "id": "grade-26b2e009fe",
+    "id": "f-9744c84d2c",
     "porque": "De graça, em Centro.",
     "automatico": true
    }
@@ -689,6 +694,11 @@
   ],
   "2027-02-12": [
    {
+    "id": "f-c9d365f0fe",
+    "porque": "Em Lapa.",
+    "automatico": true
+   },
+   {
     "id": "f-c921dcbea8",
     "porque": "Em Cidade Nova.",
     "automatico": true
@@ -706,9 +716,19 @@
     "id": "f-6bf602a71e",
     "porque": "Em Barra da Tijuca.",
     "automatico": true
+   },
+   {
+    "id": "f-f5503a18ad",
+    "porque": "Em Centro (Cinelândia).",
+    "automatico": true
    }
   ],
   "2027-02-17": [
+   {
+    "id": "f-49eb177889",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
    {
     "id": "f-bef357aab7",
     "porque": "Em Copacabana.",

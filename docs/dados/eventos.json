@@ -5,7 +5,7 @@
   "fim": "2027-02-21",
   "titulo": "Programação de hoje até 21 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-23T10:53-03:00",
+ "atualizado_em": "2026-12-23T10:54-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -14040,6 +14040,41 @@
    "sessoes": [
     {
      "data": "2027-01-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Orquestra Capirando: Alma Carioca de Violas",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espaço Cultural Arte Sesc",
+   "endereco": "Rua Marquês de Abrantes, 99",
+   "bairro": "Flamengo",
+   "regiao": "Zona Sul",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-01-19",
+   "sinopse": "Na série Música no Museu, a Orquestra Capirando, regida por Henrique Bona, toca clássicos brasileiros em homenagem a São Sebastião, padroeiro do Rio.",
+   "id": "f-79685af7b6",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "In the Música no Museu series, Orquestra Capirando, conducted by Henrique Bona, plays Brazilian classics in honor of São Sebastião, Rio's patron saint.",
+   "sinopse_es": "En la serie Música no Museu, la Orquestra Capirando, dirigida por Henrique Bona, toca clásicos brasileños en homenaje a São Sebastião, patrono de Río.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
      "hora": "22:00"
     }
    ],
@@ -14068,6 +14103,41 @@
    "sinopse_en": "Singer Pablo, creator of arrocha, gives a one-off show at Espaço Hall on the eve of the holiday.",
    "sinopse_es": "El cantante Pablo, creador del arrocha, da una presentación única en el Espacio Hall en la víspera del feriado.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Grupo Sons de Madeira: clássicos do choro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-01-20",
+   "sinopse": "O Grupo Sons de Madeira, com cavaquinho, clarinete, fagote, violão de sete cordas e percussão, toca clássicos do choro na série Música no Museu, no CCBB.",
+   "id": "f-fc37f2a734",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Grupo Sons de Madeira, with cavaquinho, clarinet, bassoon, seven-string guitar and percussion, plays choro classics in the Música no Museu series, at CCBB.",
+   "sinopse_es": "El Grupo Sons de Madeira, con cavaquinho, clarinete, fagot, guitarra de siete cuerdas y percusión, toca clásicos del choro en la serie Música no Museu, en el CCBB.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -14578,6 +14648,41 @@
    "sessoes": [
     {
      "data": "2027-01-22",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 50 a R$ 100 (na Uhuu; o menor pode ser meia)",
+   "preco_min": 50,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Andru Donalds",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/show-andru-donalds-17339",
+   "sinopse": "O cantor jamaicano Andru Donalds, de sucesso nos anos 90, traz sua turnê de verão ao Teatro Bangu Shopping.",
+   "id": "f-e32ef8d60f",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Jamaican singer Andru Donalds, a 1990s hitmaker, brings his summer tour to Teatro Bangu Shopping.",
+   "sinopse_es": "El cantante jamaicano Andru Donalds, éxito en los años 90, trae su gira de verano al Teatro Bangu Shopping.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-22",
      "hora": "20:30"
     }
    ],
@@ -14912,6 +15017,41 @@
    "entrou_em": "2026-12-16",
    "sinopse_en": "Free night of technical rehearsals at the Sambadrome: at 17h30, children’s schools Golfinhos do Rio de Janeiro, Ainda Existem Crianças na Vila Kennedy e Corações Unidos do CIEP; at 20h, the top-league samba schools. The official parades are on 7, 8 and 9 February.",
    "sinopse_es": "Noche de ensayos técnicos en el Sambódromo, gratis: a las 17h30, las escuelas infantiles Golfinhos do Rio de Janeiro, Ainda Existem Crianças na Vila Kennedy e Corações Unidos do CIEP; a las 20h, las escuelas del Grupo Especial. Los desfiles oficiales son el 7, 8 y 9 de febrero.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na praia de Ipanema",
+   "areas": [
+    "Música"
+   ],
+   "local": "Praia de Ipanema",
+   "endereco": "Praia de Ipanema",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-01-23",
+   "sinopse": "No Festival Rio Bossa Nossa, a Orquestra Petrobras Sinfônica, regida por Felipe Prazeres, homenageia o centenário de Tom Jobim na praia de Ipanema, com Seu Jorge e Daniel Jobim.",
+   "id": "f-2d9b647108",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "At the Festival Rio Bossa Nossa, Orquestra Petrobras Sinfônica, conducted by Felipe Prazeres, celebrates Tom Jobim's centenary on Ipanema beach, with Seu Jorge and Daniel Jobim.",
+   "sinopse_es": "En el Festival Rio Bossa Nossa, la Orquestra Petrobras Sinfônica, dirigida por Felipe Prazeres, homenajea el centenario de Tom Jobim en la playa de Ipanema, con Seu Jorge y Daniel Jobim.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -15686,6 +15826,41 @@
    "sinopse_en": "Comedy about two very different sisters, Donna and Igna, who are always fighting and must meet again after their grandmother's death.",
    "sinopse_es": "Comedia sobre dos hermanas muy distintas, Donna e Igna, que viven peleando y deben reencontrarse tras la muerte de la abuela.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Alda Leonor, piano",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-01-27",
+   "sinopse": "A pianista Alda Leonor toca clássicos brasileiros na série Música no Museu, no CCBB.",
+   "id": "f-ffdd05a4d0",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Pianist Alda Leonor plays Brazilian classics in the Música no Museu series, at CCBB.",
+   "sinopse_es": "La pianista Alda Leonor toca clásicos brasileños en la serie Música no Museu, en el CCBB.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -16509,6 +16684,46 @@
    "sessoes": [
     {
      "data": "2027-01-30",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "De R$ 25 a R$ 220",
+   "preco_min": 25,
+   "preco_max": 220,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ópera do Sertão",
+   "areas": [
+    "Música",
+    "Teatro"
+   ],
+   "local": "Cidade das Artes",
+   "endereco": "Av. das Américas, 5.300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131325",
+   "sinopse": "Idealizado pelo tenor Thiago Arancam, o espetáculo com corpo de baile canta \"Disparada\", \"Asa Branca\", \"Romaria\", \"Evidências\" e \"Luar do Sertão\", entre outras, na Cidade das Artes.",
+   "id": "f-7f6ca57f3a",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Conceived by tenor Thiago Arancam, the show with a dance company sings \"Disparada\", \"Asa Branca\", \"Romaria\", \"Evidências\" and \"Luar do Sertão\", among others, at Cidade das Artes.",
+   "sinopse_es": "Ideado por el tenor Thiago Arancam, el espectáculo con cuerpo de baile canta \"Disparada\", \"Asa Branca\", \"Romaria\", \"Evidências\" y \"Luar do Sertão\", entre otras, en la Cidade das Artes.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
      "hora": "17:30"
     }
    ],
@@ -16829,6 +17044,76 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-02-02",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espaço Cultural Arte Sesc",
+   "endereco": "Rua Marquês de Abrantes, 99",
+   "bairro": "Flamengo",
+   "regiao": "Zona Sul",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-02",
+   "sinopse": "Thais Fraga (voz e percussão) e o trio de Ricardo Mac Cord tocam os clássicos do carnaval na série Música no Museu, no Arte Sesc.",
+   "id": "f-919142e92e",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Thais Fraga (vocals and percussion) and Ricardo Mac Cord's trio play Carnival classics in the Música no Museu series, at Arte Sesc.",
+   "sinopse_es": "Thais Fraga (voz y percusión) y el trío de Ricardo Mac Cord tocan los clásicos del carnaval en la serie Música no Museu, en el Arte Sesc.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-03",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Do outro lado do carnaval: quatro pianos",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-03",
+   "sinopse": "As pianistas Adriana Kellner, Cecília Guimarães, Fernanda Cruz e Maria Helena de Andrade apresentam \"Do outro lado do carnaval\" na série Música no Museu, no CCBB.",
+   "id": "f-9744c84d2c",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Pianists Adriana Kellner, Cecília Guimarães, Fernanda Cruz and Maria Helena de Andrade present \"Do outro lado do carnaval\" in the Música no Museu series, at CCBB.",
+   "sinopse_es": "Las pianistas Adriana Kellner, Cecília Guimarães, Fernanda Cruz y Maria Helena de Andrade presentan \"Do outro lado do carnaval\" en la serie Música no Museu, en el CCBB.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-02-04",
      "hora": "19:30"
     }
@@ -16939,6 +17224,77 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-02-12",
+     "hora": "22:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-12",
+   "sinopse": "A Orquestra Petrobras Sinfônica, regida por Felipe Prazeres, e o Monobloco fazem um baile sinfônico de carnaval na Fundição Progresso.",
+   "id": "f-c9d365f0fe",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Orquestra Petrobras Sinfônica, conducted by Felipe Prazeres, and Monobloco host a symphonic Carnival ball at Fundição Progresso.",
+   "sinopse_es": "La Orquestra Petrobras Sinfônica, dirigida por Felipe Prazeres, y Monobloco hacen un baile sinfónico de carnaval en la Fundição Progresso.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Bruno Procopio no Fima",
+   "areas": [
+    "Música"
+   ],
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-16",
+   "sinopse": "O cravista e regente Bruno Procopio se apresenta no Theatro Municipal pelo Fima, Festival Interativo de Música e Arquitetura.",
+   "id": "f-f5503a18ad",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Harpsichordist and conductor Bruno Procopio performs at Theatro Municipal for Fima, Festival Interativo de Música e Arquitetura.",
+   "sinopse_es": "El clavecinista y director Bruno Procopio se presenta en el Theatro Municipal por el Fima, Festival Interativo de Música e Arquitetura.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-02-16",
      "hora": "21:00"
     }
@@ -16968,6 +17324,41 @@
    "sinopse_en": "American singer, songwriter and surfer Jack Johnson brings the tour of the documentary SURFILMUSIC, with new songs, archive recordings and classics such as 'Banana Pancakes' and 'Better Together'. Opening act: Donavon Frankenreiter & G. Love.",
    "sinopse_es": "El cantante, compositor y surfista estadounidense Jack Johnson trae la gira del documental SURFILMUSIC, con canciones nuevas, grabaciones de archivo y clásicos como 'Banana Pancakes' y 'Better Together'. Abren Donavon Frankenreiter & G. Love.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-17",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Leandro Turano, piano",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-17",
+   "sinopse": "O pianista Leandro Turano toca clássicos brasileiros na série Música no Museu, no CCBB.",
+   "id": "f-49eb177889",
+   "entrou_em": "2026-12-23",
+   "sinopse_en": "Pianist Leandro Turano plays Brazilian classics in the Música no Museu series, at CCBB.",
+   "sinopse_es": "El pianista Leandro Turano toca clásicos brasileños en la serie Música no Museu, en el CCBB.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {

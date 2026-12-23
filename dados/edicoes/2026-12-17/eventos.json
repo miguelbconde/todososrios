@@ -13310,6 +13310,39 @@
    "sessoes": [
     {
      "data": "2027-01-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Série Música no Museu (30 anos), concertos de verão. Fonte oficial do espaço não lida nesta rodada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Orquestra Capirando: Alma Carioca de Violas",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espaço Cultural Arte Sesc",
+   "endereco": "Rua Marquês de Abrantes, 99",
+   "bairro": "Flamengo",
+   "regiao": "Zona Sul",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-01-19",
+   "trecho_fonte": "2027-01-19 18:00 | Orquestra Capirando Alma Carioca de Violas | Espaço Cultural Arte Sesc — Rua Marquês de Abrantes, 99 – Flamengo – Tel. (21) 4020-2101 – https://www.sescrio.org.br/unidades/arte-sesc/ | ingressos: Entrada franca. | https://www.concerto.com.br/roteiros/2027-01-19 | programa segundo a revista: Música no Museu 30 anos. Concertos de verão. Jovens talentos. Homenagem a São Sebastião, Padroeiro do Rio de Janeiro. Henrique Bona – regente. Programa: clássicos brasileiros.",
+   "sinopse": "Na série Música no Museu, a Orquestra Capirando, regida por Henrique Bona, toca clássicos brasileiros em homenagem a São Sebastião, padroeiro do Rio.",
+   "id": "f-79685af7b6",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
      "hora": "22:00"
     }
    ],
@@ -13337,6 +13370,39 @@
    "trecho_fonte": "2027-01-19 22:00 até 2027-01-19 22:00 | Pablo | Espaço Hall | Show | de R$ 60,00 a R$ 6.000,00 (o menor pode ser meia) | classificação: 18 Anos || Abertura da casa: 22h00 Show previsto para: 01h00 || Terça, dia 19 de janeiro, véspera de feriado, quem retorna ao Espaço Hall é o cantor Pablo, a partir das 22h, em única apresentação. || Ele é o criador do “Arrocha”.",
    "id": "f-8f0838eb43",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Série Música no Museu (30 anos), concertos de verão. Sala de 155 lugares.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Grupo Sons de Madeira: clássicos do choro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-01-20",
+   "trecho_fonte": "2027-01-20 12:30 | Grupo Sons de Madeira | Centro Cultural Banco do Brasil (155 lugares) — Rua Primeiro de Março, 66 – Centro – Tel. (21) 3808-2020 - – https://ccbb.com.br/rio-de-janeiro/ | ingressos: Entrada franca. | https://www.concerto.com.br/roteiros/2027-01-20 | programa segundo a revista: Música no Museu 30 anos. Concertos de verão. Jovens talentos. Braulio Pereira – cavaquinho, Geyzi Moreira – clarinete, Adiron Mauro – fagote, Diogo 7 cordas – violão e Luiz Paulo – percussão. Programa: clássicos do chorinho.",
+   "sinopse": "O Grupo Sons de Madeira, com cavaquinho, clarinete, fagote, violão de sete cordas e percussão, toca clássicos do choro na série Música no Museu, no CCBB.",
+   "id": "f-fc37f2a734",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -13818,6 +13884,39 @@
    "sessoes": [
     {
      "data": "2027-01-22",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 50 a R$ 100 (na Uhuu; o menor pode ser meia)",
+   "preco_min": 50,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Abertura da casa uma hora antes; não é permitida a entrada depois do início.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Andru Donalds",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Bangu Shopping",
+   "endereco": "Rua da Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "fonte": "Uhuu (extração do Todos os Rios)",
+   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/show-andru-donalds-17339",
+   "trecho_fonte": "2027-01-22 20:00 até 2027-01-22 20:00 | Show Andru Donalds | Teatro Bangu Shopping | Show | de R$ 50,00 a R$ 100,00 (o menor pode ser meia) | classificação: Livre | https://uhuu.com/evento/rj/rio-de-janeiro/show-andru-donalds-17339 | texto da página: Abertura da casa : 01h00 antes do início da sessão. Não é permitida a entrada após o início do espetáculo. Andru Donalds, sucesso internacional dos anos 90, se apresenta no Teatro Bangu Shopping em janeiro Cantor jamaicano traz sua turnê de verão à Zona Oeste do Rio, com grandes sucessos que marcaram gerações e embalaram novelas brasileiras O Teat",
+   "sinopse": "O cantor jamaicano Andru Donalds, de sucesso nos anos 90, traz sua turnê de verão ao Teatro Bangu Shopping.",
+   "id": "f-e32ef8d60f",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-22",
      "hora": "20:30"
     }
    ],
@@ -14136,6 +14235,39 @@
    "trecho_fonte": "Os eventos são gratuitos e antecipam a atmosfera dos desfiles oficiais [...] 23 de janeiro – sábado A partir das 17h30: Golfinhos do Rio de Janeiro, Ainda Existem Crianças na Vila Kennedy e Corações Unidos do CIEP A partir das 20h : União de Maricá, Beija-Flor de Nilópolis e Paraíso do Tuiuti",
    "id": "f-8835cafff9",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "A revista pede para confirmar o horário no site da orquestra (não lido nesta rodada). Ponto exato da praia não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na praia de Ipanema",
+   "areas": [
+    "Música"
+   ],
+   "local": "Praia de Ipanema",
+   "endereco": "Praia de Ipanema",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-01-23",
+   "trecho_fonte": "2027-01-23 18:00 | Orquestra Petrobras Sinfônica | Praia de Ipanema | ingressos: Entrada franca. | https://www.concerto.com.br/roteiros/2027-01-23 | programa segundo a revista: Festival Rio Bossa Nossa. Homenagem ao centenário de Tom Jobim. Felipe Prazeres – regente. Participação: Seu Jorge e Daniel Jobim – cantores. Favor confirmar horário em: https://petrobrasinfonica.com.br/.",
+   "sinopse": "No Festival Rio Bossa Nossa, a Orquestra Petrobras Sinfônica, regida por Felipe Prazeres, homenageia o centenário de Tom Jobim na praia de Ipanema, com Seu Jorge e Daniel Jobim.",
+   "id": "f-2d9b647108",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -14865,6 +14997,39 @@
    "trecho_fonte": "2027-01-26 20:00 até 2027-01-26 20:00 | Almoço de Domingo | Teatro Claro MAIS RJ | Comédia | de R$ 50,00 a R$ 140,00 (o menor pode ser meia) | classificação: 12 Anos | https://uhuu.com/evento/rj/rio-de-janeiro/almoco-de-domingo-17284 | texto da página: Quem fala que família é tudo igual, está mentindo. Nesta comédia, Donna e Igna apesar de irmãs são pessoas completamente diferentes. Elas nunca convivem e quando se encontram é sempre uma briga. Agora são obrigadas a se reencontrarem após saberem do falecimento da avó. Já sabem o que esperar desses encontro marcado mas não existe alternativa. Ao desenrolar do enredo nós vamos descobrindo a história de cada uma e percebendo que apesar das duas irmãs acreditarem que se conhecem profundamente, descobrem que ainda têm muito a aprender uma sobre a outra. Com muito humor e ironia, essa peça leva para os palcos o universal tema da família. Das re",
    "id": "f-c2408cbecc",
    "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Série Música no Museu (30 anos), concertos de verão.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Alda Leonor, piano",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-01-27",
+   "trecho_fonte": "2027-01-27 12:30 | Alda Leonor – piano | Centro Cultural Banco do Brasil (155 lugares) — Rua Primeiro de Março, 66 – Centro – Tel. (21) 3808-2020 - – https://ccbb.com.br/rio-de-janeiro/ | ingressos: Entrada franca. | https://www.concerto.com.br/roteiros/2027-01-27 | programa segundo a revista: Música no Museu 30 anos. Concertos de verão. Jovens talentos. Programa: clássicos brasileiros.",
+   "sinopse": "A pianista Alda Leonor toca clássicos brasileiros na série Música no Museu, no CCBB.",
+   "id": "f-ffdd05a4d0",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -15641,6 +15806,44 @@
    "sessoes": [
     {
      "data": "2027-01-30",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "De R$ 25 a R$ 220",
+   "preco_min": 25,
+   "preco_max": 220,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda pelo Bileto (a listagem só traz a sessão das 16h); a segunda sessão, às 19h30, e o programa vêm da Revista CONCERTO. A faixa de preço mistura meia e inteira; sala não definida (a revista cita Grande Sala e Teatro de Câmara).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ópera do Sertão",
+   "areas": [
+    "Música",
+    "Teatro"
+   ],
+   "local": "Cidade das Artes",
+   "endereco": "Av. das Américas, 5.300",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131325",
+   "trecho_fonte": "2027-01-30 16:00 | Ópera do Sertão | Cidade das Artes Grande Sala (1238 lugares) e Teatro de Câmara (439 lugares) — Av. das Américas, 5300 – Barra da Tijuca – Tel. (21) 3325-0102. Ingressos: Tel. (21) 4003-2051 – https://www.sympla.com.br/ - http://cidadedasartes.rio.rj.gov.br/. | ingressos: R$ 25 a R$ 220. Vendas: https://bileto.sympla.com.br/event/131325/d/434886. | https://www.concerto.com.br/roteiros/2027-01-30 | programa segundo a revista: Thiago Arancam - tenor e idealização. Rodrigo Soalheiro - dramaturgia. José Mauro Brant - direção de concepção cênica. Rafael Waisman - direção musical e arranjos. Larissa Lopes - direção geral. Participação: Corpo de baile. Programa: canções Disparada, Menino da porteira, Asa branca, Romaria, Tocando em frente, Evidências e Luar do sertão, entre outras. Jeferson Rocha - produção executiva. Grand’Arte Produções / LOPALCO Soluções / Produzzi - prod || 2027-01-30 16:00 até 2027-01-30 16:00 | ÓPERA DO SERTÃO | Cidade das Artes, Av. das Américas, 5300 - Barra da Tijuca, Rio de Janeiro, 5300 | organizador:  | https://bileto.sympla.com.br/event/131325 | a partir de R$ 25,00 | página do Bileto: ingressos de R$ 25,00 a R$ 220,00",
+   "sinopse": "Idealizado pelo tenor Thiago Arancam, o espetáculo com corpo de baile canta \"Disparada\", \"Asa Branca\", \"Romaria\", \"Evidências\" e \"Luar do Sertão\", entre outras, na Cidade das Artes.",
+   "id": "f-7f6ca57f3a",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
      "hora": "17:30"
     }
    ],
@@ -15943,6 +16146,72 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-02-02",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Série Música no Museu (30 anos), concertos de verão.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espaço Cultural Arte Sesc",
+   "endereco": "Rua Marquês de Abrantes, 99",
+   "bairro": "Flamengo",
+   "regiao": "Zona Sul",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-02",
+   "trecho_fonte": "2027-02-02 18:00 | Thais Fraga – voz e percussão e Trio Ricardo Mac Cord – piano e Jimmy Santa Cruz – baixo e Victor Bertrami – percussão | Espaço Cultural Arte Sesc — Rua Marquês de Abrantes, 99 – Flamengo – Tel. (21) 4020-2101 – https://www.sescrio.org.br/unidades/arte-sesc/ | ingressos: Entrada franca. | https://www.concerto.com.br/roteiros/2027-02-02 | programa segundo a revista: Música no Museu 30 anos. Concertos de verão. Os clássicos do carnaval eos clássicos no carnaval. Programa: Os clássicos do carnaval.",
+   "sinopse": "Thais Fraga (voz e percussão) e o trio de Ricardo Mac Cord tocam os clássicos do carnaval na série Música no Museu, no Arte Sesc.",
+   "id": "f-919142e92e",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-03",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Série Música no Museu (30 anos), concertos de verão.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Do outro lado do carnaval: quatro pianos",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-03",
+   "trecho_fonte": "2027-02-03 12:30 | Adriana Kellner, Cecília Guimarães, Fernanda Cruz e Maria Helena de Andrade – pianos | Centro Cultural Banco do Brasil (155 lugares) — Rua Primeiro de Março, 66 – Centro – Tel. (21) 3808-2020 - – https://ccbb.com.br/rio-de-janeiro/ | ingressos: Entrada franca. | https://www.concerto.com.br/roteiros/2027-02-03 | programa segundo a revista: Música no Museu 30 anos. Concertos de verão. Os clássicos do carnaval e os clássicos no carnaval. Maria Helena de Andrade – direção. Programa: Do outro lado do carnaval.",
+   "sinopse": "As pianistas Adriana Kellner, Cecília Guimarães, Fernanda Cruz e Maria Helena de Andrade apresentam \"Do outro lado do carnaval\" na série Música no Museu, no CCBB.",
+   "id": "f-9744c84d2c",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-02-04",
      "hora": "19:30"
     }
@@ -16047,6 +16316,73 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-02-12",
+     "hora": "22:30"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dia confirmado no site da Fundição (que não dá a hora); hora e programa da Revista CONCERTO. Preço não informado; a página de venda não foi lida.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Fundição Progresso",
+   "endereco": "Rua dos Arcos, 24",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-12",
+   "trecho_fonte": "2027-02-12 22:30 | Orquestra Petrobras Sinfônica e Monobloco | Fundição Progresso (5.000 lugares) — Rua dos Arcos, 24 - Lapa - Tel. (21) 2220-5070 - https://www.fundicaoprogresso.com.br/ | ingressos: não informado | https://www.concerto.com.br/roteiros/2027-02-12 | programa segundo a revista: Baile sinfônico de carnaval. Felipe Prazeres – regente. || MONOBLOCO & ORQUESTRA PETROBRAS SINFÔNICA_ 12 FEV",
+   "sinopse": "A Orquestra Petrobras Sinfônica, regida por Felipe Prazeres, e o Monobloco fazem um baile sinfônico de carnaval na Fundição Progresso.",
+   "id": "f-c9d365f0fe",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A revista pede para confirmar o horário; preço não informado (venda pela Fever do Theatro Municipal, não lida para esta data). Programa não informado.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Bruno Procopio no Fima",
+   "areas": [
+    "Música"
+   ],
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-16",
+   "trecho_fonte": "2027-02-16 20:00 | Bruno Procopio – regente e cravo | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: não informado | https://www.concerto.com.br/roteiros/2027-02-16 | programa segundo a revista: Fima – Festival Interativo de Música e Arquitetura. Favor confirmar horário.",
+   "sinopse": "O cravista e regente Bruno Procopio se apresenta no Theatro Municipal pelo Fima, Festival Interativo de Música e Arquitetura.",
+   "id": "f-f5503a18ad",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-02-16",
      "hora": "21:00"
     }
@@ -16075,6 +16411,39 @@
    "trecho_fonte": "Jack Johnson retorna ao Brasil para três performances: no Qualistage, no Rio de Janeiro, em 16 de fevereiro de 2027; com abertura de Donavon Frankenreiter & G. Love. [...] No repertório, clássicos como “Bubble Toes”, “Flake”, “Banana Pancakes”, “Better Together”, “Upside Down” e “Times Like These” || Riotur: Serviço Horário : 21h (abertura dos portões às 18h30; show de Donavon Frankenreiter & G. Love às 19h45) Local : Qualistage Endereço : Av. Ayrton Senna, 3.000 – Barra da Tijuca",
    "id": "f-6bf602a71e",
    "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-17",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Série Música no Museu (30 anos), concertos de verão.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Leandro Turano, piano",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-17",
+   "trecho_fonte": "2027-02-17 12:30 | Leandro Turano – piano | Centro Cultural Banco do Brasil (155 lugares) — Rua Primeiro de Março, 66 – Centro – Tel. (21) 3808-2020 - – https://ccbb.com.br/rio-de-janeiro/ | ingressos: Entrada franca. | https://www.concerto.com.br/roteiros/2027-02-17 | programa segundo a revista: Música no Museu 30 anos. Concertos de verão. Os clássicos do carnaval e os clássicos no carnaval. Programa: clássicos brasileiros.",
+   "sinopse": "O pianista Leandro Turano toca clássicos brasileiros na série Música no Museu, no CCBB.",
+   "id": "f-49eb177889",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
