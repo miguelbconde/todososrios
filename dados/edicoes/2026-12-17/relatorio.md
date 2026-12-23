@@ -251,10 +251,10 @@
 - **24/12**: Forró às quintas no TLT Bar
 - **25/12**: Pretinho da Serrinha no Jockey; Lapa do Meu Samba; O Quebra-Nozes – versão de Thiago Soares
 - **26/12**: Encontro de Natal: Zeca Pagodinho, Alcione e Jorge Aragão; Baile Charme do Viaduto de Madureira: último do ano; Temporada de Encontros e Memórias: Luiz Antonio Simas
-- **27/12**: Elba Ramalho e Geraldo Azevedo; Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz; O Quebra-Nozes
+- **27/12**: Elba Ramalho e Geraldo Azevedo; Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz; Forró de Domingo: Baile da Maisinha
 - **28/12**: Ivan Lins: 80 anos; Samba do Trabalhador com Moacyr Luz: último samba do ano; O Quebra-Nozes – versão de Thiago Soares
-- **29/12**: Marimbonde na Rua: festa da firma; Todo Mundo Canta Fundo no Quintal; Feyjão canta Jorge Aragão
-- **30/12**: Resenha Délcio Luiz; Samba do Velho Preto; O Xaxadinho no Severyna
+- **29/12**: Feyjão canta Jorge Aragão; Mar de Choro; Marimbonde na Rua: festa da firma
+- **30/12**: Festival de Verão do Rio: Alok – Rave the World; O Xaxadinho no Severyna; Samba do Velho Preto
 - **31/12**: Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove; Réveillon com o Baile Charme do Guto DJ; João Gomes
 - **01/01**: Abrindo Caminhos: Terreiro de Crioulo no Renascença; Forró da Praça; Festival de Verão do Rio: Festa RARO
 - **02/01**: Deixa Clarear, musical sobre Clara Nunes; Feijoada da Família Portelense; Abram Alas! Mangueira, Mocidade e puxadores do samba
@@ -300,7 +300,6 @@
 - **20/02**: Escafandristas
 
 Regras de curadoria:
-- ⚠️ 27/12 — Falta a seção da vez: Festas & Feiras
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)

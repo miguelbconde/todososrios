@@ -59,8 +59,8 @@
     "porque": "Arlindinho canta o repertório do pai, Arlindo Cruz, na quadra do Império Serrano."
    },
    {
-    "id": "f-e7300b7d46",
-    "porque": "Última chance de ver \"O Quebra-Nozes\" do Theatro Municipal nesta temporada."
+    "id": "f-134da21d4f",
+    "porque": "Domingo de forró no Catete, com ingresso a partir de R$ 20."
    }
   ],
   "2026-12-28": [
@@ -79,36 +79,30 @@
   ],
   "2026-12-29": [
    {
-    "id": "f-004b971e71",
-    "porque": "De graça, em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-137801d1b3",
-    "porque": "A preço popular, em Centro.",
-    "automatico": true
-   },
-   {
     "id": "f-309c14f52a",
-    "porque": "A preço popular, em Centro.",
-    "automatico": true
+    "porque": "O repertório de Jorge Aragão numa roda no Centro, a preço de bar."
+   },
+   {
+    "id": "f-35cd4b3c3d",
+    "porque": "Choro de graça, de frente para o mar da Glória."
+   },
+   {
+    "id": "f-004b971e71",
+    "porque": "Festa de fim de ano do Marimbonde no Beco da Cultura, com entrada franca."
    }
   ],
   "2026-12-30": [
    {
-    "id": "f-25c9de2d70",
-    "porque": "A preço popular, em Lapa.",
-    "automatico": true
-   },
-   {
-    "id": "f-595593c774",
-    "porque": "A preço popular, em Centro.",
-    "automatico": true
+    "id": "f-f0e8bb5026",
+    "porque": "Alok abre o Festival de Verão do Rio no Museu do Amanhã."
    },
    {
     "id": "f-a57e2fbc16",
-    "porque": "De graça, em Laranjeiras.",
-    "automatico": true
+    "porque": "Forró com entrada franca em Laranjeiras."
+   },
+   {
+    "id": "f-595593c774",
+    "porque": "Roda de samba na véspera da véspera do réveillon, na Casa Savana."
    }
   ],
   "2026-12-31": [
@@ -778,8 +772,6 @@
   }
  ],
  "automaticos": [
-  "2026-12-29",
-  "2026-12-30",
   "2026-12-31",
   "2027-01-01",
   "2027-01-02",

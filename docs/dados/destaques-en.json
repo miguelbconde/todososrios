@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T10:54-03:00",
+ "atualizado_em": "2026-12-23T10:55-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -162,17 +162,18 @@
   },
   {
    "data": "2026-12-27",
-   "hora": "17:00",
-   "titulo": "O Quebra-Nozes",
-   "local": "Theatro Municipal do Rio de Janeiro",
-   "bairro": "Centro (Cinelândia)",
-   "porque": "Last chance to see the Theatro Municipal's \"O Quebra-Nozes\" this season.",
+   "hora": "18:00",
+   "titulo": "Forró de Domingo: Baile da Maisinha",
+   "local": "Glorioso Cultural Bar",
+   "bairro": "Catete",
+   "porque": "Sunday forró in Catete, with tickets from R$ 20.",
    "gratis": false,
    "na_rua": false,
    "areas": [
-    "Teatro"
+    "Música",
+    "Festas & Feiras"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-e7300b7d46&dia=2026-12-27"
+   "pagina": "https://todososrios.com.br/en/#evento=f-134da21d4f&dia=2026-12-27"
   },
   {
    "data": "2026-12-27",
@@ -232,25 +233,11 @@
   },
   {
    "data": "2026-12-29",
-   "hora": "17:00",
-   "titulo": "Todo Mundo Canta Fundo no Quintal",
-   "local": "Quintal da Clementina",
-   "bairro": "Centro",
-   "porque": "Low-priced, in Centro.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-137801d1b3&dia=2026-12-29"
-  },
-  {
-   "data": "2026-12-29",
    "hora": "18:00",
    "titulo": "Feyjão canta Jorge Aragão",
    "local": "Casa Savana",
    "bairro": "Centro",
-   "porque": "Low-priced, in Centro.",
+   "porque": "Jorge Aragão's songs in a samba circle downtown, at bar prices.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -260,11 +247,25 @@
   },
   {
    "data": "2026-12-29",
+   "hora": "19:00",
+   "titulo": "Mar de Choro",
+   "local": "Labuta Mar",
+   "bairro": "Glória",
+   "porque": "Free choro, facing the sea in Glória.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-35cd4b3c3d&dia=2026-12-29"
+  },
+  {
+   "data": "2026-12-29",
    "hora": "19:30",
    "titulo": "Marimbonde na Rua: festa da firma",
    "local": "Beco da Cultura RJ",
    "bairro": "Centro",
-   "porque": "Free, in Centro.",
+   "porque": "Marimbonde's year-end party at Beco da Cultura, with free admission.",
    "gratis": true,
    "na_rua": false,
    "areas": [
@@ -279,7 +280,7 @@
    "titulo": "Samba do Velho Preto",
    "local": "Casa Savana",
    "bairro": "Centro",
-   "porque": "Low-priced, in Centro.",
+   "porque": "A samba circle two days before New Year's Eve, at Casa Savana.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -289,31 +290,31 @@
   },
   {
    "data": "2026-12-30",
-   "hora": "18:00",
-   "titulo": "Resenha Délcio Luiz",
-   "local": "Beco do Rato",
-   "bairro": "Lapa",
-   "porque": "Low-priced, in Lapa.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-25c9de2d70&dia=2026-12-30"
-  },
-  {
-   "data": "2026-12-30",
    "hora": "19:30",
    "titulo": "O Xaxadinho no Severyna",
    "local": "Severyna",
    "bairro": "Laranjeiras",
-   "porque": "Free, in Laranjeiras.",
+   "porque": "Forró with free admission in Laranjeiras.",
    "gratis": true,
    "na_rua": false,
    "areas": [
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-a57e2fbc16&dia=2026-12-30"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "21:00",
+   "titulo": "Festival de Verão do Rio: Alok – Rave the World",
+   "local": "Museu do Amanhã",
+   "bairro": "Centro",
+   "porque": "Alok opens the Festival de Verão do Rio at Museu do Amanhã.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-f0e8bb5026&dia=2026-12-30"
   },
   {
    "data": "2026-12-31",
