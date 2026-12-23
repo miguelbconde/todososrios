@@ -9601,6 +9601,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-05",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35,
+   "preco_max": 35,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; 1º show com Mar Cesar às 19h). Classificação deixada em branco, como nas fichas anteriores da casa.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Fernando Jovem com Samba Trombonado",
+   "areas": [
+    "Música"
+   ],
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Fernando Jovem e o Samba Trombonado no Carioca da Gema, na Lapa, com Mar Cesar na abertura.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/fernando-jovem-05012027",
+   "trecho_fonte": "- Fernando Jovem 05/01/2027 | início 2027-01-05T18:30:00.000-03:00 | fim 2027-01-06T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Mar Cesar 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de aniversário e reservas entrar em contato por WhatsApp (21) 98556-0834 Classificação etária: 18 anos. Menores entram acompanhados dos pais ou responsáveis legais. || Fernando Jovem com Samba Trombonado ter., 05 de jan.",
+   "id": "f-154540eb84",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-09",
      "hora": "15:00"
     },
@@ -11683,6 +11716,39 @@
    "trecho_fonte": "- Maldito Coração | início 2026-11-18T17:00:00-03:00 | fim 2026-11-26T17:00:00-03:00 | Teatro das Artes | preço 0 | https://teatrodasartes.com.br/eventos/maldito-coracao-novembro-2026/ | ingressos.divertix Sinopse MALDITO CORAÇÃO (me alegra que tu sofras)O que acontece no nosso cérebro quando nos apaixonamos?Até onde a ciência consegue explicar o amor?Nesta comédia dramática, uma palestrante sofre lapsos de memória durante uma apresentação e acaba revelando os bastidores de u || [página do evento] Horário || 20h",
    "id": "f-2239414732",
    "entrou_em": "2026-11-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Elenco e formato (show ou musical) não informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Gonzaguinha: O Eterno Aprendiz",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo \"Gonzaguinha: O Eterno Aprendiz\" no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/84635",
+   "trecho_fonte": "2027-01-03 20:00 até 2027-01-03 20:00 | Gonzaguinha: O Eterno Aprendiz. | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/84635 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-22a835e032",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": {
@@ -15730,6 +15796,39 @@
    "trecho_fonte": "2026-11-22 18:00 até 2027-02-27 20:00 | Candlelight: The Beatles | Museu do Amanhã, Praça Mauá, 1 - Centro, Rio de Janeiro, 20081-240 | a partir de R$ 51.2 | datas: 2026-11-22 18:00; 2027-02-27 20:00 || redescubra o melhor dos Beatles! Este evento é um concerto tributo.",
    "id": "f-3a162e4192",
    "entrou_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "17:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas. Organização: Rede Arena de Hotéis.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Viva a Música Brasileira no Viva Leme",
+   "areas": [
+    "Música"
+   ],
+   "local": "Arena Leme Hotel",
+   "endereco": "Avenida Atlântica, 324",
+   "bairro": "Leme",
+   "regiao": "Zona Sul",
+   "sinopse": "Fim de tarde de MPB no Arena Leme Hotel, no Leme, com entrada franca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/viva-a-musica-brasileira-viva-leme",
+   "trecho_fonte": "2026-12-27 17:30 | Viva a Música Brasileira - Viva Leme | Arena Leme Hotel · Leme | MPB | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/viva-a-musica-brasileira-viva-leme | endereço: Avenida Atlântica, 324 | organizador: Rede Arena de Hotéis",
+   "id": "f-3b22599153",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -20803,6 +20902,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19,
+   "preco_max": 19,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Arrasta-pé Latino com Candombaile",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Casa da Glória",
+   "endereco": "Ladeira da Glória, 98",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró e ritmos latinos com o Candombaile, na temporada de verão da Casa da Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/arrasta-pe-latino-com-candombaile-verao-na-casa-da-gloria",
+   "trecho_fonte": "2027-01-07 19:00 | Arrasta-pé Latino com Candombaile | Verão na Casa da Glória | Casa da Glória · Glória | Forró, Latina | a partir de R$ 19 | https://tasendo.com.br/rio-de-janeiro/festas/arrasta-pe-latino-com-candombaile-verao-na-casa-da-gloria | endereço: Ladeira da Glória, 98 | organizador: CASA DA GLÓRIA",
+   "id": "f-5c61a0e5f6",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-06",
      "hora": "19:00"
     }
@@ -21602,6 +21735,39 @@
    "trecho_fonte": "2026-12-23 21:00 | Texas Scream | Coordenadas Bar · Botafogo | Pop, Rock | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/texas-scream | endereço: Rua da Passagem, 19 | organizador: Coordenadas Bar",
    "id": "f-61f1f2cb37",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Altay Veloso: Raízes de Resistência",
+   "areas": [
+    "Música"
+   ],
+   "local": "Manouche",
+   "endereco": "Rua Jardim Botânico, 983",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Altay Veloso apresenta o show \"Raízes de Resistência\" no Manouche, no Jardim Botânico.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/130738",
+   "trecho_fonte": "2027-01-08 21:00 até 2027-01-08 21:00 | Altay Veloso apresenta: \"Raízes de resistência\" | Manouche, R. Jardim Botânico,983 | organizador:  | https://bileto.sympla.com.br/event/130738 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-61f5bc6111",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -24613,6 +24779,39 @@
    "entrou_em": "2026-11-25"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sambogira na Casa Savana com Tião Casemiro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Sambogira recebe Tião Casemiro na segunda-feira de samba da Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambogira-na-casa-savana-comvida-tiao-casemiro-segunda-feira-das-almas",
+   "trecho_fonte": "2027-01-04 19:00 | Sambogira na Casa Savana: Comvida Tião Casemiro - Segunda-Feira das Almas! | Casa Savana · Centro | Samba | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/sambogira-na-casa-savana-comvida-tiao-casemiro-segunda-feira-das-almas | endereço: Rua Camerino, 162 | organizador: DIOGO CALIANO",
+   "id": "f-7738e3c2ff",
+   "entrou_em": "2026-12-23"
+  },
+  {
    "cartaz": {
     "inicio": "2026-12-08",
     "fim": "2027-02-13",
@@ -25972,6 +26171,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "De R$ 60 a R$ 140 (no Bileto)",
+   "preco_min": 60,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Moyseis Marques canta Luiz Carlos da Vila",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Rival Petrobras",
+   "endereco": "Rua Álvaro Alvim, 33, subsolo",
+   "bairro": "Cinelândia",
+   "regiao": "Centro",
+   "sinopse": "Moyseis Marques canta o repertório de Luiz Carlos da Vila no Teatro Rival, na Cinelândia.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131310",
+   "trecho_fonte": "2027-01-09 19:30 até 2027-01-09 19:30 | MOYSEIS MARQUES CANTA LUIZ CARLOS DA VILA | TEATRO RIVAL PETROBRAS, Rua Álvaro Alvim ,33 - Subsolo | organizador:  | https://bileto.sympla.com.br/event/131310 | a partir de R$ 60,00 | página do Bileto: ingressos de R$ 60,00 a R$ 140,00",
+   "id": "f-806bb9537b",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-08",
      "hora": "19:30"
     }
@@ -27299,6 +27531,39 @@
    "trecho_fonte": "2027-01-09 20:00 | Violeta de outono no circo voador | Circo Voador · Lapa | Rock | a partir de R$ 80 | https://tasendo.com.br/rio-de-janeiro/festas/violeta-de-outono-no-circo-voador | endereço: Rua dos Arcos, s/n | organizador: ? | atrações: Violeta de Outono",
    "id": "f-8847506f1b",
    "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Feijoada e Samba no Espetto Lounge",
+   "areas": [
+    "Música"
+   ],
+   "local": "Espetto Carioca Lounge",
+   "endereco": "Estrada Intendente Magalhães, 610",
+   "bairro": "Vila Valqueire",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Tarde de feijoada com samba e pagode no Espetto Carioca Lounge, em Vila Valqueire.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijoada-e-samba-no-espetto-lounge-valqueire-27-12-2026",
+   "trecho_fonte": "2026-12-27 13:00 | Feijoada e Samba no Espetto Lounge Valqueire - 27/12/2026 | Espetto Carioca Lounge · Vila Valqueire | Samba, Pagode | a partir de R$ 10 | https://tasendo.com.br/rio-de-janeiro/festas/feijoada-e-samba-no-espetto-lounge-valqueire-27-12-2026 | endereço: Estrada Intendente Magalhães, 610 | organizador: FB EVENTOS",
+   "id": "f-88b4b546e3",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -29706,6 +29971,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-04",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35,
+   "preco_max": 35,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; 1º show com Paulo Ney às 19h). Mesas com preço R$ 0 na página: ficou só a pista. Classificação: 18 anos, menores com os pais; deixada em branco, como nas fichas anteriores da casa.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Augusto Martins no Carioca da Gema",
+   "areas": [
+    "Música"
+   ],
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de Augusto Martins no Carioca da Gema, na Lapa, com Paulo Ney na abertura.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/augusto-martins-04012027",
+   "trecho_fonte": "- Augusto Martins 04/01/2027 | início 2027-01-04T18:30:00.000-03:00 | fim 2027-01-05T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Paulo Ney 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de aniversário e reservas entrar em contato por WhatsApp (21) 98556-0834 Classificação etária: 18 anos. Menores entram acompanhados dos pais ou responsáveis legais.",
+   "id": "f-93d8bd6ca2",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-01",
      "hora": "18:00"
     }
@@ -29975,6 +30273,39 @@
    "trecho_fonte": "datas citadas: 2027-01-16 | BK’ no Maracanã | serviço segundo a Riotur: Serviço Horário : 19h30 Local: Estádio do Maracanã Endereço: Av. Presidente Castelo Branco, Portão 3 – Maracanã",
    "id": "f-956a5ceb9f",
    "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 45 a R$ 100 (no Bileto)",
+   "preco_min": 45,
+   "preco_max": 100,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Teatro municipal (órgão público). Artistas não informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Ondina, sobre o mar e outras bossas",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Municipal Café Pequeno",
+   "endereco": "Av. Ataulfo de Paiva, 269",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo \"Ondina, sobre o mar e outras bossas\" no Teatro Municipal Café Pequeno, no Leblon.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131829",
+   "trecho_fonte": "2027-01-06 20:00 até 2027-01-06 20:00 | \"Ondina, sobre o mar e outras bossas\" | Teatro Municipal Café Pequeno, Av. Ataulfo de Paiva, 269 | organizador:  | https://bileto.sympla.com.br/event/131829 | a partir de R$ 45,00 | página do Bileto: ingressos de R$ 45,00 a R$ 100,00",
+   "id": "f-95acc1be60",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -33187,6 +33518,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-30",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Endereço do Terrasse repetido da ficha do Sambay de 27/12.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sambay: pré-réveillon",
+   "areas": [
+    "Música"
+   ],
+   "local": "Terrasse",
+   "endereco": "Avenida Almirante Silvio de Noronha, 300",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Edição de pré-réveillon do Sambay, noite de samba no Terrasse, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambay-pre-reveillon-30-12",
+   "trecho_fonte": "2026-12-30 22:00 | Sambay - Pré Réveillon 30/12 | Terrasse · Centro | Samba, LGBT friendly | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/sambay-pre-reveillon-30-12",
+   "id": "f-a9b2930f53",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-22",
      "hora": "19:00"
     }
@@ -34490,6 +34854,39 @@
    "id": "f-b29d9de2c6",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 80 a R$ 160 (no Bileto)",
+   "preco_min": 80,
+   "preco_max": 160,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Inimigos do Rei",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show do Inimigos do Rei no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128467",
+   "trecho_fonte": "2027-01-08 20:00 até 2027-01-08 20:00 | Inimigos do Rei | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/128467 | a partir de R$ 80,00 | página do Bileto: ingressos de R$ 80,00 a R$ 160,00",
+   "id": "f-b303fce315",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -36324,6 +36721,39 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/meu-coracao-e-samba-26-12-sabado",
    "trecho_fonte": "2026-12-26 21:00 | MEU CORAÇÃO É SAMBA - 26/12 (sábado) | Caza Lagoa · Lagoa | Samba | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/meu-coracao-e-samba-26-12-sabado | endereço: Avenida Borges de Medeiros, 1518 | organizador: Caza Lagoa",
    "id": "f-bdc85df65d",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Preço e atrações não informados.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Domingueira de Improviso",
+   "areas": [
+    "Música"
+   ],
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Domingo de samba e pagode no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/domingueira-de-improviso-27-12-26",
+   "trecho_fonte": "2026-12-27 19:00 | Domingueira de Improviso - 27/12/26 | Improviso Lounge Bar · Lapa | Samba, Pagode | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/domingueira-de-improviso-27-12-26 | endereço: Avenida Mem de Sá, 80 | organizador: Improviso Lounge Bar",
+   "id": "f-be10cb003c",
    "entrou_em": "2026-12-23"
   },
   {
@@ -41047,6 +41477,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Sambay de janeiro",
+   "areas": [
+    "Música"
+   ],
+   "local": "Terrasse",
+   "endereco": "Avenida Almirante Silvio de Noronha, 300",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Sambay de 3 de janeiro, noite de samba no Terrasse, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambay-03-01",
+   "trecho_fonte": "2027-01-03 19:00 | Sambay 03/01 | Terrasse · Centro | Samba | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/sambay-03-01 | endereço: Avenida Almirante Silvio de Noronha, 300 | organizador: ?",
+   "id": "f-d7e96ee0ce",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-02",
      "hora": "20:00"
     }
@@ -41420,6 +41883,40 @@
    "trecho_fonte": "29 / nov || YUMI PARK || 20:00 (DOM | Little Club || R$ 80,00 || 06 / dez || YUMI PARK || 20:00 (DOM) | Little Club || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
    "id": "f-d99098b0b7",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66 (na Sympla)",
+   "preco_min": 66,
+   "preco_max": 66,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda oficial na Sympla, organizador Mangueira. Gêneros do Tá Sendo; atrações não informadas.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "1º Grito de Carnaval da Mangueira",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "G.R.E.S. Estação Primeira de Mangueira",
+   "endereco": "Rua Visconde de Niterói, 1072",
+   "bairro": "Mangueira",
+   "regiao": "Zona Norte",
+   "sinopse": "A Mangueira abre o ano de Carnaval com o primeiro grito na sua quadra, com samba e pagode.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/1-grito-de-carnaval-mangueira/3685974",
+   "trecho_fonte": "2027-01-02 22:00 até 2027-01-03 04:30 | 1° Grito de Carnaval Mangueira | R. Visc. de Niterói, 1072, Rua Visconde de Niterói, 1072 Mangueira | organizador: Mangueira | https://www.sympla.com.br/evento/1-grito-de-carnaval-mangueira/3685974 | a partir de R$ 66,00 || 2027-01-02 22:00 | 1° Grito de Carnaval Mangueira | G.R.E.S. Estação Primeira de Mangueira · Mangueira | Samba, Pagode | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/1-grito-de-carnaval-mangueira | endereço: Rua Visconde de Niterói, 1072 | organizador: Mangueira",
+   "id": "f-d999f26f10",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -41939,6 +42436,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Flow no Samba",
+   "areas": [
+    "Música"
+   ],
+   "local": "Flow Botafogo",
+   "endereco": "Avenida Lauro Sodré, 150, loja E",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Tarde de samba e pagode no Flow, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/flow-no-samba",
+   "trecho_fonte": "2026-12-27 14:00 | Flow no Samba | Flow Botafogo · Botafogo | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/flow-no-samba | endereço: Avenida Lauro Sodré, 150 - Loja E | organizador: Tayná Carvalho",
+   "id": "f-dcb4059323",
+   "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-05",
      "hora": "11:00"
     },
@@ -42290,6 +42820,39 @@
    "trecho_fonte": "2026-12-04 17:00 até 2026-12-04 21:00 | Abertura da exposição Você já escutou a terra?, com curadoria de Ailton Krenak e Karen Worcman | Casa Brasil, Rua Visconde de Itaboraí  | organizador: Domi Valansi",
    "id": "f-df79058627",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 29",
+   "preco_min": 29,
+   "preco_max": 29,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. O Tá Sendo lista Adilson da Vila como atração, e o título fala em Pedro Porto; os dois entram na sinopse.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Samba Colinda com Pedro Porto",
+   "areas": [
+    "Música"
+   ],
+   "local": "Boteco Colinda",
+   "endereco": "Avenida das Américas, 5000",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Samba de domingo no Boteco Colinda, na Barra, com feijoada opcional; o anúncio cita Pedro Porto e Adilson da Vila.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-colinda-27-12-com-pedro-porto-feijoada-opcional",
+   "trecho_fonte": "2026-12-27 13:00 | SAMBA COLINDA (27/12) com Pedro Porto + Feijoada (opcional) | Boteco Colinda · Barra da Tijuca | Samba, Pagode | a partir de R$ 29 | https://tasendo.com.br/rio-de-janeiro/festas/samba-colinda-27-12-com-pedro-porto-feijoada-opcional | endereço: Avenida das Américas, 5000 | organizador: Boteco Colinda | atrações: Adilson da Vila",
+   "id": "f-df84103666",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -42986,6 +43549,39 @@
    "trecho_fonte": "2026-12-28 16:30 até 2026-12-28 16:30 | Moacyr Luz e Samba do Trabalhador - 28 de Dezembro - Ultimo samba do ano!!!! | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-28-de-dezembro-ultimo-samba-do-ano/3675975 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-e2ecc04e3c",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Mario Vitor e banda interpretam Paul McCartney",
+   "areas": [
+    "Música"
+   ],
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Mario Vitor e banda tocam o repertório de Paul McCartney no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/113116",
+   "trecho_fonte": "2027-01-02 20:30 até 2027-01-02 20:30 | Mario Vitor e banda interpretam Paul McCartney | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/113116 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-e2f503a537",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -44297,6 +44893,40 @@
    "trecho_fonte": "2026-12-17 18:30 até 2026-12-17 18:30 | Roda do Gallo 17.12 ÚLTIMA DO ANO | Restaurante Sobrenatural, Rua Almirante Alexandrino, 432, Largo Dos Guimarães, Santa Teresa | organizador: Restaurante Sobrenatural | https://www.sympla.com.br/evento/roda-do-gallo-17-12-ultima-do-ano/3680022 | a partir de R$ 23,99 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-eb7eac5a78",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda oficial na Sympla; o Tá Sendo diz GRÁTIS (pode haver área livre), vale o preço da Sympla. Gêneros do Tá Sendo. Não marcada como Na rua: as fontes não dizem se é ao ar livre.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Se Essa Rua Fosse Pop na Praça Tiradentes",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "local": "Praça Tiradentes",
+   "endereco": "Praça Tiradentes, 68",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Primeira edição do ano da festa Se Essa Rua Fosse Pop, com pagode e pop na Praça Tiradentes.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/1-se-essa-rua-fosse-pop-do-ano-praca-tiradentes/3688744",
+   "trecho_fonte": "2027-01-02 19:00 até 2027-01-03 03:00 | 1° SE ESSA RUA FOSSE POP DO ANO - PRAÇA TIRADENTES | PRAÇA TIRADENTES, Praça Tiradentes | organizador: CMC EVENTOS | https://www.sympla.com.br/evento/1-se-essa-rua-fosse-pop-do-ano-praca-tiradentes/3688744 | a partir de R$ 13,99 || 2027-01-02 19:00 | 1° Se Essa Rua Fosse Pop do Ano - Praça Tiradentes | Praça Tiradentes · Centro | Pagode, Pop | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/1-se-essa-rua-fosse-pop-do-ano-praca-tiradentes | endereço: Praça Tiradentes, 68 | organizador: CMC EVENTOS",
+   "id": "f-eb9e2e57c0",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
@@ -46488,6 +47118,39 @@
    "trecho_fonte": "2026-12-16 20:00 | Ensaio de rua da Vila Isabel - 16/12/26 | Boulevard 28 de Setembro · Vila Isabel | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/ensaio-de-rua-da-vila-isabel-16-12-26 | endereço: Boulevard 28 de Setembro | organizador: Unidos de Vila Isabel | atrações: Gamadinho",
    "id": "f-f9770acc34",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "De R$ 15 a R$ 30 (no Bileto)",
+   "preco_min": 15,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Equipamento municipal (órgão público).",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Tardes de Sábado: Nicolas de Souza Barros",
+   "areas": [
+    "Música"
+   ],
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "No Sarau da Av Rio, Nicolas de Souza Barros apresenta \"400 Anos de História e Sonoridade de Cordas Dedilhadas\", no Centro da Música Carioca, na Tijuca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131590",
+   "trecho_fonte": "2027-01-09 16:00 até 2027-01-09 16:00 | Tardes de Sábado - Sarau da Av Rio - Nicolas de Souza Barros: 400 Anos de História e Sonoridade de Cordas Dedilhadas | Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim,824 | organizador:  | https://bileto.sympla.com.br/event/131590 | a partir de R$ 15,00 | página do Bileto: ingressos de R$ 15,00 a R$ 30,00",
+   "id": "f-f994a581bd",
+   "entrou_em": "2026-12-23"
   },
   {
    "cartaz": null,
