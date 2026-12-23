@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-12-17",
-  "inicio": "2026-12-22",
-  "fim": "2027-02-20",
-  "titulo": "Programação de hoje até 20 de fevereiro de 2027"
+  "inicio": "2026-12-23",
+  "fim": "2027-02-21",
+  "titulo": "Programação de hoje até 21 de fevereiro de 2027"
  },
  "eventos": [
   {
@@ -607,38 +607,6 @@
    "trecho_fonte": "Palavras em Cena: O Cinema que Veio dos Livros Até 04/01/27 L Classificação Livre Qua a seg, 9h às 20h Biblioteca, 5º andar Entrada gratuita.",
    "nota_redacao": "Coletado no site em 15–17/11 e relido na ronda de 19/11: datas conferem.",
    "id": "2026-11-19-103",
-   "entrou_em": "2026-11-19"
-  },
-  {
-   "titulo": "Casa da Mônica",
-   "areas": [
-    "Infantil",
-    "Artes Visuais"
-   ],
-   "tipo": "cartaz",
-   "local": "Biblioteca Parque Estadual",
-   "endereco": "Av. Presidente Vargas, 1.261",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sessoes": [],
-   "cartaz": {
-    "inicio": "2026-10-28",
-    "fim": "2026-12-22",
-    "horario": "Segunda a sexta, 10h–17h (fecha nos feriados)"
-   },
-   "preco_texto": "Grátis (ingresso pela internet, liberado às segundas, 10h)",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Exposição interativa com cenários do Bairro do Limoeiro, como a casa da Mônica, a cozinha da Magali e o estúdio de Mauricio de Sousa. Os ingressos gratuitos são liberados toda segunda-feira, às 10h, pela internet.",
-   "fonte": "Site da Secretaria de Estado de Cultura (ronda de 19/11)",
-   "link": "https://cultura.rj.gov.br/biblioteca-parque-estadual-inaugura-exposicao-inspirada-no-universo-da-turma-da-monica/",
-   "trecho_fonte": "Serviço: Exposição Casa da Mônica Período: 28 de outubro a 22 de dezembro Dias de visitação: segunda a sexta-feira (exceto feriados), das 10h às 17h Retirada de ingressos: toda segunda-feira, às 10h, através da plataforma Sympla || Gratuita, a exposição fica disponível para visitação de segunda-feira a sexta-feira até o dia 22 de dezembro || Biblioteca Parque Estadual Av. Pres. Vargas, 1261 – Centro, Rio de Janeiro – RJ",
-   "nota_redacao": "Fecha no feriado de 20/11.",
-   "id": "2026-11-19-133",
    "entrou_em": "2026-11-19"
   },
   {
@@ -2185,584 +2153,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-22",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
-   "preco_min": 23.99,
-   "preco_max": 23.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Sympla dá início e fim às 17h: a hora pode ser a abertura. Gênero não informado. O Tá Sendo dá \"a partir de R$ 34\"; vale a Sympla.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Laura Canabrava e Mazuli: Pra curar o coração",
-   "local": "Beise Arte Bar",
-   "endereco": "Praia de Botafogo, 454",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Show de Laura Canabrava e Mazuli, \"Pra curar o coração\", no Beise Arte Bar, em Botafogo.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/laura-canabrava-e-mazuli-pra-curar-o-coracao/3682640",
-   "trecho_fonte": "2026-12-22 17:00 até 2026-12-22 17:00 | Laura Canabrava e Mazuli - Pra curar o coração | Beise Arte Bar, Praia de Botafogo, 454 Botafogo | organizador: Beise Arte Bar | https://www.sympla.com.br/evento/laura-canabrava-e-mazuli-pra-curar-o-coracao/3682640 | a partir de R$ 23,99",
-   "id": "f-7086ad5ec0",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "18:00"
-    },
-    {
-     "data": "2026-12-30",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
-   "preco_min": 33.99,
-   "preco_max": 33.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 30/12 na Sympla (página própria).",
-   "aviso": "",
-   "titulo": "Resenha Délcio Luiz",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco do Rato",
-   "endereco": "Rua Joaquim Silva, 11",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de samba com Délcio Luiz no Beco do Rato, na Lapa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080",
-   "trecho_fonte": "2026-12-22 18:00 até 2026-12-23 01:00 | Resenha Délcio Luiz no Beco do Rato 22/12 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla) || (ronda de 16/12) 2026-12-30 18:00 até 2026-12-31 01:00 | Resenha Délcio Luiz no Beco do Rato 30/12/2026 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-30-12-2026/3678092 | a partir de R$ 33,99",
-   "id": "f-25c9de2d70",
-   "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 19",
-   "preco_min": 19.0,
-   "preco_max": 19.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Reggae da Vitória",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Mara Club",
-   "endereco": "Rua do Lavradio, 190",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "MPB e reggae no Mara Club, na Lapa.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/reggae-da-vitoria",
-   "trecho_fonte": "2026-12-22 18:00 | Reggae da Vitória | Mara Club · Lapa | MPB, Reggae | a partir de R$ 19 | https://tasendo.com.br/rio-de-janeiro/festas/reggae-da-vitoria | endereço: Rua do Lavradio, 190 | organizador: Clécio Santos",
-   "id": "f-85464dfe91",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 40 (na Sympla)",
-   "preco_min": 40,
-   "preco_max": 40,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O Rio Show dá de R$ 40 (com uma lata de leite em pó) a R$ 100.",
-   "aviso": "",
-   "titulo": "Golden Boys: especial de Natal",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Vanucci",
-   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sinopse": "O grupo recebe convidados num show de Natal em benefício do Retiro dos Artistas.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/131270",
-   "trecho_fonte": "Rio Show (O Globo), 17/12/2026, transcrição dos fatos: M13|Música|Golden Boys (especial de Natal)|Teatro Vannucci, Shopping da Gávea|Ter 19h|De R$ 40 a R$ 100| || 2026-12-22 19:00 | Golden Boys | https://bileto.sympla.com.br/event/131270 | a partir de R$ 40,00",
-   "id": "f-1b235e7f98",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Mar de Choro",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Labuta Mar",
-   "endereco": "Rua do Russel, 450 - Loja B",
-   "bairro": "Glória",
-   "regiao": "Zona Sul",
-   "sinopse": "Samba e jazz/blues no Labuta Mar, na Glória.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26",
-   "trecho_fonte": "2026-12-22 19:00 | Mar de Choro - 22/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || (ronda de 16/12) 2026-12-29 19:00 | Mar de Choro - 29/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-29-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || 2027-01-05 19:00 | Mar de Choro - 05/01/27 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-05-01-27 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro",
-   "id": "f-35cd4b3c3d",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
-   "preco_min": 33.99,
-   "preco_max": 33.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Choro Batucada",
-   "local": "Glorioso Cultural Bar",
-   "endereco": "Rua do Catete, 97",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sinopse": "Choro Batucada no Glorioso Cultural Bar, no Catete.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/choro-batucada-22-12/3686105",
-   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 00:00 | Choro Batucada 22/12 | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Choro Batucada | https://www.sympla.com.br/evento/choro-batucada-22-12/3686105 | a partir de R$ 33,99",
-   "id": "f-6097a4d0b2",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
-   "preco_min": 22.5,
-   "preco_max": 22.5,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria).",
-   "aviso": "",
-   "titulo": "Fabinho Carioca no Bar da Lapa",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Bar da Lapa",
-   "endereco": "Avenida Mem de Sá, 69",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de pagode com Fabinho Carioca no Bar da Lapa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
-   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50 || (ronda de 16/12) 2026-12-29 19:00 até 2026-12-30 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668521 | a partir de R$ 22,50",
-   "id": "f-62135ee059",
-   "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem não informa preço. O grupo já se apresentou no Sesc Ramos em 3/12 (outra ficha). A Ingresso.com dá a temporada de 10 a 23/12, mas só cita a sessão de 22/12 às 19h; outras datas não confirmadas.",
-   "aviso": "",
-   "titulo": "Vozerê: Que tal o impossível",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Sesc Tijuca",
-   "endereco": "Rua Barão de Mesquita, 539",
-   "bairro": "Tijuca",
-   "regiao": "Zona Norte",
-   "sinopse": "O grupo vocal Vozerê canta, em arranjos inéditos, canções em torno do impossível, misturando música, dramaturgia e cena.",
-   "fonte": "Ingresso.com (venda oficial)",
-   "link": "https://www.ingresso.com/espetaculos/grupo-vocal-vozere-tijuca",
-   "trecho_fonte": "Grupo Vocal Vozerê | Sesc Tijuca (Tijuca), Rua Barão de Mesquita, 539 , Tijuca [...] | Shows | quando: 22/12/2026 19h00 | classificação: Livre | texto da página: QUE TAL O IMPOSSÍVEL o VOZERÊ quer trazer essa reflexão pela fricção entre canções que gravitam em torno do tema, entrelaçando as linguagens musical, dramatúrgica e cênica num exercício de possibilidades, com arranjos inéditos.",
-   "id": "f-783a4cae0e",
-   "entrou_em": "2026-12-14"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-23",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 10",
-   "preco_min": 10,
-   "preco_max": 10,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A Fever lista sessões só até 22/12; as de 23, 26 e 27/12 vêm do roteiro da Revista CONCERTO (ronda de 25/11), que dá ingressos de R$ 20 a R$ 100. Preço 'a partir de' da Fever (setor e meia não informados). Classificação não informada. A casa exige traje passeio ou esporte fino.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "O Quebra-Nozes",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Theatro Municipal do Rio de Janeiro",
-   "endereco": "Praça Floriano, s/nº",
-   "bairro": "Centro (Cinelândia)",
-   "regiao": "Centro",
-   "sinopse": "Temporada de dezembro do balé \"O Quebra-Nozes\" no Theatro Municipal, com sessões à noite e matinês aos domingos.",
-   "fonte": "Fever (extração do Todos os Rios)",
-   "link": "https://feverup.com/m/637531",
-   "trecho_fonte": "2026-12-10 19:00 até 2026-12-27 17:00 | Ballet -  “O Quebra Nozes” | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro [...] | a partir de R$ 10 | datas: 2026-12-10 19:00; 2026-12-11 19:00; 2026-12-12 19:00; 2026-12-13 17:00; 2026-12-16 19:00; 2026-12-17 19:00; 2026-12-18 19:00; 2026-12-19 19:00; 2026-12-20 17:00; 2026-12-22 19:00 || ATENÇÃO! Não será permitido o acesso de espectadores à Sala de Espetáculos após o início da apresentação || 2026-12-23 19:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100. || 2026-12-26 19:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100. || 2026-12-27 17:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100.",
-   "id": "f-e7300b7d46",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "19:30"
-    },
-    {
-     "data": "2026-12-30",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "19:30"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 22/12 corrigida para 19h30, como na agenda.",
-   "aviso": "",
-   "titulo": "O Xaxadinho no Severyna",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Severyna",
-   "endereco": "Rua Ipiranga, 54",
-   "bairro": "Laranjeiras",
-   "regiao": "Zona Sul",
-   "sinopse": "Forró no Severyna, em Laranjeiras.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26",
-   "trecho_fonte": "2026-12-22 20:00 | O Xaxadinho no Severyna - 22/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || (ronda de 16/12) 2026-12-22 19:30 | O Xaxadinho no Severyna - 22/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || 2026-12-30 19:30 | O Xaxadinho no Severyna - 30/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-29-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || 2027-01-05 19:30 | O Xaxadinho no Severyna - 05/01/27 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-05-01-27 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna",
-   "id": "f-a57e2fbc16",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 15",
-   "preco_min": 15.0,
-   "preco_max": 15.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Forró do Vuvu",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Vuvu",
-   "endereco": "Rua Sorocaba, 601",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Forró no Vuvu, em Botafogo.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-do-vuvu-22-12-26",
-   "trecho_fonte": "2026-12-22 20:00 | Forró do Vuvu - 22/12/26 | Vuvu · Botafogo | Forró | a partir de R$ 15 | https://tasendo.com.br/rio-de-janeiro/festas/forro-do-vuvu-22-12-26 | endereço: Rua Sorocaba, 601 | organizador: Forró do Vuvu",
-   "id": "f-32c17504b8",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
-   "preco_min": 40,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Little Club",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Flávia Dantas e Bernardo Dantas tocam na série Carioquinha, às terças, no Little Club do Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "01 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 08 / dez [...] 15 / dez [...] 22 / dez [...] 29 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-368d6eb05e",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 60",
-   "preco_min": 60,
-   "preco_max": 60,
-   "gratis": false,
-   "classificacao": "16 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Endereço e bairro repetidos das outras fichas do mesmo espaço na base. Dias corrigidos pelo Rio Show (qui e dom a ter, 20h; a Sympla vai até 22/12); sexta e sábado eram presumidos.",
-   "aviso": "",
-   "tipo": "evento",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "titulo": "Vestido de Noiva – A Genealogia do Ódio",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Teatro Henriqueta Brieba (Tijuca Tênis Clube)",
-   "endereco": "Rua Conde de Bonfim",
-   "bairro": "Tijuca",
-   "regiao": "Zona Norte",
-   "sinopse": "O espetáculo \"Vestido de Noiva – A Genealogia do Ódio\" faz temporada curta no Teatro Henriqueta Brieba, na Tijuca, até 22 de dezembro.",
-   "link": "https://www.sympla.com.br/evento/vestido-de-noiva-a-genealogia-do-odio/3677000",
-   "trecho_fonte": "2026-12-17 20:00 até 2026-12-22 20:00 | Vestido de Noiva - A Genealogia do Ódio | Teatro Henriqueta Brieba, Rua Conde de Bonfim Tijuca | organizador: LaborArte Produções || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: T07|Teatro|Vestido de noiva — A genealogia do ódio|Teatro Henriqueta Brieba, Tijuca Tênis Clube|Qui e dom a ter, 20h|R$ 60|16 anos; únicas apresentações; Grupo Ânima",
-   "id": "f-8a5175284c",
-   "entrou_em": "2026-12-07",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 55",
-   "preco_min": 55.0,
-   "preco_max": 55.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "titulo": "Manifesto Tropical, com Lucio Mauro Filho e Pedro Baby",
-   "local": "Bosque Bar",
-   "endereco": "Avenida Bartolomeu Mitre, 1314",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/22-12-manifesto-tropical-com-lucio-mauro-filho-e-pedro-baby",
-   "sinopse": "Lucio Mauro Filho e Pedro Baby apresentam o show Manifesto Tropical no Bosque Bar, na Gávea.",
-   "fonte": "Tá Sendo (agenda)",
-   "trecho_fonte": "2026-12-22 20:00 | 22.12 | Manifesto Tropical com Lucio Mauro Filho e Pedro Baby | Bosque Bar · Gávea |  | a partir de R$ 55 | https://tasendo.com.br/rio-de-janeiro/festas/22-12-manifesto-tropical-com-lucio-mauro-filho-e-pedro-baby | endereço: Avenida Bartolomeu Mitre, 1314 | organizador: Bosque Bar",
-   "id": "f-8e9e8ccc42",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "21:00"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Não há sessão em 08/12 na fonte. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Marcos Ariel apresenta o show \"Rio Bossa Nova\" às terças no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "01 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || 15 / dez [...] 22 / dez [...] 29 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-a8d323e860",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-22",
-     "hora": "21:30"
-    }
-   ],
-   "preco_texto": "Pista R$ 25",
-   "preco_min": 25.0,
-   "preco_max": 25.0,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
-   "aviso": "",
-   "titulo": "Fernando Jovem e Samba Trombonado",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de samba com Fernando Jovem e o Samba Trombonado no Carioca da Gema, na Lapa.",
-   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
-   "link": "https://zig.tickets/evento/fernando-jovem-e-samba-trombonado-2212",
-   "trecho_fonte": "Fernando Jovem e Samba Trombonado 22/12 | início 2026-12-22T18:30:00.000-03:00 | fim 2026-12-23T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 25; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 60; Mesa 03 Lugares Salão - - R$ 90; Mesa 04 Lugares Salão - - R$ 120 | * A casa abre as 18:30 .- show happy hou || * A casa abre as 18:30 .- show happy hour com Marcelo Santana as 18:30 inicio do show principal 21:30 || Classificação 18 anos",
-   "id": "f-5907667ab8",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2026-12-23",
      "hora": "12:00"
     }
@@ -3169,6 +2559,48 @@
    "trecho_fonte": "2026-12-23 19:00 | Pagode 90 - 23/12 | Casa Savana · Centro | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/pagode-90-23-12 | endereço: Rua Camerino, 162 | organizador: Casa Savana",
    "id": "f-de5d2f4e75",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-23",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A Fever lista sessões só até 22/12; as de 23, 26 e 27/12 vêm do roteiro da Revista CONCERTO (ronda de 25/11), que dá ingressos de R$ 20 a R$ 100. Preço 'a partir de' da Fever (setor e meia não informados). Classificação não informada. A casa exige traje passeio ou esporte fino.",
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "O Quebra-Nozes",
+   "areas": [
+    "Teatro"
+   ],
+   "local": "Theatro Municipal do Rio de Janeiro",
+   "endereco": "Praça Floriano, s/nº",
+   "bairro": "Centro (Cinelândia)",
+   "regiao": "Centro",
+   "sinopse": "Temporada de dezembro do balé \"O Quebra-Nozes\" no Theatro Municipal, com sessões à noite e matinês aos domingos.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/637531",
+   "trecho_fonte": "2026-12-10 19:00 até 2026-12-27 17:00 | Ballet -  “O Quebra Nozes” | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro [...] | a partir de R$ 10 | datas: 2026-12-10 19:00; 2026-12-11 19:00; 2026-12-12 19:00; 2026-12-13 17:00; 2026-12-16 19:00; 2026-12-17 19:00; 2026-12-18 19:00; 2026-12-19 19:00; 2026-12-20 17:00; 2026-12-22 19:00 || ATENÇÃO! Não será permitido o acesso de espectadores à Sala de Espetáculos após o início da apresentação || 2026-12-23 19:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100. || 2026-12-26 19:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100. || 2026-12-27 17:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100.",
+   "id": "f-e7300b7d46",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-11-25"
   },
   {
    "cartaz": null,
@@ -6836,6 +6268,111 @@
    "sessoes": [
     {
      "data": "2026-12-29",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Mar de Choro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Labuta Mar",
+   "endereco": "Rua do Russel, 450 - Loja B",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e jazz/blues no Labuta Mar, na Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26",
+   "trecho_fonte": "2026-12-22 19:00 | Mar de Choro - 22/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || (ronda de 16/12) 2026-12-29 19:00 | Mar de Choro - 29/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-29-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || 2027-01-05 19:00 | Mar de Choro - 05/01/27 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-05-01-27 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro",
+   "id": "f-35cd4b3c3d",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
+   "preco_min": 22.5,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria).",
+   "aviso": "",
+   "titulo": "Fabinho Carioca no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Fabinho Carioca no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
+   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50 || (ronda de 16/12) 2026-12-29 19:00 até 2026-12-30 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668521 | a partir de R$ 22,50",
+   "id": "f-62135ee059",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
+   "preco_min": 40,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Flávia Dantas e Bernardo Dantas tocam na série Carioquinha, às terças, no Little Club do Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "01 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 08 / dez [...] 15 / dez [...] 22 / dez [...] 29 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-368d6eb05e",
+   "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
      "hora": "20:00"
     }
    ],
@@ -6902,6 +6439,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-29",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 80",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Não há sessão em 08/12 na fonte. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
+   "aviso": "",
+   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Marcos Ariel apresenta o show \"Rio Bossa Nova\" às terças no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "01 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || 15 / dez [...] 22 / dez [...] 29 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
+   "id": "f-a8d323e860",
+   "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-30",
      "hora": "17:00"
     }
@@ -6939,6 +6509,40 @@
      "hora": "18:00"
     }
    ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 30/12 na Sympla (página própria).",
+   "aviso": "",
+   "titulo": "Resenha Délcio Luiz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de samba com Délcio Luiz no Beco do Rato, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080",
+   "trecho_fonte": "2026-12-22 18:00 até 2026-12-23 01:00 | Resenha Délcio Luiz no Beco do Rato 22/12 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla) || (ronda de 16/12) 2026-12-30 18:00 até 2026-12-31 01:00 | Resenha Délcio Luiz no Beco do Rato 30/12/2026 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-30-12-2026/3678092 | a partir de R$ 33,99",
+   "id": "f-25c9de2d70",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "18:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 15,99 (na Sympla)",
    "preco_min": 15.99,
    "preco_max": 15.99,
@@ -6963,6 +6567,44 @@
    "trecho_fonte": "2026-12-30 18:00 até 2026-12-31 02:00 | Samba do Sacramento no Beco da Cultura | Beco da cultura RJ, Rua do Mercado, 51 | organizador: Beco da Cultura Rj | https://www.sympla.com.br/evento/samba-do-sacramento-no-beco-da-cultura/3681472 | a partir de R$ 15,99 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-be55b25f02",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 22/12 corrigida para 19h30, como na agenda.",
+   "aviso": "",
+   "titulo": "O Xaxadinho no Severyna",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Severyna",
+   "endereco": "Rua Ipiranga, 54",
+   "bairro": "Laranjeiras",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró no Severyna, em Laranjeiras.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26",
+   "trecho_fonte": "2026-12-22 20:00 | O Xaxadinho no Severyna - 22/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || (ronda de 16/12) 2026-12-22 19:30 | O Xaxadinho no Severyna - 22/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-22-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || 2026-12-30 19:30 | O Xaxadinho no Severyna - 30/12/26 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-29-12-26 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna || 2027-01-05 19:30 | O Xaxadinho no Severyna - 05/01/27 | Severyna · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/o-xaxadinho-no-severyna-05-01-27 | endereço: Rua Ipiranga, 54 | organizador: O Xaxadinho no Severyna",
+   "id": "f-a57e2fbc16",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
   },
   {
    "cartaz": null,
