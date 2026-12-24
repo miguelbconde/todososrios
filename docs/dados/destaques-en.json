@@ -1,52 +1,9 @@
 {
- "atualizado_em": "2026-12-23T10:55-03:00",
+ "atualizado_em": "2026-12-24T07:18-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-23",
-   "hora": "17:00",
-   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
-   "local": "Teatro Multiplan",
-   "bairro": "Barra da Tijuca",
-   "porque": "Thiago Soares's Nutcracker, in Barra, with two performances that day.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-23"
-  },
-  {
-   "data": "2026-12-23",
-   "hora": "19:00",
-   "titulo": "Revelação no Bar da Lapa",
-   "local": "Bar da Lapa",
-   "bairro": "Lapa",
-   "porque": "Revelação, a pagode group with big hits, on the Bar da Lapa stage.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-0b9491a0cf&dia=2026-12-23"
-  },
-  {
-   "data": "2026-12-23",
-   "hora": "19:00",
-   "titulo": "Auto da Alegria – Uma comédia musical de Natal",
-   "local": "Praça Garota de Ipanema (Arpoador)",
-   "bairro": "Ipanema",
-   "porque": "Open-air circus nativity play, free, in Ipanema: an outing for the whole family.",
-   "gratis": true,
-   "na_rua": true,
-   "areas": [
-    "Teatro",
-    "Infantil"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-c371c52c7d&dia=2026-12-23"
-  },
   {
    "data": "2026-12-24",
    "hora": "20:00",
@@ -573,6 +530,48 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-154540eb84&dia=2027-01-05"
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "19:00",
+   "titulo": "Aurora – O Despertar da Mulher Exausta",
+   "local": "Teatro Firjan SESI Centro",
+   "bairro": "Centro",
+   "porque": "In Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-30327b9bf9&dia=2027-01-06"
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "20:00",
+   "titulo": "Dominic Miller in Concert, com participação de Ritchie",
+   "local": "Manouche",
+   "bairro": "Jardim Botânico",
+   "porque": "In Jardim Botânico.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-8191bbf8ba&dia=2027-01-06"
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "20:00",
+   "titulo": "Ondina, sobre o mar e outras bossas",
+   "local": "Teatro Municipal Café Pequeno",
+   "bairro": "Leblon",
+   "porque": "In Leblon.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-95acc1be60&dia=2027-01-06"
   }
  ]
 }
