@@ -737,9 +737,9 @@ function render(){
   // a mancha do dia só "assenta" quando o dia muda, não a cada busca ou filtro
   if(sel&&render.ultimoDia!==undefined&&render.ultimoDia!==S.dia) sel.classList.add("novo"); render.ultimoDia=S.dia;
   // filtros
-  const nf=S.regioes.length; if(nf) document.querySelector("#fRegioes").hidden=false; document.querySelector("#nfiltros").textContent = nf?`· ${nf}`:"";
+  const nf=S.regioes.length; if(!render.chegou){ if(nf) document.querySelector("#fRegioes").hidden=false; if(S.areas.length) document.querySelector("#fSecoes").hidden=false; }
+  document.querySelector("#regBtn").setAttribute("aria-expanded",!document.querySelector("#fRegioes").hidden); document.querySelector("#secBtn").setAttribute("aria-expanded",!document.querySelector("#fSecoes").hidden); render.chegou=true; document.querySelector("#nfiltros").textContent = nf?`· ${nf}`:"";
   document.querySelector("#fGratis").innerHTML = `<button class="chip g" data-f="gratis" aria-pressed="${S.gratis}">${t("gratis")}</button><button class="chip g" data-f="popular" aria-pressed="${S.popular}">${t("popular")}</button><button class="chip g" data-f="rua" aria-pressed="${S.rua}">${t("rua")}</button>`;
-  if(S.areas.length) document.querySelector("#fSecoes").hidden=false;
   document.querySelector("#fAreas").innerHTML = AREAS.filter(a=>E.some(e=>e.areas.includes(a))).map(a=>`<button class="chip" data-area="${a}" aria-pressed="${S.areas.includes(a)}">${esc(tA(a))}</button>`).join("");
   document.querySelector("#fRegioes").innerHTML = REGIOES.map(r=>`<button class="chip" data-reg="${r}" aria-pressed="${S.regioes.includes(r)}">${esc(tR(r))}</button>`).join("");
   // destaques do dia (respeitam os filtros escolhidos)
@@ -805,7 +805,7 @@ function render(){
       (porCine[e.local]=porCine[e.local]||{e,f:[]}).f.push({e,hs}); }
     const cines=Object.values(porCine).sort((a,b)=>(REGIOES.indexOf(a.e.regiao)-REGIOES.indexOf(b.e.regiao))||a.e.local.localeCompare(b.e.local));
     if(cines.length){ const nf=cines.reduce((n,c)=>n+c.f.length,0);
-      g=`<details class="grade grade-toda"${S.gradeAberta||S.areas.includes("Cinema")?" open":""}><summary><h3>${t("gradeTit")}</h3><p>${t("gradeTxt")(cines.length,nf).replace(/\.\s.*$/,".")}</p></summary>`+cines.map((c,i)=>(i===0||cines[i-1].e.regiao!==c.e.regiao?`<p class="grade-reg">${esc(tR(c.e.regiao))}</p>`:"")+
+      g=`<details class="grade grade-toda"${(S.gradeAberta??S.areas.includes("Cinema"))?" open":""}><summary><h3>${t("gradeTit")}</h3><p>${t("gradeTxt")(cines.length,nf).replace(/\.\s.*$/,".")}</p></summary>`+cines.map((c,i)=>(i===0||cines[i-1].e.regiao!==c.e.regiao?`<p class="grade-reg">${esc(tR(c.e.regiao))}</p>`:"")+
         `<details><summary>${esc(c.e.local)} <small>· ${esc(c.e.bairro)} · ${c.f.length}</small></summary><ul>`+
         c.f.sort((a,b)=>a.e.titulo.localeCompare(b.e.titulo)).map(x=>`<li><strong>${esc(x.e.titulo)}</strong><div class="sess">${t("ingressos")}: ${x.hs.map(horaCine).join("")} <a class="btn" href="${buscaFilme(x.e)}" target="_blank" rel="noopener noreferrer">${t("saibaMais")}</a></div><span>${esc(sin(x.e))}${x.e.classificacao?` · ${esc(x.e.classificacao)}`:""}${x.e.preco_texto?` · ${esc(x.e.preco_texto.replace(" (preço da plataforma)",""))}`:""}</span></li>`).join("")+
         `</ul></details>`).join("")+`</details>`; }
@@ -891,8 +891,14 @@ function abreDoLink(){
 document.addEventListener("click",ev=>{
   const b=ev.target.closest("button"); if(!b) return;
   if(b.dataset.lang){ if(b.dataset.lang!==S.lang) location.href=new URL({pt:"../",en:"../en/",es:"../es/"}[b.dataset.lang],location.href).href; return; }
-  else if(b.dataset.dia){S.dia=b.dataset.dia;S.aberto=null;}
-  else if(b.dataset.area){const a=b.dataset.area;S.areas=S.areas.includes(a)?S.areas.filter(x=>x!==a):[...S.areas,a];guarda.set("areas",S.areas);}
+  else if(b.dataset.dia){ const d=b.dataset.dia;
+    // (24/12/2026) "Em cartaz" e "As boas do mês" ligam e desligam: o segundo toque volta ao dia em que a pessoa estava
+    if(b.classList.contains("modo") && S.dia===d && !S.q) S.dia = S.diaAntes || (DIAS.includes(hojeISO)?hojeISO:DIAS[0]);
+    else { if(DIAS.includes(S.dia)) S.diaAntes=S.dia; S.dia=d; }
+    // escolher um dia ou modo encerra a busca, que cobre todos os dias e deixava o botão sem efeito
+    if(S.q||document.querySelector("#q").value){ clearTimeout(tq); S.q=""; document.querySelector("#q").value=""; }
+    S.aberto=null; }
+  else if(b.dataset.area){const a=b.dataset.area;S.areas=S.areas.includes(a)?S.areas.filter(x=>x!==a):[...S.areas,a]; if(a==="Cinema") S.gradeAberta=undefined;guarda.set("areas",S.areas);}
   else if(b.dataset.reg){const r=b.dataset.reg;S.regioes=S.regioes.includes(r)?S.regioes.filter(x=>x!==r):[...S.regioes,r];guarda.set("regioes",S.regioes);}
   else if(b.dataset.f){S[b.dataset.f]=!S[b.dataset.f];guarda.set(b.dataset.f,S[b.dataset.f]);}
   else if(b.dataset.copia){const u=b.dataset.copia; (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.textContent=t("copiado");},()=>{prompt(t("assCopia"),u);}); return;}
@@ -977,7 +983,8 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',pinta); pin
   rb.onclick=function(){fr.hidden=!fr.hidden; rb.setAttribute("aria-expanded",!fr.hidden)};
   var fs=document.querySelector("#fSecoes");
   document.addEventListener("click",function(ev){ var sb=ev.target.closest("#secBtn"); if(sb){ fs.hidden=!fs.hidden; sb.setAttribute("aria-expanded",!fs.hidden); } });
-  document.addEventListener("toggle",function(ev){ if(ev.target.classList&&ev.target.classList.contains("grade-toda")) S.gradeAberta=ev.target.open; },true);
+  // só o toque da pessoa conta como escolha (a grade que abre sozinha com o filtro Cinema fecha com ele)
+  document.addEventListener("click",function(ev){ var sm=ev.target.closest(".grade-toda > summary"); if(sm) S.gradeAberta=!sm.parentNode.open; });
   // painel de navegação do computador: calendário dos dois meses + modos + filtros (reaproveita os mesmos botões do site)
   var MESES=[...new Set(DIAS.map(function(d){return d.slice(0,7)}))], M=0, ultimoDia=null;
   var BOAS=new Set(); (D.destaques_mes||[]).forEach(function(d){(d.ids||[d.id]).forEach(function(i){var e=E.find(function(x){return x.id===i}); if(e&&e.sessoes) e.sessoes.forEach(function(s){BOAS.add(s.data)})})});
@@ -1003,13 +1010,13 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',pinta); pin
       +'<div class="nav-grupo"><p class="rotulo">'+t("regiao")+'</p><div class="chips">'+REGIOES.map(function(r){return ch("data-reg",r,S.regioes.includes(r),esc(tR(r)))}).join("")+'</div></div>'
       +(algum?'<button type="button" class="nav-limpa" id="limpa">'+t("limpa")+'</button>':'');
   }
-  var _render=render; render=function(){_render(); lado();}; render.rolou=_render.rolou; render.ultimoDia=_render.ultimoDia; render.atual=_render.atual;
+  var _render=render; render=function(){_render(); lado();}; render.rolou=_render.rolou; render.ultimoDia=_render.ultimoDia; render.chegou=_render.chegou; render.atual=_render.atual;
   document.addEventListener("click",function(ev){
     if(ev.target.closest("#mAnt")){M=Math.max(0,M-1);lado();}
     else if(ev.target.closest("#mProx")){M=Math.min(MESES.length-1,M+1);lado();}
     else if(ev.target.closest("#limpa")){Object.assign(S,{areas:[],regioes:[],gratis:false,popular:false,rua:false});
       ["areas","regioes"].forEach(function(k){guarda.set(k,[])}); ["gratis","popular","rua"].forEach(function(k){guarda.set(k,false)}); render();}
-    else if(ev.target.closest(".lado [data-dia]")){var pr=document.querySelector(".principal"); if(pr.getBoundingClientRect().top<0) pr.scrollIntoView({behavior:"smooth"});}
+    else if(ev.target.closest("[data-dia]")&&ev.composedPath().some(function(n){return n.classList&&n.classList.contains("lado")})){var pr=document.querySelector(".principal"); if(pr.getBoundingClientRect().top<0) pr.scrollIntoView({behavior:"smooth"});}
   });
   lado();
 })();
