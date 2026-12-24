@@ -102,6 +102,21 @@ def escolher_destaques(eventos, dia, n=3):
     return esc[:n]
 
 
+def herda_grades(pasta, ed):
+    """Copia cinema.json e cinematecas.json da última edição que os tem, se faltarem na edição aberta."""
+    raiz = os.path.dirname(pasta)
+    anteriores = sorted((d for d in os.listdir(raiz) if d < ed["id"]), reverse=True)[:1]
+    for nome in ("cinema.json", "cinematecas.json"):
+        destino = os.path.join(pasta, nome)
+        if os.path.exists(destino):
+            continue
+        for d in anteriores:
+            origem = os.path.join(raiz, d, nome)
+            if os.path.exists(origem):
+                base.gravar(destino, base.ler(origem, {"fichas": []}))
+                print(f"grade herdada da edição {d}: {nome}")
+
+
 def main(plataformas=None):
     dia = base.hoje()
     ed = base.edicao_de(dia)
@@ -129,6 +144,10 @@ def main(plataformas=None):
     base.gravar(os.path.join(pasta, "eventos.json"), {"edicao": ed, "eventos": eventos})
     base.gravar(os.path.join(pasta, "conferencia.json"),
                 {"resultado": [r for r in conf if r["id"] in ids]})
+
+    # edição recém-aberta (quinta) antes da ronda: herda as grades da edição anterior, para o site não ficar
+    # sem cinema até a ronda passar (24/12/2026); da_edicao corta as sessões passadas logo abaixo
+    herda_grades(pasta, ed)
 
     # cinema: refeito a cada ronda; sem extração nova, fica o da última ronda (com as sessões passadas cortadas)
     cine = os.path.join(pasta, "cinema.json")
