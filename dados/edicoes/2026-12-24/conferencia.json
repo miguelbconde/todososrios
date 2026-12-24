@@ -535,6 +535,62 @@
    "veredito": "diverge",
    "detalhe": "recesso informado no site do MAM.",
    "resolucao": "Corrigido: Quarta a domingo e feriados, 10h–18h; fechado de 21/12 a 5/1"
+  },
+  {
+   "id": "f-c4e0c13772",
+   "titulo": "Mapa canta Arlindo Cruz",
+   "campo": "bairro",
+   "veredito": "diverge",
+   "detalhe": "Ficha dizia Vila da Penha; Sympla e Tá Sendo dizem Vista Alegre.",
+   "resolucao": "Corrigido: Vista Alegre; sinopse sem 'roda de samba', que a fonte não diz."
+  },
+  {
+   "id": "f-649d9ea0b4",
+   "titulo": "Maykon no Bar da Lapa",
+   "campo": "preco",
+   "veredito": "diverge",
+   "detalhe": "Datas novas de 3 e 10/1 aparecem grátis no Tá Sendo.",
+   "resolucao": "Corrigido: preço mínimo 0 e aviso no preço."
+  },
+  {
+   "id": "f-62135ee059",
+   "titulo": "Fabinho Carioca no Bar da Lapa",
+   "campo": "preco",
+   "veredito": "diverge",
+   "detalhe": "Datas novas de 5 e 12/1 aparecem grátis no Tá Sendo.",
+   "resolucao": "Corrigido: preço mínimo 0 e aviso no preço."
+  },
+  {
+   "id": "f-f9ce995f28",
+   "titulo": "Réveillon com Samba da Constituição",
+   "campo": "preco",
+   "veredito": "duvida",
+   "detalhe": "Tá Sendo lista 'Réveillon da Mocamba Livre 2027' na mesma casa e hora a partir de R$ 34.",
+   "resolucao": "Mantido: preço da Sympla, com a divergência na nota."
+  },
+  {
+   "id": "f-1c303ddcaa",
+   "titulo": "Samba do Trabalhador com Moacyr Luz",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopse dizia que a roda 'volta' ao Renascença, o que a fonte não diz.",
+   "resolucao": "Corrigido: sinopse reescrita."
+  },
+  {
+   "id": "f-204eeb0ff2",
+   "titulo": "Casarão do Firmino convida: Mr Dan",
+   "campo": "sinopse",
+   "veredito": "diverge",
+   "detalhe": "Sinopses chamavam artistas de 'cantor' sem a fonte dizer (também Batuq, Walace, Robinho, Davi).",
+   "resolucao": "Corrigido: palavra retirada nas cinco fichas."
+  },
+  {
+   "id": "f-b954da38f8",
+   "titulo": "Berlin Kabarett, da Companhia Ensaio Aberto",
+   "campo": "sessoes/preço/endereço",
+   "veredito": "diverge",
+   "detalhe": "Faltava 30/1; Sympla dá número do endereço e 'a partir de R$ 33,99'.",
+   "resolucao": "Corrigido: 30/1 incluído, endereço completo, preço com as duas fontes."
   }
  ]
 }

@@ -273,8 +273,8 @@
     "automatico": true
    },
    {
-    "id": "f-ae87c0f6a3",
-    "porque": "Em Centro.",
+    "id": "f-617a2ce449",
+    "porque": "De graça, em Cosme Velho.",
     "automatico": true
    }
   ],
@@ -358,8 +358,8 @@
     "automatico": true
    },
    {
-    "id": "f-5b5e0ba4cc",
-    "porque": "Em Gávea.",
+    "id": "f-9ff4290177",
+    "porque": "Em Pechincha.",
     "automatico": true
    }
   ],
@@ -375,8 +375,8 @@
     "automatico": true
    },
    {
-    "id": "f-4370a4f1fe",
-    "porque": "Em Leblon.",
+    "id": "f-617a2ce449",
+    "porque": "De graça, em Cosme Velho.",
     "automatico": true
    }
   ],
@@ -428,8 +428,8 @@
   ],
   "2027-01-20": [
    {
-    "id": "f-1aadafdfff",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-09d4444bd6",
+    "porque": "A preço popular, em Botafogo.",
     "automatico": true
    },
    {
@@ -438,8 +438,8 @@
     "automatico": true
    },
    {
-    "id": "f-fc37f2a734",
-    "porque": "De graça, em Centro.",
+    "id": "f-bc8ee4d1f0",
+    "porque": "A preço popular, em Mangueira.",
     "automatico": true
    }
   ],
@@ -501,8 +501,8 @@
     "automatico": true
    },
    {
-    "id": "grade-937750f28b",
-    "porque": "De graça, em Centro.",
+    "id": "f-617a2ce449",
+    "porque": "De graça, em Cosme Velho.",
     "automatico": true
    },
    {
@@ -552,13 +552,13 @@
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
+    "id": "f-7eb94b05db",
+    "porque": "A preço popular, em Realengo.",
     "automatico": true
    },
    {
-    "id": "f-ffdd05a4d0",
-    "porque": "De graça, em Centro.",
+    "id": "f-4484b236d9",
+    "porque": "Em Cosme Velho.",
     "automatico": true
    }
   ],
@@ -608,8 +608,8 @@
     "automatico": true
    },
    {
-    "id": "grade-29efd6285c",
-    "porque": "De graça, em Centro.",
+    "id": "f-617a2ce449",
+    "porque": "De graça, em Cosme Velho.",
     "automatico": true
    }
   ],
@@ -724,6 +724,11 @@
    {
     "id": "f-d055ca3382",
     "porque": "Em Glória.",
+    "automatico": true
+   },
+   {
+    "id": "f-7f77f011ea",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ]

@@ -5,7 +5,7 @@
   "fim": "2027-02-22",
   "titulo": "Programação de hoje até 22 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-24T10:50-03:00",
+ "atualizado_em": "2026-12-24T10:53-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -9399,6 +9399,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-06",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 35 (pista, sem mesa)",
+   "preco_min": 35,
+   "preco_max": 35,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Gabriel da Mocidade no Carioca da Gema",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Gabriel da Mocidade no palco do Carioca da Gema, na Lapa, depois do show de abertura de Pedro Holanda.",
+   "fonte": "Carioca da Gema (venda oficial na Zig)",
+   "link": "https://zig.tickets/evento/gabriel-da-mocidade-06012027",
+   "id": "f-c844690808",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Gabriel da Mocidade performs at Carioca da Gema, in Lapa, after an opening set by Pedro Holanda.",
+   "sinopse_es": "Gabriel da Mocidade se presenta en el Carioca da Gema, en Lapa, tras un show de apertura de Pedro Holanda.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-07",
      "hora": "19:00"
     }
@@ -9911,6 +9946,41 @@
    "sinopse_en": "Singer Helena Beltrão revisits Ella Fitzgerald's encounter with the songs of Tom Jobim at Vinícius Show Bar, in Ipanema.",
    "sinopse_es": "La cantante Helena Beltrão revisita el encuentro de Ella Fitzgerald con la obra de Tom Jobim en el Vinícius Show Bar, en Ipanema.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 35 (pista, sem mesa)",
+   "preco_min": 35,
+   "preco_max": 35,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba Carioca no Carioca da Gema",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba Carioca no palco do Carioca da Gema, na Lapa, depois do show de abertura de Marcelo Santana.",
+   "fonte": "Carioca da Gema (venda oficial na Zig)",
+   "link": "https://zig.tickets/evento/samba-carioca-07012027",
+   "id": "f-fcb3f2a478",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Samba Carioca plays at Carioca da Gema, in Lapa, after an opening set by Marcelo Santana.",
+   "sinopse_es": "Samba Carioca toca en el Carioca da Gema, en Lapa, tras un show de apertura de Marcelo Santana.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -10704,10 +10774,18 @@
     {
      "data": "2027-01-29",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "20:00"
     }
    ],
-   "preco_texto": "R$ 60",
-   "preco_min": 60,
+   "preco_texto": "R$ 60 (Rio Show); a partir de R$ 33,99 na Sympla para 30 e 31/1",
+   "preco_min": 33.99,
    "preco_max": 60,
    "gratis": false,
    "classificacao": "16 anos",
@@ -10720,7 +10798,7 @@
     "Teatro"
    ],
    "local": "Armazém da Utopia",
-   "endereco": "Avenida Rodrigues Alves",
+   "endereco": "Avenida Rodrigues Alves, 299, Armazém 6",
    "bairro": "Gamboa",
    "regiao": "Centro",
    "fonte": "Sympla (extração do Todos os Rios)",
@@ -10728,7 +10806,7 @@
    "link": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426",
    "id": "f-b954da38f8",
    "entrou_em": "2026-11-30",
-   "atualizado_em": "2026-12-17",
+   "atualizado_em": "2026-12-24",
    "sinopse_en": "Companhia Ensaio Aberto stages \"Berlin Kabarett\" at Armazém da Utopia, in Gamboa, Friday to Sunday at 8 pm.",
    "sinopse_es": "La Companhia Ensaio Aberto presenta \"Berlin Kabarett\" en el Armazém da Utopia, en Gamboa, de viernes a domingo a las 20 h.",
    "faixa": "ate80",
@@ -11012,6 +11090,42 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "Grátis (senhas meia hora antes; 25 vagas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Contação de histórias: Poema e movimento",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Casa Roberto Marinho",
+   "endereco": "Rua Cosme Velho, 1.105",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "A Cia do Solo conta histórias-poemas, trava-línguas e canções inspiradas na poesia concreta e na arte cinética, para crianças e adultos.",
+   "fonte": "Casa Roberto Marinho (site)",
+   "link": "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
+   "id": "f-ab07335f52",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Cia do Solo tells poem-stories, tongue twisters and songs inspired by concrete poetry and kinetic art, for children and adults.",
+   "sinopse_es": "La Cia do Solo cuenta historias-poema, trabalenguas y canciones inspiradas en la poesía concreta y el arte cinético, para niños y adultos.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "14:00"
     }
    ],
@@ -11201,6 +11315,70 @@
    "sinopse_en": "Canela de Velho opens the year with samba at Quintal de Benfica.",
    "sinopse_es": "Canela de Velho abre el año con samba en Quintal de Benfica.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "Grátis (senhas meia hora antes; 10 vagas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ateliês de arte de férias: aquarela, cor, nanquim e desenho",
+   "areas": [
+    "Artes Visuais",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Casa Roberto Marinho",
+   "endereco": "Rua Cosme Velho, 1.105",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Nos fins de semana de janeiro, ateliês para famílias a partir das técnicas da exposição Guardar: aquarela (Paul Klee), cor (Josef Albers), nanquim e desenho de observação (Tarsila do Amaral).",
+   "fonte": "Casa Roberto Marinho (site)",
+   "link": "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
+   "id": "f-617a2ce449",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "On January weekends, family workshops based on techniques in the exhibition Guardar: watercolour (Paul Klee), colour (Josef Albers), India ink and observational drawing (Tarsila do Amaral).",
+   "sinopse_es": "Los fines de semana de enero, talleres para familias a partir de las técnicas de la exposición Guardar: acuarela (Paul Klee), color (Josef Albers), tinta china y dibujo de observación (Tarsila do Amaral).",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -12342,6 +12520,49 @@
    "sessoes": [
     {
      "data": "2027-01-13",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-27",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "A página não informa preço (senhas meia hora antes; 10 vagas)",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ateliês de arte: Palavra",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "evento",
+   "local": "Casa Roberto Marinho",
+   "endereco": "Rua Cosme Velho, 1.105",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Ateliês de quarta-feira com a artista e educadora Caju Lopes sobre palavra e imagem nas obras da exposição Guardar, para adolescentes, jovens e adultos.",
+   "fonte": "Casa Roberto Marinho (site)",
+   "link": "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
+   "id": "f-4484b236d9",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Wednesday workshops with artist and educator Caju Lopes on word and image in the works of the exhibition Guardar, for teenagers, young people and adults.",
+   "sinopse_es": "Talleres de los miércoles con la artista y educadora Caju Lopes sobre palabra e imagen en las obras de la exposición Guardar, para adolescentes, jóvenes y adultos.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
      "hora": "18:30"
     }
    ],
@@ -12512,6 +12733,41 @@
    "sinopse_en": "Leo Amuedo and Bebê Kramer launch the album \"Uno a Um\" at Manouche, in Jardim Botânico.",
    "sinopse_es": "Leo Amuedo y Bebê Kramer lanzan el álbum \"Uno a Um\" en Manouche, en Jardim Botânico.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode do Meio na Caza Lagoa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Caza Lagoa",
+   "endereco": "Avenida Borges de Medeiros, 1518",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "O Pagode do Meio toca na Caza Lagoa, à beira da Lagoa Rodrigo de Freitas.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-do-meio-caza-lagoa-13-01",
+   "id": "f-eea3b989c8",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Pagode do Meio plays at Caza Lagoa, by the Rodrigo de Freitas lagoon.",
+   "sinopse_es": "El Pagode do Meio toca en Caza Lagoa, a orillas de la laguna Rodrigo de Freitas.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -12990,6 +13246,42 @@
    "status": "conferido"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Charminho de Sexta",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Jacob do Bandolim",
+   "endereco": "Praça do Barro Vermelho (Praça Geraldo Simonard), s/nº",
+   "bairro": "Pechincha",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Charminho de Sexta, encontro de fim de tarde na Areninha Cultural Jacob do Bandolim, no Pechincha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131253",
+   "id": "f-9ff4290177",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Charminho de Sexta, a late-afternoon gathering at Areninha Cultural Jacob do Bandolim, in Pechincha.",
+   "sinopse_es": "Charminho de Sexta, encuentro al final de la tarde en la Areninha Cultural Jacob do Bandolim, en Pechincha.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
    "titulo": "Muato – DERÊ: Concerto sobre o Pagode",
    "areas": [
     "Música"
@@ -13273,6 +13565,41 @@
    "sinopse_en": "\"Top 10 da Galinha Pintadinha\" show at Teatro Miguel Falabella, in Norte Shopping, on January 16 and 17.",
    "sinopse_es": "Espectáculo \"Top 10 da Galinha Pintadinha\" en el Teatro Miguel Falabella, en el Norte Shopping, el 16 y 17 de enero.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15 (na Sympla)",
+   "preco_min": 15,
+   "preco_max": 15,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagodão do Darlan convida Vou pro Sereno",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Carlos Zéfiro",
+   "endereco": "Estrada Marechal Alencastro, s/nº",
+   "bairro": "Anchieta",
+   "regiao": "Zona Norte",
+   "sinopse": "O Pagodão do Darlan recebe o grupo Vou pro Sereno na Areninha Cultural Carlos Zéfiro, em Anchieta.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131689",
+   "id": "f-2044c57e0c",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Pagodão do Darlan welcomes the group Vou pro Sereno at Areninha Cultural Carlos Zéfiro, in Anchieta.",
+   "sinopse_es": "El Pagodão do Darlan recibe al grupo Vou pro Sereno en la Areninha Cultural Carlos Zéfiro, en Anchieta.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -13892,6 +14219,41 @@
    "sessoes": [
     {
      "data": "2027-01-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Casarão do Firmino convida: Vitinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casarão do Firmino",
+   "endereco": "Rua da Relação, 19",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Casarão do Firmino, na Lapa, recebe o cantor Vitinho.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/casarao-do-firmino-convida-cantor-vitinho/3681494",
+   "id": "f-8a58286069",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Casarão do Firmino, in Lapa, welcomes singer Vitinho.",
+   "sinopse_es": "El Casarão do Firmino, en Lapa, recibe al cantante Vitinho.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
      "hora": "22:00"
     }
    ],
@@ -13997,6 +14359,41 @@
    "sessoes": [
     {
      "data": "2027-01-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Festa de 88 anos da Ala dos Compositores da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vila Olímpica da Mangueira (Espaço Alcione)",
+   "endereco": "Rua Santos Mello, 73",
+   "bairro": "Mangueira",
+   "regiao": "Zona Norte",
+   "sinopse": "A Ala dos Compositores da Mangueira comemora 88 anos no Espaço Alcione, na Vila Olímpica da Mangueira, no feriado de São Sebastião.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/festa-de-88-anos-da-ala-dos-compositores-da-mangueira/3687679",
+   "id": "f-bc8ee4d1f0",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Mangueira's Composers' Wing celebrates its 88th anniversary at Espaço Alcione, in the Vila Olímpica da Mangueira, on the São Sebastião holiday.",
+   "sinopse_es": "El Ala de Compositores de Mangueira celebra 88 años en el Espaço Alcione, en la Vila Olímpica da Mangueira, en el feriado de San Sebastián.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
      "hora": "16:00"
     }
    ],
@@ -14025,6 +14422,41 @@
    "sinopse_en": "On the São Sebastião holiday, Yan, Fabinho and Nego Damoé play three samba and pagode sets on a 360-degree stage at Espaço Hall, in Barra.",
    "sinopse_es": "En el feriado de São Sebastião, Yan, Fabinho y Nego Damoé hacen tres shows de samba y pagode en un escenario de 360 grados en el Espaço Hall, en Barra.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Palco Âmbar: Gabi Blue",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beise Arte Bar",
+   "endereco": "Praia de Botafogo, 454",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Gabi Blue se apresenta no Palco Âmbar do Beise Arte Bar, em Botafogo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/palco-ambar-gabi-blue/3689297",
+   "id": "f-09d4444bd6",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Gabi Blue performs on the Palco Âmbar at Beise Arte Bar, in Botafogo.",
+   "sinopse_es": "Gabi Blue se presenta en el Palco Âmbar del Beise Arte Bar, en Botafogo.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -14278,6 +14710,41 @@
    "sinopse_en": "A string quartet plays rock classics in a candlelit space at Solar de Botafogo. It is a tribute concert, with no ties to the artists.",
    "sinopse_es": "Un cuarteto de cuerdas toca clásicos del rock en un espacio iluminado por velas, en el Solar de Botafogo. Es un concierto tributo, sin vínculo con los artistas.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Casarão do Firmino convida: Suel",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casarão do Firmino",
+   "endereco": "Rua da Relação, 19",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Casarão do Firmino, na Lapa, recebe Suel.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/casarao-do-firmino-convida-suel/3687228",
+   "id": "f-d35aa05a5b",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Casarão do Firmino, in Lapa, welcomes Suel.",
+   "sinopse_es": "El Casarão do Firmino, en Lapa, recibe a Suel.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -15789,6 +16256,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-27",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40 (na Sympla)",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Jhordan Matheus: Passando de Fase (Realengo)",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Jhordan Matheus apresenta \"Passando de Fase\" na Areninha Cultural Gilberto Gil, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/132019",
+   "id": "f-7eb94b05db",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Jhordan Matheus presents \"Passando de Fase\" at Areninha Cultural Gilberto Gil, in Realengo.",
+   "sinopse_es": "Jhordan Matheus presenta \"Passando de Fase\" en la Areninha Cultural Gilberto Gil, en Realengo.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-28",
      "hora": "19:30"
     }
@@ -15887,6 +16389,41 @@
    "entrou_em": "2026-11-29",
    "sinopse_en": "The band Creedence 4Ever, recognised by founding members of Creedence Clearwater Revival, recreates the American group's sound with instruments and amplifiers identical to those of the period, for the first time in Rio.",
    "sinopse_es": "La banda Creedence 4Ever, reconocida por fundadores de Creedence Clearwater Revival, recrea la sonoridad del grupo estadounidense con instrumentos y amplificadores iguales a los de la época, por primera vez en Río.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 73,68 a R$ 168,42 (página do Bileto)",
+   "preco_min": 73.68,
+   "preco_max": 168.42,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Maurício Meirelles – Surto Coletivo (Teatro Clara Nunes)",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Maurício Meirelles apresenta \"Surto Coletivo\" no Teatro Clara Nunes, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131250",
+   "id": "f-aa936ae183",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Maurício Meirelles presents \"Surto Coletivo\" at Teatro Clara Nunes, in Gávea.",
+   "sinopse_es": "Maurício Meirelles presenta \"Surto Coletivo\" en el Teatro Clara Nunes, en Gávea.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -17211,6 +17748,41 @@
    "sinopse_en": "The band Serial Funkers gives new arrangements to radio, soap opera and film hits, with songs by Stevie Wonder, Emílio Santiago, The Stylistics and Ivan Lins.",
    "sinopse_es": "La banda Serial Funkers da nuevos arreglos a éxitos de la radio, las telenovelas y el cine, con repertorio de Stevie Wonder, Emílio Santiago, The Stylistics e Ivan Lins.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "De R$ 20 a R$ 40 (página do Bileto)",
+   "preco_min": 20,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Prática de Tango",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Centro Municipal de Arte Hélio Oiticica",
+   "endereco": "Rua Luís de Camões, 68",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Tarde de prática de tango no Centro Municipal de Arte Hélio Oiticica, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/124956",
+   "id": "f-7f77f011ea",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Afternoon tango practice at Centro Municipal de Arte Hélio Oiticica, downtown.",
+   "sinopse_es": "Tarde de práctica de tango en el Centro Municipal de Arte Hélio Oiticica, en el Centro.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
