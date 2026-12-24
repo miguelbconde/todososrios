@@ -7580,6 +7580,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não diz o gênero.",
+   "aviso": "",
+   "titulo": "Palco Âmbar: Gabi Blue",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beise Arte Bar",
+   "endereco": "Praia de Botafogo, 454",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Gabi Blue se apresenta no Palco Âmbar do Beise Arte Bar, em Botafogo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/palco-ambar-gabi-blue/3689297",
+   "trecho_fonte": "2027-01-20 17:00 até 2027-01-20 17:00 | Palco Âmbar Gabi Blue | Beise Arte Bar, Praia de Botafogo, 454 Botafogo | organizador: Beise Arte Bar | https://www.sympla.com.br/evento/palco-ambar-gabi-blue/3689297 | a partir de R$ 23,99",
+   "id": "f-09d4444bd6",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-03",
      "hora": "19:00"
     }
@@ -11707,6 +11740,39 @@
    "trecho_fonte": "2027-01-24 15:00 até 2027-01-24 15:00 | Bento e Totó Especial de Carnaval | Teatro Bangu Shopping | Família / Infantil | de R$ 50,00 a R$ 100,00 (o menor pode ser meia) | classificação: Livre || Brincando com Bento e Totó é um musical interativo [...] Com temas essenciais como amizade, bons hábitos alimentares e preservação do meio ambiente [...] ''Funk do Patinho'' [...] DURAÇÃO APROXIMADA: 60 minutos",
    "id": "f-200c1f3572",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15 (na Sympla)",
+   "preco_min": 15,
+   "preco_max": 15,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Equipamento municipal. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Pagodão do Darlan convida Vou pro Sereno",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Carlos Zéfiro",
+   "endereco": "Estrada Marechal Alencastro, s/nº",
+   "bairro": "Anchieta",
+   "regiao": "Zona Norte",
+   "sinopse": "O Pagodão do Darlan recebe o grupo Vou pro Sereno na Areninha Cultural Carlos Zéfiro, em Anchieta.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131689",
+   "trecho_fonte": "2027-01-16 15:00 até 2027-01-16 15:00 | Pagodão do Darlan convida \"Vou pro Sereno\" | Areninha Cultural Municipal Carlos Zéfiro, Estrada Marechal Alencastro s/nº | organizador:  | https://bileto.sympla.com.br/event/131689 | a partir de R$ 15,00",
+   "id": "f-2044c57e0c",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -17688,6 +17754,47 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-13",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-27",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "A página não informa preço (senhas meia hora antes; 10 vagas)",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temas: Garrancho (13/1), Rasura (20/1) e Palavra-construção (a página data este último de '27.10', erro evidente para 27/1). A casa só anuncia gratuidade aos sábados, domingos e feriados (20/1 é feriado); para 13 e 27/1 a fonte não diz.",
+   "aviso": "",
+   "titulo": "Ateliês de arte: Palavra",
+   "areas": [
+    "Artes Visuais"
+   ],
+   "tipo": "evento",
+   "local": "Casa Roberto Marinho",
+   "endereco": "Rua Cosme Velho, 1.105",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Ateliês de quarta-feira com a artista e educadora Caju Lopes sobre palavra e imagem nas obras da exposição Guardar, para adolescentes, jovens e adultos.",
+   "fonte": "Casa Roberto Marinho (site)",
+   "link": "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
+   "trecho_fonte": "ATELIÊS DE ARTE: PALAVRA Quartas, às 15h30 13, 20 e 27.01 Capacidade : 10 pessoas | Senhas : ½ hora antes A artista e educadora Caju Lopes debruçou-se sobre as salas da exposição [...] Pensada para um público já letrado — incluindo adolescentes, jovens e adultos —, a programação acontece às quartas-feiras. 13.01 | GARRANCHO [...] 20.01 | RASURA",
+   "id": "f-4484b236d9",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "15:00"
     }
@@ -22264,6 +22371,68 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "15:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "Grátis (senhas meia hora antes; 10 vagas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Programação de férias da equipe de Educação. A página lista o ateliê de cor em '17 e 18.01', mas o calendário diz 16 e 17; ficou o calendário (sábados e domingos). Gratuidade pela página geral das atividades de fim de semana.",
+   "aviso": "",
+   "titulo": "Ateliês de arte de férias: aquarela, cor, nanquim e desenho",
+   "areas": [
+    "Artes Visuais",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Casa Roberto Marinho",
+   "endereco": "Rua Cosme Velho, 1.105",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Nos fins de semana de janeiro, ateliês para famílias a partir das técnicas da exposição Guardar: aquarela (Paul Klee), cor (Josef Albers), nanquim e desenho de observação (Tarsila do Amaral).",
+   "fonte": "Casa Roberto Marinho (site)",
+   "link": "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
+   "trecho_fonte": "ATELIÊS DE ARTE: AQUARELA, COR, NANQUIM E DESENHO Sábados e domingos, às 15h30 09 e 10, 16 e 17, 23 e 24, 30 e 31.01 [...] As atividades convidam as famílias visitantes a criarem juntas em um ambiente intergeracional. 09 e 10.01 | AQUARELA [...] 17 e 18.01 | COR [...] 23 e 24.01 | NANQUIM [...] 30 e 31.01 | DESENHO || Capacidade : 10 pessoas | Senhas : ½ hora antes",
+   "id": "f-617a2ce449",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-08",
      "hora": "19:30"
     }
@@ -26638,6 +26807,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-27",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40 (na Sympla)",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Equipamento municipal. A fonte não diz o gênero; o mesmo título já passou por outras areninhas.",
+   "aviso": "",
+   "titulo": "Jhordan Matheus: Passando de Fase (Realengo)",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Gilberto Gil",
+   "endereco": "Av. Marechal Fontenelle, 5.000",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Jhordan Matheus apresenta \"Passando de Fase\" na Areninha Cultural Gilberto Gil, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/132019",
+   "trecho_fonte": "2027-01-27 20:00 até 2027-01-27 20:00 | JHORDAN MATHEUS - PASSANDO DE FASE | Areninha Cultural Gilberto Gil, Av. Marechal Fontenele, 5000 | organizador:  | https://bileto.sympla.com.br/event/132019 | a partir de R$ 40,00",
+   "id": "f-7eb94b05db",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "18:30"
     },
@@ -26807,6 +27009,39 @@
    "sinopse": "Idealizado pelo tenor Thiago Arancam, o espetáculo com corpo de baile canta \"Disparada\", \"Asa Branca\", \"Romaria\", \"Evidências\" e \"Luar do Sertão\", entre outras, na Cidade das Artes.",
    "id": "f-7f6ca57f3a",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "De R$ 20 a R$ 40 (página do Bileto)",
+   "preco_min": 20,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Equipamento municipal. A fonte não descreve a atividade além do título; faixa de preço mistura meia e inteira.",
+   "aviso": "",
+   "titulo": "Prática de Tango",
+   "areas": [
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Centro Municipal de Arte Hélio Oiticica",
+   "endereco": "Rua Luís de Camões, 68",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Tarde de prática de tango no Centro Municipal de Arte Hélio Oiticica, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/124956",
+   "trecho_fonte": "2027-02-20 14:00 até 2027-02-20 14:00 | Prática de Tango | Centro Municipal de Arte Hélio Oiticica, Rua Luís de Camões, 68 | organizador:  | https://bileto.sympla.com.br/event/124956 | a partir de R$ 20,00 | página do Bileto: ingressos de R$ 20,00 a R$ 40,00",
+   "id": "f-7f77f011ea",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -28576,6 +28811,39 @@
    "id": "f-8a5175284c",
    "entrou_em": "2026-12-07",
    "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa.",
+   "aviso": "",
+   "titulo": "Casarão do Firmino convida: Vitinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casarão do Firmino",
+   "endereco": "Rua da Relação, 19",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Casarão do Firmino, na Lapa, recebe o cantor Vitinho.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/casarao-do-firmino-convida-cantor-vitinho/3681494",
+   "trecho_fonte": "2027-01-19 18:00 até 2027-01-20 03:00 | CASARÃO DO FIRMINO CONVIDA: CANTOR VITINHO | CASARÃO DO FIRMINO, Rua da Relação, 19, CASARÃO DO FIRMINO, Lapa | organizador: CDF PRODUÇÕES | https://www.sympla.com.br/evento/casarao-do-firmino-convida-cantor-vitinho/3681494 | a partir de R$ 23,99",
+   "id": "f-8a58286069",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -32758,6 +33026,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Equipamento municipal; a listagem não informa preço nem classificação. 'Charme' deduzido do título; a fonte não descreve.",
+   "aviso": "",
+   "titulo": "Charminho de Sexta",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Areninha Cultural Jacob do Bandolim",
+   "endereco": "Praça do Barro Vermelho (Praça Geraldo Simonard), s/nº",
+   "bairro": "Pechincha",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Charminho de Sexta, encontro de fim de tarde na Areninha Cultural Jacob do Bandolim, no Pechincha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131253",
+   "trecho_fonte": "2027-01-15 17:00 até 2027-01-15 17:00 | CHARMINHO DE SEXTA | Areninha Cultural Municipal Jacob do Bandolim, Praça do Barro Vermelho | organizador:  | https://bileto.sympla.com.br/event/131253",
+   "id": "f-9ff4290177",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "22:00"
     }
@@ -34676,6 +34978,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 73,68 a R$ 168,42 (página do Bileto)",
+   "preco_min": 73.68,
+   "preco_max": 168.42,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A página fala em 'temporada 2027', mas só dá a data de 28/1. Faixa de preço mistura meia e inteira. 'Stand-up' pela ficha anterior do mesmo espetáculo (Teatro Multiplan).",
+   "aviso": "",
+   "titulo": "Maurício Meirelles – Surto Coletivo (Teatro Clara Nunes)",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Clara Nunes",
+   "endereco": "Rua Marquês de São Vicente, 52, loja 370",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Maurício Meirelles apresenta \"Surto Coletivo\" no Teatro Clara Nunes, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/131250",
+   "trecho_fonte": "2027-01-28 20:00 até 2027-01-28 20:00 | SURTO COLETIVO - MAURÍCIO MEIRELLES - TEMPORADA 2027 | Teatro Clara Nunes, Rua Marquês de São Vicente,52 - Loja 370 | organizador:  | https://bileto.sympla.com.br/event/131250 | a partir de R$ 73,68 | página do Bileto: ingressos de R$ 73,68 a R$ 168,42",
+   "id": "f-aa936ae183",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-10",
      "hora": "20:00"
     }
@@ -34770,6 +35105,40 @@
    "trecho_fonte": "2026-12-14 19:00 até 2026-12-14 20:00 | Quarteto Maogani convida Daniel Migliavacca - Festival Radamés Gnattali 120  - Casa do Choro | Rua da Carioca, 38, Rua da Carioca Centro | organizador: Casa do Choro | https://www.sympla.com.br/evento/quarteto-maogani-convida-daniel-migliavacca-festival-radames-gnattali-120-casa-do-choro/3664533",
    "id": "f-aafcf39299",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "Grátis (senhas meia hora antes; 25 vagas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só 9/1 tem data confirmada; a página repete datas antigas ('12, 19 e 26.07').",
+   "aviso": "",
+   "titulo": "Contação de histórias: Poema e movimento",
+   "areas": [
+    "Infantil",
+    "Livros & Debates"
+   ],
+   "tipo": "evento",
+   "local": "Casa Roberto Marinho",
+   "endereco": "Rua Cosme Velho, 1.105",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "A Cia do Solo conta histórias-poemas, trava-línguas e canções inspiradas na poesia concreta e na arte cinética, para crianças e adultos.",
+   "fonte": "Casa Roberto Marinho (site)",
+   "link": "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
+   "trecho_fonte": "CONTAÇÃO DE HISTÓRIAS Sábados, às 11h [...] Capacidade : 25 pessoas | Senhas : ½ hora antes | Onde : Ateliê de Educação [...] 09.01 | POEMA E MOVIMENTO | Nesta sessão de histórias, palavras e letras ganham ritmo e musicalidade em histórias-poemas, trava-línguas e canções inspiradas na poesia concreta e na arte cinética.",
+   "id": "f-ab07335f52",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -36957,16 +37326,24 @@
     {
      "data": "2027-01-29",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "20:00"
     }
    ],
-   "preco_texto": "R$ 60",
-   "preco_min": 60,
+   "preco_texto": "R$ 60 (Rio Show); a partir de R$ 33,99 na Sympla para 30 e 31/1",
+   "preco_min": 33.99,
    "preco_max": 60,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. Sessões de 30 e 31/1 fora da janela. A fonte não dá o número do endereço, o preço nem a classificação. Preço/classificação completados pelo Rio Show de 17/12.",
+   "nota_redacao": "Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. . , o preço nem a classificação. Preço/classificação completados pelo Rio Show de 17/12. Sessão de 31/1 pela Sympla. Número do endereço pela Sympla.",
    "aviso": "",
    "tipo": "evento",
    "titulo": "Berlin Kabarett, da Companhia Ensaio Aberto",
@@ -36974,16 +37351,16 @@
     "Teatro"
    ],
    "local": "Armazém da Utopia",
-   "endereco": "Avenida Rodrigues Alves",
+   "endereco": "Avenida Rodrigues Alves, 299, Armazém 6",
    "bairro": "Gamboa",
    "regiao": "Centro",
    "fonte": "Sympla (extração do Todos os Rios)",
    "sinopse": "A Companhia Ensaio Aberto apresenta \"Berlin Kabarett\" no Armazém da Utopia, na Gamboa, de sexta a domingo, às 20h.",
    "link": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426",
-   "trecho_fonte": "2026-12-04 20:00 até 2026-12-04 21:30 | ESGOTADO - Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 04 de dezembro | Armazém da Utopia, Avenida Rodrigues Alves Gambôa | organizador: ARMAZÉM DA UTOPIA || [...] 2027-01-29 20:00 até 2027-01-29 21:30 | Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 29 de janeiro || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U02|Teatro (últimas)|Berlin kabarett|Armazém da Utopia, Boulevard Olímpico|Sex a dom 20h|R$ 60|16 anos; até domingo; Cia. Ensaio Aberto",
+   "trecho_fonte": "2026-12-04 20:00 até 2026-12-04 21:30 | ESGOTADO - Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 04 de dezembro | Armazém da Utopia, Avenida Rodrigues Alves Gambôa | organizador: ARMAZÉM DA UTOPIA || [...] 2027-01-29 20:00 até 2027-01-29 21:30 | Berlin Kabarett, da Companhia Ensaio Aberto - sexta-feira, 29 de janeiro || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: U02|Teatro (últimas)|Berlin kabarett|Armazém da Utopia, Boulevard Olímpico|Sex a dom 20h|R$ 60|16 anos; até domingo; Cia. Ensaio Aberto || 2027-01-31 20:00 até 2027-01-31 20:00 | Berlin Kabarett, da Companhia Ensaio Aberto - domingo, 31 de janeiro | Armazém da Utopia, Avenida Rodrigues Alves, 299, Armazém 6, Gambôa | organizador: ARMAZÉM DA UTOPIA | https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-31-de-janeiro/3656893 | a partir de R$ 33,99 || 2027-01-30 20:00 até 2027-01-30 21:30 | Berlin Kabarett, da Companhia Ensaio Aberto - sábado, 30 de janeiro | Armazém da Utopia, Avenida Rodrigues Alves, 299, Armazém 6, Gambôa | organizador: ARMAZÉM DA UTOPIA | https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-sabado-30-de-janeiro/3656890 | a partir de R$ 33,99",
    "id": "f-b954da38f8",
    "entrou_em": "2026-11-30",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -37478,6 +37855,39 @@
    "trecho_fonte": "2026-12-26 22:00 até 2026-12-27 06:00 | VAI DAR SAMBA convida SUEL & LANDIM | Estacionamento da G.R.E.S. São Clemente, Avenida Presidente Vargas, 3102 | organizador: Carlos Eduardo Vieira | https://www.sympla.com.br/evento/vai-dar-samba-convida-suel-landim/3658105 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-bc7d6ce527",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não dá a programação nem a hora de término.",
+   "aviso": "",
+   "titulo": "Festa de 88 anos da Ala dos Compositores da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Vila Olímpica da Mangueira (Espaço Alcione)",
+   "endereco": "Rua Santos Mello, 73",
+   "bairro": "Mangueira",
+   "regiao": "Zona Norte",
+   "sinopse": "A Ala dos Compositores da Mangueira comemora 88 anos no Espaço Alcione, na Vila Olímpica da Mangueira, no feriado de São Sebastião.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/festa-de-88-anos-da-ala-dos-compositores-da-mangueira/3687679",
+   "trecho_fonte": "2027-01-20 14:00 até 2027-01-20 14:00 | Festa de 88 anos da Ala dos Compositores da Mangueira | Vila Olímpica da Mangueira - Espaço Alcione, Rua Santos Mello, 73, Espaço Alcione | organizador: Ala dos Compositores da Mangueira | https://www.sympla.com.br/evento/festa-de-88-anos-da-ala-dos-compositores-da-mangueira/3687679 | a partir de R$ 23,99",
+   "id": "f-bc8ee4d1f0",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -39599,6 +40009,39 @@
    "trecho_fonte": "2027-01-08 21:00 | Ensaio Geral Bangalafumenga 2027 Na Fundição | Fundição Progresso · Lapa |  | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/ensaio-geral-bangalafumenga-2027-na-fundicao | endereço: Rua dos Arcos, 24 | organizador: Fundição Progresso",
    "id": "f-c7bdc6243a",
    "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 35 (pista, sem mesa)",
+   "preco_min": 35,
+   "preco_max": 35,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; abertura das 19h às 20h30). Mesas à parte, sem preço na fonte.",
+   "aviso": "",
+   "titulo": "Gabriel da Mocidade no Carioca da Gema",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Gabriel da Mocidade no palco do Carioca da Gema, na Lapa, depois do show de abertura de Pedro Holanda.",
+   "fonte": "Carioca da Gema (venda oficial na Zig)",
+   "link": "https://zig.tickets/evento/gabriel-da-mocidade-06012027",
+   "trecho_fonte": "- Gabriel da Mocidade 06/01/2027 | início 2027-01-06T18:30:00.000-03:00 | fim 2027-01-07T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Pedro Holanda 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de a || Classificação 18 anos",
+   "id": "f-c844690808",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -41959,6 +42402,39 @@
    "id": "f-d2eac34399",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-11-22"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa.",
+   "aviso": "",
+   "titulo": "Casarão do Firmino convida: Suel",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casarão do Firmino",
+   "endereco": "Rua da Relação, 19",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Casarão do Firmino, na Lapa, recebe Suel.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/casarao-do-firmino-convida-suel/3687228",
+   "trecho_fonte": "2027-01-22 18:00 até 2027-01-23 03:00 | CASARÃO DO FIRMINO CONVIDA: SUEL | CASARÃO DO FIRMINO, Rua da Relação, 19, CASARÃO DO FIRMINO, Lapa | organizador: CDF PRODUÇÕES | https://www.sympla.com.br/evento/casarao-do-firmino-convida-suel/3687228 | a partir de R$ 23,99",
+   "id": "f-d35aa05a5b",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -46495,6 +46971,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-13",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só o Tá Sendo deu os fatos.",
+   "aviso": "",
+   "titulo": "Pagode do Meio na Caza Lagoa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Caza Lagoa",
+   "endereco": "Avenida Borges de Medeiros, 1518",
+   "bairro": "Lagoa",
+   "regiao": "Zona Sul",
+   "sinopse": "O Pagode do Meio toca na Caza Lagoa, à beira da Lagoa Rodrigo de Freitas.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-do-meio-caza-lagoa-13-01",
+   "trecho_fonte": "2027-01-13 21:00 | Pagode do Meio - Caza lagoa - 13/01 | Caza Lagoa · Lagoa | Pagode | a partir de R$ 25 | https://tasendo.com.br/rio-de-janeiro/festas/pagode-do-meio-caza-lagoa-13-01 | endereço: Avenida Borges de Medeiros, 1518 | organizador: Caza Lagoa",
+   "id": "f-eea3b989c8",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-11",
      "hora": "17:00"
     },
@@ -49014,6 +49523,39 @@
    "trecho_fonte": "VIRUNDUNS Mostra de videoarte investiga os desencontros entre intenção e interpretação 03 DEZ 2026 QUI - 18h 05 DEZ 2026 SáB - 19h",
    "id": "f-fc4636308c",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 35 (pista, sem mesa)",
+   "preco_min": 35,
+   "preco_max": 35,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; abertura das 19h às 20h30). Mesas à parte, sem preço na fonte.",
+   "aviso": "",
+   "titulo": "Samba Carioca no Carioca da Gema",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba Carioca no palco do Carioca da Gema, na Lapa, depois do show de abertura de Marcelo Santana.",
+   "fonte": "Carioca da Gema (venda oficial na Zig)",
+   "link": "https://zig.tickets/evento/samba-carioca-07012027",
+   "trecho_fonte": "- Samba Carioca 07/01/2027 | início 2027-01-07T18:30:00.000-03:00 | fim 2027-01-08T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Marcelo Santana 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de anive || Classificação 18 anos",
+   "id": "f-fcb3f2a478",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
