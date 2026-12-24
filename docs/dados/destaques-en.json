@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T10:53-03:00",
+ "atualizado_em": "2026-12-24T10:59-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -279,7 +279,7 @@
    "titulo": "Réveillon com Samba da Constituição",
    "local": "Mocamba Livre",
    "bairro": "Gamboa",
-   "porque": "Low-priced, in Gamboa.",
+   "porque": "New Year's Eve with a samba circle in Gamboa, in Little Africa, at a popular price.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -290,10 +290,24 @@
   {
    "data": "2026-12-31",
    "hora": "20:00",
+   "titulo": "João Gomes",
+   "local": "Brava Arena Jockey",
+   "bairro": "Gávea",
+   "porque": "João Gomes at Brava Arena Jockey, one of the most sought-after New Year's Eve shows in Rio.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-7d1099f28a&dia=2026-12-31"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "20:00",
    "titulo": "Réveillon com o Baile Charme do Guto DJ",
    "local": "Elandre Casa de Festas",
    "bairro": "Madureira",
-   "porque": "Free, in Madureira.",
+   "porque": "Free New Year's Eve with a charme dance party in the North Zone.",
    "gratis": true,
    "na_rua": false,
    "areas": [
@@ -301,21 +315,6 @@
     "Festas & Feiras"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-af2c20d966&dia=2026-12-31"
-  },
-  {
-   "data": "2026-12-31",
-   "hora": "21:00",
-   "titulo": "Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove",
-   "local": "Museu do Amanhã",
-   "bairro": "Centro",
-   "porque": "In Centro.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2e3d620019&dia=2026-12-31"
   },
   {
    "data": "2027-01-01",

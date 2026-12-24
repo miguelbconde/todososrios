@@ -278,7 +278,7 @@
 - **28/12**: Ivan Lins: 80 anos; Samba do Trabalhador com Moacyr Luz: último samba do ano; O Quebra-Nozes – versão de Thiago Soares
 - **29/12**: Feyjão canta Jorge Aragão; Mar de Choro; Marimbonde na Rua: festa da firma
 - **30/12**: Festival de Verão do Rio: Alok – Rave the World; O Xaxadinho no Severyna; Samba do Velho Preto
-- **31/12**: Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove; Réveillon com o Baile Charme do Guto DJ; Réveillon com Samba da Constituição
+- **31/12**: João Gomes; Réveillon com Samba da Constituição; Réveillon com o Baile Charme do Guto DJ
 - **01/01**: Abrindo Caminhos: Terreiro de Crioulo no Renascença; Forró da Praça; Festival de Verão do Rio: Festa RARO
 - **02/01**: Deixa Clarear, musical sobre Clara Nunes; Feijoada da Família Portelense; Abram Alas! Mangueira, Mocidade e puxadores do samba
 - **03/01**: Renan Oliveira no Quintal; Festival de Verão do Rio: Sound of Sunset, com Mochakk; Roda de Samba do Bom Gosto no Renascença

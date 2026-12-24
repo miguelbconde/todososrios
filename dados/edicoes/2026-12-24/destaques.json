@@ -93,19 +93,16 @@
   ],
   "2026-12-31": [
    {
-    "id": "f-2e3d620019",
-    "porque": "Em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-af2c20d966",
-    "porque": "De graça, em Madureira.",
-    "automatico": true
+    "id": "f-7d1099f28a",
+    "porque": "João Gomes na Brava Arena Jockey, num dos shows de maior procura da virada no Rio."
    },
    {
     "id": "f-f9ce995f28",
-    "porque": "A preço popular, em Gamboa.",
-    "automatico": true
+    "porque": "Virada com roda de samba na Gamboa, na Pequena África, a preço popular."
+   },
+   {
+    "id": "f-af2c20d966",
+    "porque": "Réveillon de graça com baile charme na Zona Norte."
    }
   ],
   "2027-01-01": [
@@ -768,7 +765,6 @@
   }
  ],
  "automaticos": [
-  "2026-12-31",
   "2027-01-01",
   "2027-01-02",
   "2027-01-03",
