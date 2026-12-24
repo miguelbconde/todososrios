@@ -200,13 +200,13 @@
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
+    "id": "grade-34e8ca4697",
+    "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-95acc1be60",
-    "porque": "Em Leblon.",
+    "id": "f-30327b9bf9",
+    "porque": "Em Centro.",
     "automatico": true
    }
   ],
@@ -217,8 +217,8 @@
     "automatico": true
    },
    {
-    "id": "f-5c61a0e5f6",
-    "porque": "A preço popular, em Glória.",
+    "id": "grade-b0b665d02f",
+    "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
@@ -297,6 +297,11 @@
   ],
   "2027-01-12": [
    {
+    "id": "grade-5e0dc5eb51",
+    "porque": "Em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
     "automatico": true
@@ -309,8 +314,8 @@
     "automatico": true
    },
    {
-    "id": "f-40ca824420",
-    "porque": "Em Centro.",
+    "id": "grade-2748d0fc48",
+    "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
@@ -389,6 +394,11 @@
   ],
   "2027-01-18": [
    {
+    "id": "grade-24c595ff8f",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
     "automatico": true
@@ -401,7 +411,7 @@
     "automatico": true
    },
    {
-    "id": "f-d3cd20fe6a",
+    "id": "grade-26658b9e9d",
     "porque": "Em Centro.",
     "automatico": true
    },
@@ -486,17 +496,22 @@
     "automatico": true
    },
    {
-    "id": "f-6dad32d7c9",
-    "porque": "Em Madureira.",
+    "id": "grade-937750f28b",
+    "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-b9233ae8e4",
-    "porque": "A preço popular, em Centro.",
+    "id": "f-6dad32d7c9",
+    "porque": "Em Madureira.",
     "automatico": true
    }
   ],
   "2027-01-25": [
+   {
+    "id": "grade-887e90a5ee",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
    {
     "id": "f-5b5c86ca14",
     "porque": "Em Copacabana.",
@@ -588,8 +603,8 @@
     "automatico": true
    },
    {
-    "id": "f-0f010d464c",
-    "porque": "Em Gávea.",
+    "id": "grade-29efd6285c",
+    "porque": "De graça, em Centro.",
     "automatico": true
    }
   ],
@@ -600,13 +615,13 @@
     "automatico": true
    },
    {
-    "id": "f-6a63990a1f",
-    "porque": "Em Bangu.",
+    "id": "grade-7f6a71ea58",
+    "porque": "De graça, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-ae87c0f6a3",
-    "porque": "Em Centro.",
+    "id": "f-6a63990a1f",
+    "porque": "Em Bangu.",
     "automatico": true
    }
   ],
@@ -640,6 +655,13 @@
    {
     "id": "f-a92a19f25d",
     "porque": "Em Cinelândia.",
+    "automatico": true
+   }
+  ],
+  "2027-02-05": [
+   {
+    "id": "grade-cfbd435efa",
+    "porque": "De graça, em Centro.",
     "automatico": true
    }
   ],
@@ -772,6 +794,7 @@
   "2027-02-02",
   "2027-02-03",
   "2027-02-04",
+  "2027-02-05",
   "2027-02-07",
   "2027-02-12",
   "2027-02-15",

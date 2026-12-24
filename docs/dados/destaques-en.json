@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T07:24-03:00",
+ "atualizado_em": "2026-12-24T08:00-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -533,6 +533,20 @@
   },
   {
    "data": "2027-01-06",
+   "hora": "15:00",
+   "titulo": "Kramer vs. Kramer",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "bairro": "Centro",
+   "porque": "Free, in Centro.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Cinema"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=grade-34e8ca4697&dia=2027-01-06"
+  },
+  {
+   "data": "2027-01-06",
    "hora": "19:00",
    "titulo": "Aurora – O Despertar da Mulher Exausta",
    "local": "Teatro Firjan SESI Centro",
@@ -558,20 +572,6 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-8191bbf8ba&dia=2027-01-06"
-  },
-  {
-   "data": "2027-01-06",
-   "hora": "20:00",
-   "titulo": "Ondina, sobre o mar e outras bossas",
-   "local": "Teatro Municipal Café Pequeno",
-   "bairro": "Leblon",
-   "porque": "In Leblon.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-95acc1be60&dia=2027-01-06"
   }
  ]
 }
