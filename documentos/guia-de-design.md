@@ -443,3 +443,10 @@ Motivo: sites feitos com IA estão ficando parecidos entre si (fundo creme, tít
 - Resultado: a lista do dia fica cerca de 30% mais curta.
 
 Correção junto: "A boa" dentro da lista ganhou o cartão com borda previsto (antes só aparecia a etiqueta).
+
+**Correção dos botões (24/12/2026).** Regra geral: todo botão que liga também desliga no segundo toque, e nenhum botão pode ficar sem efeito.
+- "Em cartaz" e "As boas do mês" desligam no segundo toque e voltam ao dia em que a pessoa estava (ou a hoje).
+- Escolher um dia, "Em cartaz" ou "As boas do mês" durante uma busca encerra a busca (antes o botão mudava de cor e a lista ficava igual).
+- "Região" e "Seção", depois de fechados, continuam fechados mesmo com filtro ligado; o número ao lado do nome lembra o filtro.
+- A grade dos cinemas que abre com o filtro Cinema volta a fechar quando ele é desligado.
+- No computador, escolher um dia no painel lateral leva ao alto da lista.
