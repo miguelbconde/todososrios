@@ -270,7 +270,7 @@
    "cartaz": {
     "inicio": null,
     "fim": null,
-    "horario": "Terça a domingo, 9h–16h"
+    "horario": "Terça a domingo, 9h–16h; fecha nas datas comemorativas de fim de ano"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -282,11 +282,11 @@
    "sinopse": "Exposição principal do museu, na Gávea.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/115430",
-   "trecho_fonte": "Exposição Principal do Museu Histórico da Cidade Terça-feira a domingo, das 9h às 16h. Grátis. Livre.",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página do evento, achada em a Sympla (Exposição principal).",
+   "trecho_fonte": "Exposição Principal do Museu Histórico da Cidade Terça-feira a domingo, das 9h às 16h. Grátis. Livre. || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas.",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página do evento, achada em a Sympla (Exposição principal). Em 24/12: o PDF não lista os dias em que os museus fecham.",
    "id": "2026-11-19-008",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Pai – Pretos no Branco, de Diogo Brozoski",
@@ -302,7 +302,7 @@
    "cartaz": {
     "inicio": null,
     "fim": "2027-01-17",
-    "horario": "Quarta a domingo, 10h–17h"
+    "horario": "Quarta a domingo, 10h–17h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -314,11 +314,11 @@
    "sinopse": "Ilustrações e pinturas inéditas em que o artista, homem branco e pai de duas crianças negras, trata da paternidade e das questões afrodiaspóricas da sua família.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/116177",
-   "trecho_fonte": "\"Pai – Pretos no Branco\", de Diogo Brozoski Quarta-feira a domingo, das 10h às 17h. Até 06/12 . Grátis. Livre || (PDF 17/12–03/01) Exposição \"Pai – Pretos no Branco\", de Diogo Brozoski [...] Quarta-feira a domingo, das 10h às 17h. Até 17/01",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Prorrogada até 17/01 segundo o PDF de 17/12.",
+   "trecho_fonte": "\"Pai – Pretos no Branco\", de Diogo Brozoski Quarta-feira a domingo, das 10h às 17h. Até 06/12 . Grátis. Livre || (PDF 17/12–03/01) Exposição \"Pai – Pretos no Branco\", de Diogo Brozoski [...] Quarta-feira a domingo, das 10h às 17h. Até 17/01 || (PDF 17/12–03/01) Centros Culturais fecham dia 21/12",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Prorrogada até 17/01 segundo o PDF de 17/12. Em 24/12: o PDF não diz quando os centros culturais reabrem.",
    "id": "2026-11-19-009",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "CORPO: onde a memória e os processos se inscrevem",
@@ -366,7 +366,7 @@
    "cartaz": {
     "inicio": null,
     "fim": "2027-01-17",
-    "horario": "Quarta a domingo, 10h–17h"
+    "horario": "Quarta a domingo, 10h–17h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -378,11 +378,11 @@
    "sinopse": "A artista leva para o bordado os traços e as curvas do imaginário do Rio, em diálogo com croquis de Niemeyer e Le Corbusier.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/116177",
-   "trecho_fonte": "Exposição \"Uma vida à beira-mar sob o olhar do arquiteto\", de Gisele Nossar Quarta-feira a domingo, das 10h às 17h. Até 06/12 . Grátis. Livre || (PDF 17/12–03/01) Exposição \"Uma vida à beira-mar sob o olhar do arquiteto\", de Gisele [...] Quarta-feira a domingo, das 10h às 17h. Até 17/01",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Prorrogada até 17/01 segundo o PDF de 17/12.",
+   "trecho_fonte": "Exposição \"Uma vida à beira-mar sob o olhar do arquiteto\", de Gisele Nossar Quarta-feira a domingo, das 10h às 17h. Até 06/12 . Grátis. Livre || (PDF 17/12–03/01) Exposição \"Uma vida à beira-mar sob o olhar do arquiteto\", de Gisele [...] Quarta-feira a domingo, das 10h às 17h. Até 17/01 || (PDF 17/12–03/01) Centros Culturais fecham dia 21/12",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Prorrogada até 17/01 segundo o PDF de 17/12. Em 24/12: o PDF não diz quando os centros culturais reabrem.",
    "id": "2026-11-19-011",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Exposição permanente Getúlio Vargas",
@@ -398,7 +398,7 @@
    "cartaz": {
     "inicio": null,
     "fim": null,
-    "horario": "Quarta a domingo, 10h–17h"
+    "horario": "Quarta a domingo, 10h–17h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -410,11 +410,11 @@
    "sinopse": "Exposição permanente do memorial, na Glória.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/116177",
-   "trecho_fonte": "Exposição permanente Getulio Vargas Quarta-feira a domingo, das 10h às 17h. Grátis. Livre.",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz).",
+   "trecho_fonte": "Exposição permanente Getulio Vargas Quarta-feira a domingo, das 10h às 17h. Grátis. Livre. || (PDF 17/12–03/01) Centros Culturais fecham dia 21/12",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Em 24/12: o PDF não diz quando os centros culturais reabrem.",
    "id": "2026-11-19-012",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Moraes Musical Moreira",
@@ -686,23 +686,23 @@
    "cartaz": {
     "inicio": "2026-11-19",
     "fim": "2027-11-17",
-    "horario": "Quinta a terça, 10h–18h (última entrada 17h)"
+    "horario": "Quinta a terça, 10h–18h (última entrada 17h); fecha nas datas comemorativas de fim de ano"
    },
-   "preco_texto": "R$ 20 a R$ 40",
-   "preco_min": 20,
-   "preco_max": 40,
-   "gratis": false,
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
    "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
-   "sinopse": "Às vésperas dos 130 anos do Morro da Providência, a mostra reúne cerca de 300 fotografias de moradores e dez histórias, em curadoria feita pelo museu com o território. Abre nesta quinta.",
+   "sinopse": "Às vésperas dos 130 anos do Morro da Providência, a mostra reúne cerca de 300 fotografias de moradores e dez histórias, em curadoria feita pelo museu com o território.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://museudoamanha.org.br/exposicoes/agora",
-   "trecho_fonte": "Exposição “Providência 130: Histórias que Fazem Território” Quinta a terça-feira, das 10h às 18h (última entrada às 17h). De 19/11 a 17/11/2027. R$ 20 a R$ 40. Livre.",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição).",
+   "trecho_fonte": "Exposição “Providência 130: Histórias que Fazem Território” Quinta a terça-feira, das 10h às 18h (última entrada às 17h). De 19/11 a 17/11/2027. R$ 20 a R$ 40. Livre. || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas. || (PDF 17/12–03/01) Exposição Providência 130 [...] Grátis. Livre.",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição). Em 24/12: o PDF passou a dar entrada grátis (antes, R$ 20 a R$ 40); vale o mais recente. Sinopse sem \"Abre nesta quinta\".",
    "id": "2026-11-19-020",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Visita mediada: Imersão",
@@ -786,7 +786,7 @@
    "cartaz": {
     "inicio": null,
     "fim": null,
-    "horario": "Quinta a terça, 10h–18h (última entrada 17h)"
+    "horario": "Quinta a terça, 10h–18h (última entrada 17h); fecha nas datas comemorativas de fim de ano"
    },
    "preco_texto": "R$ 20 a R$ 40",
    "preco_min": 20,
@@ -798,11 +798,11 @@
    "sinopse": "Exposição principal do museu: uma narrativa multimídia em cinco momentos (Cosmos, Terra, Antropoceno, Amanhãs e Nós).",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://museudoamanha.org.br/exposicoes/775/do-cosmos-a-nos",
-   "trecho_fonte": "Exposição principal do Museu do Amanhã “Do Cosmos a Nós” Quinta a terça-feira, das 10h às 18h (última entrada às 17h). R$ 20 a R$ 40. Livre.",
-   "nota_redacao": "Link trocado em 25/11/2026 da agenda geral da Prefeitura pela página da exposição no site do museu (endereço conferido pelo MigShow em 25/11; o site do museu barra leitores automáticos).",
+   "trecho_fonte": "Exposição principal do Museu do Amanhã “Do Cosmos a Nós” Quinta a terça-feira, das 10h às 18h (última entrada às 17h). R$ 20 a R$ 40. Livre. || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas.",
+   "nota_redacao": "Link trocado em 25/11/2026 da agenda geral da Prefeitura pela página da exposição no site do museu (endereço conferido pelo MigShow em 25/11; o site do museu barra leitores automáticos). Em 24/12: o PDF não lista os dias em que os museus fecham.",
    "id": "2026-11-19-023",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Abertura da exposição “7 Ervas”",
@@ -850,7 +850,7 @@
    "cartaz": {
     "inicio": "2026-11-20",
     "fim": "2027-01-10",
-    "horario": "Terça a domingo, 10h–17h (Galeria Berê)"
+    "horario": "Terça a domingo, 10h–17h (Galeria Berê); fecha nas datas comemorativas de fim de ano"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -862,11 +862,11 @@
    "sinopse": "Sete artistas mulheres partem dos usos e sentidos das ervas nos saberes afro-brasileiros para falar de proteção, memória, cuidado e renovação. Curadoria de Marcelo Campos, na Galeria Berê.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/129527",
-   "trecho_fonte": "ABERTURA - Exposição “7 Ervas’ Terça-feira a domingo, das 10h às 17h, na Galeria Berê. De 20/11 a 10/01/2027. Grátis. Livre.",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação diária do Muhcab na Sympla (vale para as exposições em cartaz).",
+   "trecho_fonte": "ABERTURA - Exposição “7 Ervas’ Terça-feira a domingo, das 10h às 17h, na Galeria Berê. De 20/11 a 10/01/2027. Grátis. Livre. || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas.",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação diária do Muhcab na Sympla (vale para as exposições em cartaz). Em 24/12: o PDF não lista os dias em que os museus fecham.",
    "id": "2026-11-19-025",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Samba da Dida Bar",
@@ -946,7 +946,7 @@
    "cartaz": {
     "inicio": null,
     "fim": null,
-    "horario": "Terça a domingo, 10h–17h"
+    "horario": "Terça a domingo, 10h–17h; fecha nas datas comemorativas de fim de ano"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -958,11 +958,11 @@
    "sinopse": "Exposição em cartaz no Muhcab, na Gamboa.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/129527",
-   "trecho_fonte": "Exposição “Protagonismos: Memória, Orgulho e Identidade” Terça-feira a domingo, das 10h às 17h. Grátis. Livre.",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação diária do Muhcab na Sympla (vale para as exposições em cartaz).",
+   "trecho_fonte": "Exposição “Protagonismos: Memória, Orgulho e Identidade” Terça-feira a domingo, das 10h às 17h. Grátis. Livre. || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas.",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação diária do Muhcab na Sympla (vale para as exposições em cartaz). Em 24/12: o PDF não lista os dias em que os museus fecham.",
    "id": "2026-11-19-028",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Bebês no MAR – exposição Guilherme Kid",
@@ -1172,7 +1172,7 @@
    "cartaz": {
     "inicio": null,
     "fim": null,
-    "horario": "Segunda a sábado, 10h–18h"
+    "horario": "Segunda a sábado, 10h–18h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -1184,10 +1184,11 @@
    "sinopse": "Exposição em cartaz no centro de arte.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://cultura.prefeitura.rio/agendacultural/",
-   "trecho_fonte": "Exposição “Programa Hélio Oiticica” Segunda-feira a sábado, das 10h às 18h. Grátis. Livre.",
-   "nota_redacao": "",
+   "trecho_fonte": "Exposição “Programa Hélio Oiticica” Segunda-feira a sábado, das 10h às 18h. Grátis. Livre. || (PDF 17/12–03/01) Centros Culturais fecham dia 21/12",
+   "nota_redacao": "Em 24/12: o PDF não diz quando os centros culturais reabrem.",
    "id": "2026-11-19-035",
-   "entrou_em": "2026-11-19"
+   "entrou_em": "2026-11-19",
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "12º Cortejo da Tia Ciata",
@@ -1342,7 +1343,7 @@
    "cartaz": {
     "inicio": null,
     "fim": null,
-    "horario": "Segunda a sexta, 9h–17h"
+    "horario": "Segunda a sexta, 9h–17h; fechado de 20/12 a 4/1"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -1354,10 +1355,11 @@
    "sinopse": "Modelo da futura biblioteca projetada por Francis Kéré para a Praça Onze, legado do Rio Capital Mundial do Livro.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://cultura.prefeitura.rio/agendacultural/",
-   "trecho_fonte": "Exposição da Maquete da Biblioteca dos Saberes Segunda a sexta-feira, das 9h às 17h. Grátis. Livre.",
-   "nota_redacao": "",
+   "trecho_fonte": "Exposição da Maquete da Biblioteca dos Saberes Segunda a sexta-feira, das 9h às 17h. Grátis. Livre. || (PDF 17/12–03/01) Bibliotecas e espaços de leitura fecham 20/12 a 04/01",
+   "nota_redacao": "Em 24/12: recesso das bibliotecas, pelo PDF da Secretaria.",
    "id": "2026-11-19-041",
-   "entrou_em": "2026-11-19"
+   "entrou_em": "2026-11-19",
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Roda de conversa com Vanessa Gomes sobre “Fora do Lugar”",
@@ -2028,7 +2030,7 @@
    "cartaz": {
     "inicio": null,
     "fim": null,
-    "horario": "Terça a domingo, 10h–17h"
+    "horario": "Terça a domingo, 10h–17h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -2040,11 +2042,11 @@
    "sinopse": "Exposição em cartaz no Centro da Música Carioca.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://www.sympla.com.br/produtor/centrodamusicacariocaarturdatavola",
-   "trecho_fonte": "Exposição “Música Brasilis” Terça-feira a domingo, das 10h às 17h. Grátis. Livre.",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página do Centro da Música Carioca na Sympla, com endereço e programação.",
+   "trecho_fonte": "Exposição “Música Brasilis” Terça-feira a domingo, das 10h às 17h. Grátis. Livre. || (PDF 17/12–03/01) Centros Culturais fecham dia 21/12",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página do Centro da Música Carioca na Sympla, com endereço e programação. Em 24/12: o PDF não diz quando os centros culturais reabrem.",
    "id": "2026-11-19-062",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Renaissance Cyclique – Premye Etensèl",
@@ -2188,7 +2190,7 @@
    "cartaz": {
     "inicio": null,
     "fim": "2027-01-12",
-    "horario": "Terça a domingo, a partir das 10h"
+    "horario": "Terça a domingo, a partir das 10h; fechado de 21/12 a 5/1"
    },
    "preco_texto": "Grátis",
    "preco_min": null,
@@ -2200,11 +2202,11 @@
    "sinopse": "Pinturas que partem do corpo travesti e trans como lugar de memória, desejo e invenção. Ocupação da Galeria L.",
    "fonte": "Programação Semanal da Cultura Rio 19–25/11 (PDF SMC)",
    "link": "https://bileto.sympla.com.br/event/130383",
-   "trecho_fonte": "Ocupação Galeria L: “Cravejar o Corpo, Inventar o Mundo com: Madah Sodré” Visitação de terça a domingo, das 10h. Até 12/01/2027. Grátis. Livre.",
-   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página do evento na Sympla (Ocupação Galeria L, temporada de 1º a 16/12; a de 21 a 29/11 é a página 129085).",
+   "trecho_fonte": "Ocupação Galeria L: “Cravejar o Corpo, Inventar o Mundo com: Madah Sodré” Visitação de terça a domingo, das 10h. Até 12/01/2027. Grátis. Livre. || (PDF 17/12–03/01) Arenas e Areninhas fecham 21/12 a 05/01/2027",
+   "nota_redacao": "Link trocado em 28/11: a página da Secretaria deu lugar à página do evento na Sympla (Ocupação Galeria L, temporada de 1º a 16/12; a de 21 a 29/11 é a página 129085). Em 24/12: recesso das arenas, pelo PDF da Secretaria.",
    "id": "2026-11-19-067",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "Música Terapia – Banda Filarmônica Maestro Nunes",
@@ -3225,7 +3227,7 @@
    "cartaz": {
     "inicio": null,
     "fim": "2027-08-03",
-    "horario": "Quinta a terça, 10h–18h (última entrada 17h)"
+    "horario": "Quinta a terça, 10h–18h (última entrada 17h); fecha nas datas comemorativas de fim de ano"
    },
    "preco_texto": "R$ 20 a R$ 40",
    "preco_min": 20,
@@ -3237,11 +3239,11 @@
    "sinopse": "Exposição imersiva que trata o fogo como tecnologia, linguagem e força política.",
    "fonte": "Programação Semanal da Cultura Rio 12–18/11 (PDF SMC)",
    "link": "https://museudoamanha.org.br/exposicoes/agora",
-   "trecho_fonte": "Exposição \"País Brasa, Planeta Fogo\" Quinta a terça-feira, das 10h às 18h (última entrada às 17h). Até 03/08/2027. R$ 20 a R$ 40. Livre.",
-   "nota_redacao": "Consta no PDF semanal anterior, com data de encerramento em 2027; o PDF desta semana não repete a exposição. Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição).",
+   "trecho_fonte": "Exposição \"País Brasa, Planeta Fogo\" Quinta a terça-feira, das 10h às 18h (última entrada às 17h). Até 03/08/2027. R$ 20 a R$ 40. Livre. || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas.",
+   "nota_redacao": "Consta no PDF semanal anterior, com data de encerramento em 2027; o PDF desta semana não repete a exposição. Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição). Em 24/12: o PDF não lista os dias em que os museus fecham.",
    "id": "2026-11-19-098",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "A Cidade entre o Jardim e a Baía",
@@ -3257,23 +3259,23 @@
    "cartaz": {
     "inicio": null,
     "fim": "2027-09-21",
-    "horario": "Quinta a terça, 10h–18h"
+    "horario": "Quinta a terça, 10h–18h; fecha nas datas comemorativas de fim de ano"
    },
-   "preco_texto": "R$ 20 a R$ 40",
-   "preco_min": 20,
-   "preco_max": 40,
-   "gratis": false,
+   "preco_texto": "Grátis",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": true,
    "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
    "sinopse": "Instalação ao ar livre sobre a relação do Rio com a natureza, o espaço público e a Baía de Guanabara.",
    "fonte": "Programação Semanal da Cultura Rio 12–18/11 (PDF SMC)",
    "link": "https://museudoamanha.org.br/exposicoes/agora",
-   "trecho_fonte": "Exposição \"A Cidade entre o Jardim e a Baía\" Quinta a terça-feira, das 10h às 18h (última entrada às 17h). Até 21/09/27. R$ 20 a R$ 40. Livre.",
-   "nota_redacao": "Consta no PDF semanal anterior, com data de encerramento em 2027; o PDF desta semana não repete a exposição. Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição).",
+   "trecho_fonte": "Exposição \"A Cidade entre o Jardim e a Baía\" Quinta a terça-feira, das 10h às 18h (última entrada às 17h). Até 21/09/27. R$ 20 a R$ 40. Livre. || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas. || (PDF 17/12–03/01) Exposição “A Cidade entre o Jardim e a Baía” [...] Até 21/09/27. Grátis. Livre. [...] na área externa do Museu",
+   "nota_redacao": "Consta no PDF semanal anterior, com data de encerramento em 2027; o PDF desta semana não repete a exposição. Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição). Em 24/12: o PDF passou a dar entrada grátis (antes, R$ 20 a R$ 40); vale o mais recente.",
    "id": "2026-11-19-099",
    "entrou_em": "2026-11-19",
-   "atualizado_em": "2026-11-28"
+   "atualizado_em": "2026-12-24"
   },
   {
    "titulo": "MEME: no Br@sil da memeficação",
@@ -7102,7 +7104,7 @@
    "cartaz": {
     "inicio": "2026-12-12",
     "fim": "2027-02-28",
-    "horario": "Quinta a terça, 11h–18h (última entrada às 17h); fechado às quartas"
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h); fechado às quartas; fecha nas datas comemorativas de fim de ano"
    },
    "sessoes": [],
    "preco_texto": "R$ 20 (inteira) e R$ 10 (meia); terças gratuitas",
@@ -7112,7 +7114,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Página própria da exposição no site do MAR não encontrada na ronda; link da página da ArtRio.",
+   "nota_redacao": "Página própria da exposição no site do MAR não encontrada na ronda; link da página da ArtRio. Em 24/12: o PDF não lista os dias em que os museus fecham.",
    "aviso": "",
    "titulo": "Vivências do Morro: experimentações fotográficas na Pequena África",
    "areas": [
@@ -7126,9 +7128,10 @@
    "sinopse": "Coletiva de fotografias feitas em oficinas inspiradas na exposição 'Tião, um fotógrafo da Providência', que juntam fotografia documental e saberes populares da Pequena África. Curadoria dos fotógrafos e moradores Beatriz Gimenes, Douglas Dobby e Maurício Hora.",
    "fonte": "Agenda da ArtRio; Arte que Acontece (radar)",
    "link": "https://artrio.com/agenda-cultural/museu-de-arte-do-rio-vivencias-do-morro",
-   "trecho_fonte": "ArtRio: 12.DEC - 28.FEB Museu de Arte do Rio | Vivências do Morro, coletiva . Exposição reúne registros fotográficos produzidos a partir de uma experiência coletiva que conecta fotografia documental, saberes populares… Museu de Arte do Rio (MAR) | Praça Mauá, 5 - Centro Visitação das 11h às 18h (última entrada às 17h). Fechado às quartas-feiras. Terças gratuitas. || Arte que Acontece: aberta de 2026-12-12 até 2027-02-28 [...] A mostra apresenta registros produzidos durante oficinas inspiradas na exposição Tião, um fotógrafo da Providência || Realizadas a partir do Programa de Vizinhos da Escola do Olhar, as oficinas foram desenvolvidas em colaboração com os fotógrafos e moradores locais Beatriz Gimenes, Douglas Dobby e Maurício Hora, que também atuaram como mediadores e que assinam a curadoria da exposição. [...] De 12 de dezembro de 2026 a 28 de fevereiro de 2027 Fechado às quartas-feiras. Terças gratuitas Visitação das 11h às 18h (última entrada às 17h) Ingressos: R$ 20,00 (inteira) e R$ 10,00 (meia)",
+   "trecho_fonte": "ArtRio: 12.DEC - 28.FEB Museu de Arte do Rio | Vivências do Morro, coletiva . Exposição reúne registros fotográficos produzidos a partir de uma experiência coletiva que conecta fotografia documental, saberes populares… Museu de Arte do Rio (MAR) | Praça Mauá, 5 - Centro Visitação das 11h às 18h (última entrada às 17h). Fechado às quartas-feiras. Terças gratuitas. || Arte que Acontece: aberta de 2026-12-12 até 2027-02-28 [...] A mostra apresenta registros produzidos durante oficinas inspiradas na exposição Tião, um fotógrafo da Providência || Realizadas a partir do Programa de Vizinhos da Escola do Olhar, as oficinas foram desenvolvidas em colaboração com os fotógrafos e moradores locais Beatriz Gimenes, Douglas Dobby e Maurício Hora, que também atuaram como mediadores e que assinam a curadoria da exposição. [...] De 12 de dezembro de 2026 a 28 de fevereiro de 2027 Fechado às quartas-feiras. Terças gratuitas Visitação das 11h às 18h (última entrada às 17h) Ingressos: R$ 20,00 (inteira) e R$ 10,00 (meia) || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas.",
    "id": "f-0609938601",
-   "entrou_em": "2026-12-18"
+   "entrou_em": "2026-12-18",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -23431,7 +23434,7 @@
   {
    "cartaz": {
     "inicio": "2026-12-01",
-    "fim": "2026-12-31",
+    "fim": "2026-12-20",
     "horario": ""
    },
    "sessoes": [],
@@ -23442,7 +23445,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla só dá o período (1 a 31/12) e o título; horário de visitação, preço e conteúdo da mostra não informados. Organizador: órgão público (Município do Rio).",
+   "nota_redacao": "A listagem da Sympla só dá o período (1 a 31/12) e o título; horário de visitação, preço e conteúdo da mostra não informados. Organizador: órgão público (Município do Rio). Em 24/12: a areninha fecha em 21/12 e só reabre depois do fim da mostra; fim antecipado para 20/12.",
    "aviso": "",
    "titulo": "Nova Maré 95",
    "areas": [
@@ -23456,9 +23459,10 @@
    "sinopse": "Exposição \"Nova Maré 95\" na Areninha Cultural Herbert Vianna, na Maré, em cartaz em dezembro.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://bileto.sympla.com.br/event/117243",
-   "trecho_fonte": "2026-12-01 00:00 até 2026-12-31 00:00 | Exposição Nova Maré 95 | Areninha Cultural Herbert Vianna - Maré, R. Evanildo Alves, s/nº  | organizador: Município de Rio de Janeiro - Areninha Cultural Herbert Vianna | https://bileto.sympla.com.br/event/117243 | TEMPORADA em cartaz na semana até 2026-12-09: dias não informados",
+   "trecho_fonte": "2026-12-01 00:00 até 2026-12-31 00:00 | Exposição Nova Maré 95 | Areninha Cultural Herbert Vianna - Maré, R. Evanildo Alves, s/nº  | organizador: Município de Rio de Janeiro - Areninha Cultural Herbert Vianna | https://bileto.sympla.com.br/event/117243 | TEMPORADA em cartaz na semana até 2026-12-09: dias não informados || (PDF 17/12–03/01) Arenas e Areninhas fecham 21/12 a 05/01/2027",
    "id": "f-6babff2888",
-   "entrou_em": "2026-12-03"
+   "entrou_em": "2026-12-03",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -27702,17 +27706,17 @@
    "cartaz": {
     "inicio": "2026-11-03",
     "fim": "2027-02-28",
-    "horario": ""
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h); fecha nas datas comemorativas de fim de ano"
    },
    "sessoes": [],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 10 a R$ 20 (terças, grátis)",
+   "preco_min": 10,
+   "preco_max": 20,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Nenhuma fonte oficial do MAR na ronda; fatos do portal Arte que Acontece. Horário de visitação e preço não informados pela fonte (o MAR costuma abrir de quinta a terça; conferir).",
+   "nota_redacao": "Nenhuma fonte oficial do MAR na ronda; fatos do portal Arte que Acontece. Horário de visitação e preço não informados pela fonte (o MAR costuma abrir de quinta a terça; conferir). Em 24/12: horário, preço e classificação completados pelo PDF.",
    "aviso": "",
    "titulo": "Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID",
    "areas": [
@@ -27726,9 +27730,10 @@
    "sinopse": "O MAR recebe 115 obras de 28 países da coleção de arte latino-americana e caribenha do Grupo BID, originalmente abrigada na sede do grupo em Washington; o Brasil é o primeiro país a recebê-la.",
    "fonte": "Arte que Acontece",
    "link": "https://artequeacontece.com.br/evento/pluralidades-insulares-no-museu-de-arte-do-rio/",
-   "trecho_fonte": "em cartaz na edição que termina em 2026-11-25 | aberta de 2026-11-03 até 2027-02-28 | “Pluralidades Insulares” no Museu de Arte do Rio | Museu de Arte do Rio, Praça Mauá, 5 - Centro, Rio de Janeiro | preço não informado | https://artequeacontece.com.br/evento/pluralidades-insulares-no-museu-de-arte-do-rio/ || O Museu de Arte do Rio (MAR) abre o seu espaço para a mostra “Pluralidades Insulares: arte latino-americana e caribenha da Coleção de arte do BID (Grupo Banco Interamericano de Desenvolvimento)” . O Brasil é o primeiro país a receber esta coleção de 115 obras de 28 países, originalmente abrigada na sede do Grupo BID em Washington",
+   "trecho_fonte": "em cartaz na edição que termina em 2026-11-25 | aberta de 2026-11-03 até 2027-02-28 | “Pluralidades Insulares” no Museu de Arte do Rio | Museu de Arte do Rio, Praça Mauá, 5 - Centro, Rio de Janeiro | preço não informado | https://artequeacontece.com.br/evento/pluralidades-insulares-no-museu-de-arte-do-rio/ || O Museu de Arte do Rio (MAR) abre o seu espaço para a mostra “Pluralidades Insulares: arte latino-americana e caribenha da Coleção de arte do BID (Grupo Banco Interamericano de Desenvolvimento)” . O Brasil é o primeiro país a receber esta coleção de 115 obras de 28 países, originalmente abrigada na sede do Grupo BID em Washington || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas. || (PDF 17/12–03/01) Exposição “Pluralidades Insulares” [...] Quinta a terça-feira, das 11h às 18h (última entrada às 17h). Até 28/02/2027. R$ 10 a R$ 20 (terças-feiras são gratuitas). Livre.",
    "id": "f-870b74aa68",
-   "entrou_em": "2026-11-24"
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -39580,7 +39585,7 @@
    "cartaz": {
     "inicio": null,
     "fim": "2027-02-21",
-    "horario": "Quinta a terça, 11h–18h (última entrada às 17h)"
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h); fecha nas datas comemorativas de fim de ano"
    },
    "sessoes": [],
    "preco_texto": "R$ 10 a R$ 20 (terças, grátis)",
@@ -39590,7 +39595,7 @@
    "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "O PDF diz que a mostra abriu em 18 de setembro. Link da Secretaria: não achamos página própria do evento na ronda.",
+   "nota_redacao": "O PDF diz que a mostra abriu em 18 de setembro. Link da Secretaria: não achamos página própria do evento na ronda. Em 24/12: o PDF não lista os dias em que os museus fecham.",
    "aviso": "",
    "tipo": "cartaz",
    "areas": [
@@ -39602,11 +39607,12 @@
    "endereco": "Praça Mauá, 5",
    "bairro": "Centro",
    "regiao": "Centro",
-   "trecho_fonte": "Exposição “Quem me ensinou sabia” [...] Quinta a terça-feira, das 11h às 18h (última entrada às 17h). Até 21/02/2027. [...] Terreiros, quintais, rodas e agremiações de samba aparecem nas narrativas",
+   "trecho_fonte": "Exposição “Quem me ensinou sabia” [...] Quinta a terça-feira, das 11h às 18h (última entrada às 17h). Até 21/02/2027. [...] Terreiros, quintais, rodas e agremiações de samba aparecem nas narrativas || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas.",
    "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
    "link": "https://cultura.prefeitura.rio/agendacultural/",
    "id": "f-ca3c94d327",
-   "entrou_em": "2026-12-17"
+   "entrou_em": "2026-12-17",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -42455,17 +42461,17 @@
    "cartaz": {
     "inicio": "2026-09-15",
     "fim": "2027-02-28",
-    "horario": ""
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h); fecha nas datas comemorativas de fim de ano"
    },
    "sessoes": [],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "R$ 10 a R$ 20 (terças, grátis)",
+   "preco_min": 10,
+   "preco_max": 20,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Nenhuma fonte oficial do MAR na ronda; fatos do Arte que Acontece. Horário e preço não informados por esta fonte.",
+   "nota_redacao": "Nenhuma fonte oficial do MAR na ronda; fatos do Arte que Acontece. Horário e preço não informados por esta fonte. Em 24/12: horário, preço e classificação completados pelo PDF.",
    "titulo": "Tainan Cabral: Armadilhas no Paraíso",
    "areas": [
     "Artes Visuais"
@@ -42478,9 +42484,10 @@
    "sinopse": "Primeira individual institucional de Tainan Cabral, construída a partir da Zona Oeste do Rio, entre a aridez da vida cotidiana e a celebração popular. Curadoria de Marcelo Campos, Amanda Bonan, Jean Carlos Azuos, Amanda Rezende e Thayná Trindade.",
    "fonte": "Arte que Acontece",
    "link": "https://artequeacontece.com.br/evento/armadilhas-no-paraiso-de-tainan-cabral-no-museu-de-arte-do-rio-mar/",
-   "trecho_fonte": "aberta de 2026-09-15 até 2027-02-28 | “Armadilhas no Paraíso”, de Tainan Cabral no Museu de Arte do Rio (MAR) | Museu de Arte do Rio, 5 Praça Mauá Centro [...] Entre a aridez da vida cotidiana e a potência da celebração popular, a Zona Oeste do Rio de Janeiro é o território a partir do qual Tainan Cabral constrói sua primeira individual institucional, com curadoria de Marcelo Campos, Amanda Bonan, Jean Carlos Azuos, Amanda Rezende e Thayná [Trindade]",
+   "trecho_fonte": "aberta de 2026-09-15 até 2027-02-28 | “Armadilhas no Paraíso”, de Tainan Cabral no Museu de Arte do Rio (MAR) | Museu de Arte do Rio, 5 Praça Mauá Centro [...] Entre a aridez da vida cotidiana e a potência da celebração popular, a Zona Oeste do Rio de Janeiro é o território a partir do qual Tainan Cabral constrói sua primeira individual institucional, com curadoria de Marcelo Campos, Amanda Bonan, Jean Carlos Azuos, Amanda Rezende e Thayná [Trindade] || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas. || (PDF 17/12–03/01) Exposição “Tainan Cabral” [...] Quinta a terça-feira, das 11h às 18h (última entrada às 17h). Até 28/02/2027. R$ 10 a R$ 20 (terças-feiras são gratuitas). Livre.",
    "id": "f-d85692266b",
-   "entrou_em": "2026-11-22"
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -42786,7 +42793,7 @@
    "cartaz": {
     "inicio": null,
     "fim": "2027-02-28",
-    "horario": "Quinta a terça, 11h–18h (última entrada às 17h)"
+    "horario": "Quinta a terça, 11h–18h (última entrada às 17h); fecha nas datas comemorativas de fim de ano"
    },
    "sessoes": [],
    "preco_texto": "R$ 10 a R$ 20 (terças, grátis)",
@@ -42796,7 +42803,7 @@
    "classificacao": "Livre",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Data de abertura não informada. Link da Secretaria: não achamos página própria do evento na ronda.",
+   "nota_redacao": "Data de abertura não informada. Link da Secretaria: não achamos página própria do evento na ronda. Em 24/12: o PDF não lista os dias em que os museus fecham.",
    "aviso": "",
    "tipo": "cartaz",
    "areas": [
@@ -42808,11 +42815,12 @@
    "endereco": "Praça Mauá, 5",
    "bairro": "Centro",
    "regiao": "Centro",
-   "trecho_fonte": "Exposição “Cipó” [...] Quinta a terça-feira, das 11h às 18h (última entrada às 17h). Até 28/02/2027. [...] R$ 10 a R$ 20 (terças-feiras são gratuitas). Livre.",
+   "trecho_fonte": "Exposição “Cipó” [...] Quinta a terça-feira, das 11h às 18h (última entrada às 17h). Até 28/02/2027. [...] R$ 10 a R$ 20 (terças-feiras são gratuitas). Livre. || (PDF 17/12–03/01) Museus fecham apenas nas datas comemorativas.",
    "fonte": "Programação Semanal da Cultura Rio 17/12–03/01 (PDF SMC)",
    "link": "https://cultura.prefeitura.rio/agendacultural/",
    "id": "f-db2452f744",
-   "entrou_em": "2026-12-17"
+   "entrou_em": "2026-12-17",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -46988,7 +46996,7 @@
    "cartaz": {
     "inicio": "2026-10-17",
     "fim": "2027-04-18",
-    "horario": "Quarta a domingo e feriados, 10h–18h"
+    "horario": "Quarta a domingo e feriados, 10h–18h; fechado de 21/12 a 5/1"
    },
    "sessoes": [],
    "preco_texto": "",
@@ -46998,7 +47006,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Nenhuma fonte oficial do MAM na ronda; fatos do Arte que Acontece. Horário é o geral do museu, dado pela ArtRio. Preço não informado.",
+   "nota_redacao": "Nenhuma fonte oficial do MAM na ronda; fatos do Arte que Acontece. Horário é o geral do museu, dado pela ArtRio. Preço não informado. Em 24/12: recesso informado no site do MAM.",
    "titulo": "Andréa Hygino: Projeto parquinho",
    "areas": [
     "Artes Visuais"
@@ -47011,9 +47019,10 @@
    "sinopse": "No foyer do Bloco de Exposições, Andréa Hygino instala um parquinho com trepa-trepa, escorrega, balanço, gangorra e gira-gira que não foi feito para brincar.",
    "fonte": "Arte que Acontece; agenda da ArtRio (horário do museu)",
    "link": "https://artequeacontece.com.br/evento/andrea-hygino-projeto-parquinho-no-mam-rio/",
-   "trecho_fonte": "aberta de 2026-10-17 até 2027-04-18 | “Andréa Hygino: Projeto parquinho” no MAM Rio [...] Um parquinho com trepa-trepa, escorrega, balanço, gangorra e gira-gira ocupa, a partir de 17 de outubro de 2026, o Espaço Petrobras, no foyer do Bloco de Exposições do Museu de Arte Moderna do Rio de Janeiro (MAM Rio). Há, no entanto, uma diferença fundamental: não foi feito para brincar. || ArtRio: MAM Rio | Av. Infante Dom Henrique, 85 - Aterro do Flamengo Visitação: quartas, quintas, sextas, sábados domingos e feriados, das 10h às 18h.",
+   "trecho_fonte": "aberta de 2026-10-17 até 2027-04-18 | “Andréa Hygino: Projeto parquinho” no MAM Rio [...] Um parquinho com trepa-trepa, escorrega, balanço, gangorra e gira-gira ocupa, a partir de 17 de outubro de 2026, o Espaço Petrobras, no foyer do Bloco de Exposições do Museu de Arte Moderna do Rio de Janeiro (MAM Rio). Há, no entanto, uma diferença fundamental: não foi feito para brincar. || ArtRio: MAM Rio | Av. Infante Dom Henrique, 85 - Aterro do Flamengo Visitação: quartas, quintas, sextas, sábados domingos e feriados, das 10h às 18h. || (site do MAM Rio, ronda de 23/12) Museu fechado entre 21 de dezembro e 5 de janeiro",
    "id": "f-f3b05f223f",
-   "entrou_em": "2026-11-22"
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
