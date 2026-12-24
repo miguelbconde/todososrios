@@ -103,8 +103,8 @@
     "automatico": true
    },
    {
-    "id": "f-7d1099f28a",
-    "porque": "Em Gávea.",
+    "id": "f-f9ce995f28",
+    "porque": "A preço popular, em Gamboa.",
     "automatico": true
    }
   ],
@@ -144,8 +144,8 @@
   ],
   "2027-01-03": [
    {
-    "id": "f-22a835e032",
-    "porque": "Em Copacabana.",
+    "id": "f-0bfd11d9c6",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    },
    {
@@ -188,15 +188,15 @@
     "automatico": true
    },
    {
-    "id": "f-a57e2fbc16",
-    "porque": "De graça, em Laranjeiras.",
+    "id": "f-62135ee059",
+    "porque": "A preço popular, em Lapa.",
     "automatico": true
    }
   ],
   "2027-01-06": [
    {
-    "id": "f-8191bbf8ba",
-    "porque": "Em Jardim Botânico.",
+    "id": "f-0b9491a0cf",
+    "porque": "Em Lapa.",
     "automatico": true
    },
    {
@@ -290,12 +290,17 @@
     "automatico": true
    },
    {
-    "id": "f-5fdc8179d2",
-    "porque": "Em Copacabana.",
+    "id": "f-1c303ddcaa",
+    "porque": "Em Andaraí.",
     "automatico": true
    }
   ],
   "2027-01-12": [
+   {
+    "id": "f-62135ee059",
+    "porque": "A preço popular, em Lapa.",
+    "automatico": true
+   },
    {
     "id": "grade-5e0dc5eb51",
     "porque": "Em Centro.",
@@ -309,8 +314,8 @@
   ],
   "2027-01-13": [
    {
-    "id": "f-10d199a515",
-    "porque": "Em Leblon.",
+    "id": "f-0b9491a0cf",
+    "porque": "Em Lapa.",
     "automatico": true
    },
    {

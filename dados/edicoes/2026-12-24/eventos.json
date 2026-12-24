@@ -3075,6 +3075,39 @@
    "sessoes": [
     {
      "data": "2026-12-26",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Roda de rua gratuita; só o Tá Sendo dá os fatos. A fonte não informa a hora de término.",
+   "aviso": "",
+   "titulo": "Samba da Feira do Lavradio com Devotos do Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Feira do Lavradio",
+   "endereco": "Rua do Lavradio",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba na Feira do Lavradio, na rua, com o grupo Devotos do Samba.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-da-feira-do-lavradio-com-devotos-do-samba-26-12-26",
+   "trecho_fonte": "2026-12-26 11:00 | Samba da Feira do Lavradio com Devotos do Samba - 26/12/26 | Feira do Lavradio · Centro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-da-feira-do-lavradio-com-devotos-do-samba-26-12-26 | endereço: Rua do Lavradio | organizador: Samba da Feira do Lavradio",
+   "id": "f-75630d99fa",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
      "hora": "12:00"
     }
    ],
@@ -3210,6 +3243,39 @@
    "id": "f-563268df51",
    "entrou_em": "2026-12-16",
    "atualizado_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Entrada gratuita segundo o Tá Sendo; só ele dá os fatos.",
+   "aviso": "",
+   "titulo": "Samba do Chapéu no Si Sobrá Nóis Vendi",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Si Sobrá Nóis Vendi",
+   "endereco": "Rua Capitão Félix, 110",
+   "bairro": "Benfica",
+   "regiao": "Zona Norte",
+   "sinopse": "O Samba do Chapéu faz roda de samba no Si Sobrá Nóis Vendi, em Benfica.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-chapeu-no-si-sobra-nois-vendi-26-12-26",
+   "trecho_fonte": "2026-12-26 14:00 | Samba do Chapéu no Si Sobrá Nóis Vendi - 26/12/26 | Si Sobrá Nois Vendi · Benfica | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-chapeu-no-si-sobra-nois-vendi-26-12-26 | endereço: Rua Capitão Félix, 110 | organizador: Si Sobrá Nóis Vendi",
+   "id": "f-b7838e0264",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -3410,6 +3476,44 @@
    "trecho_fonte": "2026-12-26 15:00 | Pré-Réveillon com Mingo e Cordão da Bola Preta - 26/12/26 | Alfa Bar e Cultura · Centro | Samba | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-com-mingo-e-cordao-da-bola-preta-26-12-26",
    "id": "f-c2ddfc0215",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "15:30"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "Grátis (senhas meia hora antes; 10 vagas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Atividade gratuita da equipe de Educação; a casa fecha em 24 e 25/12. Nos mesmos dias há visitas mediadas às 14h e 16h.",
+   "aviso": "",
+   "titulo": "Ateliê de arte: Esticar a forma",
+   "areas": [
+    "Artes Visuais",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Casa Roberto Marinho",
+   "endereco": "Rua Cosme Velho, 1.105",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Ateliê inspirado nas obras de Judith Lauand da exposição Guardar: composições com adesivos coloridos e geométricos, para todos os públicos.",
+   "fonte": "Casa Roberto Marinho (site)",
+   "link": "https://casarobertomarinho.org.br/acontece/643?locale=pt-BR",
+   "trecho_fonte": "Aos sábados, domingos e feriados, nossa equipe de Educação oferece atividades gratuitas para todos os públicos. [...] Confira tudo que acontece por aqui no final de semana (26 e 27.12). [...] 15h30 Ateliê de Arte | Esticar a forma [...] iremos fazer composições com adesivos coloridos e geométricos. Distribuição de senhas: ½ hora antes _ Capacidade: 10 pessoas",
+   "id": "f-314680b6f7",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -3851,6 +3955,10 @@
     {
      "data": "2026-12-26",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 23",
@@ -3860,7 +3968,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 8/1 pelo Tá Sendo.",
    "aviso": "",
    "titulo": "Bernini no Bar da Lapa",
    "areas": [
@@ -3874,10 +3982,10 @@
    "sinopse": "Samba e pagode no Bar da Lapa, com Bernini.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-bar-da-lapa-2026-12-26",
-   "trecho_fonte": "2026-12-26 19:00 | Bernini no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 23 | https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-bar-da-lapa-2026-12-26 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Bernini",
+   "trecho_fonte": "2026-12-26 19:00 | Bernini no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 23 | https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-bar-da-lapa-2026-12-26 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Bernini || 2027-01-08 19:00 | Bernini no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 23 | https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-bar-da-lapa-2027-01-08 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Bernini",
    "id": "f-2b600a8ba2",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-16"
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -5574,16 +5682,28 @@
     {
      "data": "2026-12-27",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
     }
    ],
-   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
-   "preco_min": 22.5,
+   "preco_texto": "A partir de R$ 22,50 (na Sympla); 3 e 10/1 grátis, segundo o Tá Sendo",
+   "preco_min": 0,
    "preco_max": 22.5,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 1, 3 e 10/1 pelo Tá Sendo (3 e 10/1 aparecem lá como grátis).",
    "aviso": "",
    "titulo": "Maykon no Bar da Lapa",
    "areas": [
@@ -5597,10 +5717,51 @@
    "sinopse": "Show de pagode com Maykon no Bar da Lapa.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519",
-   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 04:00 | CANTOR MAYKON NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519 | a partir de R$ 22,50",
+   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 04:00 | CANTOR MAYKON NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519 | a partir de R$ 22,50 || 2027-01-01 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | a partir de R$ 23 | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-01 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-03 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-03 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-10 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-10 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa",
    "id": "f-649d9ea0b4",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-15"
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 99 (na Sympla)",
+   "preco_min": 99,
+   "preco_max": 99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Uma página de venda por domingo; o link é o de 27/12. A fonte não diz quem toca.",
+   "aviso": "",
+   "titulo": "Sambinha do Bosque",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bosque Bar",
+   "endereco": "Avenida Bartolomeu Mitre, 1314",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba de domingo à noite no Bosque Bar, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275",
+   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 02:00 | 27.12 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275 | a partir de R$ 99,00 || 2027-01-03 19:00 até 2027-01-04 02:00 | 03.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/03-01-sambinha-do-bosque/3605276 | a partir de R$ 99,00 || 2027-01-10 19:00 até 2027-01-11 02:00 | 10.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/10-01-sambinha-do-bosque/3605277 | a partir de R$ 99,00",
+   "id": "f-91b086fbed",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -6319,16 +6480,24 @@
     {
      "data": "2026-12-29",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-12",
+     "hora": "19:00"
     }
    ],
-   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
-   "preco_min": 22.5,
+   "preco_texto": "A partir de R$ 22,50 (na Sympla); 5 e 12/1 grátis, segundo o Tá Sendo",
+   "preco_min": 0,
    "preco_max": 22.5,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria).",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria). Datas de 5 e 12/1 pelo Tá Sendo, que as dá como grátis.",
    "aviso": "",
    "titulo": "Fabinho Carioca no Bar da Lapa",
    "areas": [
@@ -6342,10 +6511,10 @@
    "sinopse": "Show de pagode com Fabinho Carioca no Bar da Lapa.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
-   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50 || (ronda de 16/12) 2026-12-29 19:00 até 2026-12-30 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668521 | a partir de R$ 22,50",
+   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50 || (ronda de 16/12) 2026-12-29 19:00 até 2026-12-30 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668521 | a partir de R$ 22,50 || 2027-01-05 19:00 | Fabinho Carioca no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/fabinho-carioca-no-bar-da-lapa-2027-01-05 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-12 19:00 | Fabinho Carioca no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/fabinho-carioca-no-bar-da-lapa-2027-01-12 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa",
    "id": "f-62135ee059",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -6619,6 +6788,48 @@
    "sessoes": [
     {
      "data": "2026-12-30",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-06",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-13",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66,00 (na Sympla)",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 30/12, 6 e 13/1 pela Sympla e pelo Tá Sendo.",
+   "aviso": "",
+   "titulo": "Revelação no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Revelação no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517",
+   "trecho_fonte": "2026-12-23 19:00 até 2026-12-24 04:00 | REVELAÇÃO NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517 | a partir de R$ 66,00 || 2026-12-30 19:00 | Revelação no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2026-12-30 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Grupo Revelação || 2027-01-06 19:00 até 2027-01-07 04:00 | REVELAÇÃO NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3688031 | a partir de R$ 66,00 || 2027-01-13 19:00 | Revelação no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2027-01-13 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Grupo Revelação",
+   "id": "f-0b9491a0cf",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
      "hora": "19:30"
     },
     {
@@ -6823,6 +7034,39 @@
    "sessoes": [
     {
      "data": "2026-12-31",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Das 19h às 3h, segundo a Sympla. Preço da listagem. O Tá Sendo lista 'Réveillon da Mocamba Livre 2027' na mesma casa e hora a partir de R$ 34: deve ser o mesmo evento, com outro lote.",
+   "aviso": "",
+   "titulo": "Réveillon com Samba da Constituição",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mocamba Livre",
+   "endereco": "Rua do Livramento, 98",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "A virada do ano na Mocamba Livre, na Gamboa, com a roda do Samba da Constituição.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/reveillon-com-samba-da-constituicao-mocamba-livre-2027/3676824",
+   "trecho_fonte": "2026-12-31 19:00 até 2027-01-01 03:00 | RÉVEILLON com SAMBA DA CONSTITUIÇÃO - MOCAMBA LIVRE 2027 | Mocamba Livre, Rua do Livramento, 98 | organizador: jonathan machado | https://www.sympla.com.br/evento/reveillon-com-samba-da-constituicao-mocamba-livre-2027/3676824 | a partir de R$ 18,99",
+   "id": "f-f9ce995f28",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-31",
      "hora": "20:00"
     }
    ],
@@ -6951,6 +7195,39 @@
    "trecho_fonte": "2027-01-01 15:00 até 2027-01-01 15:00 | Abrindo Caminhos | Terreiro de Crioulo no Renascença Clube | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Renascença Clube | https://www.sympla.com.br/evento/abrindo-caminhos-terreiro-de-crioulo-no-renascenca-clube/3672704 | a partir de R$ 23,99 || 2027-01-01 15:00 | Abrindo Caminhos | Terreiro de Crioulo no Renascença Clube | Renascença Clube · Andaraí | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/abrindo-caminhos-terreiro-de-crioulo-no-renascenca-clube | endereço: Rua Barão de São Francisco, 54 | organizador: Renascença Clube",
    "id": "f-2e7d7d7aa9",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Organizador Pc Macabu, o mesmo de outras rodas na Galeria M3 (Av. Brás de Pina, 1772). A fonte não diz quem é o Mapa.",
+   "aviso": "",
+   "titulo": "Mapa canta Arlindo Cruz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Galeria M3",
+   "endereco": "Avenida Brás de Pina, 1772",
+   "bairro": "Vista Alegre",
+   "regiao": "Zona Norte",
+   "sinopse": "O Mapa canta o repertório de Arlindo Cruz na Galeria M3, em Vista Alegre, no primeiro dia do ano.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/mapa-canta-arlindo-cruz/3687604",
+   "trecho_fonte": "2027-01-01 16:00 até 2027-01-02 00:00 | MAPA CANTA ARLINDO CRUZ | Av. Brás de Pina, 1772, Avenida Brás de Pina, 1772 Vista alegre | organizador: Pc Macabu | https://www.sympla.com.br/evento/mapa-canta-arlindo-cruz/3687604 | a partir de R$ 23,99",
+   "id": "f-c4e0c13772",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -7118,6 +7395,39 @@
    "trecho_fonte": "2027-01-02 12:00 | Samba & Feijoada com Nando do Cavaco no Rio Scenarium 02.01 | Rio Scenarium · Centro | Samba | a partir de R$ 82 | https://tasendo.com.br/rio-de-janeiro/festas/samba-feijoada-com-nando-do-cavaco-no-rio-scenarium-02-01 | endereço: Rua do Lavradio, 20 | organizador: Rio Scenarium (taxa) | atrações: Nando do Cavaco",
    "id": "f-00d968324d",
    "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13",
+   "preco_min": 13,
+   "preco_max": 13,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só o Tá Sendo deu os fatos; a fonte não diz se a feijoada está incluída no ingresso.",
+   "aviso": "",
+   "titulo": "Feijoada com Davi no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba de sábado à tarde no Bar da Lapa, com feijoada e Davi.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijoada-davi-no-bar-da-lapa",
+   "trecho_fonte": "2027-01-02 12:00 | Feijoada Davi no Bar da Lapa | Bar da Lapa · Lapa | Samba | a partir de R$ 13 | https://tasendo.com.br/rio-de-janeiro/festas/feijoada-davi-no-bar-da-lapa | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa",
+   "id": "f-611e21226a",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -7355,6 +7665,72 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Das 16h à meia-noite, segundo a Sympla.",
+   "aviso": "",
+   "titulo": "Renan Oliveira e Landim na Batuq",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Renan Oliveira e Landim se apresentam na Batuq, casa de samba da Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/renan-oliveira-landim-na-batuq/3689757",
+   "trecho_fonte": "2027-01-02 16:00 até 2027-01-02 23:59 | RENAN OLIVEIRA + LANDIM na BATUQ!! | BATUQ Casa de samba, Rua Belizário Pena, 1141 Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/renan-oliveira-landim-na-batuq/3689757 | a partir de R$ 27,50",
+   "id": "f-e901030e51",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa. A fonte não diz o gênero.",
+   "aviso": "",
+   "titulo": "Casarão do Firmino convida: Mr Dan",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casarão do Firmino",
+   "endereco": "Rua da Relação, 19",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Casarão do Firmino, na Lapa, recebe Mr Dan.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/casarao-do-firmino-convida-mr-dan/3680429",
+   "trecho_fonte": "2027-01-02 18:00 até 2027-01-03 03:00 | CASARÃO DO FIRMINO CONVIDA: MR DAN | CASARÃO DO FIRMINO, Rua da Relação, 19, CASARÃO DO FIRMINO, Lapa | organizador: CDF PRODUÇÕES | https://www.sympla.com.br/evento/casarao-do-firmino-convida-mr-dan/3680429 | a partir de R$ 23,99",
+   "id": "f-204eeb0ff2",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "18:00"
     }
    ],
@@ -7471,6 +7847,39 @@
    "trecho_fonte": "2027-01-02 18:00 até 2027-01-31 17:00 | DORA E THEO — 2ª TEMPORADA | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371 | organizador: Teatro Vanucci || (Ingresso.com, 1ª temporada no Sesc Copacabana) Dora deixa seu passado para trás. Theo tem um futuro pela frente. Avó e neto juntos, se encontram na interseção de seus caminhos.",
    "id": "f-8ba6415706",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23",
+   "preco_min": 23,
+   "preco_max": 23,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só o Tá Sendo deu os fatos. Em bar, a hora costuma ser a abertura da casa.",
+   "aviso": "",
+   "titulo": "Walace Araujo no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Walace Araujo comanda a noite de samba no Bar da Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/walace-araujo-no-bar-da-lapa-2027-01-02",
+   "trecho_fonte": "2027-01-02 19:00 | Walace Araujo no Bar da Lapa | Bar da Lapa · Lapa | Samba | a partir de R$ 23 | https://tasendo.com.br/rio-de-janeiro/festas/walace-araujo-no-bar-da-lapa-2027-01-02 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa",
+   "id": "f-4fea6329d9",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -7896,6 +8305,39 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Das 16h à 1h, segundo a Sympla.",
+   "aviso": "",
+   "titulo": "Renan Oliveira no Quintal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O cantor Renan Oliveira se apresenta no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/renan-oliveira-no-quintal/3689140",
+   "trecho_fonte": "2027-01-03 16:00 até 2027-01-04 01:00 | Renan Oliveira no Quintal | R. do Senado, 20, Rua do Senado, 20 | organizador: Quintal da Clementina | https://www.sympla.com.br/evento/renan-oliveira-no-quintal/3689140 | a partir de R$ 38,99",
+   "id": "f-0bfd11d9c6",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 27,50 (na Sympla)",
    "preco_min": 27.5,
    "preco_max": 27.5,
@@ -8054,6 +8496,43 @@
    "trecho_fonte": "2027-01-03 20:00 até 2027-01-03 20:00 | Gonzaguinha: O Eterno Aprendiz. | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/84635 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
    "id": "f-22a835e032",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
+     "hora": "16:30"
+    },
+    {
+     "data": "2027-01-11",
+     "hora": "16:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44 (na Sympla)",
+   "preco_min": 44,
+   "preco_max": 44,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "4/1 pela Sympla; 11/1 pelo Tá Sendo, mesmo organizador e preço. Uma página de venda por data.",
+   "aviso": "",
+   "titulo": "Samba do Trabalhador com Moacyr Luz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Moacyr Luz e o Samba do Trabalhador fazem a roda de segunda-feira no Renascença Clube, no Andaraí; a de 4/1 é anunciada como o primeiro samba do ano.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-04-de-janeiro-o-primeiro-samba-do-ano/3689246",
+   "trecho_fonte": "2027-01-04 16:30 até 2027-01-04 16:30 | Moacyr Luz e Samba do Trabalhador - 04 de Janeiro - O primeiro samba do ano! | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-04-de-janeiro-o-primeiro-samba-do-ano/3689246 | a partir de R$ 44,00 || 2027-01-11 16:30 | Moacyr Luz e Samba do Trabalhador - 11 de Janeiro! | Renascença Clube · Andaraí | Samba, Pagode | a partir de R$ 44 | https://tasendo.com.br/rio-de-janeiro/festas/moacyr-luz-e-samba-do-trabalhador-11-de-janeiro | endereço: Rua Barão de São Francisco, 54 | organizador: Moacyr Luz e Samba do Trabalhador | atrações: Moacyr Luz",
+   "id": "f-1c303ddcaa",
+   "entrou_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -8560,6 +9039,40 @@
    "trecho_fonte": "2026-12-08 até 2027-02-01 | A Partilha | Teatro Sesc Ginástico (Centro), Avenida Graça Aranha, 187, Centro, 20030-003 - Rio de Janeiro/RJ | Teatros | quando: Temporada de 07/01 a 31/01/2027 Quintas e Sextas: às 19h00, Sábados e Domingos: às 17h00 | classificação: Não recomendado para menores de 12 anos | TEMPORADA: conferir os dias na página | https://www.ingresso.com/espetaculos/a-partilha | texto da página: Após a morte da mãe, quatro irmãs se reencontram para dividir a herança familiar.",
    "id": "f-ae87c0f6a3",
    "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,00 (na Sympla)",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Data de 7/1 pelo Tá Sendo.",
+   "aviso": "",
+   "titulo": "Fundo de Quintal no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Fundo de Quintal no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fundo-de-quintal-no-bar-da-lapa/3668512",
+   "trecho_fonte": "2026-12-17 19:00 até 2026-12-18 04:00 | FUNDO DE QUINTAL NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fundo-de-quintal-no-bar-da-lapa/3668512 | a partir de R$ 33,00 || 2027-01-07 19:00 | Fundo de Quintal no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 33 | https://tasendo.com.br/rio-de-janeiro/festas/fundo-de-quintal-no-bar-da-lapa-2027-01-07 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Fundo de Quintal",
+   "id": "f-cb47f2528a",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,
@@ -10294,6 +10807,39 @@
     {
      "data": "2027-01-09",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23",
+   "preco_min": 23,
+   "preco_max": 23,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só o Tá Sendo deu os fatos. Em bar, a hora costuma ser a abertura da casa.",
+   "aviso": "",
+   "titulo": "Robinho no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Robinho comanda a noite de samba no Bar da Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/robinho-no-bar-da-lapa-2027-01-09",
+   "trecho_fonte": "2027-01-09 19:00 | Robinho no Bar da Lapa | Bar da Lapa · Lapa | Samba | a partir de R$ 23 | https://tasendo.com.br/rio-de-janeiro/festas/robinho-no-bar-da-lapa-2027-01-09 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa",
+   "id": "f-d2e18a7f58",
+   "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
     },
     {
      "data": "2027-01-10",
@@ -11182,6 +11728,40 @@
    "sinopse": "Noite de gafieira com a Gafieira Rio Antigo no Rio Scenarium, na Rua do Lavradio.",
    "id": "f-40ca824420",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 13/1 pelo Tá Sendo.",
+   "aviso": "",
+   "titulo": "Samba do Surubar",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Suru Bar",
+   "endereco": "Rua da Lapa, 151",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba no Suru Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26",
+   "trecho_fonte": "2026-12-23 19:00 | Samba do Surubar - 23/12/26 | Suru Bar · Lapa | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26 | endereço: Rua da Lapa, 151 | organizador: Samba do Surubar || 2027-01-13 19:00 | Samba do Surubar - 13/01/27 | Suru Bar · Lapa | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-13-01-27 | endereço: Rua da Lapa, 151 | organizador: Samba do Surubar",
+   "id": "f-c6af10110c",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-24"
   },
   {
    "cartaz": null,

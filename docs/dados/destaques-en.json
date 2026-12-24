@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T09:46-03:00",
+ "atualizado_em": "2026-12-24T10:50-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -275,6 +275,20 @@
   },
   {
    "data": "2026-12-31",
+   "hora": "19:00",
+   "titulo": "Réveillon com Samba da Constituição",
+   "local": "Mocamba Livre",
+   "bairro": "Gamboa",
+   "porque": "Low-priced, in Gamboa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-f9ce995f28&dia=2026-12-31"
+  },
+  {
+   "data": "2026-12-31",
    "hora": "20:00",
    "titulo": "Réveillon com o Baile Charme do Guto DJ",
    "local": "Elandre Casa de Festas",
@@ -287,20 +301,6 @@
     "Festas & Feiras"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-af2c20d966&dia=2026-12-31"
-  },
-  {
-   "data": "2026-12-31",
-   "hora": "20:00",
-   "titulo": "João Gomes",
-   "local": "Brava Arena Jockey",
-   "bairro": "Gávea",
-   "porque": "In Gávea.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-7d1099f28a&dia=2026-12-31"
   },
   {
    "data": "2026-12-31",
@@ -421,6 +421,20 @@
   {
    "data": "2027-01-03",
    "hora": "16:00",
+   "titulo": "Renan Oliveira no Quintal",
+   "local": "Quintal da Clementina",
+   "bairro": "Centro",
+   "porque": "Low-priced, in Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-0bfd11d9c6&dia=2027-01-03"
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "16:00",
    "titulo": "Festival de Verão do Rio: Sound of Sunset, com Mochakk",
    "local": "Museu do Amanhã",
    "bairro": "Centro",
@@ -432,20 +446,6 @@
     "Festas & Feiras"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-ff2363c326&dia=2027-01-03"
-  },
-  {
-   "data": "2027-01-03",
-   "hora": "20:00",
-   "titulo": "Gonzaguinha: O Eterno Aprendiz",
-   "local": "Teatro Brigitte Blair",
-   "bairro": "Copacabana",
-   "porque": "In Copacabana.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-22a835e032&dia=2027-01-03"
   },
   {
    "data": "2027-01-04",
@@ -505,17 +505,17 @@
   },
   {
    "data": "2027-01-05",
-   "hora": "19:30",
-   "titulo": "O Xaxadinho no Severyna",
-   "local": "Severyna",
-   "bairro": "Laranjeiras",
-   "porque": "Free, in Laranjeiras.",
-   "gratis": true,
+   "hora": "19:00",
+   "titulo": "Fabinho Carioca no Bar da Lapa",
+   "local": "Bar da Lapa",
+   "bairro": "Lapa",
+   "porque": "Low-priced, in Lapa.",
+   "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-a57e2fbc16&dia=2027-01-05"
+   "pagina": "https://todososrios.com.br/en/#evento=f-62135ee059&dia=2027-01-05"
   },
   {
    "data": "2027-01-05",
@@ -548,6 +548,20 @@
   {
    "data": "2027-01-06",
    "hora": "19:00",
+   "titulo": "Revelação no Bar da Lapa",
+   "local": "Bar da Lapa",
+   "bairro": "Lapa",
+   "porque": "In Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-0b9491a0cf&dia=2027-01-06"
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "19:00",
    "titulo": "Aurora – O Despertar da Mulher Exausta",
    "local": "Teatro Firjan SESI Centro",
    "bairro": "Centro",
@@ -558,20 +572,6 @@
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-30327b9bf9&dia=2027-01-06"
-  },
-  {
-   "data": "2027-01-06",
-   "hora": "20:00",
-   "titulo": "Dominic Miller in Concert, com participação de Ritchie",
-   "local": "Manouche",
-   "bairro": "Jardim Botânico",
-   "porque": "In Jardim Botânico.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-8191bbf8ba&dia=2027-01-06"
   }
  ]
 }

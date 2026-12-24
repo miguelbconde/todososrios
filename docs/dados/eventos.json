@@ -5,7 +5,7 @@
   "fim": "2027-02-22",
   "titulo": "Programação de hoje até 22 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-24T09:46-03:00",
+ "atualizado_em": "2026-12-24T10:50-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -3265,6 +3265,41 @@
    "sessoes": [
     {
      "data": "2026-12-26",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Samba da Feira do Lavradio com Devotos do Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Feira do Lavradio",
+   "endereco": "Rua do Lavradio",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba na Feira do Lavradio, na rua, com o grupo Devotos do Samba.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-da-feira-do-lavradio-com-devotos-do-samba-26-12-26",
+   "id": "f-75630d99fa",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Samba circle on the street at the Feira do Lavradio, with the group Devotos do Samba.",
+   "sinopse_es": "Rueda de samba en la calle, en la Feira do Lavradio, con el grupo Devotos do Samba.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
      "hora": "12:00"
     }
    ],
@@ -3406,6 +3441,41 @@
    "atualizado_em": "2026-12-21",
    "sinopse_en": "Samba at Bar Mercadores, Centro.",
    "sinopse_es": "Samba en Bar Mercadores, Centro.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Chapéu no Si Sobrá Nóis Vendi",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Si Sobrá Nóis Vendi",
+   "endereco": "Rua Capitão Félix, 110",
+   "bairro": "Benfica",
+   "regiao": "Zona Norte",
+   "sinopse": "O Samba do Chapéu faz roda de samba no Si Sobrá Nóis Vendi, em Benfica.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-chapeu-no-si-sobra-nois-vendi-26-12-26",
+   "id": "f-b7838e0264",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Samba do Chapéu holds a samba circle at Si Sobrá Nóis Vendi, in Benfica.",
+   "sinopse_es": "El Samba do Chapéu hace una rueda de samba en Si Sobrá Nóis Vendi, en Benfica.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -3619,6 +3689,46 @@
    "sinopse_en": "Pre-New Year's Eve samba afternoon with Mingo and Cordão da Bola Preta at Alfa Bar e Cultura, downtown.",
    "sinopse_es": "Tarde de samba de pre-Año Nuevo con Mingo y el Cordão da Bola Preta en el Alfa Bar e Cultura, en el Centro.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "15:30"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:30"
+    }
+   ],
+   "preco_texto": "Grátis (senhas meia hora antes; 10 vagas)",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Ateliê de arte: Esticar a forma",
+   "areas": [
+    "Artes Visuais",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Casa Roberto Marinho",
+   "endereco": "Rua Cosme Velho, 1.105",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Ateliê inspirado nas obras de Judith Lauand da exposição Guardar: composições com adesivos coloridos e geométricos, para todos os públicos.",
+   "fonte": "Casa Roberto Marinho (site)",
+   "link": "https://casarobertomarinho.org.br/acontece/643?locale=pt-BR",
+   "id": "f-314680b6f7",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Workshop inspired by Judith Lauand's works in the exhibition Guardar: compositions with colourful geometric stickers, for all ages.",
+   "sinopse_es": "Taller inspirado en las obras de Judith Lauand de la exposición Guardar: composiciones con adhesivos coloridos y geométricos, para todo público.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -4087,6 +4197,10 @@
     {
      "data": "2026-12-26",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 23",
@@ -4111,7 +4225,7 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-bar-da-lapa-2026-12-26",
    "id": "f-2b600a8ba2",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-16",
+   "atualizado_em": "2026-12-24",
    "sinopse_en": "Samba and pagode at Bar da Lapa, with Bernini.",
    "sinopse_es": "Samba y pagode en Bar da Lapa, con Bernini.",
    "faixa": "popular",
@@ -5908,10 +6022,22 @@
     {
      "data": "2026-12-27",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
     }
    ],
-   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
-   "preco_min": 22.5,
+   "preco_texto": "A partir de R$ 22,50 (na Sympla); 3 e 10/1 grátis, segundo o Tá Sendo",
+   "preco_min": 0,
    "preco_max": 22.5,
    "gratis": false,
    "classificacao": "",
@@ -5932,10 +6058,53 @@
    "link": "https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519",
    "id": "f-649d9ea0b4",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-15",
+   "atualizado_em": "2026-12-24",
    "sinopse_en": "Pagode show with Maykon at Bar da Lapa.",
    "sinopse_es": "Show de pagode con Maykon en Bar da Lapa.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 99 (na Sympla)",
+   "preco_min": 99,
+   "preco_max": 99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sambinha do Bosque",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bosque Bar",
+   "endereco": "Avenida Bartolomeu Mitre, 1314",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba de domingo à noite no Bosque Bar, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275",
+   "id": "f-91b086fbed",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Sunday-night samba at Bosque Bar, in Gávea.",
+   "sinopse_es": "Samba de domingo por la noche en el Bosque Bar, en Gávea.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -6697,10 +6866,18 @@
     {
      "data": "2026-12-29",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-12",
+     "hora": "19:00"
     }
    ],
-   "preco_texto": "A partir de R$ 22,50 (na Sympla)",
-   "preco_min": 22.5,
+   "preco_texto": "A partir de R$ 22,50 (na Sympla); 5 e 12/1 grátis, segundo o Tá Sendo",
+   "preco_min": 0,
    "preco_max": 22.5,
    "gratis": false,
    "classificacao": "",
@@ -6721,7 +6898,7 @@
    "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
    "id": "f-62135ee059",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-17",
+   "atualizado_em": "2026-12-24",
    "sinopse_en": "Pagode show with Fabinho Carioca at Bar da Lapa.",
    "sinopse_es": "Show de pagode con Fabinho Carioca en Bar da Lapa.",
    "faixa": "popular",
@@ -7015,6 +7192,50 @@
    "sessoes": [
     {
      "data": "2026-12-30",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-06",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-13",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 66,00 (na Sympla)",
+   "preco_min": 66.0,
+   "preco_max": 66.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Revelação no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Revelação no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517",
+   "id": "f-0b9491a0cf",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-24",
+   "sinopse_en": "Pagode show with Revelação at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con Revelação en Bar da Lapa.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
      "hora": "19:30"
     },
     {
@@ -7231,6 +7452,41 @@
    "sessoes": [
     {
      "data": "2026-12-31",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Réveillon com Samba da Constituição",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mocamba Livre",
+   "endereco": "Rua do Livramento, 98",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "A virada do ano na Mocamba Livre, na Gamboa, com a roda do Samba da Constituição.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/reveillon-com-samba-da-constituicao-mocamba-livre-2027/3676824",
+   "id": "f-f9ce995f28",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "New Year's Eve at Mocamba Livre, in Gamboa, with the Samba da Constituição circle.",
+   "sinopse_es": "La Nochevieja en Mocamba Livre, en Gamboa, con la rueda del Samba da Constituição.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-31",
      "hora": "20:00"
     }
    ],
@@ -7365,6 +7621,41 @@
    "entrou_em": "2026-12-17",
    "sinopse_en": "Terreiro de Crioulo opens the year at Renascença Clube, in Andaraí, with samba and pagode.",
    "sinopse_es": "El Terreiro de Crioulo abre el año en el Renascença Clube, en Andaraí, con samba y pagode.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Mapa canta Arlindo Cruz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Galeria M3",
+   "endereco": "Avenida Brás de Pina, 1772",
+   "bairro": "Vista Alegre",
+   "regiao": "Zona Norte",
+   "sinopse": "O Mapa canta o repertório de Arlindo Cruz na Galeria M3, em Vista Alegre, no primeiro dia do ano.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/mapa-canta-arlindo-cruz/3687604",
+   "id": "f-c4e0c13772",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Mapa sings the songs of Arlindo Cruz at Galeria M3, in Vista Alegre, on New Year's Day.",
+   "sinopse_es": "Mapa canta el repertorio de Arlindo Cruz en la Galeria M3, en Vista Alegre, el primer día del año.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -7543,6 +7834,41 @@
    "sinopse_en": "Saturday lunch with feijoada and samba by Nando do Cavaco at Rio Scenarium, on Rua do Lavradio.",
    "sinopse_es": "Almuerzo de sábado con feijoada y samba de Nando do Cavaco en el Rio Scenarium, en la Rua do Lavradio.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13",
+   "preco_min": 13,
+   "preco_max": 13,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Feijoada com Davi no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba de sábado à tarde no Bar da Lapa, com feijoada e Davi.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijoada-davi-no-bar-da-lapa",
+   "id": "f-611e21226a",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Saturday afternoon samba at Bar da Lapa, with feijoada and Davi.",
+   "sinopse_es": "Samba de sábado por la tarde en el Bar da Lapa, con feijoada y Davi.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -7795,6 +8121,76 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Renan Oliveira e Landim na Batuq",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Renan Oliveira e Landim se apresentam na Batuq, casa de samba da Penha.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/renan-oliveira-landim-na-batuq/3689757",
+   "id": "f-e901030e51",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Renan Oliveira and Landim perform at Batuq, a samba house in Penha.",
+   "sinopse_es": "Renan Oliveira y Landim se presentan en Batuq, casa de samba de Penha.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Casarão do Firmino convida: Mr Dan",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casarão do Firmino",
+   "endereco": "Rua da Relação, 19",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Casarão do Firmino, na Lapa, recebe Mr Dan.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/casarao-do-firmino-convida-mr-dan/3680429",
+   "id": "f-204eeb0ff2",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Casarão do Firmino, in Lapa, welcomes Mr Dan.",
+   "sinopse_es": "El Casarão do Firmino, en Lapa, recibe a Mr Dan.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "18:00"
     }
    ],
@@ -7914,6 +8310,41 @@
    "sinopse_en": "A new run of the play about grandmother Dora and grandson Theo, who meet where their paths cross, now at Teatro Vanucci, from 2 to 31 January.",
    "sinopse_es": "Nueva temporada del espectáculo sobre la abuela Dora y el nieto Theo, que se encuentran en el cruce de sus caminos, ahora en el Teatro Vanucci, del 2 al 31 de enero.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23",
+   "preco_min": 23,
+   "preco_max": 23,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Walace Araujo no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Walace Araujo comanda a noite de samba no Bar da Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/walace-araujo-no-bar-da-lapa-2027-01-02",
+   "id": "f-4fea6329d9",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Walace Araujo leads the samba night at Bar da Lapa.",
+   "sinopse_es": "Walace Araujo conduce la noche de samba en el Bar da Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -8360,6 +8791,41 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Renan Oliveira no Quintal",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O cantor Renan Oliveira se apresenta no Quintal da Clementina, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/renan-oliveira-no-quintal/3689140",
+   "id": "f-0bfd11d9c6",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Singer Renan Oliveira performs at Quintal da Clementina, downtown.",
+   "sinopse_es": "El cantante Renan Oliveira se presenta en el Quintal da Clementina, en el Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 27,50 (na Sympla)",
    "preco_min": 27.5,
    "preco_max": 27.5,
@@ -8527,6 +8993,45 @@
    "sinopse_en": "The show \"Gonzaguinha: O Eterno Aprendiz\" at Teatro Brigitte Blair, in Copacabana.",
    "sinopse_es": "El espectáculo \"Gonzaguinha: O Eterno Aprendiz\" en el Teatro Brigitte Blair, en Copacabana.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
+     "hora": "16:30"
+    },
+    {
+     "data": "2027-01-11",
+     "hora": "16:30"
+    }
+   ],
+   "preco_texto": "A partir de R$ 44 (na Sympla)",
+   "preco_min": 44,
+   "preco_max": 44,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Trabalhador com Moacyr Luz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Renascença Clube",
+   "endereco": "Rua Barão de São Francisco, 54",
+   "bairro": "Andaraí",
+   "regiao": "Zona Norte",
+   "sinopse": "Moacyr Luz e o Samba do Trabalhador fazem a roda de segunda-feira no Renascença Clube, no Andaraí; a de 4/1 é anunciada como o primeiro samba do ano.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-04-de-janeiro-o-primeiro-samba-do-ano/3689246",
+   "id": "f-1c303ddcaa",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Moacyr Luz and Samba do Trabalhador hold their Monday circle at Renascença Clube, in Andaraí; the one on 4/1 is billed as the first samba of the year.",
+   "sinopse_es": "Moacyr Luz y el Samba do Trabalhador hacen la rueda de los lunes en el Renascença Clube, en Andaraí; la del 4/1 se anuncia como el primer samba del año.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -9055,6 +9560,42 @@
    "sinopse_en": "After their mother's death, four sisters meet again to divide the family inheritance.",
    "sinopse_es": "Tras la muerte de la madre, cuatro hermanas se reencuentran para repartir la herencia familiar.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,00 (na Sympla)",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fundo de Quintal no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Fundo de Quintal no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fundo-de-quintal-no-bar-da-lapa/3668512",
+   "id": "f-cb47f2528a",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-24",
+   "sinopse_en": "Pagode show with Fundo de Quintal at Bar da Lapa.",
+   "sinopse_es": "Show de pagode con Fundo de Quintal en Bar da Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -10860,6 +11401,41 @@
     {
      "data": "2027-01-09",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23",
+   "preco_min": 23,
+   "preco_max": 23,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Robinho no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Robinho comanda a noite de samba no Bar da Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/robinho-no-bar-da-lapa-2027-01-09",
+   "id": "f-d2e18a7f58",
+   "entrou_em": "2026-12-24",
+   "sinopse_en": "Robinho leads the samba night at Bar da Lapa.",
+   "sinopse_es": "Robinho conduce la noche de samba en el Bar da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
     },
     {
      "data": "2027-01-10",
@@ -11795,6 +12371,42 @@
    "sinopse_en": "Gafieira night with Gafieira Rio Antigo at Rio Scenarium, on Rua do Lavradio.",
    "sinopse_es": "Noche de gafieira con la Gafieira Rio Antigo en el Rio Scenarium, en la Rua do Lavradio.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Surubar",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Suru Bar",
+   "endereco": "Rua da Lapa, 151",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba no Suru Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26",
+   "id": "f-c6af10110c",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-24",
+   "sinopse_en": "Samba at Suru Bar, Lapa.",
+   "sinopse_es": "Samba en Suru Bar, Lapa.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
