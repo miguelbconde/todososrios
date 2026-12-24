@@ -395,6 +395,54 @@
    "titulo": "Sessões do IMS Rio de 3 a 7/1",
    "data": "2027-01-03",
    "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Papai Noel Sumiu?! (Teatro Miguel Falabella), 26 e 27/12",
+   "data": "2026-12-26",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Luz dos Olhos de Assayo (Areninha Hermeto Pascoal), 11/1",
+   "data": "2027-01-11",
+   "motivo": "a fonte não diz o que é"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Diana Rose & Bandashow no Rio Scenarium, 8 e 30/1",
+   "data": "2027-01-08",
+   "motivo": "hora padrão da listagem (23h59) ou ausente"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Rio Scenarium: O Show Tem que Continuar e Família Moadir, 16/1",
+   "data": "2027-01-16",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Rio Scenarium: Nando do Cavaco (13/1) e Grupo Só Damas (21/1)",
+   "data": "2027-01-13",
+   "motivo": "hora padrão da listagem (23h59)"
+  },
+  {
+   "fonte": "F092",
+   "titulo": "IMS: sessões de cinema de 6 e 7/1",
+   "data": "2027-01-06",
+   "motivo": "o calendário não diz se é o IMS Rio ou o IMS Paulista"
+  },
+  {
+   "fonte": "Shotgun",
+   "titulo": "Leitura da Shotgun da rodada de 24/12",
+   "data": "2026-12-26",
+   "motivo": "a ferramenta de leitura de páginas não abriu o site nesta rodada"
+  },
+  {
+   "fonte": "CidadeCULT",
+   "titulo": "Leitura do feed Agenda Rio da rodada de 24/12",
+   "data": "2026-12-26",
+   "motivo": "a ferramenta de leitura de páginas não abriu o site nesta rodada"
   }
  ]
 }
