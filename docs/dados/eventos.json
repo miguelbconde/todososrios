@@ -5,7 +5,7 @@
   "fim": "2027-02-22",
   "titulo": "Programação de hoje até 22 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-24T08:00-03:00",
+ "atualizado_em": "2026-12-24T09:46-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -16637,6 +16637,68 @@
    "status": "conferido"
   },
   {
+   "titulo": "Duna - Parte 3",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cine Odeon",
+   "endereco": "Praça Floriano 7",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018465"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018487"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018512"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018571"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018464"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018418"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 34,20 (preço da plataforma)",
+   "preco_min": 34.2,
+   "preco_max": 34.2,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Dune: Part Three. Direção de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "sinopse_en": "Original title: Dune: Part Three. Directed by Denis Villeneuve. United States, 2026, 167 min.",
+   "sinopse_es": "Título original: Dune: Part Three. Dirección de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-1304-31537",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
    "titulo": "Vingadores: Doutor Destino",
    "areas": [
     "Cinema"
@@ -16694,7 +16756,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1304-25347",
+   "id": "2026-12-24-cine-1304-25347",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -16751,7 +16813,7 @@
    "link_espaco": "https://www.cinesantateresa.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1463-32251",
+   "id": "2026-12-24-cine-1463-32251",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -16808,7 +16870,7 @@
    "link_espaco": "https://www.cinesantateresa.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1463-33687",
+   "id": "2026-12-24-cine-1463-33687",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -16865,7 +16927,7 @@
    "link_espaco": "https://www.cinesantateresa.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1463-34336",
+   "id": "2026-12-24-cine-1463-34336",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -16922,7 +16984,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-33754",
+   "id": "2026-12-24-cine-1627-33754",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -16969,7 +17031,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-34141",
+   "id": "2026-12-24-cine-1627-34141",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -17026,7 +17088,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-32251",
+   "id": "2026-12-24-cine-1627-32251",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -17083,7 +17145,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-34108",
+   "id": "2026-12-24-cine-1627-34108",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -17140,7 +17202,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-33687",
+   "id": "2026-12-24-cine-1627-33687",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -17197,7 +17259,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-34395",
+   "id": "2026-12-24-cine-1627-34395",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -17239,7 +17301,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-33284",
+   "id": "2026-12-24-cine-1627-33284",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -17296,7 +17358,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-34336",
+   "id": "2026-12-24-cine-1627-34336",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -17353,8 +17415,95 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1627-34277",
+   "id": "2026-12-24-cine-1627-34277",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Duna - Parte 3",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "CineCarioca Méier",
+   "endereco": "Rua Dias da Cruz 170",
+   "bairro": "Méier",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018635"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018704"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018654"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018726"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018684"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018648"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018661"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018715"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018714"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018717"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018683"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 23,20 a R$ 37,12 (preço da plataforma)",
+   "preco_min": 23.2,
+   "preco_max": 37.12,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Dune: Part Three. Direção de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "sinopse_en": "Original title: Dune: Part Three. Directed by Denis Villeneuve. United States, 2026, 167 min.",
+   "sinopse_es": "Título original: Dune: Part Three. Dirección de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-1046-31537",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -17545,7 +17694,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1046-30641",
+   "id": "2026-12-24-cine-1046-30641",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -17581,6 +17730,11 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87888839"
     },
     {
+     "data": "2026-12-25",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018676"
+    },
+    {
      "data": "2026-12-26",
      "hora": "13:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87884046"
@@ -17604,6 +17758,11 @@
      "data": "2026-12-26",
      "hora": "19:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87884059"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018713"
     },
     {
      "data": "2026-12-26",
@@ -17637,6 +17796,11 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018650"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87884228"
     },
@@ -17664,6 +17828,11 @@
      "data": "2026-12-28",
      "hora": "19:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87884141"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018667"
     },
     {
      "data": "2026-12-28",
@@ -17697,6 +17866,11 @@
     },
     {
      "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018702"
+    },
+    {
+     "data": "2026-12-29",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87884081"
     },
@@ -17727,6 +17901,11 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018687"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87884184"
     }
@@ -17747,7 +17926,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1046-25347",
+   "id": "2026-12-24-cine-1046-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -17784,7 +17963,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1664-30652",
+   "id": "2026-12-24-cine-1664-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -17901,7 +18080,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1664-31537",
+   "id": "2026-12-24-cine-1664-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18203,7 +18382,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1664-25347",
+   "id": "2026-12-24-cine-1664-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18295,7 +18474,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1681-31537",
+   "id": "2026-12-24-cine-1681-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18507,7 +18686,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1681-25347",
+   "id": "2026-12-24-cine-1681-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18549,7 +18728,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-4-30652",
+   "id": "2026-12-24-cine-4-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18586,7 +18765,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-4-34380",
+   "id": "2026-12-24-cine-4-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -18713,9 +18892,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 38,76 a R$ 61,55 (preço da plataforma)",
+   "preco_texto": "R$ 38,76 a R$ 57 (preço da plataforma)",
    "preco_min": 38.76,
-   "preco_max": 61.55,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -18728,7 +18907,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-4-31537",
+   "id": "2026-12-24-cine-4-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18775,9 +18954,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 41,04 a R$ 61,55 (preço da plataforma)",
+   "preco_texto": "R$ 41,04 a R$ 57 (preço da plataforma)",
    "preco_min": 41.04,
-   "preco_max": 61.55,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -18790,7 +18969,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-4-32983",
+   "id": "2026-12-24-cine-4-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18827,7 +19006,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-4-29919",
+   "id": "2026-12-24-cine-4-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18899,7 +19078,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-4-30641",
+   "id": "2026-12-24-cine-4-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -18946,9 +19125,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 61,55 (preço da plataforma)",
+   "preco_texto": "R$ 34,20 a R$ 43,32 (preço da plataforma)",
    "preco_min": 34.2,
-   "preco_max": 61.55,
+   "preco_max": 43.32,
    "gratis": false,
    "classificacao": "10 anos",
    "acessibilidade": "",
@@ -18961,7 +19140,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-4-33422",
+   "id": "2026-12-24-cine-4-33422",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -19553,7 +19732,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-4-25347",
+   "id": "2026-12-24-cine-4-25347",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -19595,7 +19774,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-354-30652",
+   "id": "2026-12-24-cine-354-30652",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -19632,7 +19811,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-354-34380",
+   "id": "2026-12-24-cine-354-34380",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -19774,8 +19953,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 47,88 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 39,90 a R$ 47,88 (preço da plataforma)",
+   "preco_min": 39.9,
    "preco_max": 47.88,
    "gratis": false,
    "classificacao": "14 anos",
@@ -19789,7 +19968,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-354-31537",
+   "id": "2026-12-24-cine-354-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -19866,7 +20045,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-354-29919",
+   "id": "2026-12-24-cine-354-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -19938,7 +20117,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-354-30641",
+   "id": "2026-12-24-cine-354-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -20540,7 +20719,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-354-25347",
+   "id": "2026-12-24-cine-354-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -20582,7 +20761,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-30652",
+   "id": "2026-12-24-cine-3-30652",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -20619,7 +20798,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-34380",
+   "id": "2026-12-24-cine-3-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -20721,7 +20900,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-34234",
+   "id": "2026-12-24-cine-3-34234",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -21078,9 +21257,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 54,72 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 45,60 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 54.72,
+   "preco_max": 45.6,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -21093,7 +21272,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-31537",
+   "id": "2026-12-24-cine-3-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -21150,7 +21329,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-32983",
+   "id": "2026-12-24-cine-3-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -21192,8 +21371,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 57 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 54,72 a R$ 57 (preço da plataforma)",
+   "preco_min": 54.72,
    "preco_max": 57.0,
    "gratis": false,
    "classificacao": "16 anos",
@@ -21207,7 +21386,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-29919",
+   "id": "2026-12-24-cine-3-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -21279,7 +21458,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-30641",
+   "id": "2026-12-24-cine-3-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -21361,7 +21540,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-33422",
+   "id": "2026-12-24-cine-3-33422",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -21408,7 +21587,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-33284",
+   "id": "2026-12-24-cine-3-33284",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -22420,7 +22599,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-3-25347",
+   "id": "2026-12-24-cine-3-25347",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -22462,7 +22641,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1210-30652",
+   "id": "2026-12-24-cine-1210-30652",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -22499,7 +22678,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1210-34380",
+   "id": "2026-12-24-cine-1210-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -22686,7 +22865,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1210-31537",
+   "id": "2026-12-24-cine-1210-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -22753,7 +22932,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1210-32983",
+   "id": "2026-12-24-cine-1210-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -22785,8 +22964,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 62,69 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 49,02 a R$ 62,69 (preço da plataforma)",
+   "preco_min": 49.02,
    "preco_max": 62.69,
    "gratis": false,
    "classificacao": "16 anos",
@@ -22800,7 +22979,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1210-29919",
+   "id": "2026-12-24-cine-1210-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -22872,7 +23051,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1210-30641",
+   "id": "2026-12-24-cine-1210-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -22929,7 +23108,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1210-33422",
+   "id": "2026-12-24-cine-1210-33422",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -23626,7 +23805,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1210-25347",
+   "id": "2026-12-24-cine-1210-25347",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -23668,7 +23847,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1055-30652",
+   "id": "2026-12-24-cine-1055-30652",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -23705,7 +23884,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1055-34380",
+   "id": "2026-12-24-cine-1055-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -23892,7 +24071,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1055-31537",
+   "id": "2026-12-24-cine-1055-31537",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -23964,7 +24143,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1055-30641",
+   "id": "2026-12-24-cine-1055-30641",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -24041,7 +24220,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1055-33422",
+   "id": "2026-12-24-cine-1055-33422",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -24388,7 +24567,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1055-25347",
+   "id": "2026-12-24-cine-1055-25347",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -24430,7 +24609,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1280-30652",
+   "id": "2026-12-24-cine-1280-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -24467,7 +24646,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1280-34380",
+   "id": "2026-12-24-cine-1280-34380",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -24524,7 +24703,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1280-34234",
+   "id": "2026-12-24-cine-1280-34234",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -24641,7 +24820,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1280-31537",
+   "id": "2026-12-24-cine-1280-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -24698,7 +24877,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1280-32983",
+   "id": "2026-12-24-cine-1280-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -24765,7 +24944,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1280-29919",
+   "id": "2026-12-24-cine-1280-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -24837,7 +25016,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1280-30641",
+   "id": "2026-12-24-cine-1280-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -24869,16 +25048,6 @@
     },
     {
      "data": "2026-12-24",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976279"
-    },
-    {
-     "data": "2026-12-24",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976242"
-    },
-    {
-     "data": "2026-12-24",
      "hora": "15:15",
      "compra": "https://checkout.ingresso.com/?sessionId=87975961"
     },
@@ -24899,16 +25068,6 @@
     },
     {
      "data": "2026-12-25",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975938"
-    },
-    {
-     "data": "2026-12-25",
-     "hora": "17:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976274"
-    },
-    {
-     "data": "2026-12-25",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87976232"
     },
@@ -24921,16 +25080,6 @@
      "data": "2026-12-25",
      "hora": "20:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87976251"
-    },
-    {
-     "data": "2026-12-25",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976235"
-    },
-    {
-     "data": "2026-12-25",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976247"
     },
     {
      "data": "2026-12-26",
@@ -24949,16 +25098,6 @@
     },
     {
      "data": "2026-12-26",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976008"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976108"
-    },
-    {
-     "data": "2026-12-26",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87975968"
     },
@@ -24974,16 +25113,6 @@
     },
     {
      "data": "2026-12-26",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976273"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "18:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976007"
-    },
-    {
-     "data": "2026-12-26",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87976070"
     },
@@ -24996,16 +25125,6 @@
      "data": "2026-12-26",
      "hora": "20:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87976003"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976019"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975951"
     },
     {
      "data": "2026-12-26",
@@ -25029,16 +25148,6 @@
     },
     {
      "data": "2026-12-27",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976236"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976265"
-    },
-    {
-     "data": "2026-12-27",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87975986"
     },
@@ -25054,16 +25163,6 @@
     },
     {
      "data": "2026-12-27",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975730"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "18:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975858"
-    },
-    {
-     "data": "2026-12-27",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87976233"
     },
@@ -25076,16 +25175,6 @@
      "data": "2026-12-27",
      "hora": "20:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87976264"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976067"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976124"
     },
     {
      "data": "2026-12-27",
@@ -25109,16 +25198,6 @@
     },
     {
      "data": "2026-12-28",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975990"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975728"
-    },
-    {
-     "data": "2026-12-28",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87976288"
     },
@@ -25134,16 +25213,6 @@
     },
     {
      "data": "2026-12-28",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976085"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "18:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976066"
-    },
-    {
-     "data": "2026-12-28",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87976250"
     },
@@ -25156,16 +25225,6 @@
      "data": "2026-12-28",
      "hora": "20:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87976125"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976259"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976285"
     },
     {
      "data": "2026-12-28",
@@ -25189,16 +25248,6 @@
     },
     {
      "data": "2026-12-29",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976234"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976307"
-    },
-    {
-     "data": "2026-12-29",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87976304"
     },
@@ -25214,16 +25263,6 @@
     },
     {
      "data": "2026-12-29",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975965"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "18:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975717"
-    },
-    {
-     "data": "2026-12-29",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87976277"
     },
@@ -25236,16 +25275,6 @@
      "data": "2026-12-29",
      "hora": "20:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87976246"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976308"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976287"
     },
     {
      "data": "2026-12-29",
@@ -25269,16 +25298,6 @@
     },
     {
      "data": "2026-12-30",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976267"
-    },
-    {
-     "data": "2026-12-30",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976260"
-    },
-    {
-     "data": "2026-12-30",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87976310"
     },
@@ -25294,16 +25313,6 @@
     },
     {
      "data": "2026-12-30",
-     "hora": "17:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975719"
-    },
-    {
-     "data": "2026-12-30",
-     "hora": "18:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976268"
-    },
-    {
-     "data": "2026-12-30",
      "hora": "18:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87976327"
     },
@@ -25316,16 +25325,6 @@
      "data": "2026-12-30",
      "hora": "20:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87975743"
-    },
-    {
-     "data": "2026-12-30",
-     "hora": "20:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975713"
-    },
-    {
-     "data": "2026-12-30",
-     "hora": "21:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87976018"
     },
     {
      "data": "2026-12-30",
@@ -25349,7 +25348,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1280-25347",
+   "id": "2026-12-24-cine-1280-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -25391,7 +25390,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-502-30652",
+   "id": "2026-12-24-cine-502-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -25498,7 +25497,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-502-31537",
+   "id": "2026-12-24-cine-502-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -25570,7 +25569,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-502-30641",
+   "id": "2026-12-24-cine-502-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -25602,18 +25601,8 @@
     },
     {
      "data": "2026-12-24",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975882"
-    },
-    {
-     "data": "2026-12-24",
      "hora": "14:45",
      "compra": "https://checkout.ingresso.com/?sessionId=87975830"
-    },
-    {
-     "data": "2026-12-24",
-     "hora": "15:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=87975790"
     },
     {
      "data": "2026-12-26",
@@ -26027,7 +26016,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-502-25347",
+   "id": "2026-12-24-cine-502-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26042,6 +26031,11 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
+    {
+     "data": "2026-12-24",
+     "hora": "12:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=87995428"
+    },
     {
      "data": "2026-12-25",
      "hora": "15:10",
@@ -26089,7 +26083,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-33520",
+   "id": "2026-12-24-cine-1606-33520",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26146,7 +26140,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-33754",
+   "id": "2026-12-24-cine-1606-33754",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26183,7 +26177,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-30898",
+   "id": "2026-12-24-cine-1606-30898",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26198,6 +26192,11 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
+    {
+     "data": "2026-12-24",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=87995426"
+    },
     {
      "data": "2026-12-25",
      "hora": "16:00",
@@ -26245,7 +26244,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-34268",
+   "id": "2026-12-24-cine-1606-34268",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26261,6 +26260,11 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
+     "data": "2026-12-24",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87995430"
+    },
+    {
      "data": "2026-12-25",
      "hora": "18:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87995455"
@@ -26269,6 +26273,11 @@
      "data": "2026-12-26",
      "hora": "20:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87995543"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018851"
     },
     {
      "data": "2026-12-27",
@@ -26307,7 +26316,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-34141",
+   "id": "2026-12-24-cine-1606-34141",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26322,6 +26331,16 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
+    {
+     "data": "2026-12-24",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87995435"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "15:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87995436"
+    },
     {
      "data": "2026-12-25",
      "hora": "15:10",
@@ -26449,7 +26468,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-31537",
+   "id": "2026-12-24-cine-1606-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26506,7 +26525,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-34532",
+   "id": "2026-12-24-cine-1606-34532",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26522,14 +26541,19 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
+     "data": "2026-12-24",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88020521"
+    },
+    {
      "data": "2026-12-25",
      "hora": "18:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995475"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020529"
     },
     {
      "data": "2026-12-26",
      "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995419"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020489"
     },
     {
      "data": "2026-12-27",
@@ -26538,8 +26562,8 @@
     },
     {
      "data": "2026-12-27",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995438"
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018785"
     },
     {
      "data": "2026-12-28",
@@ -26549,7 +26573,7 @@
     {
      "data": "2026-12-28",
      "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995505"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020524"
     },
     {
      "data": "2026-12-29",
@@ -26559,7 +26583,7 @@
     {
      "data": "2026-12-29",
      "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995487"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020490"
     },
     {
      "data": "2026-12-30",
@@ -26569,7 +26593,7 @@
     {
      "data": "2026-12-30",
      "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995515"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020527"
     }
    ],
    "cartaz": null,
@@ -26588,7 +26612,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-33687",
+   "id": "2026-12-24-cine-1606-33687",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26603,6 +26627,11 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
+    {
+     "data": "2026-12-24",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87995433"
+    },
     {
      "data": "2026-12-25",
      "hora": "17:40",
@@ -26675,7 +26704,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-34336",
+   "id": "2026-12-24-cine-1606-34336",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26691,9 +26720,14 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
+     "data": "2026-12-24",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88020598"
+    },
+    {
      "data": "2026-12-25",
      "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995457"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020534"
     },
     {
      "data": "2026-12-26",
@@ -26703,17 +26737,12 @@
     {
      "data": "2026-12-26",
      "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995535"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020519"
     },
     {
      "data": "2026-12-27",
      "hora": "13:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87995504"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995485"
     },
     {
      "data": "2026-12-28",
@@ -26723,7 +26752,7 @@
     {
      "data": "2026-12-28",
      "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995534"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020614"
     },
     {
      "data": "2026-12-29",
@@ -26733,7 +26762,7 @@
     {
      "data": "2026-12-29",
      "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995516"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020488"
     },
     {
      "data": "2026-12-30",
@@ -26743,7 +26772,7 @@
     {
      "data": "2026-12-30",
      "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87995527"
+     "compra": "https://checkout.ingresso.com/?sessionId=88020617"
     }
    ],
    "cartaz": null,
@@ -26762,7 +26791,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-33717",
+   "id": "2026-12-24-cine-1606-33717",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -26777,6 +26806,16 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
+    {
+     "data": "2026-12-24",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87995427"
+    },
+    {
+     "data": "2026-12-24",
+     "hora": "15:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=87995444"
+    },
     {
      "data": "2026-12-25",
      "hora": "15:10",
@@ -26979,7 +27018,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1606-25347",
+   "id": "2026-12-24-cine-1606-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27021,7 +27060,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-830-30652",
+   "id": "2026-12-24-cine-830-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27058,7 +27097,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-830-34380",
+   "id": "2026-12-24-cine-830-34380",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27175,7 +27214,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-830-31537",
+   "id": "2026-12-24-cine-830-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27247,7 +27286,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-830-30641",
+   "id": "2026-12-24-cine-830-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27574,7 +27613,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-830-25347",
+   "id": "2026-12-24-cine-830-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27616,7 +27655,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1281-30652",
+   "id": "2026-12-24-cine-1281-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27653,7 +27692,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1281-34380",
+   "id": "2026-12-24-cine-1281-34380",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27770,7 +27809,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1281-31537",
+   "id": "2026-12-24-cine-1281-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -27842,7 +27881,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1281-30641",
+   "id": "2026-12-24-cine-1281-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -28414,7 +28453,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1281-25347",
+   "id": "2026-12-24-cine-1281-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -28451,7 +28490,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-398-30652",
+   "id": "2026-12-24-cine-398-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -28543,7 +28582,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-398-31537",
+   "id": "2026-12-24-cine-398-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -28770,7 +28809,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-398-25347",
+   "id": "2026-12-24-cine-398-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -28812,7 +28851,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-901-30652",
+   "id": "2026-12-24-cine-901-30652",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -28849,7 +28888,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-901-34380",
+   "id": "2026-12-24-cine-901-34380",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -28966,7 +29005,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-901-31537",
+   "id": "2026-12-24-cine-901-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -29468,7 +29507,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-901-25347",
+   "id": "2026-12-24-cine-901-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -29515,7 +29554,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1493-30652",
+   "id": "2026-12-24-cine-1493-30652",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -29607,7 +29646,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1493-31537",
+   "id": "2026-12-24-cine-1493-31537",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -29679,7 +29718,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1493-30641",
+   "id": "2026-12-24-cine-1493-30641",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -29741,7 +29780,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1493-33717",
+   "id": "2026-12-24-cine-1493-33717",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -30048,7 +30087,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1493-25347",
+   "id": "2026-12-24-cine-1493-25347",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -30085,7 +30124,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34601",
+   "id": "2026-12-24-cine-506-34601",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -30152,7 +30191,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-33331",
+   "id": "2026-12-24-cine-506-33331",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -30194,7 +30233,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34445",
+   "id": "2026-12-24-cine-506-34445",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -30236,7 +30275,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-14548",
+   "id": "2026-12-24-cine-506-14548",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -30278,7 +30317,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-30652",
+   "id": "2026-12-24-cine-506-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -30320,7 +30359,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34529",
+   "id": "2026-12-24-cine-506-34529",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -30407,7 +30446,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-32597",
+   "id": "2026-12-24-cine-506-32597",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -30514,7 +30553,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34141",
+   "id": "2026-12-24-cine-506-34141",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -30551,7 +30590,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34599",
+   "id": "2026-12-24-cine-506-34599",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -30613,7 +30652,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-31537",
+   "id": "2026-12-24-cine-506-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -30650,7 +30689,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34598",
+   "id": "2026-12-24-cine-506-34598",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -30747,7 +30786,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-33687",
+   "id": "2026-12-24-cine-506-33687",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -30784,7 +30823,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34600",
+   "id": "2026-12-24-cine-506-34600",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -30901,7 +30940,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34395",
+   "id": "2026-12-24-cine-506-34395",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -30938,7 +30977,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-26665",
+   "id": "2026-12-24-cine-506-26665",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -31000,7 +31039,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-33284",
+   "id": "2026-12-24-cine-506-33284",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31097,7 +31136,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34336",
+   "id": "2026-12-24-cine-506-34336",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31214,7 +31253,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-34277",
+   "id": "2026-12-24-cine-506-34277",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31301,7 +31340,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-506-25347",
+   "id": "2026-12-24-cine-506-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31338,7 +31377,44 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34442",
+   "id": "2026-12-24-cine-34-34442",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Cura",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022264"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Kyua. Direção de Kiyoshi Kurosawa. Japão, 1997, 111 min.",
+   "sinopse_en": "Original title: Kyua. Directed by Kiyoshi Kurosawa. Japan, 1997, 111 min.",
+   "sinopse_es": "Título original: Kyua. Dirección de Kiyoshi Kurosawa. Japón, 1997, 111 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/a-cura?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-34-27259",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -31360,9 +31436,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 (preço da plataforma)",
-   "preco_min": 20.52,
-   "preco_max": 20.52,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "Livre",
    "acessibilidade": "",
@@ -31375,7 +31451,44 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34601",
+   "id": "2026-12-24-cine-34-34601",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "A Sombra de Uma Dúvida",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022265"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Shadow of a Doubt. Direção de Alfred Hitchcock. Estados Unidos, 1943, 108 min.",
+   "sinopse_en": "Original title: Shadow of a Doubt. Directed by Alfred Hitchcock. United States, 1943, 108 min.",
+   "sinopse_es": "Título original: Shadow of a Doubt. Dirección de Alfred Hitchcock. Estados Unidos, 1943, 108 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/a-sombra-de-uma-duvida?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-34-26837",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -31437,7 +31550,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-33331",
+   "id": "2026-12-24-cine-34-33331",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31469,9 +31582,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 a R$ 39,90 (preço da plataforma)",
+   "preco_texto": "R$ 22,80 (preço da plataforma)",
    "preco_min": 22.8,
-   "preco_max": 39.9,
+   "preco_max": 22.8,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -31484,8 +31597,70 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34529",
+   "id": "2026-12-24-cine-34-34529",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Antes Do Pôr-do-sol",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88021951"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88021944"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88021953"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88021935"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88021934"
+    },
+    {
+     "data": "2027-01-06",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88021941"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 42,18 a R$ 54,72 (preço da plataforma)",
+   "preco_min": 42.18,
+   "preco_max": 54.72,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Before Sunset. Direção de Richard Linklater. Estados Unidos, França, 2004, 80 min.",
+   "sinopse_en": "Original title: Before Sunset. Directed by Richard Linklater. United States, France, 2004, 80 min.",
+   "sinopse_es": "Título original: Before Sunset. Dirección de Richard Linklater. Estados Unidos, Francia, 2004, 80 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/antes-do-por-do-sol?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-34-19589",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -31511,9 +31686,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 (preço da plataforma)",
+   "preco_texto": "R$ 20,52 a R$ 25,08 (preço da plataforma)",
    "preco_min": 20.52,
-   "preco_max": 20.52,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -31526,7 +31701,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-24783",
+   "id": "2026-12-24-cine-34-24783",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -31563,7 +31738,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-20415",
+   "id": "2026-12-24-cine-34-20415",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -31620,7 +31795,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-33218",
+   "id": "2026-12-24-cine-34-33218",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31657,7 +31832,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-9569",
+   "id": "2026-12-24-cine-34-9569",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -31729,7 +31904,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-32597",
+   "id": "2026-12-24-cine-34-32597",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31876,7 +32051,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34141",
+   "id": "2026-12-24-cine-34-34141",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31913,7 +32088,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-28530",
+   "id": "2026-12-24-cine-34-28530",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -31950,7 +32125,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34562",
+   "id": "2026-12-24-cine-34-34562",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -31972,9 +32147,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 (preço da plataforma)",
-   "preco_min": 20.52,
-   "preco_max": 20.52,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -31987,7 +32162,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34599",
+   "id": "2026-12-24-cine-34-34599",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32059,7 +32234,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-31537",
+   "id": "2026-12-24-cine-34-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -32146,7 +32321,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-32251",
+   "id": "2026-12-24-cine-34-32251",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -32168,9 +32343,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 (preço da plataforma)",
-   "preco_min": 20.52,
-   "preco_max": 20.52,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "12 anos",
    "acessibilidade": "",
@@ -32183,7 +32358,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34598",
+   "id": "2026-12-24-cine-34-34598",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32205,9 +32380,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 (preço da plataforma)",
-   "preco_min": 22.8,
-   "preco_max": 22.8,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -32220,7 +32395,44 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-25692",
+   "id": "2026-12-24-cine-34-25692",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Jurado Nº 2",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-05",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022006"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "2024, 114 min.",
+   "sinopse_en": "2024, 114 min.",
+   "sinopse_es": "2024, 114 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/jurado-n-2?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-34-34645",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32242,9 +32454,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 (preço da plataforma)",
-   "preco_min": 22.8,
-   "preco_max": 22.8,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -32257,7 +32469,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-30415",
+   "id": "2026-12-24-cine-34-30415",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32284,9 +32496,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 (preço da plataforma)",
+   "preco_texto": "R$ 20,52 a R$ 25,08 (preço da plataforma)",
    "preco_min": 20.52,
-   "preco_max": 20.52,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -32299,7 +32511,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-12377",
+   "id": "2026-12-24-cine-34-12377",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32326,9 +32538,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 (preço da plataforma)",
+   "preco_texto": "R$ 20,52 a R$ 25,08 (preço da plataforma)",
    "preco_min": 20.52,
-   "preco_max": 20.52,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "Livre",
    "acessibilidade": "",
@@ -32341,7 +32553,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-8737",
+   "id": "2026-12-24-cine-34-8737",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32378,7 +32590,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34443",
+   "id": "2026-12-24-cine-34-34443",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32415,7 +32627,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34444",
+   "id": "2026-12-24-cine-34-34444",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32477,7 +32689,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-33687",
+   "id": "2026-12-24-cine-34-33687",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -32514,7 +32726,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34425",
+   "id": "2026-12-24-cine-34-34425",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32541,9 +32753,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 (preço da plataforma)",
+   "preco_texto": "R$ 20,52 a R$ 25,08 (preço da plataforma)",
    "preco_min": 20.52,
-   "preco_max": 20.52,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "Verifique a Classificação",
    "acessibilidade": "",
@@ -32556,7 +32768,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-27618",
+   "id": "2026-12-24-cine-34-27618",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32578,9 +32790,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 20,52 (preço da plataforma)",
-   "preco_min": 20.52,
-   "preco_max": 20.52,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -32593,7 +32805,44 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34600",
+   "id": "2026-12-24-cine-34-34600",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "O Homem De Palha",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-22",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022266"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Wicker Man. Direção de Robin Hardy. Reino Unido, 1973, 93 min.",
+   "sinopse_en": "Original title: The Wicker Man. Directed by Robin Hardy. United Kingdom, 1973, 93 min.",
+   "sinopse_es": "Título original: The Wicker Man. Dirección de Robin Hardy. Reino Unido, 1973, 93 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/o-homem-de-palha?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-34-26730",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32655,7 +32904,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34395",
+   "id": "2026-12-24-cine-34-34395",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -32692,7 +32941,44 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-33790",
+   "id": "2026-12-24-cine-34-33790",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Os Boas Vidas (1953)",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "11:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88021939"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
+   "gratis": false,
+   "classificacao": "Verifique a Classificação",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Os Boas Vidas. Direção de Frederico Fellini. 1953, 103 min.",
+   "sinopse_en": "Original title: Os Boas Vidas. Directed by Frederico Fellini. 1953, 103 min.",
+   "sinopse_es": "Título original: Os Boas Vidas. Dirección de Frederico Fellini. 1953, 103 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/os-boas-vidas-1953?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-34-26665",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32708,15 +32994,45 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
+     "data": "2026-12-25",
+     "hora": "16:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019997"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019988"
+    },
+    {
      "data": "2026-12-26",
      "hora": "23:59",
      "compra": "https://checkout.ingresso.com/?sessionId=88003341"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019992"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019987"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019999"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:15",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019990"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 (preço da plataforma)",
+   "preco_texto": "R$ 22,80 a R$ 53,58 (preço da plataforma)",
    "preco_min": 22.8,
-   "preco_max": 22.8,
+   "preco_max": 53.58,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -32729,8 +33045,8 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34527",
-   "faixa": "popular",
+   "id": "2026-12-24-cine-34-34527",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -32751,9 +33067,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 (preço da plataforma)",
-   "preco_min": 22.8,
-   "preco_max": 22.8,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
@@ -32766,7 +33082,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-7492",
+   "id": "2026-12-24-cine-34-7492",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32803,7 +33119,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34544",
+   "id": "2026-12-24-cine-34-34544",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32822,12 +33138,17 @@
      "data": "2026-12-28",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87985310"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "11:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88021938"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 19,38 (preço da plataforma)",
+   "preco_texto": "R$ 19,38 a R$ 25,08 (preço da plataforma)",
    "preco_min": 19.38,
-   "preco_max": 19.38,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -32840,7 +33161,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34334",
+   "id": "2026-12-24-cine-34-34334",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32862,9 +33183,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 (preço da plataforma)",
-   "preco_min": 22.8,
-   "preco_max": 22.8,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -32877,7 +33198,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34426",
+   "id": "2026-12-24-cine-34-34426",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -32939,7 +33260,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-33284",
+   "id": "2026-12-24-cine-34-33284",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -32976,7 +33297,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-27773",
+   "id": "2026-12-24-cine-34-27773",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -33083,7 +33404,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34336",
+   "id": "2026-12-24-cine-34-34336",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -33105,9 +33426,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 22,80 (preço da plataforma)",
-   "preco_min": 22.8,
-   "preco_max": 22.8,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -33120,7 +33441,7 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-27810",
+   "id": "2026-12-24-cine-34-27810",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -33177,8 +33498,45 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-34277",
+   "id": "2026-12-24-cine-34-34277",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Videodrome: A Síndrome Do Vídeo",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Estação Claro Rio",
+   "endereco": "R. Voluntários da Pátria 35",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "23:59",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022274"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 25,08 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 25.08,
+   "gratis": false,
+   "classificacao": "Verifique a Classificação",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de David Cronenberg. Canadá, 1983, 87 min.",
+   "sinopse_en": "Directed by David Cronenberg. Canada, 1983, 87 min.",
+   "sinopse_es": "Dirección de David Cronenberg. Canadá, 1983, 87 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/videodrome-a-sindrome-do-video?city=rio-de-janeiro",
+   "link_espaco": "https://www.grupoestacao.com.br/",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-34-20367",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -33254,7 +33612,44 @@
    "link_espaco": "https://www.grupoestacao.com.br/",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-34-25347",
+   "id": "2026-12-24-cine-34-25347",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Fashion Mall",
+   "endereco": "Estrada da Gávea 899",
+   "bairro": "São Conrado",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019150"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 50,16 (preço da plataforma)",
+   "preco_min": 50.16,
+   "preco_max": 50.16,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-505-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -33291,7 +33686,228 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-505-34380",
+   "id": "2026-12-24-cine-505-34380",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Camisas Negras",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Fashion Mall",
+   "endereco": "Estrada da Gávea 899",
+   "bairro": "São Conrado",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019184"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019199"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019172"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019188"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019173"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019154"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 50,16 a R$ 102,59 (preço da plataforma)",
+   "preco_min": 50.16,
+   "preco_max": 102.59,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jefferson Mello. Brasil, 2026, 96 min.",
+   "sinopse_en": "Directed by Jefferson Mello. Brazil, 2026, 96 min.",
+   "sinopse_es": "Dirección de Jefferson Mello. Brasil, 2026, 96 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/camisas-negras?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-505-34268",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Duna - Parte 3",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Fashion Mall",
+   "endereco": "Estrada da Gávea 899",
+   "bairro": "São Conrado",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019148"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019165"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019872"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019194"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019163"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019866"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019153"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019196"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019167"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019159"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019189"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019179"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019195"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019157"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 88,91 a R$ 102,59 (preço da plataforma)",
+   "preco_min": 88.91,
+   "preco_max": 102.59,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Dune: Part Three. Direção de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "sinopse_en": "Original title: Dune: Part Three. Directed by Denis Villeneuve. United States, 2026, 167 min.",
+   "sinopse_es": "Título original: Dune: Part Three. Dirección de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-505-31537",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Enfeitiçadas: Bem-Vindos A Hexe",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Fashion Mall",
+   "endereco": "Estrada da Gávea 899",
+   "bairro": "São Conrado",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "15:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019147"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019187"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019158"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019198"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019149"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 50,16 a R$ 75,23 (preço da plataforma)",
+   "preco_min": 50.16,
+   "preco_max": 75.23,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Hexed. Direção de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "sinopse_en": "Original title: Hexed. Directed by Josie Trinidad, Jason Hand, Fawn Veerasunthorn. United States, 2026, 103 min.",
+   "sinopse_es": "Título original: Hexed. Dirección de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-505-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -33403,7 +34019,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-505-30641",
+   "id": "2026-12-24-cine-505-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -33430,8 +34046,23 @@
     },
     {
      "data": "2026-12-25",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019168"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019177"
+    },
+    {
+     "data": "2026-12-25",
      "hora": "19:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87885196"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019162"
     },
     {
      "data": "2026-12-26",
@@ -33450,8 +34081,23 @@
     },
     {
      "data": "2026-12-26",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019191"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019923"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87885197"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019169"
     },
     {
      "data": "2026-12-27",
@@ -33470,8 +34116,23 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019190"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019921"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87885194"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019197"
     },
     {
      "data": "2026-12-28",
@@ -33490,8 +34151,23 @@
     },
     {
      "data": "2026-12-28",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019152"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019920"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87885284"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019166"
     },
     {
      "data": "2026-12-29",
@@ -33505,8 +34181,23 @@
     },
     {
      "data": "2026-12-29",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019161"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019922"
+    },
+    {
+     "data": "2026-12-29",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87885258"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019182"
     },
     {
      "data": "2026-12-30",
@@ -33525,8 +34216,23 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019155"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:55",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019917"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87885263"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019170"
     }
    ],
    "cartaz": null,
@@ -33545,7 +34251,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-505-25347",
+   "id": "2026-12-24-cine-505-25347",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -33662,7 +34368,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1575-31537",
+   "id": "2026-12-24-cine-1575-31537",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -33874,8 +34580,45 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1575-25347",
+   "id": "2026-12-24-cine-1575-25347",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Madureira",
+   "endereco": "Estrada do Portela 222",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "13:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018299"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
+   "preco_max": 41.04,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-1100-30652",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -33941,8 +34684,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 41,04 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 38,76 a R$ 41,04 (preço da plataforma)",
+   "preco_min": 38.76,
    "preco_max": 41.04,
    "gratis": false,
    "classificacao": "14 anos",
@@ -33956,7 +34699,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1100-31537",
+   "id": "2026-12-24-cine-1100-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -34108,7 +34851,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1100-30641",
+   "id": "2026-12-24-cine-1100-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -34495,8 +35238,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 50,16 (preço da plataforma)",
-   "preco_min": 36.48,
+   "preco_texto": "R$ 38,76 a R$ 50,16 (preço da plataforma)",
+   "preco_min": 38.76,
    "preco_max": 50.16,
    "gratis": false,
    "classificacao": "14 anos",
@@ -34510,7 +35253,49 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1100-25347",
+   "id": "2026-12-24-cine-1100-25347",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Nova América",
+   "endereco": "Av.Pastor Martin Luther King Jr 126",
+   "bairro": "Del Castilho",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018419"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018353"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
+   "preco_max": 41.04,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-14-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -34547,7 +35332,176 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-14-34380",
+   "id": "2026-12-24-cine-14-34380",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Duna - Parte 3",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Nova América",
+   "endereco": "Av.Pastor Martin Luther King Jr 126",
+   "bairro": "Del Castilho",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018542"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018526"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018331"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018334"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018466"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018604"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018360"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018417"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018367"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018576"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018354"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018377"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018596"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018345"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018412"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018471"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 30,78 a R$ 50,16 (preço da plataforma)",
+   "preco_min": 30.78,
+   "preco_max": 50.16,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Dune: Part Three. Direção de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "sinopse_en": "Original title: Dune: Part Three. Directed by Denis Villeneuve. United States, 2026, 167 min.",
+   "sinopse_es": "Título original: Dune: Part Three. Dirección de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-14-31537",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Nova América",
+   "endereco": "Av.Pastor Martin Luther King Jr 126",
+   "bairro": "Del Castilho",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018535"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018371"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018423"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018545"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018546"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 30,78 a R$ 50,16 (preço da plataforma)",
+   "preco_min": 30.78,
+   "preco_max": 50.16,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
+   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
+   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-14-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -34739,7 +35693,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-14-30641",
+   "id": "2026-12-24-cine-14-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -34761,8 +35715,28 @@
     },
     {
      "data": "2026-12-25",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018336"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018468"
+    },
+    {
+     "data": "2026-12-25",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87885532"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018483"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018538"
     },
     {
      "data": "2026-12-25",
@@ -34771,8 +35745,23 @@
     },
     {
      "data": "2026-12-25",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018585"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018603"
+    },
+    {
+     "data": "2026-12-25",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885485"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018385"
     },
     {
      "data": "2026-12-25",
@@ -34785,9 +35774,39 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87885555"
     },
     {
+     "data": "2026-12-25",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018356"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018405"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018409"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018401"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "13:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018369"
+    },
+    {
      "data": "2026-12-26",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885488"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018427"
     },
     {
      "data": "2026-12-26",
@@ -34796,13 +35815,48 @@
     },
     {
      "data": "2026-12-26",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018337"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018430"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018333"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "17:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87885501"
     },
     {
      "data": "2026-12-26",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018357"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885525"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018411"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018335"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018530"
     },
     {
      "data": "2026-12-26",
@@ -34820,9 +35874,49 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87885522"
     },
     {
+     "data": "2026-12-26",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018339"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "22:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018534"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "23:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018348"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "23:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018332"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018363"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018400"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018429"
+    },
+    {
      "data": "2026-12-27",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885478"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018346"
     },
     {
      "data": "2026-12-27",
@@ -34831,13 +35925,48 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018435"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018403"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018341"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "17:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87885526"
     },
     {
      "data": "2026-12-27",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018352"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885462"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018384"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018358"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018386"
     },
     {
      "data": "2026-12-27",
@@ -34856,8 +35985,28 @@
     },
     {
      "data": "2026-12-28",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018340"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018397"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018426"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885513"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018407"
     },
     {
      "data": "2026-12-28",
@@ -34866,13 +36015,48 @@
     },
     {
      "data": "2026-12-28",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018425"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018482"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018342"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "17:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87885476"
     },
     {
      "data": "2026-12-28",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018591"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885534"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018481"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018404"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018422"
     },
     {
      "data": "2026-12-28",
@@ -34890,9 +36074,34 @@
      "compra": "https://checkout.ingresso.com/?sessionId=87885517"
     },
     {
+     "data": "2026-12-28",
+     "hora": "22:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018453"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018527"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018375"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018359"
+    },
+    {
      "data": "2026-12-29",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885565"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018344"
     },
     {
      "data": "2026-12-29",
@@ -34901,13 +36110,48 @@
     },
     {
      "data": "2026-12-29",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018338"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018479"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018598"
+    },
+    {
+     "data": "2026-12-29",
      "hora": "17:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87885510"
     },
     {
      "data": "2026-12-29",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018379"
+    },
+    {
+     "data": "2026-12-29",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885531"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018368"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018456"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018421"
     },
     {
      "data": "2026-12-29",
@@ -34926,8 +36170,28 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018393"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018459"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018553"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885491"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018448"
     },
     {
      "data": "2026-12-30",
@@ -34936,13 +36200,48 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "16:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018370"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018455"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018378"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "17:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87885520"
     },
     {
      "data": "2026-12-30",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018532"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885521"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "19:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018388"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018343"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018361"
     },
     {
      "data": "2026-12-30",
@@ -34961,8 +36260,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 34,20 a R$ 55,86 (preço da plataforma)",
-   "preco_min": 34.2,
+   "preco_texto": "R$ 30,78 a R$ 55,86 (preço da plataforma)",
+   "preco_min": 30.78,
    "preco_max": 55.86,
    "gratis": false,
    "classificacao": "14 anos",
@@ -34976,7 +36275,54 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-14-25347",
+   "id": "2026-12-24-cine-14-25347",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex RioSul",
+   "endereco": "Av. Lauro Sodré 445",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "12:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018304"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018308"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018307"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 61,55 (preço da plataforma)",
+   "preco_min": 61.55,
+   "preco_max": 61.55,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-2-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -35013,7 +36359,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-2-34380",
+   "id": "2026-12-24-cine-2-34380",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -35120,9 +36466,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 93,47 a R$ 98,03 (preço da plataforma)",
+   "preco_texto": "R$ 93,47 a R$ 102,59 (preço da plataforma)",
    "preco_min": 93.47,
-   "preco_max": 98.03,
+   "preco_max": 102.59,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -35135,8 +36481,45 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-2-31537",
+   "id": "2026-12-24-cine-2-31537",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex RioSul",
+   "endereco": "Av. Lauro Sodré 445",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "18:25",
+     "compra": "https://checkout.ingresso.com/?sessionId=88020279"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 43,32 (preço da plataforma)",
+   "preco_min": 43.32,
+   "preco_max": 43.32,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Hunger Games - Sunrise On The Reaping. Direção de Francis Lawrence. Estados Unidos, 2026, 159 min.",
+   "sinopse_en": "Original title: The Hunger Games - Sunrise On The Reaping. Directed by Francis Lawrence. United States, 2026, 159 min.",
+   "sinopse_es": "Título original: The Hunger Games - Sunrise On The Reaping. Dirección de Francis Lawrence. Estados Unidos, 2026, 159 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-2-29919",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -35287,7 +36670,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-2-30641",
+   "id": "2026-12-24-cine-2-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -35729,11 +37112,6 @@
     },
     {
      "data": "2026-12-30",
-     "hora": "18:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=88016546"
-    },
-    {
-     "data": "2026-12-30",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=88016600"
     },
@@ -35774,8 +37152,50 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-2-25347",
+   "id": "2026-12-24-cine-2-25347",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Shopping Boulevard RJ",
+   "endereco": "R. Barao de Sao Francisco 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019112"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019014"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 36,48 (preço da plataforma)",
+   "preco_min": 36.48,
+   "preco_max": 36.48,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-9-30652",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -35811,7 +37231,228 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-9-34380",
+   "id": "2026-12-24-cine-9-34380",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Camisas Negras",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Shopping Boulevard RJ",
+   "endereco": "R. Barao de Sao Francisco 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019000"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019019"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019053"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019093"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_min": 29.64,
+   "preco_max": 47.88,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Jefferson Mello. Brasil, 2026, 96 min.",
+   "sinopse_en": "Directed by Jefferson Mello. Brazil, 2026, 96 min.",
+   "sinopse_es": "Dirección de Jefferson Mello. Brasil, 2026, 96 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/camisas-negras?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-9-34268",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Duna - Parte 3",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Shopping Boulevard RJ",
+   "endereco": "R. Barao de Sao Francisco 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "15:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018829"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018846"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019113"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019117"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019006"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019068"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019026"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019023"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019186"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019115"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019033"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019193"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019015"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019024"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019175"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019044"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019018"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_min": 29.64,
+   "preco_max": 47.88,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Dune: Part Three. Direção de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "sinopse_en": "Original title: Dune: Part Three. Directed by Denis Villeneuve. United States, 2026, 167 min.",
+   "sinopse_es": "Título original: Dune: Part Three. Dirección de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-9-31537",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Enfeitiçadas: Bem-Vindos A Hexe",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Shopping Boulevard RJ",
+   "endereco": "R. Barao de Sao Francisco 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "13:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019009"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019110"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018984"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:45",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019095"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_min": 29.64,
+   "preco_max": 47.88,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Hexed. Direção de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "sinopse_en": "Original title: Hexed. Directed by Josie Trinidad, Jason Hand, Fawn Veerasunthorn. United States, 2026, 103 min.",
+   "sinopse_es": "Título original: Hexed. Dirección de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-9-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -35963,7 +37604,64 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-9-30641",
+   "id": "2026-12-24-cine-9-30641",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Verão Da Lata",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Shopping Boulevard RJ",
+   "endereco": "R. Barao de Sao Francisco 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019065"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019061"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018987"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019111"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019040"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_min": 29.64,
+   "preco_max": 47.88,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Direção de Santiago Dellape. Brasil, 2026, 85 min.",
+   "sinopse_en": "Directed by Santiago Dellape. Brazil, 2026, 85 min.",
+   "sinopse_es": "Dirección de Santiago Dellape. Brasil, 2026, 85 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/verao-da-lata?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-9-33717",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -35990,6 +37688,11 @@
     },
     {
      "data": "2026-12-25",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018858"
+    },
+    {
+     "data": "2026-12-25",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87884148"
     },
@@ -36000,6 +37703,11 @@
     },
     {
      "data": "2026-12-25",
+     "hora": "17:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018845"
+    },
+    {
+     "data": "2026-12-25",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884160"
     },
@@ -36007,6 +37715,11 @@
      "data": "2026-12-25",
      "hora": "18:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87884152"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "18:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018852"
     },
     {
      "data": "2026-12-25",
@@ -36030,8 +37743,18 @@
     },
     {
      "data": "2026-12-26",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018859"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "13:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87884146"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018978"
     },
     {
      "data": "2026-12-26",
@@ -36050,8 +37773,18 @@
     },
     {
      "data": "2026-12-26",
+     "hora": "16:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018786"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884076"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019055"
     },
     {
      "data": "2026-12-26",
@@ -36062,6 +37795,11 @@
      "data": "2026-12-26",
      "hora": "19:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87884195"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018871"
     },
     {
      "data": "2026-12-26",
@@ -36085,8 +37823,18 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018857"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "13:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87884012"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019060"
     },
     {
      "data": "2026-12-27",
@@ -36105,8 +37853,18 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "16:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018856"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884024"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019037"
     },
     {
      "data": "2026-12-27",
@@ -36117,6 +37875,11 @@
      "data": "2026-12-27",
      "hora": "19:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87884171"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018879"
     },
     {
      "data": "2026-12-27",
@@ -36140,8 +37903,18 @@
     },
     {
      "data": "2026-12-28",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019082"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "13:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87884020"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019108"
     },
     {
      "data": "2026-12-28",
@@ -36160,8 +37933,18 @@
     },
     {
      "data": "2026-12-28",
+     "hora": "16:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018997"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884016"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018992"
     },
     {
      "data": "2026-12-28",
@@ -36176,7 +37959,7 @@
     {
      "data": "2026-12-28",
      "hora": "19:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884198"
+     "compra": "https://checkout.ingresso.com/?sessionId=88019005"
     },
     {
      "data": "2026-12-28",
@@ -36192,6 +37975,11 @@
      "data": "2026-12-29",
      "hora": "13:25",
      "compra": "https://checkout.ingresso.com/?sessionId=87884158"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018981"
     },
     {
      "data": "2026-12-29",
@@ -36215,8 +38003,18 @@
     },
     {
      "data": "2026-12-29",
+     "hora": "16:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019003"
+    },
+    {
+     "data": "2026-12-29",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884159"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019010"
     },
     {
      "data": "2026-12-29",
@@ -36227,6 +38025,11 @@
      "data": "2026-12-29",
      "hora": "19:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87884090"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018993"
     },
     {
      "data": "2026-12-29",
@@ -36255,6 +38058,11 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "15:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019105"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "16:05",
      "compra": "https://checkout.ingresso.com/?sessionId=87884360"
     },
@@ -36270,8 +38078,18 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "16:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019045"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884352"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "18:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019063"
     },
     {
      "data": "2026-12-30",
@@ -36286,7 +38104,7 @@
     {
      "data": "2026-12-30",
      "hora": "19:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884127"
+     "compra": "https://checkout.ingresso.com/?sessionId=88019013"
     },
     {
      "data": "2026-12-30",
@@ -36310,7 +38128,49 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-9-25347",
+   "id": "2026-12-24-cine-9-25347",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Shopping Leblon",
+   "endereco": "Av. Afrânio de Melo Franco 290",
+   "bairro": "Leblon",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "13:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018286"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018296"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 68,39 (preço da plataforma)",
+   "preco_min": 68.39,
+   "preco_max": 68.39,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-423-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -36347,7 +38207,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-423-34380",
+   "id": "2026-12-24-cine-423-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -36444,8 +38304,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 66,11 a R$ 98,03 (preço da plataforma)",
-   "preco_min": 66.11,
+   "preco_texto": "R$ 68,39 a R$ 98,03 (preço da plataforma)",
+   "preco_min": 68.39,
    "preco_max": 98.03,
    "gratis": false,
    "classificacao": "14 anos",
@@ -36459,7 +38319,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-423-31537",
+   "id": "2026-12-24-cine-423-31537",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -36511,7 +38371,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-423-32983",
+   "id": "2026-12-24-cine-423-32983",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -36593,7 +38453,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-423-30641",
+   "id": "2026-12-24-cine-423-30641",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -36655,7 +38515,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-423-34336",
+   "id": "2026-12-24-cine-423-34336",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -36897,8 +38757,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 66,11 a R$ 116,27 (preço da plataforma)",
-   "preco_min": 66.11,
+   "preco_texto": "R$ 68,39 a R$ 116,27 (preço da plataforma)",
+   "preco_min": 68.39,
    "preco_max": 116.27,
    "gratis": false,
    "classificacao": "14 anos",
@@ -36912,8 +38772,50 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-423-25347",
+   "id": "2026-12-24-cine-423-25347",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex São Luiz",
+   "endereco": "R. do Catete 311",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018274"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018250"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 38,76 (preço da plataforma)",
+   "preco_min": 38.76,
+   "preco_max": 38.76,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-18-30652",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -36949,7 +38851,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-18-34380",
+   "id": "2026-12-24-cine-18-34380",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -37066,7 +38968,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-18-31537",
+   "id": "2026-12-24-cine-18-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -37118,7 +39020,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-18-32983",
+   "id": "2026-12-24-cine-18-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -37270,7 +39172,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-18-30641",
+   "id": "2026-12-24-cine-18-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -37462,23 +39364,23 @@
     },
     {
      "data": "2026-12-29",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87915778"
-    },
-    {
-     "data": "2026-12-29",
      "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87915780"
+     "compra": "https://checkout.ingresso.com/?sessionId=88019192"
     },
     {
      "data": "2026-12-29",
-     "hora": "17:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87915786"
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019185"
     },
     {
      "data": "2026-12-29",
-     "hora": "17:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87915781"
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019146"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019183"
     },
     {
      "data": "2026-12-29",
@@ -37493,7 +39395,7 @@
     {
      "data": "2026-12-29",
      "hora": "20:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=87915783"
+     "compra": "https://checkout.ingresso.com/?sessionId=88019178"
     },
     {
      "data": "2026-12-29",
@@ -37562,7 +39464,49 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-18-25347",
+   "id": "2026-12-24-cine-18-25347",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Tijuca",
+   "endereco": "Av Maracanã 987",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "12:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022113"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018261"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 41,04 (preço da plataforma)",
+   "preco_min": 41.04,
+   "preco_max": 41.04,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-512-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -37599,7 +39543,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-512-34380",
+   "id": "2026-12-24-cine-512-34380",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -37721,7 +39665,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-512-31537",
+   "id": "2026-12-24-cine-512-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -37736,11 +39680,6 @@
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88014809"
-    },
     {
      "data": "2026-12-26",
      "hora": "12:50",
@@ -37778,7 +39717,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-512-32983",
+   "id": "2026-12-24-cine-512-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -37970,7 +39909,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-512-30641",
+   "id": "2026-12-24-cine-512-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -38002,6 +39941,16 @@
     },
     {
      "data": "2026-12-25",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022126"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022111"
+    },
+    {
+     "data": "2026-12-25",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885824"
     },
@@ -38014,6 +39963,16 @@
      "data": "2026-12-25",
      "hora": "19:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885821"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "19:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022129"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022137"
     },
     {
      "data": "2026-12-25",
@@ -38037,6 +39996,16 @@
     },
     {
      "data": "2026-12-26",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022103"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022124"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014906"
     },
@@ -38052,6 +40021,16 @@
     },
     {
      "data": "2026-12-26",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022121"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022110"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014960"
     },
@@ -38064,6 +40043,16 @@
      "data": "2026-12-26",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87885797"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022132"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022135"
     },
     {
      "data": "2026-12-26",
@@ -38097,6 +40086,16 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022142"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022128"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014841"
     },
@@ -38112,6 +40111,16 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022140"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022131"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014913"
     },
@@ -38124,6 +40133,16 @@
      "data": "2026-12-27",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87885814"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022143"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022098"
     },
     {
      "data": "2026-12-27",
@@ -38147,6 +40166,16 @@
     },
     {
      "data": "2026-12-28",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022112"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022136"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014833"
     },
@@ -38159,6 +40188,16 @@
      "data": "2026-12-28",
      "hora": "17:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87885886"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022154"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022109"
     },
     {
      "data": "2026-12-28",
@@ -38177,6 +40216,16 @@
     },
     {
      "data": "2026-12-28",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022149"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022099"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014921"
     },
@@ -38192,6 +40241,16 @@
     },
     {
      "data": "2026-12-29",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022147"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022138"
+    },
+    {
+     "data": "2026-12-29",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014814"
     },
@@ -38199,6 +40258,16 @@
      "data": "2026-12-29",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87885857"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022150"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022144"
     },
     {
      "data": "2026-12-29",
@@ -38214,6 +40283,16 @@
      "data": "2026-12-29",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87885839"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022108"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022134"
     },
     {
      "data": "2026-12-29",
@@ -38242,6 +40321,16 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "14:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022117"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022139"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014967"
     },
@@ -38257,6 +40346,16 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022118"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022115"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "18:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014908"
     },
@@ -38269,6 +40368,16 @@
      "data": "2026-12-30",
      "hora": "20:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87885887"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022141"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88022127"
     },
     {
      "data": "2026-12-30",
@@ -38292,8 +40401,50 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-512-25347",
+   "id": "2026-12-24-cine-512-25347",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Via Parque",
+   "endereco": "Avenida Ayrton Senna 3000",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018364"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "15:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018416"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 29,64 (preço da plataforma)",
+   "preco_min": 29.64,
+   "preco_max": 29.64,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-1273-30652",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -38329,7 +40480,161 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1273-34380",
+   "id": "2026-12-24-cine-1273-34380",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Duna - Parte 3",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Via Parque",
+   "endereco": "Avenida Ayrton Senna 3000",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017963"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017959"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017914"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018557"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017918"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018347"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018447"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018350"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018424"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 25,08 a R$ 50,16 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 50.16,
+   "gratis": false,
+   "classificacao": "14 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Dune: Part Three. Direção de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "sinopse_en": "Original title: Dune: Part Three. Directed by Denis Villeneuve. United States, 2026, 167 min.",
+   "sinopse_es": "Título original: Dune: Part Three. Dirección de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-1273-31537",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Enfeitiçadas: Bem-Vindos A Hexe",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex Via Parque",
+   "endereco": "Avenida Ayrton Senna 3000",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2026-12-25",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017958"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "13:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017904"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017929"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "13:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017908"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017931"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "13:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017956"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017962"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "13:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018550"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "15:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018587"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 25,08 a R$ 41,04 (preço da plataforma)",
+   "preco_min": 25.08,
+   "preco_max": 41.04,
+   "gratis": false,
+   "classificacao": "10 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: Hexed. Direção de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "sinopse_en": "Original title: Hexed. Directed by Josie Trinidad, Jason Hand, Fawn Veerasunthorn. United States, 2026, 103 min.",
+   "sinopse_es": "Título original: Hexed. Dirección de Josie Trinidad, Jason Hand, Fawn Veerasunthorn. Estados Unidos, 2026, 103 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-1273-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -38521,7 +40826,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1273-30641",
+   "id": "2026-12-24-cine-1273-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -38553,8 +40858,18 @@
     },
     {
      "data": "2026-12-25",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018699"
+    },
+    {
+     "data": "2026-12-25",
      "hora": "17:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87886202"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017960"
     },
     {
      "data": "2026-12-25",
@@ -38570,6 +40885,11 @@
      "data": "2026-12-25",
      "hora": "19:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87886162"
+    },
+    {
+     "data": "2026-12-25",
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018632"
     },
     {
      "data": "2026-12-25",
@@ -38593,6 +40913,11 @@
     },
     {
      "data": "2026-12-26",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018835"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "14:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87886193"
     },
@@ -38613,8 +40938,18 @@
     },
     {
      "data": "2026-12-26",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018853"
+    },
+    {
+     "data": "2026-12-26",
      "hora": "17:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87886156"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017895"
     },
     {
      "data": "2026-12-26",
@@ -38630,6 +40965,11 @@
      "data": "2026-12-26",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87886159"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018791"
     },
     {
      "data": "2026-12-26",
@@ -38653,6 +40993,11 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019030"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "14:20",
      "compra": "https://checkout.ingresso.com/?sessionId=87886182"
     },
@@ -38673,8 +41018,18 @@
     },
     {
      "data": "2026-12-27",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019057"
+    },
+    {
+     "data": "2026-12-27",
      "hora": "17:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87886197"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017940"
     },
     {
      "data": "2026-12-27",
@@ -38690,6 +41045,11 @@
      "data": "2026-12-27",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87886158"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019078"
     },
     {
      "data": "2026-12-27",
@@ -38713,8 +41073,8 @@
     },
     {
      "data": "2026-12-28",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886111"
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018967"
     },
     {
      "data": "2026-12-28",
@@ -38733,8 +41093,18 @@
     },
     {
      "data": "2026-12-28",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019100"
+    },
+    {
+     "data": "2026-12-28",
      "hora": "17:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87886129"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88017949"
     },
     {
      "data": "2026-12-28",
@@ -38750,6 +41120,11 @@
      "data": "2026-12-28",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87886135"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019056"
     },
     {
      "data": "2026-12-28",
@@ -38773,8 +41148,8 @@
     },
     {
      "data": "2026-12-29",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886165"
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019008"
     },
     {
      "data": "2026-12-29",
@@ -38788,8 +41163,18 @@
     },
     {
      "data": "2026-12-29",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018994"
+    },
+    {
+     "data": "2026-12-29",
      "hora": "17:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87886150"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018562"
     },
     {
      "data": "2026-12-29",
@@ -38805,6 +41190,11 @@
      "data": "2026-12-29",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87886166"
+    },
+    {
+     "data": "2026-12-29",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019071"
     },
     {
      "data": "2026-12-29",
@@ -38828,8 +41218,8 @@
     },
     {
      "data": "2026-12-30",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87886199"
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019058"
     },
     {
      "data": "2026-12-30",
@@ -38848,8 +41238,18 @@
     },
     {
      "data": "2026-12-30",
+     "hora": "17:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019103"
+    },
+    {
+     "data": "2026-12-30",
      "hora": "17:30",
      "compra": "https://checkout.ingresso.com/?sessionId=87886196"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "17:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018503"
     },
     {
      "data": "2026-12-30",
@@ -38865,6 +41265,11 @@
      "data": "2026-12-30",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87886174"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "20:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019101"
     },
     {
      "data": "2026-12-30",
@@ -38893,8 +41298,45 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1273-25347",
+   "id": "2026-12-24-cine-1273-25347",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Kinoplex West Shopping",
+   "endereco": "Estrada do Mendanha 550",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "13:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88019865"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 34,20 (preço da plataforma)",
+   "preco_min": 34.2,
+   "preco_max": 34.2,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-24-cine-855-30652",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -38952,6 +41394,16 @@
      "data": "2026-12-29",
      "hora": "16:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014867"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018673"
+    },
+    {
+     "data": "2026-12-30",
+     "hora": "16:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018695"
     }
    ],
    "cartaz": null,
@@ -38970,7 +41422,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-855-31537",
+   "id": "2026-12-24-cine-855-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -39122,7 +41574,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-855-30641",
+   "id": "2026-12-24-cine-855-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -39154,11 +41606,6 @@
     },
     {
      "data": "2026-12-25",
-     "hora": "17:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884382"
-    },
-    {
-     "data": "2026-12-25",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884440"
     },
@@ -39179,11 +41626,6 @@
     },
     {
      "data": "2026-12-25",
-     "hora": "20:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884407"
-    },
-    {
-     "data": "2026-12-25",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884406"
     },
@@ -39191,11 +41633,6 @@
      "data": "2026-12-25",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88014971"
-    },
-    {
-     "data": "2026-12-25",
-     "hora": "22:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88014899"
     },
     {
      "data": "2026-12-26",
@@ -39214,11 +41651,6 @@
     },
     {
      "data": "2026-12-26",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884597"
-    },
-    {
-     "data": "2026-12-26",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884525"
     },
@@ -39231,11 +41663,6 @@
      "data": "2026-12-26",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884401"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "17:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884409"
     },
     {
      "data": "2026-12-26",
@@ -39259,18 +41686,8 @@
     },
     {
      "data": "2026-12-26",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884371"
-    },
-    {
-     "data": "2026-12-26",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884615"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "22:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88014876"
     },
     {
      "data": "2026-12-27",
@@ -39289,11 +41706,6 @@
     },
     {
      "data": "2026-12-27",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884405"
-    },
-    {
-     "data": "2026-12-27",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884620"
     },
@@ -39306,11 +41718,6 @@
      "data": "2026-12-27",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884373"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "17:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884437"
     },
     {
      "data": "2026-12-27",
@@ -39334,18 +41741,8 @@
     },
     {
      "data": "2026-12-27",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884412"
-    },
-    {
-     "data": "2026-12-27",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884614"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "22:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88014859"
     },
     {
      "data": "2026-12-28",
@@ -39364,11 +41761,6 @@
     },
     {
      "data": "2026-12-28",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884497"
-    },
-    {
-     "data": "2026-12-28",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884631"
     },
@@ -39381,11 +41773,6 @@
      "data": "2026-12-28",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884491"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "17:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884499"
     },
     {
      "data": "2026-12-28",
@@ -39409,18 +41796,8 @@
     },
     {
      "data": "2026-12-28",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884411"
-    },
-    {
-     "data": "2026-12-28",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884380"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "22:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88014861"
     },
     {
      "data": "2026-12-29",
@@ -39439,11 +41816,6 @@
     },
     {
      "data": "2026-12-29",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884376"
-    },
-    {
-     "data": "2026-12-29",
      "hora": "15:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884377"
     },
@@ -39456,11 +41828,6 @@
      "data": "2026-12-29",
      "hora": "16:50",
      "compra": "https://checkout.ingresso.com/?sessionId=87884417"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "17:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884400"
     },
     {
      "data": "2026-12-29",
@@ -39484,18 +41851,8 @@
     },
     {
      "data": "2026-12-29",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884490"
-    },
-    {
-     "data": "2026-12-29",
      "hora": "21:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884600"
-    },
-    {
-     "data": "2026-12-29",
-     "hora": "22:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88014977"
     },
     {
      "data": "2026-12-30",
@@ -39506,11 +41863,6 @@
      "data": "2026-12-30",
      "hora": "13:40",
      "compra": "https://checkout.ingresso.com/?sessionId=87884383"
-    },
-    {
-     "data": "2026-12-30",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884375"
     },
     {
      "data": "2026-12-30",
@@ -39529,11 +41881,6 @@
     },
     {
      "data": "2026-12-30",
-     "hora": "17:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884611"
-    },
-    {
-     "data": "2026-12-30",
      "hora": "18:00",
      "compra": "https://checkout.ingresso.com/?sessionId=87884485"
     },
@@ -39544,13 +41891,13 @@
     },
     {
      "data": "2026-12-30",
-     "hora": "20:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884398"
+     "hora": "19:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88018641"
     },
     {
      "data": "2026-12-30",
-     "hora": "20:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=87884430"
+     "hora": "20:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=87884398"
     },
     {
      "data": "2026-12-30",
@@ -39559,9 +41906,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 27,36 a R$ 51,30 (preço da plataforma)",
+   "preco_texto": "R$ 27,36 a R$ 50,16 (preço da plataforma)",
    "preco_min": 27.36,
-   "preco_max": 51.3,
+   "preco_max": 50.16,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -39574,7 +41921,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-855-25347",
+   "id": "2026-12-24-cine-855-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -39626,7 +41973,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-30652",
+   "id": "2026-12-24-cine-433-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -39663,7 +42010,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-34380",
+   "id": "2026-12-24-cine-433-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -39720,7 +42067,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-34268",
+   "id": "2026-12-24-cine-433-34268",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -39812,7 +42159,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-31537",
+   "id": "2026-12-24-cine-433-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -39874,7 +42221,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-32983",
+   "id": "2026-12-24-cine-433-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -39946,9 +42293,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 26,22 a R$ 41,04 (preço da plataforma)",
+   "preco_texto": "R$ 26,22 a R$ 29,64 (preço da plataforma)",
    "preco_min": 26.22,
-   "preco_max": 41.04,
+   "preco_max": 29.64,
    "gratis": false,
    "classificacao": "16 anos",
    "acessibilidade": "",
@@ -39961,8 +42308,8 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-29919",
-   "faixa": "ate80",
+   "id": "2026-12-24-cine-433-29919",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -40073,7 +42420,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-30641",
+   "id": "2026-12-24-cine-433-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -40165,7 +42512,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-30202",
+   "id": "2026-12-24-cine-433-30202",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -40222,7 +42569,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-33717",
+   "id": "2026-12-24-cine-433-33717",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -40261,11 +42608,6 @@
      "data": "2026-12-24",
      "hora": "14:10",
      "compra": "https://checkout.ingresso.com/?sessionId=87987689"
-    },
-    {
-     "data": "2026-12-24",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=87988285"
     },
     {
      "data": "2026-12-25",
@@ -40924,7 +43266,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-433-25347",
+   "id": "2026-12-24-cine-433-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -40971,7 +43313,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-30652",
+   "id": "2026-12-24-cine-25-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41008,7 +43350,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-34380",
+   "id": "2026-12-24-cine-25-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -41045,7 +43387,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-34141",
+   "id": "2026-12-24-cine-25-34141",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41282,9 +43624,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 33,06 a R$ 77,51 (preço da plataforma)",
+   "preco_texto": "R$ 33,06 a R$ 61,55 (preço da plataforma)",
    "preco_min": 33.06,
-   "preco_max": 77.51,
+   "preco_max": 61.55,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -41297,7 +43639,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-31537",
+   "id": "2026-12-24-cine-25-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41389,7 +43731,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-32983",
+   "id": "2026-12-24-cine-25-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41451,7 +43793,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-32254",
+   "id": "2026-12-24-cine-25-32254",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41528,8 +43870,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 30,78 a R$ 59,27 (preço da plataforma)",
-   "preco_min": 30.78,
+   "preco_texto": "R$ 34,20 a R$ 59,27 (preço da plataforma)",
+   "preco_min": 34.2,
    "preco_max": 59.27,
    "gratis": false,
    "classificacao": "16 anos",
@@ -41543,7 +43885,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-29919",
+   "id": "2026-12-24-cine-25-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41655,7 +43997,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-30641",
+   "id": "2026-12-24-cine-25-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41717,7 +44059,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-30202",
+   "id": "2026-12-24-cine-25-30202",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41759,7 +44101,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-33284",
+   "id": "2026-12-24-cine-25-33284",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -41821,7 +44163,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-34336",
+   "id": "2026-12-24-cine-25-34336",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -41883,7 +44225,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-33717",
+   "id": "2026-12-24-cine-25-33717",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -43015,7 +45357,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-25-25347",
+   "id": "2026-12-24-cine-25-25347",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -43062,7 +45404,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1062-30652",
+   "id": "2026-12-24-cine-1062-30652",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -43099,7 +45441,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1062-34380",
+   "id": "2026-12-24-cine-1062-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -43176,8 +45518,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 26,22 a R$ 47,88 (preço da plataforma)",
-   "preco_min": 26.22,
+   "preco_texto": "R$ 29,64 a R$ 47,88 (preço da plataforma)",
+   "preco_min": 29.64,
    "preco_max": 47.88,
    "gratis": false,
    "classificacao": "14 anos",
@@ -43191,7 +45533,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1062-31537",
+   "id": "2026-12-24-cine-1062-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -43253,7 +45595,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1062-32983",
+   "id": "2026-12-24-cine-1062-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -43310,7 +45652,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1062-29919",
+   "id": "2026-12-24-cine-1062-29919",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -43422,7 +45764,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1062-30641",
+   "id": "2026-12-24-cine-1062-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -43484,7 +45826,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1062-30202",
+   "id": "2026-12-24-cine-1062-30202",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -44091,7 +46433,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1062-25347",
+   "id": "2026-12-24-cine-1062-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -44138,7 +46480,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-30652",
+   "id": "2026-12-24-cine-1563-30652",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -44175,7 +46517,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-34380",
+   "id": "2026-12-24-cine-1563-34380",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -44262,7 +46604,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-31537",
+   "id": "2026-12-24-cine-1563-31537",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -44329,7 +46671,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-32983",
+   "id": "2026-12-24-cine-1563-32983",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -44391,7 +46733,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-29919",
+   "id": "2026-12-24-cine-1563-29919",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -44463,7 +46805,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-30641",
+   "id": "2026-12-24-cine-1563-30641",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -44530,7 +46872,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-30202",
+   "id": "2026-12-24-cine-1563-30202",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -44992,8 +47334,8 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 54,72 a R$ 71,81 (preço da plataforma)",
-   "preco_min": 54.72,
+   "preco_texto": "R$ 57 a R$ 71,81 (preço da plataforma)",
+   "preco_min": 57.0,
    "preco_max": 71.81,
    "gratis": false,
    "classificacao": "14 anos",
@@ -45007,7 +47349,7 @@
    "link_espaco": "",
    "automatica": true,
    "origem": "grade de multiplex",
-   "id": "2026-12-17-cine-1563-25347",
+   "id": "2026-12-24-cine-1563-25347",
    "faixa": "ate80",
    "status": "conferido"
   },
