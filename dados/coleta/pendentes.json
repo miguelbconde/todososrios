@@ -443,6 +443,36 @@
    "titulo": "Leitura do feed Agenda Rio da rodada de 24/12",
    "data": "2026-12-26",
    "motivo": "a ferramenta de leitura de páginas não abriu o site nesta rodada"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Jazz Nights, Rua Álvaro Ramos 11 (Botafogo), 7/1",
+   "data": "2027-01-07",
+   "motivo": "a fonte não dá o nome da casa"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Grupo Meu Samba É Assim no Rio Scenarium, 14/1",
+   "data": "2027-01-14",
+   "motivo": "hora padrão da listagem (23h59); conferir no Bileto"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Casa do Santa 2, Rua do Senado 20, 27/1",
+   "data": "2027-01-27",
+   "motivo": "a listagem não diz o que é"
+  },
+  {
+   "fonte": "Shotgun",
+   "titulo": "Leitura da Shotgun (rodada de 25/12)",
+   "data": "2026-12-25",
+   "motivo": "não lida: a ferramenta de leitura de páginas ficou sem permissão"
+  },
+  {
+   "fonte": "CidadeCULT",
+   "titulo": "Feed Agenda Rio (rodada de 25/12)",
+   "data": "2026-12-25",
+   "motivo": "não lido: a ferramenta de leitura de páginas ficou sem permissão"
   }
  ]
 }

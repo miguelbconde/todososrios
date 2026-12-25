@@ -14445,6 +14445,40 @@
    "sessoes": [
     {
      "data": "2027-01-16",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,00 (na Sympla)",
+   "preco_min": 15,
+   "preco_max": 15,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem. Classificação não informada na listagem. A fonte não diz quais são as bandas.",
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Festemo of a Down",
+   "local": "Madureira Show",
+   "endereco": "Rua Clara Nunes, 170",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "A festa Festemo leva três bandas e DJs ao Madureira Show, das 22h às 5h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/festemo-of-a-down-3-bandas-djs-16-jan-madureira/3679651",
+   "trecho_fonte": "2027-01-16 22:00 até 2027-01-17 05:00 | FESTEMO OF A DOWN - 3 BANDAS + DJs - 16 JAN  MADUREIRA | Madureira Show, Rua Clara Nunes, 170 Madureira | organizador: FESTEMO | https://www.sympla.com.br/evento/festemo-of-a-down-3-bandas-djs-16-jan-madureira/3679651 | a partir de R$ 15,00",
+   "id": "f-2fcd0ed998",
+   "entrou_em": "2026-12-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
      "hora": "21:00"
     }
    ],
@@ -24486,6 +24520,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 46,50",
+   "preco_min": 46.5,
+   "preco_max": 46.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Só a Fever tem o evento. O preço é \"a partir de\" e pode não ser a inteira. Classificação não informada. Sessões de 28/2 e 28/3 fora da janela de 60 dias.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Candlelight: Disney Canções de Amor",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas toca canções de amor da Disney à luz de velas, no Museu do Amanhã.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/659912",
+   "trecho_fonte": "2027-01-30 20:00 até 2027-03-28 19:00 | Candlelight: Disney Canções de Amor | Museu do Amanhã, Praça Mauá, 1 - Centro [...] | a partir de R$ 46.5 | datas: 2027-01-30 20:00; 2027-02-28 15:00, 17:00, 19:00; 2027-03-28 [...] | texto da página: [...] As canções de amor mais queridas da Disney, tocadas ao vivo por um quarteto de cordas e iluminadas por velas.",
+   "id": "f-6e149de3c6",
+   "entrou_em": "2026-12-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-16",
      "hora": "18:00"
     }
@@ -27354,6 +27421,39 @@
    "trecho_fonte": "Local: Caixa Cultural - Teatro Nelson Rodrigues · Endereço: Av. República do Paraguai, 230 - Centro, RJ · Data: 11 a 13 de dezembro de 2026 · Horário: sexta, às 19h | sábado e domingo, às 18h · Classificação indicativa: livre · Duração: 50 minutos · Ingressos: Plateia - R$ 30 (inteira) e R$ 15 (meia-entrada) / Balcão - · R$ 20 (inteira) e R$ 10 (meia-entrada)",
    "id": "f-7fbfb27f14",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 77,00 (na Sympla)",
+   "preco_min": 77,
+   "preco_max": 77,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem. Classificação não informada na listagem.",
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "DuoDeno: \"Em Todos os Toms\"",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "O DuoDeno apresenta o show \"Em Todos os Toms\" no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/duodeno-no-show-em-todos-os-toms/3688851",
+   "trecho_fonte": "2027-01-15 21:00 até 2027-01-15 21:00 | DuoDeno no show “Em todos os Toms” | Vinícius Show Bar, Rua Vinícius de Moraes, 35, 2º Andar, Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/duodeno-no-show-em-todos-os-toms/3688851 | a partir de R$ 77,00",
+   "id": "f-7fc98c5158",
+   "entrou_em": "2026-12-25"
   },
   {
    "cartaz": null,
@@ -30853,6 +30953,10 @@
     {
      "data": "2027-01-10",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 99 (na Sympla)",
@@ -30862,7 +30966,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Uma página de venda por domingo; o link é o de 27/12. A fonte não diz quem toca.",
+   "nota_redacao": "Uma página de venda por domingo; o link é o de 27/12. A fonte não diz quem toca. Ronda de 25/12: nova data, 31/1, com página própria.",
    "aviso": "",
    "titulo": "Sambinha do Bosque",
    "areas": [
@@ -30876,9 +30980,10 @@
    "sinopse": "Samba de domingo à noite no Bosque Bar, na Gávea.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275",
-   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 02:00 | 27.12 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275 | a partir de R$ 99,00 || 2027-01-03 19:00 até 2027-01-04 02:00 | 03.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/03-01-sambinha-do-bosque/3605276 | a partir de R$ 99,00 || 2027-01-10 19:00 até 2027-01-11 02:00 | 10.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/10-01-sambinha-do-bosque/3605277 | a partir de R$ 99,00",
+   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 02:00 | 27.12 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275 | a partir de R$ 99,00 || 2027-01-03 19:00 até 2027-01-04 02:00 | 03.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/03-01-sambinha-do-bosque/3605276 | a partir de R$ 99,00 || 2027-01-10 19:00 até 2027-01-11 02:00 | 10.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/10-01-sambinha-do-bosque/3605277 | a partir de R$ 99,00 || 2027-01-31 19:00 até 2027-02-01 02:00 | 31.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/31-01-sambinha-do-bosque/3605281 | a partir de R$ 99,00",
    "id": "f-91b086fbed",
-   "entrou_em": "2026-12-24"
+   "entrou_em": "2026-12-24",
+   "atualizado_em": "2026-12-25"
   },
   {
    "cartaz": {
@@ -36818,6 +36923,40 @@
    "trecho_fonte": "2026-12-26 22:00 até 2026-12-27 03:00 | PAGODE DO FEIJÃO  VESTE BRANCO | O ÚLTIMO DO ANO | Armazém do Patriarca, Rua Agostinho Barbalho Madureira | organizador: Pagode do Feijão",
    "id": "f-b410f180eb",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem. Classificação não informada na listagem. A fonte não diz o ritmo nem quem toca.",
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Baile dos Campeões da Febarj",
+   "local": "Febarj",
+   "endereco": "Avenida Mem de Sá, 37",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Baile dos Campeões na Febarj, colada aos Arcos da Lapa, das 21h às 5h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-dos-campeoes-da-febarj/3689882",
+   "trecho_fonte": "2027-01-23 21:00 até 2027-01-24 05:00 | BAILE DOS CAMPEÕES DA FEBARJ | Febarj, Avenida Mem de Sá, 37, Colado aos arcos da Lapa, Lapa | organizador: FEBARJ | https://www.sympla.com.br/evento/baile-dos-campeoes-da-febarj/3689882 | a partir de R$ 13,99",
+   "id": "f-b46c77ed38",
+   "entrou_em": "2026-12-25"
   },
   {
    "cartaz": null,
@@ -43810,16 +43949,24 @@
     {
      "data": "2026-12-17",
      "hora": "21:00"
+    },
+    {
+     "data": "2027-01-07",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "21:00"
     }
    ],
-   "preco_texto": "A partir de R$ 40",
+   "preco_texto": "A partir de R$ 40 (7/1: preço não informado)",
    "preco_min": 40.0,
    "preco_max": 40.0,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Ronda de 25/12: datas de 7 e 14/1 pelo Tá Sendo; para 7/1 o preço não é informado.",
    "aviso": "",
    "titulo": "Encontrin das Quintas",
    "areas": [
@@ -43832,10 +43979,11 @@
    "regiao": "Zona Sul",
    "sinopse": "Samba e pagode na Villa, Planetário Gávea, com Di Propósito.",
    "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/encontrin-das-quintas-2026-12-17",
-   "trecho_fonte": "2026-12-17 21:00 | Encontrin das Quintas | Villa, Planetário Gávea · Gávea | Samba, Pagode | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/encontrin-das-quintas-2026-12-17 | endereço: Rua Vice-Governador Rúbens Berardo, 100 | organizador: ? | atrações: Di Propósito",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/encontrin-das-quintas-2027-01-14",
+   "trecho_fonte": "2026-12-17 21:00 | Encontrin das Quintas | Villa, Planetário Gávea · Gávea | Samba, Pagode | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/encontrin-das-quintas-2026-12-17 | endereço: Rua Vice-Governador Rúbens Berardo, 100 | organizador: ? | atrações: Di Propósito || 2027-01-07 21:00 | Encontrin das Quintas | Villa, Planetário Gávea · Gávea | Samba, Pagode | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/encontrin-das-quintas-2027-01-07 | endereço: Rua Vice-Governador Rúbens Berardo, 100 | organizador: ? | atrações: Di Propósito || 2027-01-14 21:00 | Encontrin das Quintas | Villa, Planetário Gávea · Gávea | Samba, Pagode | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/encontrin-das-quintas-2027-01-14 | endereço: Rua Vice-Governador Rúbens Berardo, 100 | organizador: ? | atrações: Di Propósito",
    "id": "f-d846615e3d",
-   "entrou_em": "2026-12-16"
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-25"
   },
   {
    "cartaz": {
@@ -44709,6 +44857,39 @@
    "id": "f-dd058b1dea",
    "entrou_em": "2026-11-22",
    "atualizado_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 49,50 (na Sympla)",
+   "preco_min": 49.5,
+   "preco_max": 49.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem. Classificação não informada na listagem. Mesmo espetáculo das fichas da Ilha do Governador e de Jacarepaguá.",
+   "aviso": "",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "titulo": "Camila Cardoso – Antes e Depois do Plantão (Campo Grande)",
+   "local": "Teatro de Arena Elza Osborne (Lona Cultural)",
+   "endereco": "Estrada Rio do A, 220",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Camila Cardoso apresenta o espetáculo \"Antes e Depois do Plantão\" no Teatro de Arena Elza Osborne (Lona Cultural), em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/camila-cardoso-antes-e-depois-do-plantao-campo-grande/3647638",
+   "trecho_fonte": "2027-01-27 21:00 até 2027-01-27 21:00 | CAMILA CARDOSO \"Antes e Depois do Plantão\" - (CAMPO GRANDE) | Teatro de Arena Elza Osborne - Lona Cultural, Estrada Rio do A, 220 | organizador: Arte & Entretenimento | https://www.sympla.com.br/evento/camila-cardoso-antes-e-depois-do-plantao-campo-grande/3647638 | a partir de R$ 49,50",
+   "id": "f-dd85a2e4b5",
+   "entrou_em": "2026-12-25"
   },
   {
    "cartaz": null,
