@@ -5,7 +5,7 @@
   "fim": "2027-02-23",
   "titulo": "Programação de hoje até 23 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-25T09:33-03:00",
+ "atualizado_em": "2026-12-25T10:55-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -3228,6 +3228,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-25",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Afrofunk: Jingle Bells Edition",
+   "local": "Casa Black Rio",
+   "endereco": "Rua Alfeu Faria Castro, 6",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Edição de Natal da festa Afrofunk, de funk e hip-hop, na Casa Black Rio, em Madureira, das 21h às 4h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/afrofunk-jingle-bells-edition/3654074",
+   "id": "f-c1943bfe01",
+   "entrou_em": "2026-12-25",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-26",
      "hora": "11:00"
     }
@@ -4012,6 +4046,39 @@
    "entrou_em": "2026-12-14",
    "sinopse_en": "Zeca Pagodinho, Alcione and Jorge Aragão get together for a free show on Copacabana beach. On the same night, Pretinho da Serrinha and DJs Tamy and Júlio Rodrigues.",
    "sinopse_es": "Zeca Pagodinho, Alcione y Jorge Aragão se reúnen en un show gratuito en la playa de Copacabana. La misma noche, Pretinho da Serrinha y los DJ Tamy y Júlio Rodrigues.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Samba na Varanda",
+   "local": "Varanda Planetário",
+   "endereco": "Av. Padre Leonel Franca, 240",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba de sábado à tarde na Varanda Planetário, na Gávea, com entrada gratuita.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-na-varanda-26-12-26",
+   "id": "f-d863104fa4",
+   "entrou_em": "2026-12-25",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -6251,6 +6318,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-27",
+     "hora": "23:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Liomar e Renan Oliveira no Zayya",
+   "local": "Zayya Rio Steakhouse",
+   "endereco": "Estrada Benvindo de Novaes, 1820",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Pagode com Liomar e Renan Oliveira no Zayya Rio Steakhouse, no Recreio dos Bandeirantes.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/liomar-e-renan-oliveira-no-zayya-27-12",
+   "id": "f-603f60d244",
+   "entrou_em": "2026-12-25",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-28",
      "hora": "15:00"
     },
@@ -6757,6 +6857,39 @@
      "hora": "18:00"
     }
    ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Pagode da Garagem: Terça da Composição",
+   "local": "Nova Gafieira (antiga Estudantina)",
+   "endereco": "Praça Tiradentes, 81",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Terça de pagode dedicada a composições no Pagode da Garagem, na Praça Tiradentes, das 18h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-garagem-terca-da-composicao/3688269",
+   "id": "f-139e0b861d",
+   "entrou_em": "2026-12-25",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "18:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 40",
    "preco_min": 40.0,
    "preco_max": 40.0,
@@ -6822,6 +6955,42 @@
    "sinopse_en": "Samba and jazz/blues at Labuta Mar, Glória.",
    "sinopse_es": "Samba y jazz/blues en Labuta Mar, Glória.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-29",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Choro Batucada",
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Choro Batucada no Glorioso Cultural Bar, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/choro-batucada-29-12/3689892",
+   "id": "f-6097a4d0b2",
+   "entrou_em": "2026-12-21",
+   "atualizado_em": "2026-12-25",
+   "sinopse_en": "Choro Batucada at Glorioso Cultural Bar, in Catete.",
+   "sinopse_es": "Choro Batucada en el Glorioso Cultural Bar, en Catete.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -9567,6 +9736,10 @@
     {
      "data": "2027-01-07",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 33,00 (na Sympla)",
@@ -9591,7 +9764,7 @@
    "link": "https://www.sympla.com.br/evento/fundo-de-quintal-no-bar-da-lapa/3668512",
    "id": "f-cb47f2528a",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-24",
+   "atualizado_em": "2026-12-25",
    "sinopse_en": "Pagode show with Fundo de Quintal at Bar da Lapa.",
    "sinopse_es": "Show de pagode con Fundo de Quintal en Bar da Lapa.",
    "faixa": "popular",
@@ -10355,41 +10528,6 @@
    "sessoes": [
     {
      "data": "2027-01-08",
-     "hora": "19:30"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Enzo Belmonte no Carioca da Gema",
-   "areas": [
-    "Música"
-   ],
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/enzo-belmonte-08-01-2027",
-   "sinopse": "Samba com Enzo Belmonte no Carioca da Gema, na Lapa.",
-   "id": "f-de93cbcde9",
-   "entrou_em": "2026-12-23",
-   "sinopse_en": "Samba with Enzo Belmonte at Carioca da Gema, in Lapa.",
-   "sinopse_es": "Samba con Enzo Belmonte en el Carioca da Gema, en Lapa.",
-   "faixa": "nao_informado",
-   "status": "a_confirmar"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2027-01-08",
      "hora": "20:00"
     },
     {
@@ -11053,6 +11191,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "tipo": "evento",
+   "titulo": "Enzo Belmonte no Carioca da Gema",
+   "areas": [
+    "Música"
+   ],
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/enzo-belmonte-08012027",
+   "sinopse": "Samba com Enzo Belmonte no Carioca da Gema, na Lapa; antes, voz e violão com Gabriel Versiani.",
+   "id": "f-de93cbcde9",
+   "entrou_em": "2026-12-23",
+   "atualizado_em": "2026-12-25",
+   "faixa": "popular",
+   "status": "a_confirmar"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-09",
      "hora": "11:00"
     }
@@ -11430,6 +11602,40 @@
    "sinopse_en": "The musical \"Fantasy – Uma Viagem Musical\" has an afternoon run at Teatro Clara Nunes, in Gávea, from January 9 to 31.",
    "sinopse_es": "El musical \"Fantasy – Uma Viagem Musical\" tiene temporada de tarde en el Teatro Clara Nunes, en Gávea, del 9 al 31 de enero.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Baile Charme de Madureira no Parque Madureira",
+   "local": "Quiosque Arena Park (Parque Madureira)",
+   "endereco": "Rua do Parque Madureira, 195",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Baile charme de sábado à tarde no quiosque Arena Park, no Parque Madureira, com entrada gratuita.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-charme-de-madureira-09-01-27",
+   "id": "f-a42d2e825e",
+   "entrou_em": "2026-12-25",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -12023,6 +12229,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Flavia Saolli no Carioca da Gema",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba com Flavia Saolli no Carioca da Gema, na Lapa; antes, voz e violão com Gabriel Versiani.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/flavia-saolli-09012027",
+   "id": "f-df120d2165",
+   "entrou_em": "2026-12-25",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-10",
      "hora": "11:00"
     },
@@ -12197,6 +12436,40 @@
    "sinopse_en": "Parayba Rock Fest, an independent rock festival, at Areninha Cultural Hermeto Pascoal, in Bangu.",
    "sinopse_es": "Festival de rock independiente Parayba Rock Fest en la Areninha Cultural Hermeto Pascoal, en Bangu.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Festas & Feiras",
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "CarnaJoe: Bloco Dinos A/C e Bloco Turbilhão",
+   "local": "Hostel Jo&Joe (Largo do Boticário)",
+   "endereco": "Beco do Boticário, 26",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Os blocos Dinos A/C e Turbilhão no CarnaJoe, no Largo do Boticário, no Cosme Velho.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/carnajoe-com-bloco-dinos-a-c-e-bloco-turbilhao/3689512",
+   "id": "f-577897b3b0",
+   "entrou_em": "2026-12-25",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -12775,6 +13048,175 @@
    "sessoes": [
     {
      "data": "2027-01-14",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33",
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sambinha do Mirante do Arvrão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mirante do Arvrão",
+   "endereco": "Rua Armando de Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba, pagode e funk no Mirante do Arvrão, no Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambinha-do-mirante-do-arvrao-2026-12-20",
+   "id": "f-a7d3951f74",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-25",
+   "sinopse_en": "Samba, pagode and funk at Mirante do Arvrão, Vidigal.",
+   "sinopse_es": "Samba, pagode y funk en Mirante do Arvrão, Vidigal.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Gravação audiovisual de Dinho Luz na Batuq",
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "Dinho Luz grava um registro audiovisual na Batuq, na Penha, com participações de Bom Gosto, Vou Pro Sereno e Renan Oliveira.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/gravacao-audiovisual-dinho-luz-na-batuq/3632075",
+   "id": "f-afcd8364a1",
+   "entrou_em": "2026-12-25",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20,
+   "preco_max": 20,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Quintas Autorais: Luxuosa Decoração Opcional ao vivo",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "Na série Quintas Autorais, do Centro da Música Carioca, na Tijuca, show ao vivo de \"Luxuosa Decoração Opcional\".",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/quintas-autorais-luxuosa-decoracao-opcional-ao-vivo",
+   "id": "f-07662001e6",
+   "entrou_em": "2026-12-25",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 80",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Bailão de Dois",
+   "local": "Casa Horto",
+   "endereco": "Rua Pacheco Leão, 696",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró na Casa Horto, no Jardim Botânico.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bailao-de-dois-2027-01-14",
+   "id": "f-6dd3a7f9de",
+   "entrou_em": "2026-12-25",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 130",
+   "preco_min": 130,
+   "preco_max": 130,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Hellripper no Rio de Janeiro",
+   "local": "Experience Music",
+   "endereco": "Rua Riachuelo, 20",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de rock com Hellripper na Experience Music, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/hellripper-no-rio-de-janerio",
+   "id": "f-7fd0570939",
+   "entrou_em": "2026-12-25",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
      "hora": "19:00"
     },
     {
@@ -12830,6 +13272,72 @@
    "entrou_em": "2026-12-17",
    "sinopse_en": "Celso Frateschi and Zécarlos Machado play Pope Benedict XVI and Cardinal Jorge Bergoglio in Anthony McCarten's play, directed by Munir Kanaan.",
    "sinopse_es": "Celso Frateschi y Zécarlos Machado interpretan al papa Benedicto XVI y al cardenal Jorge Bergoglio en el texto de Anthony McCarten, con dirección de Munir Kanaan.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40",
+   "preco_min": 40,
+   "preco_max": 40,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Veteranos do Riddim na Audio Rebel",
+   "local": "Audio Rebel",
+   "endereco": "Rua Visconde de Silva, 55",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite de reggae com Veteranos do Riddim na Audio Rebel, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/veteranos-do-riddim-na-audio-rebel",
+   "id": "f-c2c689743b",
+   "entrou_em": "2026-12-25",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Julia Vargas: Affair de Verão",
+   "local": "Dolores Club",
+   "endereco": "Rua do Lavradio, 10",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Julia Vargas apresenta o show \"Affair de Verão\" no Dolores Club, na Rua do Lavradio.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/julia-vargas-affair-de-verao-14-01",
+   "id": "f-c64a8d68c4",
+   "entrou_em": "2026-12-25",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -12946,6 +13454,105 @@
    "sinopse_en": "The first musical version of Marcelo Rubens Paiva's autobiographical novel, directed by Gustavo Barchilon and adapted by Marília Toledo, set to 1980s songs by Legião Urbana, Titãs, Lulu Santos and Barão Vermelho.",
    "sinopse_es": "Primera versión musical de la novela autobiográfica de Marcelo Rubens Paiva, con dirección de Gustavo Barchilon y adaptación de Marília Toledo, al ritmo de canciones de los años 80 de Legião Urbana, Titãs, Lulu Santos y Barão Vermelho.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Thebar e a Metamorphose",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de Thebar e a Metamorphose, entre samba, MPB, jazz e blues, no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/129055",
+   "id": "f-5a776b5b64",
+   "entrou_em": "2026-12-25",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55",
+   "preco_min": 55,
+   "preco_max": 55,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Victor Biglione: show em homenagem a Milton Nascimento",
+   "local": "Berkeley",
+   "endereco": "Rua Visconde de Silva, 52",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Dentro de um festival de tributos e homenagens, Victor Biglione apresenta show dedicado a Milton Nascimento, no Berkeley, em Botafogo.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/festival-de-tributos-e-homenagens-com-victor-biglione-no-show-a-milton-nascimento",
+   "id": "f-5e555a13f3",
+   "entrou_em": "2026-12-25",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Sérgio Rocha Blues Band e Nobody's Perfect",
+   "local": "Coordenadas Bar",
+   "endereco": "Rua da Passagem, 19",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Noite de blues e rock no Coordenadas Bar, em Botafogo: Sérgio Rocha Blues Band em tributo a Celso Blues Boy e Nobody's Perfect.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sergio-rocha-blues-band-tributo-a-celso-blues-boy-nobody-s-perfect-coordenadas-bar-14-jan-quinta",
+   "id": "f-69824daa33",
+   "entrou_em": "2026-12-25",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
