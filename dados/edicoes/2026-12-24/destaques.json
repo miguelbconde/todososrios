@@ -102,18 +102,15 @@
   "2027-01-01": [
    {
     "id": "f-2e7d7d7aa9",
-    "porque": "A preço popular, em Andaraí.",
-    "automatico": true
+    "porque": "O Terreiro de Crioulo abre o ano com samba no Renascença, no Andaraí, ainda à tarde."
    },
    {
     "id": "f-75a18cd8c7",
-    "porque": "De graça, em Laranjeiras.",
-    "automatico": true
+    "porque": "Forró de graça na Praça São Salvador para começar 2027 dançando ao ar livre."
    },
    {
     "id": "f-b72825cc62",
-    "porque": "Em Centro.",
-    "automatico": true
+    "porque": "A primeira grande pista do ano, no Museu do Amanhã, com a noite inteira de música eletrônica."
    }
   ],
   "2027-01-02": [
@@ -759,7 +756,6 @@
   }
  ],
  "automaticos": [
-  "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
