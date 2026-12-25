@@ -1,16 +1,16 @@
-# Relatório da edição — Programação de hoje até 22 de fevereiro de 2027
+# Relatório da edição — Programação de hoje até 23 de fevereiro de 2027
 
-- Eventos e exposições: **810** (744 eventos com 5257 sessões; 66 em cartaz)
-- Grátis: **115** · preço popular (até R$ 40): **183**
-- Conferidos sem ressalva: **807** · a confirmar: **3**
+- Eventos e exposições: **811** (745 eventos com 5164 sessões; 66 em cartaz)
+- Grátis: **115** · preço popular (até R$ 40): **182**
+- Conferidos sem ressalva: **808** · a confirmar: **3**
 
 ## Distribuição por região
 
 - Centro: 263
-- Zona Sul: 268
-- Zona Sudoeste: 110
+- Zona Sul: 267
+- Zona Sudoeste: 113
 - Zona Norte: 120
-- Zona Oeste: 49
+- Zona Oeste: 48
 
 ## Conferente independente (IA)
 
@@ -271,7 +271,6 @@
 
 ## Destaques (A boa)
 
-- **24/12**: Forró às quintas no TLT Bar
 - **25/12**: Pretinho da Serrinha no Jockey; Lapa do Meu Samba; O Quebra-Nozes – versão de Thiago Soares
 - **26/12**: Encontro de Natal: Zeca Pagodinho, Alcione e Jorge Aragão; Baile Charme do Viaduto de Madureira: último do ano; Temporada de Encontros e Memórias: Luiz Antonio Simas
 - **27/12**: Elba Ramalho e Geraldo Azevedo; Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz; Forró de Domingo: Baile da Maisinha
@@ -398,7 +397,6 @@ Regras de curadoria:
 - **Romain Dumesnil: EXORAMA** — Preço não informado. Achada pelo radar do Arte que Acontece; fatos do site da galeria.
 - **Andréa Hygino: Projeto parquinho** — Nenhuma fonte oficial do MAM na ronda; fatos do Arte que Acontece. Horário é o geral do museu, dado pela ArtRio. Preço não informado. Em 24/12: recesso informado no site do MAM.
 - **Fernanda Gomes** — Candidata indicada (12 Nov–30 Jan) era de duas mostras na FDAG Barra Funda, em São Paulo (Sarah Morris e João Maria Gusmão): ficaram de fora. A única mostra listada na Carpintaria é esta, em "Próximas", sem título nem página própria: link para a página de próximas exposições; título = nome da artista. Primeira ficha da Carpintaria na base: endereço e bairro do site da galeria. Preço e classificação não informados. A fonte não traz título nem texto da mostra.
-- **Forró às quintas no TLT Bar** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Link: venda oficial indicada pelo Tá Sendo.
 - **Pago Pec solidário de Natal** — Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.
 - **NP Faz a Festa** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
 - **Samba do Pasmado: Lado B de Natal** — Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.
@@ -817,6 +815,7 @@ Regras de curadoria:
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -864,6 +863,8 @@ Regras de curadoria:
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Pânico Do Expresso Do Oriente - Escape Route** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Quarto 66 E Os Segredos Templários - Escape Route** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -1053,7 +1054,6 @@ Regras de curadoria:
 - **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.

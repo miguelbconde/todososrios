@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-24 12:17 UTC",
- "segundos": 197,
+ "feito_em": "2026-12-25 12:05 UTC",
+ "segundos": 304,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30416,
+   "caracteres": 30296,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -166,11 +166,11 @@
    ],
    "degraus": [
     "feed (20 itens)",
-    "venda oficial (13 páginas)",
-    "dados estruturados (13 eventos)",
-    "texto de 15 página(s)"
+    "venda oficial (15 páginas)",
+    "dados estruturados (15 eventos)",
+    "texto de 17 página(s)"
    ],
-   "caracteres": 34869,
+   "caracteres": 39270,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -187,9 +187,11 @@
     "https://zig.tickets/evento/augusto-martins-04012027",
     "https://zig.tickets/evento/fernando-jovem-05012027",
     "https://zig.tickets/evento/gabriel-da-mocidade-06012027",
-    "https://zig.tickets/evento/samba-carioca-07012027"
+    "https://zig.tickets/evento/samba-carioca-07012027",
+    "https://zig.tickets/evento/enzo-belmonte-08012027",
+    "https://zig.tickets/evento/flavia-saolli-09012027"
    ],
-   "mencoes_de_data": 234,
+   "mencoes_de_data": 269,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -226,7 +228,7 @@
    "degraus": [
     "texto de 16 página(s)"
    ],
-   "caracteres": 55418,
+   "caracteres": 55396,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -246,7 +248,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 208,
+   "mencoes_de_data": 207,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -264,7 +266,7 @@
     "feed (15 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 72822,
+   "caracteres": 71975,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
@@ -281,7 +283,7 @@
     "https://www.correios.com.br/enviar/precisa-de-ajuda/guia-de-enderecamento/guia-de-enderecamento",
     "https://www.correios.com.br/enviar/precisa-de-ajuda/correios-de-a-a-z"
    ],
-   "mencoes_de_data": 55,
+   "mencoes_de_data": 51,
    "situacao": "coletada",
    "arquivo": "F020.txt"
   },
@@ -493,7 +495,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28159,
+   "caracteres": 28145,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -511,7 +513,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 196,
+   "mencoes_de_data": 194,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -574,14 +576,14 @@
     "feed (10 itens)",
     "texto de 3 página(s)"
    ],
-   "caracteres": 9929,
+   "caracteres": 9382,
    "url_final": "https://mhn.museus.gov.br",
    "paginas": [
     "https://mhn.museus.gov.br",
     "https://mhn.museus.gov.br/exposicoes-2/",
     "https://mhn.museus.gov.br/faca-seu-evento-aqui/"
    ],
-   "mencoes_de_data": 15,
+   "mencoes_de_data": 16,
    "situacao": "coletada",
    "arquivo": "F044.txt"
   },
@@ -629,7 +631,7 @@
    "degraus": [
     "texto de 5 página(s)"
    ],
-   "caracteres": 15787,
+   "caracteres": 15798,
    "url_final": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
    "paginas": [
     "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/programa-de-exposicoes",
@@ -1337,16 +1339,17 @@
     "Zona Sul"
    ],
    "degraus": [
-    "texto de 3 página(s)"
+    "texto de 4 página(s)"
    ],
-   "caracteres": 5607,
+   "caracteres": 6161,
    "url_final": "https://www.gov.br/jbrj/pt-br",
    "paginas": [
     "https://www.gov.br/jbrj/pt-br",
     "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
-    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos"
+    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
    ],
-   "mencoes_de_data": 11,
+   "mencoes_de_data": 16,
    "situacao": "coletada",
    "arquivo": "F093.txt"
   },
@@ -1899,11 +1902,10 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "feed (1 itens)",
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 16034,
+   "caracteres": 15175,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -2194,7 +2196,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 34133,
+   "caracteres": 34158,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2468,7 +2470,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5294,
+   "caracteres": 5279,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2536,9 +2538,26 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "degraus": [
+    "texto de 10 página(s)"
+   ],
+   "caracteres": 75960,
+   "url_final": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
+   "paginas": [
+    "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
+    "https://www.gov.br/funarte/pt-br/assuntos/programas-funarte",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/institucional",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/estrutura-organizacional-1",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/quem-e-quem",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/competencias-2",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/horario-de-atendimento",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/comites-e-comissoes",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/acoes-e-programas",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/auditorias/processos-de-contas-anuais-1"
+   ],
+   "mencoes_de_data": 69,
+   "situacao": "coletada",
+   "arquivo": "F294.txt"
   }
  ]
 }

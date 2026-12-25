@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-12-24",
-  "inicio": "2026-12-24",
-  "fim": "2027-02-22",
-  "titulo": "Programação de hoje até 22 de fevereiro de 2027"
+  "inicio": "2026-12-25",
+  "fim": "2027-02-23",
+  "titulo": "Programação de hoje até 23 de fevereiro de 2027"
  },
  "eventos": [
   {
@@ -2124,40 +2124,6 @@
    "trecho_fonte": "Próximas [...] Fernanda Gomes 5 Dec 2026 – 13 Feb 2027 Carpintaria || Rio de Janeiro Carpintaria Rua Jardim Botânico 971 22470-051 Rio de Janeiro, Brasil [...] Horário de visitação Ter – Sex : 10h às 19h Sáb: 10h às 18h",
    "id": "f-f54e6935b5",
    "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-24",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 15",
-   "preco_min": 15.0,
-   "preco_max": 15.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Link: venda oficial indicada pelo Tá Sendo.",
-   "aviso": "",
-   "titulo": "Forró às quintas no TLT Bar",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "TLT Bar",
-   "endereco": "Rua Visconde de Silva, 14",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Forró no TLT Bar, em Botafogo.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://wa.me/5521969687166",
-   "trecho_fonte": "2026-12-24 20:00 | Forró às quintas no TLT Bar - 24/12/26 | TLT Bar · Botafogo | Forró | a partir de R$ 15 | https://tasendo.com.br/rio-de-janeiro/festas/forro-as-quintas-no-tlt-bar-24-12-26 | endereço: Rua Visconde de Silva, 14 | organizador: Forró às quintas no TLT Bar | venda: https://wa.me/5521969687166",
-   "id": "f-cb0c65c306",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16"
   },
   {
    "cartaz": null,

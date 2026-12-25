@@ -1,23 +1,9 @@
 {
- "atualizado_em": "2026-12-24T10:59-03:00",
+ "atualizado_em": "2026-12-25T09:33-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-24",
-   "hora": "20:00",
-   "titulo": "Forró às quintas no TLT Bar",
-   "local": "TLT Bar",
-   "bairro": "Botafogo",
-   "porque": "Forró on Christmas Eve, in Botafogo, at a low price.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-cb0c65c306&dia=2026-12-24"
-  },
   {
    "data": "2026-12-25",
    "hora": "19:00",
@@ -571,6 +557,49 @@
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-30327b9bf9&dia=2027-01-06"
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "17:30",
+   "titulo": "Plenty – O Mundo de uma Mulher",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "bairro": "Centro",
+   "porque": "Free, in Centro.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Cinema"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=grade-b0b665d02f&dia=2027-01-07"
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "19:00",
+   "titulo": "Unidos da Tijuca: festa de 95 anos",
+   "local": "Quadra da Unidos da Tijuca",
+   "bairro": "Santo Cristo",
+   "porque": "In Santo Cristo.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-06dd475720&dia=2027-01-07"
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "19:00",
+   "titulo": "Quintas Autorais: Diogo Mirandela apresenta Animal Político",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "bairro": "Tijuca",
+   "porque": "Low-priced, in Tijuca.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-e485b64c04&dia=2027-01-07"
   }
  ]
 }
