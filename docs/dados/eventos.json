@@ -5,7 +5,7 @@
   "fim": "2027-02-23",
   "titulo": "Programação de hoje até 23 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-25T10:55-03:00",
+ "atualizado_em": "2026-12-25T10:57-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -3255,6 +3255,8 @@
    "link": "https://www.sympla.com.br/evento/afrofunk-jingle-bells-edition/3654074",
    "id": "f-c1943bfe01",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Christmas edition of the Afrofunk party, with funk and hip-hop, at Casa Black Rio, in Madureira, from 9 pm to 4 am.",
+   "sinopse_es": "Edición navideña de la fiesta Afrofunk, de funk y hip-hop, en la Casa Black Rio, en Madureira, de las 21 h a las 4 h.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -4079,6 +4081,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-na-varanda-26-12-26",
    "id": "f-d863104fa4",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Saturday afternoon samba at Varanda Planetário, in Gávea, with free admission.",
+   "sinopse_es": "Samba de sábado por la tarde en la Varanda Planetário, en Gávea, con entrada gratuita.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -6109,6 +6113,10 @@
     {
      "data": "2027-01-10",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 99 (na Sympla)",
@@ -6133,6 +6141,7 @@
    "link": "https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275",
    "id": "f-91b086fbed",
    "entrou_em": "2026-12-24",
+   "atualizado_em": "2026-12-25",
    "sinopse_en": "Sunday-night samba at Bosque Bar, in Gávea.",
    "sinopse_es": "Samba de domingo por la noche en el Bosque Bar, en Gávea.",
    "faixa": "acima80",
@@ -6344,6 +6353,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/liomar-e-renan-oliveira-no-zayya-27-12",
    "id": "f-603f60d244",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Pagode with Liomar and Renan Oliveira at Zayya Rio Steakhouse, in Recreio dos Bandeirantes.",
+   "sinopse_es": "Pagode con Liomar y Renan Oliveira en el Zayya Rio Steakhouse, en Recreio dos Bandeirantes.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -6879,6 +6890,8 @@
    "link": "https://www.sympla.com.br/evento/pagode-da-garagem-terca-da-composicao/3688269",
    "id": "f-139e0b861d",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "A Tuesday of pagode devoted to songwriting at Pagode da Garagem, on Praça Tiradentes, from 6 pm into the small hours.",
+   "sinopse_es": "Martes de pagode dedicado a composiciones en el Pagode da Garagem, en la Praça Tiradentes, de las 18 h hasta la madrugada.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -10056,6 +10069,46 @@
     {
      "data": "2027-01-07",
      "hora": "21:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 40 (7/1: preço não informado)",
+   "preco_min": 40.0,
+   "preco_max": 40.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Encontrin das Quintas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Villa, Planetário Gávea",
+   "endereco": "Rua Vice-Governador Rúbens Berardo, 100",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e pagode na Villa, Planetário Gávea, com Di Propósito.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/encontrin-das-quintas-2027-01-14",
+   "id": "f-d846615e3d",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-25",
+   "sinopse_en": "Samba and pagode at Villa, Planetário Gávea, with Di Propósito.",
+   "sinopse_es": "Samba y pagode en Villa, Planetário Gávea, con Di Propósito.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "21:00"
     }
    ],
    "preco_texto": "A partir de R$ 66",
@@ -11218,6 +11271,8 @@
    "id": "f-de93cbcde9",
    "entrou_em": "2026-12-23",
    "atualizado_em": "2026-12-25",
+   "sinopse_en": "Samba with Enzo Belmonte at Carioca da Gema, in Lapa; before that, voice and guitar with Gabriel Versiani.",
+   "sinopse_es": "Samba con Enzo Belmonte en el Carioca da Gema, en Lapa; antes, voz y guitarra con Gabriel Versiani.",
    "faixa": "popular",
    "status": "a_confirmar"
   },
@@ -11635,6 +11690,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-charme-de-madureira-09-01-27",
    "id": "f-a42d2e825e",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Saturday afternoon charme dance at the Arena Park kiosk, in Parque Madureira, with free admission.",
+   "sinopse_es": "Baile charme de sábado por la tarde en el quiosco Arena Park, en el Parque Madureira, con entrada gratuita.",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -12255,6 +12312,8 @@
    "link": "https://zig.tickets/evento/flavia-saolli-09012027",
    "id": "f-df120d2165",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Samba with Flavia Saolli at Carioca da Gema, in Lapa; before that, voice and guitar with Gabriel Versiani.",
+   "sinopse_es": "Samba con Flavia Saolli en el Carioca da Gema, en Lapa; antes, voz y guitarra con Gabriel Versiani.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -12469,6 +12528,8 @@
    "link": "https://www.sympla.com.br/evento/carnajoe-com-bloco-dinos-a-c-e-bloco-turbilhao/3689512",
    "id": "f-577897b3b0",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "The Dinos A/C and Turbilhão carnival bands at CarnaJoe, in Largo do Boticário, Cosme Velho.",
+   "sinopse_es": "Los bloques Dinos A/C y Turbilhão en el CarnaJoe, en el Largo do Boticário, en Cosme Velho.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -13109,6 +13170,8 @@
    "link": "https://www.sympla.com.br/evento/gravacao-audiovisual-dinho-luz-na-batuq/3632075",
    "id": "f-afcd8364a1",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Dinho Luz records an audiovisual session at Batuq, in Penha, with guests Bom Gosto, Vou Pro Sereno and Renan Oliveira.",
+   "sinopse_es": "Dinho Luz graba un registro audiovisual en la Batuq, en Penha, con la participación de Bom Gosto, Vou Pro Sereno y Renan Oliveira.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -13142,6 +13205,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/quintas-autorais-luxuosa-decoracao-opcional-ao-vivo",
    "id": "f-07662001e6",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "In the Quintas Autorais series at Centro da Música Carioca, in Tijuca, a live show of \"Luxuosa Decoração Opcional\".",
+   "sinopse_es": "En la serie Quintas Autorais del Centro da Música Carioca, en Tijuca, concierto en vivo de \"Luxuosa Decoração Opcional\".",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -13176,6 +13241,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/bailao-de-dois-2027-01-14",
    "id": "f-6dd3a7f9de",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Forró dance at Casa Horto, in Jardim Botânico.",
+   "sinopse_es": "Baile de forró en la Casa Horto, en Jardim Botânico.",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -13209,6 +13276,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/hellripper-no-rio-de-janerio",
    "id": "f-7fd0570939",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Rock show with Hellripper at Experience Music, in Lapa.",
+   "sinopse_es": "Concierto de rock con Hellripper en Experience Music, en Lapa.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -13305,6 +13374,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/veteranos-do-riddim-na-audio-rebel",
    "id": "f-c2c689743b",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Reggae night with Veteranos do Riddim at Audio Rebel, in Botafogo.",
+   "sinopse_es": "Noche de reggae con Veteranos do Riddim en Audio Rebel, en Botafogo.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -13338,6 +13409,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/julia-vargas-affair-de-verao-14-01",
    "id": "f-c64a8d68c4",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Julia Vargas performs the show \"Affair de Verão\" at Dolores Club, on Rua do Lavradio.",
+   "sinopse_es": "Julia Vargas presenta el espectáculo \"Affair de Verão\" en el Dolores Club, en la Rua do Lavradio.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -13486,6 +13559,8 @@
    "link": "https://bileto.sympla.com.br/event/129055",
    "id": "f-5a776b5b64",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Thebar e a Metamorphose play a mix of samba, MPB, jazz and blues at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "Concierto de Thebar e a Metamorphose, entre samba, MPB, jazz y blues, en el Teatro Brigitte Blair, en Copacabana.",
    "faixa": "acima80",
    "status": "conferido"
   },
@@ -13519,6 +13594,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/festival-de-tributos-e-homenagens-com-victor-biglione-no-show-a-milton-nascimento",
    "id": "f-5e555a13f3",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "As part of a festival of tributes, Victor Biglione presents a show dedicated to Milton Nascimento at Berkeley, in Botafogo.",
+   "sinopse_es": "Dentro de un festival de tributos y homenajes, Victor Biglione presenta un concierto dedicado a Milton Nascimento en el Berkeley, en Botafogo.",
    "faixa": "ate80",
    "status": "conferido"
   },
@@ -13552,6 +13629,8 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/sergio-rocha-blues-band-tributo-a-celso-blues-boy-nobody-s-perfect-coordenadas-bar-14-jan-quinta",
    "id": "f-69824daa33",
    "entrou_em": "2026-12-25",
+   "sinopse_en": "Blues and rock night at Coordenadas Bar, in Botafogo: Sérgio Rocha Blues Band in tribute to Celso Blues Boy, plus Nobody's Perfect.",
+   "sinopse_es": "Noche de blues y rock en el Coordenadas Bar, en Botafogo: Sérgio Rocha Blues Band en homenaje a Celso Blues Boy y Nobody's Perfect.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -14033,6 +14112,41 @@
    "sessoes": [
     {
      "data": "2027-01-15",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 77,00 (na Sympla)",
+   "preco_min": 77,
+   "preco_max": 77,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "DuoDeno: \"Em Todos os Toms\"",
+   "local": "Vinícius Show Bar",
+   "endereco": "Rua Vinícius de Moraes, 35, 2º andar",
+   "bairro": "Ipanema",
+   "regiao": "Zona Sul",
+   "sinopse": "O DuoDeno apresenta o show \"Em Todos os Toms\" no Vinícius Show Bar, em Ipanema.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/duodeno-no-show-em-todos-os-toms/3688851",
+   "id": "f-7fc98c5158",
+   "entrou_em": "2026-12-25",
+   "sinopse_en": "DuoDeno performs the show \"Em Todos os Toms\" at Vinícius Show Bar, in Ipanema.",
+   "sinopse_es": "DuoDeno presenta el espectáculo \"Em Todos os Toms\" en el Vinícius Show Bar, en Ipanema.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
      "hora": "23:00"
     }
    ],
@@ -14497,6 +14611,42 @@
    "sinopse_en": "Raphael Ghanem presents \"A Carne Só Cai no Prato do Vegano\" at Arena Cultural Fernando Torres, in Madureira.",
    "sinopse_es": "Raphael Ghanem presenta \"A Carne Só Cai no Prato do Vegano\" en la Arena Cultural Fernando Torres, en Madureira.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 15,00 (na Sympla)",
+   "preco_min": 15,
+   "preco_max": 15,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Festemo of a Down",
+   "local": "Madureira Show",
+   "endereco": "Rua Clara Nunes, 170",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "A festa Festemo leva três bandas e DJs ao Madureira Show, das 22h às 5h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/festemo-of-a-down-3-bandas-djs-16-jan-madureira/3679651",
+   "id": "f-2fcd0ed998",
+   "entrou_em": "2026-12-25",
+   "sinopse_en": "The Festemo party brings three bands and DJs to Madureira Show, from 10 pm to 5 am.",
+   "sinopse_es": "La fiesta Festemo lleva tres bandas y DJs al Madureira Show, de las 22 h a las 5 h.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -16055,6 +16205,42 @@
    "sessoes": [
     {
      "data": "2027-01-23",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "titulo": "Baile dos Campeões da Febarj",
+   "local": "Febarj",
+   "endereco": "Avenida Mem de Sá, 37",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Baile dos Campeões na Febarj, colada aos Arcos da Lapa, das 21h às 5h.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-dos-campeoes-da-febarj/3689882",
+   "id": "f-b46c77ed38",
+   "entrou_em": "2026-12-25",
+   "sinopse_en": "Baile dos Campeões at Febarj, next to the Arcos da Lapa, from 9 pm to 5 am.",
+   "sinopse_es": "Baile dos Campeões en la Febarj, junto a los Arcos da Lapa, de las 21 h a las 5 h.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
      "hora": "22:00"
     }
    ],
@@ -16856,6 +17042,41 @@
    "sinopse_en": "Jhordan Matheus presents \"Passando de Fase\" at Areninha Cultural Gilberto Gil, in Realengo.",
    "sinopse_es": "Jhordan Matheus presenta \"Passando de Fase\" en la Areninha Cultural Gilberto Gil, en Realengo.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 49,50 (na Sympla)",
+   "preco_min": 49.5,
+   "preco_max": 49.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "titulo": "Camila Cardoso – Antes e Depois do Plantão (Campo Grande)",
+   "local": "Teatro de Arena Elza Osborne (Lona Cultural)",
+   "endereco": "Estrada Rio do A, 220",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Camila Cardoso apresenta o espetáculo \"Antes e Depois do Plantão\" no Teatro de Arena Elza Osborne (Lona Cultural), em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/camila-cardoso-antes-e-depois-do-plantao-campo-grande/3647638",
+   "id": "f-dd85a2e4b5",
+   "entrou_em": "2026-12-25",
+   "sinopse_en": "Camila Cardoso performs the show \"Antes e Depois do Plantão\" at Teatro de Arena Elza Osborne (Lona Cultural), in Campo Grande.",
+   "sinopse_es": "Camila Cardoso presenta el espectáculo \"Antes e Depois do Plantão\" en el Teatro de Arena Elza Osborne (Lona Cultural), en Campo Grande.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
@@ -17748,6 +17969,41 @@
    "sinopse_en": "Tiãozinho da Mocidade hosts guests at Areninha Cultural Gilberto Gil, in Realengo.",
    "sinopse_es": "Tiãozinho da Mocidade recibe invitados en la Areninha Cultural Gilberto Gil, en Realengo.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 46,50",
+   "preco_min": 46.5,
+   "preco_max": 46.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "titulo": "Candlelight: Disney Canções de Amor",
+   "local": "Museu do Amanhã",
+   "endereco": "Praça Mauá, 1",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Quarteto de cordas toca canções de amor da Disney à luz de velas, no Museu do Amanhã.",
+   "fonte": "Fever (extração do Todos os Rios)",
+   "link": "https://feverup.com/m/659912",
+   "id": "f-6e149de3c6",
+   "entrou_em": "2026-12-25",
+   "sinopse_en": "A string quartet plays Disney love songs by candlelight at Museu do Amanhã.",
+   "sinopse_es": "Un cuarteto de cuerdas toca canciones de amor de Disney a la luz de las velas, en el Museu do Amanhã.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {

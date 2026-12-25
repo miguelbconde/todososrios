@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 23 de fevereiro de 2027
 
-- Eventos e exposições: **829** (763 eventos com 5183 sessões; 66 em cartaz)
-- Grátis: **117** · preço popular (até R$ 40): **194**
-- Conferidos sem ressalva: **826** · a confirmar: **3**
+- Eventos e exposições: **835** (769 eventos com 5191 sessões; 66 em cartaz)
+- Grátis: **117** · preço popular (até R$ 40): **197**
+- Conferidos sem ressalva: **832** · a confirmar: **3**
 
 ## Distribuição por região
 
-- Centro: 267
-- Zona Sul: 276
+- Centro: 269
+- Zona Sul: 278
 - Zona Sudoeste: 114
-- Zona Norte: 124
-- Zona Oeste: 48
+- Zona Norte: 125
+- Zona Oeste: 49
 
 ## Conferente independente (IA)
 
@@ -308,7 +308,7 @@
 - **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); A Partilha
 - **29/01**: Fátima Guedes: Mulheres que Amam Demais; Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá); Fervo da Lud
 - **30/01**: Ópera do Sertão; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
-- **31/01**: Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Caminhos da Floresta; Top 10 da Galinha Pintadinha
+- **31/01**: Sambinha do Bosque; Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Caminhos da Floresta
 - **01/02**: O Formigueiro
 - **02/02**: Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval; O Formigueiro
 - **03/02**: Do outro lado do carnaval: quatro pianos
@@ -326,11 +326,12 @@ Regras de curadoria:
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 16/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 31/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 03/02 — Falta a seção da vez: Cinema
 
 ## Traduções
 
-- Sem tradução (aparece em português no site em inglês e espanhol): Afrofunk: Jingle Bells Edition, Samba na Varanda, Liomar e Renan Oliveira no Zayya, Pagode da Garagem: Terça da Composição, Nosso Pagode no Terraço da Vila, Enzo Belmonte no Carioca da Gema, Baile Charme de Madureira no Parque Madureira, Flavia Saolli no Carioca da Gema, CarnaJoe: Bloco Dinos A/C e Bloco Turbilhão, Gravação audiovisual de Dinho Luz na Batuq, Quintas Autorais: Luxuosa Decoração Opcional ao vivo, Bailão de Dois, Hellripper no Rio de Janeiro, Veteranos do Riddim na Audio Rebel, Julia Vargas: Affair de Verão, Thebar e a Metamorphose, Victor Biglione: show em homenagem a Milton Nascimento, Sérgio Rocha Blues Band e Nobody's Perfect
+- Sem tradução (aparece em português no site em inglês e espanhol): Nosso Pagode no Terraço da Vila
 
 ## Notas de redação
 
@@ -501,7 +502,7 @@ Regras de curadoria:
 - **Fruta do Pé: última do ano** — Fatos no Tá Sendo; venda oficial não lida.
 - **Sambay no Terrasse** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Organizador e atrações não informados.
 - **Maykon no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 1, 3 e 10/1 pelo Tá Sendo (3 e 10/1 aparecem lá como grátis).
-- **Sambinha do Bosque** — Uma página de venda por domingo; o link é o de 27/12. A fonte não diz quem toca.
+- **Sambinha do Bosque** — Uma página de venda por domingo; o link é o de 27/12. A fonte não diz quem toca. Ronda de 25/12: nova data, 31/1, com página própria.
 - **Domingueira de Improviso** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Preço e atrações não informados.
 - **Da Favela pro Asfalto: festa do branco com Renan Oliveira e Paulinho** — Gênero (samba, pagode) pelo Tá Sendo. 'Festa do branco' entendida como traje branco. Classificação não informada.
 - **Elba Ramalho e Geraldo Azevedo** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. Preço/classificação completados pelo Rio Show de 17/12.
@@ -600,6 +601,7 @@ Regras de curadoria:
 - **Quintas Autorais: Diogo Mirandela apresenta Animal Político** — Local pelo Tá Sendo; organizador: Município do Rio (Centro de Referência da Música Carioca).
 - **Estratagemas Desesperados** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (7/1, 20h, a 28/2, 19h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 20h e domingo às 19h, até 31/1 (fim da janela).
 - **Adulto** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A última sessão aparece às 19h ; pus os domingos às 19h. A listagem da Sympla não informa preço nem classificação. Organizador: órgão público. A fonte só dá o título. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.
+- **Encontrin das Quintas** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Ronda de 25/12: datas de 7 e 14/1 pelo Tá Sendo; para 7/1 o preço não é informado.
 - **Helena Beltrão em Ella Fitzgerald canta Tom Jobim** — Fatos no Tá Sendo; venda oficial não lida.
 - **Samba Carioca no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; abertura das 19h às 20h30). Mesas à parte, sem preço na fonte.
 - **Pedra do Sal no Mirante do Arvrão** — Fatos só no Tá Sendo; preço não informado.
@@ -693,6 +695,7 @@ Regras de curadoria:
 - **Leo Middea: Notícias de Puglia** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
 - **Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
+- **DuoDeno: "Em Todos os Toms"** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem.
 - **Vitinho, Revelação e Davi Quaresma** — Hora = primeiro show previsto (a casa abre às 21h), pela Uhuu. Preço: a Uhuu dá de R$ 10 a R$ 4.000; o menor pode ser meia ou lote promocional, inteira não conferida.
 - **Sábado Musical com Batuca Jardim: especial Carnaval** — Preço não informado.
 - **Top 10 da Galinha Pintadinha** — A listagem da Sympla não informa preço nem classificação. A Sympla dá de 16/1, 15h, a 17/1, 15h: presumida uma sessão por dia, às 15h. Infantil pela personagem do título.
@@ -706,6 +709,7 @@ Regras de curadoria:
 - **Paulinho da Viola** — Preço: o menor valor informado; pode haver setores mais caros.
 - **Kwesny em Manual do Carioca** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Raphael Ghanem em A Carne Só Cai no Prato do Vegano** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Festemo of a Down** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem. A fonte não diz quais são as bandas.
 - **Roda de Samba Embalaê: primeira do ano** — A listagem não dá o nome do espaço, só o endereço; o local ficou como o endereço. Classificação não informada.
 - **Hora do Blec** — Preço não informado.
 - **Concertinhos de Eva: Carol Panesi em Alquimista Universal** — A página diz "Domingo, 17 de janeiro de 2026"; 17/1 cai num domingo em 2027, e a série está em "Programação em cartaz": lido como 2027. Ingressos limitados.
@@ -748,6 +752,7 @@ Regras de curadoria:
 - **Candlelight: Tributo a Phil Collins** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Ricky Vallen – A Voz Mutante** — Preço não informado na listagem.
 - **Baco Exu do Blues** — O release só dá o menor preço, que é de meia-entrada solidária; a inteira não é informada. Venda pela Shotgun.
+- **Baile dos Campeões da Febarj** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem. A fonte não diz o ritmo nem quem toca.
 - **Oswaldo Montenegro – A Dança dos Signos** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 20h; o show está previsto para 22h. Preço máximo é de camarote.
 - **Vila Anime – Edição Verão 2027** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio).
 - **Lavagem do Rio ao Bonfim** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
@@ -771,6 +776,7 @@ Regras de curadoria:
 - **U2 One Love & Orquestra** — Preço não informado. Classificação 'General Audiences' lida como livre.
 - **Carol Delgado: Energia Feminina** — A Uhuu dá só a faixa de preço; o menor valor pode ser meia, por isso sem preço mínimo.
 - **Jhordan Matheus: Passando de Fase (Realengo)** — Equipamento municipal. A fonte não diz o gênero; o mesmo título já passou por outras areninhas.
+- **Camila Cardoso – Antes e Depois do Plantão (Campo Grande)** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem. Mesmo espetáculo das fichas da Ilha do Governador e de Jacarepaguá.
 - **Brasil Adentro – Viola na mão e pé na estrada** — Preço não informado na listagem. 'Rock rural' vem do nome de um dos grupos.
 - **Flávio Andrade: Como Sobreviver à Própria Família?** — Preço e gênero não informados na listagem.
 - **Creedence Forever** — O menor preço pode ser meia-entrada; a Uhuu não separa a inteira.
@@ -796,6 +802,7 @@ Regras de curadoria:
 - **Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Candlelight: Queen & ABBA** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Nova sessão em 30/1/2027.
 - **Tiãozinho da Mocidade convida** — A listagem da Sympla não diz quem são os convidados, o preço nem a classificação. Música presumida. Organizador: órgão público (Município do Rio).
+- **Candlelight: Disney Canções de Amor** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação não informada. Sessões de 28/2 e 28/3 fora da janela de 60 dias.
 - **Candlelight: Tributo a System of a Down** — Concerto-tributo, sem participação da banda. A Fever dá só o preço 'a partir de'.
 - **Noites de Verão: Vanessa da Mata** — Só a Riotur tem o evento na ronda; preço da Riotur ("a partir de R$ 180") não publicado, por falta de confirmação na venda oficial. Classificação não informada. Local escrito como nas outras fichas da série.
 - **Ana Carolina: 25 Anas** — Só a Uhuu tem o evento. Hora do show prevista (23h); a casa abre às 20h. O menor preço pode ser meia-entrada; o maior é de setor especial.

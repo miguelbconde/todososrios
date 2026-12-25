@@ -606,6 +606,11 @@
   ],
   "2027-01-31": [
    {
+    "id": "f-91b086fbed",
+    "porque": "Em Gávea.",
+    "automatico": true
+   },
+   {
     "id": "f-c6a1ff2995",
     "porque": "De graça, em Cidade Nova.",
     "automatico": true
@@ -613,11 +618,6 @@
    {
     "id": "grade-7f6a71ea58",
     "porque": "De graça, em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-6a63990a1f",
-    "porque": "Em Bangu.",
     "automatico": true
    }
   ],
