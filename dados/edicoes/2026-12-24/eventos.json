@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-12-24",
-  "inicio": "2026-12-25",
-  "fim": "2027-02-23",
-  "titulo": "Programação de hoje até 23 de fevereiro de 2027"
+  "inicio": "2026-12-26",
+  "fim": "2027-02-24",
+  "titulo": "Programação de hoje até 24 de fevereiro de 2027"
  },
  "eventos": [
   {
@@ -2129,951 +2129,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-25",
-     "hora": "14:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
-   "preco_min": 8.99,
-   "preco_max": 8.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Pago Pec solidário de Natal",
-   "local": "Casa do Pago Pec",
-   "endereco": "Rua Silva Teles, 100",
-   "bairro": "Andaraí",
-   "regiao": "Zona Norte",
-   "sinopse": "Pagode de Natal na Casa do Pago Pec, no Andaraí, em edição solidária.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/pago-pec-solidario-de-natal/3685944",
-   "trecho_fonte": "2026-12-25 14:00 até 2026-12-25 14:00 | Pago Pec solidário de Natal | Casa do Pago Pec, Rua Silva Teles, 100 Andarai | organizador: POSITIVIDADE PRODUÇÕES | https://www.sympla.com.br/evento/pago-pec-solidario-de-natal/3685944 | a partir de R$ 8,99",
-   "id": "f-fbcbe42648",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "NP Faz a Festa",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Batuque e Bola",
-   "endereco": "Rua Lins de Vasconcelos, 263",
-   "bairro": "Méier",
-   "regiao": "Zona Norte",
-   "sinopse": "Samba e pagode no Batuque e Bola, no Méier.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/np-faz-a-festa-2026-12-25",
-   "trecho_fonte": "2026-12-25 15:00 | NP Faz a Festa | Batuque e Bola · Méier | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/np-faz-a-festa-2026-12-25 | endereço: Rua Lins de Vasconcelos, 263 | organizador: ?",
-   "id": "f-263e3f3f7a",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 15,99 (na Sympla)",
-   "preco_min": 15.99,
-   "preco_max": 15.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Samba do Pasmado: Lado B de Natal",
-   "local": "Pasmado",
-   "endereco": "Praça Engenheiro Bernardo Saião, 517",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Roda de samba e pagode do Samba do Pasmado, em Botafogo, na tarde de Natal.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-do-pasmado-lado-b-de-natal/3686034",
-   "trecho_fonte": "2026-12-25 15:00 até 2026-12-25 15:00 | Samba do Pasmado - Lado B de Natal | Pasmado, Praça Engenheiro Bernardo Saião, 517 Botafogo | organizador: Hard Ent. | https://www.sympla.com.br/evento/samba-do-pasmado-lado-b-de-natal/3686034 | a partir de R$ 15,99",
-   "id": "f-64c9cd7665",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
-   "preco_min": 18.99,
-   "preco_max": 18.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": true,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Samba do Senado: edição de Natal",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Praça Tiradentes",
-   "endereco": "Praça Tiradentes",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Roda de samba com a Mangueira, o Pagode da Garagem, o Galocantô, o Samba do Xoxó e o Samba de Ponta, na Praça Tiradentes, no Centro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152",
-   "trecho_fonte": "2026-12-25 16:00 até 2026-12-26 03:00 | Samba do Senado - EDIÇÃO NATAL - MANGUEIRA, Pagode da Garagem, Galocantô, Xoxó e Samba de Ponta | PRAÇA TIRADENTES, Praça Tiradentes | organizador: DIOGO CALIANO | https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152 | a partir de R$ 18,99",
-   "id": "f-1815e1c01a",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
-   "preco_min": 33.99,
-   "preco_max": 33.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Pagode do Biro: edição de Natal",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Sindicato dos Fumageiros",
-   "endereco": "Rua Haddock Lobo, 239",
-   "bairro": "Tijuca",
-   "regiao": "Zona Norte",
-   "sinopse": "Show de pagode com o Pagode do Biro, em edição de Natal, no Sindicato dos Fumageiros, na Tijuca.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/pagode-do-biro-edicao-de-natal-2026/3667230",
-   "trecho_fonte": "2026-12-25 16:00 até 2026-12-25 16:00 | Pagode do Biro - Edição de Natal 2026 | Sindicato dos Fumageiros, Rua Haddock Lobo, 239 Tijuca | organizador: Cintia Cruz | https://www.sympla.com.br/evento/pagode-do-biro-edicao-de-natal-2026/3667230 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
-   "id": "f-1c8bc55de7",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
-   "preco_min": 13.99,
-   "preco_max": 13.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": true,
-   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Valeu natalina! Samba de Natal na rua com Papo de Quintal",
-   "local": "Areninha Cultural João Bosco de Vista Alegre",
-   "endereco": "Av. São Félix, 601",
-   "bairro": "Vista Alegre",
-   "regiao": "Zona Norte",
-   "sinopse": "Roda de samba na rua com o grupo Papo de Quintal, ao lado da Lona de Vista Alegre, na tarde de Natal.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/valeu-natalina-samba-de-natal-na-rua-com-papo-de-quintal/3686481",
-   "trecho_fonte": "2026-12-25 16:00 até 2026-12-25 16:00 | Valeu natalina! Samba de Natal na rua com Papo de Quintal | Av. São Félix, 601 - Ao lado da Lona, Avenida São Félix, 601 | organizador: Bigode Buço | Casa de Samba e Cultura | https://www.sympla.com.br/evento/valeu-natalina-samba-de-natal-na-rua-com-papo-de-quintal/3686481 | a partir de R$ 13,99",
-   "id": "f-5cb0c61974",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 14",
-   "preco_min": 14.0,
-   "preco_max": 14.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Natal Zero Grau",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Quiosque Zero Grau",
-   "endereco": "Rua Olímpia Esteves, 1051",
-   "bairro": "Padre Miguel",
-   "regiao": "Zona Oeste",
-   "sinopse": "Samba e pagode no Quiosque Zero Grau, em Padre Miguel, com Nosso Sentimento.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/natal-zero-grau",
-   "trecho_fonte": "2026-12-25 16:00 | Natal Zero Grau | Quiosque Zero Grau · Padre Miguel | Samba, Pagode | a partir de R$ 14 | https://tasendo.com.br/rio-de-janeiro/festas/natal-zero-grau | endereço: Rua Olímpia Esteves, 1051 | organizador: Arnot Freitas | atrações: Nosso Sentimento",
-   "id": "f-679077dc5b",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 19",
-   "preco_min": 19.0,
-   "preco_max": 19.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Baile do Preto",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Boteco na Rua",
-   "endereco": "Rua Itatitara, 355",
-   "bairro": "Campo Grande",
-   "regiao": "Zona Oeste",
-   "sinopse": "Pagode no Boteco na Rua, em Campo Grande.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-preto-2026-12-25",
-   "trecho_fonte": "2026-12-25 16:00 | baile do preto | Boteco na Rua · Campo Grande | Pagode | a partir de R$ 19 | https://tasendo.com.br/rio-de-janeiro/festas/baile-do-preto-2026-12-25 | endereço: Rua Itatitara, 355 | organizador: Boteco na Rua",
-   "id": "f-af19450617",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
-   "preco_min": 23.99,
-   "preco_max": 23.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Natal do Rena com Fruta do Pé",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Renascença Clube",
-   "endereco": "Rua Barão de São Francisco, 54",
-   "bairro": "Andaraí",
-   "regiao": "Zona Norte",
-   "sinopse": "Roda de samba com Fruta do Pé, em edição de Natal, no Renascença Clube, no Andaraí.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/natal-do-rena-com-fruta-do-pe/3665964",
-   "trecho_fonte": "2026-12-25 16:00 até 2026-12-25 16:00 | NATAL DO RENA COM FRUTA DO PÉ | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Renascença Clube | https://www.sympla.com.br/evento/natal-do-rena-com-fruta-do-pe/3665964 | a partir de R$ 23,99 | INFANTIL (categoria infantil da Sympla)",
-   "id": "f-ca3c562af3",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "BANHO DE FÉ + NESSA VIBE o baile",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Toka do Samba",
-   "endereco": "Avenida Brás de Pina, 1992",
-   "bairro": "Vista Alegre",
-   "regiao": "Zona Norte",
-   "sinopse": "Samba e pagode na Toka do Samba, em Vista Alegre.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/banho-de-fe-nessa-vibe-o-baile",
-   "trecho_fonte": "2026-12-25 17:00 | BANHO DE FÉ + NESSA VIBE o baile | Toka do Samba · Vista Alegre | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/banho-de-fe-nessa-vibe-o-baile | endereço: Avenida Brás de Pina, 1992 | organizador: Aline Monteiro",
-   "id": "f-058ceb9c4c",
-   "entrou_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
-   "preco_min": 27.5,
-   "preco_max": 27.5,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Venda oficial na Sympla; Tá Sendo confirma (samba, pagode). Hora da Sympla, que pode ser a abertura da casa.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Terreiro de Crioulo canta samba 90",
-   "areas": [
-    "Música"
-   ],
-   "local": "Quintal da Clementina",
-   "endereco": "Rua do Senado, 20",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "O Terreiro de Crioulo dedica o fim de tarde do dia de Natal ao samba e ao pagode dos anos 1990, no Quintal da Clementina.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-canta-samba-90/3687185",
-   "trecho_fonte": "2026-12-25 17:00 até 2026-12-26 00:30 | Terreiro de Crioulo - Canta Samba 90 | Quintal da Clementina, Rua do Senado, 20 | organizador: Terreiro de Crioulo | https://www.sympla.com.br/evento/terreiro-de-crioulo-canta-samba-90/3687185 | a partir de R$ 27,50 || 2026-12-25 17:00 | Terreiro de Crioulo - Canta Samba 90 | Quintal da Clementina · Centro | Samba, Pagode | a partir de R$ 28 | https://tasendo.com.br/rio-de-janeiro/festas/terreiro-de-crioulo-canta-samba-90 | endereço: Rua do Senado, 20 | organizador: Terreiro de Crioulo",
-   "id": "f-0ab86317fd",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
-   "preco_min": 23.99,
-   "preco_max": 23.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "O último encontro do ano: Pc Macabu convida Renan Oliveira",
-   "local": "Essência do Samba",
-   "endereco": "Rua Honório, 1258",
-   "bairro": "Cachambi",
-   "regiao": "Zona Norte",
-   "sinopse": "Último encontro do ano de Pc Macabu na Essência do Samba, no Cachambi, com Renan Oliveira de convidado.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/o-ultimo-encontro-do-ano-pc-macabu-convid-renan-oliveira/3685461",
-   "trecho_fonte": "2026-12-25 17:00 até 2026-12-26 02:30 | O ÚLTIMO ENCONTRO DO ANO - Pc Macabu convid. Renan Oliveira | Essência do samba, Rua Honório, 1258 Cachambi | organizador: ALVARO MONTEIRO DE SOUZA | https://www.sympla.com.br/evento/o-ultimo-encontro-do-ano-pc-macabu-convid-renan-oliveira/3685461 | a partir de R$ 23,99",
-   "id": "f-cf949af5df",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
-   "preco_min": 27.5,
-   "preco_max": 27.5,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Natal com Batuq: Pagode do Pig e convidados",
-   "local": "Batuq Casa de Samba",
-   "endereco": "Rua Belizário Pena, 1141",
-   "bairro": "Penha",
-   "regiao": "Zona Norte",
-   "sinopse": "Pagode do Pig e convidados na noite de Natal da Batuq, casa de samba da Penha.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/pagode-do-pig-de-natal-e-convidados/3665540",
-   "trecho_fonte": "2026-12-25 17:00 até 2026-12-25 17:00 | PAGODE DO PIG DE NATAL e CONVIDADOS!!! | BATUQ Casa de samba, Rua Belizário Pena, 1141 Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/pagode-do-pig-de-natal-e-convidados/3665540 | a partir de R$ 27,50",
-   "id": "f-efbc31015f",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "18:00"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "18:00"
-    },
-    {
-     "data": "2027-01-08",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": true,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Forró da Praça",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Praça São Salvador",
-   "endereco": "Praça São Salvador",
-   "bairro": "Laranjeiras",
-   "regiao": "Zona Sul",
-   "sinopse": "Forró na Praça São Salvador, em Laranjeiras.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26",
-   "trecho_fonte": "2026-12-25 18:00 | Forró da Praça - 25/12/26 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26 | endereço: Praça São Salvador | organizador: Forró da Praça || (ronda de 16/12) 2027-01-01 18:00 | Forró da Praça - 01/01/27 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-01-01-27 | endereço: Praça São Salvador | organizador: Forró da Praça || 2027-01-08 18:00 | Forró da Praça - 08/01/27 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-08-01-27 | endereço: Praça São Salvador | organizador: Forró da Praça",
-   "id": "f-75a18cd8c7",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
-   "preco_min": 38.99,
-   "preco_max": 38.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Samba de Natal do Beco com Arruda e Bota Dendê",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco do Rato",
-   "endereco": "Rua Joaquim Silva, 11",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de samba com Arruda e Bota Dendê no Beco do Rato, na Lapa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-de-natal-do-beco-com-arruda-e-bota-dende/3682108",
-   "trecho_fonte": "2026-12-25 18:00 até 2026-12-26 02:00 | Samba de Natal do Beco com Arruda e Bota Dendê | Beco do Rato, Rua Joaquim Silva, 11 Centro | organizador: Arruda | https://www.sympla.com.br/evento/samba-de-natal-do-beco-com-arruda-e-bota-dende/3682108 | a partir de R$ 38,99",
-   "id": "f-786e1cad70",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 125",
-   "preco_min": 125.0,
-   "preco_max": 125.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Em 25/12 o Tá Sendo tem duas páginas, às 19h e às 20h; ficamos com 19h. Preço 'a partir de', pode não ser a inteira.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "titulo": "Pretinho da Serrinha no Jockey",
-   "local": "Jockey Club Brasileiro",
-   "endereco": "Praça Santos Dumont, 31",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pretinho-da-serrinha-rio-de-janeiro-2026-12-17-19h00",
-   "sinopse": "Pretinho da Serrinha comanda noite de samba no Jockey Club, na Gávea.",
-   "fonte": "Tá Sendo (agenda)",
-   "trecho_fonte": "2026-12-17 19:00 | Pretinho da Serrinha | Rio de Janeiro | Jockey Club Brasileiro · Gávea | Samba | a partir de R$ 125 | https://tasendo.com.br/rio-de-janeiro/festas/pretinho-da-serrinha-rio-de-janeiro-2026-12-17-19h00 | endereço: Praça Santos Dumont, 31 | organizador: ? | atrações: Pretinho da Serrinha || 2026-12-25 19:00 | Pretinho da Serrinha | Rio de Janeiro | Jockey Club Brasileiro · Gávea | Samba | a partir de R$ 125 | https://tasendo.com.br/rio-de-janeiro/festas/pretinho-da-serrinha-rio-de-janeiro-2026-12-25-19h00 | endereço: Praça Santos Dumont, 31 | organizador: ? | atrações: Pretinho da Serrinha",
-   "id": "f-2f773c7d0a",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": true,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Lapa do Meu Samba",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Arcos da Lapa",
-   "endereco": "Lapa, Rio de Janeiro - RJ, 20031-040, Brasil",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Samba e pagode nos Arcos da Lapa.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lapa-do-meu-samba-25-12-26",
-   "trecho_fonte": "2026-12-25 19:00 | Lapa do Meu Samba - 25/12/26 | Arcos da Lapa · Lapa | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/lapa-do-meu-samba-25-12-26 | endereço: Lapa, Rio de Janeiro - RJ, 20031-040, Brasil | organizador: Lapa do Meu Samba",
-   "id": "f-8cdd42aa6b",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-16"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
-   "preco_min": 38.99,
-   "preco_max": 38.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O Tá Sendo diz GRÁTIS; vale o preço da venda oficial na Sympla. Bairro como nas duas fontes desta rodada (Vista Alegre); a ficha anterior da Galeria M3 dizia Vila da Penha.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Caju pra Baixo",
-   "areas": [
-    "Música"
-   ],
-   "local": "Galeria M3",
-   "endereco": "Avenida Brás de Pina, 1772",
-   "bairro": "Vista Alegre",
-   "regiao": "Zona Norte",
-   "sinopse": "Samba e pagode com o Caju pra Baixo no dia de Natal, na Galeria M3.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/caju-pra-baixo/3687594",
-   "trecho_fonte": "2026-12-25 19:00 até 2026-12-26 02:30 | Caju pra Baixo | Av. Brás de Pina, 1772, Avenida Brás de Pina, 1772 Vista alegre | organizador: Pc Macabu | https://www.sympla.com.br/evento/caju-pra-baixo/3687594 | a partir de R$ 38,99 || 2026-12-25 19:00 | Caju pra Baixo | Galeria M3 · Vista Alegre | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/caju-pra-baixo | endereço: Avenida Brás de Pina, 1772 | organizador: Pc Macabu",
-   "id": "f-b97d468b58",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
-   "aviso": "",
-   "titulo": "A Vida Passou por Aqui",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Fashion Mall",
-   "endereco": "Estrada da Gávea, 899, loja 213",
-   "bairro": "São Conrado",
-   "regiao": "Zona Sul",
-   "sinopse": "\"A Vida Passou por Aqui\" em temporada no Teatro Fashion Mall, de 4 a 27 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/101258",
-   "trecho_fonte": "2026-12-04 20:00 até 2026-12-27 19:00 | A VIDA PASSOU POR AQUI | Teatro Fashion Mall, Estrada da Gávea, 899 - loja 213  | organizador: TEATRO FASHION MALL | https://bileto.sympla.com.br/event/101258 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 4 a 27 de Dezembro · Sexta às 20h; Sábado e Domingo às 19h.",
-   "id": "f-0405b8de0e",
-   "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-12-26",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "17:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 50 a R$ 360",
-   "preco_min": 50,
-   "preco_max": 360,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Venda pela Sympla (bileto) ou na bilheteria. O roteiro não diz se R$ 50 é meia nem a classificação.",
-   "aviso": "",
-   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Multiplan",
-   "endereco": "Av. das Américas, 3.900",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Nova versão do balé de Tchaikovsky com direção e coreografia de Thiago Soares, no Teatro Multiplan, na Barra, de 23 a 28 de dezembro.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-12-23",
-   "trecho_fonte": "2026-12-23 17:00 | Balé O quebra-nozes, de Tchaikovsky | Teatro Multiplan – Village Mall — Av. das Américas, 3.900 – Barra da Tijuca – Tel. (21) 3030-9970 – https://www.shoppingvillagemall.com.br/teatro/ | ingressos: R$ 50 a R$ 360. Vendas: https://bileto.sympla.com.br/event/128228 ou na bilheteria. [...] programa segundo a revista: Versão inédita. Thiago Soares – direção e coreografia. || 2026-12-23 20:00 || 2026-12-25 20:00 || 2026-12-26 16:00 || 2026-12-26 20:00 || 2026-12-27 16:00 || 2026-12-27 19:00 || 2026-12-28 17:00 || 2026-12-28 20:00",
-   "id": "f-33ab9caca1",
-   "entrou_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Kay Lyra",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Little Club",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Kay Lyra se apresenta no Little Club, no Beco das Garrafas, em Copacabana. Quatro noites, a última no dia de Natal.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "28 / nov || KAY LYRA || 20:00 (SÁB) | Little Club || R$ 80,00 || 04 / dez || KAY LYRA || 20:00 (SEX) | Little Club || R$ 80,00 || 18 / dez [...] 25 / dez || KAY LYRA || 20:00 (SEX) | Little Club || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-99b4d3be66",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "20:00"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "20:00"
-    },
-    {
-     "data": "2027-01-08",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Forró da Glória",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Forró da Glória",
-   "endereco": "Rua Santo Amaro, 110",
-   "bairro": "Glória",
-   "regiao": "Zona Sul",
-   "sinopse": "Forró na Rua Santo Amaro, 110, na Glória.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26",
-   "trecho_fonte": "2026-12-25 20:00 | Forró da Glória - 25/12/26 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória || (ronda de 16/12) 2027-01-01 20:00 | Forró da Glória - 01/01/27 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-01-01-27 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória || 2027-01-08 20:00 | Forró da Glória - 08/01/27 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-08-01-27 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória",
-   "id": "f-9c32f4fcb4",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 33",
-   "preco_min": 33,
-   "preco_max": 33,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Em bar, a hora pode ser a da abertura da casa.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Pagode e Gelinho de Natal: Robinho e convidados",
-   "areas": [
-    "Música"
-   ],
-   "local": "Bar do Belo",
-   "endereco": "Avenida das Américas, 13970",
-   "bairro": "Recreio dos Bandeirantes",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Robinho e convidados num pagode de Natal no Bar do Belo, no Recreio.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-e-gelinho-de-natal-robinho-e-convidados",
-   "trecho_fonte": "2026-12-25 20:00 | Pagode e Gelinho de Natal: Robinho e Convidados | Bar do Belo · Recreio dos Bandeirantes | Samba, Pagode | a partir de R$ 33 | https://tasendo.com.br/rio-de-janeiro/festas/pagode-e-gelinho-de-natal-robinho-e-convidados | endereço: Avenida das Américas, 13970 | organizador: Bar do Belo.",
-   "id": "f-abefc63018",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
-   "preco_min": 23.99,
-   "preco_max": 23.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Samba do Poeira Pura",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Casa Savana",
-   "endereco": "Rua Camerino, 162",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Roda de samba com o Samba do Poeira Pura na Casa Savana, no Centro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-do-poeira-pura-rio/3670496",
-   "trecho_fonte": "2026-12-25 20:00 até 2026-12-26 03:00 | Samba do Poeira Pura - RIO! | Casa Savana, Rua Camerino, 162 Centro | organizador: Poeira Pura Produções Artísticas LTDA | https://www.sympla.com.br/evento/samba-do-poeira-pura-rio/3670496 | a partir de R$ 23,99",
-   "id": "f-ae8b0a874a",
-   "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 50,00 (na Sympla)",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Samba Entre 4 Paredes de Natal",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Quadra da São Clemente",
-   "endereco": "Avenida Presidente Vargas, 3102",
-   "bairro": "Cidade Nova",
-   "regiao": "Centro",
-   "sinopse": "Roda de samba com o Samba Entre 4 Paredes, em edição de Natal, na Quadra da São Clemente, na Cidade Nova.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-entre-4-paredes-de-natal/3651422",
-   "trecho_fonte": "2026-12-25 21:00 até 2026-12-26 05:00 | Samba Entre 4 Paredes de Natal | São Clemente, Avenida Presidente Vargas, 3102 Centro | organizador: Trëma Collab | https://www.sympla.com.br/evento/samba-entre-4-paredes-de-natal/3651422 | a partir de R$ 50,00 | INFANTIL (categoria infantil da Sympla)",
-   "id": "f-3cef8b007c",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Na noite de 25/12 a hora muda para 21h. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Yumi Park – Alma de Artista",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Yumi Park apresenta o show \"Alma de Artista\" no Bottle's Bar, no Beco das Garrafas, em Copacabana. São cinco noites até o Natal.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "26 / nov || YUMI PARK – ALMA DE ARTISTA || 20:00 (QUI) | Bottle's Bar || R$ 80,00 || 03 / dez [...] 10 / dez [...] 17 / dez || YUMI PARK – ALMA DE ARTISTA || 20:00 (QUI) | Bottle's Bar || R$ 80,00 || 25 / dez || YUMI PARK – ALMA DE ARTISTA || 21:00 (SEX) | Bottle's Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-628411cc66",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-25",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
-   "preco_min": 18.99,
-   "preco_max": 18.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem. Classificação não informada na listagem. Estilos pelas etiquetas do Tá Sendo, que dá \"a partir de R$ 34\" (valor diferente da Sympla; vale a Sympla).",
-   "aviso": "",
-   "areas": [
-    "Festas & Feiras",
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Afrofunk: Jingle Bells Edition",
-   "local": "Casa Black Rio",
-   "endereco": "Rua Alfeu Faria Castro, 6",
-   "bairro": "Madureira",
-   "regiao": "Zona Norte",
-   "sinopse": "Edição de Natal da festa Afrofunk, de funk e hip-hop, na Casa Black Rio, em Madureira, das 21h às 4h.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/afrofunk-jingle-bells-edition/3654074",
-   "trecho_fonte": "2026-12-25 21:00 até 2026-12-26 04:00 | AFROFUNK -  JINGLE BELLS EDITION | Casa Black Rio, Rua Alfeu Faria Castro, 6, casa black, Madureira | organizador: Rodrigo Oliveira | https://www.sympla.com.br/evento/afrofunk-jingle-bells-edition/3654074 | a partir de R$ 18,99 || Funk, Hip-hop (Tá Sendo)",
-   "id": "f-c1943bfe01",
-   "entrou_em": "2026-12-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2026-12-26",
      "hora": "11:00"
     }
@@ -3587,6 +2642,59 @@
     {
      "data": "2026-12-26",
      "hora": "16:00"
+    },
+    {
+     "data": "2026-12-26",
+     "hora": "20:00"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "16:00"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 50 a R$ 360",
+   "preco_min": 50,
+   "preco_max": 360,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda pela Sympla (bileto) ou na bilheteria. O roteiro não diz se R$ 50 é meia nem a classificação.",
+   "aviso": "",
+   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Multiplan",
+   "endereco": "Av. das Américas, 3.900",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Nova versão do balé de Tchaikovsky com direção e coreografia de Thiago Soares, no Teatro Multiplan, na Barra, de 23 a 28 de dezembro.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-23",
+   "trecho_fonte": "2026-12-23 17:00 | Balé O quebra-nozes, de Tchaikovsky | Teatro Multiplan – Village Mall — Av. das Américas, 3.900 – Barra da Tijuca – Tel. (21) 3030-9970 – https://www.shoppingvillagemall.com.br/teatro/ | ingressos: R$ 50 a R$ 360. Vendas: https://bileto.sympla.com.br/event/128228 ou na bilheteria. [...] programa segundo a revista: Versão inédita. Thiago Soares – direção e coreografia. || 2026-12-23 20:00 || 2026-12-25 20:00 || 2026-12-26 16:00 || 2026-12-26 20:00 || 2026-12-27 16:00 || 2026-12-27 19:00 || 2026-12-28 17:00 || 2026-12-28 20:00",
+   "id": "f-33ab9caca1",
+   "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "16:00"
     }
    ],
    "preco_texto": "A partir de R$ 28",
@@ -3981,6 +3089,44 @@
    "trecho_fonte": "2026-12-26 18:00 | 2 bandas: Tributos Slipknot + Korn com a bandas The Nameless e Make Me Bad - Sábado - 26/12 | TT Garage · Joá | Rock | a partir de R$ 14 | https://tasendo.com.br/rio-de-janeiro/festas/2-bandas-tributos-slipknot-korn-com-a-bandas-the-nameless-e-make-me-bad-sabado-26-12 | endereço: Estrada do Joá, 3425 | organizador: TT Garage",
    "id": "f-d4e93fc075",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-26",
+     "hora": "19:00"
+    },
+    {
+     "data": "2026-12-27",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "aviso": "",
+   "titulo": "A Vida Passou por Aqui",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Fashion Mall",
+   "endereco": "Estrada da Gávea, 899, loja 213",
+   "bairro": "São Conrado",
+   "regiao": "Zona Sul",
+   "sinopse": "\"A Vida Passou por Aqui\" em temporada no Teatro Fashion Mall, de 4 a 27 de dezembro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/101258",
+   "trecho_fonte": "2026-12-04 20:00 até 2026-12-27 19:00 | A VIDA PASSOU POR AQUI | Teatro Fashion Mall, Estrada da Gávea, 899 - loja 213  | organizador: TEATRO FASHION MALL | https://bileto.sympla.com.br/event/101258 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 4 a 27 de Dezembro · Sexta às 20h; Sábado e Domingo às 19h.",
+   "id": "f-0405b8de0e",
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-11-25"
   },
   {
    "cartaz": null,
@@ -7405,6 +6551,44 @@
    "sessoes": [
     {
      "data": "2027-01-01",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Forró da Praça",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Praça São Salvador",
+   "endereco": "Praça São Salvador",
+   "bairro": "Laranjeiras",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró na Praça São Salvador, em Laranjeiras.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26",
+   "trecho_fonte": "2026-12-25 18:00 | Forró da Praça - 25/12/26 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-25-12-26 | endereço: Praça São Salvador | organizador: Forró da Praça || (ronda de 16/12) 2027-01-01 18:00 | Forró da Praça - 01/01/27 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-01-01-27 | endereço: Praça São Salvador | organizador: Forró da Praça || 2027-01-08 18:00 | Forró da Praça - 08/01/27 | Praça São Salvador · Laranjeiras | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-praca-08-01-27 | endereço: Praça São Salvador | organizador: Forró da Praça",
+   "id": "f-75a18cd8c7",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
      "hora": "19:00"
     }
    ],
@@ -7433,6 +6617,44 @@
    "trecho_fonte": "Horário : A partir das 19h Local : Museu do Amanhã Endereço : Praça Mauá, 1 – Centro || Visit Rio: Em 1º de janeiro de 2027, a Festa RARO chega ao Rio de Janeiro e apresenta GÊNESIS [...] O primeiro capítulo, EARTH, acontece no Museu do Amanhã [...] A festa vai de 19h às 07h [...] 19:00 RICARDO GOII 20:30 GUI GUERRERO 22:00 GUI VALENGA 23:30 YAN RABELLO 00:50 SHOW | OPEN 01:00 B2BETTER 02:30 SAGI KARIV (Guest Internacional) 04:00 BEN BAKSON (Guest Internacional) 05:30 TOMMY LOVE 07:00 FIM",
    "id": "f-b72825cc62",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Forró da Glória",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Forró da Glória",
+   "endereco": "Rua Santo Amaro, 110",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Forró na Rua Santo Amaro, 110, na Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26",
+   "trecho_fonte": "2026-12-25 20:00 | Forró da Glória - 25/12/26 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-25-12-26 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória || (ronda de 16/12) 2027-01-01 20:00 | Forró da Glória - 01/01/27 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-01-01-27 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória || 2027-01-08 20:00 | Forró da Glória - 08/01/27 | Forró da Glória · Glória | Forró | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-gloria-08-01-27 | endereço: Rua Santo Amaro, 110 | organizador: Forró da Glória",
+   "id": "f-9c32f4fcb4",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,

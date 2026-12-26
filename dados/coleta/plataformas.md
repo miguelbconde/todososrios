@@ -1,58 +1,58 @@
-# Extração das plataformas — 2026-12-25
+# Extração das plataformas — 2026-12-26
 
 Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataformas.json`).
 
-## Ingresso.com (cinema): 4364 sessões, 66 filmes
+## Ingresso.com (cinema): 3854 sessões, 64 filmes
 
 - Cine Araújo Jardim Guadalupe: 0 sessões
-- Cine Odeon: 12 sessões
+- Cine Odeon: 10 sessões
 - Cine Santa Teresa: 15 sessões
 - CineCarioca José Wilker: 40 sessões
-- CineCarioca Méier: 83 sessões
-- Cineflix Center Shopping Rio de Janeiro (RIO): 68 sessões
-- Cineflix Taquara Plaza (TAQ): 69 sessões
-- Cinemark Botafogo: 146 sessões
-- Cinemark Carioca Shopping: 147 sessões
-- Cinemark Downtown: 292 sessões
-- Cinemark Metropolitano Barra: 178 sessões
-- Cinemark Village Mall: 106 sessões
-- Cinépolis Rio Design Barra: 78 sessões
-- Cinesystem Américas: 155 sessões
+- CineCarioca Méier: 77 sessões
+- Cineflix Center Shopping Rio de Janeiro (RIO): 60 sessões
+- Cineflix Taquara Plaza (TAQ): 61 sessões
+- Cinemark Botafogo: 131 sessões
+- Cinemark Carioca Shopping: 128 sessões
+- Cinemark Downtown: 263 sessões
+- Cinemark Metropolitano Barra: 159 sessões
+- Cinemark Village Mall: 96 sessões
+- Cinépolis Rio Design Barra: 71 sessões
+- Cinesystem Américas: 129 sessões
 - Cinesystem Bangu - Rio de Janeiro: 103 sessões
-- Cinesystem Belas Artes Botafogo: 122 sessões
-- Cinesystem Ilha do Governador: 82 sessões
-- Cinesystem Parque Shopping Sulacap: 130 sessões
-- Cinesystem Recreio: 48 sessões
-- Cinesystem Via Brasil: 108 sessões
-- Estação Claro Gávea: 129 sessões
-- Estação Claro Rio: 160 sessões
+- Cinesystem Belas Artes Botafogo: 110 sessões
+- Cinesystem Ilha do Governador: 74 sessões
+- Cinesystem Parque Shopping Sulacap: 118 sessões
+- Cinesystem Recreio: 40 sessões
+- Cinesystem Via Brasil: 92 sessões
+- Estação Claro Gávea: 114 sessões
+- Estação Claro Rio: 145 sessões
 - Festival do Rio: 0 sessões
 - Instituto Moreira Salles RJ: 0 sessões
-- Kinoplex Fashion Mall: 83 sessões
-- Kinoplex Leblon (rua): 53 sessões
-- Kinoplex Madureira: 109 sessões
-- Kinoplex Nova América: 166 sessões
-- Kinoplex RioSul: 137 sessões
-- Kinoplex São Luiz: 100 sessões
-- Kinoplex Shopping Boulevard RJ: 146 sessões
-- Kinoplex Shopping Leblon: 84 sessões
-- Kinoplex Tijuca: 150 sessões
-- Kinoplex Via Parque: 141 sessões
-- Kinoplex West Shopping: 99 sessões
-- UCI Kinoplex Norte Shopping: 199 sessões
-- UCI New York City Center: 354 sessões
-- UCI Park Campo Grande: 136 sessões
-- UCI Park Jacarepagua: 136 sessões
+- Kinoplex Fashion Mall: 73 sessões
+- Kinoplex Leblon (rua): 46 sessões
+- Kinoplex Madureira: 99 sessões
+- Kinoplex Nova América: 148 sessões
+- Kinoplex RioSul: 107 sessões
+- Kinoplex São Luiz: 90 sessões
+- Kinoplex Shopping Boulevard RJ: 133 sessões
+- Kinoplex Shopping Leblon: 75 sessões
+- Kinoplex Tijuca: 136 sessões
+- Kinoplex Via Parque: 112 sessões
+- Kinoplex West Shopping: 89 sessões
+- UCI Kinoplex Norte Shopping: 177 sessões
+- UCI New York City Center: 310 sessões
+- UCI Park Campo Grande: 105 sessões
+- UCI Park Jacarepagua: 118 sessões
 - Falhou: Cine Araújo Jardim Guadalupe (código 404)
 - Falhou: Festival do Rio (código 404)
 - Falhou: Instituto Moreira Salles RJ (código 404)
 
-## Sympla: 1000 eventos no Rio (43 páginas lidas; 0 na categoria infantil; 22 páginas de evento lidas hoje)
+## Sympla: 1000 eventos no Rio (43 páginas lidas; 0 na categoria infantil; 28 páginas de evento lidas hoje)
 
 - Falhou: https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj: página 43 (código 400)
 - Falhou: a categoria infantil da Sympla não foi encontrada no site novo; etiqueta INFANTIL desligada
 
-## Fever: 56 eventos no Rio (27 candidatos para a redação, 29 descartados pela regra)
+## Fever: 55 eventos no Rio (26 candidatos para a redação, 29 descartados pela regra)
 
 - Sem falhas.
 

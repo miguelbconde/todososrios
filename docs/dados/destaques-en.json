@@ -1,51 +1,9 @@
 {
- "atualizado_em": "2026-12-25T10:57-03:00",
+ "atualizado_em": "2026-12-26T09:03-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-25",
-   "hora": "19:00",
-   "titulo": "Pretinho da Serrinha no Jockey",
-   "local": "Jockey Club Brasileiro",
-   "bairro": "Gávea",
-   "porque": "Pretinho da Serrinha, one of today's great names in samba, on Christmas night at the Jockey.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2f773c7d0a&dia=2026-12-25"
-  },
-  {
-   "data": "2026-12-25",
-   "hora": "19:00",
-   "titulo": "Lapa do Meu Samba",
-   "local": "Arcos da Lapa",
-   "bairro": "Lapa",
-   "porque": "Free samba and pagode under the Arcos da Lapa on Christmas night.",
-   "gratis": true,
-   "na_rua": true,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-8cdd42aa6b&dia=2026-12-25"
-  },
-  {
-   "data": "2026-12-25",
-   "hora": "20:00",
-   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
-   "local": "Teatro Multiplan",
-   "bairro": "Barra da Tijuca",
-   "porque": "Thiago Soares's new version of \"O Quebra-Nozes\", in Barra, in a Christmas performance.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-25"
-  },
   {
    "data": "2026-12-26",
    "hora": "16:00",
@@ -600,6 +558,49 @@
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-e485b64c04&dia=2027-01-07"
+  },
+  {
+   "data": "2027-01-08",
+   "hora": "18:00",
+   "titulo": "Forró da Praça",
+   "local": "Praça São Salvador",
+   "bairro": "Laranjeiras",
+   "porque": "Free, in Laranjeiras.",
+   "gratis": true,
+   "na_rua": true,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-75a18cd8c7&dia=2027-01-08"
+  },
+  {
+   "data": "2027-01-08",
+   "hora": "19:30",
+   "titulo": "Elymar Santos: Estrela Luminosa",
+   "local": "Teatro Rival Petrobras",
+   "bairro": "Cinelândia",
+   "porque": "In Cinelândia.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-619ec2e94c&dia=2027-01-08"
+  },
+  {
+   "data": "2027-01-08",
+   "hora": "21:00",
+   "titulo": "Ensaio geral do Bangalafumenga",
+   "local": "Fundição Progresso",
+   "bairro": "Lapa",
+   "porque": "Low-priced, in Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-c7bdc6243a&dia=2027-01-08"
   }
  ]
 }

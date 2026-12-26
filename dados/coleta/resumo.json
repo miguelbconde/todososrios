@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-25 12:05 UTC",
- "segundos": 304,
+ "feito_em": "2026-12-26 11:35 UTC",
+ "segundos": 201,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30296,
+   "caracteres": 30339,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -166,17 +166,22 @@
    ],
    "degraus": [
     "feed (20 itens)",
-    "venda oficial (15 páginas)",
-    "dados estruturados (15 eventos)",
-    "texto de 17 página(s)"
+    "venda oficial (20 páginas)",
+    "dados estruturados (20 eventos)",
+    "texto de 22 página(s)"
    ],
-   "caracteres": 39270,
+   "caracteres": 52059,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
     "https://www.barcariocadagema.com.br/shows",
     "https://zig.tickets/evento/fernando-jovem-e-samba-trombonado-2212",
     "https://zig.tickets/evento/tres-a-varejo-2112",
+    "https://zig.tickets/evento/andrezao-do-cacique-1912",
+    "https://zig.tickets/evento/dani-coimbra-1812",
+    "https://zig.tickets/evento/samba-de-lei-1712",
+    "https://zig.tickets/evento/samba-djorge-1610",
+    "https://zig.tickets/evento/rennan-ribeiro-1512",
     "https://zig.tickets/evento/pre-reveillon-do-jp-silva-2612",
     "https://zig.tickets/evento/leonardo-bessa-2712",
     "https://zig.tickets/evento/rixxa-2812",
@@ -191,7 +196,7 @@
     "https://zig.tickets/evento/enzo-belmonte-08012027",
     "https://zig.tickets/evento/flavia-saolli-09012027"
    ],
-   "mencoes_de_data": 269,
+   "mencoes_de_data": 391,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -228,7 +233,7 @@
    "degraus": [
     "texto de 16 página(s)"
    ],
-   "caracteres": 55396,
+   "caracteres": 55390,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -495,7 +500,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28145,
+   "caracteres": 28131,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -513,7 +518,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 194,
+   "mencoes_de_data": 192,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -794,10 +799,10 @@
     "Centro"
    ],
    "degraus": [
-    "feed (9 itens)",
+    "feed (8 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 46851,
+   "caracteres": 46284,
    "url_final": "https://theatromunicipal.rj.gov.br",
    "paginas": [
     "https://theatromunicipal.rj.gov.br",
@@ -899,12 +904,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 2010,
+   "caracteres": 1884,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 38,
+   "mencoes_de_data": 34,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -1271,7 +1276,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 38464,
+   "caracteres": 38081,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1289,7 +1294,7 @@
     "https://grupoestacao.com.br/filme/duna-parte-3/",
     "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/"
    ],
-   "mencoes_de_data": 197,
+   "mencoes_de_data": 183,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1795,7 +1800,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 31868,
+   "caracteres": 31863,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1902,10 +1907,11 @@
     "Zona Sudoeste"
    ],
    "degraus": [
+    "feed (1 itens)",
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 15175,
+   "caracteres": 16034,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -2040,30 +2046,9 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [
-    "feed (10 itens)",
-    "feed (10 itens)",
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 56132,
-   "url_final": "https://www.uerj.br",
-   "paginas": [
-    "https://www.uerj.br",
-    "https://www.uerj.br/toda-agenda/",
-    "https://www.uerj.br/a-uerj/a-universidade/",
-    "https://www.uerj.br/a-uerj/institucional/",
-    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
-    "https://www.uerj.br/ensino/ensino-na-uerj/",
-    "https://www.uerj.br/ensino/cursos-de-graduacao/",
-    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
-    "https://www.uerj.br/ensino/educacao-basica/",
-    "https://www.uerj.br/ensino/ensino-a-distancia/",
-    "https://www.uerj.br/ensino/estude-na-uerj/",
-    "https://www.uerj.br/ensino/departamentos/"
-   ],
-   "mencoes_de_data": 25,
-   "situacao": "coletada",
-   "arquivo": "F152.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "ids": [
@@ -2196,7 +2181,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 34158,
+   "caracteres": 34128,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2250,7 +2235,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "ids": [
@@ -2470,7 +2455,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5279,
+   "caracteres": 5280,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2539,23 +2524,25 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 10 página(s)"
+    "texto de 12 página(s)"
    ],
-   "caracteres": 75960,
+   "caracteres": 83529,
    "url_final": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
    "paginas": [
     "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
-    "https://www.gov.br/funarte/pt-br/assuntos/programas-funarte",
+    "https://www.gov.br/funarte/pt-br/assuntos/eventos",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/institucional",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/estrutura-organizacional-1",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/quem-e-quem",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/competencias-2",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/competencias",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/horario-de-atendimento",
+    "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/governanca-institucional",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/institucional/comites-e-comissoes",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/acoes-e-programas",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/auditorias/processos-de-contas-anuais-1"
    ],
-   "mencoes_de_data": 69,
+   "mencoes_de_data": 104,
    "situacao": "coletada",
    "arquivo": "F294.txt"
   }
