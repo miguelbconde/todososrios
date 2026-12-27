@@ -1,52 +1,9 @@
 {
- "atualizado_em": "2026-12-26T09:03-03:00",
+ "atualizado_em": "2026-12-27T09:16-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-26",
-   "hora": "16:00",
-   "titulo": "Temporada de Encontros e Memórias: Luiz Antonio Simas",
-   "local": "Museu da Imagem e do Som (MIS) – Terraço",
-   "bairro": "Copacabana",
-   "porque": "Luiz Antonio Simas, a great storyteller of Rio, free on the MIS terrace.",
-   "gratis": true,
-   "na_rua": false,
-   "areas": [
-    "Livros & Debates"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-26755276bf&dia=2026-12-26"
-  },
-  {
-   "data": "2026-12-26",
-   "hora": "17:00",
-   "titulo": "Encontro de Natal: Zeca Pagodinho, Alcione e Jorge Aragão",
-   "local": "Praia de Copacabana",
-   "bairro": "Copacabana",
-   "porque": "Zeca Pagodinho, Alcione and Jorge Aragão together, free, on the sand of Copacabana.",
-   "gratis": true,
-   "na_rua": true,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-963d93ff48&dia=2026-12-26"
-  },
-  {
-   "data": "2026-12-26",
-   "hora": "22:00",
-   "titulo": "Baile Charme do Viaduto de Madureira: último do ano",
-   "local": "Viaduto de Madureira",
-   "bairro": "Madureira",
-   "porque": "The last dance of the year under the Madureira overpass, temple of Rio's charm scene.",
-   "gratis": false,
-   "na_rua": true,
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2b386e182f&dia=2026-12-26"
-  },
   {
    "data": "2026-12-27",
    "hora": "15:00",
@@ -601,6 +558,50 @@
     "Festas & Feiras"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-c7bdc6243a&dia=2027-01-08"
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "16:00",
+   "titulo": "Baile Charme de Madureira no Parque Madureira",
+   "local": "Quiosque Arena Park (Parque Madureira)",
+   "bairro": "Madureira",
+   "porque": "Free, in Madureira.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-a42d2e825e&dia=2027-01-09"
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "19:30",
+   "titulo": "Moyseis Marques canta Luiz Carlos da Vila",
+   "local": "Teatro Rival Petrobras",
+   "bairro": "Cinelândia",
+   "porque": "In Cinelândia.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-806bb9537b&dia=2027-01-09"
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "22:00",
+   "titulo": "Baile Charme do Viaduto de Madureira",
+   "local": "Viaduto de Madureira",
+   "bairro": "Madureira",
+   "porque": "In Madureira.",
+   "gratis": false,
+   "na_rua": true,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-46785edcd0&dia=2027-01-09"
   }
  ]
 }

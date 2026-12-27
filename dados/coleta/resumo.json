@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-26 11:35 UTC",
- "segundos": 201,
+ "feito_em": "2026-12-27 11:43 UTC",
+ "segundos": 214,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30339,
+   "caracteres": 30386,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -166,11 +166,11 @@
    ],
    "degraus": [
     "feed (20 itens)",
-    "venda oficial (20 páginas)",
-    "dados estruturados (20 eventos)",
-    "texto de 22 página(s)"
+    "venda oficial (21 páginas)",
+    "dados estruturados (21 eventos)",
+    "texto de 23 página(s)"
    ],
-   "caracteres": 52059,
+   "caracteres": 54108,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -182,7 +182,6 @@
     "https://zig.tickets/evento/samba-de-lei-1712",
     "https://zig.tickets/evento/samba-djorge-1610",
     "https://zig.tickets/evento/rennan-ribeiro-1512",
-    "https://zig.tickets/evento/pre-reveillon-do-jp-silva-2612",
     "https://zig.tickets/evento/leonardo-bessa-2712",
     "https://zig.tickets/evento/rixxa-2812",
     "https://zig.tickets/evento/pedro-menezes-2912",
@@ -194,9 +193,11 @@
     "https://zig.tickets/evento/gabriel-da-mocidade-06012027",
     "https://zig.tickets/evento/samba-carioca-07012027",
     "https://zig.tickets/evento/enzo-belmonte-08012027",
-    "https://zig.tickets/evento/flavia-saolli-09012027"
+    "https://zig.tickets/evento/flavia-saolli-09012027",
+    "https://zig.tickets/evento/samba-djorge-11012027",
+    "https://zig.tickets/evento/pedro-alvorada-12012027"
    ],
-   "mencoes_de_data": 391,
+   "mencoes_de_data": 409,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -233,7 +234,7 @@
    "degraus": [
     "texto de 16 página(s)"
    ],
-   "caracteres": 55390,
+   "caracteres": 55324,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -253,7 +254,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 207,
+   "mencoes_de_data": 212,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -500,7 +501,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28131,
+   "caracteres": 28025,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -518,7 +519,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 192,
+   "mencoes_de_data": 186,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -658,28 +659,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 31493,
-   "url_final": "https://www.realgabinete.com.br",
-   "paginas": [
-    "https://www.realgabinete.com.br",
-    "https://www.realgabinete.com.br/Agenda",
-    "https://www.realgabinete.com.br/O-RGPL/Associe-se",
-    "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Sobre-o-Real-Gabinete/Historia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Breve-Cronologia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Presidentes",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Cooperadores",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Estatuto-Social",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
-   ],
-   "mencoes_de_data": 9,
-   "situacao": "coletada",
-   "arquivo": "F049.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -837,28 +819,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 87638,
-   "url_final": "https://www.anitaschwartz.com.br/",
-   "paginas": [
-    "https://www.anitaschwartz.com.br/",
-    "https://www.anitaschwartz.com.br/exposicoes/",
-    "https://www.anitaschwartz.com.br/exposicoes/nuas-e-vestidas-de-cristina-salgado/",
-    "https://www.anitaschwartz.com.br/2026/10/save-the-date-quintal-de-rosana-palazyan/",
-    "https://www.anitaschwartz.com.br/2026/08/save-the-date-nuas-e-vestidas-de-cristina-saldago/",
-    "https://www.anitaschwartz.com.br/2026/04/luciano-figueiredo-inaugura-a-individual-por-toda-parte-escreverei-o-teu-nome/",
-    "https://www.anitaschwartz.com.br/2026/04/michelle-rosset-participa-da-exposicao-coletiva-espacotempo/",
-    "https://www.anitaschwartz.com.br/2026/04/veludo-exposicao-coletiva-abre-dia-14-04-2026-com-curadoria-de-ulisses-carrilho/",
-    "https://www.anitaschwartz.com.br/2026/03/cristina-salgado-inaugura-instalacao-no-octogono-da-pinacote-da-sao-paulo/",
-    "https://www.anitaschwartz.com.br/2026/02/marjo-mizumoto-inaugura-aonde-eu-queria-estar/",
-    "https://www.anitaschwartz.com.br/2025/11/apresentando-abertura-da-exposicao-gas-25-26/",
-    "https://www.anitaschwartz.com.br/2025/11/visita-guiada-com-pedro-valera/"
-   ],
-   "mencoes_de_data": 384,
-   "situacao": "coletada",
-   "arquivo": "F065.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "recusou a visita (código 403)"
   },
   {
    "ids": [
@@ -904,12 +867,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 1884,
+   "caracteres": 1671,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 34,
+   "mencoes_de_data": 28,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -1045,13 +1008,12 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 51494,
+   "caracteres": 52891,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/643?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/642?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/641?locale=pt-BR",
@@ -1059,9 +1021,10 @@
     "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/638?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/635?locale=pt-BR"
    ],
-   "mencoes_de_data": 683,
+   "mencoes_de_data": 680,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1276,7 +1239,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 38081,
+   "caracteres": 37651,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1294,7 +1257,7 @@
     "https://grupoestacao.com.br/filme/duna-parte-3/",
     "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/"
    ],
-   "mencoes_de_data": 183,
+   "mencoes_de_data": 161,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1312,7 +1275,7 @@
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 68898,
+   "caracteres": 68947,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1383,7 +1346,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 9509,
+   "caracteres": 9748,
    "url_final": "https://blooks.com.br",
    "paginas": [
     "https://blooks.com.br"
@@ -1800,7 +1763,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 31863,
+   "caracteres": 31868,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1907,11 +1870,10 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "feed (1 itens)",
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 16034,
+   "caracteres": 15175,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -2046,9 +2008,30 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "degraus": [
+    "feed (10 itens)",
+    "feed (10 itens)",
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 56132,
+   "url_final": "https://www.uerj.br",
+   "paginas": [
+    "https://www.uerj.br",
+    "https://www.uerj.br/toda-agenda/",
+    "https://www.uerj.br/a-uerj/a-universidade/",
+    "https://www.uerj.br/a-uerj/institucional/",
+    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
+    "https://www.uerj.br/ensino/ensino-na-uerj/",
+    "https://www.uerj.br/ensino/cursos-de-graduacao/",
+    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
+    "https://www.uerj.br/ensino/educacao-basica/",
+    "https://www.uerj.br/ensino/ensino-a-distancia/",
+    "https://www.uerj.br/ensino/estude-na-uerj/",
+    "https://www.uerj.br/ensino/departamentos/"
+   ],
+   "mencoes_de_data": 25,
+   "situacao": "coletada",
+   "arquivo": "F152.txt"
   },
   {
    "ids": [
@@ -2181,7 +2164,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 34128,
+   "caracteres": 34150,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2407,13 +2390,13 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 225,
+   "caracteres": 2437,
    "url_final": "https://www.galeriamovimento.com.br/exposicoes",
    "paginas": [
     "https://www.galeriamovimento.com.br/exposicoes"
    ],
-   "mencoes_de_data": 0,
-   "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
+   "mencoes_de_data": 4,
+   "situacao": "coletada",
    "arquivo": "F280.txt"
   },
   {
@@ -2455,7 +2438,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5280,
+   "caracteres": 5273,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2478,7 +2461,7 @@
     "feed (20 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 18254,
+   "caracteres": 19674,
    "url_final": "https://www.arturfidalgo.com.br/",
    "paginas": [
     "https://www.arturfidalgo.com.br/",
@@ -2487,7 +2470,7 @@
     "https://www.arturfidalgo.com.br/blog/categories/feiras",
     "https://www.arturfidalgo.com.br/post/o-engano-do-olhar"
    ],
-   "mencoes_de_data": 42,
+   "mencoes_de_data": 78,
    "situacao": "coletada",
    "arquivo": "F286.txt"
   },
@@ -2526,7 +2509,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 83529,
+   "caracteres": 83508,
    "url_final": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
    "paginas": [
     "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",

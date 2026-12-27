@@ -193,38 +193,6 @@
    "id": "f-b4f6e88fed"
   },
   {
-   "titulo": "Patrulhinha de Natal",
-   "campo": "sessoes",
-   "veredito": "duvida",
-   "detalhe": "dias presumidos caíam em feriados",
-   "resolucao": "Corrigido: tirados 24, 25 e 31/12 e 1/1",
-   "id": "f-836c624a59"
-  },
-  {
-   "titulo": "Patrulhinha de Natal",
-   "campo": "sessoes.hora",
-   "veredito": "duvida",
-   "detalhe": "a Sympla indica a última sessão às 15:00; outras sessões podem ter o mesmo horário",
-   "resolucao": "",
-   "id": "f-836c624a59"
-  },
-  {
-   "titulo": "Patrulhinha de Natal",
-   "campo": "sinopse",
-   "veredito": "diverge",
-   "detalhe": "\"Shopping da Gávea\" não está na fonte",
-   "resolucao": "Corrigido: \"na Gávea\"",
-   "id": "f-836c624a59"
-  },
-  {
-   "titulo": "Patrulhinha de Natal",
-   "campo": "areas",
-   "veredito": "duvida",
-   "detalhe": "espetáculo infantil pelo título, sem marca da Sympla",
-   "resolucao": "Corrigido: acrescentado Infantil (decisão editorial)",
-   "id": "f-836c624a59"
-  },
-  {
    "titulo": "Patati Patatá Circo Show",
    "campo": "sessoes",
    "veredito": "duvida",
