@@ -1,4 +1,4 @@
-# Boletim de saúde — 2026-12-27
+# Boletim de saúde — 2026-12-28
 
 ## Ronda das fontes
 
@@ -10,10 +10,7 @@
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 3126 sessões de cinema
-- Sympla: 999 eventos no Rio
-- Fever: 55 eventos no Rio
-- Bileto (Sympla): 280 eventos, 276 com local lido; 4 páginas abertas hoje; falhas: 4
+- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`.
 
 ## Fichas automáticas (sem IA)
 
@@ -22,21 +19,21 @@
 
 ## Redação (tarefa do Claude, segundas, quartas, quintas e sextas)
 
-- Última entrega: 2026-12-25
-  - 2026-12-24: 0 novas, 21 corrigidas, 0 recusadas — Conversa de 24/12: PROGRAMACAO-SEMANAL-DE-17_12-a-03_01_2027.pdf reconferido (já incorporado em 17/12); recesso de fim de ano nas exposições municipais e no MAM; horário e preço de duas mostras do MAR; duas do Museu do Amanhã passam a grátis
+- Última entrega: 2026-12-28
   - 2026-12-24: 13 novas, 6 corrigidas, 0 recusadas — Redação de 24/12, lote 1: rodas e noite de 26/12 a 13/1 (Tá Sendo, Sympla, Casa Roberto Marinho); datas novas no Bar da Lapa e no Suru Bar
   - 2026-12-24: 15 novas, 1 corrigidas, 0 recusadas — Redação de 24/12, lote 2: Carioca da Gema (6 e 7/1), férias na Casa Roberto Marinho, areninhas (Jacob do Bandolim, Carlos Zéfiro, Gilberto Gil), Ala dos Compositores da Mangueira, Casarão do Firmino, Berlin Kabarett (31/1)
   - 2026-12-24: 0 novas, 0 corrigidas, 0 recusadas — Redação de 24/12, revisão dos destaques: 31/12 preenchido (João Gomes, Samba da Constituição na Mocamba Livre, baile charme do Guto DJ); 25 a 30/12 sem trocas; boas do mês sem trocas
   - 2026-12-25: 16 novas, 4 corrigidas, 0 recusadas — Redação de 25/12, lote 1: noite e rodas de 25/12 a 14/1 (Tá Sendo, Sympla, Carioca da Gema na Zig); datas novas no Glorioso, no Mirante do Arvrão e no Bar da Lapa
   - 2026-12-25: 5 novas, 2 corrigidas, 0 recusadas — Redação de 25/12, lote 2: DuoDeno, Festemo, Febarj, Camila Cardoso em Campo Grande, Candlelight Disney; datas novas no Encontrin das Quintas e no Sambinha do Bosque; traduções dos lotes 1 e 2
   - 2026-12-25: 0 novas, 0 corrigidas, 0 recusadas — Redação de 25/12, revisão dos destaques: 1/1 preenchido (Terreiro de Crioulo no Renascença, Forró da Praça São Salvador, Festa RARO no Museu do Amanhã); 26 a 31/12 sem trocas; boas do mês sem trocas
+  - 2026-12-28: 16 novas, 1 corrigidas, 0 recusadas — Redação de 28/12, lote 1: noite e rodas de 28/12 a 15/1 (Carioca da Gema, Beco do Rato, Sympla, Tá Sendo)
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-02-25: **424**
-- Por região: Centro 173, Zona Sul 137, Zona Norte 54, Zona Sudoeste 35, Zona Oeste 25
+- Fichas da redação de hoje até 2027-02-26: **406**
+- Por região: Centro 171, Zona Sul 128, Zona Norte 50, Zona Sudoeste 30, Zona Oeste 27
 - Fora da Zona Sul: 68%
-- Grátis: 77
+- Grátis: 73
 
 ## Alarmes
 

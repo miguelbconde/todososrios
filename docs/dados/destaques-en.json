@@ -1,52 +1,9 @@
 {
- "atualizado_em": "2026-12-27T09:16-03:00",
+ "atualizado_em": "2026-12-28T10:55-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-27",
-   "hora": "15:00",
-   "titulo": "Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz",
-   "local": "Quadra do Império Serrano",
-   "bairro": "Madureira",
-   "porque": "Arlindinho sings the songs of his father, Arlindo Cruz, at the Império Serrano hall.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-58f060e964&dia=2026-12-27"
-  },
-  {
-   "data": "2026-12-27",
-   "hora": "18:00",
-   "titulo": "Forró de Domingo: Baile da Maisinha",
-   "local": "Glorioso Cultural Bar",
-   "bairro": "Catete",
-   "porque": "Sunday forró in Catete, with tickets from R$ 20.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-134da21d4f&dia=2026-12-27"
-  },
-  {
-   "data": "2026-12-27",
-   "hora": "20:00",
-   "titulo": "Elba Ramalho e Geraldo Azevedo",
-   "local": "Brava Arena Jockey",
-   "bairro": "Gávea",
-   "porque": "Elba Ramalho and Geraldo Azevedo, two giants of the Northeast, on the same stage.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-3f48af07d4&dia=2026-12-27"
-  },
   {
    "data": "2026-12-28",
    "hora": "16:30",
@@ -602,6 +559,50 @@
     "Festas & Feiras"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-46785edcd0&dia=2027-01-09"
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "11:00",
+   "titulo": "Céu na Terra: ensaio aberto na Fundição Progresso",
+   "local": "Fundição Progresso",
+   "bairro": "Lapa",
+   "porque": "In Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-50dc800f6b&dia=2027-01-10"
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "15:00",
+   "titulo": "O Incrível Mago das Megabolhas",
+   "local": "Teatro Bangu Shopping",
+   "bairro": "Bangu",
+   "porque": "In Bangu.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Infantil"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2bc826b5f8&dia=2027-01-10"
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "15:30",
+   "titulo": "Ateliês de arte de férias: aquarela, cor, nanquim e desenho",
+   "local": "Casa Roberto Marinho",
+   "bairro": "Cosme Velho",
+   "porque": "Free, in Cosme Velho.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Artes Visuais",
+    "Infantil"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-617a2ce449&dia=2027-01-10"
   }
  ]
 }

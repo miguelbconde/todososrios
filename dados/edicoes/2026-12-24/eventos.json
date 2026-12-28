@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-12-24",
-  "inicio": "2026-12-27",
-  "fim": "2027-02-25",
-  "titulo": "Programação de hoje até 25 de fevereiro de 2027"
+  "inicio": "2026-12-28",
+  "fim": "2027-02-26",
+  "titulo": "Programação de hoje até 26 de fevereiro de 2027"
  },
  "eventos": [
   {
@@ -1094,40 +1094,6 @@
   },
   {
    "cartaz": {
-    "inicio": "2026-12-09",
-    "fim": "2026-12-27",
-    "horario": "Diariamente, 18h45–21h45"
-   },
-   "sessoes": [],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": true,
-   "nota_redacao": "Os horários das projeções não vêm no trecho coletado (o texto chega cortado); é à noite, segundo a fonte ('noite de abertura'). Horário pelo Rio Show.",
-   "aviso": "",
-   "titulo": "Projeção mapeada de O Quebra-Nozes na fachada do Theatro Municipal",
-   "areas": [
-    "Artes Visuais",
-    "Festas & Feiras"
-   ],
-   "tipo": "cartaz",
-   "local": "Theatro Municipal do Rio de Janeiro – fachada",
-   "endereco": "Praça Floriano, s/nº",
-   "bairro": "Centro (Cinelândia)",
-   "regiao": "Centro",
-   "sinopse": "A projeção mapeada de \"O Quebra-Nozes\" volta a iluminar a fachada do Theatro Municipal, ao ar livre e de graça. Na abertura, em 9 de dezembro, canta o coral infantil Notas e Vozes.",
-   "fonte": "Secretaria de Estado de Cultura (SECEC-RJ)",
-   "link": "http://cultura.rj.gov.br/projecao-de-o-quebra-nozes-volta-a-iluminar-a-fachada-do-theatro-municipal-do-rio-neste-natal/",
-   "trecho_fonte": "Projeção de O Quebra-Nozes volta a iluminar a fachada do Theatro Municipal do Rio neste Natal || a experiência visual a céu aberto será realizada gratuitamente entre os dias 9 e 27 de dezembro, transformando a arquitetura centenária do Theatro em uma grande tela iluminada. Na noite de abertura, em 9 de dezembro, a programação contará ainda com uma apresentação especial do coral infantil Notas e Vozes. || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: V12|Eventos/Natal|Projeção mapeada de \"O Quebra-Nozes\" na fachada do Theatro Municipal|Theatro Municipal, Cinelândia|Diariamente, 18h45 às 21h45|GRÁTIS|até 27/12",
-   "id": "f-36e714650d",
-   "entrou_em": "2026-11-25",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": {
     "inicio": "2026-12-15",
     "fim": "2027-03-05",
     "horario": "Segunda a sexta, 11h–17h"
@@ -2129,1382 +2095,6 @@
    "cartaz": null,
    "sessoes": [
     {
-     "data": "2026-12-27",
-     "hora": "12:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
-   "preco_min": 18.99,
-   "preco_max": 18.99,
-   "gratis": false,
-   "classificacao": "Livre",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O PDF da Secretaria diz 'Grátis'; a Sympla vende ingresso a partir de R$ 18,99. Ficamos com a Sympla (venda oficial). Classificação do PDF.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "sinopse": "O Pagode da Gigi recebe a Estação Primeira de Mangueira no Muhcab, na Gamboa.",
-   "titulo": "Pagode da Gigi convida Mangueira",
-   "local": "Muhcab – Museu da História e da Cultura Afro-Brasileira",
-   "endereco": "Rua Pedro Ernesto, 80",
-   "bairro": "Gamboa",
-   "regiao": "Centro",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/pagode-da-gigi-convida-g-r-e-s-estacao-primeira-de-magueira-muhcab/3682975",
-   "trecho_fonte": "2026-12-27 12:00 até 2026-12-27 12:00 | PAGODE DA GIGI CONVIDA G.R.E.S. ESTAÇÃO PRIMEIRA DE MAGUEIRA - MUHCAB | MUHCAB - Museu da História e da Cultura Afro-Brasileira, Rua Pedro Ernesto, 80 | organizador: CMC EVENTOS | https://www.sympla.com.br/evento/pagode-da-gigi-convida-g-r-e-s-estacao-primeira-de-magueira-muhcab/3682975 | a partir de R$ 18,99 || Pagode da Gigi [...] Domingo (27/12), às 12h. Grátis. Livre.",
-   "id": "f-29716e3734",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "12:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "titulo": "Samba da Virada com Serginho Picciani e convidados",
-   "local": "Soulbrado",
-   "endereco": "Estrada de Jacarepaguá, 6860",
-   "bairro": "Anil",
-   "regiao": "Zona Sudoeste",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-da-virada-com-serginho-picciani-e-convidados",
-   "sinopse": "Serginho Picciani e convidados fazem tarde de samba e pagode no Soulbrado, no Anil, com entrada grátis segundo a agenda.",
-   "fonte": "Tá Sendo (agenda)",
-   "trecho_fonte": "2026-12-27 12:00 | SAMBA DA VIRADA com Serginho Picciani e Convidados | Soulbrado · Anil | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-da-virada-com-serginho-picciani-e-convidados | endereço: Estrada de Jacarepaguá, 6860 | organizador: MULTIFUN",
-   "id": "f-9721ae372d",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "13:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 10",
-   "preco_min": 10,
-   "preco_max": 10,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Feijoada e Samba no Espetto Lounge",
-   "areas": [
-    "Música"
-   ],
-   "local": "Espetto Carioca Lounge",
-   "endereco": "Estrada Intendente Magalhães, 610",
-   "bairro": "Vila Valqueire",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Tarde de feijoada com samba e pagode no Espetto Carioca Lounge, em Vila Valqueire.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijoada-e-samba-no-espetto-lounge-valqueire-27-12-2026",
-   "trecho_fonte": "2026-12-27 13:00 | Feijoada e Samba no Espetto Lounge Valqueire - 27/12/2026 | Espetto Carioca Lounge · Vila Valqueire | Samba, Pagode | a partir de R$ 10 | https://tasendo.com.br/rio-de-janeiro/festas/feijoada-e-samba-no-espetto-lounge-valqueire-27-12-2026 | endereço: Estrada Intendente Magalhães, 610 | organizador: FB EVENTOS",
-   "id": "f-88b4b546e3",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "13:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 29",
-   "preco_min": 29,
-   "preco_max": 29,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. O Tá Sendo lista Adilson da Vila como atração, e o título fala em Pedro Porto; os dois entram na sinopse.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Samba Colinda com Pedro Porto",
-   "areas": [
-    "Música"
-   ],
-   "local": "Boteco Colinda",
-   "endereco": "Avenida das Américas, 5000",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Samba de domingo no Boteco Colinda, na Barra, com feijoada opcional; o anúncio cita Pedro Porto e Adilson da Vila.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-colinda-27-12-com-pedro-porto-feijoada-opcional",
-   "trecho_fonte": "2026-12-27 13:00 | SAMBA COLINDA (27/12) com Pedro Porto + Feijoada (opcional) | Boteco Colinda · Barra da Tijuca | Samba, Pagode | a partir de R$ 29 | https://tasendo.com.br/rio-de-janeiro/festas/samba-colinda-27-12-com-pedro-porto-feijoada-opcional | endereço: Avenida das Américas, 5000 | organizador: Boteco Colinda | atrações: Adilson da Vila",
-   "id": "f-df84103666",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "14:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço. Vai até as 22h.",
-   "aviso": "",
-   "titulo": "Molengotengo Samba Clube",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Terraço Sambola Hall",
-   "endereco": "Avenida Dom Hélder Câmara",
-   "bairro": "Piedade",
-   "regiao": "Zona Norte",
-   "sinopse": "Molengotengo Samba Clube no Terraço Sambola Hall, em Piedade.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/molengotengo-samba-clube/3667259",
-   "trecho_fonte": "2026-12-27 14:00 até 2026-12-27 22:00 | Molengotengo Samba Clube | Terraço Sambola Hall, Avenida Dom Hélder Câmara Piedade | organizador: ConnectaZX | https://www.sympla.com.br/evento/molengotengo-samba-clube/3667259",
-   "id": "f-3e37d78e6b",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "14:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 24",
-   "preco_min": 24,
-   "preco_max": 24,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Flow no Samba",
-   "areas": [
-    "Música"
-   ],
-   "local": "Flow Botafogo",
-   "endereco": "Avenida Lauro Sodré, 150, loja E",
-   "bairro": "Botafogo",
-   "regiao": "Zona Sul",
-   "sinopse": "Tarde de samba e pagode no Flow, em Botafogo.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/flow-no-samba",
-   "trecho_fonte": "2026-12-27 14:00 | Flow no Samba | Flow Botafogo · Botafogo | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/flow-no-samba | endereço: Avenida Lauro Sodré, 150 - Loja E | organizador: Tayná Carvalho",
-   "id": "f-dcb4059323",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: Badalado Gigóia. Uma página da Sympla por data; link da primeira. Vai até as 23h. A fonte não diz quem toca. Não confundir com a festa \"Puro Suco – Brasil em Estado de Festa\", na Praça XV.",
-   "aviso": "",
-   "titulo": "Puro Suco do Samba",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Badalado Isla Club",
-   "endereco": "Ilha do Ipê, 52, loja 04",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Puro Suco do Samba no Badalado Isla Club, na Ilha do Ipê, na Barra da Tijuca, aos domingos de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/puro-suco-do-samba-06-12/3666590",
-   "trecho_fonte": "2026-12-06 15:00 até 2026-12-06 23:00 | PURO SUCO DO SAMBA | 06.12 | Badalado isla Club, Ilha do IPE 52 LOJA 04 BARRA DA TIJUCA ILHA DO IPE Barra da Tijuca | organizador: BADALADO GIGÓIA | https://www.sympla.com.br/evento/puro-suco-do-samba-06-12/3666590 || 2026-12-13 15:00 até 2026-12-13 23:00 | PURO SUCO DO SAMBA | 13.12 | Badalado isla Club, Ilha do IPE 52 LOJA 04 BARRA DA TIJUCA ILHA DO IPE Barra da Tijuca | organizador: BADALADO GIGÓIA | https://www.sympla.com.br/evento/puro-suco-do-samba-13-12/3666616 || 2026-12-20 15:00 até 2026-12-20 23:00 | PURO SUCO DO SAMBA | 20.12 | Badalado isla Club, Ilha do IPE 52 LOJA 04 BARRA DA TIJUCA ILHA DO IPE Barra da Tijuca | organizador: BADALADO GIGÓIA | https://www.sympla.com.br/evento/puro-suco-do-samba-20-12/3666758 || 2026-12-27 15:00 até 2026-12-27 23:00 | PURO SUCO DO SAMBA | 27.12 | Badalado isla Club, Ilha do IPE 52 LOJA 04 BARRA DA TIJUCA ILHA DO IPE Barra da Tijuca | organizador: BADALADO GIGÓIA | https://www.sympla.com.br/evento/puro-suco-do-samba-27-12/3666794",
-   "id": "f-2642cfefce",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
-   "preco_min": 18.99,
-   "preco_max": 18.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Quintal dos Viannas: última roda de samba do ano (Festa do Branco)",
-   "local": "Baviera Anchieta",
-   "endereco": "Av. Cipriano Barata, 1216",
-   "bairro": "Anchieta",
-   "regiao": "Zona Norte",
-   "sinopse": "Roda de samba do Quintal dos Viannas em Anchieta, na última edição do ano, com pedido de roupa branca.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/quintal-dos-viannas-a-ultima-roda-de-samba-do-ano-festa-do-branco/3685924",
-   "trecho_fonte": "2026-12-27 15:00 até 2026-12-28 01:00 | QUINTAL DOS VIANNAS  A Última Roda de Samba do Ano (Festa do Branco) | BAVIERA ANCHIETA, Avenida Cipriano Barata, 1216, PRAÇA GRANITO, PARQUE ANCHIETA | organizador: QUINTAL DOS VIANNAS | https://www.sympla.com.br/evento/quintal-dos-viannas-a-ultima-roda-de-samba-do-ano-festa-do-branco/3685924 | a partir de R$ 18,99",
-   "id": "f-51b1c172e9",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A Sympla não dá preço na listagem; hora pode ser a abertura.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Samba do Mercado Velho: Arlindinho e Samba de Caboclo cantam Arlindo Cruz",
-   "local": "Quadra do Império Serrano",
-   "endereco": "Av. Ministro Edgard Romero, 114",
-   "bairro": "Madureira",
-   "regiao": "Zona Norte",
-   "sinopse": "Arlindinho e o Samba de Caboclo cantam a obra de Arlindo Cruz na quadra do Império Serrano, em Madureira.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-do-mercado-velho-arlindinho-e-samba-de-caboclo-canta-para-arlindo-cruz/3683565",
-   "trecho_fonte": "2026-12-27 15:00 até 2026-12-27 15:00 | Samba do Mercado Velho - Arlindinho e Samba de Caboclo - Canta para Arlindo Cruz | G.R.E.S. Império Serrano, Avenida Ministro Edgard Romero, 114, Quadra do Império Serrano , Madureira | organizador: Ensaio RUA | https://www.sympla.com.br/evento/samba-do-mercado-velho-arlindinho-e-samba-de-caboclo-canta-para-arlindo-cruz/3683565",
-   "id": "f-58f060e964",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
-   "preco_min": 18.99,
-   "preco_max": 18.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "Pré do Revela: Revelação, BokaLoka e Alvorada",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Quintal da Lapa",
-   "endereco": "Rua do Lavradio, 75",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de pagode com Revelação, BokaLoka e Alvorada, no Quintal da Lapa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/pre-do-revela-grupo-revelacao-no-palco-360o-e-mais-bokaloka-e-alvorada-3-shows-360a-lapa-rj/3670897",
-   "trecho_fonte": "2026-12-27 15:00 até 2026-12-28 02:00 | PRÉ DO REVELA - Grupo Revelação no Palco 360º! E mais: BokaLoka e Alvorada - 3 Shows 360ª! - LAPA RJ | QUINTAL DA LAPA, Rua do Lavradio, 75 | organizador: DIOGO CALIANO | https://www.sympla.com.br/evento/pre-do-revela-grupo-revelacao-no-palco-360o-e-mais-bokaloka-e-alvorada-3-shows-360a-lapa-rj/3670897 | a partir de R$ 18,99",
-   "id": "f-594b0671fd",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "15:00"
-    }
-   ],
-   "preco_texto": "De R$ 60 a R$ 120 (no Bileto)",
-   "preco_min": 60,
-   "preco_max": 120,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. Público infantil presumido pelo título. A faixa de preço mistura meia e inteira.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Natal Mágico da Casa da Gabby",
-   "areas": [
-    "Infantil",
-    "Teatro"
-   ],
-   "local": "Teatro Vanucci",
-   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sinopse": "Espetáculo infantil de Natal com o universo da Casa da Gabby no Teatro Vanucci, na Gávea.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/129429",
-   "trecho_fonte": "2026-12-27 15:00 até 2026-12-27 23:59 | NATAL MÁGICO DA CASA DA GABBY | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371 | organizador:  | https://bileto.sympla.com.br/event/129429 | a partir de R$ 60,00 | página do Bileto: ingressos de R$ 60,00 a R$ 120,00",
-   "id": "f-c6a013d91a",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "15:30"
-    }
-   ],
-   "preco_texto": "Grátis (senhas meia hora antes; 10 vagas)",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Atividade gratuita da equipe de Educação; a casa fecha em 24 e 25/12. Nos mesmos dias há visitas mediadas às 14h e 16h.",
-   "aviso": "",
-   "titulo": "Ateliê de arte: Esticar a forma",
-   "areas": [
-    "Artes Visuais",
-    "Infantil"
-   ],
-   "tipo": "evento",
-   "local": "Casa Roberto Marinho",
-   "endereco": "Rua Cosme Velho, 1.105",
-   "bairro": "Cosme Velho",
-   "regiao": "Zona Sul",
-   "sinopse": "Ateliê inspirado nas obras de Judith Lauand da exposição Guardar: composições com adesivos coloridos e geométricos, para todos os públicos.",
-   "fonte": "Casa Roberto Marinho (site)",
-   "link": "https://casarobertomarinho.org.br/acontece/643?locale=pt-BR",
-   "trecho_fonte": "Aos sábados, domingos e feriados, nossa equipe de Educação oferece atividades gratuitas para todos os públicos. [...] Confira tudo que acontece por aqui no final de semana (26 e 27.12). [...] 15h30 Ateliê de Arte | Esticar a forma [...] iremos fazer composições com adesivos coloridos e geométricos. Distribuição de senhas: ½ hora antes _ Capacidade: 10 pessoas",
-   "id": "f-314680b6f7",
-   "entrou_em": "2026-12-24"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
-   "preco_min": 13.99,
-   "preco_max": 13.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "O Tá Sendo marca grátis, mas a Sympla vende a partir de R$ 13,99: vale a Sympla. Estilos pelo Tá Sendo. Classificação não informada.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "sinopse": "Tarde de samba e pagode no Boteco na Rua, em Campo Grande.",
-   "titulo": "Nada Mal pra uma Segunda",
-   "local": "Boteco na Rua",
-   "endereco": "Rua Itatitara, 355",
-   "bairro": "Campo Grande",
-   "regiao": "Zona Oeste",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/nada-mal-pra-uma-segunda/3683377",
-   "trecho_fonte": "2026-12-27 16:00 até 2026-12-28 00:30 | Nada mal pra uma segunda | Boteco na Rua, Rua Itatitara, 355 Campo Grande | organizador: Boteco na Rua | https://www.sympla.com.br/evento/nada-mal-pra-uma-segunda/3683377 | a partir de R$ 13,99 || 2026-12-27 16:00 | Nada mal pra uma segunda | Boteco na Rua · Campo Grande | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/nada-mal-pra-uma-segunda-2026-12-27 | endereço: Rua Itatitara, 355 | organizador: Boteco na Rua",
-   "id": "f-2494ec7775",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "19:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "17:00"
-    },
-    {
-     "data": "2026-12-28",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 50 a R$ 360",
-   "preco_min": 50,
-   "preco_max": 360,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Venda pela Sympla (bileto) ou na bilheteria. O roteiro não diz se R$ 50 é meia nem a classificação.",
-   "aviso": "",
-   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Multiplan",
-   "endereco": "Av. das Américas, 3.900",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Nova versão do balé de Tchaikovsky com direção e coreografia de Thiago Soares, no Teatro Multiplan, na Barra, de 23 a 28 de dezembro.",
-   "fonte": "Revista CONCERTO (roteiro)",
-   "link": "https://www.concerto.com.br/roteiros/2026-12-23",
-   "trecho_fonte": "2026-12-23 17:00 | Balé O quebra-nozes, de Tchaikovsky | Teatro Multiplan – Village Mall — Av. das Américas, 3.900 – Barra da Tijuca – Tel. (21) 3030-9970 – https://www.shoppingvillagemall.com.br/teatro/ | ingressos: R$ 50 a R$ 360. Vendas: https://bileto.sympla.com.br/event/128228 ou na bilheteria. [...] programa segundo a revista: Versão inédita. Thiago Soares – direção e coreografia. || 2026-12-23 20:00 || 2026-12-25 20:00 || 2026-12-26 16:00 || 2026-12-26 20:00 || 2026-12-27 16:00 || 2026-12-27 19:00 || 2026-12-28 17:00 || 2026-12-28 20:00",
-   "id": "f-33ab9caca1",
-   "entrou_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "de R$ 20 a R$ 4.000",
-   "preco_min": 20,
-   "preco_max": 4000,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Hora da ficha: abertura da casa (16h); o primeiro show está previsto para as 18h. A faixa de preço da Uhuu inclui meia e mesas/camarotes; a inteira mais barata não está na ronda.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Último Samba do Ano: Fabinho, Thiago Soares e Renan Oliveira",
-   "areas": [
-    "Música"
-   ],
-   "local": "Espaço Hall",
-   "endereco": "Av. Ayrton Senna, 5.850",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Tarde de samba com os cantores Fabinho, Thiago Soares e Renan Oliveira num palco de 360 graus no Espaço Hall, com DJs nos intervalos.",
-   "fonte": "Uhuu (venda oficial) e site do Espaço Hall",
-   "link": "https://uhuu.com/evento/rj/rio-de-janeiro/fabinho-thiago-soares-e-renan-oliveira-17268",
-   "trecho_fonte": "2026-12-27 16:00 | Fabinho, Thiago Soares e Renan Oliveira | Espaço Hall | Show | de R$ 20,00 a R$ 4.000,00 (o menor pode ser meia) | classificação: 18 Anos | [...] Abertura da casa: 16h00 Primeiro Show previsto para: 18h00 [...] Domingo, dia 27 de dezembro, o Espaço hall recebe os cantores Fabinho, Thiago Soares e Renan Oliveira, em mais uma edição do evento “Ultimo Samba do Ano”, a partir das 16h. E o melhor, os shows acontecerão num palco 360 graus [...] No intervalo, djs tocando o melhor de todos os ritmos.",
-   "id": "f-53ac464b05",
-   "entrou_em": "2026-12-10"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa. Duas datas, cada uma com sua página na Sympla; link da primeira. Fim às 23h59, que parece horário padrão da Sympla.",
-   "aviso": "",
-   "titulo": "Quintal da Magia na Batuq",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Batuq Casa de Samba",
-   "endereco": "Rua Belizário Pena",
-   "bairro": "Penha",
-   "regiao": "Zona Norte",
-   "sinopse": "Quintal da Magia na Batuq, casa de samba da Penha.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/quintal-da-magia-na-batuq/3632556",
-   "trecho_fonte": "2026-11-29 16:00 até 2026-11-29 23:59 | QUINTAL DA MAGIA na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/quintal-da-magia-na-batuq/3632556 || 2026-12-27 16:00 até 2026-12-27 23:59 | QUINTAL DA MAGIA na BATUQ!!! | BATUQ Casa de samba, Rua Belizário Pena Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/quintal-da-magia-na-batuq/3665572",
-   "id": "f-644214f001",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
-   "preco_min": 27.5,
-   "preco_max": 27.5,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
-   "aviso": "",
-   "titulo": "O Povo Canta Rei no Quintal da Clementina",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Quintal da Clementina",
-   "endereco": "Rua do Senado, 20",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Show de pagode com o projeto O Povo Canta Rei no Quintal da Clementina, no Centro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/o-povo-canta-rei-no-quintal-da-clementina/3681619",
-   "trecho_fonte": "2026-12-27 16:00 até 2026-12-27 16:00 | O POVO CANTA REI NO QUINTAL DA CLEMENTINA ! | Quintal da Clementina, Rua do Senado, 20 | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/o-povo-canta-rei-no-quintal-da-clementina/3681619 | a partir de R$ 27,50 | INFANTIL (categoria infantil da Sympla)",
-   "id": "f-72c9929daf",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "16:00"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 99 (na Sympla)",
-   "preco_min": 99.0,
-   "preco_max": 99.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "27/12 pela Sympla; 3/1 pelo Tá Sendo (mesmo organizador e endereço), com o mesmo preço. Nome do lugar pelo Tá Sendo. Classificação não informada.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "sinopse": "Feyjão faz o Réveillon dos Apressados e um ensaio em 3 de janeiro na Casa Horto, no Jardim Botânico.",
-   "titulo": "Feyjão no Horto",
-   "local": "Casa Horto",
-   "endereco": "Rua Pacheco Leão, 696",
-   "bairro": "Jardim Botânico",
-   "regiao": "Zona Sul",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/feyjao-no-horto-27-12-reveillon-dos-apressados/3681957",
-   "trecho_fonte": "2026-12-27 16:00 até 2026-12-27 16:00 | Feyjão no Horto - 27/12 - Réveillon dos Apressados | Rua Pacheco Leão, 696, Rua Pacheco Leão, 696 Jardim Botanico | organizador: Dupla Ent Com Ltda | https://www.sympla.com.br/evento/feyjao-no-horto-27-12-reveillon-dos-apressados/3681957 | a partir de R$ 99,00 || 2027-01-03 16:00 | ENSAIOS DO FEYJÃO 03/01/2027 - Casa Horto | Casa Horto · Jardim Botânico | Samba | a partir de R$ 99 | https://tasendo.com.br/rio-de-janeiro/festas/ensaios-do-feyjao-03-01-2027-casa-horto | endereço: Rua Pacheco Leão, 696 | organizador: Dupla Ent Com Ltda",
-   "id": "f-9a227340b6",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "16:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Preço não informado. Endereço sem número na fonte.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Reencontro da Orquestra Republicana",
-   "areas": [
-    "Música"
-   ],
-   "local": "Alfa Bar e Cultura",
-   "endereco": "Rua do Mercado",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "A Orquestra Republicana se reencontra numa tarde de domingo no Alfa Bar e Cultura, no Centro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/reencontro-da-orquestra-republicana-no-alfa-bar/3667643",
-   "trecho_fonte": "2026-12-27 16:00 até 2026-12-27 20:00 | Reencontro da Orquestra Republicana no Alfa Bar ! | Alfa Bar e Cultura, Rua do Mercado | organizador: Nano Ribeiro",
-   "id": "f-a4bf86b18a",
-   "entrou_em": "2026-11-29"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Lado B de Verão no Espaço Corcovado",
-   "areas": [
-    "Música"
-   ],
-   "local": "Espaço Corcovado",
-   "endereco": "Rua Conselheiro Lampreia, 169",
-   "bairro": "Cosme Velho",
-   "regiao": "Zona Sul",
-   "sinopse": "Pagode Lado B de Verão no Espaço Corcovado, no Cosme Velho, com entrada franca.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lado-b-de-verao-27-12-espaco-corcovado",
-   "trecho_fonte": "2026-12-27 17:00 | Lado B De Verão - 27/12 - Espaço Corcovado | Espaço Corcovado · Cosme Velho | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/lado-b-de-verao-27-12-espaco-corcovado | endereço: Rua Conselheiro Lampreia, 169 | organizador: Corcovado Rio Produções",
-   "id": "f-0095b26475",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A Sympla dá de 26/12, 17h, a 27/12, 17h: presumida uma sessão por dia, às 17h. Gênero não informado; Teatro presumido pelo espaço.",
-   "aviso": "dias",
-   "titulo": "O Grinch – Uma História de Natal",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Vanucci",
-   "endereco": "Rua Marquês de São Vicente, 52, 3º andar, loja 371",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sinopse": "\"O Grinch – Uma História de Natal\" no Teatro Vanucci, no Shopping da Gávea, em 26 e 27 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/113784",
-   "trecho_fonte": "2026-12-26 17:00 até 2026-12-27 17:00 | O Grinch - Uma História de Natal | Teatro Vanucci, Rua Marques São Vicente , 52 - 3º andar Loja 371  | organizador: Teatro Vanucci | https://bileto.sympla.com.br/event/113784",
-   "id": "f-13a08de757",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
-   "preco_min": 23.99,
-   "preco_max": 23.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Achado pelo Tá Sendo (que dizia grátis); a venda na Sympla cobra ingresso. Gênero pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Pagode do Pretensão",
-   "local": "Essência do Samba",
-   "endereco": "Rua Honório, 1258",
-   "bairro": "Cachambi",
-   "regiao": "Zona Norte",
-   "sinopse": "Roda de pagode do Pretensão na Essência do Samba, no Cachambi.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/pagode-do-pretensao-27-12-essencia-do-samba/3686333",
-   "trecho_fonte": "2026-12-27 17:00 até 2026-12-28 02:00 | Pagode do Pretensão 27/12 - Essência do Samba | ESSENCIA DO SAMBA, Rua Honório, 1258 Cachambi | organizador: Rafael caus Azevedo | https://www.sympla.com.br/evento/pagode-do-pretensao-27-12-essencia-do-samba/3686333 | a partir de R$ 23,99",
-   "id": "f-78900007d2",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
-   "preco_min": 23.99,
-   "preco_max": 23.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Gêneros pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Menage Musical: especial de fim de ano",
-   "local": "Mad Brew",
-   "endereco": "Rua Capitão Salomão, 43",
-   "bairro": "Humaitá",
-   "regiao": "Zona Sul",
-   "sinopse": "Show do Menage Musical, com repertório que passa por samba, pop, rock, reggae e blues, no bar Mad Brew, no Humaitá.",
-   "trecho_fonte": "2026-12-27 17:00 até 2026-12-27 17:00 | Menage Musical Especial de Fim de Ano - Mad Brew | Mad Brew, Rua Capitão Salomão, 43 Humaitá - Botafogo | organizador: Rodrigo Lemgruber Candelot | https://www.sympla.com.br/evento/menage-musical-especial-de-fim-de-ano-mad-brew/3685308 | a partir de R$ 23,99 || 2026-12-27 17:00 | Menage Musical Especial de Fim de Ano - Mad Brew | Mad Brew Botafogo - Burger & Beer · Humaitá | Samba, Pop, Rock, Reggae, Jazz e Blues | a partir de R$ 24 | https://tasendo.com.br/",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/menage-musical-especial-de-fim-de-ano-mad-brew/3685308",
-   "id": "f-be9f269362",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 10",
-   "preco_min": 10,
-   "preco_max": 10,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A Fever lista sessões só até 22/12; as de 23, 26 e 27/12 vêm do roteiro da Revista CONCERTO (ronda de 25/11), que dá ingressos de R$ 20 a R$ 100. Preço 'a partir de' da Fever (setor e meia não informados). Classificação não informada. A casa exige traje passeio ou esporte fino.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "O Quebra-Nozes",
-   "areas": [
-    "Teatro"
-   ],
-   "local": "Theatro Municipal do Rio de Janeiro",
-   "endereco": "Praça Floriano, s/nº",
-   "bairro": "Centro (Cinelândia)",
-   "regiao": "Centro",
-   "sinopse": "Temporada de dezembro do balé \"O Quebra-Nozes\" no Theatro Municipal, com sessões à noite e matinês aos domingos.",
-   "fonte": "Fever (extração do Todos os Rios)",
-   "link": "https://feverup.com/m/637531",
-   "trecho_fonte": "2026-12-10 19:00 até 2026-12-27 17:00 | Ballet -  “O Quebra Nozes” | Theatro Municipal do Rio de Janeiro, Praça Floriano, S/N - Centro [...] | a partir de R$ 10 | datas: 2026-12-10 19:00; 2026-12-11 19:00; 2026-12-12 19:00; 2026-12-13 17:00; 2026-12-16 19:00; 2026-12-17 19:00; 2026-12-18 19:00; 2026-12-19 19:00; 2026-12-20 17:00; 2026-12-22 19:00 || ATENÇÃO! Não será permitido o acesso de espectadores à Sala de Espetáculos após o início da apresentação || 2026-12-23 19:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100. || 2026-12-26 19:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100. || 2026-12-27 17:00 | Balé O quebra-nozes, de Tchaikovsky | Theatro Municipal (2361 lugares) — Praça Marechal Floriano, s/nº - Centro - Tel. (21) 2262-3935 - http://theatromunicipal.rj.gov.br/ - Ingressos: https://feverup.com/pt/rio-de-janeiro/theatro-municipal-do-rio | ingressos: R$ 20 a R$ 100.",
-   "id": "f-e7300b7d46",
-   "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "17:30"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas. Organização: Rede Arena de Hotéis.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Viva a Música Brasileira no Viva Leme",
-   "areas": [
-    "Música"
-   ],
-   "local": "Arena Leme Hotel",
-   "endereco": "Avenida Atlântica, 324",
-   "bairro": "Leme",
-   "regiao": "Zona Sul",
-   "sinopse": "Fim de tarde de MPB no Arena Leme Hotel, no Leme, com entrada franca.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/viva-a-musica-brasileira-viva-leme",
-   "trecho_fonte": "2026-12-27 17:30 | Viva a Música Brasileira - Viva Leme | Arena Leme Hotel · Leme | MPB | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/viva-a-musica-brasileira-viva-leme | endereço: Avenida Atlântica, 324 | organizador: Rede Arena de Hotéis",
-   "id": "f-3b22599153",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 20",
-   "preco_min": 20,
-   "preco_max": 20,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Organização Forró Pass.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Forró de Domingo: Baile da Maisinha",
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "local": "Glorioso Cultural Bar",
-   "endereco": "Rua do Catete, 97",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sinopse": "Baile de forró de domingo no Glorioso Cultural Bar, no Catete, com o Baile da Maisinha.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-de-domingo-baile-da-maisinha",
-   "trecho_fonte": "2026-12-27 18:00 | Forró de Domingo - Baile da Maisinha | Glorioso Cultural Bar · Catete | Forró | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/forro-de-domingo-baile-da-maisinha | endereço: Rua do Catete, 97 | organizador: Forró Pass",
-   "id": "f-134da21d4f",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 40",
-   "preco_min": 40,
-   "preco_max": 40,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos no Tá Sendo; venda oficial não lida.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Fruta do Pé: última do ano",
-   "local": "Casa Savana",
-   "endereco": "Rua Camerino, 162",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Última roda do ano do grupo Fruta do Pé na Casa Savana, no Centro.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/fruta-do-pe-ultima-do-ano",
-   "trecho_fonte": "2026-12-27 18:00 | Fruta Do Pé - Última Do Ano | Casa Savana · Centro | Samba | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/fruta-do-pe-ultima-do-ano | endereço: Rua Camerino, 162 | organizador: Casa Savana | atrações: Fruta do Pé",
-   "id": "f-4dcf606970",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "18:30"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Organizador e atrações não informados.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Sambay no Terrasse",
-   "areas": [
-    "Música"
-   ],
-   "local": "Terrasse",
-   "endereco": "Avenida Almirante Silvio de Noronha, 300",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Samba com o Sambay no Terrasse, no Centro, com entrada franca.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambay-27-12",
-   "trecho_fonte": "2026-12-27 18:30 | Sambay 27/12 | Terrasse · Centro | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/sambay-27-12 | endereço: Avenida Almirante Silvio de Noronha, 300 | organizador: ?",
-   "id": "f-3c86982cf3",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período (4/12, 20h, a 27/12, 19h); dias presumidos de quinta a domingo, 20h, e 19h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
-   "aviso": "",
-   "titulo": "A Vida Passou por Aqui",
-   "areas": [
-    "Teatro"
-   ],
-   "tipo": "evento",
-   "local": "Teatro Fashion Mall",
-   "endereco": "Estrada da Gávea, 899, loja 213",
-   "bairro": "São Conrado",
-   "regiao": "Zona Sul",
-   "sinopse": "\"A Vida Passou por Aqui\" em temporada no Teatro Fashion Mall, de 4 a 27 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/101258",
-   "trecho_fonte": "2026-12-04 20:00 até 2026-12-27 19:00 | A VIDA PASSOU POR AQUI | Teatro Fashion Mall, Estrada da Gávea, 899 - loja 213  | organizador: TEATRO FASHION MALL | https://bileto.sympla.com.br/event/101258 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 4 a 27 de Dezembro · Sexta às 20h; Sábado e Domingo às 19h.",
-   "id": "f-0405b8de0e",
-   "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-11-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-10",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 22,50 (na Sympla); 3 e 10/1 grátis, segundo o Tá Sendo",
-   "preco_min": 0,
-   "preco_max": 22.5,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 1, 3 e 10/1 pelo Tá Sendo (3 e 10/1 aparecem lá como grátis).",
-   "aviso": "",
-   "titulo": "Maykon no Bar da Lapa",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Bar da Lapa",
-   "endereco": "Avenida Mem de Sá, 69",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de pagode com Maykon no Bar da Lapa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519",
-   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 04:00 | CANTOR MAYKON NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519 | a partir de R$ 22,50 || 2027-01-01 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | a partir de R$ 23 | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-01 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-03 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-03 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-10 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-10 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa",
-   "id": "f-649d9ea0b4",
-   "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-24"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-10",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-31",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 99 (na Sympla)",
-   "preco_min": 99,
-   "preco_max": 99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Uma página de venda por domingo; o link é o de 27/12. A fonte não diz quem toca. Ronda de 25/12: nova data, 31/1, com página própria.",
-   "aviso": "",
-   "titulo": "Sambinha do Bosque",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Bosque Bar",
-   "endereco": "Avenida Bartolomeu Mitre, 1314",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sinopse": "Samba de domingo à noite no Bosque Bar, na Gávea.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275",
-   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 02:00 | 27.12 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275 | a partir de R$ 99,00 || 2027-01-03 19:00 até 2027-01-04 02:00 | 03.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/03-01-sambinha-do-bosque/3605276 | a partir de R$ 99,00 || 2027-01-10 19:00 até 2027-01-11 02:00 | 10.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/10-01-sambinha-do-bosque/3605277 | a partir de R$ 99,00 || 2027-01-31 19:00 até 2027-02-01 02:00 | 31.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/31-01-sambinha-do-bosque/3605281 | a partir de R$ 99,00",
-   "id": "f-91b086fbed",
-   "entrou_em": "2026-12-24",
-   "atualizado_em": "2026-12-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Preço e atrações não informados.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Domingueira de Improviso",
-   "areas": [
-    "Música"
-   ],
-   "local": "Improviso Lounge Bar",
-   "endereco": "Avenida Mem de Sá, 80",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Domingo de samba e pagode no Improviso Lounge Bar, na Lapa.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/domingueira-de-improviso-27-12-26",
-   "trecho_fonte": "2026-12-27 19:00 | Domingueira de Improviso - 27/12/26 | Improviso Lounge Bar · Lapa | Samba, Pagode | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/domingueira-de-improviso-27-12-26 | endereço: Avenida Mem de Sá, 80 | organizador: Improviso Lounge Bar",
-   "id": "f-be10cb003c",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
-   "preco_min": 13.99,
-   "preco_max": 13.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Gênero (samba, pagode) pelo Tá Sendo. 'Festa do branco' entendida como traje branco. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Da Favela pro Asfalto: festa do branco com Renan Oliveira e Paulinho",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Associação de Rocha Miranda",
-   "endereco": "Avenida dos Italianos, 629",
-   "bairro": "Rocha Miranda",
-   "regiao": "Zona Norte",
-   "sinopse": "Festa com traje branco e pagode de Renan Oliveira e Paulinho, na associação de Rocha Miranda.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/da-favela-pro-asfalto-festa-do-branco-com-renan-oliveira-e-paulinho/3668886",
-   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 01:30 | da favela pro asfalto - festa do branco com renan oliveira e paulinho | Av. dos Italianos, 629, Avenida dos Italianos, 629, associação de rocha miranda, rocha miranda | organizador: DUFF PRODUÇÕES | [...] | a partir de R$ 13,99 || Tá Sendo: Samba, Pagode | atrações: Renan Oliveira",
-   "id": "f-d7b86501be",
-   "entrou_em": "2026-12-18"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-07",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-08",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-09",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-10",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-14",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-15",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-16",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-17",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-21",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-22",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-23",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-24",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-28",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-29",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-30",
-     "hora": "19:30"
-    },
-    {
-     "data": "2027-01-31",
-     "hora": "19:30"
-    }
-   ],
-   "preco_texto": "R$ 35 (meia-entrada)",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1). Em 21/12/2026 a venda no Bileto (\"Patati Patatá Circo Show - Barra da Tijuca\") passou a ir até 31/1: sessões presumidas estendidas de quinta a domingo.",
-   "aviso": "dias",
-   "titulo": "Patati Patatá Circo Show",
-   "areas": [
-    "Teatro",
-    "Infantil"
-   ],
-   "tipo": "evento",
-   "local": "Estacionamento do Carrefour Barra",
-   "endereco": "Avenida das Américas, 5150",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Patati Patatá Circo Show no estacionamento do Carrefour Barra, na Avenida das Américas, na Barra da Tijuca, de 4 de dezembro a 10 de janeiro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/129506",
-   "trecho_fonte": "2026-12-04 19:30 até 2027-01-10 19:30 | Patati Patatá Circo Show - Barra da Tijuca | Estacionamento do Carrefour Barra, Av. das Américas, 5150  | organizador: Igor Farias atividades circenses | https://bileto.sympla.com.br/event/129506 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I04|Infantil/Teatro|Patati Patatá Circo Show|Carrefour Barra, Av. das Américas 5.150, Barra|Sex 19h30; sáb e dom 14h30, 17h e 19h30|R$ 35 (meia)|Até domingo || 2026-12-18 00:00 até 2027-01-31 23:59 | Patati Patatá Circo Show - Barra da Tijuca | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/129506 | a partir de R$ 35,00 | TEMPORADA em cartaz na semana até 2026-12-23: dias não informados",
-   "id": "f-44d3abbad6",
-   "entrou_em": "2026-11-26",
-   "atualizado_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "De R$ 180 (1º lote, pista, com 1 kg de alimento) a R$ 240 (camarote)",
-   "preco_min": 180,
-   "preco_max": 240,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada. Preço/classificação completados pelo Rio Show de 17/12.",
-   "aviso": "",
-   "titulo": "Elba Ramalho e Geraldo Azevedo",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Brava Arena Jockey",
-   "endereco": "Praça Santos Dumont, 31 (Jockey Club Brasileiro)",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sinopse": "Elba Ramalho e Geraldo Azevedo dividem o palco na Brava Arena, no Jockey Club; portões abrem às 18h.",
-   "fonte": "Riotur (Calendário Oficial)",
-   "link": "https://riotur.rio/evento-calendario/elba-ramalho-e-geraldo-azevedo-na-brava-arena-jockey/",
-   "trecho_fonte": "Horário: 20h (abertura dos portões às 18h Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Lagoa || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: B07|Brava Arena|Elba Ramalho e Geraldo Azevedo: \"Um encontro inesquecível\"|Brava Arena Jockey|Dia 27, 18h (show 20h)|De R$ 180 (1º lote, pista, com 1kg de alimento) a R$ 240 (camarote)|",
-   "id": "f-3f48af07d4",
-   "entrou_em": "2026-11-26",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "De R$ 40 a R$ 100 (no Bileto)",
-   "preco_min": 40,
-   "preco_max": 100,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. Repertório de trilhas de novela presumido pelo nome, não escrito na sinopse. A faixa de preço mistura meia e inteira.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Banda Vale a Pena Novelas",
-   "areas": [
-    "Música"
-   ],
-   "local": "Teatro Brigitte Blair",
-   "endereco": "Rua Miguel Lemos, 51",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Show da banda Vale a Pena Novelas no Teatro Brigitte Blair, em Copacabana.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/127555",
-   "trecho_fonte": "2026-12-27 20:00 até 2026-12-27 20:00 | Banda Vale a Pena Novelas | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/127555 | a partir de R$ 40,00 | página do Bileto: ingressos de R$ 40,00 a R$ 100,00",
-   "id": "f-50c6fea86b",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "21:30"
-    }
-   ],
-   "preco_texto": "Pista R$ 50",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa).",
-   "aviso": "",
-   "titulo": "Leonardo Bessa",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de samba com Leonardo Bessa no Carioca da Gema, na Lapa.",
-   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
-   "link": "https://zig.tickets/evento/leonardo-bessa-2712",
-   "trecho_fonte": "Leonardo Bessa 27/12 | início 2026-12-27T19:30:00.000-03:00 | fim 2026-12-28T02:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50; [Inteira] R$ 0; [Inteira] R$ 0; Mesa 02 Lugares Salão - - R$ 100; Mesa 03 Lugares Salão - - R$ 150; Mesa 04 Lugares Salão - - R$ 200; [Inteira] R$ 0; Mesa 02 Lugares Varanda - - R$ 100 | * A casa abre as 19:30 .- inicio do s || * A casa abre as 19:30 .- inicio do show 21:30 || Classificação 18 anos",
-   "id": "f-4ca6e96c20",
-   "entrou_em": "2026-12-15"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-27",
-     "hora": "23:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 20",
-   "preco_min": 20,
-   "preco_max": 20,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Liomar e Renan Oliveira no Zayya",
-   "local": "Zayya Rio Steakhouse",
-   "endereco": "Estrada Benvindo de Novaes, 1820",
-   "bairro": "Recreio dos Bandeirantes",
-   "regiao": "Zona Sudoeste",
-   "sinopse": "Pagode com Liomar e Renan Oliveira no Zayya Rio Steakhouse, no Recreio dos Bandeirantes.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/liomar-e-renan-oliveira-no-zayya-27-12",
-   "trecho_fonte": "2026-12-27 23:00 | Liomar e Renan Oliveira no Zayya 27/12 | Zayya Rio Steakhouse · Recreio dos Bandeirantes | Samba, Pagode | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/liomar-e-renan-oliveira-no-zayya-27-12 | endereço: Estrada Benvindo de Novaes, 1820 | organizador: ZAYYA RIO STEAKHOUSE | atrações: Renan Oliveira",
-   "id": "f-603f60d244",
-   "entrou_em": "2026-12-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
      "data": "2026-12-28",
      "hora": "15:00"
     },
@@ -3571,6 +2161,43 @@
    "trecho_fonte": "2026-12-28 16:30 até 2026-12-28 16:30 | Moacyr Luz e Samba do Trabalhador - 28 de Dezembro - Ultimo samba do ano!!!! | Renascença Clube, Rua Barão de São Francisco, 54 Andaraí | organizador: Moacyr Luz e Samba do Trabalhador | https://www.sympla.com.br/evento/moacyr-luz-e-samba-do-trabalhador-28-de-dezembro-ultimo-samba-do-ano/3675975 | a partir de R$ 44,00 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-e2ecc04e3c",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "17:00"
+    },
+    {
+     "data": "2026-12-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 50 a R$ 360",
+   "preco_min": 50,
+   "preco_max": 360,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda pela Sympla (bileto) ou na bilheteria. O roteiro não diz se R$ 50 é meia nem a classificação.",
+   "aviso": "",
+   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Multiplan",
+   "endereco": "Av. das Américas, 3.900",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Nova versão do balé de Tchaikovsky com direção e coreografia de Thiago Soares, no Teatro Multiplan, na Barra, de 23 a 28 de dezembro.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2026-12-23",
+   "trecho_fonte": "2026-12-23 17:00 | Balé O quebra-nozes, de Tchaikovsky | Teatro Multiplan – Village Mall — Av. das Américas, 3.900 – Barra da Tijuca – Tel. (21) 3030-9970 – https://www.shoppingvillagemall.com.br/teatro/ | ingressos: R$ 50 a R$ 360. Vendas: https://bileto.sympla.com.br/event/128228 ou na bilheteria. [...] programa segundo a revista: Versão inédita. Thiago Soares – direção e coreografia. || 2026-12-23 20:00 || 2026-12-25 20:00 || 2026-12-26 16:00 || 2026-12-26 20:00 || 2026-12-27 16:00 || 2026-12-27 19:00 || 2026-12-28 17:00 || 2026-12-28 20:00",
+   "id": "f-33ab9caca1",
+   "entrou_em": "2026-11-25"
   },
   {
    "cartaz": null,
@@ -3841,6 +2468,40 @@
    "trecho_fonte": "2026-12-28 20:00 | Pascoal Meirelles Trio convida Ilka Villardo | Vinícius Show Bar · Ipanema | Samba, MPB, Jazz e Blues | a partir de R$ 77 | https://tasendo.com.br/rio-de-janeiro/festas/pascoal-meirelles-trio-convida-ilka-villardo | endereço: Rua Vinícius de Moraes, 35 | organizador: Vinicius Show Bar",
    "id": "f-9d02f093ec",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-28",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 50 (pista, sem mesa)",
+   "preco_min": 50,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora do show principal (21h); a casa abre às 18h30. Mesas vendidas à parte.",
+   "aviso": "",
+   "titulo": "Samba Carioca e Rixxa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Noite de samba no Carioca da Gema com Samba Carioca e Rixxa no show principal; Paulo Ney faz a abertura.",
+   "fonte": "Site do Carioca da Gema (venda oficial na Zig)",
+   "link": "https://zig.tickets/evento/rixxa-2812",
+   "trecho_fonte": "Samba Carioca e Rixxa 28/12 | início 2026-12-28T18:30 [...] BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] * A casa abre as 18:30 .- show de abertura Paulo Ney 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
+   "id": "f-37c587b762",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -4263,14 +2924,14 @@
      "hora": "21:00"
     }
    ],
-   "preco_texto": "Pista R$ 50",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
+   "preco_texto": "R$ 50 (pista, sem mesa)",
+   "preco_min": 50,
+   "preco_max": 50,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Ronda de 17/12: a página de venda mudou a hora do show principal para 21h.",
+   "nota_redacao": "Hora do show principal (21h); a casa abre às 18h30. Mesas vendidas à parte.",
    "aviso": "",
    "titulo": "Pedro Menezes",
    "areas": [
@@ -4281,13 +2942,13 @@
    "endereco": "Av. Mem de Sá, 79",
    "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Pedro Menezes se apresenta no Carioca da Gema, na Lapa; antes, show de abertura de Marcelo Santana.",
-   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "sinopse": "Pedro Menezes faz o show principal da noite no Carioca da Gema; Marcelo Santana abre.",
+   "fonte": "Site do Carioca da Gema (venda oficial na Zig)",
    "link": "https://zig.tickets/evento/pedro-menezes-2912",
-   "trecho_fonte": "Pedro Menezes 29/12 | início 2026-12-29T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] | * A casa abre as 18:30 .- show de abertura Marcelo Santana 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
+   "trecho_fonte": "Pedro Menezes 29/12 | início 2026-12-29T18:30 [...] BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] * A casa abre as 18:30 .- show de abertura Marcelo Santana 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
    "id": "f-74a44fe294",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-18"
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -4568,6 +3229,40 @@
    "trecho_fonte": "30 de Dezembro | RODA DE AMIGOS | Maguje Vista Bar - Rua Jardim Botânico, nº 1003 | preços: SETOR UNICO: R$ 70,00 | RODA DE AMIGOS · 30 de dezembro | Quarta-feira | 21h · Vista Bar Maguje · [...] A Roda de Amigos chega ao Vista Bar Maguje comandada por Caio Cruel e Luis Sergio, vocalistas da banda +5521",
    "id": "f-a31e00ff09",
    "entrou_em": "2026-12-14"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; endereço do bar repetido de ficha anterior.",
+   "aviso": "",
+   "titulo": "Pré-Réveillon do Blues e Rock: Mississippi Queen e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mississipi Delta Blues Bar RJ",
+   "endereco": "Rua Pedro Ernesto, 89",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "A banda Mississippi Queen e convidados fazem a festa de fim de ano de blues e rock no bar da Gamboa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-blues-e-rock-banda-mississippi-queen-convidados",
+   "trecho_fonte": "2026-12-30 21:00 | PRÉ-RÉVEILLON DO BLUES e ROCK - BANDA MISSISSIPPI QUEEN + CONVIDADOS | Mississipi Delta Blues Bar RJ · Gamboa | Rock, Jazz e Blues | a partir de R$ 10 | https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-blues-e-rock-banda-mississippi-queen-convidados",
+   "id": "f-d0515f19c1",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -4945,6 +3640,48 @@
     {
      "data": "2027-01-01",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla); 3 e 10/1 grátis, segundo o Tá Sendo",
+   "preco_min": 0,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 1, 3 e 10/1 pelo Tá Sendo (3 e 10/1 aparecem lá como grátis).",
+   "aviso": "",
+   "titulo": "Maykon no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Maykon no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519",
+   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 04:00 | CANTOR MAYKON NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/cantor-maykon-no-bar-da-lapa/3668519 | a partir de R$ 22,50 || 2027-01-01 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | a partir de R$ 23 | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-01 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-03 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-03 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-10 19:00 | Cantor Maykon no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/cantor-maykon-no-bar-da-lapa-2027-01-10 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa",
+   "id": "f-649d9ea0b4",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "",
@@ -5010,6 +3747,40 @@
    "id": "f-9c32f4fcb4",
    "entrou_em": "2026-12-16",
    "atualizado_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 39",
+   "preco_min": 39,
+   "preco_max": 39,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; em bar, a hora pode ser a da abertura da casa.",
+   "aviso": "",
+   "titulo": "João Martins no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "João Martins abre o ano com uma noite de samba no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/joao-martins-sexta-01-de-janeiro-no-beco-do-rato",
+   "trecho_fonte": "2027-01-01 21:00 | João Martins - Sexta 01 de Janeiro no Beco do Rato | Beco do Rato · Lapa | Samba | a partir de R$ 39 | https://tasendo.com.br/rio-de-janeiro/festas/joao-martins-sexta-01-de-janeiro-no-beco-do-rato | endereço: Rua Joaquim Silva, 11 | organizador: Mariana Mansur | atrações: João Martins",
+   "id": "f-4d228f83de",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -5640,6 +4411,40 @@
     {
      "data": "2027-01-02",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Em bar, a hora pode ser a da abertura da casa.",
+   "aviso": "",
+   "titulo": "Pagode da Garagem com Zé Roberto e Cacique",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Pagode da Garagem recebe Zé Roberto e Cacique numa roda no Beco da Cultura, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-garagem-ze-roberto-cacique/3689902",
+   "trecho_fonte": "2027-01-02 19:00 até 2027-01-03 03:00 | PAGODE DA GARAGEM + ZE ROBERTO + CACIQUE | Beco da cultura RJ, Rua do Mercado, 51 | organizador: Beco da Cultura Rj | https://www.sympla.com.br/evento/pagode-da-garagem-ze-roberto-cacique/3689902 | a partir de R$ 18,99",
+   "id": "f-5b72131fad",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:00"
     },
     {
      "data": "2027-01-03",
@@ -5781,6 +4586,109 @@
    "trecho_fonte": "Horário: A partir das 19h Local : Museu do Amanhã Endereço : Praça Mauá, 1 – Centro || Visit Rio: A Festa RARO integra a programação do Festival de Verão do Rio, que vai de 30/12 até 03/01 no Museu do Amanhã e conta com os seguintes eventos: 30/12- Alok presents Rave the World 31/12 – Réveillon Cheers com Gloria Groove e Pabllo Vittar 01/01 – Festa RARO 02/01 – Rio Folia com Ivete Sangalo e Babado Novo 03/01 – Sound of Sunset com Mochakk",
    "id": "f-ee9fdd6c71",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-07",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "19:30"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:30"
+    }
+   ],
+   "preco_texto": "R$ 35 (meia-entrada)",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1). Em 21/12/2026 a venda no Bileto (\"Patati Patatá Circo Show - Barra da Tijuca\") passou a ir até 31/1: sessões presumidas estendidas de quinta a domingo.",
+   "aviso": "dias",
+   "titulo": "Patati Patatá Circo Show",
+   "areas": [
+    "Teatro",
+    "Infantil"
+   ],
+   "tipo": "evento",
+   "local": "Estacionamento do Carrefour Barra",
+   "endereco": "Avenida das Américas, 5150",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Patati Patatá Circo Show no estacionamento do Carrefour Barra, na Avenida das Américas, na Barra da Tijuca, de 4 de dezembro a 10 de janeiro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/129506",
+   "trecho_fonte": "2026-12-04 19:30 até 2027-01-10 19:30 | Patati Patatá Circo Show - Barra da Tijuca | Estacionamento do Carrefour Barra, Av. das Américas, 5150  | organizador: Igor Farias atividades circenses | https://bileto.sympla.com.br/event/129506 || Rio Show (O Globo), 17/12/2026, transcrição dos fatos: I04|Infantil/Teatro|Patati Patatá Circo Show|Carrefour Barra, Av. das Américas 5.150, Barra|Sex 19h30; sáb e dom 14h30, 17h e 19h30|R$ 35 (meia)|Até domingo || 2026-12-18 00:00 até 2027-01-31 23:59 | Patati Patatá Circo Show - Barra da Tijuca | local na página do evento | organizador:  | https://bileto.sympla.com.br/event/129506 | a partir de R$ 35,00 | TEMPORADA em cartaz na semana até 2026-12-23: dias não informados",
+   "id": "f-44d3abbad6",
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-21"
   },
   {
    "cartaz": null,
@@ -6059,6 +4967,40 @@
    "sessoes": [
     {
      "data": "2027-01-03",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Cazuá do Nó com Grupo Nó na Madeira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O grupo Nó na Madeira comanda a roda de samba e pagode da tarde de domingo no Beco do Rato.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/cazua-do-no-com-grupo-no-na-madeira-2027-01-03",
+   "trecho_fonte": "2027-01-03 14:00 | Cazuá do Nó com Grupo Nó na Madeira | Beco do Rato · Lapa | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/cazua-do-no-com-grupo-no-na-madeira-2027-01-03 | endereço: Rua Joaquim Silva, 11 | organizador: Grupo Nó na Madeira | atrações: Nó na Madeira",
+   "id": "f-b158ff5f3f",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
      "hora": "15:00"
     }
    ],
@@ -6196,6 +5138,39 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 99 (na Sympla)",
+   "preco_min": 99.0,
+   "preco_max": 99.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "27/12 pela Sympla; 3/1 pelo Tá Sendo (mesmo organizador e endereço), com o mesmo preço. Nome do lugar pelo Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "tipo": "evento",
+   "areas": [
+    "Música"
+   ],
+   "sinopse": "Feyjão faz o Réveillon dos Apressados e um ensaio em 3 de janeiro na Casa Horto, no Jardim Botânico.",
+   "titulo": "Feyjão no Horto",
+   "local": "Casa Horto",
+   "endereco": "Rua Pacheco Leão, 696",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/feyjao-no-horto-27-12-reveillon-dos-apressados/3681957",
+   "trecho_fonte": "2026-12-27 16:00 até 2026-12-27 16:00 | Feyjão no Horto - 27/12 - Réveillon dos Apressados | Rua Pacheco Leão, 696, Rua Pacheco Leão, 696 Jardim Botanico | organizador: Dupla Ent Com Ltda | https://www.sympla.com.br/evento/feyjao-no-horto-27-12-reveillon-dos-apressados/3681957 | a partir de R$ 99,00 || 2027-01-03 16:00 | ENSAIOS DO FEYJÃO 03/01/2027 - Casa Horto | Casa Horto · Jardim Botânico | Samba | a partir de R$ 99 | https://tasendo.com.br/rio-de-janeiro/festas/ensaios-do-feyjao-03-01-2027-casa-horto | endereço: Rua Pacheco Leão, 696 | organizador: Dupla Ent Com Ltda",
+   "id": "f-9a227340b6",
+   "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -6254,6 +5229,48 @@
    "trecho_fonte": "2027-01-03 18:00 | PARQUE | Arlindinho canta Arlindo [03/01] | Parque Bar · Lagoa | Samba, Pagode | a partir de R$ 45 | https://tasendo.com.br/rio-de-janeiro/festas/parque-arlindinho-canta-arlindo-03-01 | endereço: Avenida Borges de Medeiros, s/n | organizador: PARQUE | atrações: Arlindinho",
    "id": "f-9336500e32",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 99 (na Sympla)",
+   "preco_min": 99,
+   "preco_max": 99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Uma página de venda por domingo; o link é o de 27/12. A fonte não diz quem toca. Ronda de 25/12: nova data, 31/1, com página própria.",
+   "aviso": "",
+   "titulo": "Sambinha do Bosque",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bosque Bar",
+   "endereco": "Avenida Bartolomeu Mitre, 1314",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba de domingo à noite no Bosque Bar, na Gávea.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275",
+   "trecho_fonte": "2026-12-27 19:00 até 2026-12-28 02:00 | 27.12 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/27-12-sambinha-do-bosque/3605275 | a partir de R$ 99,00 || 2027-01-03 19:00 até 2027-01-04 02:00 | 03.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/03-01-sambinha-do-bosque/3605276 | a partir de R$ 99,00 || 2027-01-10 19:00 até 2027-01-11 02:00 | 10.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/10-01-sambinha-do-bosque/3605277 | a partir de R$ 99,00 || 2027-01-31 19:00 até 2027-02-01 02:00 | 31.01 | Sambinha do Bosque | Bosque Bar, Avenida Bartolomeu Mitre, 1314 Gávea | organizador: Bosque Bar | https://www.sympla.com.br/evento/31-01-sambinha-do-bosque/3605281 | a partir de R$ 99,00",
+   "id": "f-91b086fbed",
+   "entrou_em": "2026-12-24",
+   "atualizado_em": "2026-12-25"
   },
   {
    "cartaz": null,
@@ -7206,6 +6223,40 @@
    "trecho_fonte": "2027-01-07 20:00 até 2027-01-31 19:00 | ADULTO | Espaço Cultural Municipal Sérgio Porto - CTPT, Rua Visconde de Silva s/n,0 | organizador: Município do Rio de Janeiro - Espaço Cultural Sergio Porto",
    "id": "f-5f1f00e0cc",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O repertório de Elton John foi deduzido do título do show.",
+   "aviso": "",
+   "titulo": "Theresa da Costa: Elton por mim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "La Vinícola",
+   "endereco": "Rua Mariz e Barros, 685",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "A cantora Theresa da Costa apresenta o show \"Elton por mim\" no La Vinícola, na Tijuca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula-copia/3680091",
+   "trecho_fonte": "2027-01-07 20:00 até 2027-01-07 20:00 | Theresa da Costa apresenta o show Elton por mim no Lá Vinícula (Cópia) | La Vinicola, Rua Mariz e Barros, 685 Tijuca / Maracanã | organizador: Butterfly Produções | [...] | a partir de R$ 28,99",
+   "id": "f-821dbde4db",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -8410,6 +7461,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não dá preço.",
+   "aviso": "",
+   "titulo": "Especial Bon Jovi com a banda Bom Jovi All Access",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Drunks Pub - Campo Grande",
+   "endereco": "Estrada Rio do A, 695",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Noite de tributo a Bon Jovi e ao hard rock, com a banda Bom Jovi All Access, no pub de Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/especial-bon-jovi-hard-rock-banda-bom-jovi-all-access/3679130",
+   "trecho_fonte": "2027-01-08 22:00 até 2027-01-09 02:00 | ESPECIAL BON JOVI + HARD ROCK BANDA BOM JOVI ALL ACCESS | DRUNKS PUB, Estrada Rio do A, 695 Campo Grande | organizador: FABRICIO MOTTA | https://www.sympla.com.br/evento/especial-bon-jovi-hard-rock-banda-bom-jovi-all-access/3679130",
+   "id": "f-e6a684c8ef",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-09",
      "hora": "11:00"
     }
@@ -8878,6 +7963,74 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; atrações não informadas.",
+   "aviso": "",
+   "titulo": "Sambinha de Verão na Base do Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Base do Samba",
+   "endereco": "Rua Joaquim Palhares, 497",
+   "bairro": "Praça da Bandeira",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba e pagode de entrada franca na Base do Samba, na Praça da Bandeira.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambinha-de-verao-quente-refrescante-do-jeito-que-tem-que-ser",
+   "trecho_fonte": "2027-01-09 18:00 | Sambinha de Verão - Quente refrescante do jeito que tem que ser | Base do Samba · Praça da Bandeira | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/sambinha-de-verao-quente-refrescante-do-jeito-que-tem-que-ser | endereço: Rua Joaquim Palhares, 497 | organizador: ?",
+   "id": "f-292f8329b7",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 39",
+   "preco_min": 39,
+   "preco_max": 39,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Marquinho Sathan no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Marquinho Sathan comanda a tarde de samba e pagode de sábado no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marquinho-sathan-2027-01-09",
+   "trecho_fonte": "2027-01-09 18:00 | Marquinho Sathan | Beco do Rato · Lapa | Samba, Pagode | a partir de R$ 39 | https://tasendo.com.br/rio-de-janeiro/festas/marquinho-sathan-2027-01-09 | endereço: Rua Joaquim Silva, 11 | organizador: Beco do Rato",
+   "id": "f-c9810a431e",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "19:00"
     }
    ],
@@ -9144,6 +8297,40 @@
    "trecho_fonte": "2027-01-09 20:30 até 2027-01-10 19:30 | TÔ SÓ DESABAFANDO – Rafael Portugal | Teatro Multiplan - VillageMall, AV. DAS AMÉRICAS, 3900 - PISO SS1  | organizador: MULTIPLAN EMPREENDIMENTOS RJ | https://bileto.sympla.com.br/event/131063",
    "id": "f-31f3aefc12",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A faixa do Bileto mistura meia e inteira. O título sugere homenagem a Clara Nunes, mas a fonte não diz.",
+   "aviso": "",
+   "titulo": "Eliane Faria: Clara, Canto de um Sabiá",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "A cantora Eliane Faria apresenta o show \"Clara, Canto de um Sabiá\" no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128733",
+   "trecho_fonte": "2027-01-09 20:30 até 2027-01-09 20:30 | Eliane Faria - show \"Clara, Canto de Um Sabiá\" | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | [...] | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-eed2c5a50a",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -9467,6 +8654,41 @@
    "sinopse": "Na série Clássicos Domingos, o espetáculo \"Il Sogno\" homenageia Andrea Bocelli no Centro da Música Carioca, na Tijuca.",
    "id": "f-788a0d7056",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; o Então Tah! se apresenta como roda de samba LGBTQIAPN+ em outra edição.",
+   "aviso": "",
+   "titulo": "Mega Então Tah! Samba & Piscina",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Deck Maravilha",
+   "endereco": "Rua Albano, 55",
+   "bairro": "Praça Seca",
+   "regiao": "Zona Oeste",
+   "sinopse": "Edição de verão do Então Tah!, com samba, pagode e piscina, no Deck Maravilha, na Praça Seca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mega-entao-tah-samba-piscina-verao-40-graus",
+   "trecho_fonte": "2027-01-10 12:00 | Mega Então Tah! Samba & Piscina - Verão 40º Graus | Deck Maravilha · Praça Seca | Samba, Pagode, Funk, Pop, MPB, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mega-entao-tah-samba-piscina-verao-40-graus | endereço: Rua Albano, 55 | organizador: Claudio Fernandess",
+   "id": "f-9724f459c6",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -10214,6 +9436,40 @@
    "sessoes": [
     {
      "data": "2027-01-14",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Gênero (samba) segundo o Tá Sendo.",
+   "aviso": "",
+   "titulo": "Quintas Nossas no Quintal do Fala Meu Povo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal do Fala Meu Povo",
+   "endereco": "Rua Frei Miguel, 479",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Roda de samba de quinta-feira no quintal do Fala Meu Povo, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/quintas-nossas-no-quintal-do-fala-meu-povo/3685060",
+   "trecho_fonte": "2027-01-14 17:00 até 2027-01-15 01:00 | Quintas Nossas no Quintal do Fala Meu Povo | Quintal do Fala Meu Povo, Rua Frei Miguel, 479 Realengo | organizador: Marcia Oliveira | [...] | a partir de R$ 18,99 || (Tá Sendo) Samba",
+   "id": "f-bdf3df5333",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
      "hora": "19:00"
     }
    ],
@@ -10241,6 +9497,41 @@
    "trecho_fonte": "2027-01-14 19:00 | Quintas Autorais - Luxuosa Decoração Opcional – Ao Vivo | Centro da Música Carioca Artur da Távola · Tijuca | | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/quintas-autorais-luxuosa-decoracao-opcional-ao-vivo | endereço: Rua Conde de Bonfim, 824 | organizador: MUNICIPIO DE RIO DE JANEIRO -Centro de Referência da Música Carioca Artur da Távola",
    "id": "f-07662001e6",
    "entrou_em": "2026-12-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19,
+   "preco_max": 19,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Arrasta-pé Latino com Banda Tocaia",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Casa da Glória",
+   "endereco": "Ladeira da Glória, 98",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró e ritmos latinos com a Banda Tocaia, na programação de verão da Casa da Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/arrasta-pe-latino-com-banda-tocaia-verao-na-casa-da-gloria",
+   "trecho_fonte": "2027-01-14 19:00 | Arrasta-pé Latino com Banda Tocaia | Verão na Casa da Glória | Casa da Glória · Glória | Forró, Latina | a partir de R$ 19 | https://tasendo.com.br/rio-de-janeiro/festas/arrasta-pe-latino-com-banda-tocaia-verao-na-casa-da-gloria | endereço: Ladeira da Glória, 98 | organizador: CASA DA GLÓRIA",
+   "id": "f-408b406f2f",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -10932,6 +10223,40 @@
    "entrou_em": "2026-12-24"
   },
   {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; nome do lugar tirado do título.",
+   "aviso": "",
+   "titulo": "Délcio Luiz e convidados no Quintal da Mãe Fátima",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Mãe Fátima",
+   "endereco": "Estrada do Pontal, 3906",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Délcio Luiz recebe convidados numa tarde de samba e pagode no Recreio.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/delcio-luiz-convidados-no-quintal-da-mae-fatima",
+   "trecho_fonte": "2027-01-15 17:00 | Delcio luiz & Convidados no quintal da mãe Fátima | Estrada do Pontal, 3906 · Recreio dos Bandeirantes | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/delcio-luiz-convidados-no-quintal-da-mae-fatima | endereço: Estrada do Pontal, 3906 | organizador: Juliana Araujo | atrações: Délcio Luiz",
+   "id": "f-de2c06a6ca",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
    "titulo": "Muato – DERÊ: Concerto sobre o Pagode",
    "areas": [
     "Música"
@@ -11035,6 +10360,40 @@
    "sessoes": [
     {
      "data": "2027-01-15",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 90",
+   "preco_min": 90,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; a hora costuma ser a abertura dos portões no Circo. Conferir na venda oficial.",
+   "aviso": "",
+   "titulo": "Chico Chico no Circo Voador",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Chico Chico faz show no Circo Voador, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/chico-chico-no-circo-voador",
+   "trecho_fonte": "2027-01-15 20:00 | Chico Chico no Circo Voador | Circo Voador · Lapa | MPB | a partir de R$ 90 | https://tasendo.com.br/rio-de-janeiro/festas/chico-chico-no-circo-voador | endereço: Rua dos Arcos, s/n | organizador: ? | atrações: Chico Chico",
+   "id": "f-6e3461af03",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
      "hora": "20:30"
     }
    ],
@@ -11096,6 +10455,40 @@
    "trecho_fonte": "A programação foi distribuída em três noites, com entrada gratuita para o público. [...] Sexta-feira, 15 de janeiro – A partir das 21h São Clemente Inocentes de Belford Roxo Arranco do Engenho de Dentro Acadêmicos de Vigário Geral Estácio de Sá",
    "id": "f-3d8dbd416e",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14,
+   "preco_max": 14,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Bom Gosto na São Clemente",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra da São Clemente",
+   "endereco": "Avenida Presidente Vargas, 3102",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "sinopse": "O grupo Bom Gosto toca na quadra da São Clemente, numa noite que tem também o After Clementiano.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-na-sao-clemente-after-clementiano",
+   "trecho_fonte": "2027-01-15 21:00 | Bom Gosto na São Clemente + After Clementiano | G.R.E.S. São Clemente · Cidade Nova | Samba, Pagode | a partir de R$ 14 | https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-na-sao-clemente-after-clementiano | endereço: Avenida Presidente Vargas, 3102 | organizador: G.R.E.S. São Clemente | atrações: Bom Gosto",
+   "id": "f-72f91a6e2e",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,

@@ -1,20 +1,6 @@
 {
  "criterios_versao": "2026-11-15",
  "dias": {
-  "2026-12-27": [
-   {
-    "id": "f-3f48af07d4",
-    "porque": "Elba Ramalho e Geraldo Azevedo, dois gigantes do Nordeste, no mesmo palco."
-   },
-   {
-    "id": "f-58f060e964",
-    "porque": "Arlindinho canta o repertório do pai, Arlindo Cruz, na quadra do Império Serrano."
-   },
-   {
-    "id": "f-134da21d4f",
-    "porque": "Domingo de forró no Catete, com ingresso a partir de R$ 20."
-   }
-  ],
   "2026-12-28": [
    {
     "id": "f-bf9ffe8670",
@@ -296,8 +282,8 @@
     "automatico": true
    },
    {
-    "id": "f-39b649f5a3",
-    "porque": "Em Gávea.",
+    "id": "f-408b406f2f",
+    "porque": "A preço popular, em Glória.",
     "automatico": true
    },
    {
@@ -308,8 +294,8 @@
   ],
   "2027-01-15": [
    {
-    "id": "2026-11-19-170",
-    "porque": "Em Bangu.",
+    "id": "f-6e3461af03",
+    "porque": "Em Lapa.",
     "automatico": true
    },
    {
