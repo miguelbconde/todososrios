@@ -13205,6 +13205,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; atrações não informadas.",
+   "aviso": "",
+   "titulo": "Sambinha de Verão na Base do Samba",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Base do Samba",
+   "endereco": "Rua Joaquim Palhares, 497",
+   "bairro": "Praça da Bandeira",
+   "regiao": "Zona Norte",
+   "sinopse": "Roda de samba e pagode de entrada franca na Base do Samba, na Praça da Bandeira.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambinha-de-verao-quente-refrescante-do-jeito-que-tem-que-ser",
+   "trecho_fonte": "2027-01-09 18:00 | Sambinha de Verão - Quente refrescante do jeito que tem que ser | Base do Samba · Praça da Bandeira | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/sambinha-de-verao-quente-refrescante-do-jeito-que-tem-que-ser | endereço: Rua Joaquim Palhares, 497 | organizador: ?",
+   "id": "f-292f8329b7",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-18",
      "hora": "20:00"
     }
@@ -15991,6 +16025,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2026-12-28",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 50 (pista, sem mesa)",
+   "preco_min": 50,
+   "preco_max": 50,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora do show principal (21h); a casa abre às 18h30. Mesas vendidas à parte.",
+   "aviso": "",
+   "titulo": "Samba Carioca e Rixxa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Noite de samba no Carioca da Gema com Samba Carioca e Rixxa no show principal; Paulo Ney faz a abertura.",
+   "fonte": "Site do Carioca da Gema (venda oficial na Zig)",
+   "link": "https://zig.tickets/evento/rixxa-2812",
+   "trecho_fonte": "Samba Carioca e Rixxa 28/12 | início 2026-12-28T18:30 [...] BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] * A casa abre as 18:30 .- show de abertura Paulo Ney 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
+   "id": "f-37c587b762",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-18",
      "hora": "20:00"
     }
@@ -17204,6 +17272,41 @@
    "trecho_fonte": "2026-11-27 19:00 | Hercules Gomes – piano | Espaço Cultural BNDES (300 lugares) — Av. República do Chile 100 – Centro – Tel. 0800 702 6337 – https://www.bndes.gov.br/. | ingressos: Entrada franca, com reserva antecipada de ingressos a partir do dia 23 às 12h em: www.bndes.gov.br/espacoculturalbndes. [...] programa segundo a revista: Recital dedicado a Radamés Gnattali, em celebração aos 120 anos de seu nascimento. Programa: obras de Gnattali.",
    "id": "f-4074abe96b",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 19",
+   "preco_min": 19,
+   "preco_max": 19,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Arrasta-pé Latino com Banda Tocaia",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Casa da Glória",
+   "endereco": "Ladeira da Glória, 98",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró e ritmos latinos com a Banda Tocaia, na programação de verão da Casa da Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/arrasta-pe-latino-com-banda-tocaia-verao-na-casa-da-gloria",
+   "trecho_fonte": "2027-01-14 19:00 | Arrasta-pé Latino com Banda Tocaia | Verão na Casa da Glória | Casa da Glória · Glória | Forró, Latina | a partir de R$ 19 | https://tasendo.com.br/rio-de-janeiro/festas/arrasta-pe-latino-com-banda-tocaia-verao-na-casa-da-gloria | endereço: Ladeira da Glória, 98 | organizador: CASA DA GLÓRIA",
+   "id": "f-408b406f2f",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -18969,6 +19072,40 @@
    "trecho_fonte": "2027-01-08 20:00 até 2027-01-31 19:00 | Baixa Sociedade - A Comédia de Juca de Oliveira | Teatro Claro MAIS RJ | Espetáculo | de R$ 40,00 a R$ 180,00 (o menor pode ser meia) | classificação: 16 Anos | TEMPORADA: a listagem só dá a primeira e a última apresentação [...] Quem conduz essa jornada é Luiz Fernando Guimarães [...] Ao lado dele, Debora Ozório, Paulo Mathias Jr. e Bruna Trindade completam o elenco dirigido por Pedro Neschling [...] o público acompanha Otávio, um homem disposto a tudo para mudar de vida — mentir, fingir, inventar",
    "id": "f-4d21ca50fe",
    "entrou_em": "2026-12-03"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 39",
+   "preco_min": 39,
+   "preco_max": 39,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; em bar, a hora pode ser a da abertura da casa.",
+   "aviso": "",
+   "titulo": "João Martins no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "João Martins abre o ano com uma noite de samba no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/joao-martins-sexta-01-de-janeiro-no-beco-do-rato",
+   "trecho_fonte": "2027-01-01 21:00 | João Martins - Sexta 01 de Janeiro no Beco do Rato | Beco do Rato · Lapa | Samba | a partir de R$ 39 | https://tasendo.com.br/rio-de-janeiro/festas/joao-martins-sexta-01-de-janeiro-no-beco-do-rato | endereço: Rua Joaquim Silva, 11 | organizador: Mariana Mansur | atrações: João Martins",
+   "id": "f-4d228f83de",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -21628,6 +21765,40 @@
    "trecho_fonte": "2026-12-18 19:00 até 2026-12-19 01:30 | Galocantô | Beco do Rato, Rua Joaquim Silva, 11 Lapa | organizador: Galocanto | https://www.sympla.com.br/evento/galocanto/3682113 | a partir de R$ 38,99 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-5b6736ef4d",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Em bar, a hora pode ser a da abertura da casa.",
+   "aviso": "",
+   "titulo": "Pagode da Garagem com Zé Roberto e Cacique",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco da Cultura RJ",
+   "endereco": "Rua do Mercado, 51",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Pagode da Garagem recebe Zé Roberto e Cacique numa roda no Beco da Cultura, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-garagem-ze-roberto-cacique/3689902",
+   "trecho_fonte": "2027-01-02 19:00 até 2027-01-03 03:00 | PAGODE DA GARAGEM + ZE ROBERTO + CACIQUE | Beco da cultura RJ, Rua do Mercado, 51 | organizador: Beco da Cultura Rj | https://www.sympla.com.br/evento/pagode-da-garagem-ze-roberto-cacique/3689902 | a partir de R$ 18,99",
+   "id": "f-5b72131fad",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -24553,6 +24724,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 90",
+   "preco_min": 90,
+   "preco_max": 90,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; a hora costuma ser a abertura dos portões no Circo. Conferir na venda oficial.",
+   "aviso": "",
+   "titulo": "Chico Chico no Circo Voador",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Chico Chico faz show no Circo Voador, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/chico-chico-no-circo-voador",
+   "trecho_fonte": "2027-01-15 20:00 | Chico Chico no Circo Voador | Circo Voador · Lapa | MPB | a partir de R$ 90 | https://tasendo.com.br/rio-de-janeiro/festas/chico-chico-no-circo-voador | endereço: Rua dos Arcos, s/n | organizador: ? | atrações: Chico Chico",
+   "id": "f-6e3461af03",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-16",
      "hora": "18:00"
     }
@@ -25234,6 +25439,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 14",
+   "preco_min": 14,
+   "preco_max": 14,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Bom Gosto na São Clemente",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra da São Clemente",
+   "endereco": "Avenida Presidente Vargas, 3102",
+   "bairro": "Cidade Nova",
+   "regiao": "Centro",
+   "sinopse": "O grupo Bom Gosto toca na quadra da São Clemente, numa noite que tem também o After Clementiano.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-na-sao-clemente-after-clementiano",
+   "trecho_fonte": "2027-01-15 21:00 | Bom Gosto na São Clemente + After Clementiano | G.R.E.S. São Clemente · Cidade Nova | Samba, Pagode | a partir de R$ 14 | https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-na-sao-clemente-after-clementiano | endereço: Avenida Presidente Vargas, 3102 | organizador: G.R.E.S. São Clemente | atrações: Bom Gosto",
+   "id": "f-72f91a6e2e",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-19",
      "hora": "20:00"
     }
@@ -25481,14 +25720,14 @@
      "hora": "21:00"
     }
    ],
-   "preco_texto": "Pista R$ 50",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
+   "preco_texto": "R$ 50 (pista, sem mesa)",
+   "preco_min": 50,
+   "preco_max": 50,
    "gratis": false,
    "classificacao": "18 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: o robô passou a seguir as páginas de venda da Zig que o site da casa liga. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão a abertura da casa). Ronda de 17/12: a página de venda mudou a hora do show principal para 21h.",
+   "nota_redacao": "Hora do show principal (21h); a casa abre às 18h30. Mesas vendidas à parte.",
    "aviso": "",
    "titulo": "Pedro Menezes",
    "areas": [
@@ -25499,13 +25738,13 @@
    "endereco": "Av. Mem de Sá, 79",
    "bairro": "Lapa",
    "regiao": "Centro",
-   "sinopse": "Pedro Menezes se apresenta no Carioca da Gema, na Lapa; antes, show de abertura de Marcelo Santana.",
-   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "sinopse": "Pedro Menezes faz o show principal da noite no Carioca da Gema; Marcelo Santana abre.",
+   "fonte": "Site do Carioca da Gema (venda oficial na Zig)",
    "link": "https://zig.tickets/evento/pedro-menezes-2912",
-   "trecho_fonte": "Pedro Menezes 29/12 | início 2026-12-29T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] | * A casa abre as 18:30 .- show de abertura Marcelo Santana 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
+   "trecho_fonte": "Pedro Menezes 29/12 | início 2026-12-29T18:30 [...] BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] * A casa abre as 18:30 .- show de abertura Marcelo Santana 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
    "id": "f-74a44fe294",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-18"
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -27904,6 +28143,40 @@
    "trecho_fonte": "2026-12-17 18:00 | Orquestra Sinfônica da UFRJ, Coral Brasil Ensemble e Classe de Canto Coral da Escola de Música da UFRJ | Igreja de São Francisco de Paula — Largo de São Francisco de Paula, s/nº - Centro - Tel. (21) 2493-8973 | ingressos: Entrada franca. [...] programa segundo a revista: Série Orquestras. André Cardoso – regente. Maria José Chevitarese e Juliana Melleiro Rheinboldt – regentes dos coros. Lígia Ishitani – soprano, Esther Santiago – mezzo soprano, Guilherme Moreira – tenor e Inácio de Nonno – barítono. Programa: Heinichen – Pastorale per la notte di natale; Gaetano Maria Schiassi – Sinfonia Pastorale per il santissimo natale nº 12 op. 1; Mozart – Vesperae Solemnes de Confessore K 339; e E",
    "id": "f-8193aa7749",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "O repertório de Elton John foi deduzido do título do show.",
+   "aviso": "",
+   "titulo": "Theresa da Costa: Elton por mim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "La Vinícola",
+   "endereco": "Rua Mariz e Barros, 685",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "A cantora Theresa da Costa apresenta o show \"Elton por mim\" no La Vinícola, na Tijuca.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula-copia/3680091",
+   "trecho_fonte": "2027-01-07 20:00 até 2027-01-07 20:00 | Theresa da Costa apresenta o show Elton por mim no Lá Vinícula (Cópia) | La Vinicola, Rua Mariz e Barros, 685 Tijuca / Maracanã | organizador: Butterfly Produções | [...] | a partir de R$ 28,99",
+   "id": "f-821dbde4db",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -32202,6 +32475,41 @@
    "trecho_fonte": "2026-12-27 12:00 | SAMBA DA VIRADA com Serginho Picciani e Convidados | Soulbrado · Anil | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-da-virada-com-serginho-picciani-e-convidados | endereço: Estrada de Jacarepaguá, 6860 | organizador: MULTIFUN",
    "id": "f-9721ae372d",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; o Então Tah! se apresenta como roda de samba LGBTQIAPN+ em outra edição.",
+   "aviso": "",
+   "titulo": "Mega Então Tah! Samba & Piscina",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Deck Maravilha",
+   "endereco": "Rua Albano, 55",
+   "bairro": "Praça Seca",
+   "regiao": "Zona Oeste",
+   "sinopse": "Edição de verão do Então Tah!, com samba, pagode e piscina, no Deck Maravilha, na Praça Seca.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mega-entao-tah-samba-piscina-verao-40-graus",
+   "trecho_fonte": "2027-01-10 12:00 | Mega Então Tah! Samba & Piscina - Verão 40º Graus | Deck Maravilha · Praça Seca | Samba, Pagode, Funk, Pop, MPB, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mega-entao-tah-samba-piscina-verao-40-graus | endereço: Rua Albano, 55 | organizador: Claudio Fernandess",
+   "id": "f-9724f459c6",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -36531,6 +36839,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-03",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Cazuá do Nó com Grupo Nó na Madeira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O grupo Nó na Madeira comanda a roda de samba e pagode da tarde de domingo no Beco do Rato.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/cazua-do-no-com-grupo-no-na-madeira-2027-01-03",
+   "trecho_fonte": "2027-01-03 14:00 | Cazuá do Nó com Grupo Nó na Madeira | Beco do Rato · Lapa | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/cazua-do-no-com-grupo-no-na-madeira-2027-01-03 | endereço: Rua Joaquim Silva, 11 | organizador: Grupo Nó na Madeira | atrações: Nó na Madeira",
+   "id": "f-b158ff5f3f",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-06",
      "hora": "11:00"
     }
@@ -38601,6 +38943,40 @@
    "trecho_fonte": "2026-12-26 21:00 | MEU CORAÇÃO É SAMBA - 26/12 (sábado) | Caza Lagoa · Lagoa | Samba | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/meu-coracao-e-samba-26-12-sabado | endereço: Avenida Borges de Medeiros, 1518 | organizador: Caza Lagoa",
    "id": "f-bdc85df65d",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Gênero (samba) segundo o Tá Sendo.",
+   "aviso": "",
+   "titulo": "Quintas Nossas no Quintal do Fala Meu Povo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal do Fala Meu Povo",
+   "endereco": "Rua Frei Miguel, 479",
+   "bairro": "Realengo",
+   "regiao": "Zona Oeste",
+   "sinopse": "Roda de samba de quinta-feira no quintal do Fala Meu Povo, em Realengo.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/quintas-nossas-no-quintal-do-fala-meu-povo/3685060",
+   "trecho_fonte": "2027-01-14 17:00 até 2027-01-15 01:00 | Quintas Nossas no Quintal do Fala Meu Povo | Quintal do Fala Meu Povo, Rua Frei Miguel, 479 Realengo | organizador: Marcia Oliveira | [...] | a partir de R$ 18,99 || (Tá Sendo) Samba",
+   "id": "f-bdf3df5333",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -40796,6 +41172,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 39",
+   "preco_min": 39,
+   "preco_max": 39,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo.",
+   "aviso": "",
+   "titulo": "Marquinho Sathan no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Marquinho Sathan comanda a tarde de samba e pagode de sábado no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marquinho-sathan-2027-01-09",
+   "trecho_fonte": "2027-01-09 18:00 | Marquinho Sathan | Beco do Rato · Lapa | Samba, Pagode | a partir de R$ 39 | https://tasendo.com.br/rio-de-janeiro/festas/marquinho-sathan-2027-01-09 | endereço: Rua Joaquim Silva, 11 | organizador: Beco do Rato",
+   "id": "f-c9810a431e",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-02",
      "hora": "19:00"
     }
@@ -42297,6 +42707,40 @@
    "trecho_fonte": "2026-11-28 20:00 até 2026-11-28 20:00 | Festival Favela Rock II | Areninha Cultural Herbert Vianna - Maré, R. Evanildo Alves, s/nº  | organizador: Município de Rio de Janeiro - Areninha Cultural Herbert Vianna",
    "id": "f-d0415cf8cc",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10",
+   "preco_min": 10,
+   "preco_max": 10,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; endereço do bar repetido de ficha anterior.",
+   "aviso": "",
+   "titulo": "Pré-Réveillon do Blues e Rock: Mississippi Queen e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mississipi Delta Blues Bar RJ",
+   "endereco": "Rua Pedro Ernesto, 89",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "A banda Mississippi Queen e convidados fazem a festa de fim de ano de blues e rock no bar da Gamboa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-blues-e-rock-banda-mississippi-queen-convidados",
+   "trecho_fonte": "2026-12-30 21:00 | PRÉ-RÉVEILLON DO BLUES e ROCK - BANDA MISSISSIPPI QUEEN + CONVIDADOS | Mississipi Delta Blues Bar RJ · Gamboa | Rock, Jazz e Blues | a partir de R$ 10 | https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-blues-e-rock-banda-mississippi-queen-convidados",
+   "id": "f-d0515f19c1",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
@@ -44961,6 +45405,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24,
+   "preco_max": 24,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo; nome do lugar tirado do título.",
+   "aviso": "",
+   "titulo": "Délcio Luiz e convidados no Quintal da Mãe Fátima",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Mãe Fátima",
+   "endereco": "Estrada do Pontal, 3906",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Délcio Luiz recebe convidados numa tarde de samba e pagode no Recreio.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/delcio-luiz-convidados-no-quintal-da-mae-fatima",
+   "trecho_fonte": "2027-01-15 17:00 | Delcio luiz & Convidados no quintal da mãe Fátima | Estrada do Pontal, 3906 · Recreio dos Bandeirantes | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/delcio-luiz-convidados-no-quintal-da-mae-fatima | endereço: Estrada do Pontal, 3906 | organizador: Juliana Araujo | atrações: Délcio Luiz",
+   "id": "f-de2c06a6ca",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-11",
      "hora": "20:00"
     }
@@ -46557,6 +47035,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A listagem da Sympla não dá preço.",
+   "aviso": "",
+   "titulo": "Especial Bon Jovi com a banda Bom Jovi All Access",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Drunks Pub - Campo Grande",
+   "endereco": "Estrada Rio do A, 695",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Noite de tributo a Bon Jovi e ao hard rock, com a banda Bom Jovi All Access, no pub de Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/especial-bon-jovi-hard-rock-banda-bom-jovi-all-access/3679130",
+   "trecho_fonte": "2027-01-08 22:00 até 2027-01-09 02:00 | ESPECIAL BON JOVI + HARD ROCK BANDA BOM JOVI ALL ACCESS | DRUNKS PUB, Estrada Rio do A, 695 Campo Grande | organizador: FABRICIO MOTTA | https://www.sympla.com.br/evento/especial-bon-jovi-hard-rock-banda-bom-jovi-all-access/3679130",
+   "id": "f-e6a684c8ef",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "17:00"
     }
@@ -47726,6 +48238,40 @@
    "trecho_fonte": "2027-01-13 21:00 | Pagode do Meio - Caza lagoa - 13/01 | Caza Lagoa · Lagoa | Pagode | a partir de R$ 25 | https://tasendo.com.br/rio-de-janeiro/festas/pagode-do-meio-caza-lagoa-13-01 | endereço: Avenida Borges de Medeiros, 1518 | organizador: Caza Lagoa",
    "id": "f-eea3b989c8",
    "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "De R$ 70 a R$ 140 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A faixa do Bileto mistura meia e inteira. O título sugere homenagem a Clara Nunes, mas a fonte não diz.",
+   "aviso": "",
+   "titulo": "Eliane Faria: Clara, Canto de um Sabiá",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "A cantora Eliane Faria apresenta o show \"Clara, Canto de um Sabiá\" no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128733",
+   "trecho_fonte": "2027-01-09 20:30 até 2027-01-09 20:30 | Eliane Faria - show \"Clara, Canto de Um Sabiá\" | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | [...] | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-eed2c5a50a",
+   "entrou_em": "2026-12-28",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,

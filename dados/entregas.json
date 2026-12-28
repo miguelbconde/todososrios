@@ -1,19 +1,6 @@
 {
  "entregas": [
   {
-   "data": "2026-11-19",
-   "fichas": 178,
-   "origem": "migração da edição de 19/11"
-  },
-  {
-   "data": "2026-11-22",
-   "novas": 19,
-   "corrigidas": 0,
-   "recusadas": [],
-   "removidas": 0,
-   "nota": "Redação diária de 22/11: 19 fichas da Sympla (só pela listagem; páginas dos eventos bloqueadas), 25 fichas automáticas revistas sem vetos."
-  },
-  {
    "data": "2026-11-22",
    "novas": 0,
    "corrigidas": 0,
@@ -963,6 +950,22 @@
    "recusadas": [],
    "removidas": 0,
    "nota": "Redação de 25/12, revisão dos destaques: 1/1 preenchido (Terreiro de Crioulo no Renascença, Forró da Praça São Salvador, Festa RARO no Museu do Amanhã); 26 a 31/12 sem trocas; boas do mês sem trocas"
+  },
+  {
+   "data": "2026-12-28",
+   "novas": 16,
+   "corrigidas": 1,
+   "recusadas": [],
+   "removidas": 0,
+   "nota": "Redação de 28/12, lote 1: noite e rodas de 28/12 a 15/1 (Carioca da Gema, Beco do Rato, Sympla, Tá Sendo)"
+  },
+  {
+   "data": "2026-12-28",
+   "novas": 0,
+   "corrigidas": 17,
+   "recusadas": [],
+   "removidas": 0,
+   "nota": "Redação de 28/12, lote 1: noite e rodas de 28/12 a 15/1 (Carioca da Gema, Beco do Rato, Sympla, Tá Sendo)"
   }
  ]
 }
