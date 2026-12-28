@@ -2,14 +2,6 @@
  "entregas": [
   {
    "data": "2026-11-22",
-   "novas": 0,
-   "corrigidas": 0,
-   "recusadas": [],
-   "removidas": 0,
-   "nota": "Ajuste de A boa de 24/11 para cumprir a regra de 3 áreas."
-  },
-  {
-   "data": "2026-11-22",
    "novas": 2,
    "corrigidas": 0,
    "recusadas": [],
@@ -966,6 +958,14 @@
    "recusadas": [],
    "removidas": 0,
    "nota": "Redação de 28/12, lote 2: 17 fichas de 12/1 a 26/2 (Areninha Carlos Zéfiro, Centro da Música Carioca, Bileto, CCBB) e datas novas em 19 fichas (Beco do Rato, Bar da Lapa, forrós, Baile Charme, Rock 80 adiado)"
+  },
+  {
+   "data": "2026-12-28",
+   "novas": 0,
+   "corrigidas": 0,
+   "recusadas": [],
+   "removidas": 0,
+   "nota": "Redação de 28/12, revisão dos destaques: 2, 3 e 4/1 preenchidos; 29/12 a 1/1 sem trocas; boas do mês: sai Ivan Lins (hoje), entra Nando Reis no Morro da Urca (16/1)"
   }
  ]
 }

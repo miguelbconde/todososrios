@@ -652,16 +652,54 @@
     "id": "f-b72825cc62",
     "porque": "A primeira grande pista do ano, no Museu do Amanhã, com a noite inteira de música eletrônica."
    }
+  ],
+  "2027-01-02": [
+   {
+    "id": "f-ee9fdd6c71",
+    "porque": "Ivete Sangalo e o Babado Novo juntos numa noite de axé à beira da Baía."
+   },
+   {
+    "id": "f-eb9e2e57c0",
+    "porque": "A primeira edição do ano da festa leva pagode e pop para a Praça Tiradentes."
+   },
+   {
+    "id": "f-ea98e2a46e",
+    "porque": "Feijoada e samba na quadra da Portela, em Oswaldo Cruz, a preço de bairro."
+   }
+  ],
+  "2027-01-03": [
+   {
+    "id": "f-9336500e32",
+    "porque": "Arlindinho revisita o repertório do pai, Arlindo Cruz, num domingo na Lagoa."
+   },
+   {
+    "id": "f-5e0f7cddba",
+    "porque": "Roda de samba LGBTQIAPN+ de entrada grátis em Piedade."
+   },
+   {
+    "id": "f-ff2363c326",
+    "porque": "O encerramento do Festival de Verão do Rio, com Mochakk ao pôr do sol no Museu do Amanhã."
+   }
+  ],
+  "2027-01-04": [
+   {
+    "id": "f-1c303ddcaa",
+    "porque": "O primeiro Samba do Trabalhador do ano, com Moacyr Luz, no Renascença."
+   },
+   {
+    "id": "f-0f4cb1cf21",
+    "porque": "Samba e pagode de graça numa segunda-feira em Bento Ribeiro."
+   },
+   {
+    "id": "f-5fa054c855",
+    "porque": "Forró de entrada franca para dançar na segunda-feira, no Centro."
+   }
   ]
  },
  "mes": [
   {
    "id": "f-a5ca51917a",
    "porque": "Paulinho da Viola no Vivo Rio em janeiro: ingresso disputado, vale garantir já."
-  },
-  {
-   "id": "f-bf9ffe8670",
-   "porque": "Ivan Lins aos 80 anos num teatro de 417 lugares e ingresso a R$ 40: deve esgotar."
   },
   {
    "id": "f-162e3eb0a9",
@@ -686,6 +724,10 @@
   {
    "id": "f-ddf1bb86cb",
    "porque": "System of a Down e Faith No More juntos no Maracanã, em data única no Rio: procura alta."
+  },
+  {
+   "id": "f-9157f9c472",
+   "porque": "Nando Reis no Morro da Urca, palco ao ar livre de lotação limitada: vale garantir o ingresso."
   }
  ]
 }
