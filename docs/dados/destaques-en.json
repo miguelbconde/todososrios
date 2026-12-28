@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T10:59-03:00",
+ "atualizado_em": "2026-12-28T11:33-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -223,7 +223,7 @@
    "titulo": "Feijoada da Família Portelense",
    "local": "Quadra da Portela",
    "bairro": "Oswaldo Cruz",
-   "porque": "Low-priced, in Oswaldo Cruz.",
+   "porque": "Feijoada and samba at Portela's court, in Oswaldo Cruz, at neighborhood prices.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -234,32 +234,32 @@
   },
   {
    "data": "2027-01-02",
-   "hora": "16:00",
-   "titulo": "Abram Alas! Mangueira, Mocidade e puxadores do samba",
-   "local": "Quintal da Lapa",
-   "bairro": "Lapa",
-   "porque": "Low-priced, in Lapa.",
+   "hora": "19:00",
+   "titulo": "Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo",
+   "local": "Museu do Amanhã",
+   "bairro": "Centro",
+   "porque": "Ivete Sangalo and Babado Novo together for a night of axé by the bay.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-123c0d86df&dia=2027-01-02"
+   "pagina": "https://todososrios.com.br/en/#evento=f-ee9fdd6c71&dia=2027-01-02"
   },
   {
    "data": "2027-01-02",
-   "hora": "19:30",
-   "titulo": "Deixa Clarear, musical sobre Clara Nunes",
-   "local": "Teatro Rival Petrobras",
-   "bairro": "Cinelândia",
-   "porque": "In Cinelândia.",
+   "hora": "19:00",
+   "titulo": "Se Essa Rua Fosse Pop na Praça Tiradentes",
+   "local": "Praça Tiradentes",
+   "bairro": "Centro",
+   "porque": "The party's first edition of the year brings pagode and pop to Praça Tiradentes.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música",
-    "Teatro"
+    "Festas & Feiras"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-a9adb52cda&dia=2027-01-02"
+   "pagina": "https://todososrios.com.br/en/#evento=f-eb9e2e57c0&dia=2027-01-02"
   },
   {
    "data": "2027-01-03",
@@ -267,7 +267,7 @@
    "titulo": "Então Tah! – Roda de Samba LGBTQIAPN+",
    "local": "Av. Dom Hélder Câmara, 7775",
    "bairro": "Piedade",
-   "porque": "Free, in Piedade.",
+   "porque": "A free LGBTQIAPN+ samba circle in Piedade.",
    "gratis": true,
    "na_rua": false,
    "areas": [
@@ -278,24 +278,10 @@
   {
    "data": "2027-01-03",
    "hora": "16:00",
-   "titulo": "Renan Oliveira no Quintal",
-   "local": "Quintal da Clementina",
-   "bairro": "Centro",
-   "porque": "Low-priced, in Centro.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-0bfd11d9c6&dia=2027-01-03"
-  },
-  {
-   "data": "2027-01-03",
-   "hora": "16:00",
    "titulo": "Festival de Verão do Rio: Sound of Sunset, com Mochakk",
    "local": "Museu do Amanhã",
    "bairro": "Centro",
-   "porque": "In Centro.",
+   "porque": "The closing of the Festival de Verão do Rio, with Mochakk at sunset at Museu do Amanhã.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -305,12 +291,26 @@
    "pagina": "https://todososrios.com.br/en/#evento=f-ff2363c326&dia=2027-01-03"
   },
   {
+   "data": "2027-01-03",
+   "hora": "18:00",
+   "titulo": "Arlindinho canta Arlindo",
+   "local": "Parque Bar",
+   "bairro": "Lagoa",
+   "porque": "Arlindinho revisits the songbook of his father, Arlindo Cruz, on a Sunday at Lagoa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-9336500e32&dia=2027-01-03"
+  },
+  {
    "data": "2027-01-04",
    "hora": "15:00",
    "titulo": "Resenha Pagode e Chinelo",
    "local": "Clube 4 Linhas",
    "bairro": "Bento Ribeiro",
-   "porque": "Free, in Bento Ribeiro.",
+   "porque": "Free samba and pagode on a Monday in Bento Ribeiro.",
    "gratis": true,
    "na_rua": false,
    "areas": [
@@ -320,31 +320,31 @@
   },
   {
    "data": "2027-01-04",
+   "hora": "16:30",
+   "titulo": "Samba do Trabalhador com Moacyr Luz",
+   "local": "Renascença Clube",
+   "bairro": "Andaraí",
+   "porque": "The year's first Samba do Trabalhador, with Moacyr Luz, at Renascença.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-1c303ddcaa&dia=2027-01-04"
+  },
+  {
+   "data": "2027-01-04",
    "hora": "19:00",
    "titulo": "Forró no Hops Rio",
    "local": "Hops Rio",
    "bairro": "Centro",
-   "porque": "Free, in Centro.",
+   "porque": "Free forró to dance to on a Monday, downtown.",
    "gratis": true,
    "na_rua": false,
    "areas": [
     "Música"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-5fa054c855&dia=2027-01-04"
-  },
-  {
-   "data": "2027-01-04",
-   "hora": "19:00",
-   "titulo": "Sambogira na Casa Savana com Tião Casemiro",
-   "local": "Casa Savana",
-   "bairro": "Centro",
-   "porque": "Low-priced, in Centro.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-7738e3c2ff&dia=2027-01-04"
   },
   {
    "data": "2027-01-05",

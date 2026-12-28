@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-27 11:43 UTC",
- "segundos": 214,
+ "feito_em": "2026-12-28 14:03 UTC",
+ "segundos": 191,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30386,
+   "caracteres": 30356,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -166,11 +166,11 @@
    ],
    "degraus": [
     "feed (20 itens)",
-    "venda oficial (21 páginas)",
-    "dados estruturados (21 eventos)",
-    "texto de 23 página(s)"
+    "venda oficial (20 páginas)",
+    "dados estruturados (20 eventos)",
+    "texto de 22 página(s)"
    ],
-   "caracteres": 54108,
+   "caracteres": 52120,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -182,7 +182,6 @@
     "https://zig.tickets/evento/samba-de-lei-1712",
     "https://zig.tickets/evento/samba-djorge-1610",
     "https://zig.tickets/evento/rennan-ribeiro-1512",
-    "https://zig.tickets/evento/leonardo-bessa-2712",
     "https://zig.tickets/evento/rixxa-2812",
     "https://zig.tickets/evento/pedro-menezes-2912",
     "https://zig.tickets/evento/flavia-saolli-3012",
@@ -197,7 +196,7 @@
     "https://zig.tickets/evento/samba-djorge-11012027",
     "https://zig.tickets/evento/pedro-alvorada-12012027"
    ],
-   "mencoes_de_data": 409,
+   "mencoes_de_data": 395,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -232,9 +231,9 @@
     "Centro"
    ],
    "degraus": [
-    "texto de 16 página(s)"
+    "texto de 17 página(s)"
    ],
-   "caracteres": 55324,
+   "caracteres": 57730,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -242,6 +241,7 @@
     "https://ccbb.com.br/rio-de-janeiro/programacao/meme-no-brsil-da-memeficacao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/palavras-em-cena-o-cinema-que-veio-dos-livros/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+    "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/um-atlas-de-lembrancas/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/",
     "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
@@ -254,7 +254,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 212,
+   "mencoes_de_data": 229,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -367,7 +367,7 @@
     "feed (10 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 41572,
+   "caracteres": 41404,
    "url_final": "https://www.abi.org.br/",
    "paginas": [
     "https://www.abi.org.br/",
@@ -501,7 +501,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28025,
+   "caracteres": 27999,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -519,7 +519,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 186,
+   "mencoes_de_data": 184,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -819,9 +819,28 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [],
-   "caracteres": 0,
-   "situacao": "recusou a visita (código 403)"
+   "degraus": [
+    "texto de 12 página(s)"
+   ],
+   "caracteres": 87638,
+   "url_final": "https://www.anitaschwartz.com.br/",
+   "paginas": [
+    "https://www.anitaschwartz.com.br/",
+    "https://www.anitaschwartz.com.br/exposicoes/",
+    "https://www.anitaschwartz.com.br/exposicoes/nuas-e-vestidas-de-cristina-salgado/",
+    "https://www.anitaschwartz.com.br/2026/10/save-the-date-quintal-de-rosana-palazyan/",
+    "https://www.anitaschwartz.com.br/2026/08/save-the-date-nuas-e-vestidas-de-cristina-saldago/",
+    "https://www.anitaschwartz.com.br/2026/04/luciano-figueiredo-inaugura-a-individual-por-toda-parte-escreverei-o-teu-nome/",
+    "https://www.anitaschwartz.com.br/2026/04/michelle-rosset-participa-da-exposicao-coletiva-espacotempo/",
+    "https://www.anitaschwartz.com.br/2026/04/veludo-exposicao-coletiva-abre-dia-14-04-2026-com-curadoria-de-ulisses-carrilho/",
+    "https://www.anitaschwartz.com.br/2026/03/cristina-salgado-inaugura-instalacao-no-octogono-da-pinacote-da-sao-paulo/",
+    "https://www.anitaschwartz.com.br/2026/02/marjo-mizumoto-inaugura-aonde-eu-queria-estar/",
+    "https://www.anitaschwartz.com.br/2025/11/apresentando-abertura-da-exposicao-gas-25-26/",
+    "https://www.anitaschwartz.com.br/2025/11/visita-guiada-com-pedro-valera/"
+   ],
+   "mencoes_de_data": 384,
+   "situacao": "coletada",
+   "arquivo": "F065.txt"
   },
   {
    "ids": [
@@ -867,12 +886,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 1671,
+   "caracteres": 1461,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 28,
+   "mencoes_de_data": 22,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -1008,23 +1027,23 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 52891,
+   "caracteres": 51011,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/643?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/642?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/641?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/640?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/638?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/635?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR"
    ],
-   "mencoes_de_data": 680,
+   "mencoes_de_data": 678,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1239,7 +1258,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 37651,
+   "caracteres": 37215,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1257,7 +1276,7 @@
     "https://grupoestacao.com.br/filme/duna-parte-3/",
     "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/"
    ],
-   "mencoes_de_data": 161,
+   "mencoes_de_data": 140,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1271,11 +1290,11 @@
     "Zona Sul"
    ],
    "degraus": [
-    "feed (1 itens)",
+    "feed (2 itens)",
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 68947,
+   "caracteres": 69242,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1683,7 +1702,7 @@
     "dados estruturados (18 eventos)",
     "texto de 10 página(s)"
    ],
-   "caracteres": 33465,
+   "caracteres": 32491,
    "url_final": "https://teatrodasartes.com.br",
    "paginas": [
     "https://teatrodasartes.com.br",
@@ -1763,7 +1782,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 31868,
+   "caracteres": 31863,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1806,15 +1825,14 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "venda oficial (16 páginas)",
-    "texto de 18 página(s)"
+    "venda oficial (15 páginas)",
+    "texto de 17 página(s)"
    ],
-   "caracteres": 103921,
+   "caracteres": 97860,
    "url_final": "https://espacohall.com.br",
    "paginas": [
     "https://espacohall.com.br",
     "https://espacohall.com.br/agenda/",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/fabinho-thiago-soares-e-renan-oliveira-17268",
     "https://uhuu.com/evento/rj/rio-de-janeiro/vitinho-revelacao-e-davi-quaresma-17324",
     "https://uhuu.com/evento/rj/rio-de-janeiro/pablo-17118",
     "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297",
@@ -1831,7 +1849,7 @@
     "https://uhuu.com/evento/rj/rio-de-janeiro/jorge-vercillo-17285",
     "https://uhuu.com/evento/rj/rio-de-janeiro/raphael-ganhem-17023"
    ],
-   "mencoes_de_data": 233,
+   "mencoes_de_data": 220,
    "situacao": "coletada",
    "arquivo": "F133.txt"
   },
@@ -1870,10 +1888,11 @@
     "Zona Sudoeste"
    ],
    "degraus": [
+    "feed (1 itens)",
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 15175,
+   "caracteres": 16034,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -2164,7 +2183,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 34150,
+   "caracteres": 34138,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2218,7 +2237,7 @@
    ],
    "degraus": [],
    "caracteres": 0,
-   "situacao": "não respondeu: URLError: <urlopen error [Errno -2] Name or service not known>"
+   "situacao": "não respondeu: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "ids": [
@@ -2390,13 +2409,13 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 2437,
+   "caracteres": 225,
    "url_final": "https://www.galeriamovimento.com.br/exposicoes",
    "paginas": [
     "https://www.galeriamovimento.com.br/exposicoes"
    ],
-   "mencoes_de_data": 4,
-   "situacao": "coletada",
+   "mencoes_de_data": 0,
+   "situacao": "coletada, mas sem datas à vista (a programação pode ser carregada depois)",
    "arquivo": "F280.txt"
   },
   {
@@ -2438,7 +2457,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5273,
+   "caracteres": 5282,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2461,7 +2480,7 @@
     "feed (20 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 19674,
+   "caracteres": 18254,
    "url_final": "https://www.arturfidalgo.com.br/",
    "paginas": [
     "https://www.arturfidalgo.com.br/",
@@ -2470,7 +2489,7 @@
     "https://www.arturfidalgo.com.br/blog/categories/feiras",
     "https://www.arturfidalgo.com.br/post/o-engano-do-olhar"
    ],
-   "mencoes_de_data": 78,
+   "mencoes_de_data": 42,
    "situacao": "coletada",
    "arquivo": "F286.txt"
   },
@@ -2487,13 +2506,13 @@
     "venda oficial (1 páginas)",
     "texto de 2 página(s)"
    ],
-   "caracteres": 11478,
+   "caracteres": 11401,
    "url_final": "https://bravaarenajockey.com.br",
    "paginas": [
     "https://bravaarenajockey.com.br",
     "https://www.ingresse.com/reveillon-tropical/"
    ],
-   "mencoes_de_data": 7,
+   "mencoes_de_data": 6,
    "situacao": "coletada",
    "arquivo": "F291.txt"
   },

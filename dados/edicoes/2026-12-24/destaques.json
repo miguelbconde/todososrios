@@ -73,53 +73,44 @@
   ],
   "2027-01-02": [
    {
-    "id": "f-a9adb52cda",
-    "porque": "Em Cinelândia.",
-    "automatico": true
+    "id": "f-ee9fdd6c71",
+    "porque": "Ivete Sangalo e o Babado Novo juntos numa noite de axé à beira da Baía."
+   },
+   {
+    "id": "f-eb9e2e57c0",
+    "porque": "A primeira edição do ano da festa leva pagode e pop para a Praça Tiradentes."
    },
    {
     "id": "f-ea98e2a46e",
-    "porque": "A preço popular, em Oswaldo Cruz.",
-    "automatico": true
-   },
-   {
-    "id": "f-123c0d86df",
-    "porque": "A preço popular, em Lapa.",
-    "automatico": true
+    "porque": "Feijoada e samba na quadra da Portela, em Oswaldo Cruz, a preço de bairro."
    }
   ],
   "2027-01-03": [
    {
-    "id": "f-0bfd11d9c6",
-    "porque": "A preço popular, em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-ff2363c326",
-    "porque": "Em Centro.",
-    "automatico": true
+    "id": "f-9336500e32",
+    "porque": "Arlindinho revisita o repertório do pai, Arlindo Cruz, num domingo na Lagoa."
    },
    {
     "id": "f-5e0f7cddba",
-    "porque": "De graça, em Piedade.",
-    "automatico": true
+    "porque": "Roda de samba LGBTQIAPN+ de entrada grátis em Piedade."
+   },
+   {
+    "id": "f-ff2363c326",
+    "porque": "O encerramento do Festival de Verão do Rio, com Mochakk ao pôr do sol no Museu do Amanhã."
    }
   ],
   "2027-01-04": [
    {
+    "id": "f-1c303ddcaa",
+    "porque": "O primeiro Samba do Trabalhador do ano, com Moacyr Luz, no Renascença."
+   },
+   {
     "id": "f-0f4cb1cf21",
-    "porque": "De graça, em Bento Ribeiro.",
-    "automatico": true
+    "porque": "Samba e pagode de graça numa segunda-feira em Bento Ribeiro."
    },
    {
     "id": "f-5fa054c855",
-    "porque": "De graça, em Centro.",
-    "automatico": true
-   },
-   {
-    "id": "f-7738e3c2ff",
-    "porque": "A preço popular, em Centro.",
-    "automatico": true
+    "porque": "Forró de entrada franca para dançar na segunda-feira, no Centro."
    }
   ],
   "2027-01-05": [
@@ -716,10 +707,6 @@
    "porque": "Paulinho da Viola no Vivo Rio em janeiro: ingresso disputado, vale garantir já."
   },
   {
-   "id": "f-bf9ffe8670",
-   "porque": "Ivan Lins aos 80 anos num teatro de 417 lugares e ingresso a R$ 40: deve esgotar."
-  },
-  {
    "id": "f-162e3eb0a9",
    "porque": "Baco Exu do Blues em noite única na Lapa, com show novo que passa por toda a carreira: costuma lotar."
   },
@@ -742,12 +729,13 @@
   {
    "id": "f-ddf1bb86cb",
    "porque": "System of a Down e Faith No More juntos no Maracanã, em data única no Rio: procura alta."
+  },
+  {
+   "id": "f-9157f9c472",
+   "porque": "Nando Reis no Morro da Urca, palco ao ar livre de lotação limitada: vale garantir o ingresso."
   }
  ],
  "automaticos": [
-  "2027-01-02",
-  "2027-01-03",
-  "2027-01-04",
   "2027-01-05",
   "2027-01-06",
   "2027-01-07",

@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 26 de fevereiro de 2027
 
-- Eventos e exposições: **758** (693 eventos com 3270 sessões; 65 em cartaz)
-- Grátis: **105** · preço popular (até R$ 40): **159**
-- Conferidos sem ressalva: **755** · a confirmar: **3**
+- Eventos e exposições: **751** (686 eventos com 3120 sessões; 65 em cartaz)
+- Grátis: **105** · preço popular (até R$ 40): **191**
+- Conferidos sem ressalva: **748** · a confirmar: **3**
 
 ## Distribuição por região
 
 - Centro: 256
-- Zona Sul: 243
+- Zona Sul: 241
 - Zona Sudoeste: 103
-- Zona Norte: 107
-- Zona Oeste: 49
+- Zona Norte: 103
+- Zona Oeste: 48
 
 ## Conferente independente (IA)
 
@@ -261,9 +261,9 @@
 - **30/12**: Festival de Verão do Rio: Alok – Rave the World; O Xaxadinho no Severyna; Samba do Velho Preto
 - **31/12**: João Gomes; Réveillon com Samba da Constituição; Réveillon com o Baile Charme do Guto DJ
 - **01/01**: Abrindo Caminhos: Terreiro de Crioulo no Renascença; Forró da Praça; Festival de Verão do Rio: Festa RARO
-- **02/01**: Deixa Clarear, musical sobre Clara Nunes; Feijoada da Família Portelense; Abram Alas! Mangueira, Mocidade e puxadores do samba
-- **03/01**: Renan Oliveira no Quintal; Festival de Verão do Rio: Sound of Sunset, com Mochakk; Então Tah! – Roda de Samba LGBTQIAPN+
-- **04/01**: Resenha Pagode e Chinelo; Forró no Hops Rio; Sambogira na Casa Savana com Tião Casemiro
+- **02/01**: Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo; Se Essa Rua Fosse Pop na Praça Tiradentes; Feijoada da Família Portelense
+- **03/01**: Arlindinho canta Arlindo; Então Tah! – Roda de Samba LGBTQIAPN+; Festival de Verão do Rio: Sound of Sunset, com Mochakk
+- **04/01**: Samba do Trabalhador com Moacyr Luz; Resenha Pagode e Chinelo; Forró no Hops Rio
 - **05/01**: Fernando Jovem com Samba Trombonado; Mar de Choro; Fabinho Carioca no Bar da Lapa
 - **06/01**: Revelação no Bar da Lapa; Kramer vs. Kramer; Aurora – O Despertar da Mulher Exausta
 - **07/01**: Unidos da Tijuca: festa de 95 anos; Plenty – O Mundo de uma Mulher; Quintas Autorais: Diogo Mirandela apresenta Animal Político
@@ -769,7 +769,6 @@ Regras de curadoria:
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Shrek (25º Aniversário)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -838,10 +837,6 @@ Regras de curadoria:
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -939,7 +934,6 @@ Regras de curadoria:
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -986,7 +980,6 @@ Regras de curadoria:
 - **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **BTS World Tour 'Arirang' In Jakarta: Live Viewing** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
