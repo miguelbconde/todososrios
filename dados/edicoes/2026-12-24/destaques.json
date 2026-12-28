@@ -100,8 +100,8 @@
     "automatico": true
    },
    {
-    "id": "f-6b1992b7f0",
-    "porque": "A preço popular, em Andaraí.",
+    "id": "f-5e0f7cddba",
+    "porque": "De graça, em Piedade.",
     "automatico": true
    }
   ],
@@ -243,7 +243,7 @@
   ],
   "2027-01-12": [
    {
-    "id": "f-62135ee059",
+    "id": "f-1bdbe55dd9",
     "porque": "A preço popular, em Lapa.",
     "automatico": true
    },
@@ -316,8 +316,8 @@
     "automatico": true
    },
    {
-    "id": "f-6e70904959",
-    "porque": "De graça, em Cidade Nova.",
+    "id": "f-46785edcd0",
+    "porque": "Em Madureira.",
     "automatico": true
    },
    {
@@ -357,8 +357,8 @@
   ],
   "2027-01-19": [
    {
-    "id": "f-79685af7b6",
-    "porque": "De graça, em Flamengo.",
+    "id": "f-62135ee059",
+    "porque": "A preço popular, em Lapa.",
     "automatico": true
    },
    {
@@ -367,8 +367,8 @@
     "automatico": true
    },
    {
-    "id": "f-8f0838eb43",
-    "porque": "Em Barra da Tijuca.",
+    "id": "f-e2e2b1b2f3",
+    "porque": "A preço popular, em Mangueira.",
     "automatico": true
    }
   ],
@@ -668,13 +668,44 @@
   ],
   "2027-02-20": [
    {
-    "id": "f-d055ca3382",
-    "porque": "Em Glória.",
+    "id": "f-be4e738cb2",
+    "porque": "Em Copacabana.",
     "automatico": true
    },
    {
     "id": "f-7f77f011ea",
     "porque": "A preço popular, em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-d055ca3382",
+    "porque": "Em Glória.",
+    "automatico": true
+   }
+  ],
+  "2027-02-24": [
+   {
+    "id": "f-d7ab5d4cc6",
+    "porque": "De graça, em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-e97f81482d",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
+  ],
+  "2027-02-25": [
+   {
+    "id": "f-307f4e0961",
+    "porque": "Em Cinelândia.",
+    "automatico": true
+   }
+  ],
+  "2027-02-26": [
+   {
+    "id": "f-f65ddfb6f8",
+    "porque": "Em Tijuca.",
     "automatico": true
    }
   ]
@@ -754,6 +785,9 @@
   "2027-02-15",
   "2027-02-16",
   "2027-02-17",
-  "2027-02-20"
+  "2027-02-20",
+  "2027-02-24",
+  "2027-02-25",
+  "2027-02-26"
  ]
 }
