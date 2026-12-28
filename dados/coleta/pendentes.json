@@ -37,12 +37,6 @@
    "motivo": "a fonte não dá dias nem horários"
   },
   {
-   "fonte": "F013",
-   "titulo": "MIS Copacabana: Samba du Black (27/12)",
-   "data": "2026-12-27",
-   "motivo": "horário a definir na fonte"
-  },
-  {
    "fonte": "FPLAT_fever",
    "titulo": "Edgar Allan Poe Speakeasy, Solar de Botafogo, 9 e 16/1",
    "data": "2027-01-09",
@@ -68,18 +62,6 @@
   },
   {
    "fonte": "F066",
-   "titulo": "Modos de (co)existir, de Mariana Fogaça (Gaby Indio Arte Contemporânea, São Conrado)",
-   "data": "2026-12-17",
-   "motivo": "Em cartaz no Rio, fora da base; fora da lista deste lote, não redigida."
-  },
-  {
-   "fonte": "F066",
-   "titulo": "Novos barrocos, coletiva (Flexa, Leblon)",
-   "data": "2026-12-19",
-   "motivo": "Em cartaz no Rio, fora da base; fora da lista deste lote, não redigida."
-  },
-  {
-   "fonte": "F066",
    "titulo": "Projeto Maravilha: Anna Bella Geiger (Parque Bondinho Pão de Açúcar, Urca)",
    "data": "2027-01-14",
    "motivo": "Abre em 14/01, fora da base; fora da lista deste lote, não redigida."
@@ -89,18 +71,6 @@
    "titulo": "Samba e Pagode Festival",
    "data": "2027-01-20",
    "motivo": "Quadra da Mocidade; página sem hora, sem atrações e sem endereço."
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Concerto – Playlist de Natal (Colégio Pedro II, Realengo)",
-   "data": "2026-12-19",
-   "motivo": "Concerto num colégio, organizador cia. fino da musica: pode ser apresentação de alunos."
-  },
-  {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "Xuxa – O Último Voo da Nave no Maracanã (data extra)",
-   "data": "2026-12-20",
-   "motivo": "Riotur cita 20/12/2026 e 13/11/2027 sem deixar claro qual é a data extra; venda pela Eventim, que não lemos."
   },
   {
    "fonte": "FAGENDA_riotur",
@@ -119,12 +89,6 @@
    "titulo": "Edgar Allan Poe Speakeasy (Solar de Botafogo)",
    "data": "2027-01-09",
    "motivo": "Fever confirma datas e horas (9 e 16/1), mas a página continua sem texto; formato e inteira não conferidos (já estava em pendentes)"
-  },
-  {
-   "fonte": "FAGENDA_riotur",
-   "titulo": "Noites de Verão: Nando Reis e Uns e Outros",
-   "data": "2027-01-16",
-   "motivo": "a data só aparece nas datas citadas da Riotur; confirmar"
   },
   {
    "fonte": "FAGENDA_riotur",
@@ -157,18 +121,6 @@
    "motivo": "a ArtRio não dá o ano; pode já ter acabado"
   },
   {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Teatros comerciais com título sem descrição: Pepperband e Times (Brigitte Blair), Fantasy – Uma Viagem Musical (Clara Nunes), Filho da Mãe (Miguel Falabella)",
-   "data": "2026-12-18",
-   "motivo": "não dá para saber o gênero nem o público pelo título"
-  },
-  {
-   "fonte": "F016",
-   "titulo": "Carioca da Gema: Dani Coimbra (18/12) e Andrezão do Cacique (19/12)",
-   "data": "2026-12-18",
-   "motivo": "a fonte não dá a hora"
-  },
-  {
    "fonte": "FAGENDA_riotur",
    "titulo": "Rio Réveillon 2027: palcos de Copacabana, Leme, Flamengo, Ilha e Madureira; Circuito de Natal nos parques",
    "data": "2026-12-31",
@@ -191,18 +143,6 @@
    "titulo": "Lance de Escola: De Volta às Aulas (Vivo Rio, 17/1)",
    "data": "2027-01-17",
    "motivo": "a fonte não diz que tipo de espetáculo é"
-  },
-  {
-   "fonte": "F016",
-   "titulo": "Carioca da Gema: Pré-Réveillon do J.P. Silva (26/12), Leonardo Bessa (27/12), Rixxa (28/12), Pedro Menezes (29/12)",
-   "data": "2026-12-26",
-   "motivo": "a listagem não dá a hora"
-  },
-  {
-   "fonte": "F044",
-   "titulo": "MHN: Dia da Pessoa Museóloga (18/12, 15h)",
-   "data": "2026-12-18",
-   "motivo": "texto cortado; parece encontro de profissionais, conferir se é aberto ao público"
   },
   {
    "fonte": "Diário do Rio (10/12/2026)",
@@ -247,30 +187,6 @@
    "motivo": "venda no Bileto sem local nem dias"
   },
   {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Batucada veste branco: Na Ordem do Xirê (Praça Rangel, 27/12)",
-   "data": "2026-12-27",
-   "motivo": "falta o bairro do lugar"
-  },
-  {
-   "fonte": "F092",
-   "titulo": "IMS: sessões de cinema (Filhas da Noite, Retratos da Várzea etc.)",
-   "data": "2026-12-23",
-   "motivo": "a lista do site não diz se as sessões são no IMS Rio ou no de São Paulo"
-  },
-  {
-   "fonte": "F019",
-   "titulo": "CCBB Rio: páginas de programação novas (Palavras em Cena, Magic Meryl, Música no Museu, PT-BR Mostra de Teatro Brasil, Resenha Baile Black Bom)",
-   "data": "2026-12-17",
-   "motivo": "não deu tempo de conferir se já estão na base"
-  },
-  {
-   "fonte": "F092",
-   "titulo": "IMS Rio: sessões de cinema de 27 e 29/12 (Os demônios, Tudo pode ser visto)",
-   "data": "2026-12-27",
-   "motivo": "calendário sem sinopse; confirmar se a casa entra na agenda de cinema"
-  },
-  {
    "fonte": "F116",
    "titulo": "Clô pra Sempre (Teatro das Artes), 2 a 30/1, 17h",
    "data": "2027-01-02",
@@ -284,45 +200,9 @@
   },
   {
    "fonte": "FPLAT_sympla",
-   "titulo": "Jane Duboc e Felipe Reis (Rua Mariz e Barros, 685, Tijuca)",
-   "data": "2026-12-18",
-   "motivo": "temporada sem dias e sem nome do espaço; conferir na página"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Morcego do Nordeste, a Origem de Satã (Fundição Progresso, mezanino), até 23/12",
-   "data": "2026-12-18",
-   "motivo": "sem descrição; não se sabe se é peça"
-  },
-  {
-   "fonte": "Shotgun",
-   "titulo": "Leitura da Shotgun (21/12 em diante)",
-   "data": "2026-12-21",
-   "motivo": "leitura de páginas recusada nesta rodada (pedido de permissão sem resposta)"
-  },
-  {
-   "fonte": "CidadeCULT",
-   "titulo": "Leitura do feed do CidadeCULT",
-   "data": "2026-12-21",
-   "motivo": "leitura de páginas recusada nesta rodada (pedido de permissão sem resposta)"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Bileto sem local: Memórias do Samba com Teresa Cristina e Velha Guarda da Mangueira (21/12), Canto de Rainha (27/1), Rhana Abreu – Tributo a Cássia Eller (13/1), Darwin Del Fabro (18/2), As Coisas que me Tiram o Sono (12/1 a 23/2)",
-   "data": "2026-12-21",
-   "motivo": "local não lido na ronda (leitura do Bileto falhou)"
-  },
-  {
-   "fonte": "FPLAT_sympla",
    "titulo": "Rio Scenarium: Samba & Feijoada com Priscila Gouvêa (23/1) e shows de 2, 6, 7, 8 e 9/1 (Sarah Sih, Grupo Arruda, Enzo Belmonte, Diana Rose, Raoni e Dandara)",
    "data": "2027-01-02",
    "motivo": "a fonte não dá a hora real (23h59 é hora padrão)"
-  },
-  {
-   "fonte": "FAGENDA_tasendo",
-   "titulo": "Encontro de Rodas na Roda Gigante Yup Star (26/12) e Mel Veste Branco no Beco da Cultura (27/12)",
-   "data": "2026-12-26",
-   "motivo": "falta endereço (Yup Star) ou gênero (Mel)"
   },
   {
    "fonte": "FPLAT_bilheteriadigital",
@@ -343,46 +223,10 @@
    "motivo": "a lista do site não diz se as sessões são no IMS Rio ou no de São Paulo"
   },
   {
-   "fonte": "FAGENDA_tasendo",
-   "titulo": "Demais linhas novas do Tá Sendo (cerca de 100, quase todas festas de boate, open bar ou com preço/hora duvidosos)",
-   "data": "2026-12-21",
-   "motivo": "triadas e deixadas de fora nesta rodada"
-  },
-  {
    "fonte": "FPLAT_sympla",
    "titulo": "Temporadas de teatro e infantil do Bileto sem hora (Poeira, Vanucci, Fashion Mall, Miguel Falabella, Ziembinski, Café Pequeno, Clara Nunes, Sérgio Porto, Firjan SESI e outras, cerca de 50)",
    "data": "2027-01-07",
    "motivo": "a listagem só dá o período, sem hora nem dias"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Shows de data única do Bileto de 13/1 a 20/2 ainda não redigidos (Brigitte Blair, Manouche, Rival, Fashion Mall, Teatro PRIO e outros)",
-   "data": "2027-01-13",
-   "motivo": "não deu tempo"
-  },
-  {
-   "fonte": "FAGENDA_tasendo",
-   "titulo": "Rodas e shows do Tá Sendo de 2 a 12/1 ainda não redigidos",
-   "data": "2027-01-02",
-   "motivo": "não deu tempo"
-  },
-  {
-   "fonte": "Shotgun",
-   "titulo": "Leitura da Shotgun (lista do Rio)",
-   "data": "2026-12-26",
-   "motivo": "não deu tempo nesta rodada"
-  },
-  {
-   "fonte": "CidadeCULT",
-   "titulo": "Leitura do feed Agenda Rio do CidadeCULT",
-   "data": "2026-12-26",
-   "motivo": "não deu tempo nesta rodada"
-  },
-  {
-   "fonte": "MANCHETES",
-   "titulo": "65 manchetes novas dos sites das casas",
-   "data": "2026-12-26",
-   "motivo": "não deu tempo"
   },
   {
    "fonte": "FPLAT_sympla",
@@ -395,12 +239,6 @@
    "titulo": "Sessões do IMS Rio de 3 a 7/1",
    "data": "2027-01-03",
    "motivo": "não deu tempo"
-  },
-  {
-   "fonte": "FPLAT_sympla",
-   "titulo": "Papai Noel Sumiu?! (Teatro Miguel Falabella), 26 e 27/12",
-   "data": "2026-12-26",
-   "motivo": "a fonte não dá a hora"
   },
   {
    "fonte": "FPLAT_sympla",
@@ -433,18 +271,6 @@
    "motivo": "o calendário não diz se é o IMS Rio ou o IMS Paulista"
   },
   {
-   "fonte": "Shotgun",
-   "titulo": "Leitura da Shotgun da rodada de 24/12",
-   "data": "2026-12-26",
-   "motivo": "a ferramenta de leitura de páginas não abriu o site nesta rodada"
-  },
-  {
-   "fonte": "CidadeCULT",
-   "titulo": "Leitura do feed Agenda Rio da rodada de 24/12",
-   "data": "2026-12-26",
-   "motivo": "a ferramenta de leitura de páginas não abriu o site nesta rodada"
-  },
-  {
    "fonte": "FAGENDA_tasendo",
    "titulo": "Jazz Nights, Rua Álvaro Ramos 11 (Botafogo), 7/1",
    "data": "2027-01-07",
@@ -464,15 +290,57 @@
   },
   {
    "fonte": "Shotgun",
-   "titulo": "Leitura da Shotgun (rodada de 25/12)",
-   "data": "2026-12-25",
-   "motivo": "não lida: a ferramenta de leitura de páginas ficou sem permissão"
+   "titulo": "Leitura da Shotgun (lista do Rio)",
+   "data": "2026-12-28",
+   "motivo": "a ferramenta de leitura de páginas ficou sem permissão de novo nesta rodada"
   },
   {
    "fonte": "CidadeCULT",
-   "titulo": "Feed Agenda Rio (rodada de 25/12)",
-   "data": "2026-12-25",
-   "motivo": "não lido: a ferramenta de leitura de páginas ficou sem permissão"
+   "titulo": "Feed Agenda Rio do CidadeCULT",
+   "data": "2026-12-28",
+   "motivo": "a ferramenta de leitura de páginas ficou sem permissão de novo nesta rodada"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "MPB4: Esperança Brasil (Teatro Rival, 26 e 27/2)",
+   "data": "2027-02-26",
+   "motivo": "a listagem não dá a hora"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Temporadas do Bileto sem hora: Eri Johnson em Das Seis às Sete e Tô Grávida (Fashion Mall), Paulinho Serra em Pedaços, Chaves e Três Porquinhos (Miguel Falabella)",
+   "data": "2027-01-02",
+   "motivo": "a listagem só dá o período"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Fases do Amor e entrega da Medalha Pedro Ernesto (Carlos Gomes, 19/1) e Café, Almoço, Jantar (CCJF, 20/1)",
+   "data": "2027-01-19",
+   "motivo": "a fonte não diz o que é"
+  },
+  {
+   "fonte": "FPLAT_ingresso",
+   "titulo": "Bee Gees Alive (Teatro Riachuelo, 24/2, 20h)",
+   "data": "2027-02-24",
+   "motivo": "não deu tempo"
+  },
+  {
+   "fonte": "FAGENDA_allevents",
+   "titulo": "Festival Hip Hop Faveleira (Acari, 12 a 16/1)",
+   "data": "2027-01-12",
+   "motivo": "só o AllEvents, sem hora; falta fonte oficial"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Demais linhas novas do Tá Sendo até 16/1 (festas, tributos de rock, Vitinho no Espaço Hall às 21h contra 23h na base)",
+   "data": "2027-01-15",
+   "motivo": "triadas e deixadas de fora ou sem tempo nesta rodada"
+  },
+  {
+   "fonte": "MANCHETES",
+   "titulo": "Galeria Movimento: lançamento do livro Promise of the Possible e ocupação Tinho",
+   "data": "2026-12-28",
+   "motivo": "manchete sem dias"
   }
  ]
 }
