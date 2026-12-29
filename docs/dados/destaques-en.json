@@ -1,51 +1,9 @@
 {
- "atualizado_em": "2026-12-28T11:33-03:00",
+ "atualizado_em": "2026-12-29T10:56-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-28",
-   "hora": "16:30",
-   "titulo": "Samba do Trabalhador com Moacyr Luz: último samba do ano",
-   "local": "Renascença Clube",
-   "bairro": "Andaraí",
-   "porque": "The last Samba do Trabalhador of the year, with Moacyr Luz, at Renascença.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-e2ecc04e3c&dia=2026-12-28"
-  },
-  {
-   "data": "2026-12-28",
-   "hora": "17:00",
-   "titulo": "O Quebra-Nozes – versão de Thiago Soares",
-   "local": "Teatro Multiplan",
-   "bairro": "Barra da Tijuca",
-   "porque": "\"O Quebra-Nozes\" in Thiago Soares's version, at a theater in Barra.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Teatro"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-33ab9caca1&dia=2026-12-28"
-  },
-  {
-   "data": "2026-12-28",
-   "hora": "19:00",
-   "titulo": "Ivan Lins: 80 anos",
-   "local": "Caixa Cultural – Teatro Nelson Rodrigues",
-   "bairro": "Centro",
-   "porque": "Ivan Lins celebrates his 80th birthday with his classics, in a small theater with cheap tickets.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-bf9ffe8670&dia=2026-12-28"
-  },
   {
    "data": "2026-12-29",
    "hora": "18:00",
@@ -603,6 +561,49 @@
     "Infantil"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-617a2ce449&dia=2027-01-10"
+  },
+  {
+   "data": "2027-01-11",
+   "hora": "16:30",
+   "titulo": "Samba do Trabalhador com Moacyr Luz",
+   "local": "Renascença Clube",
+   "bairro": "Andaraí",
+   "porque": "In Andaraí.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-1c303ddcaa&dia=2027-01-11"
+  },
+  {
+   "data": "2027-01-11",
+   "hora": "19:00",
+   "titulo": "Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados",
+   "local": "Circo Voador",
+   "bairro": "Lapa",
+   "porque": "In Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-d21553e8cc&dia=2027-01-11"
+  },
+  {
+   "data": "2027-01-11",
+   "hora": "19:00",
+   "titulo": "O Formigueiro",
+   "local": "Teatro Firjan SESI Centro",
+   "bairro": "Centro",
+   "porque": "In Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-d3cd20fe6a&dia=2027-01-11"
   }
  ]
 }
