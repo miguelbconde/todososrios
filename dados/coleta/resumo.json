@@ -1,7 +1,7 @@
 {
  "origem": "nuvem",
- "feito_em": "2026-12-29 13:27 UTC",
- "segundos": 186,
+ "feito_em": "2026-12-30 12:42 UTC",
+ "segundos": 192,
  "fontes": [
   {
    "ids": [
@@ -130,7 +130,7 @@
     "feed (10 itens)",
     "texto de 4 página(s)"
    ],
-   "caracteres": 30380,
+   "caracteres": 30401,
    "url_final": "https://cultura.rj.gov.br",
    "paginas": [
     "https://cultura.rj.gov.br",
@@ -166,11 +166,11 @@
    ],
    "degraus": [
     "feed (20 itens)",
-    "venda oficial (20 páginas)",
-    "dados estruturados (20 eventos)",
-    "texto de 22 página(s)"
+    "venda oficial (18 páginas)",
+    "dados estruturados (18 eventos)",
+    "texto de 20 página(s)"
    ],
-   "caracteres": 52077,
+   "caracteres": 48149,
    "url_final": "https://www.barcariocadagema.com.br/",
    "paginas": [
     "https://www.barcariocadagema.com.br/",
@@ -182,8 +182,6 @@
     "https://zig.tickets/evento/samba-de-lei-1712",
     "https://zig.tickets/evento/samba-djorge-1610",
     "https://zig.tickets/evento/rennan-ribeiro-1512",
-    "https://zig.tickets/evento/rixxa-2812",
-    "https://zig.tickets/evento/pedro-menezes-2912",
     "https://zig.tickets/evento/flavia-saolli-3012",
     "https://zig.tickets/evento/familia-moadir-010127",
     "https://zig.tickets/evento/andrezao-do-cacique-02012027",
@@ -196,7 +194,7 @@
     "https://zig.tickets/evento/samba-djorge-11012027",
     "https://zig.tickets/evento/pedro-alvorada-12012027"
    ],
-   "mencoes_de_data": 395,
+   "mencoes_de_data": 359,
    "situacao": "coletada",
    "arquivo": "F016.txt"
   },
@@ -233,7 +231,7 @@
    "degraus": [
     "texto de 20 página(s)"
    ],
-   "caracteres": 69504,
+   "caracteres": 69553,
    "url_final": "https://ccbb.com.br/rio-de-janeiro/",
    "paginas": [
     "https://ccbb.com.br/rio-de-janeiro/",
@@ -257,7 +255,7 @@
     "https://ccbb.com.br/programacao-digital/corpo-manifesto/",
     "https://ccbb.com.br/programacao-digital/mundo-zira/"
    ],
-   "mencoes_de_data": 288,
+   "mencoes_de_data": 289,
    "situacao": "coletada",
    "arquivo": "F019.txt"
   },
@@ -275,7 +273,7 @@
     "feed (15 itens)",
     "texto de 13 página(s)"
    ],
-   "caracteres": 73198,
+   "caracteres": 73367,
    "url_final": "https://www.correios.com.br/",
    "paginas": [
     "https://www.correios.com.br/",
@@ -292,7 +290,7 @@
     "https://www.correios.com.br/enviar/precisa-de-ajuda/guia-de-enderecamento/guia-de-enderecamento",
     "https://www.correios.com.br/enviar/precisa-de-ajuda/correios-de-a-a-z"
    ],
-   "mencoes_de_data": 57,
+   "mencoes_de_data": 55,
    "situacao": "coletada",
    "arquivo": "F020.txt"
   },
@@ -499,7 +497,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 28040,
+   "caracteres": 27900,
    "url_final": "https://fundicaoprogresso.com.br",
    "paginas": [
     "https://fundicaoprogresso.com.br",
@@ -517,7 +515,7 @@
     "https://fundicaoprogresso.com.br/Informacoes/Parceiros",
     "https://fundicaoprogresso.com.br/"
    ],
-   "mencoes_de_data": 182,
+   "mencoes_de_data": 178,
    "situacao": "coletada",
    "arquivo": "F034.txt"
   },
@@ -657,29 +655,9 @@
    "regioes": [
     "Centro"
    ],
-   "degraus": [
-    "texto de 13 página(s)"
-   ],
-   "caracteres": 33708,
-   "url_final": "https://www.realgabinete.com.br",
-   "paginas": [
-    "https://www.realgabinete.com.br",
-    "https://www.realgabinete.com.br/Agenda",
-    "https://www.realgabinete.com.br/Agenda/exposi231227o-d-jo227o-vi-200-anos-no-real-gabinete",
-    "https://www.realgabinete.com.br/O-RGPL/Associe-se",
-    "https://www.realgabinete.com.br/O-RGPL/Diretoria-e-Conselhos",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Sobre-o-Real-Gabinete/Historia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Breve-Cronologia",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Presidentes",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Cooperadores",
-    "https://www.realgabinete.com.br/O-RGPL/Sobre-o-Real-Gabinete/Estatuto-Social",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico",
-    "https://www.realgabinete.com.br/O-Real-Gabinete/Patrimonio-Artistico/Apresentacao"
-   ],
-   "mencoes_de_data": 19,
-   "situacao": "coletada",
-   "arquivo": "F049.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error timed out>"
   },
   {
    "ids": [
@@ -802,7 +780,7 @@
     "feed (8 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 46284,
+   "caracteres": 44546,
    "url_final": "https://theatromunicipal.rj.gov.br",
    "paginas": [
     "https://theatromunicipal.rj.gov.br",
@@ -904,12 +882,12 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 1272,
+   "caracteres": 3283,
    "url_final": "https://becodasgarrafas.com.br/principal/events/",
    "paginas": [
     "https://becodasgarrafas.com.br/principal/events/"
    ],
-   "mencoes_de_data": 18,
+   "mencoes_de_data": 64,
    "situacao": "coletada",
    "arquivo": "F068.txt"
   },
@@ -1045,12 +1023,13 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 51011,
+   "caracteres": 49926,
    "url_final": "https://casarobertomarinho.org.br",
    "paginas": [
     "https://casarobertomarinho.org.br",
     "https://casarobertomarinho.org.br/acontece?locale=pt-BR",
     "https://casarobertomarinho.org.br/exposicao/58?locale=pt-BR",
+    "https://casarobertomarinho.org.br/acontece/645?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/644?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/643?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/642?locale=pt-BR",
@@ -1058,10 +1037,9 @@
     "https://casarobertomarinho.org.br/acontece/640?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/639?locale=pt-BR",
     "https://casarobertomarinho.org.br/acontece/638?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR",
-    "https://casarobertomarinho.org.br/acontece/636?locale=pt-BR"
+    "https://casarobertomarinho.org.br/acontece/637?locale=pt-BR"
    ],
-   "mencoes_de_data": 678,
+   "mencoes_de_data": 684,
    "situacao": "coletada",
    "arquivo": "F076.txt"
   },
@@ -1276,7 +1254,7 @@
     "feed (10 itens)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 36819,
+   "caracteres": 38670,
    "url_final": "https://grupoestacao.com.br",
    "paginas": [
     "https://grupoestacao.com.br",
@@ -1294,7 +1272,7 @@
     "https://grupoestacao.com.br/filme/duna-parte-3/",
     "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/"
    ],
-   "mencoes_de_data": 123,
+   "mencoes_de_data": 196,
    "situacao": "coletada",
    "arquivo": "F091.txt"
   },
@@ -1308,11 +1286,11 @@
     "Zona Sul"
    ],
    "degraus": [
-    "feed (2 itens)",
+    "feed (4 itens)",
     "calendário WordPress (40 eventos)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 69242,
+   "caracteres": 70686,
    "url_final": "https://ims.com.br",
    "paginas": [
     "https://ims.com.br",
@@ -1343,20 +1321,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "texto de 4 página(s)"
-   ],
-   "caracteres": 6431,
-   "url_final": "https://www.gov.br/jbrj/pt-br",
-   "paginas": [
-    "https://www.gov.br/jbrj/pt-br",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/acoes-e-programas",
-    "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
-    "https://www.gov.br/jbrj/pt-br/acesso-a-informacao/programa-de-gestao-e-desempenho-pgd"
-   ],
-   "mencoes_de_data": 16,
-   "situacao": "coletada",
-   "arquivo": "F093.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "ids": [
@@ -1383,7 +1350,7 @@
    "degraus": [
     "texto de 1 página(s)"
    ],
-   "caracteres": 9748,
+   "caracteres": 9877,
    "url_final": "https://blooks.com.br",
    "paginas": [
     "https://blooks.com.br"
@@ -1800,7 +1767,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 31868,
+   "caracteres": 31863,
    "url_final": "https://vivorio.com.br",
    "paginas": [
     "https://vivorio.com.br",
@@ -1843,32 +1810,15 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "venda oficial (16 páginas)",
-    "texto de 18 página(s)"
+    "texto de 2 página(s)"
    ],
-   "caracteres": 103683,
+   "caracteres": 7703,
    "url_final": "https://espacohall.com.br",
    "paginas": [
     "https://espacohall.com.br",
-    "https://espacohall.com.br/agenda/",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/vitinho-revelacao-e-davi-quaresma-17324",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/pablo-17118",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/orochi-dj-xande-e-bernini-17297",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/oswaldo-montenegro-17088",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/fervo-da-lud-17143",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/ana-carolina-17069",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/amado-batista-16653",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/simone-mendes-17162",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/alexandre-pires-17106",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/jose-augusto-17327",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/elymar-santos-17094",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/yan-fabinho-e-nego-damoe-17313",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/leilao-rio-marcha-picada-com-natanzinho-lima-17240",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/ze-vaqueiro-e-nattan-17234",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/jorge-vercillo-17285",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/raphael-ganhem-17023"
+    "https://espacohall.com.br/agenda/"
    ],
-   "mencoes_de_data": 233,
+   "mencoes_de_data": 31,
    "situacao": "coletada",
    "arquivo": "F133.txt"
   },
@@ -1911,7 +1861,7 @@
     "dados estruturados (1 eventos)",
     "texto de 6 página(s)"
    ],
-   "caracteres": 16034,
+   "caracteres": 16333,
    "url_final": "https://museubispodorosario.com",
    "paginas": [
     "https://museubispodorosario.com",
@@ -1939,7 +1889,7 @@
     "venda oficial (1 páginas)",
     "texto de 14 página(s)"
    ],
-   "caracteres": 20621,
+   "caracteres": 20627,
    "url_final": "https://museudopontal.org.br",
    "paginas": [
     "https://museudopontal.org.br",
@@ -1952,12 +1902,12 @@
     "https://museudopontal.org.br/exposicao/jose-bezerra-e-artistas-do-vale-do-catimbau-1/",
     "https://museudopontal.org.br/exposicao/jacques-100-anos/",
     "https://museudopontal.org.br/exposicao/novos-ares-pontal-reinventado/",
+    "https://museudopontal.org.br/programacao/ferias-no-museu-do-pontal-2027/",
     "https://museudopontal.org.br/programacao/um-natal-a-brasileira-20-de-dezembro-16h/",
     "https://museudopontal.org.br/programacao/canto-e-contos-natalinos-19-de-dezembro-16h/",
-    "https://museudopontal.org.br/programacao/comunicado-20-de-dezembro-e-o-ultimo-dia-do-ano-para-visitar-o-museu-do-pontal/",
     "https://bileto.sympla.com.br/event/69316/d/111449"
    ],
-   "mencoes_de_data": 32,
+   "mencoes_de_data": 34,
    "situacao": "coletada",
    "arquivo": "F136.txt"
   },
@@ -2005,10 +1955,10 @@
     "Zona Sudoeste"
    ],
    "degraus": [
-    "venda oficial (9 páginas)",
-    "texto de 20 página(s)"
+    "venda oficial (8 páginas)",
+    "texto de 19 página(s)"
    ],
-   "caracteres": 31892,
+   "caracteres": 30565,
    "url_final": "https://teatromultiplan.com.br",
    "paginas": [
     "https://teatromultiplan.com.br",
@@ -2022,12 +1972,11 @@
     "https://teatromultiplan.com.br/eventos/ritinha-rock-roll/",
     "https://teatromultiplan.com.br/eventos/raul-seixas-para-criancas/",
     "https://teatromultiplan.com.br/eventos/almost-elton-john-2027/",
-    "https://bileto.sympla.com.br/event/128228",
+    "https://bileto.sympla.com.br/event/130298",
+    "https://bileto.sympla.com.br/event/131063",
     "https://bileto.sympla.com.br/event/128287",
     "https://bileto.sympla.com.br/event/126493",
     "https://bileto.sympla.com.br/event/130805",
-    "https://bileto.sympla.com.br/event/130298",
-    "https://bileto.sympla.com.br/event/131063",
     "https://bileto.sympla.com.br/event/131985",
     "https://bileto.sympla.com.br/event/131986",
     "https://bileto.sympla.com.br/event/131984"
@@ -2045,30 +1994,9 @@
    "regioes": [
     "Zona Norte"
    ],
-   "degraus": [
-    "feed (10 itens)",
-    "feed (10 itens)",
-    "texto de 12 página(s)"
-   ],
-   "caracteres": 56132,
-   "url_final": "https://www.uerj.br",
-   "paginas": [
-    "https://www.uerj.br",
-    "https://www.uerj.br/toda-agenda/",
-    "https://www.uerj.br/a-uerj/a-universidade/",
-    "https://www.uerj.br/a-uerj/institucional/",
-    "https://www.uerj.br/a-uerj/comunidade-da-uerj/",
-    "https://www.uerj.br/ensino/ensino-na-uerj/",
-    "https://www.uerj.br/ensino/cursos-de-graduacao/",
-    "https://www.uerj.br/pesquisa/cursos-de-pos-graduacao/",
-    "https://www.uerj.br/ensino/educacao-basica/",
-    "https://www.uerj.br/ensino/ensino-a-distancia/",
-    "https://www.uerj.br/ensino/estude-na-uerj/",
-    "https://www.uerj.br/ensino/departamentos/"
-   ],
-   "mencoes_de_data": 25,
-   "situacao": "coletada",
-   "arquivo": "F152.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "ids": [
@@ -2130,10 +2058,9 @@
     "Zona Oeste"
    ],
    "degraus": [
-    "venda oficial (6 páginas)",
-    "texto de 15 página(s)"
+    "texto de 9 página(s)"
    ],
-   "caracteres": 57283,
+   "caracteres": 18710,
    "url_final": "https://teatrobangushopping.com.br",
    "paginas": [
     "https://teatrobangushopping.com.br",
@@ -2144,15 +2071,9 @@
     "https://teatrobangushopping.com.br/evento/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis",
     "https://teatrobangushopping.com.br/evento/flavio-andrade-como-sobreviver-a-propria-familia",
     "https://teatrobangushopping.com.br/evento/evy-baddie-vai-tour",
-    "https://teatrobangushopping.com.br/evento/show-da-jessica",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/cacau-protasio-e-romulo-bellotti-em-durval-e-valcylange-17107",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/muato-concerto-sobre-o-pagode-17057",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/trilhas-epicas-de-game-of-thrones-e-senhor-dos-aneis-16792",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/flavio-andrade-como-sobreviver-a-propria-familia-17133",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/evy-baddie-vai-tour-16691",
-    "https://uhuu.com/evento/rj/rio-de-janeiro/show-da-jessica-16812"
+    "https://teatrobangushopping.com.br/evento/show-da-jessica"
    ],
-   "mencoes_de_data": 174,
+   "mencoes_de_data": 97,
    "situacao": "coletada",
    "arquivo": "F181.txt"
   },
@@ -2201,7 +2122,7 @@
    "degraus": [
     "texto de 14 página(s)"
    ],
-   "caracteres": 34120,
+   "caracteres": 34144,
    "url_final": "https://www.travessa.com.br/eventos",
    "paginas": [
     "https://www.travessa.com.br/eventos",
@@ -2475,7 +2396,7 @@
    "degraus": [
     "texto de 2 página(s)"
    ],
-   "caracteres": 5302,
+   "caracteres": 5279,
    "url_final": "https://galeriapatriciacosta.com.br/exposicoes/",
    "paginas": [
     "https://galeriapatriciacosta.com.br/exposicoes/",
@@ -2498,7 +2419,7 @@
     "feed (20 itens)",
     "texto de 5 página(s)"
    ],
-   "caracteres": 6175,
+   "caracteres": 7595,
    "url_final": "https://www.arturfidalgo.com.br/",
    "paginas": [
     "https://www.arturfidalgo.com.br/",
@@ -2507,7 +2428,7 @@
     "https://www.arturfidalgo.com.br/blog/categories/feiras",
     "https://www.arturfidalgo.com.br/post/o-engano-do-olhar"
    ],
-   "mencoes_de_data": 24,
+   "mencoes_de_data": 60,
    "situacao": "coletada",
    "arquivo": "F286.txt"
   },
@@ -2520,19 +2441,9 @@
    "regioes": [
     "Zona Sul"
    ],
-   "degraus": [
-    "venda oficial (1 páginas)",
-    "texto de 2 página(s)"
-   ],
-   "caracteres": 11350,
-   "url_final": "https://bravaarenajockey.com.br",
-   "paginas": [
-    "https://bravaarenajockey.com.br",
-    "https://www.ingresse.com/reveillon-tropical/"
-   ],
-   "mencoes_de_data": 5,
-   "situacao": "coletada",
-   "arquivo": "F291.txt"
+   "degraus": [],
+   "caracteres": 0,
+   "situacao": "não respondeu: URLError: <urlopen error [Errno 111] Connection refused>"
   },
   {
    "ids": [
@@ -2546,7 +2457,7 @@
    "degraus": [
     "texto de 12 página(s)"
    ],
-   "caracteres": 83508,
+   "caracteres": 83455,
    "url_final": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
    "paginas": [
     "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias",
@@ -2562,7 +2473,7 @@
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/acoes-e-programas",
     "https://www.gov.br/funarte/pt-br/acesso-a-informacao-lai/auditorias/processos-de-contas-anuais-1"
    ],
-   "mencoes_de_data": 104,
+   "mencoes_de_data": 103,
    "situacao": "coletada",
    "arquivo": "F294.txt"
   }

@@ -281,14 +281,6 @@
    "resolucao": "Corrigido: 19h."
   },
   {
-   "id": "f-74a44fe294",
-   "titulo": "Pedro Menezes",
-   "campo": "sessoes",
-   "veredito": "diverge",
-   "detalhe": "Página de venda da Zig mudou a hora do show principal de 21h30 para 21h.",
-   "resolucao": "Corrigido: hora 21h."
-  },
-  {
    "id": "f-56f47277e2",
    "titulo": "Flavia Saolli",
    "campo": "sessoes",
@@ -519,14 +511,6 @@
    "veredito": "diverge",
    "detalhe": "Faltava 30/1; Sympla dá número do endereço e 'a partir de R$ 33,99'.",
    "resolucao": "Corrigido: 30/1 incluído, endereço completo, preço com as duas fontes."
-  },
-  {
-   "id": "f-72d9a77257",
-   "titulo": "Rock 80 Festival Copacabana (nova data)",
-   "campo": "preco",
-   "veredito": "diverge",
-   "detalhe": "Tá Sendo diz grátis; Sympla vende a partir de R$ 13,99; campo de datas da Sympla ainda em 26 e 27/12.",
-   "resolucao": ""
   }
  ]
 }

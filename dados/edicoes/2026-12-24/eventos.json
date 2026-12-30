@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-12-24",
-  "inicio": "2026-12-29",
-  "fim": "2027-02-27",
-  "titulo": "Programação de hoje até 27 de fevereiro de 2027"
+  "inicio": "2026-12-30",
+  "fim": "2027-02-28",
+  "titulo": "Programação de hoje até 28 de fevereiro de 2027"
  },
  "eventos": [
   {
@@ -2089,424 +2089,6 @@
    "link": "https://fdag.com.br/exposicoes/proximas/",
    "trecho_fonte": "Próximas [...] Fernanda Gomes 5 Dec 2026 – 13 Feb 2027 Carpintaria || Rio de Janeiro Carpintaria Rua Jardim Botânico 971 22470-051 Rio de Janeiro, Brasil [...] Horário de visitação Ter – Sex : 10h às 19h Sáb: 10h às 18h",
    "id": "f-f54e6935b5",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "12:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
-   "preco_min": 13.99,
-   "preco_max": 13.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": true,
-   "nota_redacao": "Adiado de 26 e 27/12 para 28 e 29/12, segundo o título na Sympla e no Tá Sendo. O Tá Sendo diz grátis; a Sympla vende a partir de R$ 13,99. As datas no campo da Sympla ainda dizem 26 e 27/12. A hora de 29/12 repete a de 28/12 (nenhuma fonte dá hora própria).",
-   "aviso": "",
-   "titulo": "Rock 80 Festival Copacabana (nova data)",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Praça do Lido",
-   "endereco": "Praça do Lido, s/n",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Rock e jazz/blues na Praça do Lido, em Copacabana.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://www.sympla.com.br/evento/rock-80-festival-copacabana-nova-data-28-e-29-dezembro/3680439",
-   "trecho_fonte": "2026-12-28 12:00 | Rock 80 Festival Copacabana Nova Data 28 e 29 Dezembro | Praça do Lido · Copacabana | Rock, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-nova-data-28-e-29-dezembro | endereço: Praça do Lido, s/n | organizador: Corporate Events Brasil || 2026-12-26 12:00 até 2026-12-27 22:00 | ROCK 80 FESTIVAL COPACABANA NOVA DATA 28 E 29 DEZEMBRO | Praça do Lido, Praça do Lido s/n  Copacabana | organizador: Corporate Events Brasil | https://www.sympla.com.br/evento/rock-80-festival-copacabana-nova-data-28-e-29-dezembro/3680439 | a partir de R$ 13,99 | TEMPORADA em cartaz na semana até 2026-12-30: dias não informados",
-   "id": "f-72d9a77257",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-28"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "17:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
-   "preco_min": 33.99,
-   "preco_max": 33.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Só a Sympla tem a venda; o Tá Sendo marca grátis, mas a Sympla dá preço: vale a Sympla. Preço 'a partir de'. Classificação não informada.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "titulo": "Todo Mundo Canta Fundo no Quintal",
-   "local": "Quintal da Clementina",
-   "endereco": "Rua do Senado, 20",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "link": "https://www.sympla.com.br/evento/todo-mundo-canta-fundo-no-quintal/3683548",
-   "sinopse": "Noite de samba e pagode com o Fundo de Quintal anunciado entre as atrações, no Quintal da Clementina, no Centro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "trecho_fonte": "2026-12-29 17:00 até 2026-12-30 00:45 | Todo mundo canta Fundo no Quintal | R. do Senado, 20, Rua do Senado, 20 | organizador: Quintal da Clementina | https://www.sympla.com.br/evento/todo-mundo-canta-fundo-no-quintal/3683548 | a partir de R$ 33,99",
-   "id": "f-137801d1b3",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
-   "preco_min": 8.99,
-   "preco_max": 8.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem. Classificação não informada na listagem. A fonte não diz quem toca. Nome da casa pelo Tá Sendo, que dá no mesmo dia e hora o \"Pagode da Garagem Toda Terça Não Se Esqueça\" como grátis; a Sympla cobra a partir de R$ 8,99: vale a venda oficial.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Pagode da Garagem: Terça da Composição",
-   "local": "Nova Gafieira (antiga Estudantina)",
-   "endereco": "Praça Tiradentes, 81",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Terça de pagode dedicada a composições no Pagode da Garagem, na Praça Tiradentes, das 18h até a madrugada.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/pagode-da-garagem-terca-da-composicao/3688269",
-   "trecho_fonte": "2026-12-29 18:00 até 2026-12-30 03:30 | Pagode da Garagem - Terça da Composição | Pagode da Garagem, Praça Tiradentes, 81 Centro | organizador: Alison Martins | https://www.sympla.com.br/evento/pagode-da-garagem-terca-da-composicao/3688269 | a partir de R$ 8,99 || 2026-12-29 18:00 | Pagode da Garagem Toda Terça Não Se Esqueça | Nova Gafieira (antiga Estudantina) · Centro | Samba, Pagode | GRÁTIS | [...] | endereço: Praça Tiradentes, 81",
-   "id": "f-139e0b861d",
-   "entrou_em": "2026-12-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "18:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 40",
-   "preco_min": 40.0,
-   "preco_max": 40.0,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite (decisão da coordenação de 16/12); não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "titulo": "Feyjão canta Jorge Aragão",
-   "local": "Casa Savana",
-   "endereco": "Rua Camerino, 162",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feyjao-canta-jorge-aragao-2-edicao",
-   "sinopse": "Feyjão interpreta o repertório de Jorge Aragão na Casa Savana, no Centro. Segunda edição.",
-   "fonte": "Tá Sendo (agenda)",
-   "trecho_fonte": "2026-12-29 18:00 | Feyjão Canta Jorge Aragão - 2 Edição | Casa Savana · Centro | Samba | a partir de R$ 40 | https://tasendo.com.br/rio-de-janeiro/festas/feyjao-canta-jorge-aragao-2-edicao | endereço: Rua Camerino, 162 | organizador: Casa Savana",
-   "id": "f-309c14f52a",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
-   "aviso": "",
-   "titulo": "Mar de Choro",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Labuta Mar",
-   "endereco": "Rua do Russel, 450 - Loja B",
-   "bairro": "Glória",
-   "regiao": "Zona Sul",
-   "sinopse": "Samba e jazz/blues no Labuta Mar, na Glória.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26",
-   "trecho_fonte": "2026-12-22 19:00 | Mar de Choro - 22/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || (ronda de 16/12) 2026-12-29 19:00 | Mar de Choro - 29/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-29-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || 2027-01-05 19:00 | Mar de Choro - 05/01/27 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-05-01-27 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro",
-   "id": "f-35cd4b3c3d",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
-   "preco_min": 33.99,
-   "preco_max": 33.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 25/12: nova data (29/12) com página própria na Sympla; o link passa a ser a de 29/12.",
-   "aviso": "",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "titulo": "Choro Batucada",
-   "local": "Glorioso Cultural Bar",
-   "endereco": "Rua do Catete, 97",
-   "bairro": "Catete",
-   "regiao": "Zona Sul",
-   "sinopse": "Choro Batucada no Glorioso Cultural Bar, no Catete.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/choro-batucada-29-12/3689892",
-   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 00:00 | Choro Batucada 22/12 | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Choro Batucada | https://www.sympla.com.br/evento/choro-batucada-22-12/3686105 | a partir de R$ 33,99 || 2026-12-29 19:00 até 2026-12-30 00:00 | Choro Batucada 29/12 | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Choro Batucada | https://www.sympla.com.br/evento/choro-batucada-29-12/3689892 | a partir de R$ 33,99",
-   "id": "f-6097a4d0b2",
-   "entrou_em": "2026-12-21",
-   "atualizado_em": "2026-12-25"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-12",
-     "hora": "19:00"
-    },
-    {
-     "data": "2027-01-19",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 22,50 (na Sympla); 5 e 12/1 grátis, segundo o Tá Sendo",
-   "preco_min": 0,
-   "preco_max": 22.5,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria). Datas de 5 e 12/1 pelo Tá Sendo, que as dá como grátis.",
-   "aviso": "",
-   "titulo": "Fabinho Carioca no Bar da Lapa",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Bar da Lapa",
-   "endereco": "Avenida Mem de Sá, 69",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Show de pagode com Fabinho Carioca no Bar da Lapa.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
-   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50 || (ronda de 16/12) 2026-12-29 19:00 até 2026-12-30 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668521 | a partir de R$ 22,50 || 2027-01-05 19:00 | Fabinho Carioca no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/fabinho-carioca-no-bar-da-lapa-2027-01-05 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-12 19:00 | Fabinho Carioca no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/fabinho-carioca-no-bar-da-lapa-2027-01-12 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-19 19:00 até 2027-01-20 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3688556 | a partir de R$ 22,50",
-   "id": "f-62135ee059",
-   "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-28"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "19:30"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Gênero não informado; 'na Rua' é do título, sem confirmação de que acontece na rua.",
-   "aviso": "",
-   "tipo": "evento",
-   "titulo": "Marimbonde na Rua: festa da firma",
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "local": "Beco da Cultura RJ",
-   "endereco": "Rua do Mercado, 51",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Marimbonde na Rua apresenta a Festa da Firma no Beco da Cultura, no Centro, com entrada franca.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marimbonde-na-rua-festa-da-firma",
-   "trecho_fonte": "2026-12-29 19:30 | Marimbonde na Rua - Festa da Firma !!! | Beco da Cultura RJ · Centro |  | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/marimbonde-na-rua-festa-da-firma | endereço: Rua Do Mercado, 51 | organizador: Beco da Cultura Rj",
-   "id": "f-004b971e71",
-   "entrou_em": "2026-12-23"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "R$ 80 / R$ 40 (meia carioca)",
-   "preco_min": 40,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "A fonte não explica as condições da \"meia carioca\". Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Carioquinha: Flávia Dantas & Bernardo Dantas",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Little Club",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Flávia Dantas e Bernardo Dantas tocam na série Carioquinha, às terças, no Little Club do Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "01 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || 08 / dez [...] 15 / dez [...] 22 / dez [...] 29 / dez || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-368d6eb05e",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
-   "preco_min": 33.99,
-   "preco_max": 33.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Só a Sympla tem o evento; estilo pelo Tá Sendo. Preço 'a partir de'. Classificação não informada.",
-   "aviso": "",
-   "tipo": "evento",
-   "areas": [
-    "Música"
-   ],
-   "titulo": "Terça Feira Maneira",
-   "local": "Quintal da Clementina",
-   "endereco": "Rua do Senado, 20",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "link": "https://www.sympla.com.br/evento/terca-feira-maneira/3682233",
-   "sinopse": "Noite de samba no Quintal da Clementina, no Centro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "trecho_fonte": "2026-12-29 20:00 até 2026-12-29 20:00 | Terça Feira Maneira | R. do Senado, 20, Rua do Senado, 20 Centro | organizador: Marcos Alexandre | https://www.sympla.com.br/evento/terca-feira-maneira/3682233 | a partir de R$ 33,99",
-   "id": "f-c35351e075",
-   "entrou_em": "2026-12-17"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 50 (pista, sem mesa)",
-   "preco_min": 50,
-   "preco_max": 50,
-   "gratis": false,
-   "classificacao": "18 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Hora do show principal (21h); a casa abre às 18h30. Mesas vendidas à parte.",
-   "aviso": "",
-   "titulo": "Pedro Menezes",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Pedro Menezes faz o show principal da noite no Carioca da Gema; Marcelo Santana abre.",
-   "fonte": "Site do Carioca da Gema (venda oficial na Zig)",
-   "link": "https://zig.tickets/evento/pedro-menezes-2912",
-   "trecho_fonte": "Pedro Menezes 29/12 | início 2026-12-29T18:30 [...] BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 50 [...] * A casa abre as 18:30 .- show de abertura Marcelo Santana 19:00/20:30 e show principal 21:00 [...] Classificação etária: 18 anos.",
-   "id": "f-74a44fe294",
-   "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-28"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-29",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "R$ 80",
-   "preco_min": 80,
-   "preco_max": 80,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Não há sessão em 08/12 na fonte. Endereço e bairro da própria fonte (rodapé da página de shows). A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Classificação e acessibilidade não informadas.",
-   "aviso": "",
-   "titulo": "Marcos Ariel: \"Rio Bossa Nova\"",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Beco das Garrafas – Bottle's Bar",
-   "endereco": "Rua Duvivier, 37",
-   "bairro": "Copacabana",
-   "regiao": "Zona Sul",
-   "sinopse": "Marcos Ariel apresenta o show \"Rio Bossa Nova\" às terças no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
-   "fonte": "Beco das Garrafas (programação oficial)",
-   "link": "https://becodasgarrafas.com.br/principal/events/",
-   "trecho_fonte": "01 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || 15 / dez [...] 22 / dez [...] 29 / dez || MARCOS ARIEL “RIO BOSSA NOVA” || 21:00 (TER) | Bottle’s Bar || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas || Copacabana",
-   "id": "f-a8d323e860",
    "entrou_em": "2026-11-26"
   },
   {
@@ -5205,6 +4787,82 @@
    "trecho_fonte": "- Augusto Martins 04/01/2027 | início 2027-01-04T18:30:00.000-03:00 | fim 2027-01-05T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Paulo Ney 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de aniversário e reservas entrar em contato por WhatsApp (21) 98556-0834 Classificação etária: 18 anos. Menores entram acompanhados dos pais ou responsáveis legais.",
    "id": "f-93d8bd6ca2",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-05",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Mar de Choro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Labuta Mar",
+   "endereco": "Rua do Russel, 450 - Loja B",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Samba e jazz/blues no Labuta Mar, na Glória.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26",
+   "trecho_fonte": "2026-12-22 19:00 | Mar de Choro - 22/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-22-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || (ronda de 16/12) 2026-12-29 19:00 | Mar de Choro - 29/12/26 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-29-12-26 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro || 2027-01-05 19:00 | Mar de Choro - 05/01/27 | Labuta Mar · Glória | Samba, Jazz e Blues | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/mar-de-choro-05-01-27 | endereço: Rua do Russel, 450 - Loja B | organizador: Mar de Choro",
+   "id": "f-35cd4b3c3d",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-05",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-12",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-19",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 22,50 (na Sympla); 5 e 12/1 grátis, segundo o Tá Sendo",
+   "preco_min": 0,
+   "preco_max": 22.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria). Datas de 5 e 12/1 pelo Tá Sendo, que as dá como grátis.",
+   "aviso": "",
+   "titulo": "Fabinho Carioca no Bar da Lapa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar da Lapa",
+   "endereco": "Avenida Mem de Sá, 69",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Show de pagode com Fabinho Carioca no Bar da Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516",
+   "trecho_fonte": "2026-12-22 19:00 até 2026-12-23 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668516 | a partir de R$ 22,50 || (ronda de 16/12) 2026-12-29 19:00 até 2026-12-30 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3668521 | a partir de R$ 22,50 || 2027-01-05 19:00 | Fabinho Carioca no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/fabinho-carioca-no-bar-da-lapa-2027-01-05 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-12 19:00 | Fabinho Carioca no Bar da Lapa | Bar da Lapa · Lapa | Samba | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/fabinho-carioca-no-bar-da-lapa-2027-01-12 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa || 2027-01-19 19:00 até 2027-01-20 04:00 | FABINHO CARIOCA NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/fabinho-carioca-no-bar-da-lapa/3688556 | a partir de R$ 22,50",
+   "id": "f-62135ee059",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-28"
   },
   {
    "cartaz": null,
