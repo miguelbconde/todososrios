@@ -2968,6 +2968,39 @@
     {
      "data": "2027-01-01",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Francesca Lo Cicero: Um Tom sobre Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Francesca Lo Cicero apresenta \"Um Tom sobre Jobim\" no Little Club, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "01 / jan || FRANCESCA LO CICERO – UM TOM SOBRE JOBIM || 20:00 (SEXTA) | Little Club || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-37915b3865",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "20:00"
     },
     {
      "data": "2027-01-08",
@@ -3070,6 +3103,39 @@
    "id": "f-4d228f83de",
    "entrou_em": "2026-12-28",
    "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Fernanda Santanna: Tom Jobim 100 Anos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Fernanda Santanna apresenta \"Tom Jobim 100 Anos\" no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "01 / jan || FERNANDA SANTANNA – TOM JOBIM 100 ANOS || 21:00 (SEXTA) | Bottle's Bar || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-9e1202b6fe",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -4275,6 +4341,43 @@
      "hora": "20:00"
     },
     {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Kay Lyra: 100 Anos de Tom Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Kay Lyra apresenta \"100 Anos de Tom Jobim\" no Little Club, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "02 / jan || KAY LYRA – 100 ANOS DE TOM JOBIM || 20:00 (SÁB) | Little Club || R$ 100,00 [...] 15 / jan || KAY LYRA – 100 ANOS DE TOM JOBIM || 20:00 (SEXTA) | Little Club || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-d79c023e32",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "20:00"
+    },
+    {
      "data": "2027-01-09",
      "hora": "20:00"
     },
@@ -4374,6 +4477,55 @@
    "trecho_fonte": "2027-01-02 21:00 até 2027-01-02 22:45 | Rosário Nicolaci e Georgiana de Moraes no show “Eu Não Existo Sem Você” | Vinícius Show Bar, Rua Vinícius de Moraes, 35, 2º Andar, Ipanema | organizador: Vinicius Show Bar | https://www.sympla.com.br/evento/rosario-nicolaci-e-georgiana-de-moraes-no-show-eu-nao-existo-sem-voce/3680635 | a partir de R$ 66,00",
    "id": "f-00aba23aea",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Ithamara Koorax: Homenagem a Tom Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Ithamara Koorax faz uma homenagem a Tom Jobim no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "02 / jan || ITHAMARA KOORAX • HOMENAGEM A TOM JOBIM || 21:00 (SÁB) | Bottle's Bar || R$ 100,00 [...] 03 / jan || ITHAMARA KOORAX • HOMENAGEM A TOM JOBIM || 21:00 (DOM) | Bottle's Bar || R$ 100,00 [...] 08 / jan || ITHAMARA KOORAX • HOMENAGEM A TOM JOBIM || 21:00 (SEXTA) | Bottle's Bar || R$ 100,00 [...] 09 / jan || ITHAMARA KOORAX • HOMENAGEM A TOM JOBIM || 21:00 (SÁB) | Bottle's Bar || R$ 100,00 [...] 10 / jan || ITHAMARA KOORAX • HOMENAGEM A TOM JOBIM || 21:00 (DOM) | Bottle's Bar || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-0e18c55a04",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -4989,6 +5141,43 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-03",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Yumi Park: Coisas do Brasil",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Yumi Park apresenta \"Coisas do Brasil\" no Little Club, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "03 / jan || YUMI PARK – COISAS DO BRASIL || 20:00 (DOM) | Little Club || R$ 100,00 [...] 10 / jan || YUMI PARK – COISAS DO BRASIL || 20:00 (DOM) | Little Club || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-3d1d53061b",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-04",
      "hora": "15:00"
     }
@@ -5165,6 +5354,39 @@
    "sessoes": [
     {
      "data": "2027-01-04",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 80 (inteira); R$ 40 (meia carioca)",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. \"Meia carioca\" conforme a fonte.",
+   "aviso": "",
+   "titulo": "Carioquinha: Lu Oliveira e Juliano Moreira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Lu Oliveira e Juliano Moreira se apresentam na série Carioquinha, no Little Club, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "04 / jan || CARIOQUINHA: LU OLIVEIRA E JULIANO MOREIRA || 20:00 (SEG) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-d979ce2db2",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
      "hora": "21:00"
     }
    ],
@@ -5192,6 +5414,39 @@
    "trecho_fonte": "- Augusto Martins 04/01/2027 | início 2027-01-04T18:30:00.000-03:00 | fim 2027-01-05T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Paulo Ney 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de aniversário e reservas entrar em contato por WhatsApp (21) 98556-0834 Classificação etária: 18 anos. Menores entram acompanhados dos pais ou responsáveis legais.",
    "id": "f-93d8bd6ca2",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Leandro Freixo Trio: Especial Tom Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "O Leandro Freixo Trio faz um especial dedicado a Tom Jobim no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "04 / jan || LEANDRO FREIXO TRIO – ESPECIAL TOM JOBIM || 21:00 (SEG) | Bottle's Bar || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-dec9d9f43e",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -5307,6 +5562,43 @@
    "sessoes": [
     {
      "data": "2027-01-05",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-12",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 80 (inteira); R$ 40 (meia carioca)",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. \"Meia carioca\" conforme a fonte.",
+   "aviso": "",
+   "titulo": "Carioquinha: Flávia Dantas e Bernardo Dantas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Flávia Dantas e Bernardo Dantas se apresentam na série Carioquinha, no Little Club, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "05 / jan || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) [...] 12 / jan || CARIOQUINHA: FLÁVIA DANTAS & BERNARDO DANTAS || 20:00 (TER) | Little Club || R$ 80 / R$ 40 (MEIA CARIOCA) || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-ae92e2b659",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-05",
      "hora": "21:00"
     }
    ],
@@ -5334,6 +5626,51 @@
    "trecho_fonte": "- Fernando Jovem 05/01/2027 | início 2027-01-05T18:30:00.000-03:00 | fim 2027-01-06T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Mar Cesar 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de aniversário e reservas entrar em contato por WhatsApp (21) 98556-0834 Classificação etária: 18 anos. Menores entram acompanhados dos pais ou responsáveis legais. || Fernando Jovem com Samba Trombonado ter., 05 de jan.",
    "id": "f-154540eb84",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-05",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-12",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-19",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-26",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Marcos Ariel: Centenário de Antônio Carlos Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Marcos Ariel celebra o centenário de Antônio Carlos Jobim às terças no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "05 / jan || MARCOS ARIEL – CENTENÁRIO DE ANTÔNIO CARLOS JOBIM || 21:00 (TER) | Bottle's Bar || R$ 100,00 [...] 12 / jan || MARCOS ARIEL – CENTENÁRIO DE ANTÔNIO CARLOS JOBIM || 21:00 (TER) | Bottle's Bar || R$ 100,00 [...] 19 / jan || MARCOS ARIEL – CENTENÁRIO DE ANTÔNIO CARLOS JOBIM || 21:00 (TER) | Bottle's Bar || R$ 100,00 [...] 26 / jan || MARCOS ARIEL – CENTENÁRIO DE ANTÔNIO CARLOS JOBIM || 21:00 (TER) | Bottle's Bar || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-fac6ca7c6c",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -5444,6 +5781,39 @@
    "id": "f-30327b9bf9",
    "entrou_em": "2026-11-24",
    "atualizado_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 80",
+   "preco_min": 80.0,
+   "preco_max": 80.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Andréia Pedroso: Cheia de Bossa – Jobinianas",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Andréia Pedroso apresenta \"Cheia de Bossa: Jobinianas\" no Little Club, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "06 / jan || ANDRÉIA PEDROSO – CHEIA DE BOSSA: JOBINIANAS || 20:00 (QUA) | Little Club || R$ 80,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-3b19775fba",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -5576,6 +5946,43 @@
    "trecho_fonte": "- Gabriel da Mocidade 06/01/2027 | início 2027-01-06T18:30:00.000-03:00 | fim 2027-01-07T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Pedro Holanda 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de a || Classificação 18 anos",
    "id": "f-c844690808",
    "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-13",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Dilma Oliveira: Homenagem a Tom Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Dilma Oliveira faz uma homenagem a Tom Jobim no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "06 / jan || DILMA OLIVEIRA – HOMENAGEM A TOM JOBIM || 21:00 (QUA) | Bottle's Bar || R$ 100,00 [...] 13 / jan || DILMA OLIVEIRA – HOMENAGEM A TOM JOBIM || 21:00 (QUA) | Bottle's Bar || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-f5c93db20f",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -6114,6 +6521,77 @@
    "trecho_fonte": "2027-01-07 20:00 até 2027-01-07 20:00 | Beatles Love | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/128270 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
    "id": "f-ac4039bc84",
    "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Andréa Montezuma",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show de Andréa Montezuma no Little Club, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "07 / jan || ANDRÉA MONTEZUMA || 20:00 (QUI) | Little Club || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-ad0c596cef",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Yumi Park: Alma de Artista",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Yumi Park apresenta \"Alma de Artista\" no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "07 / jan || YUMI PARK – ALMA DE ARTISTA || 21:00 (QUI) | Bottle's Bar || R$ 100,00 [...] 14 / jan || YUMI PARK – ALMA DE ARTISTA || 21:00 (QUI) | Bottle's Bar || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-628411cc66",
+   "entrou_em": "2026-11-26",
+   "atualizado_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -7025,6 +7503,39 @@
    "id": "f-b954da38f8",
    "entrou_em": "2026-11-30",
    "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Rodrigo de Jesus Trio: Tributo a Tom Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Little Club",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "O Rodrigo de Jesus Trio faz um tributo a Tom Jobim no Little Club, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "08 / jan || RODRIGO DE JESUS TRIO – TRIBUTO A TOM JOBIM || 20:00 (SEXTA) | Little Club || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-c50874b545",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -8999,6 +9510,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-11",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Leandro Freixo Trio: 100 Tons de Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "O Leandro Freixo Trio apresenta \"100 Tons de Jobim\" no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "11 / jan || LEANDRO FREIXO TRIO – 100 TONS DE JOBIM || 21:00 (SEG) | Bottle's Bar || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-7dbcc84722",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-12",
      "hora": "18:30"
     }
@@ -9102,6 +9646,111 @@
    "sinopse": "Noite de gafieira com a Gafieira Rio Antigo no Rio Scenarium, na Rua do Lavradio.",
    "id": "f-40ca824420",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-25",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-27",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-02-04",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-02-05",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira); R$ 15 (meia)",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "12 anos",
+   "acessibilidade": "Libras em 16/1; audiodescrição e visita tátil em 29/1; bate-papo com o elenco após a sessão de 21/1.",
+   "na_rua": false,
+   "nota_redacao": "Sessões de quarta a domingo, de 13/1 a 5/2, mais a extra de 25/1. Tiramos 6 e 7/2 porque a fonte avisa que não há apresentações na semana do Carnaval (que começa em 6/2). A fonte cita Libras em 12/2, fora do período: provável erro da casa. Sala: Teatro II. Data final a reconferir: a menção a 12/2 sugere que a temporada pode seguir depois do Carnaval.",
+   "aviso": "",
+   "titulo": "Karamazovianas",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Inspirada em \"Os Irmãos Karamázov\", de Dostoiévski, a peça põe as palhaças-cientistas Betinha (Flávia Pyramo) e Win (Carolina Virgüez) para dissecar Ivan Karamázov depois do parricídio, entre o humor nonsense e o julgamento moral. Direção de arte de Ronaldo Fraga.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/karamazovianas-2/",
+   "trecho_fonte": "Teatro || Karamazovianas || 13/01/27 a 07/02/27 [...] Classificação || 12 anos || Quarta a sexta, 19h I Sábado e domingo, 18h || Teatro II || R$ 30 (inteira) | R$ 15 (meia-entrada) [...] * As sessões dos dias 16/01 (sábado) e 12/02 (sexta), contam com intérprete de Libras. || * No dia 21/01 (quinta), após a apresentação, o elenco do espetáculo participa de um bate-papo sobre o processo de criação da peça. || * Sessão extra no dia 25/01 (segunda) às 18h. || * A sessão do dia 29/01 (sexta) conta com audiodescrição e visita tátil, 1h antes da apresentação do espetáculo. || * Atenção: não haverá apresentações na semana do Carnaval.",
+   "id": "f-408954da9a",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -9403,6 +10052,147 @@
    "id": "f-bdf3df5333",
    "entrou_em": "2026-12-28",
    "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-04",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-06",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-07",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-11",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-12",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-13",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-14",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-18",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-19",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-20",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-21",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-25",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-26",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-27",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-02-28",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "R$ 30 (inteira); R$ 15 (meia)",
+   "preco_min": 30,
+   "preco_max": 30,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada até 14/3; listadas as sessões de quinta a domingo até o fim da janela de 60 dias (28/2). 13/1 é quarta, então a primeira sessão é 14/1. A página não fala do Carnaval; mantidas as sessões de 6 e 7/2. Sala: Teatro I.",
+   "aviso": "",
+   "titulo": "A História do Fogo",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Uma pesquisadora de incêndios e mudanças climáticas é confrontada pelo sofrimento do filho adolescente, e passado e presente se cruzam. Texto de Sílvia Gomez, direção de Gabriel Fontes Paiva, com Malu Galli e Alejandro Claveaux.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/",
+   "trecho_fonte": "Teatro || A História do Fogo || 13/01/27 a 14/03/27 [...] Classificação || 16 anos || Quinta a domingo, 18h || Teatro I || R$ 30 (inteira) | R$ 15 (meia-entrada) [...] Dramaturgia: Sílvia Gomez. || Direção: Gabriel Fontes Paiva. || Elenco: Malu Galli e Alejandro Claveaux.",
+   "id": "f-d327c2ced6",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -10567,6 +11357,39 @@
    "sessoes": [
     {
      "data": "2027-01-15",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "R$ 100",
+   "preco_min": 100.0,
+   "preco_max": 100.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.",
+   "aviso": "",
+   "titulo": "Gustavo Martins e Claudio Birra cantam Jobim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "endereco": "Rua Duvivier, 37",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Gustavo Martins e Claudio Birra cantam Tom Jobim no Bottle's Bar, no Beco das Garrafas, em Copacabana.",
+   "fonte": "Beco das Garrafas (programação oficial)",
+   "link": "https://becodasgarrafas.com.br/principal/events/",
+   "trecho_fonte": "15 / jan || GUSTAVO MARTINS E CLAUDIO BIRRA CANTAM JOBIM || 21:00 (SEXTA) | Bottle's Bar || R$ 100,00 || Rua Duvivier, 37 - Beco das Garrafas",
+   "id": "f-ace8121bb3",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
      "hora": "23:00"
     }
    ],
@@ -11710,6 +12533,39 @@
    "sinopse": "O Grupo Sons de Madeira, com cavaquinho, clarinete, fagote, violão de sete cordas e percussão, toca clássicos do choro na série Música no Museu, no CCBB.",
    "id": "f-fc37f2a734",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "",
+   "aviso": "",
+   "titulo": "Música no Museu: Grupo Sons de Madeira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Grupo Sons de Madeira (cavaquinho, clarineta, fagote, violão e percussão) toca clássicos do choro na série Música no Museu, às 12h30, na sala 26 do 4º andar. Entrada gratuita.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
+   "trecho_fonte": "Música no Museu || 20/01/27 a 27/01/27 || Classificação || Livre || Quartas, 12h30 || 4º andar - sala 26 || Entrada gratuita [...] 20/01, quarta || Músico: Grupo Sons de Madeira. Cavaquinho: Braulio Pereira; clarineta: Geyzi Moreira; fagote: Adiron Mauro; violão: Diogo 7 cordas e percussão: Luiz Paulo. || Programa: Clássicos do Chorinho.",
+   "id": "f-fe7746d4d4",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -13537,6 +14393,39 @@
    "trecho_fonte": "2027-01-26 20:00 até 2027-01-26 20:00 | Almoço de Domingo | Teatro Claro MAIS RJ | Comédia | de R$ 50,00 a R$ 140,00 (o menor pode ser meia) | classificação: 12 Anos | https://uhuu.com/evento/rj/rio-de-janeiro/almoco-de-domingo-17284 | texto da página: Quem fala que família é tudo igual, está mentindo. Nesta comédia, Donna e Igna apesar de irmãs são pessoas completamente diferentes. Elas nunca convivem e quando se encontram é sempre uma briga. Agora são obrigadas a se reencontrarem após saberem do falecimento da avó. Já sabem o que esperar desses encontro marcado mas não existe alternativa. Ao desenrolar do enredo nós vamos descobrindo a história de cada uma e percebendo que apesar das duas irmãs acreditarem que se conhecem profundamente, descobrem que ainda têm muito a aprender uma sobre a outra. Com muito humor e ironia, essa peça leva para os palcos o universal tema da família. Das re",
    "id": "f-c2408cbecc",
    "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-27",
+     "hora": "12:30"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "",
+   "aviso": "",
+   "titulo": "Música no Museu: Alda Leonor",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "endereco": "Rua Primeiro de Março, 66",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "A pianista Alda Leonor toca clássicos brasileiros na série Música no Museu, às 12h30, na sala 26 do 4º andar. Entrada gratuita.",
+   "fonte": "CCBB Rio (programação oficial)",
+   "link": "https://ccbb.com.br/rio-de-janeiro/programacao/musica-no-museu-2/",
+   "trecho_fonte": "Música no Museu || 20/01/27 a 27/01/27 || Classificação || Livre || Quartas, 12h30 || 4º andar - sala 26 || Entrada gratuita [...] 27/01, quarta || Músico: Alda Leonor, piano. || Programa: Clássicos nacionais.",
+   "id": "f-d0b8cf0655",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,

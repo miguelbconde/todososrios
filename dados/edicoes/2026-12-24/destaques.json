@@ -342,8 +342,8 @@
     "automatico": true
    },
    {
-    "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
+    "id": "f-408954da9a",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    },
    {
@@ -359,13 +359,13 @@
     "automatico": true
    },
    {
-    "id": "f-b9233ae8e4",
+    "id": "f-408954da9a",
     "porque": "A preço popular, em Centro.",
     "automatico": true
    },
    {
-    "id": "f-ae87c0f6a3",
-    "porque": "Em Centro.",
+    "id": "f-b9233ae8e4",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -398,7 +398,7 @@
     "automatico": true
    },
    {
-    "id": "f-b9233ae8e4",
+    "id": "f-408954da9a",
     "porque": "A preço popular, em Centro.",
     "automatico": true
    }
@@ -483,8 +483,8 @@
     "automatico": true
    },
    {
-    "id": "f-ae87c0f6a3",
-    "porque": "Em Centro.",
+    "id": "f-408954da9a",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -570,6 +570,11 @@
     "id": "f-a92a19f25d",
     "porque": "Em Cinelândia.",
     "automatico": true
+   },
+   {
+    "id": "f-408954da9a",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
    }
   ],
   "2027-02-05": [
@@ -579,10 +584,29 @@
     "automatico": true
    }
   ],
+  "2027-02-06": [
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
+   }
+  ],
   "2027-02-07": [
    {
     "id": "f-8bbab245cf",
     "porque": "Em Barra da Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-02-11": [
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -593,8 +617,27 @@
     "automatico": true
    },
    {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
+   },
+   {
     "id": "f-c921dcbea8",
     "porque": "Em Cidade Nova.",
+    "automatico": true
+   }
+  ],
+  "2027-02-13": [
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-02-14": [
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -629,6 +672,20 @@
     "automatico": true
    }
   ],
+  "2027-02-18": [
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-02-19": [
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
+   }
+  ],
   "2027-02-20": [
    {
     "id": "f-be4e738cb2",
@@ -641,8 +698,15 @@
     "automatico": true
    },
    {
-    "id": "f-d055ca3382",
-    "porque": "Em Glória.",
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-02-21": [
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -663,12 +727,22 @@
     "id": "f-307f4e0961",
     "porque": "Em Cinelândia.",
     "automatico": true
+   },
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
    }
   ],
   "2027-02-26": [
    {
     "id": "f-f65ddfb6f8",
     "porque": "Em Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -677,12 +751,22 @@
     "id": "f-a08c8c2067",
     "porque": "Em Copacabana.",
     "automatico": true
+   },
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
+    "automatico": true
    }
   ],
   "2027-02-28": [
    {
     "id": "f-7d17f10cba",
     "porque": "De graça, em Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-d327c2ced6",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    },
    {
@@ -759,12 +843,19 @@
   "2027-02-03",
   "2027-02-04",
   "2027-02-05",
+  "2027-02-06",
   "2027-02-07",
+  "2027-02-11",
   "2027-02-12",
+  "2027-02-13",
+  "2027-02-14",
   "2027-02-15",
   "2027-02-16",
   "2027-02-17",
+  "2027-02-18",
+  "2027-02-19",
   "2027-02-20",
+  "2027-02-21",
   "2027-02-24",
   "2027-02-25",
   "2027-02-26",

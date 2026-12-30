@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:f-595593c774-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20261230T200000Z
 DTEND:20261230T220000Z
 SUMMARY:Samba do Velho Preto
@@ -24,7 +24,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-25c9de2d70-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270105T210000Z
 DTEND:20270105T230000Z
 SUMMARY:Resenha Délcio Luiz
@@ -39,7 +39,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-25c9de2d70-2@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270119T210000Z
 DTEND:20270119T230000Z
 SUMMARY:Resenha Délcio Luiz
@@ -54,7 +54,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-0b9491a0cf-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270106T220000Z
 DTEND:20270107T000000Z
 SUMMARY:Revelação no Bar da Lapa
@@ -68,7 +68,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-0b9491a0cf-2@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270113T220000Z
 DTEND:20270114T000000Z
 SUMMARY:Revelação no Bar da Lapa
@@ -82,7 +82,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-a57e2fbc16-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20261230T223000Z
 DTEND:20261231T003000Z
 SUMMARY:O Xaxadinho no Severyna
@@ -96,7 +96,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f0e8bb5026-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20261231T000000Z
 DTEND:20261231T020000Z
 SUMMARY:Festival de Verão do Rio: Alok – Rave the World
@@ -111,7 +111,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f9ce995f28-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
 SUMMARY:Réveillon com Samba da Constituição
@@ -126,7 +126,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-7d1099f28a-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20261231T230000Z
 DTEND:20270101T010000Z
 SUMMARY:João Gomes
@@ -141,7 +141,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-af2c20d966-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20261231T230000Z
 DTEND:20270101T010000Z
 SUMMARY:Réveillon com o Baile Charme do Guto DJ
@@ -156,7 +156,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2e7d7d7aa9-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270101T180000Z
 DTEND:20270101T200000Z
 SUMMARY:Abrindo Caminhos: Terreiro de Crioulo no Renascença
@@ -173,7 +173,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-75a18cd8c7-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270101T210000Z
 DTEND:20270101T230000Z
 SUMMARY:Forró da Praça
@@ -186,7 +186,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-75a18cd8c7-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270108T210000Z
 DTEND:20270108T230000Z
 SUMMARY:Forró da Praça
@@ -199,7 +199,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-b72825cc62-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270101T220000Z
 DTEND:20270102T000000Z
 SUMMARY:Festival de Verão do Rio: Festa RARO
@@ -216,7 +216,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-ea98e2a46e-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270102T130000Z
 DTEND:20270102T150000Z
 SUMMARY:Feijoada da Família Portelense
@@ -231,7 +231,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-eb9e2e57c0-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270102T220000Z
 DTEND:20270103T000000Z
 SUMMARY:Se Essa Rua Fosse Pop na Praça Tiradentes
@@ -247,7 +247,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-ee9fdd6c71-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270102T220000Z
 DTEND:20270103T000000Z
 SUMMARY:Festival de Verão do Rio: Rio Folia\, com Ivete Sangalo e Babado
@@ -264,7 +264,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5e0f7cddba-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270103T180000Z
 DTEND:20270103T200000Z
 SUMMARY:Então Tah! – Roda de Samba LGBTQIAPN+
@@ -279,7 +279,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-ff2363c326-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270103T190000Z
 DTEND:20270103T210000Z
 SUMMARY:Festival de Verão do Rio: Sound of Sunset\, com Mochakk
@@ -295,7 +295,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-9336500e32-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270103T210000Z
 DTEND:20270103T230000Z
 SUMMARY:Arlindinho canta Arlindo
@@ -310,7 +310,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-91b086fbed-2@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270131T220000Z
 DTEND:20270201T000000Z
 SUMMARY:Sambinha do Bosque
@@ -324,7 +324,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-0f4cb1cf21-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270104T180000Z
 DTEND:20270104T200000Z
 SUMMARY:Resenha Pagode e Chinelo
@@ -338,7 +338,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-1c303ddcaa-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270104T193000Z
 DTEND:20270104T213000Z
 SUMMARY:Samba do Trabalhador com Moacyr Luz
@@ -356,7 +356,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-1c303ddcaa-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270111T193000Z
 DTEND:20270111T213000Z
 SUMMARY:Samba do Trabalhador com Moacyr Luz
@@ -374,7 +374,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5fa054c855-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270104T220000Z
 DTEND:20270105T000000Z
 SUMMARY:Forró no Hops Rio
@@ -388,7 +388,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2e505907b4-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270105T210000Z
 DTEND:20270105T230000Z
 SUMMARY:Pagode da Garagem Toda Terça Não Se Esqueça
@@ -404,7 +404,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-154540eb84-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270106T000000Z
 DTEND:20270106T020000Z
 SUMMARY:Fernando Jovem com Samba Trombonado
@@ -418,7 +418,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-30327b9bf9-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270106T220000Z
 DTEND:20270107T000000Z
 SUMMARY:Aurora – O Despertar da Mulher Exausta
@@ -431,22 +431,8 @@ URL:https://bileto.sympla.com.br/event/130603
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:f-30327b9bf9-10@todososrios.rio
-DTSTAMP:20261230T134957Z
-DTSTART:20270120T220000Z
-DTEND:20270121T000000Z
-SUMMARY:Aurora – O Despertar da Mulher Exausta
-LOCATION:Teatro Firjan SESI Centro\, Avenida Graça Aranha\, 1 – Centro
-DESCRIPTION:"Aurora – O Despertar da Mulher Exausta" em temporada no Te
- atro Firjan SESI Centro\, de 6 a 31 de janeiro.\n\nPreço não informado
- \n\nFonte: https://bileto.sympla.com.br/event/130603\nTodos os Rios — 
- agenda cultural aberta do Rio
-URL:https://bileto.sympla.com.br/event/130603
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:f-06dd475720-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270107T220000Z
 DTEND:20270108T000000Z
 SUMMARY:Unidos da Tijuca: festa de 95 anos
@@ -461,36 +447,8 @@ URL:https://www.sympla.com.br/evento/gres-unidos-da-tijuca-festa-de-95-an
 CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
-UID:f-ae87c0f6a3-8@todososrios.rio
-DTSTAMP:20261230T134957Z
-DTSTART:20270121T220000Z
-DTEND:20270122T000000Z
-SUMMARY:A Partilha
-LOCATION:Teatro Sesc Ginástico\, Av. Graça Aranha\, 187 – Centro
-DESCRIPTION:Depois da morte da mãe\, quatro irmãs se reencontram para d
- ividir a herança da família.\n\nPreço não informado · 12 anos\n\nFo
- nte: https://www.ingresso.com/espetaculos/a-partilha\nTodos os Rios — 
- agenda cultural aberta do Rio
-URL:https://www.ingresso.com/espetaculos/a-partilha
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
-UID:f-ae87c0f6a3-12@todososrios.rio
-DTSTAMP:20261230T134957Z
-DTSTART:20270128T220000Z
-DTEND:20270129T000000Z
-SUMMARY:A Partilha
-LOCATION:Teatro Sesc Ginástico\, Av. Graça Aranha\, 187 – Centro
-DESCRIPTION:Depois da morte da mãe\, quatro irmãs se reencontram para d
- ividir a herança da família.\n\nPreço não informado · 12 anos\n\nFo
- nte: https://www.ingresso.com/espetaculos/a-partilha\nTodos os Rios — 
- agenda cultural aberta do Rio
-URL:https://www.ingresso.com/espetaculos/a-partilha
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:f-e485b64c04-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270107T220000Z
 DTEND:20270108T000000Z
 SUMMARY:Quintas Autorais: Diogo Mirandela apresenta Animal Político
@@ -506,7 +464,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-c921dcbea8-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270212T210000Z
 DTEND:20270212T230000Z
 SUMMARY:Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangue
@@ -523,7 +481,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-619ec2e94c-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270108T223000Z
 DTEND:20270109T003000Z
 SUMMARY:Elymar Santos: Estrela Luminosa
@@ -537,7 +495,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-c7bdc6243a-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270109T000000Z
 DTEND:20270109T020000Z
 SUMMARY:Ensaio geral do Bangalafumenga
@@ -552,7 +510,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-617a2ce449-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270110T183000Z
 DTEND:20270110T203000Z
 SUMMARY:Ateliês de arte de férias: aquarela\, cor\, nanquim e desenho
@@ -568,7 +526,7 @@ CATEGORIES:Artes Visuais\,Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-617a2ce449-2@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270116T183000Z
 DTEND:20270116T203000Z
 SUMMARY:Ateliês de arte de férias: aquarela\, cor\, nanquim e desenho
@@ -584,7 +542,7 @@ CATEGORIES:Artes Visuais\,Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-617a2ce449-5@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270124T183000Z
 DTEND:20270124T203000Z
 SUMMARY:Ateliês de arte de férias: aquarela\, cor\, nanquim e desenho
@@ -600,7 +558,7 @@ CATEGORIES:Artes Visuais\,Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-617a2ce449-6@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270130T183000Z
 DTEND:20270130T203000Z
 SUMMARY:Ateliês de arte de férias: aquarela\, cor\, nanquim e desenho
@@ -616,7 +574,7 @@ CATEGORIES:Artes Visuais\,Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-a42d2e825e-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270109T190000Z
 DTEND:20270109T210000Z
 SUMMARY:Baile Charme de Madureira no Parque Madureira
@@ -632,7 +590,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-806bb9537b-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270109T223000Z
 DTEND:20270110T003000Z
 SUMMARY:Moyseis Marques canta Luiz Carlos da Vila
@@ -647,7 +605,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-46785edcd0-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270110T010000Z
 DTEND:20270110T030000Z
 SUMMARY:Baile Charme do Viaduto de Madureira
@@ -663,7 +621,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-46785edcd0-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270117T010000Z
 DTEND:20270117T030000Z
 SUMMARY:Baile Charme do Viaduto de Madureira
@@ -679,7 +637,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-50dc800f6b-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270110T140000Z
 DTEND:20270110T160000Z
 SUMMARY:Céu na Terra: ensaio aberto na Fundição Progresso
@@ -697,7 +655,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-50dc800f6b-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270117T140000Z
 DTEND:20270117T160000Z
 SUMMARY:Céu na Terra: ensaio aberto na Fundição Progresso
@@ -715,7 +673,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2bc826b5f8-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270110T180000Z
 DTEND:20270110T200000Z
 SUMMARY:O Incrível Mago das Megabolhas
@@ -731,7 +689,7 @@ CATEGORIES:Infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d21553e8cc-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270111T220000Z
 DTEND:20270112T000000Z
 SUMMARY:Cordão do Boitatá: primeiro ensaio do Carnaval 2027\, com Teres
@@ -750,7 +708,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270111T220000Z
 DTEND:20270112T000000Z
 SUMMARY:O Formigueiro
@@ -764,7 +722,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270112T220000Z
 DTEND:20270113T000000Z
 SUMMARY:O Formigueiro
@@ -778,7 +736,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-2@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270118T220000Z
 DTEND:20270119T000000Z
 SUMMARY:O Formigueiro
@@ -792,7 +750,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-4@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270125T220000Z
 DTEND:20270126T000000Z
 SUMMARY:O Formigueiro
@@ -806,7 +764,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-6@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270201T220000Z
 DTEND:20270202T000000Z
 SUMMARY:O Formigueiro
@@ -820,7 +778,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d3cd20fe6a-7@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270202T220000Z
 DTEND:20270203T000000Z
 SUMMARY:O Formigueiro
@@ -834,7 +792,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5fdc8179d2-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270215T230000Z
 DTEND:20270216T010000Z
 SUMMARY:Nany (En)canta
@@ -848,7 +806,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-1bdbe55dd9-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270112T213000Z
 DTEND:20270112T233000Z
 SUMMARY:Pedro Alvorada
@@ -862,7 +820,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-4484b236d9-2@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270127T183000Z
 DTEND:20270127T203000Z
 SUMMARY:Ateliês de arte: Palavra
@@ -876,8 +834,98 @@ URL:https://casarobertomarinho.org.br/acontece/644?locale=pt-BR
 CATEGORIES:Artes Visuais
 END:VEVENT
 BEGIN:VEVENT
+UID:f-408954da9a-5@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270120T220000Z
+DTEND:20270121T000000Z
+SUMMARY:Karamazovianas
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Inspirada em "Os Irmãos Karamázov"\, de Dostoiévski\, a pe
+ ça põe as palhaças-cientistas Betinha (Flávia Pyramo) e Win (Carolin
+ a Virgüez) para dissecar Ivan Karamázov depois do parricídio\, entre 
+ o humor nonsense e o julgamento moral. Direção de arte de Ronaldo Frag
+ a.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 12 anos\n\nFonte: https://ccbb.c
+ om.br/rio-de-janeiro/programacao/karamazovianas-2/\nTodos os Rios — ag
+ enda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/karamazovianas-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-408954da9a-6@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270121T220000Z
+DTEND:20270122T000000Z
+SUMMARY:Karamazovianas
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Inspirada em "Os Irmãos Karamázov"\, de Dostoiévski\, a pe
+ ça põe as palhaças-cientistas Betinha (Flávia Pyramo) e Win (Carolin
+ a Virgüez) para dissecar Ivan Karamázov depois do parricídio\, entre 
+ o humor nonsense e o julgamento moral. Direção de arte de Ronaldo Frag
+ a.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 12 anos\n\nFonte: https://ccbb.c
+ om.br/rio-de-janeiro/programacao/karamazovianas-2/\nTodos os Rios — ag
+ enda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/karamazovianas-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-408954da9a-8@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270123T210000Z
+DTEND:20270123T230000Z
+SUMMARY:Karamazovianas
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Inspirada em "Os Irmãos Karamázov"\, de Dostoiévski\, a pe
+ ça põe as palhaças-cientistas Betinha (Flávia Pyramo) e Win (Carolin
+ a Virgüez) para dissecar Ivan Karamázov depois do parricídio\, entre 
+ o humor nonsense e o julgamento moral. Direção de arte de Ronaldo Frag
+ a.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 12 anos\n\nFonte: https://ccbb.c
+ om.br/rio-de-janeiro/programacao/karamazovianas-2/\nTodos os Rios — ag
+ enda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/karamazovianas-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-408954da9a-12@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270128T220000Z
+DTEND:20270129T000000Z
+SUMMARY:Karamazovianas
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Inspirada em "Os Irmãos Karamázov"\, de Dostoiévski\, a pe
+ ça põe as palhaças-cientistas Betinha (Flávia Pyramo) e Win (Carolin
+ a Virgüez) para dissecar Ivan Karamázov depois do parricídio\, entre 
+ o humor nonsense e o julgamento moral. Direção de arte de Ronaldo Frag
+ a.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 12 anos\n\nFonte: https://ccbb.c
+ om.br/rio-de-janeiro/programacao/karamazovianas-2/\nTodos os Rios — ag
+ enda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/karamazovianas-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-408954da9a-17@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270204T220000Z
+DTEND:20270205T000000Z
+SUMMARY:Karamazovianas
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Inspirada em "Os Irmãos Karamázov"\, de Dostoiévski\, a pe
+ ça põe as palhaças-cientistas Betinha (Flávia Pyramo) e Win (Carolin
+ a Virgüez) para dissecar Ivan Karamázov depois do parricídio\, entre 
+ o humor nonsense e o julgamento moral. Direção de arte de Ronaldo Frag
+ a.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 12 anos\n\nFonte: https://ccbb.c
+ om.br/rio-de-janeiro/programacao/karamazovianas-2/\nTodos os Rios — ag
+ enda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/karamazovianas-2/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:f-10fb0dcf98-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270113T230000Z
 DTEND:20270114T010000Z
 SUMMARY:Suzy Brasil em Massagem Tântrica
@@ -893,8 +941,246 @@ URL:https://uhuu.com/evento/rj/rio-de-janeiro/suzy-brasil-em-massagem-tan
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
+UID:f-d327c2ced6-14@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270206T210000Z
+DTEND:20270206T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-15@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270207T210000Z
+DTEND:20270207T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-16@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270211T210000Z
+DTEND:20270211T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-17@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270212T210000Z
+DTEND:20270212T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-18@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270213T210000Z
+DTEND:20270213T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-19@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270214T210000Z
+DTEND:20270214T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-20@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270218T210000Z
+DTEND:20270218T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-21@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270219T210000Z
+DTEND:20270219T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-22@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270220T210000Z
+DTEND:20270220T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-23@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270221T210000Z
+DTEND:20270221T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-24@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270225T210000Z
+DTEND:20270225T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-25@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270226T210000Z
+DTEND:20270226T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-26@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:f-d327c2ced6-27@todososrios.rio
+DTSTAMP:20261230T135311Z
+DTSTART:20270228T210000Z
+DTEND:20270228T230000Z
+SUMMARY:A História do Fogo
+LOCATION:Centro Cultural Banco do Brasil (CCBB)\, Rua Primeiro de Março\
+ , 66 – Centro
+DESCRIPTION:Uma pesquisadora de incêndios e mudanças climáticas é con
+ frontada pelo sofrimento do filho adolescente\, e passado e presente se 
+ cruzam. Texto de Sílvia Gomez\, direção de Gabriel Fontes Paiva\, com
+  Malu Galli e Alejandro Claveaux.\n\nR$ 30 (inteira)\; R$ 15 (meia) · 1
+ 6 anos\n\nFonte: https://ccbb.com.br/rio-de-janeiro/programacao/historia
+ -do-fogo/\nTodos os Rios — agenda cultural aberta do Rio
+URL:https://ccbb.com.br/rio-de-janeiro/programacao/historia-do-fogo/
+CATEGORIES:Teatro
+END:VEVENT
+BEGIN:VEVENT
 UID:f-07662001e6-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270114T220000Z
 DTEND:20270115T000000Z
 SUMMARY:Quintas Autorais: Luxuosa Decoração Opcional ao vivo
@@ -911,7 +1197,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-408b406f2f-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270114T220000Z
 DTEND:20270115T000000Z
 SUMMARY:Arrasta-pé Latino com Banda Tocaia
@@ -927,7 +1213,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-b9233ae8e4-4@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270121T220000Z
 DTEND:20270122T000000Z
 SUMMARY:Dois Papas
@@ -942,24 +1228,8 @@ URL:https://www.bilheteriadigital.com/dois-papas-19h-14-de-janeiro
 CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:f-b9233ae8e4-6@todososrios.rio
-DTSTAMP:20261230T134957Z
-DTSTART:20270123T210000Z
-DTEND:20270123T230000Z
-SUMMARY:Dois Papas
-LOCATION:Caixa Cultural – Teatro Nelson Rodrigues\, Av. República do P
- araguai\, 230 – Centro
-DESCRIPTION:Celso Frateschi e Zécarlos Machado vivem o Papa Bento XVI e 
- o cardeal Jorge Bergoglio no texto de Anthony McCarten\, com direção d
- e Munir Kanaan.\n\nR$ 40 (plateia) e R$ 30 (balcão)\, inteira\; meia R$
-  20 e R$ 15 · 14 anos\n\nFonte: https://www.bilheteriadigital.com/dois-
- papas-19h-14-de-janeiro\nTodos os Rios — agenda cultural aberta do Rio
-URL:https://www.bilheteriadigital.com/dois-papas-19h-14-de-janeiro
-CATEGORIES:Teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:f-75cdb431e3-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270114T223000Z
 DTEND:20270115T003000Z
 SUMMARY:Tributo a Tim Maia\, com André Marçal
@@ -973,7 +1243,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-4370a4f1fe-5@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270122T190000Z
 DTEND:20270122T210000Z
 SUMMARY:Miraculous – O Show Oficial da Ladybug
@@ -990,7 +1260,7 @@ CATEGORIES:Infantil\,Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-9ff4290177-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270115T200000Z
 DTEND:20270115T220000Z
 SUMMARY:Charminho de Sexta
@@ -1005,7 +1275,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-6e3461af03-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270115T230000Z
 DTEND:20270116T010000Z
 SUMMARY:Chico Chico no Circo Voador
@@ -1019,7 +1289,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-3d8dbd416e-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270116T000000Z
 DTEND:20270116T020000Z
 SUMMARY:Ensaio técnico da Série Ouro: São Clemente\, Inocentes de Belf
@@ -1038,7 +1308,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2fe5076eff-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
 SUMMARY:Péricles
@@ -1052,7 +1322,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e2b4d2499e-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270117T210000Z
 DTEND:20270117T230000Z
 SUMMARY:Ensaio técnico da Série Ouro: Unidos da Ponte\, Bangu\, Acadêm
@@ -1071,7 +1341,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-96de8acade-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270117T220000Z
 DTEND:20270118T000000Z
 SUMMARY:Dr. Felipe Arthur: Nos Anais da Justiça
@@ -1086,7 +1356,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e2e2b1b2f3-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270119T220000Z
 DTEND:20270120T000000Z
 SUMMARY:Roda de Samba Embalaê no Manga Bar
@@ -1101,7 +1371,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-bc8ee4d1f0-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270120T170000Z
 DTEND:20270120T190000Z
 SUMMARY:Festa de 88 anos da Ala dos Compositores da Mangueira
@@ -1118,7 +1388,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-09d4444bd6-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270120T200000Z
 DTEND:20270120T220000Z
 SUMMARY:Palco Âmbar: Gabi Blue
@@ -1132,7 +1402,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-14b2a2d247-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270121T230000Z
 DTEND:20270122T010000Z
 SUMMARY:Liz Rosa visita Jobim
@@ -1146,7 +1416,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e76aa0e4f0-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270122T233000Z
 DTEND:20270123T013000Z
 SUMMARY:Diego Besou em Upa que Pariu
@@ -1161,7 +1431,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-3ba5c300bd-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270123T000000Z
 DTEND:20270123T020000Z
 SUMMARY:The Wailers e Pato Banton
@@ -1177,7 +1447,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2d9b647108-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270123T210000Z
 DTEND:20270123T230000Z
 SUMMARY:Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na pr
@@ -1193,7 +1463,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-162e3eb0a9-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270124T000000Z
 DTEND:20270124T020000Z
 SUMMARY:Baco Exu do Blues
@@ -1210,7 +1480,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-6dad32d7c9-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270124T150000Z
 DTEND:20270124T170000Z
 SUMMARY:Vila Anime – Edição Verão 2027
@@ -1224,7 +1494,7 @@ CATEGORIES:Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-26e95ea7b2-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270124T200000Z
 DTEND:20270124T220000Z
 SUMMARY:Ensaio técnico do Grupo Especial: Vila Isabel\, Mocidade e Unido
@@ -1244,7 +1514,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5b5c86ca14-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270125T230000Z
 DTEND:20270126T010000Z
 SUMMARY:Felipe Ferreira: Desfazendo Ideias
@@ -1259,7 +1529,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-95cab216ad-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270126T223000Z
 DTEND:20270127T003000Z
 SUMMARY:Bluchanga: um tributo a João Donato
@@ -1273,7 +1543,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5649c647c0-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270126T230000Z
 DTEND:20270127T010000Z
 SUMMARY:Tom Jobim: uma biografia orquestrada
@@ -1288,7 +1558,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-b953f68f34-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270126T230000Z
 DTEND:20270127T010000Z
 SUMMARY:Flávio Andrade: Sobrevivendo à Própria Família
@@ -1303,7 +1573,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-686ba32d28-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270127T230000Z
 DTEND:20270128T010000Z
 SUMMARY:U2 One Love & Orquestra
@@ -1318,7 +1588,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-7eb94b05db-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270127T230000Z
 DTEND:20270128T010000Z
 SUMMARY:Jhordan Matheus: Passando de Fase (Realengo)
@@ -1333,7 +1603,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-2f821a8c3d-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270128T223000Z
 DTEND:20270129T003000Z
 SUMMARY:Brasil Adentro – Viola na mão e pé na estrada
@@ -1348,7 +1618,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d059749940-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270129T000000Z
 DTEND:20270129T020000Z
 SUMMARY:Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador)
@@ -1365,7 +1635,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-101e3d3164-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270129T223000Z
 DTEND:20270130T003000Z
 SUMMARY:Fátima Guedes: Mulheres que Amam Demais
@@ -1380,7 +1650,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-5492693305-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270130T000000Z
 DTEND:20270130T020000Z
 SUMMARY:Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá)
@@ -1397,7 +1667,7 @@ CATEGORIES:Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-3d0d4c402e-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270130T010000Z
 DTEND:20270130T030000Z
 SUMMARY:Fervo da Lud
@@ -1412,7 +1682,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-7f6ca57f3a-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270130T190000Z
 DTEND:20270130T210000Z
 SUMMARY:Ópera do Sertão
@@ -1427,7 +1697,7 @@ CATEGORIES:Música\,Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-7f6ca57f3a-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270130T223000Z
 DTEND:20270131T003000Z
 SUMMARY:Ópera do Sertão
@@ -1442,7 +1712,7 @@ CATEGORIES:Música\,Teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:f-8b33a55f33-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270130T203000Z
 DTEND:20270130T223000Z
 SUMMARY:Ensaio técnico do Grupo Especial: Salgueiro\, Imperatriz e Porte
@@ -1462,7 +1732,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-c6a1ff2995-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270131T200000Z
 DTEND:20270131T220000Z
 SUMMARY:Ensaio técnico do Grupo Especial: Lavagem da Sapucaí\, Viradour
@@ -1481,7 +1751,7 @@ CATEGORIES:Festas & Feiras\,Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-919142e92e-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270202T210000Z
 DTEND:20270202T230000Z
 SUMMARY:Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval
@@ -1496,7 +1766,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-9744c84d2c-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270203T153000Z
 DTEND:20270203T173000Z
 SUMMARY:Do outro lado do carnaval: quatro pianos
@@ -1512,7 +1782,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-a92a19f25d-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270204T223000Z
 DTEND:20270205T003000Z
 SUMMARY:Mulheres de Chico no baile "Noite dos Mascarados"
@@ -1527,7 +1797,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-8bbab245cf-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270207T170000Z
 DTEND:20270207T190000Z
 SUMMARY:O Grande Bailinho: Bloco Maria Clara & JP
@@ -1543,7 +1813,7 @@ CATEGORIES:Infantil\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-c9d365f0fe-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270213T013000Z
 DTEND:20270213T033000Z
 SUMMARY:Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Mo
@@ -1558,7 +1828,7 @@ CATEGORIES:Música\,Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f5503a18ad-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270216T230000Z
 DTEND:20270217T010000Z
 SUMMARY:Bruno Procopio no Fima
@@ -1573,7 +1843,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-6bf602a71e-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270217T000000Z
 DTEND:20270217T020000Z
 SUMMARY:Jack Johnson: SURFILMUSIC Tour
@@ -1590,7 +1860,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-49eb177889-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270217T153000Z
 DTEND:20270217T173000Z
 SUMMARY:Leandro Turano\, piano
@@ -1605,7 +1875,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-bef357aab7-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270217T230000Z
 DTEND:20270218T010000Z
 SUMMARY:Serial Funkers: Clássicos
@@ -1620,7 +1890,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-7f77f011ea-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270220T170000Z
 DTEND:20270220T190000Z
 SUMMARY:Prática de Tango
@@ -1634,23 +1904,8 @@ URL:https://bileto.sympla.com.br/event/124956
 CATEGORIES:Festas & Feiras
 END:VEVENT
 BEGIN:VEVENT
-UID:f-d055ca3382-0@todososrios.rio
-DTSTAMP:20261230T134957Z
-DTSTART:20270220T230000Z
-DTEND:20270221T010000Z
-SUMMARY:Escafandristas
-LOCATION:Teatro TotalEnergies\, Rua do Russel\, 804 – Glória
-DESCRIPTION:O quarteto Escafandristas\, criado para os 80 anos de Chico B
- uarque\, com Alice Passos\, Luísa Lacerda\, Renato Frazão e Thiago Amu
- d\, mergulha no cancioneiro de Chico no Teatro TotalEnergies.\n\nPreço 
- não informado\n\nFonte: https://teatro.totalenergies.com.br/\nTodos os 
- Rios — agenda cultural aberta do Rio
-URL:https://teatro.totalenergies.com.br/
-CATEGORIES:Música
-END:VEVENT
-BEGIN:VEVENT
 UID:f-be4e738cb2-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270220T233000Z
 DTEND:20270221T013000Z
 SUMMARY:Legião Urbana tributo: MF Rock Brothers
@@ -1664,7 +1919,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-d7ab5d4cc6-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270224T153000Z
 DTEND:20270224T173000Z
 SUMMARY:Cecilia Guimarães e Ezequiel Peres\, pianos
@@ -1679,7 +1934,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-e97f81482d-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270224T230000Z
 DTEND:20270225T010000Z
 SUMMARY:Banca do Blues Sessions: Mokambo
@@ -1693,7 +1948,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-307f4e0961-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270225T223000Z
 DTEND:20270226T003000Z
 SUMMARY:Loulu Gilberto
@@ -1707,7 +1962,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-f65ddfb6f8-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270226T230000Z
 DTEND:20270227T010000Z
 SUMMARY:Marcos Gruender: Rocket Man\, uma noite para celebrar Elton John
@@ -1722,7 +1977,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-a08c8c2067-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270227T233000Z
 DTEND:20270228T013000Z
 SUMMARY:The Burning Love Band: An Elvis Tribute
@@ -1736,7 +1991,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-7d17f10cba-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270228T140000Z
 DTEND:20270228T160000Z
 SUMMARY:Victor Somma: Minimal Dreams
@@ -1752,7 +2007,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cc2ad4aca5-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270228T230000Z
 DTEND:20270301T010000Z
 SUMMARY:Jovem Guarda 60 anos: o show
@@ -1766,7 +2021,7 @@ CATEGORIES:Música
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-7f6a71ea58-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270131T180000Z
 DTEND:20270131T200000Z
 SUMMARY:Caminhos da Floresta
@@ -1781,7 +2036,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-887e90a5ee-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270125T200000Z
 DTEND:20270125T220000Z
 SUMMARY:Entre Dois Amores
@@ -1796,7 +2051,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-34e8ca4697-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270106T180000Z
 DTEND:20270106T200000Z
 SUMMARY:Kramer vs. Kramer
@@ -1811,7 +2066,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-cfbd435efa-1@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270205T203000Z
 DTEND:20270205T223000Z
 SUMMARY:O Diabo Veste Prada 2
@@ -1826,7 +2081,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-2748d0fc48-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270113T203000Z
 DTEND:20270113T223000Z
 SUMMARY:O Rio Selvagem
@@ -1841,7 +2096,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-b0b665d02f-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270107T203000Z
 DTEND:20270107T223000Z
 SUMMARY:Plenty – O Mundo de uma Mulher
@@ -1856,7 +2111,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-24c595ff8f-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270118T180000Z
 DTEND:20270118T200000Z
 SUMMARY:Sob o Domínio do Mal
@@ -1871,7 +2126,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-5e0dc5eb51-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270112T190000Z
 DTEND:20270112T210000Z
 SUMMARY:Azougue Nazaré + Maracatu\, maracatus
@@ -1887,7 +2142,7 @@ CATEGORIES:Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:grade-26658b9e9d-0@todososrios.rio
-DTSTAMP:20261230T134957Z
+DTSTAMP:20261230T135311Z
 DTSTART:20270119T213000Z
 DTEND:20270119T233000Z
 SUMMARY:Os portugueses do Soho – uma história que mudou a geografia
