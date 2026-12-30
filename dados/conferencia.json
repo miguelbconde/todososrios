@@ -1944,6 +1944,22 @@
    "veredito": "diverge",
    "detalhe": "Tá Sendo diz grátis; Sympla vende a partir de R$ 13,99; campo de datas da Sympla ainda em 26 e 27/12.",
    "resolucao": ""
+  },
+  {
+   "id": "f-104189ad79",
+   "titulo": "Pré-Réveillon do Arlindinho",
+   "campo": "bairro",
+   "veredito": "diverge",
+   "detalhe": "Bairro Centro; a Sympla dá Lapa.",
+   "resolucao": "Corrigido: bairro Lapa."
+  },
+  {
+   "id": "f-bf093c3aa5",
+   "titulo": "Mundo Bita: Festa dos Bichos",
+   "campo": "sinopse",
+   "veredito": "duvida",
+   "detalhe": "A fonte não diz que as três músicas estão no show.",
+   "resolucao": "Corrigido: sinopse reescrita sem afirmar o repertório do show."
   }
  ]
 }
