@@ -259,11 +259,11 @@
 - **30/12**: Festival de Verão do Rio: Alok – Rave the World; O Xaxadinho no Severyna; Samba do Velho Preto
 - **31/12**: João Gomes; Réveillon com Samba da Constituição; Réveillon com o Baile Charme do Guto DJ
 - **01/01**: Abrindo Caminhos: Terreiro de Crioulo no Renascença; Forró da Praça; Festival de Verão do Rio: Festa RARO
-- **02/01**: Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo; Se Essa Rua Fosse Pop na Praça Tiradentes; Feijoada da Família Portelense
+- **02/01**: Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo; Baile do Branco: primeiro Baile Charme do ano no Viaduto de Madureira; Feijoada da Família Portelense
 - **03/01**: Arlindinho canta Arlindo; Então Tah! – Roda de Samba LGBTQIAPN+; Festival de Verão do Rio: Sound of Sunset, com Mochakk
 - **04/01**: Samba do Trabalhador com Moacyr Luz; Resenha Pagode e Chinelo; Forró no Hops Rio
-- **05/01**: Fernando Jovem com Samba Trombonado; Resenha Délcio Luiz; Pagode da Garagem Toda Terça Não Se Esqueça
-- **06/01**: Revelação no Bar da Lapa; Kramer vs. Kramer; Aurora – O Despertar da Mulher Exausta
+- **05/01**: Marcos Ariel: Centenário de Antônio Carlos Jobim; Mar de Choro; Resenha Délcio Luiz
+- **06/01**: Dominic Miller in Concert, com participação de Ritchie; Revelação no Bar da Lapa; Aurora – O Despertar da Mulher Exausta
 - **07/01**: Unidos da Tijuca: festa de 95 anos; Plenty – O Mundo de uma Mulher; Quintas Autorais: Diogo Mirandela apresenta Animal Político
 - **08/01**: Elymar Santos: Estrela Luminosa; Forró da Praça; Ensaio geral do Bangalafumenga
 - **09/01**: Moyseis Marques canta Luiz Carlos da Vila; Baile Charme do Viaduto de Madureira; Baile Charme de Madureira no Parque Madureira
@@ -315,7 +315,7 @@
 
 Regras de curadoria:
 - ⚠️ 30/12 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
-- ⚠️ 02/01 — Falta um destaque na rua (o dia oferecia)
+- ⚠️ 06/01 — Falta a seção da vez: Cinema
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 31/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)

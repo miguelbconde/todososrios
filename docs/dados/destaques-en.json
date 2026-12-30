@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T10:53-03:00",
+ "atualizado_em": "2026-12-30T11:00-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -163,18 +163,18 @@
   },
   {
    "data": "2027-01-02",
-   "hora": "19:00",
-   "titulo": "Se Essa Rua Fosse Pop na Praça Tiradentes",
-   "local": "Praça Tiradentes",
-   "bairro": "Centro",
-   "porque": "The party's first edition of the year brings pagode and pop to Praça Tiradentes.",
+   "hora": "22:00",
+   "titulo": "Baile do Branco: primeiro Baile Charme do ano no Viaduto de Madureira",
+   "local": "Viaduto de Madureira",
+   "bairro": "Madureira",
+   "porque": "The first charme dance of the year under the Madureira overpass, for less than R$ 25.",
    "gratis": false,
-   "na_rua": false,
+   "na_rua": true,
    "areas": [
     "Música",
     "Festas & Feiras"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-eb9e2e57c0&dia=2027-01-02"
+   "pagina": "https://todososrios.com.br/en/#evento=f-1966bbd527&dia=2027-01-02"
   },
   {
    "data": "2027-01-03",
@@ -267,7 +267,7 @@
    "titulo": "Resenha Délcio Luiz",
    "local": "Beco do Rato",
    "bairro": "Lapa",
-   "porque": "Low-priced, in Lapa.",
+   "porque": "Délcio Luiz, writer of pagode hits, at a samba gathering in Beco do Rato.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -277,45 +277,31 @@
   },
   {
    "data": "2027-01-05",
-   "hora": "18:00",
-   "titulo": "Pagode da Garagem Toda Terça Não Se Esqueça",
-   "local": "Nova Gafieira (antiga Estudantina)",
-   "bairro": "Centro",
-   "porque": "Low-priced, in Centro.",
-   "gratis": false,
+   "hora": "19:00",
+   "titulo": "Mar de Choro",
+   "local": "Labuta Mar",
+   "bairro": "Glória",
+   "porque": "Free music by Guanabara Bay, at Labuta Mar, in Glória.",
+   "gratis": true,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-2e505907b4&dia=2027-01-05"
+   "pagina": "https://todososrios.com.br/en/#evento=f-35cd4b3c3d&dia=2027-01-05"
   },
   {
    "data": "2027-01-05",
    "hora": "21:00",
-   "titulo": "Fernando Jovem com Samba Trombonado",
-   "local": "Carioca da Gema",
-   "bairro": "Lapa",
-   "porque": "Low-priced, in Lapa.",
+   "titulo": "Marcos Ariel: Centenário de Antônio Carlos Jobim",
+   "local": "Beco das Garrafas – Bottle's Bar",
+   "bairro": "Copacabana",
+   "porque": "Pianist Marcos Ariel opens January's Tuesdays at Beco das Garrafas devoted to Tom Jobim's centenary.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-154540eb84&dia=2027-01-05"
-  },
-  {
-   "data": "2027-01-06",
-   "hora": "15:00",
-   "titulo": "Kramer vs. Kramer",
-   "local": "Centro Cultural Banco do Brasil (CCBB)",
-   "bairro": "Centro",
-   "porque": "Free, in Centro.",
-   "gratis": true,
-   "na_rua": false,
-   "areas": [
-    "Cinema"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=grade-34e8ca4697&dia=2027-01-06"
+   "pagina": "https://todososrios.com.br/en/#evento=f-fac6ca7c6c&dia=2027-01-05"
   },
   {
    "data": "2027-01-06",
@@ -323,7 +309,7 @@
    "titulo": "Revelação no Bar da Lapa",
    "local": "Bar da Lapa",
    "bairro": "Lapa",
-   "porque": "In Lapa.",
+   "porque": "Revelação, one of Brazil's most popular pagode groups, on stage at Bar da Lapa.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -337,13 +323,27 @@
    "titulo": "Aurora – O Despertar da Mulher Exausta",
    "local": "Teatro Firjan SESI Centro",
    "bairro": "Centro",
-   "porque": "In Centro.",
+   "porque": "Opening night of the January run at Teatro Firjan SESI Centro.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-30327b9bf9&dia=2027-01-06"
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "20:00",
+   "titulo": "Dominic Miller in Concert, com participação de Ritchie",
+   "local": "Manouche",
+   "bairro": "Jardim Botânico",
+   "porque": "Guitarist Dominic Miller, Sting's longtime partner, in a small club, with Ritchie as guest.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-8191bbf8ba&dia=2027-01-06"
   },
   {
    "data": "2027-01-07",

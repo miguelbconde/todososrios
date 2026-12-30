@@ -49,8 +49,8 @@
     "porque": "Ivete Sangalo e o Babado Novo juntos numa noite de axé à beira da Baía."
    },
    {
-    "id": "f-eb9e2e57c0",
-    "porque": "A primeira edição do ano da festa leva pagode e pop para a Praça Tiradentes."
+    "id": "f-1966bbd527",
+    "porque": "O primeiro baile charme do ano embaixo do Viaduto de Madureira, a menos de R$ 25."
    },
    {
     "id": "f-ea98e2a46e",
@@ -87,36 +87,30 @@
   ],
   "2027-01-05": [
    {
-    "id": "f-154540eb84",
-    "porque": "A preço popular, em Lapa.",
-    "automatico": true
+    "id": "f-fac6ca7c6c",
+    "porque": "O pianista Marcos Ariel abre no Beco das Garrafas as terças de janeiro dedicadas ao centenário de Tom Jobim."
+   },
+   {
+    "id": "f-35cd4b3c3d",
+    "porque": "Música de graça à beira da Baía de Guanabara, no Labuta Mar, na Glória."
    },
    {
     "id": "f-25c9de2d70",
-    "porque": "A preço popular, em Lapa.",
-    "automatico": true
-   },
-   {
-    "id": "f-2e505907b4",
-    "porque": "A preço popular, em Centro.",
-    "automatico": true
+    "porque": "Délcio Luiz, autor de sucessos do pagode, numa resenha de samba no Beco do Rato."
    }
   ],
   "2027-01-06": [
    {
-    "id": "f-0b9491a0cf",
-    "porque": "Em Lapa.",
-    "automatico": true
+    "id": "f-8191bbf8ba",
+    "porque": "O guitarrista Dominic Miller, parceiro de longa data de Sting, num clube pequeno, com Ritchie de convidado."
    },
    {
-    "id": "grade-34e8ca4697",
-    "porque": "De graça, em Centro.",
-    "automatico": true
+    "id": "f-0b9491a0cf",
+    "porque": "O Revelação, um dos grupos de pagode mais populares do país, no palco do Bar da Lapa."
    },
    {
     "id": "f-30327b9bf9",
-    "porque": "Em Centro.",
-    "automatico": true
+    "porque": "Estreia da temporada de janeiro no Teatro Firjan SESI Centro."
    }
   ],
   "2027-01-07": [
@@ -811,8 +805,6 @@
   }
  ],
  "automaticos": [
-  "2027-01-05",
-  "2027-01-06",
   "2027-01-07",
   "2027-01-08",
   "2027-01-09",
