@@ -289,18 +289,6 @@
    "motivo": "a listagem não diz o que é"
   },
   {
-   "fonte": "Shotgun",
-   "titulo": "Leitura da Shotgun (lista do Rio)",
-   "data": "2026-12-28",
-   "motivo": "a ferramenta de leitura de páginas ficou sem permissão de novo nesta rodada"
-  },
-  {
-   "fonte": "CidadeCULT",
-   "titulo": "Feed Agenda Rio do CidadeCULT",
-   "data": "2026-12-28",
-   "motivo": "a ferramenta de leitura de páginas ficou sem permissão de novo nesta rodada"
-  },
-  {
    "fonte": "FPLAT_sympla",
    "titulo": "MPB4: Esperança Brasil (Teatro Rival, 26 e 27/2)",
    "data": "2027-02-26",
@@ -341,6 +329,54 @@
    "titulo": "Galeria Movimento: lançamento do livro Promise of the Possible e ocupação Tinho",
    "data": "2026-12-28",
    "motivo": "manchete sem dias"
+  },
+  {
+   "fonte": "F019",
+   "titulo": "Trisca Mistura – festival de arte com crianças (CCBB, 9/1 a 5/2)",
+   "data": "2027-01-09",
+   "motivo": "não deu tempo; vários espetáculos com dias próprios"
+  },
+  {
+   "fonte": "F136",
+   "titulo": "Férias no Museu do Pontal (7 a 24/1)",
+   "data": "2027-01-07",
+   "motivo": "não deu tempo; conferir a grade diária"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Trupe da Patrulha (Teatro Vanucci, 3/1, 11h)",
+   "data": "2027-01-03",
+   "motivo": "a fonte não diz o que é"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Bileto sem hora ou sem dias: Inventor de Inutilezas (Ziembinski), Nem tão preto assim (Centro Coreográfico), Laroyê (Miguel Falabella), Maria Padilha (Del'Art), A Última Professora da Terra",
+   "data": "2027-01-08",
+   "motivo": "a listagem não dá dias, hora ou gênero"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Linhas novas do Tá Sendo de 6 a 20/1 (rodas, forrós, ensaios de blocos e escolas, tributos de rock)",
+   "data": "2027-01-06",
+   "motivo": "não deu tempo nesta rodada"
+  },
+  {
+   "fonte": "F016",
+   "titulo": "Samba d'Jorge (Carioca da Gema): página da Zig chamada 11/01 marca 15/1 às 18h30",
+   "data": "2027-01-15",
+   "motivo": "datas em conflito na venda"
+  },
+  {
+   "fonte": "Shotgun",
+   "titulo": "Leitura da Shotgun (lista do Rio)",
+   "data": "2026-12-30",
+   "motivo": "a ferramenta de leitura de páginas ficou sem permissão de novo nesta rodada"
+  },
+  {
+   "fonte": "CidadeCULT",
+   "titulo": "Feed Agenda Rio do CidadeCULT",
+   "data": "2026-12-30",
+   "motivo": "a ferramenta de leitura de páginas ficou sem permissão de novo nesta rodada"
   }
  ]
 }
