@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T10:11-03:00",
+ "atualizado_em": "2026-12-30T10:49-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
@@ -263,23 +263,9 @@
   },
   {
    "data": "2027-01-05",
-   "hora": "19:00",
-   "titulo": "Mar de Choro",
-   "local": "Labuta Mar",
-   "bairro": "Glória",
-   "porque": "Free, in Glória.",
-   "gratis": true,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-35cd4b3c3d&dia=2027-01-05"
-  },
-  {
-   "data": "2027-01-05",
-   "hora": "19:00",
-   "titulo": "Fabinho Carioca no Bar da Lapa",
-   "local": "Bar da Lapa",
+   "hora": "18:00",
+   "titulo": "Resenha Délcio Luiz",
+   "local": "Beco do Rato",
    "bairro": "Lapa",
    "porque": "Low-priced, in Lapa.",
    "gratis": false,
@@ -287,7 +273,21 @@
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-62135ee059&dia=2027-01-05"
+   "pagina": "https://todososrios.com.br/en/#evento=f-25c9de2d70&dia=2027-01-05"
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "18:00",
+   "titulo": "Pagode da Garagem Toda Terça Não Se Esqueça",
+   "local": "Nova Gafieira (antiga Estudantina)",
+   "bairro": "Centro",
+   "porque": "Low-priced, in Centro.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-2e505907b4&dia=2027-01-05"
   },
   {
    "data": "2027-01-05",

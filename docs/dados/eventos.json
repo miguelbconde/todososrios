@@ -5,7 +5,7 @@
   "fim": "2027-02-28",
   "titulo": "Programação de hoje até 28 de fevereiro de 2027"
  },
- "atualizado_em": "2026-12-30T10:11-03:00",
+ "atualizado_em": "2026-12-30T10:49-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -2230,6 +2230,76 @@
    "sessoes": [
     {
      "data": "2026-12-30",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 80 (no Tá Sendo)",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bom Gosto, Caju Pra Baixo e Pagode do Adame no Mirante do Arvrão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mirante do Arvrão",
+   "endereco": "Rua Armando de Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Tarde de samba e pagode com o grupo Bom Gosto, o Caju Pra Baixo e o Pagode do Adame no Mirante do Arvrão, no Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-caju-pra-baixo-pagode-do-adame-no-mirante-do-arvrao",
+   "id": "f-1ef123a343",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "An afternoon of samba and pagode with Bom Gosto, Caju Pra Baixo and Pagode do Adame at Mirante do Arvrão, in Vidigal.",
+   "sinopse_es": "Tarde de samba y pagode con el grupo Bom Gosto, Caju Pra Baixo y Pagode do Adame en el Mirante do Arvrão, en Vidigal.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pré-Réveillon do Arlindinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Arlindinho comanda uma roda de samba de despedida do ano no Quintal da Clementina, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pre-reveillon-do-arlindinho-no-quintal-da-clementina/3660171",
+   "id": "f-104189ad79",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "Arlindinho leads a year-end samba circle at Quintal da Clementina, in Lapa.",
+   "sinopse_es": "Arlindinho dirige una rueda de samba de despedida del año en el Quintal da Clementina, en Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
      "hora": "17:00"
     }
    ],
@@ -2266,6 +2336,14 @@
     {
      "data": "2026-12-30",
      "hora": "18:00"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-19",
+     "hora": "18:00"
     }
    ],
    "preco_texto": "A partir de R$ 33,99 (na Sympla)",
@@ -2290,7 +2368,7 @@
    "link": "https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080",
    "id": "f-25c9de2d70",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-17",
+   "atualizado_em": "2026-12-30",
    "sinopse_en": "Samba show with Délcio Luiz at Beco do Rato, Lapa.",
    "sinopse_es": "Show de samba con Délcio Luiz en Beco do Rato, Lapa.",
    "faixa": "popular",
@@ -2413,6 +2491,76 @@
    "sinopse_en": "Forró at Severyna, Laranjeiras.",
    "sinopse_es": "Forró en Severyna, Laranjeiras.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pré-Réveillon do Improviso com PQQ",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Noite de samba e pagode com o grupo PQQ antes da virada, no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-improviso-com-pqq-30-12-26",
+   "id": "f-3bb9029887",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A samba and pagode night with the group PQQ before New Year's Eve, at Improviso Lounge Bar, in Lapa.",
+   "sinopse_es": "Noche de samba y pagode con el grupo PQQ antes de Año Nuevo, en el Improviso Lounge Bar, en Lapa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,00 (na Sympla)",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Quartas de Verão: Léo Moreno, Rennan Ribeiro e DJ Carol Pedrosa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Noite de pagode com Léo Moreno e Rennan Ribeiro, mais a DJ Carol Pedrosa, no Bar do Belo, no Recreio.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/quartas-de-verao-leo-moreno-rennan-ribeiro-dj-carol-pedrosa/3691259",
+   "id": "f-aa0df690fa",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A pagode night with Léo Moreno and Rennan Ribeiro, plus DJ Carol Pedrosa, at Bar do Belo, in Recreio.",
+   "sinopse_es": "Noche de pagode con Léo Moreno y Rennan Ribeiro, además de la DJ Carol Pedrosa, en el Bar do Belo, en Recreio.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -3040,6 +3188,41 @@
    "sinopse_en": "Forró at Forró da Glória.",
    "sinopse_es": "Forró en Forró da Glória.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bendita Sexta com Gutto Jr",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Pagode com Gutto Jr no primeiro dia do ano, no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bendita-sexta-com-gutto-jr-01-01-27",
+   "id": "f-c4ae653527",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "Pagode with Gutto Jr on the first day of the year, at Improviso Lounge Bar, in Lapa.",
+   "sinopse_es": "Pagode con Gutto Jr el primer día del año, en el Improviso Lounge Bar, en Lapa.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -3798,6 +3981,41 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró Descalço: primeiro do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rampa, Lugar de Criação",
+   "endereco": "Rua Sá Ferreira, 202",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Primeiro baile de forró de 2027 do Forró Descalço, organizado pelo Forró de Pife, na Rampa, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/forro-descalco-primeiro-do-ano/3691327",
+   "id": "f-f18fa5dbe4",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "Forró Descalço's first forró dance of 2027, organized by Forró de Pife, at Rampa, in Copacabana.",
+   "sinopse_es": "Primer baile de forró de 2027 del Forró Descalço, organizado por Forró de Pife, en Rampa, en Copacabana.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "19:00"
     }
    ],
@@ -3861,6 +4079,41 @@
    "atualizado_em": "2026-12-28",
    "sinopse_en": "Pagode da Garagem hosts Zé Roberto and Cacique in a samba circle at Beco da Cultura, downtown.",
    "sinopse_es": "El Pagode da Garagem recibe a Zé Roberto y Cacique en una rueda en el Beco da Cultura, en el Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25 (no Tá Sendo)",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Lamparão: Baile do Glorioso",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró do Lamparão no Glorioso Cultural Bar, no Catete.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lamparao-baile-do-glorioso-2027-01-02",
+   "id": "f-cbc21edb46",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "Lamparão's forró dance at Glorioso Cultural Bar, in Catete.",
+   "sinopse_es": "Baile de forró del Lamparão en el Glorioso Cultural Bar, en Catete.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -4200,6 +4453,76 @@
     {
      "data": "2027-01-02",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba, Cerveja e Pagode com Pedrin",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Sábado de samba e pagode com Pedrin no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-cerveja-e-pagode-com-pedrin-02-01-27",
+   "id": "f-25e12982fe",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A Saturday of samba and pagode with Pedrin at Improviso Lounge Bar, in Lapa.",
+   "sinopse_es": "Sábado de samba y pagode con Pedrin en el Improviso Lounge Bar, en Lapa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33 (no Tá Sendo)",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Um Belo Sábado: Sua Amiga Gosta",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Sábado de pagode com o grupo Sua Amiga Gosta no Bar do Belo, no Recreio.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/um-belo-sabado-sua-amiga-gosta",
+   "id": "f-2b159efe65",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A Saturday of pagode with the group Sua Amiga Gosta at Bar do Belo, in Recreio.",
+   "sinopse_es": "Sábado de pagode con el grupo Sua Amiga Gosta en el Bar do Belo, en Recreio.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "20:00"
     },
     {
      "data": "2027-01-09",
@@ -4340,6 +4663,42 @@
    "entrou_em": "2026-12-21",
    "sinopse_en": "Samba Independente dos Bons Costumes (SIBC) holds its Saturday samba circles at Fundição Progresso, in Lapa.",
    "sinopse_es": "El Samba Independente dos Bons Costumes (SIBC) hace sus ruedas de sábado en la Fundição Progresso, en Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Baile do Branco: primeiro Baile Charme do ano no Viaduto de Madureira",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Viaduto de Madureira",
+   "endereco": "Rua Carvalho de Souza (embaixo do viaduto)",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Primeira edição de 2027 do baile charme embaixo do Viaduto de Madureira, com o público convidado a ir de branco.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-do-branco-primeiro-do-ano-baile-charme-do-viaduto-de-madureira/3691711",
+   "id": "f-1966bbd527",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "The first 2027 edition of the charme dance under the Madureira overpass, with guests invited to wear white.",
+   "sinopse_es": "Primera edición de 2027 del baile charme bajo el Viaducto de Madureira, con el público invitado a ir de blanco.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -4737,6 +5096,76 @@
    "sessoes": [
     {
      "data": "2027-01-03",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,00 (na Sympla)",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Nada pra Fazer: Vou Pro Sereno e Jarbinha",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Domingo de pagode com o grupo Vou Pro Sereno e Jarbinha no Bar do Belo, no Recreio.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/nada-pra-fazer-vou-pro-sereno-e-jarbinha/3690953",
+   "id": "f-a3f6986615",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A Sunday of pagode with the group Vou Pro Sereno and Jarbinha at Bar do Belo, in Recreio.",
+   "sinopse_es": "Domingo de pagode con el grupo Vou Pro Sereno y Jarbinha en el Bar do Belo, en Recreio.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Domingueira de Improviso com Grupo Contagiou",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Domingo de samba com o Grupo Contagiou no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/domingueira-de-improviso-com-grupo-contagiou-03-01-27",
+   "id": "f-1677f2e002",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A Sunday of samba with Grupo Contagiou at Improviso Lounge Bar, in Lapa.",
+   "sinopse_es": "Domingo de samba con el Grupo Contagiou en el Improviso Lounge Bar, en Lapa.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
      "hora": "19:00"
     },
     {
@@ -5063,6 +5492,41 @@
    "entrou_em": "2026-12-23",
    "sinopse_en": "Augusto Martins in concert at Carioca da Gema, in Lapa, with Paulo Ney opening.",
    "sinopse_es": "Show de Augusto Martins en el Carioca da Gema, en Lapa, con Paulo Ney como apertura.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-05",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode da Garagem Toda Terça Não Se Esqueça",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Nova Gafieira (antiga Estudantina)",
+   "endereco": "Praça Tiradentes, 81",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Terça de pagode do Pagode da Garagem, na Praça Tiradentes, das 18h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-garagem-toda-terca-nao-se-esqueca/3691848",
+   "id": "f-2e505907b4",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "Pagode da Garagem's Tuesday pagode, at Praça Tiradentes, from 6 pm into the early hours.",
+   "sinopse_es": "Martes de pagode del Pagode da Garagem, en la Praça Tiradentes, desde las 18h hasta la madrugada.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -5954,6 +6418,41 @@
    "sinopse_en": "Singer Theresa da Costa presents the show \"Elton por mim\" at La Vinícola, in Tijuca.",
    "sinopse_es": "La cantante Theresa da Costa presenta el show \"Elton por mim\" en La Vinícola, en Tijuca.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70,00 a R$ 140,00 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Beatles Love",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show com repertório dos Beatles no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128270",
+   "id": "f-ac4039bc84",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A show with songs by the Beatles at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "Show con repertorio de los Beatles en el Teatro Brigitte Blair, en Copacabana.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {
@@ -10453,6 +10952,41 @@
    "sessoes": [
     {
      "data": "2027-01-15",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70,00 a R$ 140,00 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Danilo Fiani canta Caetano Veloso",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Danilo Fiani canta o repertório de Caetano Veloso no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/132253",
+   "id": "f-8b51170eb5",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "Danilo Fiani sings the songs of Caetano Veloso at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "Danilo Fiani canta el repertorio de Caetano Veloso en el Teatro Brigitte Blair, en Copacabana.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
      "hora": "20:30"
     }
    ],
@@ -10842,6 +11376,42 @@
    "sinopse_en": "CasaBloco closes with African-rooted drumming: Tambores de Olokun, Imperatriz Leopoldinense, Cortejo Afro with Larissa Luz, BaianaSystem, Buchecha and Cabra Guaraná.",
    "sinopse_es": "Cierre de CasaBloco con tambores de raíz africana: Tambores de Olokun, Imperatriz Leopoldinense, Cortejo Afro con Larissa Luz, BaianaSystem, Buchecha y Cabra Guaraná.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Mundo Bita: Festa dos Bichos",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Show do Mundo Bita, turma de desenho musical cujo álbum de estreia, \"Bita e os Animais\" (2013), traz \"Fazendinha\", \"Fundo do Mar\" e \"Viajar pelo Safári\".",
+   "fonte": "Ingresso.com (venda oficial)",
+   "link": "https://www.ingresso.com/espetaculos/mundo-bita-festa-dos-bichos",
+   "id": "f-bf093c3aa5",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A show by Mundo Bita, the musical cartoon crew whose debut album, \"Bita e os Animais\" (2013), includes \"Fazendinha\", \"Fundo do Mar\" and \"Viajar pelo Safári\".",
+   "sinopse_es": "Show de Mundo Bita, grupo de dibujos musicales cuyo álbum debut, \"Bita e os Animais\" (2013), incluye \"Fazendinha\", \"Fundo do Mar\" y \"Viajar pelo Safári\".",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -15657,6 +16227,111 @@
    "sinopse_en": "Marcos Gruender presents \"Rocket Man\", a night dedicated to Elton John, in Tijuca.",
    "sinopse_es": "Marcos Gruender presenta \"Rocket Man\", una noche dedicada a Elton John, en Tijuca.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-27",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "De R$ 70,00 a R$ 140,00 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "The Burning Love Band: An Elvis Tribute",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "A Burning Love Band faz tributo a Elvis Presley no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/99553",
+   "id": "f-a08c8c2067",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "The Burning Love Band pays tribute to Elvis Presley at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "La Burning Love Band rinde homenaje a Elvis Presley en el Teatro Brigitte Blair, en Copacabana.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-28",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "Entrada franca",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Victor Somma: Minimal Dreams",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "O flautista Victor Somma apresenta suas peças \"Minimal Dreams\", além do anônimo \"Canon du Vent\" e de \"Asa branca\", de Luiz Gonzaga e Humberto Teixeira.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-28",
+   "id": "f-7d17f10cba",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "Flutist Victor Somma plays his own \"Minimal Dreams\" pieces, plus the anonymous \"Canon du Vent\" and \"Asa branca\", by Luiz Gonzaga and Humberto Teixeira.",
+   "sinopse_es": "El flautista Victor Somma presenta sus piezas \"Minimal Dreams\", además del anónimo \"Canon du Vent\" y de \"Asa branca\", de Luiz Gonzaga y Humberto Teixeira.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70,00 a R$ 140,00 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Jovem Guarda 60 anos: o show",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show que celebra os 60 anos da Jovem Guarda no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/122385",
+   "id": "f-cc2ad4aca5",
+   "entrou_em": "2026-12-30",
+   "sinopse_en": "A show celebrating 60 years of Jovem Guarda at Teatro Brigitte Blair, in Copacabana.",
+   "sinopse_es": "Show que celebra los 60 años de la Jovem Guarda en el Teatro Brigitte Blair, en Copacabana.",
+   "faixa": "acima80",
    "status": "conferido"
   },
   {

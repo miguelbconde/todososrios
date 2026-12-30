@@ -92,13 +92,13 @@
     "automatico": true
    },
    {
-    "id": "f-35cd4b3c3d",
-    "porque": "De graça, em Glória.",
+    "id": "f-25c9de2d70",
+    "porque": "A preço popular, em Lapa.",
     "automatico": true
    },
    {
-    "id": "f-62135ee059",
-    "porque": "A preço popular, em Lapa.",
+    "id": "f-2e505907b4",
+    "porque": "A preço popular, em Centro.",
     "automatico": true
    }
   ],
@@ -320,7 +320,7 @@
   ],
   "2027-01-19": [
    {
-    "id": "f-62135ee059",
+    "id": "f-25c9de2d70",
     "porque": "A preço popular, em Lapa.",
     "automatico": true
    },
@@ -671,6 +671,25 @@
     "porque": "Em Tijuca.",
     "automatico": true
    }
+  ],
+  "2027-02-27": [
+   {
+    "id": "f-a08c8c2067",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
+  ],
+  "2027-02-28": [
+   {
+    "id": "f-7d17f10cba",
+    "porque": "De graça, em Tijuca.",
+    "automatico": true
+   },
+   {
+    "id": "f-cc2ad4aca5",
+    "porque": "Em Copacabana.",
+    "automatico": true
+   }
   ]
  },
  "mes": [
@@ -748,6 +767,8 @@
   "2027-02-20",
   "2027-02-24",
   "2027-02-25",
-  "2027-02-26"
+  "2027-02-26",
+  "2027-02-27",
+  "2027-02-28"
  ]
 }

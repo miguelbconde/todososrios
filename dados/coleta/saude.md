@@ -10,10 +10,7 @@
 
 ## Plataformas de ingresso
 
-- Ingresso.com: 4937 sessões de cinema
-- Sympla: 999 eventos no Rio
-- Fever: 54 eventos no Rio
-- Bileto (Sympla): 287 eventos, 282 com local lido; 8 páginas abertas hoje; falhas: 5
+- Sem extração nesta rodada (publicação de fichas entregues). Números da última ronda em `dados/coleta/plataformas.md`.
 
 ## Fichas automáticas (sem IA)
 
@@ -22,21 +19,21 @@
 
 ## Redação (tarefa do Claude, segundas, quartas, quintas e sextas)
 
-- Última entrega: 2026-12-28
-  - 2026-12-24: 0 novas, 0 corrigidas, 0 recusadas — Redação de 24/12, revisão dos destaques: 31/12 preenchido (João Gomes, Samba da Constituição na Mocamba Livre, baile charme do Guto DJ); 25 a 30/12 sem trocas; boas do mês sem trocas
-  - 2026-12-25: 16 novas, 4 corrigidas, 0 recusadas — Redação de 25/12, lote 1: noite e rodas de 25/12 a 14/1 (Tá Sendo, Sympla, Carioca da Gema na Zig); datas novas no Glorioso, no Mirante do Arvrão e no Bar da Lapa
-  - 2026-12-25: 5 novas, 2 corrigidas, 0 recusadas — Redação de 25/12, lote 2: DuoDeno, Festemo, Febarj, Camila Cardoso em Campo Grande, Candlelight Disney; datas novas no Encontrin das Quintas e no Sambinha do Bosque; traduções dos lotes 1 e 2
+- Última entrega: 2026-12-30
   - 2026-12-25: 0 novas, 0 corrigidas, 0 recusadas — Redação de 25/12, revisão dos destaques: 1/1 preenchido (Terreiro de Crioulo no Renascença, Forró da Praça São Salvador, Festa RARO no Museu do Amanhã); 26 a 31/12 sem trocas; boas do mês sem trocas
   - 2026-12-28: 16 novas, 1 corrigidas, 0 recusadas — Redação de 28/12, lote 1: noite e rodas de 28/12 a 15/1 (Carioca da Gema, Beco do Rato, Sympla, Tá Sendo)
   - 2026-12-28: 16 novas, 20 corrigidas, 0 recusadas — Redação de 28/12, lote 2: 17 fichas de 12/1 a 26/2 (Areninha Carlos Zéfiro, Centro da Música Carioca, Bileto, CCBB) e datas novas em 19 fichas (Beco do Rato, Bar da Lapa, forrós, Baile Charme, Rock 80 adiado)
   - 2026-12-28: 0 novas, 0 corrigidas, 0 recusadas — Redação de 28/12, revisão dos destaques: 2, 3 e 4/1 preenchidos; 29/12 a 1/1 sem trocas; boas do mês: sai Ivan Lins (hoje), entra Nando Reis no Morro da Urca (16/1)
+  - 2026-12-30: 19 novas, 1 corrigidas, 0 recusadas — Ronda de 30/12, lote 1: noite carioca (Tá Sendo e Sympla), Brigitte Blair, Mundo Bita, Revista CONCERTO
+  - 2026-12-30: 0 novas, 0 corrigidas, 0 recusadas — Ronda de 30/12, lote 1: traduções e apontamentos
+  - 2026-12-30: 0 novas, 0 corrigidas, 0 recusadas — apontamento do lote 1
 
 ## Edição no ar
 
-- Fichas da redação de hoje até 2027-02-28: **407**
-- Por região: Centro 167, Zona Sul 129, Zona Norte 54, Zona Sudoeste 29, Zona Oeste 28
+- Fichas da redação de hoje até 2027-02-28: **426**
+- Por região: Centro 173, Zona Sul 137, Zona Norte 56, Zona Sudoeste 32, Zona Oeste 28
 - Fora da Zona Sul: 68%
-- Grátis: 75
+- Grátis: 76
 
 ## Alarmes
 

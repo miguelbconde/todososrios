@@ -511,6 +511,22 @@
    "veredito": "diverge",
    "detalhe": "Faltava 30/1; Sympla dá número do endereço e 'a partir de R$ 33,99'.",
    "resolucao": "Corrigido: 30/1 incluído, endereço completo, preço com as duas fontes."
+  },
+  {
+   "id": "f-104189ad79",
+   "titulo": "Pré-Réveillon do Arlindinho",
+   "campo": "bairro",
+   "veredito": "diverge",
+   "detalhe": "Bairro Centro; a Sympla dá Lapa.",
+   "resolucao": "Corrigido: bairro Lapa."
+  },
+  {
+   "id": "f-bf093c3aa5",
+   "titulo": "Mundo Bita: Festa dos Bichos",
+   "campo": "sinopse",
+   "veredito": "duvida",
+   "detalhe": "A fonte não diz que as três músicas estão no show.",
+   "resolucao": "Corrigido: sinopse reescrita sem afirmar o repertório do show."
   }
  ]
 }

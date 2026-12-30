@@ -2096,6 +2096,72 @@
    "sessoes": [
     {
      "data": "2026-12-30",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 80 (no Tá Sendo)",
+   "preco_min": 80,
+   "preco_max": 80,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Preço \"a partir de\" do Tá Sendo. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Bom Gosto, Caju Pra Baixo e Pagode do Adame no Mirante do Arvrão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mirante do Arvrão",
+   "endereco": "Rua Armando de Almeida Lima, 8",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Tarde de samba e pagode com o grupo Bom Gosto, o Caju Pra Baixo e o Pagode do Adame no Mirante do Arvrão, no Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-caju-pra-baixo-pagode-do-adame-no-mirante-do-arvrao",
+   "trecho_fonte": "2026-12-30 16:00 | Bom Gosto + Caju Pra Baixo + Pagode do Adame no Mirante do Arvrão | Mirante do Arvrão · Vidigal | Samba, Pagode, Funk | a partir de R$ 80 | https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-caju-pra-baixo-pagode-do-adame-no-mirante-do-arvrao | endereço: Rua Armando de Almeida Lima, 8 | organizador: ? | atrações: Bom Gosto, Pagode do Adame",
+   "id": "f-1ef123a343",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,99 (na Sympla)",
+   "preco_min": 38.99,
+   "preco_max": 38.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela venda (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da Sympla (o Tá Sendo dá a partir de R$ 50; vale a venda oficial). Classificação não informada.",
+   "aviso": "",
+   "titulo": "Pré-Réveillon do Arlindinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Arlindinho comanda uma roda de samba de despedida do ano no Quintal da Clementina, na Lapa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pre-reveillon-do-arlindinho-no-quintal-da-clementina/3660171",
+   "trecho_fonte": "2026-12-30 17:00 até 2026-12-31 02:00 | PRÉ-RÉVEILLON DO ARLINDINHO NO QUINTAL DA CLEMENTINA | Quintal da Clementina, Rua do Senado, 20 Lapa | organizador: ARLINDO CRUZ | https://www.sympla.com.br/evento/pre-reveillon-do-arlindinho-no-quintal-da-clementina/3660171 | a partir de R$ 38,99 || 2026-12-30 17:00 | Pré-Réveillon do Arlindinho no Quintal da Clementina | Quintal da Clementina · Centro | Samba, Pagode | a partir de R$ 50 | https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-arlindinho-no-quintal-da-clementina",
+   "id": "f-104189ad79",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
      "hora": "17:00"
     }
    ],
@@ -2130,6 +2196,14 @@
     {
      "data": "2026-12-30",
      "hora": "18:00"
+    },
+    {
+     "data": "2027-01-05",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-19",
+     "hora": "18:00"
     }
    ],
    "preco_texto": "A partir de R$ 33,99 (na Sympla)",
@@ -2139,7 +2213,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 30/12 na Sympla (página própria).",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 30/12 na Sympla (página própria). Sessões de 5 e 19/1 na Sympla (páginas próprias), acrescentadas na ronda de 30/12.",
    "aviso": "",
    "titulo": "Resenha Délcio Luiz",
    "areas": [
@@ -2153,10 +2227,10 @@
    "sinopse": "Show de samba com Délcio Luiz no Beco do Rato, na Lapa.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080",
-   "trecho_fonte": "2026-12-22 18:00 até 2026-12-23 01:00 | Resenha Délcio Luiz no Beco do Rato 22/12 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla) || (ronda de 16/12) 2026-12-30 18:00 até 2026-12-31 01:00 | Resenha Délcio Luiz no Beco do Rato 30/12/2026 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-30-12-2026/3678092 | a partir de R$ 33,99",
+   "trecho_fonte": "2026-12-22 18:00 até 2026-12-23 01:00 | Resenha Délcio Luiz no Beco do Rato 22/12 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-22-12/3678080 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla) || (ronda de 16/12) 2026-12-30 18:00 até 2026-12-31 01:00 | Resenha Délcio Luiz no Beco do Rato 30/12/2026 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-30-12-2026/3678092 | a partir de R$ 33,99 || 2027-01-05 18:00 até 2027-01-06 01:00 | Resenha Délcio Luiz no Beco do Rato 05/01/2027 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-05-01-2027/3690786 | a partir de R$ 33,99 || 2027-01-19 18:00 até 2027-01-20 01:00 | Resenha Délcio Luiz no Beco do Rato 19/01/2027 | Beco do Rato, Rua Joaquim Silva, 11, Lapa, Centro | organizador: Alda Moraes | https://www.sympla.com.br/evento/resenha-delcio-luiz-no-beco-do-rato-19-01-2027/3690787 | a partir de R$ 33,99",
    "id": "f-25c9de2d70",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-17"
+   "atualizado_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -2270,6 +2344,72 @@
    "id": "f-a57e2fbc16",
    "entrou_em": "2026-12-16",
    "atualizado_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite). Preço não informado. Endereço da casa repetido de outras fichas do Improviso.",
+   "aviso": "",
+   "titulo": "Pré-Réveillon do Improviso com PQQ",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Noite de samba e pagode com o grupo PQQ antes da virada, no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-improviso-com-pqq-30-12-26",
+   "trecho_fonte": "2026-12-30 20:00 | Pré-Réveillon do Improviso com PQQ - 30/12/26 | Improviso Lounge Bar · Lapa | Samba, Pagode | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-improviso-com-pqq-30-12-26",
+   "id": "f-3bb9029887",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2026-12-30",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,00 (na Sympla)",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela venda (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Quartas de Verão: Léo Moreno, Rennan Ribeiro e DJ Carol Pedrosa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Noite de pagode com Léo Moreno e Rennan Ribeiro, mais a DJ Carol Pedrosa, no Bar do Belo, no Recreio.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/quartas-de-verao-leo-moreno-rennan-ribeiro-dj-carol-pedrosa/3691259",
+   "trecho_fonte": "2026-12-30 20:00 até 2026-12-31 04:00 | QUARTAS DE VERÃO: LÉO MORENO + RENNAN RIBEIRO + DJ CAROL PEDROSA | Bar do Belo, Avenida das Américas, 13970, Bar do Belo., Recreio dos Bandeirantes | organizador: Bar do Belo. | https://www.sympla.com.br/evento/quartas-de-verao-leo-moreno-rennan-ribeiro-dj-carol-pedrosa/3691259 | a partir de R$ 33,00",
+   "id": "f-aa0df690fa",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -2863,6 +3003,39 @@
    "id": "f-9c32f4fcb4",
    "entrou_em": "2026-12-16",
    "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite). Preço não informado.",
+   "aviso": "",
+   "titulo": "Bendita Sexta com Gutto Jr",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Pagode com Gutto Jr no primeiro dia do ano, no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bendita-sexta-com-gutto-jr-01-01-27",
+   "trecho_fonte": "2027-01-01 20:00 | Bendita Sexta com Gutto Jr - 01/01/27 | Improviso Lounge Bar · Lapa | Pagode | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/bendita-sexta-com-gutto-jr-01-01-27 | endereço: Avenida Mem de Sá, 80 | organizador: Improviso Lounge Bar",
+   "id": "f-c4ae653527",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -3582,6 +3755,39 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Preço = \"a partir de\" da Sympla (o Tá Sendo dá a partir de R$ 34; vale a venda oficial). Vai das 18h às 22h, segundo a Sympla. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Forró Descalço: primeiro do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Rampa, Lugar de Criação",
+   "endereco": "Rua Sá Ferreira, 202",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Primeiro baile de forró de 2027 do Forró Descalço, organizado pelo Forró de Pife, na Rampa, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/forro-descalco-primeiro-do-ano/3691327",
+   "trecho_fonte": "2027-01-02 18:00 até 2027-01-02 22:00 | Forró Descalço !! PRIMEIRO DO ANO | Rampa, Lugar de Criação, Rua Sá Ferreira, 202, Saida D metro General Osorio, Copacabana | organizador: Forró de Pife | https://www.sympla.com.br/evento/forro-descalco-primeiro-do-ano/3691327 | a partir de R$ 23,99 || 2027-01-02 18:00 | Forró Descalço !! PRIMEIRO DO ANO | Rampa, Lugar de Criação · Copacabana | Forró | a partir de R$ 34 | https://tasendo.com.br/rio-de-janeiro/festas/forro-descalco-primeiro-do-ano | endereço: Rua Sá Ferreira, 202 | organizador: Forró de Pife",
+   "id": "f-f18fa5dbe4",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "19:00"
     }
    ],
@@ -3643,6 +3849,39 @@
    "id": "f-5b72131fad",
    "entrou_em": "2026-12-28",
    "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 25 (no Tá Sendo)",
+   "preco_min": 25,
+   "preco_max": 25,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); organizador segundo a fonte: Forró Pass. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Lamparão: Baile do Glorioso",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Glorioso Cultural Bar",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró do Lamparão no Glorioso Cultural Bar, no Catete.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lamparao-baile-do-glorioso-2027-01-02",
+   "trecho_fonte": "2027-01-02 19:00 | Lamparão - Baile do Glorioso | Glorioso Cultural Bar · Catete | Forró | a partir de R$ 25 | https://tasendo.com.br/rio-de-janeiro/festas/lamparao-baile-do-glorioso-2027-01-02 | endereço: Rua do Catete, 97 | organizador: Forró Pass",
+   "id": "f-cbc21edb46",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -3968,6 +4207,72 @@
     {
      "data": "2027-01-02",
      "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite). Preço não informado.",
+   "aviso": "",
+   "titulo": "Samba, Cerveja e Pagode com Pedrin",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Sábado de samba e pagode com Pedrin no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-cerveja-e-pagode-com-pedrin-02-01-27",
+   "trecho_fonte": "2027-01-02 20:00 | Samba, Cerveja e Pagode com Pedrin - 02/01/27 | Improviso Lounge Bar · Lapa | Samba, Pagode | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/samba-cerveja-e-pagode-com-pedrin-02-01-27 | endereço: Avenida Mem de Sá, 80 | organizador: Improviso Lounge Bar",
+   "id": "f-25e12982fe",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33 (no Tá Sendo)",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite). Entendemos \"Sua Amiga Gosta\" como o nome da atração. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Um Belo Sábado: Sua Amiga Gosta",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Sábado de pagode com o grupo Sua Amiga Gosta no Bar do Belo, no Recreio.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/um-belo-sabado-sua-amiga-gosta",
+   "trecho_fonte": "2027-01-02 20:00 | Um Belo Sábado: Sua Amiga Gosta | Bar do Belo · Recreio dos Bandeirantes | Pagode | a partir de R$ 33 | https://tasendo.com.br/rio-de-janeiro/festas/um-belo-sabado-sua-amiga-gosta | endereço: Avenida das Américas, 13970 | organizador: Bar do Belo.",
+   "id": "f-2b159efe65",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "20:00"
     },
     {
      "data": "2027-01-09",
@@ -4102,6 +4407,40 @@
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/sibc-de-sabado-26-12-na-fundicao",
    "id": "f-d2ad83699b",
    "entrou_em": "2026-12-21"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Hora = início informado pela venda (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da Sympla (o Tá Sendo dá a partir de R$ 24). \"Ir de branco\" deduzido do nome do baile. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Baile do Branco: primeiro Baile Charme do ano no Viaduto de Madureira",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Viaduto de Madureira",
+   "endereco": "Rua Carvalho de Souza (embaixo do viaduto)",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Primeira edição de 2027 do baile charme embaixo do Viaduto de Madureira, com o público convidado a ir de branco.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-do-branco-primeiro-do-ano-baile-charme-do-viaduto-de-madureira/3691711",
+   "trecho_fonte": "2027-01-02 22:00 até 2027-01-03 05:00 | Baile do Branco - Primeiro do Ano - Baile Charme do Viaduto de Madureira | Viaduto de Madureira, Rua Carvalho de Souza, 0, Embaixo do Viaduto, Madureira | organizador: Viaduto de Madureira | https://www.sympla.com.br/evento/baile-do-branco-primeiro-do-ano-baile-charme-do-viaduto-de-madureira/3691711 | a partir de R$ 23,99",
+   "id": "f-1966bbd527",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -4477,6 +4816,72 @@
    "sessoes": [
     {
      "data": "2027-01-03",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,00 (na Sympla)",
+   "preco_min": 33,
+   "preco_max": 33,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela venda (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da Sympla; o Tá Sendo marca grátis, mas vale a venda oficial. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Nada pra Fazer: Vou Pro Sereno e Jarbinha",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Bar do Belo",
+   "endereco": "Avenida das Américas, 13970",
+   "bairro": "Recreio dos Bandeirantes",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Domingo de pagode com o grupo Vou Pro Sereno e Jarbinha no Bar do Belo, no Recreio.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/nada-pra-fazer-vou-pro-sereno-e-jarbinha/3690953",
+   "trecho_fonte": "2027-01-03 18:00 até 2027-01-04 04:00 | NADA PRA FAZER: VOU PRO SERENO E JARBINHA | Bar do Belo, Avenida das Américas, 13970, Bar do Belo., Recreio dos Bandeirantes | organizador: Bar do Belo. | https://www.sympla.com.br/evento/nada-pra-fazer-vou-pro-sereno-e-jarbinha/3690953 | a partir de R$ 33,00 || 2027-01-03 18:00 | Nada pra Fazer: Vou Pro Sereno e Jarbinha | Bar do Belo · Recreio dos Bandeirantes | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/nada-pra-fazer-vou-pro-sereno-e-jarbinha | endereço: Avenida das Américas, 13970 | organizador: Bar do Belo. | atrações: Vou Pro Sereno",
+   "id": "f-a3f6986615",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos só no Tá Sendo (radar da noite). Preço não informado.",
+   "aviso": "",
+   "titulo": "Domingueira de Improviso com Grupo Contagiou",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Improviso Lounge Bar",
+   "endereco": "Avenida Mem de Sá, 80",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Domingo de samba com o Grupo Contagiou no Improviso Lounge Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/domingueira-de-improviso-com-grupo-contagiou-03-01-27",
+   "trecho_fonte": "2027-01-03 19:00 | Domingueira de Improviso com Grupo Contagiou - 03/01/27 | Improviso Lounge Bar · Lapa | Samba | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/domingueira-de-improviso-com-grupo-contagiou-03-01-27 | endereço: Avenida Mem de Sá, 80 | organizador: Improviso Lounge Bar",
+   "id": "f-1677f2e002",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
      "hora": "19:00"
     },
     {
@@ -4787,6 +5192,39 @@
    "trecho_fonte": "- Augusto Martins 04/01/2027 | início 2027-01-04T18:30:00.000-03:00 | fim 2027-01-05T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varanda [-] - R$ 0; Mesa 2 Lugares Mezanino [-] - R$ 0; Mesa 6 Lugares Mezanino [-] - R$ 0; [Inteira] R$ 0 | * A casa abre as 18:30 .- * 1o show Paulo Ney 19:00/20:30 - inicio do show principal 21:00 * As mesas ficam reservadas ate as 21:00, após esse horário são liberadas. * Para promoções de aniversário e reservas entrar em contato por WhatsApp (21) 98556-0834 Classificação etária: 18 anos. Menores entram acompanhados dos pais ou responsáveis legais.",
    "id": "f-93d8bd6ca2",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-05",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela venda (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da Sympla; o Tá Sendo marca grátis, mas vale a venda oficial. A fonte não diz quem toca. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Pagode da Garagem Toda Terça Não Se Esqueça",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Nova Gafieira (antiga Estudantina)",
+   "endereco": "Praça Tiradentes, 81",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Terça de pagode do Pagode da Garagem, na Praça Tiradentes, das 18h até a madrugada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/pagode-da-garagem-toda-terca-nao-se-esqueca/3691848",
+   "trecho_fonte": "2027-01-05 18:00 até 2027-01-06 03:30 | Pagode da Garagem Toda Terça Não Se Esqueça | Pagode da Garagem, Praça Tiradentes, 81 Centro | organizador: Alison Martins | https://www.sympla.com.br/evento/pagode-da-garagem-toda-terca-nao-se-esqueca/3691848 | a partir de R$ 8,99 || 2027-01-05 18:00 | Pagode da Garagem Toda Terça Não Se Esqueça | Nova Gafieira (antiga Estudantina) · Centro | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/pagode-da-garagem-toda-terca-nao-se-esqueca-2027-01-05 | endereço: Praça Tiradentes, 81 | organizador: Alison Martins",
+   "id": "f-2e505907b4",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -5643,6 +6081,39 @@
    "id": "f-821dbde4db",
    "entrou_em": "2026-12-28",
    "atualizado_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70,00 a R$ 140,00 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada. Repertório dos Beatles deduzido do título.",
+   "aviso": "",
+   "titulo": "Beatles Love",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show com repertório dos Beatles no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/128270",
+   "trecho_fonte": "2027-01-07 20:00 até 2027-01-07 20:00 | Beatles Love | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/128270 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-ac4039bc84",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -9929,6 +10400,39 @@
    "sessoes": [
     {
      "data": "2027-01-15",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70,00 a R$ 140,00 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Danilo Fiani canta Caetano Veloso",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Danilo Fiani canta o repertório de Caetano Veloso no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/132253",
+   "trecho_fonte": "2027-01-15 20:00 até 2027-01-15 20:00 | Danilo Fiani canta Caetano Veloso | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/132253 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-8b51170eb5",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
      "hora": "20:30"
     }
    ],
@@ -10297,6 +10801,40 @@
    "trecho_fonte": "O encerramento dos shows, no sábado (16), será marcado pela “Noite dos Tambores”, que celebra as influências africanas e as tradições carnavalescas brasileiras. A programação reúne Tambores de Olokun, Imperatriz Leopoldinense, Cortejo Afro, que recebe a cantora Larissa Luz, BaianaSystem, Buchecha e Cabra Guaraná. [...] Horário dos shows: 14/01 – a partir das 16h 15/01 – a partir das 16h 16/01 – a partir das 15h Ingressos: a partir de R$ 140 (inteira), R$ 70 (meia-entrada) e R$ 110 (meia solidária, mediante doação de 1 kg de alimento).",
    "id": "f-a0e32b2501",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "A linha marca temporada (15/12 a 17/1), mas o \"quando\" dá só 16/1 às 15h: redigida essa sessão. Preço não informado na ronda. \"Turma de desenho musical\" é contexto da redação; a página não diz quais músicas entram no show.",
+   "aviso": "",
+   "titulo": "Mundo Bita: Festa dos Bichos",
+   "areas": [
+    "Infantil",
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "EcoVilla Ri Happy",
+   "endereco": "Rua Jardim Botânico, 1.008",
+   "bairro": "Jardim Botânico",
+   "regiao": "Zona Sul",
+   "sinopse": "Show do Mundo Bita, turma de desenho musical cujo álbum de estreia, \"Bita e os Animais\" (2013), traz \"Fazendinha\", \"Fundo do Mar\" e \"Viajar pelo Safári\".",
+   "fonte": "Ingresso.com (venda oficial)",
+   "link": "https://www.ingresso.com/espetaculos/mundo-bita-festa-dos-bichos",
+   "trecho_fonte": "2026-12-15 até 2027-01-17 | Mundo Bita - Festa Dos Bichos | Teatro EcoVilla Ri Happy (Jardim Botânico), R. Jardim Botânico, 1008, Jardim Botânico, 22460-000 - Rio de Janeiro/RJ | Shows | quando: 16/01/2027, às 15h00 | classificação: Livre | TEMPORADA: conferir os dias na página | https://www.ingresso.com/espetaculos/mundo-bita-festa-dos-bichos | texto da página: O que as músicas “Fazendinha”, “Fundo do Mar” e “Viajar pelo Safári” têm em comum? Elas fazem parte do álbum de estreia do Mundo Bita, intitulado “Bita e os Animais” (2013).",
+   "id": "f-bf093c3aa5",
+   "entrou_em": "2026-12-30"
   },
   {
    "cartaz": null,
@@ -14842,6 +15380,105 @@
    "trecho_fonte": "2027-02-26 20:00 até 2027-02-26 20:00 | MARCOS GRUENDER  ROCKET MAN  Uma noite para celebrar Elton John | R. Mariz e Barros, 685, Rua Mariz e Barros, 685 Tijuca | organizador: LUCIANA MARSELHA LINS SILVA | https://www.sympla.com.br/evento/marcos-gruender-rocket-man-uma-noite-para-celebrar-elton-john/3609571 | a partir de R$ 66,00",
    "id": "f-f65ddfb6f8",
    "entrou_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-27",
+     "hora": "20:30"
+    }
+   ],
+   "preco_texto": "De R$ 70,00 a R$ 140,00 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada.",
+   "aviso": "",
+   "titulo": "The Burning Love Band: An Elvis Tribute",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "A Burning Love Band faz tributo a Elvis Presley no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/99553",
+   "trecho_fonte": "2027-02-27 20:30 até 2027-02-27 20:30 | The Burning Love Band – An Elvis Tribute. | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/99553 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-a08c8c2067",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-28",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "Entrada franca",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do roteiro da Revista CONCERTO; não achamos a página do concerto no site do Centro da Música Carioca. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Victor Somma: Minimal Dreams",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "endereco": "Rua Conde de Bonfim, 824",
+   "bairro": "Tijuca",
+   "regiao": "Zona Norte",
+   "sinopse": "O flautista Victor Somma apresenta suas peças \"Minimal Dreams\", além do anônimo \"Canon du Vent\" e de \"Asa branca\", de Luiz Gonzaga e Humberto Teixeira.",
+   "fonte": "Revista CONCERTO (roteiro)",
+   "link": "https://www.concerto.com.br/roteiros/2027-02-28",
+   "trecho_fonte": "2027-02-28 11:00 | Victor Somma – flauta | Centro Municipal de Referência da Música Carioca Artur da Távola (156 lugares) — Rua Conde de Bonfim, 824 - Tijuca - Tel. (21) 3238-3831 - http://centrodamusicacarioca.blogspot.com | ingressos: Entrada franca. | https://www.concerto.com.br/roteiros/2027-02-28 | programa segundo a revista: Projeto Minimal Dreams. Programa: Victor Somma – Minimal Dreams nºs 3, 2, 7, 11, 6 e 8; Anônimo – Canon du Vent; e Luiz Gonzaga / Humberto Teixeira – Asa branca.",
+   "id": "f-7d17f10cba",
+   "entrou_em": "2026-12-30"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-02-28",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "De R$ 70,00 a R$ 140,00 (no Bileto)",
+   "preco_min": 70,
+   "preco_max": 140,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada. A fonte não diz quem se apresenta.",
+   "aviso": "",
+   "titulo": "Jovem Guarda 60 anos: o show",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Brigitte Blair",
+   "endereco": "Rua Miguel Lemos, 51",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Show que celebra os 60 anos da Jovem Guarda no Teatro Brigitte Blair, em Copacabana.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://bileto.sympla.com.br/event/122385",
+   "trecho_fonte": "2027-02-28 20:00 até 2027-02-28 20:00 | Jovem Guarda 60 anos – o show | Teatro Brigitte Blair, R. Miguel Lemos, 51 - h | organizador:  | https://bileto.sympla.com.br/event/122385 | a partir de R$ 70,00 | página do Bileto: ingressos de R$ 70,00 a R$ 140,00",
+   "id": "f-cc2ad4aca5",
+   "entrou_em": "2026-12-30"
   }
  ]
 }
