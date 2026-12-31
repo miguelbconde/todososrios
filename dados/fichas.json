@@ -7006,6 +7006,40 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30,00 (na Sympla)",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Baile pré-carnaval com o Cordão do Bola Preta em Padre Miguel",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Centro de Convivência de Padre Miguel",
+   "endereco": "Rua Francisco Real, 365",
+   "bairro": "Padre Miguel",
+   "regiao": "Zona Oeste",
+   "sinopse": "Baile de pré-carnaval com o Cordão do Bola Preta no Centro de Convivência de Padre Miguel.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-pre-carnaval-c-cordao-do-bola-preta-30jan-sab-centro-de-convivencia-de-padre-miguel/3688597",
+   "trecho_fonte": "2027-01-30 20:00 até 2027-01-31 02:00 | Baile Pré-Carnaval c/ Cordão do Bola Preta | 30JAN (SAB) | Centro de Convivência de Padre Miguel | Centro de Convivência Padre Miguel, Rua Francisco Real, 365 Padre Miguel | organizador: Centro de Convivência de Padre Miguel | [...] | a partir de R$ 30,00",
+   "id": "f-0546100c9e",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-18",
      "hora": "17:00"
     }
@@ -7904,6 +7938,10 @@
     {
      "data": "2027-01-13",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 66,00 (na Sympla)",
@@ -7913,7 +7951,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 30/12, 6 e 13/1 pela Sympla e pelo Tá Sendo.",
+   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 30/12, 6 e 13/1 pela Sympla e pelo Tá Sendo. Datas de 13 e 20/1 pela Sympla e pelo Tá Sendo.",
    "aviso": "",
    "titulo": "Revelação no Bar da Lapa",
    "areas": [
@@ -7927,10 +7965,10 @@
    "sinopse": "Show de pagode com Revelação no Bar da Lapa.",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517",
-   "trecho_fonte": "2026-12-23 19:00 até 2026-12-24 04:00 | REVELAÇÃO NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517 | a partir de R$ 66,00 || 2026-12-30 19:00 | Revelação no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2026-12-30 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Grupo Revelação || 2027-01-06 19:00 até 2027-01-07 04:00 | REVELAÇÃO NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3688031 | a partir de R$ 66,00 || 2027-01-13 19:00 | Revelação no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2027-01-13 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Grupo Revelação",
+   "trecho_fonte": "2026-12-23 19:00 até 2026-12-24 04:00 | REVELAÇÃO NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517 | a partir de R$ 66,00 || 2026-12-30 19:00 | Revelação no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2026-12-30 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Grupo Revelação || 2027-01-06 19:00 até 2027-01-07 04:00 | REVELAÇÃO NO BAR DA LAPA | Bar da Lapa - Lapa, Avenida Mem de Sá, 69 Centro | organizador: Bar da Lapa - Lapa | https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3688031 | a partir de R$ 66,00 || 2027-01-13 19:00 | Revelação no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2027-01-13 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Grupo Revelação || 2027-01-20 19:00 | Revelação no Bar da Lapa | Bar da Lapa · Lapa | Samba, Pagode | a partir de R$ 66 | https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2027-01-20 | endereço: Avenida Mem de Sá, 69 | organizador: Bar da Lapa - Lapa | atrações: Grupo Revelação || [Sympla] 2027-01-13 19:00 | REVELAÇÃO NO BAR DA LAPA (evento 3688076) | a partir de R$ 66,00 || 2027-01-20 19:00 | REVELAÇÃO NO BAR DA LAPA (evento 3688102) | a partir de R$ 66,00",
    "id": "f-0b9491a0cf",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-24"
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": {
@@ -8576,6 +8614,39 @@
    "trecho_fonte": "10/12 . QUINTA Mais Detalhes Centro - Graça Aranha - RJ | 17:30 UAKITINGO-TAPOGINGO / AMOR-HUMOR Autor(a): Daniel Massa , Yamalui Kuikuro Mehinaku AUTÓGRAFOS [...] Em quarenta poemas (metade em português, metade em kuikuro, porque não são exatamente traduções, mas espelhos livres uns dos outros)",
    "id": "f-0de3408236",
    "entrou_em": "2026-12-10"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-18",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.",
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Três a Varejo no Carioca da Gema",
+   "link": "https://zig.tickets/evento/tres-a-varejo-18012027",
+   "sinopse": "Samba com o grupo Três a Varejo no Carioca da Gema, na Lapa; antes, abertura com Paulo Ney.",
+   "trecho_fonte": "- Três a Varejo 18/01/2027 | início 2027-01-18T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || Três a Varejo seg., 18 de jan. || * A casa abre as 18:30 .- || * 1o show Paulo Ney 19:00/20:30 - inicio do show principal 21:00 || Classificação etária: 18 anos. Menores entram acompanhados dos pais ou",
+   "id": "f-0dedf09800",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -16702,6 +16773,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-03",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Samba do Passeio convida a bateria da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Passeio Público",
+   "endereco": "Rua do Passeio",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda do Samba do Passeio no Passeio Público, na Lapa, com a bateria da Mangueira como convidada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-passeio-convida-bateria-da-mangueira/3692131",
+   "trecho_fonte": "2027-01-03 15:00 até 2027-01-03 15:00 | Samba do Passeio - Convida Bateria da Mangueira | Passeio Público, Rua do Passeio Lapa | organizador: Samba do Passeio | https://www.sympla.com.br/evento/samba-do-passeio-convida-bateria-da-mangueira/3692131 | a partir de R$ 8,99",
+   "id": "f-3954abbb3b",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "19:00"
     },
@@ -17361,6 +17465,39 @@
    "trecho_fonte": "2026-12-11 17:00 até 2026-12-11 23:00 | Baile Charme Essência Black 11/12 | Casa Carnaval, Rua do Mercado Centro | organizador: Casa Carnaval",
    "id": "f-3d33915b69",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "22:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 19:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.",
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "J.P. Silva no Carioca da Gema",
+   "link": "https://zig.tickets/evento/jp-silva-16012027",
+   "sinopse": "Samba com J.P. Silva no Carioca da Gema, na Lapa; antes, abertura com Paulo Ney.",
+   "trecho_fonte": "- JP Silva 16/01/2027 | início 2027-01-16T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || J.P. Silva sáb., 16 de jan. || * A casa abre as 19:30 .- || * 1o show Paulo Ney 20:00/21:30 - inicio do show principal 22:00 || Classificação etária: 18 anos. Menores entram acompanhados dos pais ou",
+   "id": "f-3d746e8b1d",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -21296,6 +21433,10 @@
     {
      "data": "2026-12-21",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-11",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 28,99 (na Sympla)",
@@ -21305,7 +21446,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
    "aviso": "",
    "titulo": "Samba Livre, Leve e Solto, com Paulão 7 Cordas",
    "areas": [
@@ -21316,13 +21457,13 @@
    "endereco": "Rua do Catete, 97",
    "bairro": "Catete",
    "regiao": "Zona Sul",
-   "sinopse": "Roda de samba com Paulão 7 Cordas no Glorioso Cultural, no Catete.",
+   "sinopse": "Roda de samba comandada por Paulão 7 Cordas no Glorioso Cultural, no Catete.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3682213",
-   "trecho_fonte": "2026-12-21 20:00 até 2026-12-21 20:00 | Samba, Livre, Leve e Solto  - comandado por Paulão 7 Cordas | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3682213 | a partir de R$ 28,99 | INFANTIL (categoria infantil da Sympla)",
+   "link": "https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3691355",
+   "trecho_fonte": "2027-01-11 19:00 até 2027-01-11 19:00 | Samba, Livre,  Leve,  e Solto - Comandado por Paulão 7 Cordas | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Paulo Cesar Figueiredo | [...] | a partir de R$ 28,99",
    "id": "f-54fb9840fe",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-12-15"
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -26643,6 +26784,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-11",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.",
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Samba de Lei no Carioca da Gema",
+   "link": "https://zig.tickets/evento/samba-de-lei-11012027",
+   "sinopse": "Roda do Samba de Lei no Carioca da Gema, na Lapa; antes, show de abertura com Paulo Ney.",
+   "trecho_fonte": "- Samba de Lei  11/01/2027 - | início 2027-01-11T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || Samba de Lei seg., 11 de jan. || * A casa abre as 18:30 .- || * 1o show Paulo Ney 19:00/20:30 - inicio do show principal 21:00 || Classificação etária: 18 anos. Menores entram acompanhados dos pais ou",
+   "id": "f-7540acad51",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-26",
      "hora": "11:00"
     }
@@ -27554,6 +27728,67 @@
    "sinopse": "Na série Música no Museu, a Orquestra Capirando, regida por Henrique Bona, toca clássicos brasileiros em homenagem a São Sebastião, padroeiro do Rio.",
    "id": "f-79685af7b6",
    "entrou_em": "2026-12-23"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Dias e horários pela própria linha da Ingresso.com (quintas a domingos de 7 a 17/1). A fonte não informa preço.",
+   "aviso": "",
+   "titulo": "Os Orixás",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Copacabana",
+   "endereco": "Rua Domingos Ferreira, 160",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo sobre a criação do mundo, da terra e do homem segundo o panteão africano: deuses, heróis, mitologia e cosmogonia dos orixás.",
+   "fonte": "Ingresso.com (venda oficial)",
+   "link": "https://www.ingresso.com/espetaculos/os-orixas",
+   "trecho_fonte": "Os Orixás | Sesc Copacabana (Copacabana), Rua Domingos Ferreira, 160, Copacabana [...] | Teatros | quando: Temporada de 07 a 17/01/2027. Quintas e Sextas: às 20h30, Sábados e Domingos: às 19h00 | classificação: Livre [...] O espetáculo apresenta a gênese do mundo, da terra e do homem e a riqueza do panteão africano, seus deuses e heróis, sua mitologia e sua cosmogonia.",
+   "id": "f-7980c7c24d",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -28623,6 +28858,39 @@
    "trecho_fonte": "2027-01-14 19:00 | Hellripper no Rio de Janeiro | Experience Music · Lapa | Rock | a partir de R$ 130 | https://tasendo.com.br/rio-de-janeiro/festas/hellripper-no-rio-de-janerio | endereço: Rua Riachuelo, 20 | organizador: Nevoeiro Produções | atrações: Hellripper",
    "id": "f-7fd0570939",
    "entrou_em": "2026-12-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Samba Du Doutor: noite da Mocidade",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Arena Way",
+   "endereco": "Rua Lupércio, 280",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Roda do Samba Du Doutor na Arena Way, em Campo Grande, em edição dedicada à Mocidade.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-du-doutor-mocidade/3687705",
+   "trecho_fonte": "2027-01-23 18:00 até 2027-01-24 02:00 | Samba Du Doutor - MOCIDADE | Arena Way, Rua Lupércio, 280 Campo Grande | organizador: Samba Du Doutor | https://www.sympla.com.br/evento/samba-du-doutor-mocidade/3687705 | a partir de R$ 23,99",
+   "id": "f-8007ec1a87",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -31949,6 +32217,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-30",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "Acessibilidade para pessoas com deficiência",
+   "na_rua": false,
+   "nota_redacao": "A página não tem tabela de preços. Vargem Grande posta na Zona Sudoeste, como as outras fichas da região.",
+   "aviso": "",
+   "titulo": "Vem pra Roda: 5 anos do Tonamata, com Thiago Soares e a bateria da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Tonamata",
+   "endereco": "Estrada do Pacuí, 880",
+   "bairro": "Vargem Grande",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Festival de samba e pagode pelos cinco anos do Tonamata, em Vargem Grande, com Thiago Soares e a bateria da Mangueira; abertura com Pedro Porto, Rafael Nascimento, Vadinho e Rafael Bernini.",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/vem-pra-roda-aniversario-de-5-anos-do-tonamata-30-de-janeiro",
+   "trecho_fonte": "VEM PRA RODA – ANIVERSÁRIO DE 5 ANOS DO TONAMATA [...] ATRAÇÕES PRINCIPAIS · * Thiago Soares · * Bateria da Estação Primeira de Mangueira · ATRAÇÕES DE ABERTURA · * Pedro Porto · * Rafael Nascimento · * Vadinho · * Rafael Bernini · [...] Data: 30 de janeiro de 2027 (sábado) · * Horário: 12h [...] Endereço: Estrada do Pacuí, 880 – Vargem Grande, Rio de Janeiro/RJ [...] Classificação etária: 18 anos. [...] Evento sem open bar. · * Acessibilidade para pessoas com deficiência (PCD).",
+   "id": "f-90e7256d6f",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-01",
      "hora": "22:00"
     },
@@ -32019,6 +32320,39 @@
    "trecho_fonte": "2026-12-04 21:00 até 2026-12-04 21:00 | Juste Debout - World Tour Brasil: Competição | Arena Cultural Carlos Roberto de Oliveira (Dicró), Entrada pela R. Flora Lôbo, s/n ,0 - Parque Ari Barroso | organizador: Município de Rio de Janeiro - Arena Cultural Carlos Alberto de Oliveira || 2026-12-01 09:00 até 2026-12-02 13:30 | Workshops: Juste Debout - World Tour Brasil",
    "id": "f-90f1202eff",
    "entrou_em": "2026-11-29"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-21",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Arrasta-pé Latino com Orquestra Republicana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa da Glória",
+   "endereco": "Ladeira da Glória, 98",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Arrasta-pé Latino com a Orquestra Republicana, no Verão na Casa da Glória.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arrasta-pe-latino-com-orquestra-republicana-verao-na-casa-da-gloria/3684462",
+   "trecho_fonte": "2027-01-21 19:00 até 2027-01-22 00:00 | Arrasta-pé Latino com Orquestra Republicana | Verão na Casa da Glória | Casa da Glória, Ladeira da Glória, 98 Glória | organizador: CASA DA GLÓRIA | [...] | a partir de R$ 18,99",
+   "id": "f-912d94da8e",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -35365,6 +35699,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-19",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.",
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Rennan Ribeiro no Carioca da Gema",
+   "link": "https://zig.tickets/evento/rennan-ribeiro-19012027",
+   "sinopse": "Samba com Rennan Ribeiro no Carioca da Gema, na Lapa; antes, abertura com Mar Cesar.",
+   "trecho_fonte": "- Rennan Ribeiro 19/01/2027 | início 2027-01-19T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || Rennan Ribeiro ter., 19 de jan. || * A casa abre as 18:30 .- || * 1o show Mar Cesar 19:00/20:30 - inicio do show principal 21:00 || Classificação etária: 18 anos. Menores entram acompanhados dos pais ou",
+   "id": "f-a3588f920f",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "20:00"
     },
@@ -35413,6 +35780,10 @@
     {
      "data": "2026-12-18",
      "hora": "17:00"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "17:00"
     }
    ],
    "preco_texto": "A partir de R$ 27,50 (na Sympla)",
@@ -35422,9 +35793,9 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.",
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
    "aviso": "",
-   "titulo": "Terreiro de Crioulo: Veste Branco",
+   "titulo": "Terreiro de Crioulo veste branco",
    "areas": [
     "Música"
    ],
@@ -35433,12 +35804,13 @@
    "endereco": "Rua do Senado, 20",
    "bairro": "Centro",
    "regiao": "Centro",
-   "sinopse": "Roda de samba com o Terreiro de Crioulo, em edição Veste Branco, no Quintal da Clementina, no Centro.",
+   "sinopse": "Roda do Terreiro de Crioulo no Quintal da Clementina, no Centro, em edição de branco.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3678076",
-   "trecho_fonte": "2026-12-18 17:00 até 2026-12-19 00:30 | Terreiro de Crioulo - Veste Branco | Quintal da Clementina, Rua do Senado, 20 | organizador: Terreiro de Crioulo | https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3678076 | a partir de R$ 27,50 | INFANTIL (categoria infantil da Sympla)",
+   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3691509",
+   "trecho_fonte": "2027-01-08 17:00 até 2027-01-09 00:30 | Terreiro de Crioulo Veste Branco | Quintal da Clementina, Rua do Senado, 20 | organizador: Terreiro de Crioulo | https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3691509 | a partir de R$ 27,50",
    "id": "f-a3e1714de2",
-   "entrou_em": "2026-12-15"
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -37049,18 +37421,18 @@
      "hora": "19:30"
     },
     {
-     "data": "2027-01-11",
-     "hora": "18:30"
+     "data": "2027-01-15",
+     "hora": "21:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A fonte não informa preço nem classificação; o endereço da casa vem do bloco da noite de 15/12 na mesma página. Em 11/1, a hora é a de abertura da casa (venda na Zig: ingresso de pista R$ 35).",
+   "nota_redacao": "A noite de janeiro é 15/1, não 11/1: a página de venda (endereço com 11012027) e a listagem de shows da casa dizem sexta, 15 de janeiro. Hora = início do show principal (a casa abre às 18h30). Preço da pista; mesas sem preço.",
    "aviso": "",
    "titulo": "Samba d'Jorge, de Jorge Barbosa",
    "areas": [
@@ -37072,12 +37444,12 @@
    "bairro": "Lapa",
    "regiao": "Centro",
    "sinopse": "O Samba D’Jorge, de Jorge Barbosa, junta sambas de Martinho, Zeca, Djavan, Gil e Fundo de Quintal ao pagode retrô.",
-   "fonte": "Site do Carioca da Gema",
-   "link": "https://www.barcariocadagema.com.br/shows",
-   "trecho_fonte": "qua., 16 de dez. Samba d'Jorge de Jorge Barbosa / [...] 16 de dez. de 2026, 19:30 [...] Samba D’Jorge, de Jorge Barbosa, traz samba de verdade, alegria e muito sentimento! No repertório, mestres como Martinho, Zeca, Djavan, Gil e Fundo de Quintal se encontram com o melhor do pagode retrô. || - Samba d'Jorge 11/01/2027 | início 2027-01-11T18:30:00.000-03:00 | fim 2027-01-12T01:00:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35; Mesa 2 Lugares Salão [-] - R$ 0; Mesa 3 Lugares Salão [-] - R$ 0; Mesa 4 Lugares Salão [-] - R$ 0; Mesa 2 Lugares Varand || 11 de janeiro de 2027 18:30 || * A casa abre as 18:30",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/samba-djorge-11012027",
+   "trecho_fonte": "qua., 16 de dez. Samba d'Jorge de Jorge Barbosa / [...] 16 de dez. de 2026, 19:30 [...] Samba D’Jorge, de Jorge Barbosa, traz samba de verdade, alegria e muito sentimento! No repertório, mestres como Martinho, Zeca, Djavan, Gil e Fundo de Quintal se encontram com o melhor do pagode retrô. || - Samba d'Jorge 15/01/2027 | início 2027-01-15T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || Compre ingressos para o Samba d'Jorge 15/01/2027 [...] no dia 15 de janeiro de 2027. || * 1o show Gabriel Versiani 19:00/20:30 - inicio do show principal 21:00 || Samba d'Jorge de Jorge Barbosa sex., 15 de jan.",
    "id": "f-ab15d40606",
    "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-12-28"
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -37942,6 +38314,39 @@
    "trecho_fonte": "2026-11-28 18:00 | Orquestra Forte de Copacabana | Forte de Copacabana — Praça Cel. Eugênio Franco, 1 - Posto 6 - Copacabana - Tel. (21) 2521-1032 (99 lugares) | ingressos: Entrada franca. [...] programa segundo a revista: Luiz Potter - regente. Programa: Programa: Joe Garland – In the Mood; Redd Evans / David Mann – No Moon at All; Pablo Beltrán Ruiz / Luis Demetrio, letra em inglês de Norman Gimbel – Sway (¿Quién será?); Jacob do Bandolim – Santa Morena; Moacir Santos / Nei Lopes – Oduduá; Dámaso Pérez Prado – Mambo nº 5; Tom Jobim / Vinícius de Moraes – Chega de Saudade (cantado); João Donato / Gilberto Gil – Bananeira; Lupicínio Rodrigues e Felisberto Martins – Se Acaso Você Chegass",
    "id": "f-af2f73c61f",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 20; área VIP R$ 30; jirau R$ 50 (inteira R$ 100); open bar R$ 150",
+   "preco_min": 20.0,
+   "preco_max": 150.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora e endereço só no Tá Sendo, que diz \"Quadra Antiga da Mocidade\", na Rua Coronel Tamarindo; a venda oficial diz só \"Quadra da Mocidade\". Atrações e classificação não informadas.",
+   "aviso": "",
+   "titulo": "Samba e Pagode Festival na quadra antiga da Mocidade",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra Antiga da Mocidade",
+   "endereco": "Rua Coronel Tamarindo, 38",
+   "bairro": "Padre Miguel",
+   "regiao": "Zona Oeste",
+   "sinopse": "Festival de samba e pagode na quadra da Mocidade, em Padre Miguel.",
+   "fonte": "Bilheteria Digital (venda oficial) e Tá Sendo (agenda)",
+   "link": "https://www.bilheteriadigital.com/samba-e-pagode-festival-20-de-janeiro",
+   "trecho_fonte": "20 de Janeiro | SAMBA E PAGODE FESTIVAL | Quadra da Mocidade | https://www.bilheteriadigital.com/samba-e-pagode-festival-20-de-janeiro | preços: PISTA: R$ 20,00; AREA VIP: R$ 30,00; JIRAU: R$ 50,00; INGRESSO JIRAU (Inteira): R$ 100,00; [...] OPEN BAR: R$ 150,00 || 2027-01-20 16:00 | Samba e Pagode Festival | Quadra Antiga da Mocidade · Padre Miguel | Samba, Pagode | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/samba-e-pagode-festival | endereço: Rua Coronel Tamarindo, 38",
+   "id": "f-afa4a188df",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -39048,6 +39453,43 @@
    "trecho_fonte": "2026-12-19 19:00 | BEACH LIZARDS + ACK na Audio Rebel | Audio Rebel · Botafogo | Rock | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/beach-lizards-ack-na-audio-rebel | endereço: Rua Visconde de Silva, 55 | organizador: Audio Rebel",
    "id": "f-b7ff261ca5",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa. Duas páginas de venda (13/1 e 20/1), mesmo formato; o link é o da primeira.",
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Leonardo Bessa no Carioca da Gema",
+   "link": "https://zig.tickets/evento/leonardo-bessa-13012027",
+   "sinopse": "Samba com Leonardo Bessa no Carioca da Gema, na Lapa, em duas quartas; antes, abertura com Pedro Holanda.",
+   "trecho_fonte": "- Leonardo Bessa 13/01/2027 | início 2027-01-13T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || - Leonardo Bessa 20/01 | início 2027-01-20T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || * A casa abre as 18:30 .- || * 1o show Pedro Holanda 19:00/20:30 - inicio do show principal 21:00 || Classificação etária: 18 anos. Menores entram acompanhados dos pais ou",
+   "id": "f-b804811db9",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -40672,6 +41114,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Aqui Jazz: Afrojazz convida Josiel Konrad",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa da Glória",
+   "endereco": "Ladeira da Glória, 98",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "O grupo Afrojazz recebe Josiel Konrad na série Aqui Jazz, parte do Verão na Casa da Glória.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/aqui-jazz-afrojazz-convida-josiel-konrad-verao-na-casa-da-gloria/3684459",
+   "trecho_fonte": "2027-01-08 19:00 até 2027-01-09 00:00 | Aqui Jazz: Afrojazz convida Josiel Konrad | Verão na Casa da Glória | Casa da Glória, Ladeira da Glória, 98 Glória | organizador: CASA DA GLÓRIA | [...] | a partir de R$ 18,99",
+   "id": "f-bf8fa0f250",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-26",
      "hora": "20:00"
     }
@@ -42221,7 +42696,15 @@
      "hora": "19:00"
     },
     {
+     "data": "2027-01-06",
+     "hora": "19:00"
+    },
+    {
      "data": "2027-01-13",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-20",
      "hora": "19:00"
     }
    ],
@@ -42232,7 +42715,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 13/1 pelo Tá Sendo.",
+   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 13/1 pelo Tá Sendo. Datas de 6 e 20/1 pelo Tá Sendo.",
    "aviso": "",
    "titulo": "Samba do Surubar",
    "areas": [
@@ -42246,10 +42729,10 @@
    "sinopse": "Samba no Suru Bar, na Lapa.",
    "fonte": "Tá Sendo (agenda)",
    "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26",
-   "trecho_fonte": "2026-12-23 19:00 | Samba do Surubar - 23/12/26 | Suru Bar · Lapa | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26 | endereço: Rua da Lapa, 151 | organizador: Samba do Surubar || 2027-01-13 19:00 | Samba do Surubar - 13/01/27 | Suru Bar · Lapa | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-13-01-27 | endereço: Rua da Lapa, 151 | organizador: Samba do Surubar",
+   "trecho_fonte": "2026-12-23 19:00 | Samba do Surubar - 23/12/26 | Suru Bar · Lapa | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26 | endereço: Rua da Lapa, 151 | organizador: Samba do Surubar || 2027-01-13 19:00 | Samba do Surubar - 13/01/27 | Suru Bar · Lapa | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-13-01-27 | endereço: Rua da Lapa, 151 | organizador: Samba do Surubar || 2027-01-06 19:00 | Samba do Surubar - 06/01/27 | Suru Bar · Lapa | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-06-01-27 || 2027-01-20 19:00 | Samba do Surubar - 20/01/27 | Suru Bar · Lapa | Samba, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-20-01-27",
    "id": "f-c6af10110c",
    "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-24"
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": {
@@ -43011,33 +43494,89 @@
     {
      "data": "2026-12-16",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-12",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-13",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-26",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-27",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-02",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-10",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-24",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
    "gratis": false,
-   "classificacao": "",
+   "classificacao": "16 anos",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A listagem da Sympla não informa preço nem classificação. organizador: TEATRO POEIRA. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).",
+   "nota_redacao": "Nova temporada (12/1 a 24/2, terças e quartas às 20h) pela página do Teatro Poeira, que informa a sala Poeirinha; as sessões de nov./dez. vieram do Bileto. O site não traz preço.",
    "aviso": "",
    "titulo": "As Coisas que me Tiram o Sono",
    "areas": [
     "Teatro"
    ],
    "tipo": "evento",
-   "local": "Teatro Poeira",
+   "local": "Teatro Poeira (sala Poeirinha)",
    "endereco": "Rua São João Batista, 104",
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
-   "sinopse": "\"As Coisas que me Tiram o Sono\" em cartaz no Teatro Poeira, em Botafogo, até 16 de dezembro.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://bileto.sympla.com.br/event/128599",
-   "trecho_fonte": "2026-11-03 20:00 até 2026-12-16 20:00 | As coisas que me tiram o sono - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104 | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/128599 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 25 de Novembro a 16 de Dezembro · Terça e Quarta às 20h00",
+   "sinopse": "Comédia ácida sobre um rapaz de vinte e poucos anos que, um ano após a morte do pai, perde emprego, namorada e apartamento e cria teorias para explicar as próprias derrotas. Nova temporada no Poeirinha, em Botafogo.",
+   "fonte": "Teatro Poeira (site oficial)",
+   "link": "https://www.teatropoeira.com.br/as-coisas-me-tiram-o-sono",
+   "trecho_fonte": "2026-11-03 20:00 até 2026-12-16 20:00 | As coisas que me tiram o sono - (Não será permitida a entrada após o início do Espetáculo) | Teatro Poeira, R. São João Batista, 104 | organizador: TEATRO POEIRA | https://bileto.sympla.com.br/event/128599 || Dias e horários (página de ingressos da Sympla (Bileto), lida em 25/11/2026): 25 de Novembro a 16 de Dezembro · Terça e Quarta às 20h00 || As coisas me tiram o sono · TEATRO POEIRINHA · 12 JAN a 24 FEV · TER e QUA 20h · [...] As coisas que me tiram o sono é uma comédia ácida sobre um cara de vinte e poucos anos que vê sua vida sair dos trilhos um ano após a morte de seu pai. Então, ele perde, em sequência, o emprego, a namorada e o apartamento || CLASSIFICAÇÃO ETÁRIA: 16 anos",
    "id": "f-cad0eb95eb",
    "entrou_em": "2026-11-22",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": {
@@ -48930,6 +49469,39 @@
    "trecho_fonte": "2026-12-04 19:00 até 2026-12-04 20:00 | Show Prezadíssimos Ouvintes| Ah!Banda | 34ª Uerj Sem Muros | LIBRAS | Gratuito | Teatro Odylo Costa, filho, Rua São Francisco Xavier Maracanã | organizador: DIVISÃO DE TEATRO DA UERJ",
    "id": "f-e60a826140",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-14",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa. Ficha separada da de 2/1, que tem outro preço.",
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Andrezão do Cacique no Carioca da Gema",
+   "link": "https://zig.tickets/evento/andrezao-do-cacique-14012027",
+   "sinopse": "Samba com Andrezão do Cacique no Carioca da Gema, na Lapa; antes, abertura com Marcelo Santana.",
+   "trecho_fonte": "- Andrezão do Cacique 14/01/2027 | início 2027-01-14T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || Andrezão do Cacique qui., 14 de jan. || * A casa abre as 18:30 .- || * 1o show Marcelo Santana 19:00/20:30 - inicio do show principal 21:00 || Classificação etária: 18 anos. Menores entram acompanhados dos pais ou",
+   "id": "f-e62363a1be",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
