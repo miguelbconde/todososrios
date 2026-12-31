@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 1 de março de 2027
 
-- Eventos e exposições: **826** (762 eventos com 5516 sessões; 64 em cartaz)
-- Grátis: **114** · preço popular (até R$ 40): **178**
-- Conferidos sem ressalva: **824** · a confirmar: **2**
+- Eventos e exposições: **831** (767 eventos com 5522 sessões; 64 em cartaz)
+- Grátis: **114** · preço popular (até R$ 40): **183**
+- Conferidos sem ressalva: **829** · a confirmar: **2**
 
 ## Distribuição por região
 
-- Centro: 265
+- Centro: 267
 - Zona Sul: 281
-- Zona Sudoeste: 96
+- Zona Sudoeste: 98
 - Zona Norte: 125
-- Zona Oeste: 59
+- Zona Oeste: 60
 
 ## Conferente independente (IA)
 
@@ -328,7 +328,7 @@ Regras de curadoria:
 
 ## Traduções
 
-- Sem tradução (aparece em português no site em inglês e espanhol): Nosso Pagode no Terraço da Vila
+- Sem tradução (aparece em português no site em inglês e espanhol): Nosso Pagode no Terraço da Vila, Theresa da Costa: Elton por mim
 
 ## Notas de redação
 
@@ -502,7 +502,7 @@ Regras de curadoria:
 - **Quintas Autorais: Diogo Mirandela apresenta Animal Político** — Local pelo Tá Sendo; organizador: Município do Rio (Centro de Referência da Música Carioca).
 - **Estratagemas Desesperados** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (7/1, 20h, a 28/2, 19h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 20h e domingo às 19h, até 31/1 (fim da janela).
 - **Adulto** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A última sessão aparece às 19h ; pus os domingos às 19h. A listagem da Sympla não informa preço nem classificação. Organizador: órgão público. A fonte só dá o título. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.
-- **Theresa da Costa: Elton por mim** — O repertório de Elton John foi deduzido do título do show.
+- **Theresa da Costa: Elton por mim** — O repertório de Elton John foi deduzido do título do show. Segunda data (14/1) em outra página da Sympla, mesmo preço.
 - **Beatles Love** — Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada. Repertório dos Beatles deduzido do título.
 - **Andréa Montezuma** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.
 - **Os Orixás** — Dias e horários pela própria linha da Ingresso.com (quintas a domingos de 7 a 17/1). A fonte não informa preço.
@@ -548,12 +548,14 @@ Regras de curadoria:
 - **Resenha do Tenta convida Ramon Ramos** — Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Data, hora e local confirmados na Sympla, que não informa preço; grátis pelo Tá Sendo.
 - **Ateliês de arte de férias: aquarela, cor, nanquim e desenho** — Programação de férias da equipe de Educação. A página lista o ateliê de cor em '17 e 18.01', mas o calendário diz 16 e 17; ficou o calendário (sábados e domingos). Gratuidade pela página geral das atividades de fim de semana.
 - **Fantasy – Uma Viagem Musical** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação.
+- **Samba da Quinzena: primeiro do ano** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Baile Charme de Madureira no Parque Madureira** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa. Grátis segundo o Tá Sendo. Não marcado como "na rua": a fonte não diz se é ao ar livre.
 - **Tardes de Sábado: Nicolas de Souza Barros** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Equipamento municipal (órgão público).
 - **Entre Territórios: abertura da exposição** — A listagem não dá preço, artistas nem o período da exposição; só a abertura, das 17h às 23h.
 - **Sambinha de Verão na Base do Samba** — Fatos só no Tá Sendo; atrações não informadas.
 - **Marquinho Sathan no Beco do Rato** — Fatos só no Tá Sendo.
 - **Isabella Marano em Filho da Mãe** — A listagem da Sympla não informa preço nem classificação. Gênero não informado.
+- **Gigi de Verão: primeiro pagode do ano** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Robinho no Bar da Lapa** — Só o Tá Sendo deu os fatos. Em bar, a hora costuma ser a abertura da casa.
 - **Durval e Valcylange – com Cacau Protasio e Rômulo Bellotti** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A listagem dá só a primeira (9/1) e a última (10/1) sessão, ambas às 19h; como são dias seguidos, não há outros dias a presumir.
 - **Quintal da Quintão – Revive** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizadora: Renata Quintão.
@@ -658,6 +660,7 @@ Regras de curadoria:
 - **Roda de samba do Boteco na Rua** — Fatos só no Tá Sendo; atrações não informadas.
 - **Samba dos Guimarães com Bom Astral** — Fatos só no Tá Sendo.
 - **BK' no Maracanã** — Só a Riotur na ronda. Sem preço e sem classificação. Confirmar na venda oficial.
+- **Tamborzão Nights: samba, forró e funk** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
 - **Péricles** — O release não dá a classificação etária. Só o menor preço, de meia-entrada solidária.
 - **Paulinho da Viola** — Preço: o menor valor informado; pode haver setores mais caros.
@@ -668,6 +671,7 @@ Regras de curadoria:
 - **Noites de Verão: Nando Reis** — Fatos pelo Tá Sendo; a Riotur citava a data com Uns e Outros, que o Tá Sendo não traz.
 - **Sede de Samba no Beco do Rato** — Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.
 - **Roda de Samba Embalaê: primeira do ano** — A listagem não dá o nome do espaço, só o endereço; o local ficou como o endereço. Classificação não informada.
+- **2º Encontro dos Blocos em Campo Grande** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada. A listagem não diz quais blocos participam.
 - **Hora do Blec** — Preço não informado.
 - **Arruda no Terraço da Vila** — Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.
 - **Concertinhos de Eva: Carol Panesi em Alquimista Universal** — A página diz "Domingo, 17 de janeiro de 2026"; 17/1 cai num domingo em 2027, e a série está em "Programação em cartaz": lido como 2027. Ingressos limitados.
@@ -680,6 +684,7 @@ Regras de curadoria:
 - **Orquestra Capirando: Alma Carioca de Violas** — Série Música no Museu (30 anos), concertos de verão. Fonte oficial do espaço não lida nesta rodada.
 - **Casarão do Firmino convida: Vitinho** — Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa.
 - **Roda de Samba Embalaê no Manga Bar** — Em bar, a hora pode ser a da abertura da casa.
+- **Fruta do Pé no Soulbrado** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Rennan Ribeiro no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.
 - **Pablo** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 22h; o show está previsto para 1h. Preço máximo é de camarote.
 - **Grupo Sons de Madeira: clássicos do choro** — Série Música no Museu (30 anos), concertos de verão. Sala de 155 lugares.

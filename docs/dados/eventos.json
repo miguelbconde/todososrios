@@ -5,7 +5,7 @@
   "fim": "2027-03-01",
   "titulo": "Programação de hoje até 1 de março de 2027"
  },
- "atualizado_em": "2026-12-31T10:59-03:00",
+ "atualizado_em": "2026-12-31T11:01-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -6613,6 +6613,10 @@
     {
      "data": "2027-01-07",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "A partir de R$ 28,99 (na Sympla)",
@@ -6632,14 +6636,12 @@
    "endereco": "Rua Mariz e Barros, 685",
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
-   "sinopse": "A cantora Theresa da Costa apresenta o show \"Elton por mim\" no La Vinícola, na Tijuca.",
+   "sinopse": "Theresa da Costa apresenta o show \"Elton por mim\" no La Vinícola, na Tijuca.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula-copia/3680091",
+   "link": "https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula/3680033",
    "id": "f-821dbde4db",
    "entrou_em": "2026-12-28",
-   "atualizado_em": "2026-12-28",
-   "sinopse_en": "Singer Theresa da Costa presents the show \"Elton por mim\" at La Vinícola, in Tijuca.",
-   "sinopse_es": "La cantante Theresa da Costa presenta el show \"Elton por mim\" en La Vinícola, en Tijuca.",
+   "atualizado_em": "2026-12-31",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -8800,6 +8802,41 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 38,50 (na Sympla)",
+   "preco_min": 38.5,
+   "preco_max": 38.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba da Quinzena: primeiro do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Shopping Metropolitano",
+   "endereco": "Av. Embaixador Abelardo Bueno, 1.300",
+   "bairro": "Barra Olímpica",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Primeira edição do ano do Samba da Quinzena, no Shopping Metropolitano, na Barra Olímpica.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-da-quinzena-09-01-primeiro-sdq-do-ano/3691418",
+   "id": "f-60503d8ecf",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "First edition of the year of Samba da Quinzena, at Shopping Metropolitano, in Barra Olímpica.",
+   "sinopse_es": "Primera edición del año del Samba da Quinzena, en el Shopping Metropolitano, en Barra Olímpica.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": 0,
    "preco_max": 0,
@@ -9003,6 +9040,41 @@
    "sinopse_en": "Isabella Marano presents \"Filho da Mãe\" at Teatro Miguel Falabella, in Norte Shopping.",
    "sinopse_es": "Isabella Marano presenta \"Filho da Mãe\" en el Teatro Miguel Falabella, en el Norte Shopping.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Gigi de Verão: primeiro pagode do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mocamba Livre",
+   "endereco": "Rua do Livramento, 98",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Gigi de Verão, primeiro pagode do ano na Mocamba Livre, na Gamboa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/gigi-de-verao-primeiro-pagode-do-ano/3691885",
+   "id": "f-749463befc",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Gigi de Verão, the first pagode of the year at Mocamba Livre, in Gamboa.",
+   "sinopse_es": "Gigi de Verão, primer pagode del año en la Mocamba Livre, en Gamboa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -13207,6 +13279,41 @@
    "sessoes": [
     {
      "data": "2027-01-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Tamborzão Nights: samba, forró e funk",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Tamborzão Nights",
+   "endereco": "Rua da Conceição, 168",
+   "bairro": "Saúde",
+   "regiao": "Centro",
+   "sinopse": "Noite de samba, forró e funk do Tamborzão Nights, organizada pelo Forró de Pife, na Saúde.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/tamborzao-nights-samba-forro-e-funk/3690569",
+   "id": "f-9516960664",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "A samba, forró and funk night by Tamborzão Nights, organized by Forró de Pife, in Saúde.",
+   "sinopse_es": "Noche de samba, forró y funk del Tamborzão Nights, organizada por Forró de Pife, en Saúde.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
      "hora": "20:30"
     }
    ],
@@ -13585,6 +13692,42 @@
    "entrou_em": "2026-12-18",
    "sinopse_en": "The first Roda de Samba Embalaê of 2027, in Campo Grande.",
    "sinopse_es": "Primera Roda de Samba Embalaê de 2027, en Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "2º Encontro dos Blocos em Campo Grande",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Espaço Cultural Laurindo Rosa",
+   "endereco": "Rua Mario Mendes, 437 (cruzamento do Rochinha)",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Segundo Encontro dos Blocos no Espaço Cultural Laurindo Rosa, em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/2o-encontro-dos-blocos/3688731",
+   "id": "f-f3952f5914",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Second Encontro dos Blocos at Espaço Cultural Laurindo Rosa, in Campo Grande.",
+   "sinopse_es": "Segundo Encontro dos Blocos en el Espaço Cultural Laurindo Rosa, en Campo Grande.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -14011,6 +14154,41 @@
    "entrou_em": "2026-12-28",
    "sinopse_en": "The Embalaê samba circle holds a Tuesday night at Manga Bar, in Mangueira.",
    "sinopse_es": "La Roda de Samba Embalaê hace su noche de martes en el Manga Bar, en Mangueira.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fruta do Pé no Soulbrado",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Soulbrado",
+   "endereco": "Estrada de Jacarepaguá, 6860",
+   "bairro": "Anil",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Fruta do Pé no Soulbrado, no Anil.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fruta-do-pe-no-soulbrado/3674043",
+   "id": "f-d0a03fdf90",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Fruta do Pé at Soulbrado, in Anil.",
+   "sinopse_es": "Fruta do Pé en el Soulbrado, en Anil.",
    "faixa": "popular",
    "status": "conferido"
   },

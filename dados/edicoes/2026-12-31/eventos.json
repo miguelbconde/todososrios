@@ -6267,6 +6267,10 @@
     {
      "data": "2027-01-07",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "A partir de R$ 28,99 (na Sympla)",
@@ -6276,7 +6280,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "O repertório de Elton John foi deduzido do título do show.",
+   "nota_redacao": "O repertório de Elton John foi deduzido do título do show. Segunda data (14/1) em outra página da Sympla, mesmo preço.",
    "aviso": "",
    "titulo": "Theresa da Costa: Elton por mim",
    "areas": [
@@ -6287,13 +6291,13 @@
    "endereco": "Rua Mariz e Barros, 685",
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
-   "sinopse": "A cantora Theresa da Costa apresenta o show \"Elton por mim\" no La Vinícola, na Tijuca.",
+   "sinopse": "Theresa da Costa apresenta o show \"Elton por mim\" no La Vinícola, na Tijuca.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula-copia/3680091",
-   "trecho_fonte": "2027-01-07 20:00 até 2027-01-07 20:00 | Theresa da Costa apresenta o show Elton por mim no Lá Vinícula (Cópia) | La Vinicola, Rua Mariz e Barros, 685 Tijuca / Maracanã | organizador: Butterfly Produções | [...] | a partir de R$ 28,99",
+   "link": "https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula/3680033",
+   "trecho_fonte": "2027-01-07 20:00 até 2027-01-07 20:00 | Theresa da Costa apresenta o show Elton por mim no Lá Vinícula (Cópia) | La Vinicola, Rua Mariz e Barros, 685 Tijuca / Maracanã | organizador: Butterfly Produções | [...] | a partir de R$ 28,99 || 2027-01-14 20:00 até 2027-01-14 20:00 | Theresa da Costa apresenta o show Elton por mim no Lá Vinícula | La Vinicola, Rua Mariz e Barros, 685 Tijuca / Maracanã | organizador: Butterfly Produções | https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula/3680033 | a partir de R$ 28,99",
    "id": "f-821dbde4db",
    "entrou_em": "2026-12-28",
-   "atualizado_em": "2026-12-28"
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -8362,6 +8366,39 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 38,50 (na Sympla)",
+   "preco_min": 38.5,
+   "preco_max": 38.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Samba da Quinzena: primeiro do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Shopping Metropolitano",
+   "endereco": "Av. Embaixador Abelardo Bueno, 1.300",
+   "bairro": "Barra Olímpica",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Primeira edição do ano do Samba da Quinzena, no Shopping Metropolitano, na Barra Olímpica.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-da-quinzena-09-01-primeiro-sdq-do-ano/3691418",
+   "trecho_fonte": "2027-01-09 16:00 até 2027-01-09 23:30 | SAMBA DA QUINZENA - 09/01 “PRIMEIRO SDQ DO ANO” | Shopping Metropolitano Barra, Avenida Embaixador Abelardo Bueno, 1300 Barra Olímpica | organizador: Vibe Carioca Eventos | https://www.sympla.com.br/evento/samba-da-quinzena-09-01-primeiro-sdq-do-ano/3691418 | a partir de R$ 38,50",
+   "id": "f-60503d8ecf",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": 0,
    "preco_max": 0,
@@ -8554,6 +8591,39 @@
    "trecho_fonte": "2027-01-09 19:00 até 2027-01-09 19:00 | ISABELLA MARANO em FILHO DA MÂE | Teatro Miguel Falabella, Norte Shopping - Av. Dom Hélder Câmara, 5474 | organizador: Teatro Miguel Falabella",
    "id": "f-73dd77b7f7",
    "entrou_em": "2026-12-07"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Gigi de Verão: primeiro pagode do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mocamba Livre",
+   "endereco": "Rua do Livramento, 98",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Gigi de Verão, primeiro pagode do ano na Mocamba Livre, na Gamboa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/gigi-de-verao-primeiro-pagode-do-ano/3691885",
+   "trecho_fonte": "2027-01-09 19:00 até 2027-01-10 02:00 | GIGI DE VERÃO - PRIMEIRO PAGODE DO ANO | MOCAMBA LIVRE, Rua do Livramento, 98 | organizador: Giselle Ferreira da Silva | https://www.sympla.com.br/evento/gigi-de-verao-primeiro-pagode-do-ano/3691885 | a partir de R$ 18,99",
+   "id": "f-749463befc",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -12549,6 +12619,39 @@
    "sessoes": [
     {
      "data": "2027-01-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Tamborzão Nights: samba, forró e funk",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Tamborzão Nights",
+   "endereco": "Rua da Conceição, 168",
+   "bairro": "Saúde",
+   "regiao": "Centro",
+   "sinopse": "Noite de samba, forró e funk do Tamborzão Nights, organizada pelo Forró de Pife, na Saúde.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/tamborzao-nights-samba-forro-e-funk/3690569",
+   "trecho_fonte": "2027-01-16 20:00 até 2027-01-17 01:00 | Tamborzão NIGHTs - Samba , Forró e Funk | Tamborzão NIGHT’s, Rua da Conceição, 168 Saúde | organizador: Forró de Pife | https://www.sympla.com.br/evento/tamborzao-nights-samba-forro-e-funk/3690569 | a partir de R$ 33,99",
+   "id": "f-9516960664",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
      "hora": "20:30"
     }
    ],
@@ -12907,6 +13010,40 @@
    "trecho_fonte": "2027-01-17 14:00 até 2027-01-17 14:00 | Roda de Samba Embalaê - Primeiro do Ano | R. Campo Grande, 8, Rua Campo Grande, 8 Campo Grande | organizador: Diego Jesus | https://www.sympla.com.br/evento/roda-de-samba-embalae-primeiro-do-ano/3684383 | a partir de R$ 17,49",
    "id": "f-bee55a081a",
    "entrou_em": "2026-12-18"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada. A listagem não diz quais blocos participam.",
+   "aviso": "",
+   "titulo": "2º Encontro dos Blocos em Campo Grande",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Espaço Cultural Laurindo Rosa",
+   "endereco": "Rua Mario Mendes, 437 (cruzamento do Rochinha)",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Segundo Encontro dos Blocos no Espaço Cultural Laurindo Rosa, em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/2o-encontro-dos-blocos/3688731",
+   "trecho_fonte": "2027-01-17 14:00 até 2027-01-17 14:00 | 2º Encontro dos Blocos | Espaço Cultural Laurindo Rosa, Rua Mario Mendes, 437, Cruzamento do Rochinha, Campo Grande | organizador: Helison Carvalho de Oliveira | https://www.sympla.com.br/evento/2o-encontro-dos-blocos/3688731 | a partir de R$ 13,99",
+   "id": "f-f3952f5914",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -13309,6 +13446,39 @@
    "trecho_fonte": "2027-01-19 19:00 até 2027-01-20 03:00 | Roda de Samba Embalaê no MangaBar | Manga Bar - Rua Visconde de Niterói, 1170 - Mangueira, Rua Visconde de Niterói, 1170 | organizador: Diego Jesus | https://www.sympla.com.br/evento/roda-de-samba-embalae-no-mangabar/3690114 | a partir de R$ 17,49",
    "id": "f-e2e2b1b2f3",
    "entrou_em": "2026-12-28"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Fruta do Pé no Soulbrado",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Soulbrado",
+   "endereco": "Estrada de Jacarepaguá, 6860",
+   "bairro": "Anil",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Fruta do Pé no Soulbrado, no Anil.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fruta-do-pe-no-soulbrado/3674043",
+   "trecho_fonte": "2027-01-19 20:00 até 2027-01-20 04:00 | FRUTA DO PÉ no Soulbrado | SOULBRADO, Estrada de Jacarepaguá, 6860, AO LADO DA CAIXA ECONÔMICA FEDERAL, Anil | organizador: MULTIFUN | https://www.sympla.com.br/evento/fruta-do-pe-no-soulbrado/3674043 | a partir de R$ 23,99",
+   "id": "f-d0a03fdf90",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
