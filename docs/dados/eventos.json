@@ -5,7 +5,7 @@
   "fim": "2027-03-01",
   "titulo": "Programação de hoje até 1 de março de 2027"
  },
- "atualizado_em": "2026-12-31T10:34-03:00",
+ "atualizado_em": "2026-12-31T10:55-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -4394,6 +4394,41 @@
      "hora": "15:00"
     }
    ],
+   "preco_texto": "A partir de R$ 8,99 (na Sympla)",
+   "preco_min": 8.99,
+   "preco_max": 8.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Passeio convida a bateria da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Passeio Público",
+   "endereco": "Rua do Passeio",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda do Samba do Passeio no Passeio Público, na Lapa, com a bateria da Mangueira como convidada.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-do-passeio-convida-bateria-da-mangueira/3692131",
+   "id": "f-3954abbb3b",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba do Passeio's samba circle at the Passeio Público, in Lapa, with Mangueira's drum section as guest.",
+   "sinopse_es": "Rueda del Samba do Passeio en el Passeio Público, en Lapa, con la batería de la Mangueira como invitada.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-03",
+     "hora": "15:00"
+    }
+   ],
    "preco_texto": "Grátis",
    "preco_min": 0,
    "preco_max": 0,
@@ -5502,6 +5537,10 @@
     {
      "data": "2027-01-13",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 66,00 (na Sympla)",
@@ -5526,7 +5565,7 @@
    "link": "https://www.sympla.com.br/evento/revelacao-no-bar-da-lapa/3668517",
    "id": "f-0b9491a0cf",
    "entrou_em": "2026-12-15",
-   "atualizado_em": "2026-12-24",
+   "atualizado_em": "2026-12-31",
    "sinopse_en": "Pagode show with Revelação at Bar da Lapa.",
    "sinopse_es": "Show de pagode con Revelação en Bar da Lapa.",
    "faixa": "ate80",
@@ -5642,6 +5681,50 @@
    "sinopse_en": "\"Aurora – O Despertar da Mulher Exausta\" runs at Teatro Firjan SESI Centro from January 6 to 31.",
    "sinopse_es": "\"Aurora – O Despertar da Mulher Exausta\" en temporada en el Teatro Firjan SESI Centro, del 6 al 31 de enero.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-06",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-13",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Surubar",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Suru Bar",
+   "endereco": "Rua da Lapa, 151",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Samba no Suru Bar, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26",
+   "id": "f-c6af10110c",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-31",
+   "sinopse_en": "Samba at Suru Bar, Lapa.",
+   "sinopse_es": "Samba en Suru Bar, Lapa.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -6456,6 +6539,69 @@
    "sessoes": [
     {
      "data": "2027-01-07",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-08",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "19:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Os Orixás",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Sesc Copacabana",
+   "endereco": "Rua Domingos Ferreira, 160",
+   "bairro": "Copacabana",
+   "regiao": "Zona Sul",
+   "sinopse": "Espetáculo sobre a criação do mundo, da terra e do homem segundo o panteão africano: deuses, heróis, mitologia e cosmogonia dos orixás.",
+   "fonte": "Ingresso.com (venda oficial)",
+   "link": "https://www.ingresso.com/espetaculos/os-orixas",
+   "id": "f-7980c7c24d",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "A show about the creation of the world, the earth and humankind according to the African pantheon: the gods, heroes, mythology and cosmogony of the orixás.",
+   "sinopse_es": "Espectáculo sobre la creación del mundo, de la tierra y del hombre según el panteón africano: dioses, héroes, mitología y cosmogonía de los orixás.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
      "hora": "21:00"
     },
     {
@@ -6673,6 +6819,42 @@
    "entrou_em": "2026-12-21",
    "sinopse_en": "Varanda de Vó samba and pagode circle at Espaço Cultural Márcio Conde, in Bangu.",
    "sinopse_es": "Rueda de samba y pagode Varanda de Vó en el Espaço Cultural Márcio Conde, en Bangu.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Terreiro de Crioulo veste branco",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda do Terreiro de Crioulo no Quintal da Clementina, no Centro, em edição de branco.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/terreiro-de-crioulo-veste-branco/3691509",
+   "id": "f-a3e1714de2",
+   "entrou_em": "2026-12-15",
+   "atualizado_em": "2026-12-31",
+   "sinopse_en": "Terreiro de Crioulo's samba circle at Quintal da Clementina, downtown, in an all-white edition.",
+   "sinopse_es": "Rueda del Terreiro de Crioulo en el Quintal da Clementina, en el Centro, en edición de blanco.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -6931,6 +7113,41 @@
    "atualizado_em": "2026-12-21",
    "sinopse_en": "Heitor Luz and the band Bastardos de João play Audio Rebel, in Botafogo, in a night billed as 15 years at Audio Rebel.",
    "sinopse_es": "Heitor Luz y la banda Bastardos de João tocan en Audio Rebel, en Botafogo, en una noche anunciada como 15 años en Audio Rebel.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Aqui Jazz: Afrojazz convida Josiel Konrad",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa da Glória",
+   "endereco": "Ladeira da Glória, 98",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "O grupo Afrojazz recebe Josiel Konrad na série Aqui Jazz, parte do Verão na Casa da Glória.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/aqui-jazz-afrojazz-convida-josiel-konrad-verao-na-casa-da-gloria/3684459",
+   "id": "f-bf8fa0f250",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "The group Afrojazz welcomes Josiel Konrad in the Aqui Jazz series, part of Verão na Casa da Glória.",
+   "sinopse_es": "El grupo Afrojazz recibe a Josiel Konrad en la serie Aqui Jazz, parte del Verão na Casa da Glória.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -9373,35 +9590,35 @@
    "sessoes": [
     {
      "data": "2027-01-11",
-     "hora": "18:30"
+     "hora": "19:00"
     }
    ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
+   "preco_texto": "A partir de R$ 28,99 (na Sympla)",
+   "preco_min": 28.99,
+   "preco_max": 28.99,
    "gratis": false,
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
    "aviso": "",
-   "titulo": "Samba d'Jorge, de Jorge Barbosa",
+   "titulo": "Samba Livre, Leve e Solto, com Paulão 7 Cordas",
    "areas": [
     "Música"
    ],
    "tipo": "evento",
-   "local": "Carioca da Gema",
-   "endereco": "Av. Mem de Sá, 79",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "O Samba D’Jorge, de Jorge Barbosa, junta sambas de Martinho, Zeca, Djavan, Gil e Fundo de Quintal ao pagode retrô.",
-   "fonte": "Site do Carioca da Gema",
-   "link": "https://www.barcariocadagema.com.br/shows",
-   "id": "f-ab15d40606",
-   "entrou_em": "2026-11-24",
-   "atualizado_em": "2026-12-28",
-   "sinopse_en": "Jorge Barbosa's Samba D’Jorge brings together sambas by Martinho, Zeca, Djavan, Gil and Fundo de Quintal with retro pagode.",
-   "sinopse_es": "El Samba D’Jorge, de Jorge Barbosa, reúne sambas de Martinho, Zeca, Djavan, Gil y Fundo de Quintal con el pagode retro.",
-   "faixa": "nao_informado",
+   "local": "Glorioso Cultural",
+   "endereco": "Rua do Catete, 97",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Roda de samba comandada por Paulão 7 Cordas no Glorioso Cultural, no Catete.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-livre-leve-e-solto-comandado-por-paulao-7-cordas/3691355",
+   "id": "f-54fb9840fe",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-31",
+   "sinopse_en": "Samba circle led by Paulão 7 Cordas at Glorioso Cultural, in Catete.",
+   "sinopse_es": "Rueda de samba dirigida por Paulão 7 Cordas en el Glorioso Cultural, en Catete.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -9552,6 +9769,41 @@
      "hora": "21:00"
     }
    ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Samba de Lei no Carioca da Gema",
+   "link": "https://zig.tickets/evento/samba-de-lei-11012027",
+   "sinopse": "Roda do Samba de Lei no Carioca da Gema, na Lapa; antes, show de abertura com Paulo Ney.",
+   "id": "f-7540acad51",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba de Lei's samba circle at Carioca da Gema, in Lapa; opening set by Paulo Ney.",
+   "sinopse_es": "Rueda del Samba de Lei en el Carioca da Gema, en Lapa; antes, show de apertura con Paulo Ney.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-11",
+     "hora": "21:00"
+    }
+   ],
    "preco_texto": "R$ 100",
    "preco_min": 100.0,
    "preco_max": 100.0,
@@ -9612,6 +9864,94 @@
    "sinopse_en": "Pedro Alvorada performs on Tuesday night at Carioca da Gema, in Lapa.",
    "sinopse_es": "Pedro Alvorada canta en la noche del martes del Carioca da Gema, en Lapa.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-12",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-13",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-19",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-26",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-27",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-02",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-03",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-09",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-10",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-16",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-17",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-23",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-02-24",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "16 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "As Coisas que me Tiram o Sono",
+   "areas": [
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro Poeira (sala Poeirinha)",
+   "endereco": "Rua São João Batista, 104",
+   "bairro": "Botafogo",
+   "regiao": "Zona Sul",
+   "sinopse": "Comédia ácida sobre um rapaz de vinte e poucos anos que, um ano após a morte do pai, perde emprego, namorada e apartamento e cria teorias para explicar as próprias derrotas. Nova temporada no Poeirinha, em Botafogo.",
+   "fonte": "Teatro Poeira (site oficial)",
+   "link": "https://www.teatropoeira.com.br/as-coisas-me-tiram-o-sono",
+   "id": "f-cad0eb95eb",
+   "entrou_em": "2026-11-22",
+   "atualizado_em": "2026-12-31",
+   "sinopse_en": "A caustic comedy about a man in his early twenties who, a year after his father's death, loses his job, girlfriend and apartment and builds theories to explain his own defeats. New run at the Poeirinha, in Botafogo.",
+   "sinopse_es": "Comedia ácida sobre un joven de poco más de veinte años que, un año después de la muerte de su padre, pierde el empleo, la novia y el apartamento y crea teorías para explicar sus propias derrotas. Nueva temporada en el Poeirinha, en Botafogo.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -9805,42 +10145,6 @@
    "sessoes": [
     {
      "data": "2027-01-13",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Samba do Surubar",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Suru Bar",
-   "endereco": "Rua da Lapa, 151",
-   "bairro": "Lapa",
-   "regiao": "Centro",
-   "sinopse": "Samba no Suru Bar, na Lapa.",
-   "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-surubar-23-12-26",
-   "id": "f-c6af10110c",
-   "entrou_em": "2026-12-16",
-   "atualizado_em": "2026-12-24",
-   "sinopse_en": "Samba at Suru Bar, Lapa.",
-   "sinopse_es": "Samba en Suru Bar, Lapa.",
-   "faixa": "gratis",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2027-01-13",
      "hora": "20:00"
     }
    ],
@@ -9939,6 +10243,45 @@
    "sinopse_en": "Leo Amuedo and Bebê Kramer launch the album \"Uno a Um\" at Manouche, in Jardim Botânico.",
    "sinopse_es": "Leo Amuedo y Bebê Kramer lanzan el álbum \"Uno a Um\" en Manouche, en Jardim Botânico.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-13",
+     "hora": "21:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Leonardo Bessa no Carioca da Gema",
+   "link": "https://zig.tickets/evento/leonardo-bessa-13012027",
+   "sinopse": "Samba com Leonardo Bessa no Carioca da Gema, na Lapa, em duas quartas; antes, abertura com Pedro Holanda.",
+   "id": "f-b804811db9",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba with Leonardo Bessa at Carioca da Gema, in Lapa, on two Wednesdays; opening set by Pedro Holanda.",
+   "sinopse_es": "Samba con Leonardo Bessa en el Carioca da Gema, en Lapa, dos miércoles; antes, apertura con Pedro Holanda.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -10860,6 +11203,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-14",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Andrezão do Cacique no Carioca da Gema",
+   "link": "https://zig.tickets/evento/andrezao-do-cacique-14012027",
+   "sinopse": "Samba com Andrezão do Cacique no Carioca da Gema, na Lapa; antes, abertura com Marcelo Santana.",
+   "id": "f-e62363a1be",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba with Andrezão do Cacique at Carioca da Gema, in Lapa; opening set by Marcelo Santana.",
+   "sinopse_es": "Samba con Andrezão do Cacique en el Carioca da Gema, en Lapa; antes, apertura con Marcelo Santana.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-15",
      "hora": "16:00"
     },
@@ -11478,6 +11856,42 @@
    "sinopse_en": "DuoDeno performs the show \"Em Todos os Toms\" at Vinícius Show Bar, in Ipanema.",
    "sinopse_es": "DuoDeno presenta el espectáculo \"Em Todos os Toms\" en el Vinícius Show Bar, en Ipanema.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba d'Jorge, de Jorge Barbosa",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "O Samba D’Jorge, de Jorge Barbosa, junta sambas de Martinho, Zeca, Djavan, Gil e Fundo de Quintal ao pagode retrô.",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "link": "https://zig.tickets/evento/samba-djorge-11012027",
+   "id": "f-ab15d40606",
+   "entrou_em": "2026-11-24",
+   "atualizado_em": "2026-12-31",
+   "sinopse_en": "Jorge Barbosa's Samba D’Jorge brings together sambas by Martinho, Zeca, Djavan, Gil and Fundo de Quintal with retro pagode.",
+   "sinopse_es": "El Samba D’Jorge, de Jorge Barbosa, reúne sambas de Martinho, Zeca, Djavan, Gil y Fundo de Quintal con el pagode retro.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -12279,6 +12693,41 @@
      "hora": "22:00"
     }
    ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "J.P. Silva no Carioca da Gema",
+   "link": "https://zig.tickets/evento/jp-silva-16012027",
+   "sinopse": "Samba com J.P. Silva no Carioca da Gema, na Lapa; antes, abertura com Paulo Ney.",
+   "id": "f-3d746e8b1d",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba with J.P. Silva at Carioca da Gema, in Lapa; opening set by Paulo Ney.",
+   "sinopse_es": "Samba con J.P. Silva en el Carioca da Gema, en Lapa; antes, apertura con Paulo Ney.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "22:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 120",
    "preco_min": 120,
    "preco_max": 120,
@@ -12561,6 +13010,41 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-18",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Três a Varejo no Carioca da Gema",
+   "link": "https://zig.tickets/evento/tres-a-varejo-18012027",
+   "sinopse": "Samba com o grupo Três a Varejo no Carioca da Gema, na Lapa; antes, abertura com Paulo Ney.",
+   "id": "f-0dedf09800",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba with the group Três a Varejo at Carioca da Gema, in Lapa; opening set by Paulo Ney.",
+   "sinopse_es": "Samba con el grupo Três a Varejo en el Carioca da Gema, en Lapa; antes, apertura con Paulo Ney.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-19",
      "hora": "18:00"
     }
@@ -12659,6 +13143,41 @@
    "entrou_em": "2026-12-28",
    "sinopse_en": "The Embalaê samba circle holds a Tuesday night at Manga Bar, in Mangueira.",
    "sinopse_es": "La Roda de Samba Embalaê hace su noche de martes en el Manga Bar, en Mangueira.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "18 anos (menores com pais ou responsáveis)",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "local": "Carioca da Gema",
+   "endereco": "Av. Mem de Sá, 79",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "fonte": "Carioca da Gema (site oficial e venda na Zig)",
+   "titulo": "Rennan Ribeiro no Carioca da Gema",
+   "link": "https://zig.tickets/evento/rennan-ribeiro-19012027",
+   "sinopse": "Samba com Rennan Ribeiro no Carioca da Gema, na Lapa; antes, abertura com Mar Cesar.",
+   "id": "f-a3588f920f",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba with Rennan Ribeiro at Carioca da Gema, in Lapa; opening set by Mar Cesar.",
+   "sinopse_es": "Samba con Rennan Ribeiro en el Carioca da Gema, en Lapa; antes, apertura con Mar Cesar.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -12877,6 +13396,41 @@
    "sessoes": [
     {
      "data": "2027-01-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Pista R$ 20; área VIP R$ 30; jirau R$ 50 (inteira R$ 100); open bar R$ 150",
+   "preco_min": 20.0,
+   "preco_max": 150.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba e Pagode Festival na quadra antiga da Mocidade",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra Antiga da Mocidade",
+   "endereco": "Rua Coronel Tamarindo, 38",
+   "bairro": "Padre Miguel",
+   "regiao": "Zona Oeste",
+   "sinopse": "Festival de samba e pagode na quadra da Mocidade, em Padre Miguel.",
+   "fonte": "Bilheteria Digital (venda oficial) e Tá Sendo (agenda)",
+   "link": "https://www.bilheteriadigital.com/samba-e-pagode-festival-20-de-janeiro",
+   "id": "f-afa4a188df",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba and pagode festival at the Mocidade samba school hall, in Padre Miguel.",
+   "sinopse_es": "Festival de samba y pagode en la cancha de la Mocidade, en Padre Miguel.",
+   "faixa": "acima80",
+   "status": "a_confirmar"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
      "hora": "17:00"
     }
    ],
@@ -13084,6 +13638,41 @@
    "sinopse_en": "Theo Bial presents a repertoire ranging from bossa nova to samba at Dolores Club, on Rua do Lavradio.",
    "sinopse_es": "Theo Bial presenta un repertorio que va de la bossa nova al samba en el Dolores Club, en la Rua do Lavradio.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-21",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Arrasta-pé Latino com Orquestra Republicana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa da Glória",
+   "endereco": "Ladeira da Glória, 98",
+   "bairro": "Glória",
+   "regiao": "Zona Sul",
+   "sinopse": "Arrasta-pé Latino com a Orquestra Republicana, no Verão na Casa da Glória.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/arrasta-pe-latino-com-orquestra-republicana-verao-na-casa-da-gloria/3684462",
+   "id": "f-912d94da8e",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Arrasta-pé Latino with the Orquestra Republicana, at Verão na Casa da Glória.",
+   "sinopse_es": "Arrasta-pé Latino con la Orquestra Republicana, en el Verão na Casa da Glória.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -13855,6 +14444,41 @@
    "sinopse_en": "At the Festival Rio Bossa Nossa, Orquestra Petrobras Sinfônica, conducted by Felipe Prazeres, celebrates Tom Jobim's centenary on Ipanema beach, with Seu Jorge and Daniel Jobim.",
    "sinopse_es": "En el Festival Rio Bossa Nossa, la Orquestra Petrobras Sinfônica, dirigida por Felipe Prazeres, homenajea el centenario de Tom Jobim en la playa de Ipanema, con Seu Jorge y Daniel Jobim.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-23",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba Du Doutor: noite da Mocidade",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Arena Way",
+   "endereco": "Rua Lupércio, 280",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Roda do Samba Du Doutor na Arena Way, em Campo Grande, em edição dedicada à Mocidade.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-du-doutor-mocidade/3687705",
+   "id": "f-8007ec1a87",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba Du Doutor's samba circle at Arena Way, in Campo Grande, in an edition dedicated to Mocidade.",
+   "sinopse_es": "Rueda del Samba Du Doutor en la Arena Way, en Campo Grande, en una edición dedicada a la Mocidade.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -15588,6 +16212,41 @@
    "sessoes": [
     {
      "data": "2027-01-30",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "18 anos",
+   "acessibilidade": "Acessibilidade para pessoas com deficiência",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Vem pra Roda: 5 anos do Tonamata, com Thiago Soares e a bateria da Mangueira",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Tonamata",
+   "endereco": "Estrada do Pacuí, 880",
+   "bairro": "Vargem Grande",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Festival de samba e pagode pelos cinco anos do Tonamata, em Vargem Grande, com Thiago Soares e a bateria da Mangueira; abertura com Pedro Porto, Rafael Nascimento, Vadinho e Rafael Bernini.",
+   "fonte": "Bilheteria Digital (venda oficial)",
+   "link": "https://www.bilheteriadigital.com/vem-pra-roda-aniversario-de-5-anos-do-tonamata-30-de-janeiro",
+   "id": "f-90e7256d6f",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba and pagode festival for Tonamata's fifth anniversary, in Vargem Grande, with Thiago Soares and Mangueira's drum section; opening acts Pedro Porto, Rafael Nascimento, Vadinho and Rafael Bernini.",
+   "sinopse_es": "Festival de samba y pagode por los cinco años del Tonamata, en Vargem Grande, con Thiago Soares y la batería de la Mangueira; apertura con Pedro Porto, Rafael Nascimento, Vadinho y Rafael Bernini.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
      "hora": "15:00"
     }
    ],
@@ -15837,6 +16496,42 @@
    "sinopse_en": "Tiãozinho da Mocidade hosts guests at Areninha Cultural Gilberto Gil, in Realengo.",
    "sinopse_es": "Tiãozinho da Mocidade recibe invitados en la Areninha Cultural Gilberto Gil, en Realengo.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-30",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 30,00 (na Sympla)",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile pré-carnaval com o Cordão do Bola Preta em Padre Miguel",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Centro de Convivência de Padre Miguel",
+   "endereco": "Rua Francisco Real, 365",
+   "bairro": "Padre Miguel",
+   "regiao": "Zona Oeste",
+   "sinopse": "Baile de pré-carnaval com o Cordão do Bola Preta no Centro de Convivência de Padre Miguel.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/baile-pre-carnaval-c-cordao-do-bola-preta-30jan-sab-centro-de-convivencia-de-padre-miguel/3688597",
+   "id": "f-0546100c9e",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Pre-Carnival ball with Cordão do Bola Preta at the Centro de Convivência de Padre Miguel.",
+   "sinopse_es": "Baile de precarnaval con el Cordão do Bola Preta en el Centro de Convivência de Padre Miguel.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {

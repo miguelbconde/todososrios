@@ -196,8 +196,8 @@
     "automatico": true
    },
    {
-    "id": "f-d3cd20fe6a",
-    "porque": "Em Centro.",
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
     "automatico": true
    }
   ],
@@ -288,6 +288,11 @@
   ],
   "2027-01-18": [
    {
+    "id": "f-0dedf09800",
+    "porque": "A preço popular, em Lapa.",
+    "automatico": true
+   },
+   {
     "id": "grade-24c595ff8f",
     "porque": "De graça, em Centro.",
     "automatico": true
@@ -344,8 +349,8 @@
     "automatico": true
    },
    {
-    "id": "f-b9233ae8e4",
-    "porque": "A preço popular, em Centro.",
+    "id": "f-912d94da8e",
+    "porque": "A preço popular, em Glória.",
     "automatico": true
    }
   ],
@@ -533,6 +538,11 @@
     "automatico": true
    },
    {
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
+    "automatico": true
+   },
+   {
     "id": "f-d3cd20fe6a",
     "porque": "Em Centro.",
     "automatico": true
@@ -542,6 +552,11 @@
    {
     "id": "f-9744c84d2c",
     "porque": "De graça, em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
     "automatico": true
    }
   ],
@@ -580,6 +595,20 @@
    {
     "id": "f-d327c2ced6",
     "porque": "A preço popular, em Centro.",
+    "automatico": true
+   }
+  ],
+  "2027-02-09": [
+   {
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
+    "automatico": true
+   }
+  ],
+  "2027-02-10": [
+   {
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
     "automatico": true
    }
   ],
@@ -635,6 +664,11 @@
     "automatico": true
    },
    {
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
+    "automatico": true
+   },
+   {
     "id": "f-f5503a18ad",
     "porque": "Em Centro (Cinelândia).",
     "automatico": true
@@ -644,6 +678,11 @@
    {
     "id": "f-49eb177889",
     "porque": "De graça, em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
     "automatico": true
    },
    {
@@ -690,10 +729,22 @@
     "automatico": true
    }
   ],
+  "2027-02-23": [
+   {
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
+    "automatico": true
+   }
+  ],
   "2027-02-24": [
    {
     "id": "f-d7ab5d4cc6",
     "porque": "De graça, em Centro.",
+    "automatico": true
+   },
+   {
+    "id": "f-cad0eb95eb",
+    "porque": "Em Botafogo.",
     "automatico": true
    },
    {
@@ -823,6 +874,8 @@
   "2027-02-05",
   "2027-02-06",
   "2027-02-07",
+  "2027-02-09",
+  "2027-02-10",
   "2027-02-11",
   "2027-02-12",
   "2027-02-13",
@@ -834,6 +887,7 @@
   "2027-02-19",
   "2027-02-20",
   "2027-02-21",
+  "2027-02-23",
   "2027-02-24",
   "2027-02-25",
   "2027-02-26",

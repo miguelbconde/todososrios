@@ -511,6 +511,30 @@
    "veredito": "duvida",
    "detalhe": "A fonte não diz que as três músicas estão no show.",
    "resolucao": "Corrigido: sinopse reescrita sem afirmar o repertório do show."
+  },
+  {
+   "titulo": "Samba e Pagode Festival na quadra antiga da Mocidade",
+   "campo": "local",
+   "veredito": "diverge",
+   "detalhe": "Tá Sendo: Quadra Antiga da Mocidade, Rua Coronel Tamarindo, 38; Bilheteria Digital (venda): Quadra da Mocidade, sem endereço.",
+   "resolucao": "",
+   "id": "f-afa4a188df"
+  },
+  {
+   "titulo": "Samba e Pagode Festival na quadra antiga da Mocidade",
+   "campo": "preco",
+   "veredito": "diverge",
+   "detalhe": "Faixa de preço só com a pista; a venda tem até R$ 150.",
+   "resolucao": "Corrigido: preços da tabela da Bilheteria Digital.",
+   "id": "f-afa4a188df"
+  },
+  {
+   "titulo": "As Coisas que me Tiram o Sono",
+   "campo": "classificacao",
+   "veredito": "nao_encontrado",
+   "detalhe": "Classificação vazia; a página da peça diz 16 anos.",
+   "resolucao": "Corrigido: 16 anos e link da página da peça.",
+   "id": "f-cad0eb95eb"
   }
  ]
 }

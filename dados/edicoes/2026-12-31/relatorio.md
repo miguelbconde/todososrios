@@ -1,16 +1,16 @@
 # Relatório da edição — Programação de hoje até 1 de março de 2027
 
-- Eventos e exposições: **777** (713 eventos com 5428 sessões; 64 em cartaz)
-- Grátis: **106** · preço popular (até R$ 40): **149**
-- Conferidos sem ressalva: **776** · a confirmar: **1**
+- Eventos e exposições: **794** (730 eventos com 5469 sessões; 64 em cartaz)
+- Grátis: **106** · preço popular (até R$ 40): **163**
+- Conferidos sem ressalva: **792** · a confirmar: **2**
 
 ## Distribuição por região
 
-- Centro: 246
-- Zona Sul: 271
-- Zona Sudoeste: 94
+- Centro: 254
+- Zona Sul: 276
+- Zona Sudoeste: 95
 - Zona Norte: 112
-- Zona Oeste: 54
+- Zona Oeste: 57
 
 ## Conferente independente (IA)
 
@@ -78,6 +78,9 @@
 - **Casarão do Firmino convida: Mr Dan** (f-204eeb0ff2) · sinopse · *diverge* — Sinopses chamavam artistas de 'cantor' sem a fonte dizer (também Batuq, Walace, Robinho, Davi). → **Corrigido: palavra retirada nas cinco fichas.**
 - **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) · sessoes/preço/endereço · *diverge* — Faltava 30/1; Sympla dá número do endereço e 'a partir de R$ 33,99'. → **Corrigido: 30/1 incluído, endereço completo, preço com as duas fontes.**
 - **Mundo Bita: Festa dos Bichos** (f-bf093c3aa5) · sinopse · *duvida* — A fonte não diz que as três músicas estão no show. → **Corrigido: sinopse reescrita sem afirmar o repertório do show.**
+- **Samba e Pagode Festival na quadra antiga da Mocidade** (f-afa4a188df) · local · *diverge* — Tá Sendo: Quadra Antiga da Mocidade, Rua Coronel Tamarindo, 38; Bilheteria Digital (venda): Quadra da Mocidade, sem endereço. → **pendente (sai como “a confirmar”)**
+- **Samba e Pagode Festival na quadra antiga da Mocidade** (f-afa4a188df) · preco · *diverge* — Faixa de preço só com a pista; a venda tem até R$ 150. → **Corrigido: preços da tabela da Bilheteria Digital.**
+- **As Coisas que me Tiram o Sono** (f-cad0eb95eb) · classificacao · *nao_encontrado* — Classificação vazia; a página da peça diz 16 anos. → **Corrigido: 16 anos e link da página da peça.**
 
 ## Conferência mecânica (regras)
 
@@ -118,6 +121,7 @@
 - [baixa] **Tebas Iguaçu** (f-d1028017d3) — Preço não informado na fonte
 - [baixa] **Estratagemas Desesperados** (f-53ea68a9e4) — Preço não informado na fonte
 - [baixa] **Adulto** (f-5f1f00e0cc) — Preço não informado na fonte
+- [baixa] **Os Orixás** (f-7980c7c24d) — Preço não informado na fonte
 - [baixa] **Pedra do Sal no Mirante do Arvrão** (f-df96909a5a) — Preço não informado na fonte
 - [baixa] **Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira** (f-c921dcbea8) — Preço não informado na fonte
 - [baixa] **Velha Guarda Musical da Mangueira: 70 anos** (f-cc466cac8b) — Preço não informado na fonte
@@ -142,8 +146,8 @@
 - [baixa] **Prainha com Ferrugem** (f-19c782114d) — Preço não informado na fonte
 - [baixa] **CarnaJoe: Bloco Dinos A/C e Bloco Turbilhão** (f-577897b3b0) — Preço não informado na fonte
 - [baixa] **Roda de samba com 5 Banjos e Grupo Origem** (f-cf2ee5e7dc) — Preço não informado na fonte
-- [baixa] **Samba d'Jorge, de Jorge Barbosa** (f-ab15d40606) — Preço não informado na fonte
 - [baixa] **O Formigueiro** (f-d3cd20fe6a) — Preço não informado na fonte
+- [baixa] **As Coisas que me Tiram o Sono** (f-cad0eb95eb) — Preço não informado na fonte
 - [baixa] **Ateliês de arte: Palavra** (f-4484b236d9) — Preço não informado na fonte
 - [baixa] **Tributo a Tim Maia, com André Marçal** (f-75cdb431e3) — Preço não informado na fonte
 - [baixa] **Feliz Ano Velho – O Musical** (f-3efac883d1) — Preço não informado na fonte
@@ -198,6 +202,7 @@
 - [baixa] **Pearl Jam by Black Circle** (f-71c3c5adb8) — Preço não informado na fonte
 - [baixa] **Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá)** (f-5492693305) — Preço não informado na fonte
 - [baixa] **Teatro para Bebês: Ninho Musical** (f-0f010d464c) — Preço não informado na fonte
+- [baixa] **Vem pra Roda: 5 anos do Tonamata, com Thiago Soares e a bateria da Mangueira** (f-90e7256d6f) — Preço não informado na fonte
 - [baixa] **Rush no Estádio Nilton Santos** (f-04193a071b) — Preço não informado na fonte
 - [baixa] **Tiãozinho da Mocidade convida** (f-b30685889c) — Preço não informado na fonte
 - [baixa] **Candlelight: Tributo a System of a Down** (f-25b19ce69b) — Preço não informado na fonte
@@ -264,16 +269,16 @@
 - **09/01**: Moyseis Marques canta Luiz Carlos da Vila; Baile Charme do Viaduto de Madureira; Baile Charme de Madureira no Parque Madureira
 - **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
 - **11/01**: Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados; O Formigueiro; Samba do Trabalhador com Moacyr Luz
-- **12/01**: Pedro Alvorada; Azougue Nazaré + Maracatu, maracatus; O Formigueiro
+- **12/01**: Pedro Alvorada; Azougue Nazaré + Maracatu, maracatus; As Coisas que me Tiram o Sono
 - **13/01**: Revelação no Bar da Lapa; O Rio Selvagem; Suzy Brasil em Massagem Tântrica
 - **14/01**: Tributo a Tim Maia, com André Marçal; Arrasta-pé Latino com Banda Tocaia; Quintas Autorais: Luxuosa Decoração Opcional ao vivo
 - **15/01**: Chico Chico no Circo Voador; Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá; Charminho de Sexta
 - **16/01**: Péricles; Baile Charme do Viaduto de Madureira; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
 - **17/01**: Céu na Terra: ensaio aberto na Fundição Progresso; Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel; Dr. Felipe Arthur: Nos Anais da Justiça
-- **18/01**: Sob o Domínio do Mal; O Formigueiro
+- **18/01**: Três a Varejo no Carioca da Gema; Sob o Domínio do Mal; O Formigueiro
 - **19/01**: Resenha Délcio Luiz; Os portugueses do Soho – uma história que mudou a geografia; Roda de Samba Embalaê no Manga Bar
 - **20/01**: Palco Âmbar: Gabi Blue; Karamazovianas; Festa de 88 anos da Ala dos Compositores da Mangueira
-- **21/01**: Liz Rosa visita Jobim; Karamazovianas; Dois Papas
+- **21/01**: Liz Rosa visita Jobim; Karamazovianas; Arrasta-pé Latino com Orquestra Republicana
 - **22/01**: The Wailers e Pato Banton; Miraculous – O Show Oficial da Ladybug; Diego Besou em Upa que Pariu
 - **23/01**: Baco Exu do Blues; Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na praia de Ipanema; Karamazovianas
 - **24/01**: Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca; Ateliês de arte de férias: aquarela, cor, nanquim e desenho; Vila Anime – Edição Verão 2027
@@ -285,24 +290,27 @@
 - **30/01**: Ópera do Sertão; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
 - **31/01**: Sambinha do Bosque; Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Caminhos da Floresta
 - **01/02**: O Formigueiro
-- **02/02**: Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval; O Formigueiro
-- **03/02**: Do outro lado do carnaval: quatro pianos
+- **02/02**: Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval; As Coisas que me Tiram o Sono; O Formigueiro
+- **03/02**: Do outro lado do carnaval: quatro pianos; As Coisas que me Tiram o Sono
 - **04/02**: Mulheres de Chico no baile "Noite dos Mascarados"; Karamazovianas
 - **05/02**: O Diabo Veste Prada 2
 - **06/02**: A História do Fogo
 - **07/02**: O Grande Bailinho: Bloco Maria Clara & JP; A História do Fogo
+- **09/02**: As Coisas que me Tiram o Sono
+- **10/02**: As Coisas que me Tiram o Sono
 - **11/02**: A História do Fogo
 - **12/02**: Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco; A História do Fogo; Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira
 - **13/02**: A História do Fogo
 - **14/02**: A História do Fogo
 - **15/02**: Nany (En)canta
-- **16/02**: Jack Johnson: SURFILMUSIC Tour; Bruno Procopio no Fima
-- **17/02**: Leandro Turano, piano; Serial Funkers: Clássicos
+- **16/02**: Jack Johnson: SURFILMUSIC Tour; As Coisas que me Tiram o Sono; Bruno Procopio no Fima
+- **17/02**: Leandro Turano, piano; As Coisas que me Tiram o Sono; Serial Funkers: Clássicos
 - **18/02**: A História do Fogo
 - **19/02**: A História do Fogo
 - **20/02**: Legião Urbana tributo: MF Rock Brothers; Prática de Tango; A História do Fogo
 - **21/02**: A História do Fogo
-- **24/02**: Cecilia Guimarães e Ezequiel Peres, pianos; Banca do Blues Sessions: Mokambo
+- **23/02**: As Coisas que me Tiram o Sono
+- **24/02**: Cecilia Guimarães e Ezequiel Peres, pianos; As Coisas que me Tiram o Sono; Banca do Blues Sessions: Mokambo
 - **25/02**: Loulu Gilberto; A História do Fogo
 - **26/02**: Marcos Gruender: Rocket Man, uma noite para celebrar Elton John; A História do Fogo
 - **27/02**: The Burning Love Band: An Elvis Tribute; A História do Fogo
@@ -313,7 +321,6 @@ Regras de curadoria:
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 31/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
-- ⚠️ 03/02 — Falta a seção da vez: Teatro
 
 ## Traduções
 
@@ -438,6 +445,7 @@ Regras de curadoria:
 - **Andrezão do Cacique** — Hora = show principal, pelo texto da página de venda (a casa abre às 19h30). Preço da pista.
 - **1º Grito de Carnaval da Mangueira** — Venda oficial na Sympla, organizador Mangueira. Gêneros do Tá Sendo; atrações não informadas.
 - **Cazuá do Nó com Grupo Nó na Madeira** — Fatos só no Tá Sendo.
+- **Samba do Passeio convida a bateria da Mangueira** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Então Tah! – Roda de Samba LGBTQIAPN+** — A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o nome do espaço, só o endereço. Em 3/1, o Tá Sendo dá entrada grátis, no Sambola Hall.
 - **Roda de Samba do Bom Gosto no Renascença** — O Tá Sendo dá 14h; vale a Sympla (15h). Classificação não informada.
 - **Nosso Pagode no Terraço da Vila** — A Sympla não dá preço na listagem; o Tá Sendo diz grátis. Hora pode ser a abertura.
@@ -468,8 +476,9 @@ Regras de curadoria:
 - **Carioquinha: Flávia Dantas e Bernardo Dantas** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. "Meia carioca" conforme a fonte.
 - **Fernando Jovem com Samba Trombonado** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; 1º show com Mar Cesar às 19h). Classificação deixada em branco, como nas fichas anteriores da casa.
 - **Marcos Ariel: Centenário de Antônio Carlos Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
-- **Revelação no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 30/12, 6 e 13/1 pela Sympla e pelo Tá Sendo.
+- **Revelação no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 30/12, 6 e 13/1 pela Sympla e pelo Tá Sendo. Datas de 13 e 20/1 pela Sympla e pelo Tá Sendo.
 - **Aurora – O Despertar da Mulher Exausta** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período (6/1, 19h, a 31/1, 17h); dias presumidos: o primeiro dia e de quinta a domingo, 19h, e 17h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Samba do Surubar** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 13/1 pelo Tá Sendo. Datas de 6 e 20/1 pelo Tá Sendo.
 - **Andréia Pedroso: Cheia de Bossa – Jobinianas** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.
 - **Dominic Miller in Concert, com participação de Ritchie** — Local pelo Tá Sendo (a ronda não leu o local no Bileto).
 - **Ondina, sobre o mar e outras bossas** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Teatro municipal (órgão público). Artistas não informados.
@@ -487,18 +496,21 @@ Regras de curadoria:
 - **Theresa da Costa: Elton por mim** — O repertório de Elton John foi deduzido do título do show.
 - **Beatles Love** — Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada. Repertório dos Beatles deduzido do título.
 - **Andréa Montezuma** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.
+- **Os Orixás** — Dias e horários pela própria linha da Ingresso.com (quintas a domingos de 7 a 17/1). A fonte não informa preço.
 - **Yumi Park: Alma de Artista** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.
 - **Encontrin das Quintas** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Ronda de 25/12: datas de 7 e 14/1 pelo Tá Sendo; para 7/1 o preço não é informado.
 - **Helena Beltrão em Ella Fitzgerald canta Tom Jobim** — Fatos no Tá Sendo; venda oficial não lida.
 - **Samba Carioca no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; abertura das 19h às 20h30). Mesas à parte, sem preço na fonte.
 - **Pedra do Sal no Mirante do Arvrão** — Fatos só no Tá Sendo; preço não informado.
 - **Samba: Varanda de Vó** — Gênero pelo Tá Sendo.
+- **Terreiro de Crioulo veste branco** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira** — Uma página da Sympla para cada data (a de 12/2 é https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643723). Preço não informado; hora pode ser a abertura.
 - **Velha Guarda Musical da Mangueira: 70 anos** — A listagem da Sympla não informa preço nem classificação. Organizador: o próprio Circo Crescer e Viver. Três datas, cada uma com página própria; link da primeira. Correção de 14/12: o site do Circo traz uma quarta data, 12/2/2027, às 18h.
 - **Confissões de Adolescente – o musical** — Nova temporada de verão (8 a 24/1/2027), com os dias e horas dados pelo site do teatro e pela Ingresso.com. A fonte não informa o preço. A temporada anterior (outubro a novembro) já passou.
 - **Edmilson dos Teclados in Concert** — Local e gênero pelo Tá Sendo.
 - **Bernini no Bar da Lapa** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 8/1 pelo Tá Sendo.
 - **Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel** — Fatos no Tá Sendo; gênero não informado.
+- **Aqui Jazz: Afrojazz convida Josiel Konrad** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Eles Não Usam Black Tie** — A listagem da Sympla não informa preço nem classificação. Organizador: Hassis Produções Artísticas. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
 - **Elymar Santos: Estrela Luminosa** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
 - **A Gente Mira no Amor e Acerta na Solidão** — Período e texto do site do teatro; dias e horas da Riotur. Sessões até 24/1 (fim da janela de 60 dias); a temporada vai até 31/1. Sem preço nem classificação na ronda; o site não tem página própria do evento (link para a página inicial).
@@ -554,19 +566,21 @@ Regras de curadoria:
 - **Roda de samba com 5 Banjos e Grupo Origem** — Preço não informado na listagem; o título fala em chope de graça. A Sympla dá o bairro como Estácio; usado o da casa na base.
 - **O Incrível Mago das Megabolhas** — A faixa de preço da Uhuu pode começar na meia-entrada; a inteira não está separada na ronda. Não é permitida a entrada após o início.
 - **Guto Pinaud: O Novo Pop Blues Brasileiro** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
-- **Samba d'Jorge, de Jorge Barbosa** — A fonte não informa preço nem classificação; o endereço da casa vem do bloco da noite de 15/12 na mesma página. Em 11/1, a hora é a de abertura da casa (venda na Zig: ingresso de pista R$ 35).
+- **Samba Livre, Leve e Solto, com Paulão 7 Cordas** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados** — Horário é o da abertura da casa. Venda pela Eventim, sem link no texto da fonte. Há ensaios também em 18 e 25/1, ainda sem horário: ficam em pendentes.
 - **O Formigueiro** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período (11/1 a 2/2, 19h); o período começa numa segunda e acaba numa terça, então as sessões podem ser no começo da semana. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
 - **Nany (En)canta** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A página fala em apresentações mensais; a fonte dá 11/1 e 15/2 (esta fora da janela de 60 dias). Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa. Sessão de 15/2 na Uhuu.
+- **Samba de Lei no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.
 - **Leandro Freixo Trio: 100 Tons de Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
 - **Pedro Alvorada** — A hora é a de abertura da casa (18h30); a Zig diz: 1º show Mar Cesar 19h, show principal às 21h.
+- **As Coisas que me Tiram o Sono** — Nova temporada (12/1 a 24/2, terças e quartas às 20h) pela página do Teatro Poeira, que informa a sala Poeirinha; as sessões de nov./dez. vieram do Bileto. O site não traz preço.
 - **Ateliês de arte: Palavra** — Temas: Garrancho (13/1), Rasura (20/1) e Palavra-construção (a página data este último de '27.10', erro evidente para 27/1). A casa só anuncia gratuidade aos sábados, domingos e feriados (20/1 é feriado); para 13 e 27/1 a fonte não diz.
 - **Gafieira Rio Antigo no Rio Scenarium** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Em casa noturna, a hora pode ser a abertura.
 - **Karamazovianas** — Sessões de quarta a domingo, de 13/1 a 5/2, mais a extra de 25/1. Tiramos 6 e 7/2 porque a fonte avisa que não há apresentações na semana do Carnaval (que começa em 6/2). A fonte cita Libras em 12/2, fora do período: provável erro da casa. Sala: Teatro II. Data final a reconferir: a menção a 12/2 sugere que a temporada pode seguir depois do Carnaval.
-- **Samba do Surubar** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 13/1 pelo Tá Sendo.
 - **Rhana Abreu: Novos Tempos, tributo a Cássia Eller** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Teatro municipal (órgão público).
 - **Suzy Brasil em Massagem Tântrica** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
 - **Leo Amuedo e Bebê Kramer: Uno a Um** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Leonardo Bessa no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa. Duas páginas de venda (13/1 e 20/1), mesmo formato; o link é o da primeira.
 - **Pagode do Meio na Caza Lagoa** — Só o Tá Sendo deu os fatos.
 - **CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
 - **Sambinha do Mirante do Arvrão** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Ronda de 25/12: nova data, 14/1, pelo Tá Sendo, sem preço informado para ela (o preço da ficha é o de 20/12).
@@ -587,6 +601,7 @@ Regras de curadoria:
 - **Sérgio Rocha Blues Band e Nobody's Perfect** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa.
 - **Percy Jackson – O Ladrão de Raios: O Musical** — Temporada de 14/1 a 14/2 sem os dias: sessões presumidas de quinta a domingo (aviso de dias). A Sympla dá 20h na estreia (quinta) e 19h30 na última sessão (domingo); por isso pus 20h de quinta a sábado e 19h30 aos domingos, também presumido. Não há outra fonte na ronda com os dias. O site só dá o preço inicial.
 - **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
+- **Andrezão do Cacique no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa. Ficha separada da de 2/1, que tem outro preço.
 - **Miraculous – O Show Oficial da Ladybug** — Período pelo site do teatro; dias e horários pela Riotur (sextas às 16h; sábados e domingos às 11h e 14h), sem dias presumidos. A Riotur dá ingressos de R$ 70 (meia) a R$ 200 (inteira), sem confirmação na ronda: ficou sem preço. Classificação não informada. A página do teatro fala em 15 apresentações, o que bate com os dias da Riotur.
 - **CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
 - **System of a Down e Faith No More** — Só a Riotur na ronda; hora 'a partir das 16h' (provável abertura dos portões). Sem preço, sem classificação e sem ordem das bandas. Confirmar na venda oficial.
@@ -603,6 +618,7 @@ Regras de curadoria:
 - **Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
 - **Bom Gosto na São Clemente** — Fatos só no Tá Sendo.
 - **DuoDeno: "Em Todos os Toms"** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem.
+- **Samba d'Jorge, de Jorge Barbosa** — A noite de janeiro é 15/1, não 11/1: a página de venda (endereço com 11012027) e a listagem de shows da casa dizem sexta, 15 de janeiro. Hora = início do show principal (a casa abre às 18h30). Preço da pista; mesas sem preço.
 - **Gustavo Martins e Claudio Birra cantam Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
 - **Vitinho, Revelação e Davi Quaresma** — Hora = primeiro show previsto (a casa abre às 21h), pela Uhuu. Preço: a Uhuu dá de R$ 10 a R$ 4.000; o menor pode ser meia ou lote promocional, inteira não conferida.
 - **Sábado Musical com Batuca Jardim: especial Carnaval** — Preço não informado.
@@ -625,6 +641,7 @@ Regras de curadoria:
 - **Kwesny em Manual do Carioca** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Raphael Ghanem em A Carne Só Cai no Prato do Vegano** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
 - **Festemo of a Down** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem. A fonte não diz quais são as bandas.
+- **J.P. Silva no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 19:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.
 - **Noites de Verão: Nando Reis** — Fatos pelo Tá Sendo; a Riotur citava a data com Uns e Outros, que o Tá Sendo não traz.
 - **Roda de Samba Embalaê: primeira do ano** — A listagem não dá o nome do espaço, só o endereço; o local ficou como o endereço. Classificação não informada.
 - **Hora do Blec** — Preço não informado.
@@ -632,20 +649,24 @@ Regras de curadoria:
 - **The Jazz Room: Marvin Gaye em uma noite de soul** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A página não traz texto; sinopse só pelo título.
 - **Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
 - **Dr. Felipe Arthur: Nos Anais da Justiça** — A listagem da Sympla só dá título, dia, hora e lugar; não diz o gênero (provavelmente humor, pelo formato do título), o preço nem a classificação. Teatro presumido. Organizador: órgão público (Município do Rio).
+- **Três a Varejo no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.
 - **Orquestra Capirando: Alma Carioca de Violas** — Série Música no Museu (30 anos), concertos de verão. Fonte oficial do espaço não lida nesta rodada.
 - **Casarão do Firmino convida: Vitinho** — Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa.
 - **Roda de Samba Embalaê no Manga Bar** — Em bar, a hora pode ser a da abertura da casa.
+- **Rennan Ribeiro no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18:30). Preço da pista; mesas sem preço na página. Dia confirmado também na listagem de shows do site da casa.
 - **Pablo** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 22h; o show está previsto para 1h. Preço máximo é de camarote.
 - **Grupo Sons de Madeira: clássicos do choro** — Série Música no Museu (30 anos), concertos de verão. Sala de 155 lugares.
 - **Feijoada do Samba de Caboclo – feriado de São Sebastião** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
 - **Festa de 88 anos da Ala dos Compositores da Mangueira** — A fonte não dá a programação nem a hora de término.
 - **Yan, Fabinho e Nego Damoé** — Hora = abertura da casa e início anunciado (16h); o primeiro show está previsto para 18h. 'A partir de R$ 20' pode ser meia ou setor; inteira não informada. Feriado de 20/1 (São Sebastião) conferido no calendário. Faixa de preço e classificação da listagem da Uhuu.
+- **Samba e Pagode Festival na quadra antiga da Mocidade** — Hora e endereço só no Tá Sendo, que diz "Quadra Antiga da Mocidade", na Rua Coronel Tamarindo; a venda oficial diz só "Quadra da Mocidade". Atrações e classificação não informadas.
 - **Palco Âmbar: Gabi Blue** — A fonte não diz o gênero.
 - **Iron Maiden Symphonic – The Beast Experience** — O site do teatro não dá a hora; as 20h vêm da página de venda oficial na Sympla (bileto). O site só dá o preço inicial.
 - **Nilze Carvalho: Nos Combates da Vida** — A listagem da Sympla não informa preço nem classificação.
 - **Viver é Melhor que Sonhar: Uma Celebração a Belchior** — Preço e intérpretes não informados.
 - **Ballet of Lights: A Bela Adormecida** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A página não traz texto; sinopse só pelo título.
 - **Theo Bial: da Bossa ao Samba** — A listagem da Sympla não informa preço nem classificação.
+- **Arrasta-pé Latino com Orquestra Republicana** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Liz Rosa visita Jobim** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
 - **Candlelight: Os clássicos do rock** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Casarão do Firmino convida: Suel** — Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa.
@@ -667,6 +688,7 @@ Regras de curadoria:
 - **Candlelight: Coldplay & Ed Sheeran** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de fevereiro fora da janela.
 - **Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na praia de Ipanema** — A revista pede para confirmar o horário no site da orquestra (não lido nesta rodada). Ponto exato da praia não informado.
+- **Samba Du Doutor: noite da Mocidade** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Mais do Mesmo: tributo à Legião Urbana** — A listagem da Sympla não informa preço nem classificação.
 - **Candlelight: Tributo a Phil Collins** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
 - **Ricky Vallen – A Voz Mutante** — Preço não informado na listagem.
@@ -715,6 +737,7 @@ Regras de curadoria:
 - **Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá)** — 'Antes de depois' na fonte é erro de digitação de 'Antes e Depois' (nome do espetáculo nas outras fichas da base). Preço e classificação não informados.
 - **Fervo da Lud** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; o maior é de camarote. Hora da ficha é a abertura da casa (22h); o show está previsto para 1h do dia 30.
 - **Teatro para Bebês: Ninho Musical** — A listagem da Sympla não informa preço nem classificação.
+- **Vem pra Roda: 5 anos do Tonamata, com Thiago Soares e a bateria da Mangueira** — A página não tem tabela de preços. Vargem Grande posta na Zona Sudoeste, como as outras fichas da região.
 - **Evy Baddie: Evy, Baddie, Vai! Tour** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
 - **Rush no Estádio Nilton Santos** — Só a Riotur na ronda; hora 'a partir das 16h' (provável abertura dos portões). Sem preço e sem classificação. Confirmar na venda oficial.
 - **Candlelight: O Melhor de Hans Zimmer** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de 30/1 incluídas com o avanço da janela.
@@ -722,6 +745,7 @@ Regras de curadoria:
 - **Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
 - **Candlelight: Queen & ABBA** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Nova sessão em 30/1/2027.
 - **Tiãozinho da Mocidade convida** — A listagem da Sympla não diz quem são os convidados, o preço nem a classificação. Música presumida. Organizador: órgão público (Município do Rio).
+- **Baile pré-carnaval com o Cordão do Bola Preta em Padre Miguel** — Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira está na página do evento. Classificação não informada.
 - **Candlelight: Disney Canções de Amor** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação não informada. Sessões de 28/2 e 28/3 fora da janela de 60 dias.
 - **Candlelight: Tributo a System of a Down** — Concerto-tributo, sem participação da banda. A Fever dá só o preço 'a partir de'.
 - **Noites de Verão: Vanessa da Mata** — Só a Riotur tem o evento na ronda; preço da Riotur ("a partir de R$ 180") não publicado, por falta de confirmação na venda oficial. Classificação não informada. Local escrito como nas outras fichas da série.
