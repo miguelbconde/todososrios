@@ -5,7 +5,7 @@
   "fim": "2027-03-01",
   "titulo": "Programação de hoje até 1 de março de 2027"
  },
- "atualizado_em": "2026-12-31T10:55-03:00",
+ "atualizado_em": "2026-12-31T10:57-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -2867,6 +2867,41 @@
    "sessoes": [
     {
      "data": "2027-01-02",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Samba da Feira do Lavradio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Feira do Lavradio",
+   "endereco": "Rua do Lavradio",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba e pagode na Feira do Lavradio, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-da-feira-do-lavradio-02-01-27",
+   "id": "f-d185353921",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba and pagode circle at the Feira do Lavradio street fair, downtown.",
+   "sinopse_es": "Rueda de samba y pagode en la Feira do Lavradio, en el Centro.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
      "hora": "12:00"
     }
    ],
@@ -2965,6 +3000,41 @@
    "sinopse_en": "A samba and pagode afternoon at Sunset Gigóia, with Bernini, Tentasamba and Di Propósito among the attractions. Free, according to the listing.",
    "sinopse_es": "Tarde de samba y pagode en Sunset Gigóia, con Bernini, Tentasamba y Di Propósito entre las atracciones. Gratis, según la agenda.",
    "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Marias do Zé no Armazém Senado",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Armazém do Senado",
+   "endereco": "Avenida Gomes Freire, 256",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba com Marias do Zé no Armazém do Senado, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marias-do-ze-no-armazem-senado-02-01-27",
+   "id": "f-528b7da6d4",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba with Marias do Zé at Armazém do Senado, downtown.",
+   "sinopse_es": "Samba con Marias do Zé en el Armazém do Senado, en el Centro.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -3183,6 +3253,41 @@
    "entrou_em": "2026-12-17",
    "sinopse_en": "A samba gathering with Estação Primeira de Mangueira, Mocidade Independente de Padre Miguel and samba lead singers, at Quintal da Lapa.",
    "sinopse_es": "Encuentro de samba con Estação Primeira de Mangueira, Mocidade Independente de Padre Miguel y cantores de samba, en Quintal da Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Canela de Velho na Casa Savana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba Canela de Velho na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/canela-de-velho-casa-savana-02-01",
+   "id": "f-5793b5fa43",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Canela de Velho samba circle at Casa Savana, downtown.",
+   "sinopse_es": "Rueda de samba Canela de Velho en la Casa Savana, en el Centro.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -4497,6 +4602,10 @@
     {
      "data": "2027-01-03",
      "hora": "15:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "16:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -4521,7 +4630,7 @@
    "link": "https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3686763",
    "id": "f-89134a5874",
    "entrou_em": "2026-11-30",
-   "atualizado_em": "2026-12-21",
+   "atualizado_em": "2026-12-31",
    "faixa": "gratis",
    "status": "conferido"
   },
@@ -4998,6 +5107,41 @@
    "sinopse_en": "Moacyr Luz and Samba do Trabalhador hold their Monday circle at Renascença Clube, in Andaraí; the one on 4/1 is billed as the first samba of the year.",
    "sinopse_es": "Moacyr Luz y el Samba do Trabalhador hacen la rueda de los lunes en el Renascença Clube, en Andaraí; la del 4/1 se anuncia como el primer samba del año.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 39",
+   "preco_min": 39.0,
+   "preco_max": 39.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Arlindinho das Antigas no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Arlindinho no Arlindinho das Antigas, noite de samba e pagode no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/arlindinho-das-antigas-2027-01-04",
+   "id": "f-8e6bffb363",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Arlindinho in Arlindinho das Antigas, a samba and pagode night at Beco do Rato, in Lapa.",
+   "sinopse_es": "Arlindinho en Arlindinho das Antigas, noche de samba y pagode en el Beco do Rato, en Lapa.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -6019,6 +6163,41 @@
     {
      "data": "2027-01-07",
      "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10",
+   "preco_min": 10.0,
+   "preco_max": 10.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Forró da Eliza: forró de verão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Forró da Eliza (Rua do Carmo, 84)",
+   "endereco": "Rua do Carmo, 84",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Forró de verão organizado por Eliza Rosa na Rua do Carmo, no Centro, com forró e MPB.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-eliza-forro-de-verao-07-01",
+   "id": "f-a7cab71bd3",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Summer forró night organized by Eliza Rosa on Rua do Carmo, downtown, with forró and MPB.",
+   "sinopse_es": "Forró de verano organizado por Eliza Rosa en la Rua do Carmo, en el Centro, con forró y MPB.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
     },
     {
      "data": "2027-01-08",
@@ -6643,6 +6822,41 @@
     {
      "data": "2027-01-07",
      "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Encontro das Batidas: edição de verão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Manga Bar",
+   "endereco": "Rua Visconde de Niterói, 1170",
+   "bairro": "Mangueira",
+   "regiao": "Zona Norte",
+   "sinopse": "Encontro de pagode, funk e hip-hop no Manga Bar, na Mangueira, em edição de verão.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/encontro-das-batidas-edicao-verao",
+   "id": "f-d6365fc585",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "A meeting of pagode, funk and hip-hop at Manga Bar, in Mangueira, in a summer edition.",
+   "sinopse_es": "Encuentro de pagode, funk y hip-hop en el Manga Bar, en Mangueira, en edición de verano.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "21:00"
     },
     {
      "data": "2027-01-14",
@@ -6785,6 +6999,41 @@
    "sinopse_en": "The Pedra do Sal samba goes up to Vidigal for an afternoon at Mirante do Arvrão.",
    "sinopse_es": "El samba de la Pedra do Sal sube al Vidigal para una tarde en el Mirante do Arvrão.",
    "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-08",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Pagode da Beta no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Pagode da Beta no Terraço da Vila, em Vila Isabel, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-da-beta-no-terraco-da-vila-2027-01-08",
+   "id": "f-68fc7f0022",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Pagode da Beta at Terraço da Vila, in Vila Isabel, free admission.",
+   "sinopse_es": "Pagode da Beta en el Terraço da Vila, en Vila Isabel, con entrada gratuita.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -8239,6 +8488,41 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Resenha do Tenta convida Ramon Ramos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236 (6º piso do Shopping Boulevard Rio)",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Resenha do Tenta recebe Ramon Ramos no Terraço da Vila, em Vila Isabel.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/resenha-do-tenta-convida-ramon-ramos-no-terraco-da-vila/3692367",
+   "id": "f-6cc8364dbc",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Resenha do Tenta welcomes Ramon Ramos at Terraço da Vila, in Vila Isabel.",
+   "sinopse_es": "Resenha do Tenta recibe a Ramon Ramos en el Terraço da Vila, en Vila Isabel.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "15:30"
     },
     {
@@ -8810,6 +9094,41 @@
    "sinopse_en": "Rock band Violeta de Outono plays Circo Voador, in Lapa.",
    "sinopse_es": "La banda de rock Violeta de Outono toca en el Circo Voador, en Lapa.",
    "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Tendinha da Sorte na Casa Savana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba da Tendinha da Sorte na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/tendinha-da-sorte-na-casa-savana",
+   "id": "f-bb351e7a9d",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Tendinha da Sorte samba at Casa Savana, downtown.",
+   "sinopse_es": "Samba de la Tendinha da Sorte en la Casa Savana, en el Centro.",
+   "faixa": "popular",
    "status": "conferido"
   },
   {
@@ -9548,6 +9867,112 @@
    "sinopse_en": "Show by circus artist Marcelo de Lima, Marcelo Mago, combining theatre, circus and humour with soap bubbles of every size, some filled with smoke and others big enough to fit a person inside. Single performance.",
    "sinopse_es": "Espectáculo del artista circense Marcelo de Lima, Marcelo Mago, que une teatro, circo y humor con pompas de jabón de todos los tamaños, algunas llenas de humo y otras lo bastante grandes para meter a una persona dentro. Función única.",
    "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sambinha do Alto com Vitinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alto Vidigal Brasil",
+   "endereco": "Rua Armando Almeida Lima, 2",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Vitinho é o convidado do Sambinha do Alto, roda de samba e pagode no Alto Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambinha-do-alto-com-vitinho",
+   "id": "f-2d747d0fd8",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Vitinho is the guest at Sambinha do Alto, a samba and pagode circle at Alto Vidigal.",
+   "sinopse_es": "Vitinho es el invitado del Sambinha do Alto, rueda de samba y pagode en el Alto Vidigal.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Renato da Rocinha e Allan Ylê no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236 (6º piso do Shopping Boulevard Rio)",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Renato da Rocinha e Allan Ylê no Terraço da Vila, em Vila Isabel, com entrada grátis.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/renato-da-rocinha-e-allan-yle-no-terraco-da-vila/3692369",
+   "id": "f-999f5a41e6",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Renato da Rocinha and Allan Ylê at Terraço da Vila, in Vila Isabel, free admission.",
+   "sinopse_es": "Renato da Rocinha y Allan Ylê en el Terraço da Vila, en Vila Isabel, con entrada gratuita.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Lado B de Verão no Espaço Corcovado",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Espaço Corcovado",
+   "endereco": "Rua Conselheiro Lampreia, 169",
+   "bairro": "Cosme Velho",
+   "regiao": "Zona Sul",
+   "sinopse": "Pagode do Lado B de Verão no Espaço Corcovado, no Cosme Velho, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lado-b-de-verao-10-01-espaco-corcovado",
+   "id": "f-0095b26475",
+   "entrou_em": "2026-12-23",
+   "atualizado_em": "2026-12-31",
+   "sinopse_en": "Lado B de Verão pagode at Espaço Corcovado, in Cosme Velho, free admission.",
+   "sinopse_es": "Pagode del Lado B de Verão en el Espaço Corcovado, en Cosme Velho, con entrada gratuita.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -11513,6 +11938,41 @@
      "hora": "19:00"
     }
    ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "aviso": "",
+   "titulo": "Carnaval do Sapagode na rua",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Encontro do Carmo (Wells Beer)",
+   "endereco": "Rua do Ouvidor, 60",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Sapagode leva seu carnaval de samba e pagode para a Rua do Ouvidor, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/carnaval-do-sapagode-2027-na-rua/3692429",
+   "id": "f-834d97db76",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Sapagode takes its samba and pagode carnival to Rua do Ouvidor, downtown.",
+   "sinopse_es": "El Sapagode lleva su carnaval de samba y pagode a la Rua do Ouvidor, en el Centro.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 24",
    "preco_min": 24,
    "preco_max": 24,
@@ -12227,6 +12687,77 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba de Dom convida Vou pro Sereno",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "O Samba de Dom recebe o grupo Vou pro Sereno na Batuq, na Penha.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/samba-de-dom-convida-vou-pro-sereno-na-batuq/3690998",
+   "id": "f-03d5ff0de3",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba de Dom welcomes the group Vou pro Sereno at Batuq, in Penha.",
+   "sinopse_es": "El Samba de Dom recibe al grupo Vou pro Sereno en la Batuq, en Penha.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Bernini no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode com Bernini no Terraço da Vila, em Vila Isabel, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-terraco-da-vila-2027-01-16",
+   "id": "f-125c9c9d04",
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-31",
+   "sinopse_en": "Samba and pagode with Bernini at Terraço da Vila, in Vila Isabel, free admission.",
+   "sinopse_es": "Samba y pagode con Bernini en el Terraço da Vila, en Vila Isabel, con entrada gratuita.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -12287,6 +12818,41 @@
    "sinopse_en": "Trio Samba & Bossa presents \"Nossa Bossa, Nosso Tom\" in the Tardes de Sábado series at Centro da Música Carioca, in Tijuca.",
    "sinopse_es": "El Trio Samba & Bossa presenta \"Nossa Bossa, Nosso Tom\" en la serie Tardes de Sábado del Centro da Música Carioca, en Tijuca.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Marcelinho Moreira e Canto do Batuqueiro no Quintal de Benfica",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal de Benfica",
+   "endereco": "Rua Doutor Rodrigues de Santana, 76",
+   "bairro": "Benfica",
+   "regiao": "Zona Norte",
+   "sinopse": "Marcelinho Moreira e o Canto do Batuqueiro em roda no Quintal de Benfica, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marcelinho-moreira-canto-do-batuqueiro-no-quintal-de-benfica",
+   "id": "f-7540c5f3bb",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Marcelinho Moreira and Canto do Batuqueiro in a samba circle at Quintal de Benfica, free admission.",
+   "sinopse_es": "Marcelinho Moreira y el Canto do Batuqueiro en rueda en el Quintal de Benfica, con entrada gratuita.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -12763,6 +13329,41 @@
      "hora": "14:00"
     }
    ],
+   "preco_texto": "A partir de R$ 29",
+   "preco_min": 29.0,
+   "preco_max": 29.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sede de Samba no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda Sede de Samba, de samba e pagode, no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sede-de-samba-2027-01-17",
+   "id": "f-10fa2bec4e",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Sede de Samba, a samba and pagode circle at Beco do Rato, in Lapa.",
+   "sinopse_es": "Rueda Sede de Samba, de samba y pagode, en el Beco do Rato, en Lapa.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "14:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 18,99 (na Sympla)",
    "preco_min": 18.99,
    "preco_max": 18.99,
@@ -12893,6 +13494,41 @@
    "entrou_em": "2026-12-21",
    "sinopse_en": "Violinist and multi-instrumentalist Carol Panesi, who played for 13 years with Itiberê Zwarg, presents \"Alquimista Universal\", between music, poetry and improvisation, with saxophonist Daniela Spielmann as guest.",
    "sinopse_es": "La violinista y multiinstrumentista Carol Panesi, que tocó 13 años con Itiberê Zwarg, presenta \"Alquimista Universal\", entre música, poesía e improvisación, con participación de la saxofonista Daniela Spielmann.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Sambogira no Quintal, com Feyjão e Bota Dendê",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Sambogira recebe Feyjão e Bota Dendê no Quintal da Clementina, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambogira-no-quintal-com-feyjao-e-bota-dende-quintal-da-clementina-centro-rj",
+   "id": "f-f76c38450f",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Sambogira welcomes Feyjão and Bota Dendê at Quintal da Clementina, downtown.",
+   "sinopse_es": "El Sambogira recibe a Feyjão y Bota Dendê en el Quintal da Clementina, en el Centro.",
    "faixa": "popular",
    "status": "conferido"
   },
