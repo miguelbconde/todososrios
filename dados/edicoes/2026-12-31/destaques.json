@@ -101,19 +101,16 @@
   ],
   "2027-01-07": [
    {
-    "id": "f-06dd475720",
-    "porque": "Em Santo Cristo.",
-    "automatico": true
-   },
-   {
-    "id": "grade-b0b665d02f",
-    "porque": "De graça, em Centro.",
-    "automatico": true
+    "id": "f-cb47f2528a",
+    "porque": "Fundo de Quintal, escola de gerações do pagode, num palco de bar na Lapa."
    },
    {
     "id": "f-e485b64c04",
-    "porque": "A preço popular, em Tijuca.",
-    "automatico": true
+    "porque": "Show autoral a preço popular num equipamento municipal da Tijuca, longe do circuito da Zona Sul."
+   },
+   {
+    "id": "f-06dd475720",
+    "porque": "A Unidos da Tijuca festeja 95 anos na própria quadra, a um mês do carnaval."
    }
   ],
   "2027-01-08": [
@@ -842,7 +839,6 @@
   }
  ],
  "automaticos": [
-  "2027-01-07",
   "2027-01-08",
   "2027-01-09",
   "2027-01-10",

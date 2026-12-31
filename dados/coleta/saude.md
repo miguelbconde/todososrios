@@ -20,13 +20,13 @@
 ## Redação (tarefa do Claude, segundas, quartas, quintas e sextas)
 
 - Última entrega: 2026-12-31
-  - 2026-12-30: 19 novas, 1 corrigidas, 0 recusadas — Ronda de 30/12, lote 2: Beco das Garrafas (janeiro, centenário de Jobim) e CCBB (Karamazovianas, A História do Fogo, Música no Museu)
-  - 2026-12-30: 0 novas, 0 corrigidas, 0 recusadas — traduções do lote 2
-  - 2026-12-30: 0 novas, 0 corrigidas, 0 recusadas — Revisão dos destaques de 30/12: 2/1 troca (na rua), 5 e 6/1 escolhidos; boas do mês mantidas
   - 2026-12-31: 14 novas, 6 corrigidas, 0 recusadas — Ronda de 31/12, lote 1: Carioca da Gema (janeiro), Sympla e Tá Sendo (rodas na Zona Oeste e no Centro), Os Orixás no Sesc, Tonamata, nova temporada no Poeirinha
   - 2026-12-31: 16 novas, 3 corrigidas, 0 recusadas — Ronda de 31/12, lote 2: noite carioca e rodas de janeiro (Tá Sendo e Sympla)
   - 2026-12-31: 14 novas, 0 corrigidas, 0 recusadas — Ronda de 31/12, lote 3: rodas do feriado de São Sebastião (20/1) nas Zonas Norte e Oeste, Terraço da Vila, Os 3 Porquinhos
   - 2026-12-31: 5 novas, 1 corrigidas, 0 recusadas — Ronda de 31/12, lote 4: Sympla (Soulbrado, Mocamba Livre, Samba da Quinzena, Tamborzão, Encontro dos Blocos em Campo Grande, Theresa da Costa)
+  - 2026-12-31: 0 novas, 0 corrigidas, 0 recusadas — Revisão dos destaques de 31/12: 7/1 escolhido; 1 a 6/1 e boas do mês mantidos
+  - 2026-12-31: 0 novas, 0 corrigidas, 0 recusadas — Revisão dos destaques de 31/12: 7/1 escolhido; 1 a 6/1 e boas do mês mantidos
+  - 2026-12-31: 0 novas, 0 corrigidas, 0 recusadas — Revisão dos destaques de 31/12: 7/1 escolhido; 1 a 6/1 e boas do mês mantidos
 
 ## Edição no ar
 

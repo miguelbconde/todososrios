@@ -268,7 +268,7 @@
 - **04/01**: Samba do Trabalhador com Moacyr Luz; Resenha Pagode e Chinelo; Forró no Hops Rio
 - **05/01**: Marcos Ariel: Centenário de Antônio Carlos Jobim; Mar de Choro; Resenha Délcio Luiz
 - **06/01**: Dominic Miller in Concert, com participação de Ritchie; Revelação no Bar da Lapa; Aurora – O Despertar da Mulher Exausta
-- **07/01**: Unidos da Tijuca: festa de 95 anos; Plenty – O Mundo de uma Mulher; Quintas Autorais: Diogo Mirandela apresenta Animal Político
+- **07/01**: Fundo de Quintal no Bar da Lapa; Quintas Autorais: Diogo Mirandela apresenta Animal Político; Unidos da Tijuca: festa de 95 anos
 - **08/01**: Elymar Santos: Estrela Luminosa; Forró da Praça; Ensaio geral do Bangalafumenga
 - **09/01**: Moyseis Marques canta Luiz Carlos da Vila; Baile Charme do Viaduto de Madureira; Baile Charme de Madureira no Parque Madureira
 - **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
@@ -322,6 +322,7 @@
 
 Regras de curadoria:
 - ⚠️ 06/01 — Falta a seção da vez: Cinema
+- ⚠️ 07/01 — Falta a seção da vez: Cinema
 - ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 31/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
