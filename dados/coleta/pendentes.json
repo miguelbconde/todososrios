@@ -67,12 +67,6 @@
    "motivo": "Abre em 14/01, fora da base; fora da lista deste lote, não redigida."
   },
   {
-   "fonte": "FPLAT_bilheteriadigital",
-   "titulo": "Samba e Pagode Festival",
-   "data": "2027-01-20",
-   "motivo": "Quadra da Mocidade; página sem hora, sem atrações e sem endereço."
-  },
-  {
    "fonte": "FAGENDA_riotur",
    "titulo": "Rio Réveillon 2027 – 12 palcos (Palco Rio, Amstel Brasilidades, Leme, Parque Madureira e Sesc RJ Flamengo, Ilha, Paquetá, Realengo, Pedra de Guaratiba, Penha, Piscinão de Ramos, Sepetiba)",
    "data": "2026-12-31",
@@ -361,22 +355,64 @@
    "motivo": "não deu tempo nesta rodada"
   },
   {
-   "fonte": "F016",
-   "titulo": "Samba d'Jorge (Carioca da Gema): página da Zig chamada 11/01 marca 15/1 às 18h30",
-   "data": "2027-01-15",
-   "motivo": "datas em conflito na venda"
-  },
-  {
    "fonte": "Shotgun",
    "titulo": "Leitura da Shotgun (lista do Rio)",
-   "data": "2026-12-30",
+   "data": "2026-12-31",
    "motivo": "a ferramenta de leitura de páginas ficou sem permissão de novo nesta rodada"
   },
   {
    "fonte": "CidadeCULT",
    "titulo": "Feed Agenda Rio do CidadeCULT",
-   "data": "2026-12-30",
+   "data": "2026-12-31",
    "motivo": "a ferramenta de leitura de páginas ficou sem permissão de novo nesta rodada"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Samba do Alba no Espaço Corcovado, 2/1",
+   "data": "2027-01-02",
+   "motivo": "local em conflito: Tá Sendo diz Espaço Corcovado (Cosme Velho), Sympla diz Praça Marechal Âncora; hora e preço também divergem"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "É Resenha, amor! Renata e convidados (Vista Alegre), 10/1",
+   "data": "2027-01-10",
+   "motivo": "local em conflito: Tá Sendo diz Areninha João Bosco, Sympla diz Av. São Félix, 601, ao lado da Lona; preço também diverge"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Digitaldubs recebe Mad Professor (ARUA, Santo Cristo), 17/1",
+   "data": "2027-01-17",
+   "motivo": "a fonte não dá o endereço"
+  },
+  {
+   "fonte": "FPLAT_bilheteriadigital",
+   "titulo": "Pré-carnaval com Thiago Soares e Nego Damoé (Acadêmicos de Santa Cruz), 23/1",
+   "data": "2027-01-23",
+   "motivo": "a fonte não dá a hora"
+  },
+  {
+   "fonte": "FPLAT_sympla",
+   "titulo": "Sábados Musicais no Boteco do Parque (Arena Dicró), sábados de janeiro",
+   "data": "2027-01-09",
+   "motivo": "a listagem não dá a hora"
+  },
+  {
+   "fonte": "F116",
+   "titulo": "As Artimanhas de Molière (Teatro das Artes), 7 a 28/1",
+   "data": "2027-01-07",
+   "motivo": "horário dos dados do site parece deslocado (no mesmo site, Os 3 Porquinhos marca 12h nos dados e 15h na página); sem dias"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Pianoteka (Casa Baixo Gávea), 8/1",
+   "data": "2027-01-08",
+   "motivo": "a fonte não diz o que é"
+  },
+  {
+   "fonte": "FAGENDA_tasendo",
+   "titulo": "Demais linhas novas do Tá Sendo e da Sympla de 31/12 (festas de Réveillon, boates, open bar, eletrônica, tours e cursos)",
+   "data": "2027-01-02",
+   "motivo": "triadas e deixadas de fora pelos critérios"
   }
  ]
 }
