@@ -2,14 +2,6 @@
  "entregas": [
   {
    "data": "2026-11-22",
-   "novas": 20,
-   "corrigidas": 0,
-   "recusadas": [],
-   "removidas": 0,
-   "nota": "Redação diária de 22/11 (4ª rodada), lote 3: 20 eventos da rede municipal na Sympla."
-  },
-  {
-   "data": "2026-11-22",
    "novas": 0,
    "corrigidas": 0,
    "recusadas": [],
@@ -966,6 +958,14 @@
    "recusadas": [],
    "removidas": 0,
    "nota": "Ronda de 31/12, lote 2: noite carioca e rodas de janeiro (Tá Sendo e Sympla)"
+  },
+  {
+   "data": "2026-12-31",
+   "novas": 14,
+   "corrigidas": 0,
+   "recusadas": [],
+   "removidas": 0,
+   "nota": "Ronda de 31/12, lote 3: rodas do feriado de São Sebastião (20/1) nas Zonas Norte e Oeste, Terraço da Vila, Os 3 Porquinhos"
   }
  ]
 }
