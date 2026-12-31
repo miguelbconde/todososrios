@@ -6151,6 +6151,10 @@
     {
      "data": "2026-12-27",
      "hora": "17:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "17:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -6160,23 +6164,24 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.",
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
    "aviso": "",
-   "tipo": "evento",
    "titulo": "Lado B de Verão no Espaço Corcovado",
    "areas": [
     "Música"
    ],
+   "tipo": "evento",
    "local": "Espaço Corcovado",
    "endereco": "Rua Conselheiro Lampreia, 169",
    "bairro": "Cosme Velho",
    "regiao": "Zona Sul",
-   "sinopse": "Pagode Lado B de Verão no Espaço Corcovado, no Cosme Velho, com entrada franca.",
+   "sinopse": "Pagode do Lado B de Verão no Espaço Corcovado, no Cosme Velho, com entrada grátis.",
    "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lado-b-de-verao-27-12-espaco-corcovado",
-   "trecho_fonte": "2026-12-27 17:00 | Lado B De Verão - 27/12 - Espaço Corcovado | Espaço Corcovado · Cosme Velho | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/lado-b-de-verao-27-12-espaco-corcovado | endereço: Rua Conselheiro Lampreia, 169 | organizador: Corcovado Rio Produções",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/lado-b-de-verao-10-01-espaco-corcovado",
+   "trecho_fonte": "2027-01-10 17:00 | Lado B De Verão - 10/01 - Espaço Corcovado | Espaço Corcovado · Cosme Velho | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/lado-b-de-verao-10-01-espaco-corcovado | endereço: Rua Conselheiro Lampreia, 169 | organizador: Corcovado Rio Produções",
    "id": "f-0095b26475",
-   "entrou_em": "2026-12-23"
+   "entrou_em": "2026-12-23",
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -6687,6 +6692,39 @@
    "trecho_fonte": "Horário: 20h Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Lagoa",
    "id": "f-03bc18ee86",
    "entrou_em": "2026-11-26"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 27,50 (na Sympla)",
+   "preco_min": 27.5,
+   "preco_max": 27.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Samba de Dom convida Vou pro Sereno",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Batuq Casa de Samba",
+   "endereco": "Rua Belizário Pena, 1141",
+   "bairro": "Penha",
+   "regiao": "Zona Norte",
+   "sinopse": "O Samba de Dom recebe o grupo Vou pro Sereno na Batuq, na Penha.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/samba-de-dom-convida-vou-pro-sereno-na-batuq/3690998",
+   "trecho_fonte": "2027-01-16 16:00 | SAMBA DE DOM convida VOU PRO SERENO na BATUQ! | BATUQ Casa de samba · Penha | Samba, Pagode | a partir de R$ 28 | https://tasendo.com.br/rio-de-janeiro/festas/samba-de-dom-convida-vou-pro-sereno-na-batuq | endereço: Rua Belizário Pena, 1141 | organizador: Batuq Casa de Samba | atrações: Vou Pro Sereno || 2027-01-16 16:00 até 2027-01-16 23:59 | SAMBA DE DOM convida VOU PRO SERENO na BATUQ! | BATUQ Casa de samba, Rua Belizário Pena, 1141 Penha | organizador: Batuq Casa de Samba | https://www.sympla.com.br/evento/samba-de-dom-convida-vou-pro-sereno-na-batuq/3690998 | a partir de R$ 27,50",
+   "id": "f-03d5ff0de3",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -9248,6 +9286,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-17",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 29",
+   "preco_min": 29.0,
+   "preco_max": 29.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Sede de Samba no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Roda Sede de Samba, de samba e pagode, no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sede-de-samba-2027-01-17",
+   "trecho_fonte": "2027-01-17 14:00 | Sede de Samba | Beco do Rato · Lapa | Samba, Pagode | a partir de R$ 29 | https://tasendo.com.br/rio-de-janeiro/festas/sede-de-samba-2027-01-17 | endereço: Rua Joaquim Silva, 11 | organizador: Flavinho May",
+   "id": "f-10fa2bec4e",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-13",
      "hora": "20:00"
     }
@@ -9520,6 +9591,10 @@
     {
      "data": "2026-12-26",
      "hora": "15:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "16:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -9529,7 +9604,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.",
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
    "aviso": "",
    "titulo": "Bernini no Terraço da Vila",
    "areas": [
@@ -9540,12 +9615,13 @@
    "endereco": "Rua Barão de São Francisco, 236",
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
-   "sinopse": "Samba e pagode no Terraço da Vila, em Vila Isabel, com Bernini.",
+   "sinopse": "Samba e pagode com Bernini no Terraço da Vila, em Vila Isabel, com entrada grátis.",
    "fonte": "Tá Sendo (agenda)",
-   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-terraco-da-vila-2026-12-26",
-   "trecho_fonte": "2026-12-26 15:00 | Bernini no Terraço da Vila | Terraço da Vila · Vila Isabel | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-terraco-da-vila-2026-12-26 | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila | atrações: Bernini",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-terraco-da-vila-2027-01-16",
+   "trecho_fonte": "2027-01-16 16:00 | Bernini no Terraço da Vila | Terraço da Vila · Vila Isabel | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/bernini-no-terraco-da-vila-2027-01-16 | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila | atrações: Bernini",
    "id": "f-125c9c9d04",
-   "entrou_em": "2026-12-16"
+   "entrou_em": "2026-12-16",
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -14346,6 +14422,39 @@
    "trecho_fonte": "2027-01-09 15:00 até 2027-01-09 23:30 | Canela de Velho -  O PRIMEIRO SAMBA DO ANO! | QUINTAL DE BENFICA, Rua Doutor Rodrigues de Santana, 76 Benfica | organizador: CM Produções e Eventos | https://www.sympla.com.br/evento/canela-de-velho-o-primeiro-samba-do-ano/3674964 | a partir de R$ 8,99",
    "id": "f-2c8c93bc83",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 50",
+   "preco_min": 50.0,
+   "preco_max": 50.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Sambinha do Alto com Vitinho",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alto Vidigal Brasil",
+   "endereco": "Rua Armando Almeida Lima, 2",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Vitinho é o convidado do Sambinha do Alto, roda de samba e pagode no Alto Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambinha-do-alto-com-vitinho",
+   "trecho_fonte": "2027-01-10 15:00 | Sambinha do Alto com Vitinho | Alto Vidigal Brasil · Vidigal | Samba, Pagode | a partir de R$ 50 | https://tasendo.com.br/rio-de-janeiro/festas/sambinha-do-alto-com-vitinho | endereço: Rua Armando Almeida Lima, 2 | organizador: ? | atrações: Vitinho",
+   "id": "f-2d747d0fd8",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -20997,6 +21106,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Preço não informado.",
+   "aviso": "",
+   "titulo": "Marias do Zé no Armazém Senado",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Armazém do Senado",
+   "endereco": "Avenida Gomes Freire, 256",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba com Marias do Zé no Armazém do Senado, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marias-do-ze-no-armazem-senado-02-01-27",
+   "trecho_fonte": "2027-01-02 14:00 | Marias do Zé no Armazém Senado - 02/01/27 | Armazém do Senado · Centro | Samba | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/marias-do-ze-no-armazem-senado-02-01-27 | endereço: Avenida Gomes Freire, 256 | organizador: Armazém Senado",
+   "id": "f-528b7da6d4",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-03",
      "hora": "19:00"
     }
@@ -21939,6 +22081,39 @@
    "trecho_fonte": "2027-01-10 14:00 até 2027-01-10 14:00 | CarnaJoe com Bloco Dinos A/C e Bloco Turbilhão | Largo do Boticário, Beco do Boticário, 26, Hostel Jo&Joe, Cosme Velho | organizador: Jo&Joe RIO | https://www.sympla.com.br/evento/carnajoe-com-bloco-dinos-a-c-e-bloco-turbilhao/3689512",
    "id": "f-577897b3b0",
    "entrou_em": "2026-12-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Canela de Velho na Casa Savana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba Canela de Velho na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/canela-de-velho-casa-savana-02-01",
+   "trecho_fonte": "2027-01-02 16:00 | Canela De Velho - Casa Savana - 02/01 | Casa Savana · Centro | Samba | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/canela-de-velho-casa-savana-02-01 | endereço: Rua Camerino, 162 | organizador: Casa Savana",
+   "id": "f-5793b5fa43",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -24695,6 +24870,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-08",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Pagode da Beta no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Pagode da Beta no Terraço da Vila, em Vila Isabel, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/pagode-da-beta-no-terraco-da-vila-2027-01-08",
+   "trecho_fonte": "2027-01-08 17:00 | Pagode da Beta no Terraço da Vila | Terraço da Vila · Vila Isabel | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/pagode-da-beta-no-terraco-da-vila-2027-01-08 | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila",
+   "id": "f-68fc7f0022",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-02",
      "hora": "18:00"
     },
@@ -25313,6 +25521,39 @@
    "trecho_fonte": "2026-12-19 20:00 até 2026-12-20 01:00 | Soberanas do Samba | Casa do Minho, Rua Cosme Velho, 60 Cosme Velho | organizador: Jansen Souza | https://www.sympla.com.br/evento/soberanas-do-samba/3520466 | a partir de R$ 28,99",
    "id": "f-6c84189280",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Data, hora e local confirmados na Sympla, que não informa preço; grátis pelo Tá Sendo.",
+   "aviso": "",
+   "titulo": "Resenha do Tenta convida Ramon Ramos",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236 (6º piso do Shopping Boulevard Rio)",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Resenha do Tenta recebe Ramon Ramos no Terraço da Vila, em Vila Isabel.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/resenha-do-tenta-convida-ramon-ramos-no-terraco-da-vila/3692367",
+   "trecho_fonte": "2027-01-09 15:00 | Resenha do Tenta Convida Ramon Ramos no Terraço da Vila | Terraço da Vila · Vila Isabel |  | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/resenha-do-tenta-convida-ramon-ramos-no-terraco-da-vila | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila || 2027-01-09 15:00 até 2027-01-09 22:00 | RESENHA DO TENTA CONVIDA RAMON RAMOS NO TERRAÇO DA VILA | R. Barão de São Francisco, 236 [...] 6º Piso - Shopping Boulevard Rio, Vila Isabel | organizador: Terraço da Vila | https://www.sympla.com.br/evento/resenha-do-tenta-convida-ramon-ramos-no-terraco-da-vila/3692367",
+   "id": "f-6cc8364dbc",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -26811,6 +27052,39 @@
    "sinopse": "Roda do Samba de Lei no Carioca da Gema, na Lapa; antes, show de abertura com Paulo Ney.",
    "trecho_fonte": "- Samba de Lei  11/01/2027 - | início 2027-01-11T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || Samba de Lei seg., 11 de jan. || * A casa abre as 18:30 .- || * 1o show Paulo Ney 19:00/20:30 - inicio do show principal 21:00 || Classificação etária: 18 anos. Menores entram acompanhados dos pais ou",
    "id": "f-7540acad51",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Marcelinho Moreira e Canto do Batuqueiro no Quintal de Benfica",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal de Benfica",
+   "endereco": "Rua Doutor Rodrigues de Santana, 76",
+   "bairro": "Benfica",
+   "regiao": "Zona Norte",
+   "sinopse": "Marcelinho Moreira e o Canto do Batuqueiro em roda no Quintal de Benfica, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/marcelinho-moreira-canto-do-batuqueiro-no-quintal-de-benfica",
+   "trecho_fonte": "2027-01-16 16:00 | Marcelinho Moreira & Canto do Batuqueiro no Quintal de Benfica | Quintal de Benfica · Benfica | Samba, Pagode, MPB | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/marcelinho-moreira-canto-do-batuqueiro-no-quintal-de-benfica | endereço: Rua Doutor Rodrigues de Santana, 76 | organizador: CM Produções e Eventos",
+   "id": "f-7540c5f3bb",
    "entrou_em": "2026-12-31"
   },
   {
@@ -29447,6 +29721,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-15",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Conflito de preço: o Tá Sendo diz grátis, a Sympla vende a partir de R$ 13,99; vale a Sympla (regra de 26/11). Local: Sympla diz Encontro do Carmo, Tá Sendo diz Wells Beer, no mesmo endereço.",
+   "aviso": "",
+   "titulo": "Carnaval do Sapagode na rua",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Encontro do Carmo (Wells Beer)",
+   "endereco": "Rua do Ouvidor, 60",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Sapagode leva seu carnaval de samba e pagode para a Rua do Ouvidor, no Centro.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/carnaval-do-sapagode-2027-na-rua/3692429",
+   "trecho_fonte": "2027-01-15 19:00 | Carnaval do Sapagode 2027 - NA RUA | Wells Beer · Centro | Samba, Pagode, LGBT friendly | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/carnaval-do-sapagode-2027-na-rua | endereço: Rua do Ouvidor, 60 | organizador: Sapagode || 2027-01-15 19:00 até 2027-01-16 03:00 | Carnaval do Sapagode 2027 - NA RUA | Encontro do Carmo, Rua do Ouvidor, 60 | organizador: Sapagode | https://www.sympla.com.br/evento/carnaval-do-sapagode-2027-na-rua/3692429 | a partir de R$ 13,99",
+   "id": "f-834d97db76",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-26",
      "hora": "17:00"
     },
@@ -30504,6 +30811,10 @@
     {
      "data": "2027-01-03",
      "hora": "15:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "16:00"
     }
    ],
    "preco_texto": "Grátis",
@@ -30513,7 +30824,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "A Sympla não dá preço na listagem; o Tá Sendo diz grátis. Hora pode ser a abertura.",
+   "nota_redacao": "A Sympla não dá preço na listagem; o Tá Sendo diz grátis. Hora pode ser a abertura. Data de 15/1 pelo Tá Sendo.",
    "aviso": "",
    "areas": [
     "Música"
@@ -30525,12 +30836,12 @@
    "bairro": "Vila Isabel",
    "regiao": "Zona Norte",
    "sinopse": "Roda de pagode do Nosso Pagode no Terraço da Vila, no 6º piso do Shopping Boulevard, em Vila Isabel.",
-   "trecho_fonte": "2027-01-03 15:00 até 2027-01-03 15:00 | NOSSO PAGODE NO TERRAÇO DA VILA | R. Barão de São Francisco, 236, Rua Barão de São Francisco, 236, 6º Piso - Shopping Boulevard Rio, Vila Isabel | organizador: Terraço da Vila | https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3686763 || 2027-01-03 15:00 | Nosso Pagode no Terraço da Vila | Terraço da Vila · Vila Isabel | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/nosso-pagode-no-terraco-da-vila-2027-01-03 | endereço: Rua Barão de São Francisco, 236 | organizador: ",
+   "trecho_fonte": "2027-01-03 15:00 até 2027-01-03 15:00 | NOSSO PAGODE NO TERRAÇO DA VILA | R. Barão de São Francisco, 236, Rua Barão de São Francisco, 236, 6º Piso - Shopping Boulevard Rio, Vila Isabel | organizador: Terraço da Vila | https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3686763 || 2027-01-03 15:00 | Nosso Pagode no Terraço da Vila | Terraço da Vila · Vila Isabel | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/nosso-pagode-no-terraco-da-vila-2027-01-03 | endereço: Rua Barão de São Francisco, 236 | organizador:  || 2027-01-15 16:00 | Nosso Pagode no Terraço da Vila | Terraço da Vila · Vila Isabel | Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/nosso-pagode-no-terraco-da-vila-2027-01-15 | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila",
    "fonte": "Sympla (extração do Todos os Rios)",
    "link": "https://www.sympla.com.br/evento/nosso-pagode-no-terraco-da-vila/3686763",
    "id": "f-89134a5874",
    "entrou_em": "2026-11-30",
-   "atualizado_em": "2026-12-21"
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -31585,6 +31896,39 @@
    "trecho_fonte": "2026-12-16 20:00 até 2026-12-16 20:00 | Ele Se Fez Boneco | Teatro Claro MAIS RJ | Espetáculo | de R$ 10,00 a R$ 50,00 (o menor pode ser meia) | classificação: Livre || Numa oficina cheia de vida, um Artesão e o seu Filho criam bonecos de madeira perfeitos para a Sua alegria. Mas o que acontece quando a Boneca Rebelde convence todo mundo a usar fones de ouvido e acessórios que abafam o som do Mestre? || Realização: Primeira Igreja Batista de Copacabana || Duração aproximada: 90 min",
    "id": "f-8e32e2382f",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-04",
+     "hora": "18:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 39",
+   "preco_min": 39.0,
+   "preco_max": 39.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Arlindinho das Antigas no Beco do Rato",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Beco do Rato",
+   "endereco": "Rua Joaquim Silva, 11",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Arlindinho no Arlindinho das Antigas, noite de samba e pagode no Beco do Rato, na Lapa.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/arlindinho-das-antigas-2027-01-04",
+   "trecho_fonte": "2027-01-04 18:00 | Arlindinho das Antigas | Beco do Rato · Lapa | Samba, Pagode | a partir de R$ 39 | https://tasendo.com.br/rio-de-janeiro/festas/arlindinho-das-antigas-2027-01-04 | endereço: Rua Joaquim Silva, 11 | organizador: Beco do Rato | atrações: Arlindinho",
+   "id": "f-8e6bffb363",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -34257,6 +34601,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-10",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Data, hora e local confirmados na Sympla, que não informa preço; grátis pelo Tá Sendo.",
+   "aviso": "",
+   "titulo": "Renato da Rocinha e Allan Ylê no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236 (6º piso do Shopping Boulevard Rio)",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Renato da Rocinha e Allan Ylê no Terraço da Vila, em Vila Isabel, com entrada grátis.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/renato-da-rocinha-e-allan-yle-no-terraco-da-vila/3692369",
+   "trecho_fonte": "2027-01-10 16:00 | Renato da Rocinha e Allan Ylê no Terraço da Vila | Terraço da Vila · Vila Isabel |  | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/renato-da-rocinha-e-allan-yle-no-terraco-da-vila | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila || 2027-01-10 16:00 até 2027-01-10 16:00 | RENATO DA ROCINHA E ALLAN YLÊ NO TERRAÇO DA VILA | R. Barão de São Francisco, 236 [...] 6º Piso - Shopping Boulevard Rio, Vila Isabel | organizador: Terraço da Vila | https://www.sympla.com.br/evento/renato-da-rocinha-e-allan-yle-no-terraco-da-vila/3692369",
+   "id": "f-999f5a41e6",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-11-28",
      "hora": "20:00"
     },
@@ -36336,6 +36713,39 @@
    "trecho_fonte": "2026-12-04 21:00 até 2026-12-04 21:00 | The Jazz Room: Um Tributo a Frank Sinatra e Louis Armstrong | Teatro Rival Petrobras, Rua Álvaro Alvim, 33 - Cinelândia, Rio de Janeiro, 20031-010 | a partir de R$ 100 | datas: 2026-12-04 18:30, 21:00 | https://feverup.com/m/633333 || Embarque em uma jornada musical que vai do balanço inconfundível de Sinatra à voz e ao trompete inesquecíveis de Armstrong. A música deles ganha vida novamente em uma emocionante homenagem ao vivo. Ingresso “Entrada Social” [...] pode ser comprada por qualquer pessoa, sem necessidade de comprovação.",
    "id": "f-a71897925b",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 10",
+   "preco_min": 10.0,
+   "preco_max": 10.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. O Tá Sendo não dá o nome da casa, só o endereço.",
+   "aviso": "",
+   "titulo": "Forró da Eliza: forró de verão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Forró da Eliza (Rua do Carmo, 84)",
+   "endereco": "Rua do Carmo, 84",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Forró de verão organizado por Eliza Rosa na Rua do Carmo, no Centro, com forró e MPB.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/forro-da-eliza-forro-de-verao-07-01",
+   "trecho_fonte": "2027-01-07 19:00 | Forró Da Eliza - Forró De Verão! 07/01 | Rua do Carmo, 84 · Centro | Forró, MPB, LGBT friendly | a partir de R$ 10 | https://tasendo.com.br/rio-de-janeiro/festas/forro-da-eliza-forro-de-verao-07-01 | endereço: Rua do Carmo, 84 | organizador: Eliza Rosa",
+   "id": "f-a7cab71bd3",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -40336,6 +40746,39 @@
    "trecho_fonte": "sáb 19/12 | 23:00 | Dina Summer (Live) + Local Suicide (Dj) + Subterrânea Djs | Clube dos Democráticos | R$ 80,00 || 23h às 6h || Rua Riachuelo, 91, Lapa || Dark Wave, Italo Disco, Electronica, Techno e EBM",
    "id": "f-bb0f4d31ed",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Tendinha da Sorte na Casa Savana",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Casa Savana",
+   "endereco": "Rua Camerino, 162",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Samba da Tendinha da Sorte na Casa Savana, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/tendinha-da-sorte-na-casa-savana",
+   "trecho_fonte": "2027-01-09 20:00 | Tendinha Da Sorte Na Casa Savana | Casa Savana · Centro | Samba | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/tendinha-da-sorte-na-casa-savana | endereço: Rua Camerino, 162 | organizador: Casa Savana",
+   "id": "f-bb351e7a9d",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -45171,6 +45614,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-02",
+     "hora": "11:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": true,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Preço não informado. A roda acontece na feira, na própria rua.",
+   "aviso": "",
+   "titulo": "Samba da Feira do Lavradio",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Feira do Lavradio",
+   "endereco": "Rua do Lavradio",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "Roda de samba e pagode na Feira do Lavradio, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/samba-da-feira-do-lavradio-02-01-27",
+   "trecho_fonte": "2027-01-02 11:00 | Samba da Feira do Lavradio - 02/01/27 | Feira do Lavradio · Centro | Samba, Pagode | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/samba-da-feira-do-lavradio-02-01-27 | endereço: Rua do Lavradio | organizador: Samba da Feira do Lavradio",
+   "id": "f-d185353921",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-04",
      "hora": "20:00"
     },
@@ -46127,6 +46603,39 @@
    "trecho_fonte": "2026-12-17 20:30 até 2026-12-17 20:30 | Zé Luiz Maia Sexteto Jazz e Convidados | Glorioso Cultural, Rua do Catete, 97 Catete | organizador: Paulo Cesar Figueiredo | https://www.sympla.com.br/evento/ze-luiz-maia-sexteto-jazz-e-convidados/3662050 | a partir de R$ 33,99 | INFANTIL (categoria infantil da Sympla)",
    "id": "f-d62284033f",
    "entrou_em": "2026-12-15"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-07",
+     "hora": "21:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 20",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Encontro das Batidas: edição de verão",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Manga Bar",
+   "endereco": "Rua Visconde de Niterói, 1170",
+   "bairro": "Mangueira",
+   "regiao": "Zona Norte",
+   "sinopse": "Encontro de pagode, funk e hip-hop no Manga Bar, na Mangueira, em edição de verão.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/encontro-das-batidas-edicao-verao",
+   "trecho_fonte": "2027-01-07 21:00 | Encontro das Batidas - Edição Verão | Manga Bar · Mangueira | Pagode, Funk, Hip-hop | a partir de R$ 20 | https://tasendo.com.br/rio-de-janeiro/festas/encontro-das-batidas-edicao-verao | endereço: Rua Visconde de Niterói, 1170 | organizador: VGCRIATIVA PRODUÇÃO DE EVENTOS & EXPERIÊNCIAS",
+   "id": "f-d6365fc585",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -52452,6 +52961,39 @@
    "trecho_fonte": "2026-12-26 19:00 | Aniversário do boteco na rua | Boteco na Rua · Campo Grande | Samba, Pagode | a partir de R$ 19 | https://tasendo.com.br/rio-de-janeiro/festas/aniversario-do-boteco-na-rua | endereço: Rua Itatitara, 355 | organizador: Boteco na Rua",
    "id": "f-f70140d706",
    "entrou_em": "2026-12-16"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 24",
+   "preco_min": 24.0,
+   "preco_max": 24.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Sambogira no Quintal, com Feyjão e Bota Dendê",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quintal da Clementina",
+   "endereco": "Rua do Senado, 20",
+   "bairro": "Centro",
+   "regiao": "Centro",
+   "sinopse": "O Sambogira recebe Feyjão e Bota Dendê no Quintal da Clementina, no Centro.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/sambogira-no-quintal-com-feyjao-e-bota-dende-quintal-da-clementina-centro-rj",
+   "trecho_fonte": "2027-01-17 16:00 | Sambogira no Quintal com Feyjão e Bota Dendê - Quintal da Clementina - Centro RJ | Quintal da Clementina · Centro | Samba, Pagode, MPB | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/sambogira-no-quintal-com-feyjao-e-bota-dende-quintal-da-clementina-centro-rj | endereço: Rua do Senado, 20 | organizador: DIOGO CALIANO",
+   "id": "f-f76c38450f",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
