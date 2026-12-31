@@ -1,0 +1,1095 @@
+# Relatório da edição — Programação de hoje até 1 de março de 2027
+
+- Eventos e exposições: **777** (713 eventos com 5428 sessões; 64 em cartaz)
+- Grátis: **106** · preço popular (até R$ 40): **149**
+- Conferidos sem ressalva: **776** · a confirmar: **1**
+
+## Distribuição por região
+
+- Centro: 246
+- Zona Sul: 271
+- Zona Sudoeste: 94
+- Zona Norte: 112
+- Zona Oeste: 54
+
+## Conferente independente (IA)
+
+- **Exposição principal do Museu Histórico da Cidade** (2026-11-19-008) · sinopse · *nao_encontrado* — A ficha diz "Acervo permanente sobre a história do Rio, na antiga chácara da Gávea". A fonte semanal não traz descrição nenhuma ("Exposição Principal do Museu Histórico da Cidade. Terça-feira a domingo, das 9h às 16h"); a do Novembro Negro fala só em "exposição de longa duração do Museu Histórico da Cidade". "Antiga chácara" e "história do Rio" não constam. → **Corrigido: sinopse reduzida ao que a fonte informa.**
+- **Exposição permanente Getúlio Vargas** (2026-11-19-012) · sinopse · *nao_encontrado* — A ficha diz "Mostra permanente do memorial dedicado ao ex-presidente". A fonte só traz "Exposição permanente Getulio Vargas", sem descrição; "ex-presidente" é conhecimento geral, não está na fonte. → **Corrigido: sinopse reduzida ao que a fonte informa.**
+- **Providência 130: Histórias que Fazem Território** (2026-11-19-020) · cartaz · *duvida* — A semanal diz "De 19/11 a 17/11/2027"; a do Novembro Negro diz "19/11/2026 a 17/11/2026 (período como informado no material; conferir)". A ficha usa fim em 17/11/2027. As fontes se contradizem na data final. → **Mantido: 17/11/2027. A exposição abre em 19/11/2026 e o próprio PDF do Novembro Negro marca a sua data como “conferir”.**
+- **Protagonismos: Memória, Orgulho e Identidade** (2026-11-19-028) · sinopse · *nao_encontrado* — A ficha diz "Exposição de longa duração do museu da Pequena África sobre personalidades e lutas negras". A fonte traz só o título e o horário ("Exposição “Protagonismos: Memória, Orgulho e Identidade” Terça-feira a domingo, das 10h às 17h. Grátis. Livre."), sem descrição. Tudo na sinopse é acréscimo. → **Corrigido: sinopse reduzida ao que a fonte informa.**
+- **Programa Hélio Oiticica** (2026-11-19-035) · sinopse · *nao_encontrado* — A ficha diz "Exposição permanente dedicada à obra de Hélio Oiticica". A fonte traz só "Exposição “Programa Hélio Oiticica” Segunda-feira a sábado, das 10h às 18h. Grátis. Livre."; não diz que é permanente nem descreve o conteúdo. → **Corrigido: sinopse reduzida ao que a fonte informa.**
+- **Música Brasilis** (2026-11-19-062) · sinopse · *nao_encontrado* — A ficha diz "Exposição sobre a história da música brasileira". A fonte traz só "Exposição “Música Brasilis” Terça-feira a domingo, das 10h às 17h. Grátis. Livre.", sem descrição. → **Corrigido: sinopse reduzida ao que a fonte informa.**
+- **Cravejar o Corpo, Inventar o Mundo – Madah Sodré** (2026-11-19-067) · local · *diverge* — A ficha chama o espaço de "Arena Carioca Dicró". Na fonte semanal o cabeçalho é "Arena Cultural Carlos Roberto de Oliveira - Dicró"; na do Novembro Negro, "Arena Cultural Dicró". "Arena Carioca" não aparece em nenhuma. → **Corrigido: “Arena Cultural Dicró”.**
+- **Guardar – Coleção Marcia e Luiz Chrysostomo** (2026-11-19-135) · preco_texto · *diverge* — A ficha traz só "R$ 10 (meia R$ 5), só na bilheteria". F066 (ArtRio) acrescenta "Às quartas-feiras, a entrada é franca para todos os públicos." e "Aos domingos, “ingresso família” a R$10 para grupos de quatro pessoas." A quarta gratuita (25/11 cai na edição) não aparece na ficha. → **Corrigido: acrescentado “grátis às quartas”.**
+- **ECOS – coletiva** (2026-11-19-136) · sinopse · *duvida* — A sinopse diz "19 trabalhos, entre pinturas, esculturas e um vídeo", como a ArtRio (F066: "São dezenove obras, entre pinturas, esculturas e um vídeo"). O site da galeria (F100) diz "Reunindo vinte trabalhos, entre pinturas, esculturas, serigrafias e vídeos". A nota declara a divergência de horário, mas não esta; e nela diz que vale o site da galeria. → **Corrigido: vale o site da galeria (cerca de vinte trabalhos); a divergência fica anotada.**
+- **Tainan Cabral: Armadilhas no Paraíso** (f-d85692266b) · sinopse · *diverge* — 'e equipe' não está na fonte → **Corrigido: os cinco curadores pelo nome.**
+- **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** (f-870b74aa68) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse reescrita só com o que a fonte diz.**
+- **Samba d'Jorge, de Jorge Barbosa** (f-ab15d40606) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse reescrita só com o que a fonte diz.**
+- **Andrezão do Cacique** (f-25e6d54419) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse reescrita só com o que a fonte diz.**
+- **An Idiot's Guide to Wine: Uma Comédia sobre Vinho** (f-dfa1349655) · sinopse · *diverge* — A sinopse afirmava algo que a fonte não diz. → **Corrigido: sinopse só com o que a fonte diz.**
+- **Nany (En)canta** (f-5fdc8179d2) · sessoes · *diverge* — As apresentações são mensais; 18/1 não existe. → **Corrigido: só 11/1 na janela, sem aviso.**
+- **Vila Anime – Edição Verão 2027** (f-6dad32d7c9) · sinopse · *diverge* — Leitura do título além da fonte. → **Corrigido: sinopse só com o título.**
+- **Quintal da Quintão – Revive** (f-fdea4298cb) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
+- **Feijoada do Samba de Caboclo – feriado de São Sebastião** (f-c8a5c9df7e) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
+- **Lavagem do Rio ao Bonfim** (f-9356acd839) · sinopse · *diverge* — Afirmação além da fonte. → **Corrigido: sinopse só com o que a fonte diz.**
+- **Gordon Parks: A América Sou Eu** (f-364a443249) · cartaz.horario · *nao_encontrado* — horário vinha de outra exposição do CCBB → **Corrigido: horário deixado vazio**
+- **Fernanda Gomes** (f-f54e6935b5) · sinopse · *diverge* — frase sobre a galeria não ter divulgado o título não é da fonte → **Corrigido: passou para a nota**
+- **Infâncias** (f-33ccd17d21) · areas · *diverge* — Infantil marcado só pelo tema → **Corrigido: só Artes Visuais**
+- **Novos ares: Pontal reinventado** (f-b4f6e88fed) · sinopse · *diverge* — "retoma a forma" ia além da fonte → **Corrigido: "uma homenagem à proposta original"**
+- **Patati Patatá Circo Show** (f-44d3abbad6) · sessoes · *duvida* — dias presumidos caíam em feriados → **Corrigido: tirados 24, 25 e 31/12 e 1/1**
+- **Rio Carnaval Expo** (f-91e8f08be9) · sinopse · *diverge* — tema deduzido e gratuidade só da Riotur → **Corrigido: sinopse só com os fatos**
+- **Cidade Batucada** (f-bcc6780966) · preco · *diverge* — gratuidade só pela Riotur → **Corrigido: preço vazio, na nota**
+- **Canto de Rainha – Homenagem à Dona Ivone Lara** (f-77c86bb6c0) · sinopse · *diverge* — Sinopse com dado fora da fonte (conferência). → **Corrigido: sinopse restrita ao que a fonte diz.**
+- **Pearl Jam by Black Circle** (f-71c3c5adb8) · sinopse · *diverge* — Sinopse com dado fora da fonte (conferência). → **Corrigido: sinopse restrita ao que a fonte diz.**
+- **Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)** (f-cd4650efa5) · acessibilidade · *nao_encontrado* — Acessibilidade vazia; a Uhuu informa. → **Corrigido: acessibilidade preenchida com o texto da Uhuu.**
+- **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) · sinopse · *diverge* — Sinopse com dado fora da fonte (conferência). → **Corrigido: sinopse restrita ao que a fonte diz.**
+- **Feliz Ano Velho – O Musical** (f-3efac883d1) · sessoes · *diverge* — Quintas 21 e 28/1 não estão na fonte atual. → **Corrigido: saíram as duas quintas; entraram 23/1 e 30/1 às 16h30, 29/1, 30/1 às 20h e 31/1.**
+- **Ana Carolina: 25 Anas** (f-da095602e6) · sessoes · *duvida* — 20h é a abertura da casa; show previsto para 23h. → **Corrigido: hora do show (23h), abertura na nota.**
+- **Ensaios da Anitta 2027** (f-33351f4ec3) · sinopse/classificacao · *diverge* — Sinopse com fato fora da fonte; classificação estava vazia. → **Corrigido: sinopse pelo texto da Riotur e classificação 16 anos (Open Bar 18).**
+- **O Xaxadinho no Severyna** (f-a57e2fbc16) · sessoes · *diverge* — A ficha dizia 20h em 22/12; a agenda diz 19h30. → **Corrigido: 19h30, como no Tá Sendo.**
+- **Forró no Hops Rio** (f-5fa054c855) · sessoes · *diverge* — A ficha dizia 18h em 21/12; o Tá Sendo diz 19h. → **Corrigido: 19h.**
+- **Enzo Belmonte no Carioca da Gema** (f-de93cbcde9) · preco · *duvida* — O Tá Sendo diz GRÁTIS; a venda oficial (Zig) desta data não veio na ronda e a casa costuma cobrar pista. → **pendente (sai como “a confirmar”)**
+- **Cravejar o Corpo, Inventar o Mundo – Madah Sodré** (2026-11-19-067) · horario · *diverge* — recesso das arenas, pelo PDF da Secretaria. → **Corrigido: Terça a domingo, a partir das 10h; fechado de 21/12 a 5/1**
+- **Maquete da Biblioteca dos Saberes** (2026-11-19-041) · horario · *diverge* — recesso das bibliotecas, pelo PDF da Secretaria. → **Corrigido: Segunda a sexta, 9h–17h; fechado de 20/12 a 4/1**
+- **Pai – Pretos no Branco, de Diogo Brozoski** (2026-11-19-009) · horario · *diverge* — o PDF não diz quando os centros culturais reabrem. → **Corrigido: Quarta a domingo, 10h–17h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir**
+- **Uma vida à beira-mar sob o olhar do arquiteto, de Gisele Nossar** (2026-11-19-011) · horario · *diverge* — o PDF não diz quando os centros culturais reabrem. → **Corrigido: Quarta a domingo, 10h–17h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir**
+- **Exposição permanente Getúlio Vargas** (2026-11-19-012) · horario · *diverge* — o PDF não diz quando os centros culturais reabrem. → **Corrigido: Quarta a domingo, 10h–17h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir**
+- **Programa Hélio Oiticica** (2026-11-19-035) · horario · *diverge* — o PDF não diz quando os centros culturais reabrem. → **Corrigido: Segunda a sábado, 10h–18h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir**
+- **Música Brasilis** (2026-11-19-062) · horario · *diverge* — o PDF não diz quando os centros culturais reabrem. → **Corrigido: Terça a domingo, 10h–17h; fechamento de fim de ano anunciado para 21/12, sem data de reabertura: confirme antes de ir**
+- **Exposição principal do Museu Histórico da Cidade** (2026-11-19-008) · horario · *diverge* — o PDF não lista os dias em que os museus fecham. → **Corrigido: Terça a domingo, 9h–16h; fecha nas datas comemorativas de fim de ano**
+- **Do Cosmos a Nós** (2026-11-19-023) · horario · *diverge* — o PDF não lista os dias em que os museus fecham. → **Corrigido: Quinta a terça, 10h–18h (última entrada 17h); fecha nas datas comemorativas de fim de ano**
+- **7 Ervas** (2026-11-19-025) · horario · *diverge* — o PDF não lista os dias em que os museus fecham. → **Corrigido: Terça a domingo, 10h–17h (Galeria Berê); fecha nas datas comemorativas de fim de ano**
+- **Protagonismos: Memória, Orgulho e Identidade** (2026-11-19-028) · horario · *diverge* — o PDF não lista os dias em que os museus fecham. → **Corrigido: Terça a domingo, 10h–17h; fecha nas datas comemorativas de fim de ano**
+- **País Brasa, Planeta Fogo** (2026-11-19-098) · horario · *diverge* — o PDF não lista os dias em que os museus fecham. → **Corrigido: Quinta a terça, 10h–18h (última entrada 17h); fecha nas datas comemorativas de fim de ano**
+- **Vivências do Morro: experimentações fotográficas na Pequena África** (f-0609938601) · horario · *diverge* — o PDF não lista os dias em que os museus fecham. → **Corrigido: Quinta a terça, 11h–18h (última entrada às 17h); fechado às quartas; fecha nas datas comemorativas de fim de ano**
+- **Guilherme Kid: Quem Me Ensinou Sabia** (f-ca3c94d327) · horario · *diverge* — o PDF não lista os dias em que os museus fecham. → **Corrigido: Quinta a terça, 11h–18h (última entrada às 17h); fecha nas datas comemorativas de fim de ano**
+- **Cipó** (f-db2452f744) · horario · *diverge* — o PDF não lista os dias em que os museus fecham. → **Corrigido: Quinta a terça, 11h–18h (última entrada às 17h); fecha nas datas comemorativas de fim de ano**
+- **Providência 130: Histórias que Fazem Território** (2026-11-19-020) · horario · *diverge* — o PDF passou a dar entrada grátis (antes, R$ 20 a R$ 40); vale o mais recente. Sinopse sem "Abre nesta quinta". → **Corrigido: Quinta a terça, 10h–18h (última entrada 17h); fecha nas datas comemorativas de fim de ano**
+- **A Cidade entre o Jardim e a Baía** (2026-11-19-099) · horario · *diverge* — o PDF passou a dar entrada grátis (antes, R$ 20 a R$ 40); vale o mais recente. → **Corrigido: Quinta a terça, 10h–18h; fecha nas datas comemorativas de fim de ano**
+- **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** (f-870b74aa68) · horario · *diverge* — horário, preço e classificação completados pelo PDF. → **Corrigido: Quinta a terça, 11h–18h (última entrada às 17h); fecha nas datas comemorativas de fim de ano**
+- **Tainan Cabral: Armadilhas no Paraíso** (f-d85692266b) · horario · *diverge* — horário, preço e classificação completados pelo PDF. → **Corrigido: Quinta a terça, 11h–18h (última entrada às 17h); fecha nas datas comemorativas de fim de ano**
+- **Andréa Hygino: Projeto parquinho** (f-f3b05f223f) · horario · *diverge* — recesso informado no site do MAM. → **Corrigido: Quarta a domingo e feriados, 10h–18h; fechado de 21/12 a 5/1**
+- **Mapa canta Arlindo Cruz** (f-c4e0c13772) · bairro · *diverge* — Ficha dizia Vila da Penha; Sympla e Tá Sendo dizem Vista Alegre. → **Corrigido: Vista Alegre; sinopse sem 'roda de samba', que a fonte não diz.**
+- **Maykon no Bar da Lapa** (f-649d9ea0b4) · preco · *diverge* — Datas novas de 3 e 10/1 aparecem grátis no Tá Sendo. → **Corrigido: preço mínimo 0 e aviso no preço.**
+- **Fabinho Carioca no Bar da Lapa** (f-62135ee059) · preco · *diverge* — Datas novas de 5 e 12/1 aparecem grátis no Tá Sendo. → **Corrigido: preço mínimo 0 e aviso no preço.**
+- **Réveillon com Samba da Constituição** (f-f9ce995f28) · preco · *duvida* — Tá Sendo lista 'Réveillon da Mocamba Livre 2027' na mesma casa e hora a partir de R$ 34. → **Mantido: preço da Sympla, com a divergência na nota.**
+- **Samba do Trabalhador com Moacyr Luz** (f-1c303ddcaa) · sinopse · *diverge* — Sinopse dizia que a roda 'volta' ao Renascença, o que a fonte não diz. → **Corrigido: sinopse reescrita.**
+- **Casarão do Firmino convida: Mr Dan** (f-204eeb0ff2) · sinopse · *diverge* — Sinopses chamavam artistas de 'cantor' sem a fonte dizer (também Batuq, Walace, Robinho, Davi). → **Corrigido: palavra retirada nas cinco fichas.**
+- **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) · sessoes/preço/endereço · *diverge* — Faltava 30/1; Sympla dá número do endereço e 'a partir de R$ 33,99'. → **Corrigido: 30/1 incluído, endereço completo, preço com as duas fontes.**
+- **Mundo Bita: Festa dos Bichos** (f-bf093c3aa5) · sinopse · *duvida* — A fonte não diz que as três músicas estão no show. → **Corrigido: sinopse reescrita sem afirmar o repertório do show.**
+
+## Conferência mecânica (regras)
+
+- [baixa] **Amigo Oculto** (f-0e743de4be) — Preço não informado na fonte
+- [baixa] **Tião na Memória do Rio** (f-10f37ce534) — Preço não informado na fonte
+- [baixa] **Árvore do Rio, na Lagoa** (f-24569668bf) — Preço não informado na fonte
+- [baixa] **Infâncias** (f-33ccd17d21) — Preço não informado na fonte
+- [baixa] **Borda, de Mateu Velasco** (f-514938dd7f) — Preço não informado na fonte
+- [baixa] **Feitiço e Conspiração: Para Sonhar Outros Planos de Paz** (f-54b1c001c4) — Preço não informado na fonte
+- [baixa] **D. João VI, 200 anos no Real Gabinete** (f-6987db6e4c) — Preço não informado na fonte
+- [baixa] **Puro torpor de um transe de sol** (f-775df88afb) — Preço não informado na fonte
+- [baixa] **Rio Carnaval Expo** (f-91e8f08be9) — Preço não informado na fonte
+- [baixa] **Cidade Batucada** (f-bcc6780966) — Preço não informado na fonte
+- [baixa] **Renato Bezerra de Mello: Gestos Cotidianos** (f-bef83bad71) — Preço não informado na fonte
+- [baixa] **Você já escutou a Terra?** (f-c133dd059e) — Preço não informado na fonte
+- [baixa] **Ar Livre: Artes Visuais** (f-caa5104c81) — Preço não informado na fonte
+- [baixa] **Nos detalhes vivem as histórias** (f-cc455486de) — Preço não informado na fonte
+- [baixa] **Romain Dumesnil: EXORAMA** (f-dbb5dba5a3) — Preço não informado na fonte
+- [baixa] **Andréa Hygino: Projeto parquinho** (f-f3b05f223f) — Preço não informado na fonte
+- [baixa] **Fernanda Gomes** (f-f54e6935b5) — Preço não informado na fonte
+- [baixa] **João Gomes** (f-7d1099f28a) — Preço não informado na fonte
+- [baixa] **Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove** (f-2e3d620019) — Preço não informado na fonte
+- [baixa] **Fruta do Pé pra Oxalá na Batuq** (f-6233780e60) — Preço não informado na fonte
+- [baixa] **Festival de Verão do Rio: Festa RARO** (f-b72825cc62) — Preço não informado na fonte
+- [baixa] **Bendita Sexta com Gutto Jr** (f-c4ae653527) — Preço não informado na fonte
+- [baixa] **Leandro Sapucahy: Que Nem Antigamente** (f-d035932a07) — Preço não informado na fonte
+- [baixa] **Dora e Theo – 2ª temporada** (f-8ba6415706) — Preço não informado na fonte
+- [baixa] **Psicóloga Segundo Meu Psiquiatra** (f-d8051ffef7) — Preço não informado na fonte
+- [baixa] **Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo** (f-ee9fdd6c71) — Preço não informado na fonte
+- [baixa] **Patati Patatá Circo Show** (f-44d3abbad6) — Preço não informado na fonte
+- [baixa] **Deixa Clarear, musical sobre Clara Nunes** (f-a9adb52cda) — Preço não informado na fonte
+- [baixa] **Samba, Cerveja e Pagode com Pedrin** (f-25e12982fe) — Preço não informado na fonte
+- [baixa] **Festival de Verão do Rio: Sound of Sunset, com Mochakk** (f-ff2363c326) — Preço não informado na fonte
+- [baixa] **Domingueira de Improviso com Grupo Contagiou** (f-1677f2e002) — Preço não informado na fonte
+- [baixa] **Yuri Marçal: Macumbeiro (Teatro Rival)** (f-07c8b89758) — Preço não informado na fonte
+- [baixa] **Aurora – O Despertar da Mulher Exausta** (f-30327b9bf9) — Preço não informado na fonte
+- [baixa] **A Partilha** (f-ae87c0f6a3) — Preço não informado na fonte
+- [baixa] **Tebas Iguaçu** (f-d1028017d3) — Preço não informado na fonte
+- [baixa] **Estratagemas Desesperados** (f-53ea68a9e4) — Preço não informado na fonte
+- [baixa] **Adulto** (f-5f1f00e0cc) — Preço não informado na fonte
+- [baixa] **Pedra do Sal no Mirante do Arvrão** (f-df96909a5a) — Preço não informado na fonte
+- [baixa] **Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira** (f-c921dcbea8) — Preço não informado na fonte
+- [baixa] **Velha Guarda Musical da Mangueira: 70 anos** (f-cc466cac8b) — Preço não informado na fonte
+- [baixa] **Confissões de Adolescente – o musical** (2026-11-19-142) — Preço não informado na fonte
+- [baixa] **Eles Não Usam Black Tie** (f-cbf54625b4) — Preço não informado na fonte
+- [baixa] **Elymar Santos: Estrela Luminosa** (f-619ec2e94c) — Preço não informado na fonte
+- [baixa] **A Gente Mira no Amor e Acerta na Solidão** (f-3e2475e823) — Preço não informado na fonte
+- [baixa] **Como Sobreviver a uma Comédia Romântica** (f-77f5090c12) — Preço não informado na fonte
+- [baixa] **Uma Vida de Amizade** (f-9022a91c92) — Preço não informado na fonte
+- [baixa] **Especial Bon Jovi com a banda Bom Jovi All Access** (f-e6a684c8ef) — Preço não informado na fonte
+- [baixa] **Pandeirodê: Cris Barulins** (f-0530b63d4b) — Preço não informado na fonte
+- [baixa] **Musical Etc e Tal...** (f-15772e4709) — Preço não informado na fonte
+- [baixa] **Samba da Volta no Cacique de Ramos** (f-18a1ba88c5) — Preço não informado na fonte
+- [baixa] **Fantasy – Uma Viagem Musical** (f-dc378f41e7) — Preço não informado na fonte
+- [baixa] **Entre Territórios: abertura da exposição** (f-60e4eaa09c) — Preço não informado na fonte
+- [baixa] **Isabella Marano em Filho da Mãe** (f-73dd77b7f7) — Preço não informado na fonte
+- [baixa] **Quintal da Quintão – Revive** (f-fdea4298cb) — Preço não informado na fonte
+- [baixa] **Tô Só Desabafando – Rafael Portugal** (f-31f3aefc12) — Preço não informado na fonte
+- [baixa] **Josephine Baker – A Vênus Negra** (f-2c61aaae5f) — Preço não informado na fonte
+- [baixa] **Zé Renato e Conexão Rio: NewTom** (f-35140a47c3) — Preço não informado na fonte
+- [baixa] **Baile Charme do Viaduto de Madureira** (f-46785edcd0) — Preço não informado na fonte
+- [baixa] **Prainha com Ferrugem** (f-19c782114d) — Preço não informado na fonte
+- [baixa] **CarnaJoe: Bloco Dinos A/C e Bloco Turbilhão** (f-577897b3b0) — Preço não informado na fonte
+- [baixa] **Roda de samba com 5 Banjos e Grupo Origem** (f-cf2ee5e7dc) — Preço não informado na fonte
+- [baixa] **Samba d'Jorge, de Jorge Barbosa** (f-ab15d40606) — Preço não informado na fonte
+- [baixa] **O Formigueiro** (f-d3cd20fe6a) — Preço não informado na fonte
+- [baixa] **Ateliês de arte: Palavra** (f-4484b236d9) — Preço não informado na fonte
+- [baixa] **Tributo a Tim Maia, com André Marçal** (f-75cdb431e3) — Preço não informado na fonte
+- [baixa] **Feliz Ano Velho – O Musical** (f-3efac883d1) — Preço não informado na fonte
+- [baixa] **Marcelo Duque: Sem Filtro** (f-ea4cefe17f) — Preço não informado na fonte
+- [baixa] **Miraculous – O Show Oficial da Ladybug** (f-4370a4f1fe) — Preço não informado na fonte
+- [baixa] **System of a Down e Faith No More** (f-ddf1bb86cb) — Preço não informado na fonte
+- [baixa] **Charminho de Sexta** (f-9ff4290177) — Preço não informado na fonte
+- [baixa] **Marcelo Duque: Sem Filtro** (f-f16a9f483b) — Preço não informado na fonte
+- [baixa] **Sábado Musical com Batuca Jardim: especial Carnaval** (f-8f89db8437) — Preço não informado na fonte
+- [baixa] **Top 10 da Galinha Pintadinha** (f-12ac528534) — Preço não informado na fonte
+- [baixa] **Mundo Bita: Festa dos Bichos** (f-bf093c3aa5) — Preço não informado na fonte
+- [baixa] **Fabinho no Mirante do Arvrão** (f-368055f897) — Preço não informado na fonte
+- [baixa] **BK' no Maracanã** (f-956a5ceb9f) — Preço não informado na fonte
+- [baixa] **Marcelo Duque: Sem Filtro** (f-47a736f90a) — Preço não informado na fonte
+- [baixa] **Kwesny em Manual do Carioca** (f-b32caf22f6) — Preço não informado na fonte
+- [baixa] **Raphael Ghanem em A Carne Só Cai no Prato do Vegano** (f-e00b9fe3ca) — Preço não informado na fonte
+- [baixa] **Hora do Blec** (f-c696bf1394) — Preço não informado na fonte
+- [baixa] **Dr. Felipe Arthur: Nos Anais da Justiça** (f-96de8acade) — Preço não informado na fonte
+- [baixa] **Feijoada do Samba de Caboclo – feriado de São Sebastião** (f-c8a5c9df7e) — Preço não informado na fonte
+- [baixa] **Nilze Carvalho: Nos Combates da Vida** (f-60dff9236a) — Preço não informado na fonte
+- [baixa] **Viver é Melhor que Sonhar: Uma Celebração a Belchior** (f-ccd8741365) — Preço não informado na fonte
+- [baixa] **Theo Bial: da Bossa ao Samba** (f-767a0fca3d) — Preço não informado na fonte
+- [baixa] **Paulo e Estêvão** (f-1b0f02a353) — Preço não informado na fonte
+- [baixa] **Lançamento do livro "Tom Jobim e Newton Mendonça: uma viagem até a Bossa Nova"** (f-dcf008ff52) — Preço não informado na fonte
+- [baixa] **Alegria – Tribute to Sade** (f-b0fb3a7157) — Preço não informado na fonte
+- [baixa] **Diego Besou em Upa que Pariu** (f-e76aa0e4f0) — Preço não informado na fonte
+- [baixa] **Sábado Musical, com Papa Vento – Como Nasceu a Noite** (f-63bcdc46fd) — Preço não informado na fonte
+- [baixa] **PagoDjafãs: 1 ano** (f-72ec161122) — Preço não informado na fonte
+- [baixa] **Tom Menor** (f-aa2d813011) — Preço não informado na fonte
+- [baixa] **Trilhas Épicas de Game of Thrones e Senhor dos Anéis** (f-f38b8f0baa) — Preço não informado na fonte
+- [baixa] **A Menina que Não Falava** (f-b9a4bd7cae) — Preço não informado na fonte
+- [baixa] **Mais do Mesmo: tributo à Legião Urbana** (f-c9db000149) — Preço não informado na fonte
+- [baixa] **Ricky Vallen – A Voz Mutante** (f-c0be65f6ed) — Preço não informado na fonte
+- [baixa] **Vila Anime – Edição Verão 2027** (f-6dad32d7c9) — Preço não informado na fonte
+- [baixa] **Lavagem do Rio ao Bonfim** (f-9356acd839) — Preço não informado na fonte
+- [baixa] **Dilsinho: Velho Testamento** (f-e3231f6e62) — Preço não informado na fonte
+- [baixa] **Ensaios da Anitta 2027** (f-33351f4ec3) — Preço não informado na fonte
+- [baixa] **CarnaJoe com Bloco Exagerado** (f-8ce53dac8b) — Preço não informado na fonte
+- [baixa] **10 anos do Projeto Teatro Nômade** (f-a213bf0a58) — Preço não informado na fonte
+- [baixa] **Diego Besou em Upa que Pariu** (f-fb632f329d) — Preço não informado na fonte
+- [baixa] **Bluchanga: um tributo a João Donato** (f-95cab216ad) — Preço não informado na fonte
+- [baixa] **Tom Jobim: uma biografia orquestrada** (f-5649c647c0) — Preço não informado na fonte
+- [baixa] **Flávio Andrade: Sobrevivendo à Própria Família** (f-b953f68f34) — Preço não informado na fonte
+- [baixa] **Gongada Drag – Gongada de Honra a Natty Hills** (f-bf98e9a1b5) — Preço não informado na fonte
+- [baixa] **Diogo Almeida: Volta às Aulas** (f-35a73f549f) — Preço não informado na fonte
+- [baixa] **U2 One Love & Orquestra** (f-686ba32d28) — Preço não informado na fonte
+- [baixa] **Brasil Adentro – Viola na mão e pé na estrada** (f-2f821a8c3d) — Preço não informado na fonte
+- [baixa] **Flávio Andrade: Como Sobreviver à Própria Família?** (f-0332d6f066) — Preço não informado na fonte
+- [baixa] **Laila Garin canta Elis e Piaf** (f-ff05a0ddda) — Preço não informado na fonte
+- [baixa] **Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador)** (f-d059749940) — Preço não informado na fonte
+- [baixa] **Canto de Rainha – Homenagem à Dona Ivone Lara** (f-77c86bb6c0) — Preço não informado na fonte
+- [baixa] **Pearl Jam by Black Circle** (f-71c3c5adb8) — Preço não informado na fonte
+- [baixa] **Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá)** (f-5492693305) — Preço não informado na fonte
+- [baixa] **Teatro para Bebês: Ninho Musical** (f-0f010d464c) — Preço não informado na fonte
+- [baixa] **Rush no Estádio Nilton Santos** (f-04193a071b) — Preço não informado na fonte
+- [baixa] **Tiãozinho da Mocidade convida** (f-b30685889c) — Preço não informado na fonte
+- [baixa] **Candlelight: Tributo a System of a Down** (f-25b19ce69b) — Preço não informado na fonte
+- [baixa] **Noites de Verão: Vanessa da Mata** (f-16e50dce3a) — Preço não informado na fonte
+- [baixa] **Mulheres de Chico no baile "Noite dos Mascarados"** (f-a92a19f25d) — Preço não informado na fonte
+- [baixa] **Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco** (f-c9d365f0fe) — Preço não informado na fonte
+- [baixa] **Bruno Procopio no Fima** (f-f5503a18ad) — Preço não informado na fonte
+- [baixa] **Jack Johnson: SURFILMUSIC Tour** (f-6bf602a71e) — Preço não informado na fonte
+- [baixa] **Escafandristas** (f-d055ca3382) — Preço não informado na fonte
+- [baixa] **2 ou 3 coisas que eu sei dela** (grade-c3af2f9940) — Preço não informado na fonte
+- [baixa] **A morte de Maria Malibran** (grade-df74bc9a28) — Preço não informado na fonte
+- [baixa] **A princesa de Clèves** (grade-f585c30097) — Preço não informado na fonte
+- [baixa] **A sua imagem na minha caixa de correio + Lança-Foguete** (grade-005ef809da) — Preço não informado na fonte
+- [baixa] **A trilha da lâmina quebrada** (grade-80e1d5f891) — Preço não informado na fonte
+- [baixa] **Anatomia de uma relação** (grade-655aee4fc9) — Preço não informado na fonte
+- [baixa] **Avanti! Amantes à italiana** (grade-a79f23b0df) — Preço não informado na fonte
+- [baixa] **Azougue Nazaré + Maracatu, maracatus** (grade-5e0dc5eb51) — Preço não informado na fonte
+- [baixa] **Bandidos em Orgosolo** (grade-36c102e9c5) — Preço não informado na fonte
+- [baixa] **Como conquistar as mulheres** (grade-fa0f3722bd) — Preço não informado na fonte
+- [baixa] **Contos da lua vaga** (grade-4ade2eca8e) — Preço não informado na fonte
+- [baixa] **Cruzada** (grade-bf4caf2f96) — Preço não informado na fonte
+- [baixa] **Eles vivem** (grade-39245aa438) — Preço não informado na fonte
+- [baixa] **Esconde-esconde + Picumã + Procuro teu auxílio para enterrar um homem** (grade-6edb7a31b6) — Preço não informado na fonte
+- [baixa] **Fogo contra fogo** (grade-f6cdea8fa8) — Preço não informado na fonte
+- [baixa] **Golpe de misericórdia** (grade-21326c54a2) — Preço não informado na fonte
+- [baixa] **Inferno no deserto** (grade-10e5e0a73f) — Preço não informado na fonte
+- [baixa] **Jamary + Cilene e o mar + Procuro teu auxílio para enterrar um homem** (grade-5da61103a9) — Preço não informado na fonte
+- [baixa] **Jurado nº2** (grade-ee7a986b84) — Preço não informado na fonte
+- [baixa] **Juventude em marcha** (grade-8447763e0d) — Preço não informado na fonte
+- [baixa] **Maria Vitoria** (grade-5ab0fabc60) — Preço não informado na fonte
+- [baixa] **Mestras + O mundo de Arlindo** (grade-ff4d8b786c) — Preço não informado na fonte
+- [baixa] **Moacyr Luz, o embaixador dessa cidade** (grade-b312aae1b7) — Preço não informado na fonte
+- [baixa] **Morte em Veneza** (grade-1eb69d87f6) — Preço não informado na fonte
+- [baixa] **Noli me tangere** (grade-d7eb616fcb) — Preço não informado na fonte
+- [baixa] **Não amarás** (grade-d4e5e57960) — Preço não informado na fonte
+- [baixa] **O ano em que o frevo não foi pra rua** (grade-f151a1ee82) — Preço não informado na fonte
+- [baixa] **O carnaval é de Pelé + Memória das águas** (grade-ac25903a47) — Preço não informado na fonte
+- [baixa] **O mensageiro do diabo** (grade-64ddc7549f) — Preço não informado na fonte
+- [baixa] **Os portugueses do Soho – uma história que mudou a geografia** (grade-26658b9e9d) — Preço não informado na fonte
+- [baixa] **Os pássaros** (grade-eda49d38d9) — Preço não informado na fonte
+- [baixa] **Parintins – Jungle Magic** (grade-cda8840396) — Preço não informado na fonte
+- [baixa] **Playtime – Tempo de diversão** (grade-cf9386fc54) — Preço não informado na fonte
+- [baixa] **Quando a mulher sobe a escada** (grade-baa911fe04) — Preço não informado na fonte
+- [baixa] **Sou carnaval de São Salvador** (grade-e003ee858f) — Preço não informado na fonte
+- [baixa] **Sétimo Céu** (grade-1c26a67531) — Preço não informado na fonte
+- [baixa] **Terra** (grade-ba4121aee2) — Preço não informado na fonte
+- [baixa] **Uma mulher livre** (grade-f375f38ac8) — Preço não informado na fonte
+- [baixa] **Vida e nada mais (E a vida continua)** (grade-2343430eb9) — Preço não informado na fonte
+- [baixa] **Vive l’amour** (grade-0d381f77d0) — Preço não informado na fonte
+- [baixa] **Vozes em mutirão – Uma história do Balanço Ético Global** (grade-e835001223) — Preço não informado na fonte
+- [baixa] **Wanda** (grade-be734d3b53) — Preço não informado na fonte
+
+## Destaques (A boa)
+
+- **31/12**: João Gomes; Réveillon com Samba da Constituição; Réveillon com o Baile Charme do Guto DJ
+- **01/01**: Abrindo Caminhos: Terreiro de Crioulo no Renascença; Forró da Praça; Festival de Verão do Rio: Festa RARO
+- **02/01**: Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo; Baile do Branco: primeiro Baile Charme do ano no Viaduto de Madureira; Feijoada da Família Portelense
+- **03/01**: Arlindinho canta Arlindo; Então Tah! – Roda de Samba LGBTQIAPN+; Festival de Verão do Rio: Sound of Sunset, com Mochakk
+- **04/01**: Samba do Trabalhador com Moacyr Luz; Resenha Pagode e Chinelo; Forró no Hops Rio
+- **05/01**: Marcos Ariel: Centenário de Antônio Carlos Jobim; Mar de Choro; Resenha Délcio Luiz
+- **06/01**: Dominic Miller in Concert, com participação de Ritchie; Revelação no Bar da Lapa; Aurora – O Despertar da Mulher Exausta
+- **07/01**: Unidos da Tijuca: festa de 95 anos; Plenty – O Mundo de uma Mulher; Quintas Autorais: Diogo Mirandela apresenta Animal Político
+- **08/01**: Elymar Santos: Estrela Luminosa; Forró da Praça; Ensaio geral do Bangalafumenga
+- **09/01**: Moyseis Marques canta Luiz Carlos da Vila; Baile Charme do Viaduto de Madureira; Baile Charme de Madureira no Parque Madureira
+- **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
+- **11/01**: Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados; O Formigueiro; Samba do Trabalhador com Moacyr Luz
+- **12/01**: Pedro Alvorada; Azougue Nazaré + Maracatu, maracatus; O Formigueiro
+- **13/01**: Revelação no Bar da Lapa; O Rio Selvagem; Suzy Brasil em Massagem Tântrica
+- **14/01**: Tributo a Tim Maia, com André Marçal; Arrasta-pé Latino com Banda Tocaia; Quintas Autorais: Luxuosa Decoração Opcional ao vivo
+- **15/01**: Chico Chico no Circo Voador; Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá; Charminho de Sexta
+- **16/01**: Péricles; Baile Charme do Viaduto de Madureira; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
+- **17/01**: Céu na Terra: ensaio aberto na Fundição Progresso; Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel; Dr. Felipe Arthur: Nos Anais da Justiça
+- **18/01**: Sob o Domínio do Mal; O Formigueiro
+- **19/01**: Resenha Délcio Luiz; Os portugueses do Soho – uma história que mudou a geografia; Roda de Samba Embalaê no Manga Bar
+- **20/01**: Palco Âmbar: Gabi Blue; Karamazovianas; Festa de 88 anos da Ala dos Compositores da Mangueira
+- **21/01**: Liz Rosa visita Jobim; Karamazovianas; Dois Papas
+- **22/01**: The Wailers e Pato Banton; Miraculous – O Show Oficial da Ladybug; Diego Besou em Upa que Pariu
+- **23/01**: Baco Exu do Blues; Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na praia de Ipanema; Karamazovianas
+- **24/01**: Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca; Ateliês de arte de férias: aquarela, cor, nanquim e desenho; Vila Anime – Edição Verão 2027
+- **25/01**: Entre Dois Amores; Felipe Ferreira: Desfazendo Ideias; O Formigueiro
+- **26/01**: Bluchanga: um tributo a João Donato; Flávio Andrade: Sobrevivendo à Própria Família; Tom Jobim: uma biografia orquestrada
+- **27/01**: U2 One Love & Orquestra; Jhordan Matheus: Passando de Fase (Realengo); Ateliês de arte: Palavra
+- **28/01**: Brasil Adentro – Viola na mão e pé na estrada; Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador); Karamazovianas
+- **29/01**: Fátima Guedes: Mulheres que Amam Demais; Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá); Fervo da Lud
+- **30/01**: Ópera do Sertão; Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
+- **31/01**: Sambinha do Bosque; Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira; Caminhos da Floresta
+- **01/02**: O Formigueiro
+- **02/02**: Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval; O Formigueiro
+- **03/02**: Do outro lado do carnaval: quatro pianos
+- **04/02**: Mulheres de Chico no baile "Noite dos Mascarados"; Karamazovianas
+- **05/02**: O Diabo Veste Prada 2
+- **06/02**: A História do Fogo
+- **07/02**: O Grande Bailinho: Bloco Maria Clara & JP; A História do Fogo
+- **11/02**: A História do Fogo
+- **12/02**: Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco; A História do Fogo; Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira
+- **13/02**: A História do Fogo
+- **14/02**: A História do Fogo
+- **15/02**: Nany (En)canta
+- **16/02**: Jack Johnson: SURFILMUSIC Tour; Bruno Procopio no Fima
+- **17/02**: Leandro Turano, piano; Serial Funkers: Clássicos
+- **18/02**: A História do Fogo
+- **19/02**: A História do Fogo
+- **20/02**: Legião Urbana tributo: MF Rock Brothers; Prática de Tango; A História do Fogo
+- **21/02**: A História do Fogo
+- **24/02**: Cecilia Guimarães e Ezequiel Peres, pianos; Banca do Blues Sessions: Mokambo
+- **25/02**: Loulu Gilberto; A História do Fogo
+- **26/02**: Marcos Gruender: Rocket Man, uma noite para celebrar Elton John; A História do Fogo
+- **27/02**: The Burning Love Band: An Elvis Tribute; A História do Fogo
+- **28/02**: Victor Somma: Minimal Dreams; A História do Fogo; Jovem Guarda 60 anos: o show
+
+Regras de curadoria:
+- ⚠️ 06/01 — Falta a seção da vez: Cinema
+- ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 31/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 03/02 — Falta a seção da vez: Teatro
+
+## Traduções
+
+- Sem tradução (aparece em português no site em inglês e espanhol): Nosso Pagode no Terraço da Vila
+
+## Notas de redação
+
+- **Exposição principal do Museu Histórico da Cidade** — Link trocado em 28/11: a página da Secretaria deu lugar à página do evento, achada em a Sympla (Exposição principal). Em 24/12: o PDF não lista os dias em que os museus fecham.
+- **Pai – Pretos no Branco, de Diogo Brozoski** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Prorrogada até 17/01 segundo o PDF de 17/12. Em 24/12: o PDF não diz quando os centros culturais reabrem.
+- **Uma vida à beira-mar sob o olhar do arquiteto, de Gisele Nossar** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Prorrogada até 17/01 segundo o PDF de 17/12. Em 24/12: o PDF não diz quando os centros culturais reabrem.
+- **Exposição permanente Getúlio Vargas** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação do Memorial Getúlio Vargas na Sympla (vale para as exposições em cartaz). Em 24/12: o PDF não diz quando os centros culturais reabrem.
+- **Providência 130: Histórias que Fazem Território** — Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição). Em 24/12: o PDF passou a dar entrada grátis (antes, R$ 20 a R$ 40); vale o mais recente. Sinopse sem "Abre nesta quinta".
+- **Do Cosmos a Nós** — Link trocado em 25/11/2026 da agenda geral da Prefeitura pela página da exposição no site do museu (endereço conferido pelo MigShow em 25/11; o site do museu barra leitores automáticos). Em 24/12: o PDF não lista os dias em que os museus fecham.
+- **7 Ervas** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação diária do Muhcab na Sympla (vale para as exposições em cartaz). Em 24/12: o PDF não lista os dias em que os museus fecham.
+- **Protagonismos: Memória, Orgulho e Identidade** — Link trocado em 28/11: a página da Secretaria deu lugar à página de visitação diária do Muhcab na Sympla (vale para as exposições em cartaz). Em 24/12: o PDF não lista os dias em que os museus fecham.
+- **Programa Hélio Oiticica** — Em 24/12: o PDF não diz quando os centros culturais reabrem.
+- **Maquete da Biblioteca dos Saberes** — Em 24/12: recesso das bibliotecas, pelo PDF da Secretaria.
+- **Música Brasilis** — Link trocado em 28/11: a página da Secretaria deu lugar à página do Centro da Música Carioca na Sympla, com endereço e programação. Em 24/12: o PDF não diz quando os centros culturais reabrem.
+- **Cravejar o Corpo, Inventar o Mundo – Madah Sodré** — Link trocado em 28/11: a página da Secretaria deu lugar à página do evento na Sympla (Ocupação Galeria L, temporada de 1º a 16/12; a de 21 a 29/11 é a página 129085). Em 24/12: recesso das arenas, pelo PDF da Secretaria.
+- **País Brasa, Planeta Fogo** — Consta no PDF semanal anterior, com data de encerramento em 2027; o PDF desta semana não repete a exposição. Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição). Em 24/12: o PDF não lista os dias em que os museus fecham.
+- **A Cidade entre o Jardim e a Baía** — Consta no PDF semanal anterior, com data de encerramento em 2027; o PDF desta semana não repete a exposição. Link trocado em 28/11: a página da Secretaria deu lugar à página das exposições em cartaz no site do Museu do Amanhã (o site não dá página própria a cada exposição). Em 24/12: o PDF passou a dar entrada grátis (antes, R$ 20 a R$ 40); vale o mais recente.
+- **MEME: no Br@sil da memeficação** — Coletado no site em 15–17/11 e relido na ronda de 19/11: datas conferem.
+- **YOKAI PARADE – Seres sobrenaturais do Japão** — Coletado no site em 15–17/11 e relido na ronda de 19/11: datas conferem.
+- **Um Atlas de Lembranças** — Coletado no site em 15–17/11 e relido na ronda de 19/11: datas conferem.
+- **Palavras em Cena: O Cinema que Veio dos Livros** — Coletado no site em 15–17/11 e relido na ronda de 19/11: datas conferem.
+- **ECOS – coletiva** — As fontes divergem num ponto: o site da galeria diz “segunda a sexta”; a ArtRio diz “terça a sexta”. Vale o site da galeria. Também divergem no número de obras (vinte no site da galeria, dezenove na ArtRio); vale o site da galeria.
+- **Vivências do Morro: experimentações fotográficas na Pequena África** — Página própria da exposição no site do MAR não encontrada na ronda; link da página da ArtRio. Em 24/12: o PDF não lista os dias em que os museus fecham.
+- **Hugo França & Max Lamb** — Classificação não informada. Endereço do site da FGV Arte (nº 190); a ficha "Infâncias" na base tinha nº 186 (do Arte que Acontece) e vai corrigida neste lote.
+- **Amigo Oculto** — Preço não informado. "Diferentes gerações" completa-se pelo resumo do Arte que Acontece.
+- **Tião na Memória do Rio** — Data de encerramento não informada. Inteira não informada. Link: site do BioParque. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Marina Ryfer: Entre Frequências** — Só a agenda da ArtRio traz a exposição; link da página dela na ArtRio. Início: 16/12 (a abertura foi em 15/12).
+- **LALANGUE, de Helena Trindade** — O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada.
+- **Árvore do Rio, na Lagoa** — Fonte: calendário da Riotur (o Visit Rio confirma a inauguração em 28/11). A fonte não fala de preço; é atração em espaço público, mas não marquei grátis.
+- **A Linha e o Tempo, de Afonso Tostes** — O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada. Descrição da instalação e hora da abertura (12/12, 15h–19h) pela agenda da ArtRio.
+- **Natal do Rio: Árvore da Enseada de Botafogo** — Só a Riotur tem o evento na ronda; a página cita outras datas (12, 13, 19, 20 e 25/12) que podem ser de atrações especiais, sem detalhe no serviço.
+- **Wilton Montenegro: o avesso dos olhos abertos** — Endereço do campus como nas outras fichas da UERJ.
+- **Infâncias** — Correção de 26/11: horário de visitação e endereço (nº 190) tirados do site da FGV Arte, que anuncia a inauguração em 26 e 28/11; o site ainda não tem página própria da mostra, então o link continua o do Arte que Acontece. Fim (02/05/2027) e preço só no Arte que Acontece / não informados. Marquei Infantil pelo tema; a fonte não diz se é voltada a crianças.
+- **Gordon Parks: A América Sou Eu** — A ronda só trouxe a listagem do CCBB Rio, sem a página própria da exposição: link para a página de programação. Sem texto de apresentação: sinopse mínima, só com título, artista e datas. Horário de visitação tirado das outras exposições do CCBB Rio no mesmo arquivo (o mesmo das fichas do CCBB na base); a fonte não dá o horário desta. Preço e classificação não informados (a listagem só diz "ingressos"). Horário de visitação desta mostra não informado na fonte; campo vazio. Horário e gratuidade pelo Rio Show.
+- **Um desastre, três (ou quatro) versões** — A fonte é a galeria de uma das artistas; não dá a data de abertura (usada a data da notícia, 15/12, quando já estava em cartaz). Não achei a página da exposição no site do museu.
+- **Borda, de Mateu Velasco** — Período só na ArtRio (07.NOV a 09.JAN; a mostra aparece também na lista de janeiro de 2027, por isso o fim é 9/1/2027). Horário igual nas duas fontes. O site da galeria não tem página própria da exposição: link da página de exposições. Preço não informado (galerias costumam ser grátis, mas nenhuma fonte diz).
+- **Feitiço e Conspiração: Para Sonhar Outros Planos de Paz** — Nenhuma fonte oficial do espaço na ronda; fatos do Arte que Acontece. Horário de visitação e preço não informados; o nome completo do espaço não aparece na fonte.
+- **Fôlego, das irmãs Gabi e Alice Gelli** — Encerramento pelo Rio Show (as mostras do Paço vão até 28/2). Link: programa de exposições do Paço. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **D. João VI, 200 anos no Real Gabinete** — A fonte não informa preço nem classificação. Horário: o de funcionamento da casa (segunda a sexta, 10h–17h); a página não dá um horário próprio da exposição. Não há página própria da exposição na ronda; o link é a página inicial da casa, onde ela aparece.
+- **Puro torpor de um transe de sol** — Período e link da página da exposição no site da galeria; endereço e descrição das obras do Arte que Acontece. Horário de visitação e preço não informados.
+- **Entre mares, rios e florestas: ofícios quilombolas no Pará e no Maranhão** — Abre no sábado, 19/12, às 14h, no Centro Nacional de Folclore e Cultura Popular. Link: site do CNFCP. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Festas, Sambas e Outros Carnavais** — Exposição de longa duração, sem data de fim (fim vazio, aparece como "Em cartaz"). Início pela matéria do museu sobre as três mostras inauguradas em 8/11. Ingresso grátis com reserva antecipada (Sympla) ou na recepção. Classificação não informada. A página própria da exposição veio cortada na ronda; os fatos saem das páginas de exposições e de programação do museu. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).
+- **Sussurro da Terra, de Esther Bonder** — Fatos da agenda da ArtRio; o site do Museu da República não está na ronda. O texto da ArtRio grafa o título ora "Sussurro da terra", ora "Sussurros da terra"; ficou o do serviço. Classificação não informada.
+- **Pluralidades Insulares: arte latino-americana e caribenha da Coleção do BID** — Nenhuma fonte oficial do MAR na ronda; fatos do portal Arte que Acontece. Horário de visitação e preço não informados pela fonte (o MAR costuma abrir de quinta a terça; conferir). Em 24/12: horário, preço e classificação completados pelo PDF.
+- **Lenora de Barros: Quem é quem** — Só a agenda da ArtRio traz a exposição na ronda; link da página dela na ArtRio. Início = dia da abertura (11/12).
+- **Picasso – A Construção de um Gênio** — Pedido da coordenação editorial (30/11). Link provisório: a notícia do Sesc; trocar pela página do evento (Sesc ou Ingresso.com) quando sair. Exposição nas boas do mês por exceção aberta em 30/11 (período e horário confirmados).
+- **Santídio Pereira: A natureza do Olhar** — O site do Paço Imperial (gov.br/iphan) não traz ainda a página desta exposição; período pela Arte que Acontece, horário e entrada franca pela página oficial do Paço. Classificação não informada.
+- **Rio Carnaval Expo** — Achado pelo AllEvents (que dava fim em 25/12); período, horário e endereço da Riotur, confirmados em parte pela LIESA (F037, só a manchete da estreia). Riotur dá ingressos de R$ 25 (terça a sexta) a R$ 40 (sábado e domingo), meia para carioca; pela regra, preço da Riotur só com confirmação, então ficou sem preço. Não achei na ronda a página própria da exposição (site oficial citado: riocarnavalexpo.com); link é o da Riotur. Fim do ano: a Riotur não diz se abre em 24, 25 e 31/12 e 1º/1. Ano do fim (2027) presumido pela janela. Nenhuma outra ficha da Cidade do Samba na base para copiar o endereço.
+- **Adrianna Eu: Trago um mar de incertezas** — O site da própria galeria não está na ronda: fonte é a agenda da ArtRio. Horário de sábado diverge na ArtRio: a página da exposição diz 11h–14h, a listagem diz 11h–15h; ficou o da página. Fim (21.JAN) sem ano na fonte: 2027. Classificação não informada. Primeira ficha da galeria na base.
+- **Novos ares: Pontal reinventado** — Exposição de longa duração, sem data de início ou fim na fonte (a Sympla só abre reservas por períodos). Entrada gratuita com retirada antecipada pela Sympla ou na bilheteria. Classificação não informada. Recesso do museu de 21/12 a 6/1 (comunicado de 07/12).
+- **Impressões sobre a paisagem** — Horário do Paço pelo Rio Show. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Cidade Batucada** — Só a Riotur traz a mostra na ronda. O fim em 6/1 vem do texto da página da Riotur; a data de abertura não aparece (a Riotur tem 10 páginas do evento, sinal de que já está aberta): pus início hoje. Sem página própria da exposição na ronda. A Riotur não diz o tema além do título. Preço não confirmado fora da Riotur (que diz entrada gratuita).
+- **Renato Bezerra de Mello: Gestos Cotidianos** — A agenda oficial do Sesc na ronda não traz esta exposição; usei os fatos do Arte que Acontece. Sem horário de visitação e sem preço na fonte.
+- **Você já escutou a Terra?** — Nenhuma fonte oficial na ronda deu os fatos; usados os do portal Arte que Acontece. Horário de visitação e preço não informados. A abertura (4/12, 17h) já tem ficha própria.
+- **Guilherme Kid: Quem Me Ensinou Sabia** — O PDF diz que a mostra abriu em 18 de setembro. Link da Secretaria: não achamos página própria do evento na ronda. Em 24/12: o PDF não lista os dias em que os museus fecham.
+- **Ar Livre: Artes Visuais** — A fonte não dá o horário de visitação nem o preço; registrei só a abertura. Numa das listagens o fim aparece como '14 FEV 2026', erro evidente; vale 14/2/2027, como na outra listagem.
+- **Entre mundos: Brasil e Suécia, 200 anos de travessias** — Abre na sexta, 18/12. Link: site da Biblioteca Nacional. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Nos detalhes vivem as histórias** — O site do museu (feed) não trouxe a exposição; fatos e link do Arte que Acontece. Horário de visitação e preço não informados.
+- **Duas geometrias: Marcelo Valls e Zalinda Cartaxo** — Data de abertura não informada. Link: programa de exposições do Paço. Sinopse redigida a partir do texto do Rio Show nas fotos enviadas à coordenação.
+- **Tainan Cabral: Armadilhas no Paraíso** — Nenhuma fonte oficial do MAR na ronda; fatos do Arte que Acontece. Horário e preço não informados por esta fonte. Em 24/12: horário, preço e classificação completados pelo PDF.
+- **Luzes da Guanabara no Palácio Tiradentes** — Só a Riotur tem o evento na ronda; o serviço não diz o horário diário em que as luzes ficam acesas (o acendimento de estreia foi em 2/12, às 18h). "Decoração de luzes" deduzido do nome; a ronda traz só o bloco de serviço. Na rua presumido (fachada).
+- **Cipó** — Data de abertura não informada. Link da Secretaria: não achamos página própria do evento na ronda. Em 24/12: o PDF não lista os dias em que os museus fecham.
+- **Romain Dumesnil: EXORAMA** — Preço não informado. Achada pelo radar do Arte que Acontece; fatos do site da galeria.
+- **Andréa Hygino: Projeto parquinho** — Nenhuma fonte oficial do MAM na ronda; fatos do Arte que Acontece. Horário é o geral do museu, dado pela ArtRio. Preço não informado. Em 24/12: recesso informado no site do MAM.
+- **Fernanda Gomes** — Candidata indicada (12 Nov–30 Jan) era de duas mostras na FDAG Barra Funda, em São Paulo (Sarah Morris e João Maria Gusmão): ficaram de fora. A única mostra listada na Carpintaria é esta, em "Próximas", sem título nem página própria: link para a página de próximas exposições; título = nome da artista. Primeira ficha da Carpintaria na base: endereço e bairro do site da galeria. Preço e classificação não informados. A fonte não traz título nem texto da mostra.
+- **Réveillon com Samba da Constituição** — Das 19h às 3h, segundo a Sympla. Preço da listagem. O Tá Sendo lista 'Réveillon da Mocamba Livre 2027' na mesma casa e hora a partir de R$ 34: deve ser o mesmo evento, com outro lote.
+- **João Gomes** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
+- **Réveillon com o Baile Charme do Guto DJ** — Gratuidade dita no título da página da Sympla; nome da casa pelo Tá Sendo.
+- **Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove** — Hora e lugar da Riotur; datas confirmadas pela matéria do Visit Rio sobre a Festa RARO. Sem preço (a Riotur manda ao link de venda). Classificação não informada.
+- **Abrindo Caminhos: Terreiro de Crioulo no Renascença** — Organizador na Sympla: Renascença Clube. Estilos pelo Tá Sendo. Classificação não informada.
+- **Mapa canta Arlindo Cruz** — Organizador Pc Macabu, o mesmo de outras rodas na Galeria M3 (Av. Brás de Pina, 1772). A fonte não diz quem é o Mapa.
+- **Fruta do Pé pra Oxalá na Batuq** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa. Fim às 23h59, que parece horário padrão da Sympla.
+- **Forró da Praça** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Maykon no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 1, 3 e 10/1 pelo Tá Sendo (3 e 10/1 aparecem lá como grátis).
+- **Festival de Verão do Rio: Festa RARO** — Hora e lugar da Riotur e do Visit Rio, que concordam; escalação do Visit Rio. A venda é pela Q2 Ingressos, que não lemos: sem preço. Classificação não informada.
+- **Francesca Lo Cicero: Um Tom sobre Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Forró da Glória** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Bendita Sexta com Gutto Jr** — Fatos só no Tá Sendo (radar da noite). Preço não informado.
+- **João Martins no Beco do Rato** — Fatos só no Tá Sendo; em bar, a hora pode ser a da abertura da casa.
+- **Fernanda Santanna: Tom Jobim 100 Anos** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Família Moadir** — Hora = show principal, pelo texto da página de venda (a casa abre às 19h). Preço da pista; mesas para 2 a 4 pessoas à parte.
+- **Gávea Samba Clube** — Fatos no Tá Sendo; atrações não informadas.
+- **Feijoada da Família Portelense** — Fatos só no Tá Sendo; hora 10h como está lá (pode ser a abertura). Venda oficial não lida.
+- **Samba & Feijoada com Nando do Cavaco no Rio Scenarium** — Só o Tá Sendo traz o evento na ronda (a venda é da casa, pelo Bileto). Não se sabe se o preço inclui a feijoada. Classificação não informada.
+- **Feijoada com Davi no Bar da Lapa** — Só o Tá Sendo deu os fatos; a fonte não diz se a feijoada está incluída no ingresso.
+- **Feliz no Simples** — Ronda de 16/12/2026: Tá Sendo, radar da noite; não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada. Grátis segundo o Tá Sendo.
+- **Mal de Raiz** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Samba de Arerê: Galocantô e Roda de Santa** — Fatos só no Tá Sendo; gratuidade não confirmada em venda oficial.
+- **Leandro Sapucahy: Que Nem Antigamente** — A listagem da Sympla não informa preço nem classificação. Bairro presumido (a sede do Cacique fica na Rua Uranos, em Olaria).
+- **Samba do Xoxó e Wander Pires no Terraço da Vila** — Fatos só no Tá Sendo; gratuidade não confirmada em venda oficial.
+- **Sambinha da Gigóia: o primeiro do ano** — Atrações pelo Tá Sendo; a Sympla situa o lugar na Barra da Tijuca, o Tá Sendo no Itanhangá. Classificação não informada.
+- **Abram Alas! Mangueira, Mocidade e puxadores do samba** — Só a Sympla tem o evento; o título não diz se são as baterias ou os cantores das escolas. Classificação não informada.
+- **Terreiro de Crioulo convida Paulinho Mocidade** — Venda pela Sympla; também no Tá Sendo (a partir de R$ 23). Classificação não informada.
+- **Renan Oliveira e Landim na Batuq** — Das 16h à meia-noite, segundo a Sympla.
+- **Arruda no Beco do Rato** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Casarão do Firmino convida: Mr Dan** — Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa. A fonte não diz o gênero.
+- **De Boa na Lagoa** — Hora e endereço pelo Tá Sendo (que dizia grátis; a venda cobra). Preço da pista de 2/1; o de 16/1 não foi visto na venda. A produção anuncia também 30/1, sem horário.
+- **Dora e Theo – 2ª temporada** — Dias presumidos (temporada sem os dias): quinta a sábado às 18h, hora do início, e domingo às 17h, hora do fim da temporada; listei até 28/1, fim da janela. Que é o mesmo espetáculo da 1ª temporada no Sesc Copacabana é leitura do título. Preço não informado.
+- **Forró Descalço: primeiro do ano** — Preço = "a partir de" da Sympla (o Tá Sendo dá a partir de R$ 34; vale a venda oficial). Vai das 18h às 22h, segundo a Sympla. Classificação não informada.
+- **Walace Araujo no Bar da Lapa** — Só o Tá Sendo deu os fatos. Em bar, a hora costuma ser a abertura da casa.
+- **Pagode da Garagem com Zé Roberto e Cacique** — Em bar, a hora pode ser a da abertura da casa.
+- **Lamparão: Baile do Glorioso** — Fatos só no Tá Sendo (radar da noite); organizador segundo a fonte: Forró Pass. Classificação não informada.
+- **Psicóloga Segundo Meu Psiquiatra** — A fonte dá o período (2 a 31/1) e 'Horário 19h e 18h', sem dizer os dias. Dias presumidos de quinta a domingo (mais o primeiro dia), 19h, e 18h aos domingos. Preço não informado.
+- **Se Essa Rua Fosse Pop na Praça Tiradentes** — Venda oficial na Sympla; o Tá Sendo diz GRÁTIS (pode haver área livre), vale o preço da Sympla. Gêneros do Tá Sendo. Não marcada como Na rua: as fontes não dizem se é ao ar livre.
+- **Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo** — Hora e lugar da Riotur; datas confirmadas pela matéria do Visit Rio sobre a Festa RARO. Sem preço (a Riotur manda ao link de venda). Classificação não informada.
+- **Patati Patatá Circo Show** — A listagem da Sympla não informa preço nem classificação. A fonte dá só o período da temporada, sem os dias; sessões presumidas de quinta a domingo no horário de início informado (regra da temporada sem os dias), depois de procurar o título na Riotur, na Uhuu, na Bilheteria Digital e no AllEvents sem achar os dias. Organizador: Igor Farias atividades circenses. Circo (Teatro); Infantil presumido pelo nome Patati Patatá no título, sem classificação na fonte. Tiradas as datas presumidas de 24, 25 e 31/12 e 1/1 (feriados e vésperas). Sessões de 14h30 e 17h em 19 e 20/12 pelo Rio Show (que diz 'até domingo'; a Sympla vende até 10/1). Em 21/12/2026 a venda no Bileto ("Patati Patatá Circo Show - Barra da Tijuca") passou a ir até 31/1: sessões presumidas estendidas de quinta a domingo.
+- **Samba dos Guimarães com Pé de Samba e Nanda Monteiro** — Só a Sympla tem o evento. Classificação não informada.
+- **Deixa Clarear, musical sobre Clara Nunes** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
+- **Samba, Cerveja e Pagode com Pedrin** — Fatos só no Tá Sendo (radar da noite). Preço não informado.
+- **Um Belo Sábado: Sua Amiga Gosta** — Fatos só no Tá Sendo (radar da noite). Entendemos "Sua Amiga Gosta" como o nome da atração. Classificação não informada.
+- **Kay Lyra: 100 Anos de Tom Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Forró de Roda no Baixo Copa Pub** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Mario Vitor e banda interpretam Paul McCartney** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Rosário Nicolaci e Georgiana de Moraes: Eu Não Existo Sem Você** — O organizador na Sympla é o próprio Vinícius Show Bar. Classificação não informada.
+- **Ithamara Koorax: Homenagem a Tom Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **SIBC de Sábado na Fundição** — Hora e preço só no Tá Sendo (antes ele dava grátis); o site da Fundição não dá hora nem preço. Venda oficial não lida.
+- **Baile do Branco: primeiro Baile Charme do ano no Viaduto de Madureira** — Hora = início informado pela venda (em bares, costuma ser a abertura da casa). Preço = "a partir de" da Sympla (o Tá Sendo dá a partir de R$ 24). "Ir de branco" deduzido do nome do baile. Classificação não informada.
+- **Andrezão do Cacique** — Hora = show principal, pelo texto da página de venda (a casa abre às 19h30). Preço da pista.
+- **1º Grito de Carnaval da Mangueira** — Venda oficial na Sympla, organizador Mangueira. Gêneros do Tá Sendo; atrações não informadas.
+- **Cazuá do Nó com Grupo Nó na Madeira** — Fatos só no Tá Sendo.
+- **Então Tah! – Roda de Samba LGBTQIAPN+** — A listagem da Sympla não informa preço nem classificação, e a página do evento não pôde ser lida nesta rodada (acesso bloqueado). A fonte não dá o nome do espaço, só o endereço. Em 3/1, o Tá Sendo dá entrada grátis, no Sambola Hall.
+- **Roda de Samba do Bom Gosto no Renascença** — O Tá Sendo dá 14h; vale a Sympla (15h). Classificação não informada.
+- **Nosso Pagode no Terraço da Vila** — A Sympla não dá preço na listagem; o Tá Sendo diz grátis. Hora pode ser a abertura.
+- **Renan Oliveira no Quintal** — Das 16h à 1h, segundo a Sympla.
+- **Samba das Rosalinas na Batuq** — Nova data (3/1/2027, 16h) em outra página da Sympla; link trocado para ela. Preço da listagem da sessão de 3/1. Classificação não informada.
+- **Feyjão no Horto** — 27/12 pela Sympla; 3/1 pelo Tá Sendo (mesmo organizador e endereço), com o mesmo preço. Nome do lugar pelo Tá Sendo. Classificação não informada.
+- **Festival de Verão do Rio: Sound of Sunset, com Mochakk** — Hora e lugar da Riotur; datas confirmadas pela matéria do Visit Rio sobre a Festa RARO. Sem preço (a Riotur manda ao link de venda). Classificação não informada.
+- **Arlindinho canta Arlindo** — Ronda de 16/12/2026: Tá Sendo, radar da noite; não achamos venda oficial na ronda. Endereço e organizador da página do evento no Tá Sendo. Classificação não informada.
+- **Nada pra Fazer: Vou Pro Sereno e Jarbinha** — Hora = início informado pela venda (em bares, costuma ser a abertura da casa). Preço = "a partir de" da Sympla; o Tá Sendo marca grátis, mas vale a venda oficial. Classificação não informada.
+- **Domingueira de Improviso com Grupo Contagiou** — Fatos só no Tá Sendo (radar da noite). Preço não informado.
+- **Sambinha do Bosque** — Uma página de venda por domingo; o link é o de 27/12. A fonte não diz quem toca. Ronda de 25/12: nova data, 31/1, com página própria.
+- **Sambay de janeiro** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Atrações não informadas.
+- **Gonzaguinha: O Eterno Aprendiz** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Elenco e formato (show ou musical) não informados.
+- **Yumi Park: Coisas do Brasil** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.
+- **Resenha Pagode e Chinelo** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Samba do Trabalhador com Moacyr Luz** — 4/1 pela Sympla; 11/1 pelo Tá Sendo, mesmo organizador e preço. Uma página de venda por data.
+- **Forró no Hops Rio** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 21/12 corrigida para 19h, como no Tá Sendo.
+- **Sambogira na Casa Savana com Tião Casemiro** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada.
+- **Yuri Marçal: Macumbeiro (Teatro Rival)** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (4 a 11/1, 19h30). O primeiro e o último dia são segundas-feiras; listadas só essas duas datas, presumidas, e nenhuma outra fonte da ronda dá os dias. "Humorista" vem das outras fichas do espetáculo na base.
+- **Carioquinha: Lu Oliveira e Juliano Moreira** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. "Meia carioca" conforme a fonte.
+- **Augusto Martins no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; 1º show com Paulo Ney às 19h). Mesas com preço R$ 0 na página: ficou só a pista. Classificação: 18 anos, menores com os pais; deixada em branco, como nas fichas anteriores da casa.
+- **Leandro Freixo Trio: Especial Tom Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Resenha Délcio Luiz** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 30/12 na Sympla (página própria). Sessões de 5 e 19/1 na Sympla (páginas próprias), acrescentadas na ronda de 30/12.
+- **Pagode da Garagem Toda Terça Não Se Esqueça** — Hora = início informado pela venda (em bares, costuma ser a abertura da casa). Preço = "a partir de" da Sympla; o Tá Sendo marca grátis, mas vale a venda oficial. A fonte não diz quem toca. Classificação não informada.
+- **Mar de Choro** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Fabinho Carioca no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Sessão de 29/12 na Sympla (página própria). Datas de 5 e 12/1 pelo Tá Sendo, que as dá como grátis.
+- **O Xaxadinho no Severyna** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Hora de 22/12 corrigida para 19h30, como na agenda.
+- **Carioquinha: Flávia Dantas e Bernardo Dantas** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. "Meia carioca" conforme a fonte.
+- **Fernando Jovem com Samba Trombonado** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; 1º show com Mar Cesar às 19h). Classificação deixada em branco, como nas fichas anteriores da casa.
+- **Marcos Ariel: Centenário de Antônio Carlos Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Revelação no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Datas de 30/12, 6 e 13/1 pela Sympla e pelo Tá Sendo.
+- **Aurora – O Despertar da Mulher Exausta** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período (6/1, 19h, a 31/1, 17h); dias presumidos: o primeiro dia e de quinta a domingo, 19h, e 17h aos domingos. Gênero não informado; Teatro presumido pelo espaço. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Andréia Pedroso: Cheia de Bossa – Jobinianas** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.
+- **Dominic Miller in Concert, com participação de Ritchie** — Local pelo Tá Sendo (a ronda não leu o local no Bileto).
+- **Ondina, sobre o mar e outras bossas** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Teatro municipal (órgão público). Artistas não informados.
+- **Abba Alive** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. É tributo, sem ligação com o grupo. Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa.
+- **Gabriel da Mocidade no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; abertura das 19h às 20h30). Mesas à parte, sem preço na fonte.
+- **Dilma Oliveira: Homenagem a Tom Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Unidos da Tijuca: festa de 95 anos** — O Tá Sendo dava grátis; a Sympla cobra a partir de R$ 110. Atrações não informadas.
+- **Arrasta-pé Latino com Candombaile** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada.
+- **A Partilha** — Preço não informado na linha da Ingresso.com.
+- **Fundo de Quintal no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem. Data de 7/1 pelo Tá Sendo. Data de 14/1 pelo Tá Sendo (ronda de 25/12).
+- **Tebas Iguaçu** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Organizador: órgão público. A fonte só dá o título; tratei como espetáculo teatral pelo espaço. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.
+- **Quintas Autorais: Diogo Mirandela apresenta Animal Político** — Local pelo Tá Sendo; organizador: Município do Rio (Centro de Referência da Música Carioca).
+- **Estratagemas Desesperados** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (7/1, 20h, a 28/2, 19h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 20h e domingo às 19h, até 31/1 (fim da janela).
+- **Adulto** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A última sessão aparece às 19h ; pus os domingos às 19h. A listagem da Sympla não informa preço nem classificação. Organizador: órgão público. A fonte só dá o título. Endereço e bairro repetidos das outras fichas do mesmo espaço na base.
+- **Theresa da Costa: Elton por mim** — O repertório de Elton John foi deduzido do título do show.
+- **Beatles Love** — Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada. Repertório dos Beatles deduzido do título.
+- **Andréa Montezuma** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.
+- **Yumi Park: Alma de Artista** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada.
+- **Encontrin das Quintas** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Ronda de 25/12: datas de 7 e 14/1 pelo Tá Sendo; para 7/1 o preço não é informado.
+- **Helena Beltrão em Ella Fitzgerald canta Tom Jobim** — Fatos no Tá Sendo; venda oficial não lida.
+- **Samba Carioca no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30; abertura das 19h às 20h30). Mesas à parte, sem preço na fonte.
+- **Pedra do Sal no Mirante do Arvrão** — Fatos só no Tá Sendo; preço não informado.
+- **Samba: Varanda de Vó** — Gênero pelo Tá Sendo.
+- **Velha Guarda Apresenta: 70 anos da Velha Guarda Musical da Mangueira** — Uma página da Sympla para cada data (a de 12/2 é https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643723). Preço não informado; hora pode ser a abertura.
+- **Velha Guarda Musical da Mangueira: 70 anos** — A listagem da Sympla não informa preço nem classificação. Organizador: o próprio Circo Crescer e Viver. Três datas, cada uma com página própria; link da primeira. Correção de 14/12: o site do Circo traz uma quarta data, 12/2/2027, às 18h.
+- **Confissões de Adolescente – o musical** — Nova temporada de verão (8 a 24/1/2027), com os dias e horas dados pelo site do teatro e pela Ingresso.com. A fonte não informa o preço. A temporada anterior (outubro a novembro) já passou.
+- **Edmilson dos Teclados in Concert** — Local e gênero pelo Tá Sendo.
+- **Bernini no Bar da Lapa** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 8/1 pelo Tá Sendo.
+- **Heitor Luz & os Bastardos de João: 15 anos na Audio Rebel** — Fatos no Tá Sendo; gênero não informado.
+- **Eles Não Usam Black Tie** — A listagem da Sympla não informa preço nem classificação. Organizador: Hassis Produções Artísticas. Dias e horários conferidos em 25/11/2026 (página do evento na Sympla, lida em 25/11/2026).
+- **Elymar Santos: Estrela Luminosa** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
+- **A Gente Mira no Amor e Acerta na Solidão** — Período e texto do site do teatro; dias e horas da Riotur. Sessões até 24/1 (fim da janela de 60 dias); a temporada vai até 31/1. Sem preço nem classificação na ronda; o site não tem página própria do evento (link para a página inicial).
+- **Baixa Sociedade** — A Uhuu só dá a primeira (8/1, 20h) e a última apresentação (31/1, 19h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 20h (hora da estreia) e domingo às 19h (hora da última). O menor preço pode ser meia-entrada.
+- **Como Sobreviver a uma Comédia Romântica** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A última sessão aparece às 18h ; pus os domingos às 18h. A listagem da Sympla não informa preço nem classificação. Número do endereço e bairro não informados: pus Santa Teresa pela rua.
+- **Inimigos do Rei** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Bailão da Mart'nália** — Fatos no Tá Sendo; hora pode ser a abertura dos portões. Venda oficial não lida.
+- **Berlin Kabarett, da Companhia Ensaio Aberto** — Uma página da Sympla por sessão; o link é o da primeira sessão ainda à venda (6/12). As de 4, 5 e 12/12 aparecem como ESGOTADO. . , o preço nem a classificação. Preço/classificação completados pelo Rio Show de 17/12. Sessão de 31/1 pela Sympla. Número do endereço pela Sympla.
+- **Rodrigo de Jesus Trio: Tributo a Tom Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Altay Veloso: Raízes de Resistência** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Uma Vida de Amizade** — A fonte dá o período (8/1 a 28/2) e "Horário 21h e 20h", sem dizer os dias. Dias presumidos de quinta a domingo, 21h, e 20h aos domingos, até o fim da janela de 60 dias (estendida em 21/12/2026). Preço não informado.
+- **Júlia Borges: Elis Encontra Tom** — O organizador na Sympla é o próprio Vinícius Show Bar. Classificação não informada.
+- **Ensaio geral do Bangalafumenga** — Hora e preço pelo Tá Sendo (o site da Fundição não dá a hora). Venda oficial não lida.
+- **Enzo Belmonte no Carioca da Gema** — Ronda de 25/12/2026: a venda oficial da casa (Zig) entrou na ronda e substitui o Tá Sendo, que dava o show como grátis; vale a Zig. Hora = início do show principal, pelo texto da página de venda (os dados estruturados dão 19h30, início do show de abertura; a casa abre às 18h30). Preço da pista; mesas sem preço na página.
+- **Especial Bon Jovi com a banda Bom Jovi All Access** — A listagem da Sympla não dá preço.
+- **Contação de histórias: Poema e movimento** — Só 9/1 tem data confirmada; a página repete datas antigas ('12, 19 e 26.07').
+- **Feijuca com Samba: Grupo Arruda** — Fatos no Tá Sendo; organização Jo&Joe Rio. Venda oficial não lida.
+- **Pandeirodê: Cris Barulins** — Classificação "não recomendado para menores de 10 anos", como está na fonte. Preço não informado.
+- **Musical Etc e Tal...** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação.
+- **Samba da Volta no Cacique de Ramos** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço; local como nas outras fichas da casa.
+- **Canela de Velho: o primeiro samba do ano** — Só a Sympla tem o evento. Classificação não informada.
+- **Ateliês de arte de férias: aquarela, cor, nanquim e desenho** — Programação de férias da equipe de Educação. A página lista o ateliê de cor em '17 e 18.01', mas o calendário diz 16 e 17; ficou o calendário (sábados e domingos). Gratuidade pela página geral das atividades de fim de semana.
+- **Fantasy – Uma Viagem Musical** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação.
+- **Baile Charme de Madureira no Parque Madureira** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa. Grátis segundo o Tá Sendo. Não marcado como "na rua": a fonte não diz se é ao ar livre.
+- **Tardes de Sábado: Nicolas de Souza Barros** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Equipamento municipal (órgão público).
+- **Entre Territórios: abertura da exposição** — A listagem não dá preço, artistas nem o período da exposição; só a abertura, das 17h às 23h.
+- **Sambinha de Verão na Base do Samba** — Fatos só no Tá Sendo; atrações não informadas.
+- **Marquinho Sathan no Beco do Rato** — Fatos só no Tá Sendo.
+- **Isabella Marano em Filho da Mãe** — A listagem da Sympla não informa preço nem classificação. Gênero não informado.
+- **Robinho no Bar da Lapa** — Só o Tá Sendo deu os fatos. Em bar, a hora costuma ser a abertura da casa.
+- **Durval e Valcylange – com Cacau Protasio e Rômulo Bellotti** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A listagem dá só a primeira (9/1) e a última (10/1) sessão, ambas às 19h; como são dias seguidos, não há outros dias a presumir.
+- **Quintal da Quintão – Revive** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizadora: Renata Quintão.
+- **Moyseis Marques canta Luiz Carlos da Vila** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Samba dos Guimarães com Samba da Constituição** — Só a Sympla tem o evento. Classificação não informada.
+- **Violeta de Outono** — Fatos no Tá Sendo; hora pode ser a abertura dos portões. Venda oficial não lida.
+- **Tô Só Desabafando – Rafael Portugal** — A listagem da Sympla não informa preço nem classificação. A Sympla dá o período de 9/1, 20h30, a 10/1, 19h30; presumida uma sessão em cada dia, nessas horas.
+- **Eliane Faria: Clara, Canto de um Sabiá** — A faixa do Bileto mistura meia e inteira. O título sugere homenagem a Clara Nunes, mas a fonte não diz.
+- **Josephine Baker – A Vênus Negra** — A listagem da Sympla não informa preço nem classificação. A Sympla só dá o período (9/1, 21h, a 31/1, 20h); nenhuma outra fonte da ronda dá os dias. Dias presumidos de quinta a domingo: quinta a sábado às 21h e domingo às 20h.
+- **Zé Renato e Conexão Rio: NewTom** — A listagem da Sympla não informa preço nem classificação.
+- **Bloco do Silva** — Hora e preço pelo Tá Sendo (o site da Fundição não dá a hora).
+- **Baile Charme do Viaduto de Madureira** — Fatos só no Tá Sendo, que diz grátis; preço deixado em branco porque a última edição, de 26/12, era vendida na Sympla (a partir de R$ 44).
+- **Noites de Verão: Ferrugem e Farias** — Fatos só no Tá Sendo; venda oficial não lida.
+- **Flavia Saolli no Carioca da Gema** — Hora = início do show principal, pelo texto da página de venda (a casa abre às 18h30). Preço da pista; mesas sem preço na página. Ficha separada da de 30/12, que tem outro preço.
+- **Céu na Terra: ensaio aberto na Fundição Progresso** — Fonte de imprensa, sem link de venda; os ensaios de dezembro já passaram. Conferir na Fundição Progresso quando a venda aparecer na ronda.
+- **Clássicos Domingos: Il Sogno, tributo a Andrea Bocelli** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Equipamento municipal (órgão público). Intérpretes não informados.
+- **Banda Beco do Rato** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Mega Então Tah! Samba & Piscina** — Fatos só no Tá Sendo; o Então Tah! se apresenta como roda de samba LGBTQIAPN+ em outra edição.
+- **Feijoada do Rival com Ito Melodia** — Venda pelo Bileto; o Tá Sendo confirma dia, hora e preço. Sem classificação.
+- **Prainha com Ferrugem** — Só a Riotur dá os fatos na ronda. Hora = abertura dos portões. A Riotur diz 'a partir de R$95', mas o protocolo pede confirmação do preço da Riotur: deixei sem preço. Classificação não informada.
+- **Parayba Rock Fest: Independente Até o Fim** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada. Organizador: Município do Rio (Areninha Hermeto Pascoal), órgão público. Bandas não informadas; 'rock' vem do nome do festival.
+- **CarnaJoe: Bloco Dinos A/C e Bloco Turbilhão** — Ronda de 25/12/2026. A listagem da Sympla não informa preço nem classificação. Endereço igual ao das outras fichas do Jo&Joe.
+- **Pagode do Coruja com Suel** — Fatos só no Tá Sendo (radar da noite); venda oficial não lida nesta rodada.
+- **Roda de samba com 5 Banjos e Grupo Origem** — Preço não informado na listagem; o título fala em chope de graça. A Sympla dá o bairro como Estácio; usado o da casa na base.
+- **O Incrível Mago das Megabolhas** — A faixa de preço da Uhuu pode começar na meia-entrada; a inteira não está separada na ronda. Não é permitida a entrada após o início.
+- **Guto Pinaud: O Novo Pop Blues Brasileiro** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Samba d'Jorge, de Jorge Barbosa** — A fonte não informa preço nem classificação; o endereço da casa vem do bloco da noite de 15/12 na mesma página. Em 11/1, a hora é a de abertura da casa (venda na Zig: ingresso de pista R$ 35).
+- **Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados** — Horário é o da abertura da casa. Venda pela Eventim, sem link no texto da fonte. Há ensaios também em 18 e 25/1, ainda sem horário: ficam em pendentes.
+- **O Formigueiro** — A listagem da Sympla não informa preço nem classificação. Organizador: Sesi RJ. A fonte dá só o período (11/1 a 2/2, 19h); o período começa numa segunda e acaba numa terça, então as sessões podem ser no começo da semana. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Nany (En)canta** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A página fala em apresentações mensais; a fonte dá 11/1 e 15/2 (esta fora da janela de 60 dias). Endereço do teatro (Shopping Cidade Copacabana) não vem da listagem; é o mesmo de sempre da casa. Sessão de 15/2 na Uhuu.
+- **Leandro Freixo Trio: 100 Tons de Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Pedro Alvorada** — A hora é a de abertura da casa (18h30); a Zig diz: 1º show Mar Cesar 19h, show principal às 21h.
+- **Ateliês de arte: Palavra** — Temas: Garrancho (13/1), Rasura (20/1) e Palavra-construção (a página data este último de '27.10', erro evidente para 27/1). A casa só anuncia gratuidade aos sábados, domingos e feriados (20/1 é feriado); para 13 e 27/1 a fonte não diz.
+- **Gafieira Rio Antigo no Rio Scenarium** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Em casa noturna, a hora pode ser a abertura.
+- **Karamazovianas** — Sessões de quarta a domingo, de 13/1 a 5/2, mais a extra de 25/1. Tiramos 6 e 7/2 porque a fonte avisa que não há apresentações na semana do Carnaval (que começa em 6/2). A fonte cita Libras em 12/2, fora do período: provável erro da casa. Sala: Teatro II. Data final a reconferir: a menção a 12/2 sugere que a temporada pode seguir depois do Carnaval.
+- **Samba do Surubar** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Data de 13/1 pelo Tá Sendo.
+- **Rhana Abreu: Novos Tempos, tributo a Cássia Eller** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira. Teatro municipal (órgão público).
+- **Suzy Brasil em Massagem Tântrica** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
+- **Leo Amuedo e Bebê Kramer: Uno a Um** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Pagode do Meio na Caza Lagoa** — Só o Tá Sendo deu os fatos.
+- **CasaBloco 2027: Samba Pra Ti, com Moacyr Luz e Samba do Trabalhador, Diogo Nogueira e Baile do Cacique de Ramos** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
+- **Sambinha do Mirante do Arvrão** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada. Ronda de 25/12: nova data, 14/1, pelo Tá Sendo, sem preço informado para ela (o preço da ficha é o de 20/12).
+- **Gravação audiovisual de Dinho Luz na Batuq** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem. Convidados pela linha do Tá Sendo (atrações).
+- **Quintas Nossas no Quintal do Fala Meu Povo** — Gênero (samba) segundo o Tá Sendo.
+- **A História do Fogo** — Temporada até 14/3; listadas as sessões de quinta a domingo até o fim da janela de 60 dias (28/2). 13/1 é quarta, então a primeira sessão é 14/1. A página não fala do Carnaval; mantidas as sessões de 6 e 7/2. Sala: Teatro I.
+- **Quintas Autorais: Luxuosa Decoração Opcional ao vivo** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa. Organizador: órgão público (Município do Rio). A venda no Bileto ainda não apareceu na ronda; a fonte não diz quem é o artista.
+- **Arrasta-pé Latino com Banda Tocaia** — Fatos só no Tá Sendo.
+- **Bailão de Dois** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa.
+- **Hellripper no Rio de Janeiro** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa.
+- **Dois Papas** — A Bilheteria Digital tem uma página por sessão; o link é o da estreia. Duração: 110 minutos.
+- **Veteranos do Riddim na Audio Rebel** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa.
+- **Julia Vargas: Affair de Verão** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa. Bairro igual ao das outras fichas do Dolores Club (Centro).
+- **Tributo a Tim Maia, com André Marçal** — A listagem da Sympla não informa preço nem classificação. Venda pelo próprio Teatro Rival.
+- **Feliz Ano Velho – O Musical** — Dias pela Ingresso.com. A temporada vai até 28/2/2027; listei as sessões até 31/1, fim da janela de 60 dias do site, e as seguintes entram com o avanço da janela. Sessões das 16h30 aos sábados a partir de 23/1. Preço não informado. Corrigido em 03/12: a fonte atual só tem quinta em 14/1; saíram as quintas 21 e 28/1.
+- **Thebar e a Metamorphose** — Ronda de 25/12/2026. Faixa de preço do Bileto, que mistura meia e inteira. Estilos pelas etiquetas do Tá Sendo. Classificação não informada.
+- **Victor Biglione: show em homenagem a Milton Nascimento** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa.
+- **Sérgio Rocha Blues Band e Nobody's Perfect** — Ronda de 25/12/2026: Tá Sendo, radar da noite. Endereço, organizador e atrações da linha do Tá Sendo; estilos pelas etiquetas do site. Classificação não informada; a hora pode ser a abertura da casa.
+- **Percy Jackson – O Ladrão de Raios: O Musical** — Temporada de 14/1 a 14/2 sem os dias: sessões presumidas de quinta a domingo (aviso de dias). A Sympla dá 20h na estreia (quinta) e 19h30 na última sessão (domingo); por isso pus 20h de quinta a sábado e 19h30 aos domingos, também presumido. Não há outra fonte na ronda com os dias. O site só dá o preço inicial.
+- **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
+- **Miraculous – O Show Oficial da Ladybug** — Período pelo site do teatro; dias e horários pela Riotur (sextas às 16h; sábados e domingos às 11h e 14h), sem dias presumidos. A Riotur dá ingressos de R$ 70 (meia) a R$ 200 (inteira), sem confirmação na ronda: ficou sem preço. Classificação não informada. A página do teatro fala em 15 apresentações, o que bate com os dias da Riotur.
+- **CasaBloco 2027: É Festa do Norte ao Nordeste, com Fafá de Belém, Sidney Magal e Alceu Valença** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
+- **System of a Down e Faith No More** — Só a Riotur na ronda; hora 'a partir das 16h' (provável abertura dos portões). Sem preço, sem classificação e sem ordem das bandas. Confirmar na venda oficial.
+- **Charminho de Sexta** — Equipamento municipal; a listagem não informa preço nem classificação. 'Charme' deduzido do título; a fonte não descreve.
+- **Délcio Luiz e convidados no Quintal da Mãe Fátima** — Fatos só no Tá Sendo; nome do lugar tirado do título.
+- **Bem D+ no Bar da Lapa** — Ronda de 16/12/2026 (leitor novo da Sympla). Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem; a inteira e os outros setores estão na página do evento. Classificação não informada na listagem.
+- **Banda Beat Shaver Blues** — Fatos só no Tá Sendo.
+- **Muato – DERÊ: Concerto sobre o Pagode** — Nova sessão em 15/1/2027 na Uhuu (ronda de 25/11). O menor preço da Uhuu pode ser meia-entrada.
+- **João Senise: Jobim 100 anos** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Leo Middea: Notícias de Puglia** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Chico Chico no Circo Voador** — Fatos só no Tá Sendo; a hora costuma ser a abertura dos portões no Circo. Conferir na venda oficial.
+- **Danilo Fiani canta Caetano Veloso** — Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada.
+- **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
+- **Ensaio técnico da Série Ouro: São Clemente, Inocentes de Belford Roxo, Arranco, Vigário Geral e Estácio de Sá** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
+- **Bom Gosto na São Clemente** — Fatos só no Tá Sendo.
+- **DuoDeno: "Em Todos os Toms"** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem.
+- **Gustavo Martins e Claudio Birra cantam Jobim** — A fonte não tem página por show nem texto de apresentação: sinopse só com nome, sala e título do show; link é a página de shows. Endereço do rodapé da página. Classificação não informada. Show do ciclo de janeiro em torno do centenário de Tom Jobim.
+- **Vitinho, Revelação e Davi Quaresma** — Hora = primeiro show previsto (a casa abre às 21h), pela Uhuu. Preço: a Uhuu dá de R$ 10 a R$ 4.000; o menor pode ser meia ou lote promocional, inteira não conferida.
+- **Sábado Musical com Batuca Jardim: especial Carnaval** — Preço não informado.
+- **Sabadou no Alto** — Ronda de 16/12/2026: Tá Sendo, radar da noite e das rodas de rua (decisão da coordenação de 16/12). Endereço, organizador e atrações da página do evento no Tá Sendo; estilos pelas etiquetas do site. Classificação não informada.
+- **Feijuca com Samba: Samba do Xoxó** — A listagem da Sympla não informa preço nem classificação. Organizador: Jo&Joe Rio. Vai até as 21h.
+- **Top 10 da Galinha Pintadinha** — A listagem da Sympla não informa preço nem classificação. A Sympla dá de 16/1, 15h, a 17/1, 15h: presumida uma sessão por dia, às 15h. Infantil pela personagem do título.
+- **Pagodão do Darlan convida Vou pro Sereno** — Equipamento municipal (organizador: Município do Rio de Janeiro, segundo o Tá Sendo).
+- **CasaBloco 2027: Noite dos Tambores, com BaianaSystem, Imperatriz Leopoldinense e Cortejo Afro com Larissa Luz** — Venda on-line indicada pela Riotur, sem o endereço da bilheteria no texto; a programação no MAM (12 a 14/1) não traz horários e ficou de fora.
+- **Mundo Bita: Festa dos Bichos** — A linha marca temporada (15/12 a 17/1), mas o "quando" dá só 16/1 às 15h: redigida essa sessão. Preço não informado na ronda. "Turma de desenho musical" é contexto da redação; a página não diz quais músicas entram no show.
+- **Fabinho no Mirante do Arvrão** — Fatos só no Tá Sendo; preço não informado.
+- **Tardes de Sábado: Trio Samba & Bossa em "Nossa Bossa, Nosso Tom"** — Equipamento municipal. Fatos pelo Tá Sendo; a venda é da Sympla, mas a página não estava na ronda.
+- **An Idiot's Guide to Wine: Uma Comédia sobre Vinho** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessões de fevereiro e março fora da janela. Há degustação de vinho: a idade mínima não aparece no trecho coletado. Em 30/11 a Fever mudou os horários de 16/1 para 16h, 18h30 e 21h.
+- **Ensaio técnico da Série Ouro: Santa Cruz, Jacarezinho, Em Cima da Hora, Botafogo, Porto da Pedra, Império Serrano e Parque Acari** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
+- **Roda de samba do Boteco na Rua** — Fatos só no Tá Sendo; atrações não informadas.
+- **Samba dos Guimarães com Bom Astral** — Fatos só no Tá Sendo.
+- **BK' no Maracanã** — Só a Riotur na ronda. Sem preço e sem classificação. Confirmar na venda oficial.
+- **Marcelo Duque: Sem Filtro** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio). Gênero (humor) presumido; a fonte só dá o título.
+- **Péricles** — O release não dá a classificação etária. Só o menor preço, de meia-entrada solidária.
+- **Paulinho da Viola** — Preço: o menor valor informado; pode haver setores mais caros.
+- **Kwesny em Manual do Carioca** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Raphael Ghanem em A Carne Só Cai no Prato do Vegano** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Festemo of a Down** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem. A fonte não diz quais são as bandas.
+- **Noites de Verão: Nando Reis** — Fatos pelo Tá Sendo; a Riotur citava a data com Uns e Outros, que o Tá Sendo não traz.
+- **Roda de Samba Embalaê: primeira do ano** — A listagem não dá o nome do espaço, só o endereço; o local ficou como o endereço. Classificação não informada.
+- **Hora do Blec** — Preço não informado.
+- **Concertinhos de Eva: Carol Panesi em Alquimista Universal** — A página diz "Domingo, 17 de janeiro de 2026"; 17/1 cai num domingo em 2027, e a série está em "Programação em cartaz": lido como 2027. Ingressos limitados.
+- **The Jazz Room: Marvin Gaye em uma noite de soul** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A página não traz texto; sinopse só pelo título.
+- **Ensaio técnico da Série Ouro: Unidos da Ponte, Bangu, Acadêmicos de Niterói, União da Ilha e Padre Miguel** — Horário de início segundo a Riotur; a ordem das escolas é a da lista oficial.
+- **Dr. Felipe Arthur: Nos Anais da Justiça** — A listagem da Sympla só dá título, dia, hora e lugar; não diz o gênero (provavelmente humor, pelo formato do título), o preço nem a classificação. Teatro presumido. Organizador: órgão público (Município do Rio).
+- **Orquestra Capirando: Alma Carioca de Violas** — Série Música no Museu (30 anos), concertos de verão. Fonte oficial do espaço não lida nesta rodada.
+- **Casarão do Firmino convida: Vitinho** — Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa.
+- **Roda de Samba Embalaê no Manga Bar** — Em bar, a hora pode ser a da abertura da casa.
+- **Pablo** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 22h; o show está previsto para 1h. Preço máximo é de camarote.
+- **Grupo Sons de Madeira: clássicos do choro** — Série Música no Museu (30 anos), concertos de verão. Sala de 155 lugares.
+- **Feijoada do Samba de Caboclo – feriado de São Sebastião** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
+- **Festa de 88 anos da Ala dos Compositores da Mangueira** — A fonte não dá a programação nem a hora de término.
+- **Yan, Fabinho e Nego Damoé** — Hora = abertura da casa e início anunciado (16h); o primeiro show está previsto para 18h. 'A partir de R$ 20' pode ser meia ou setor; inteira não informada. Feriado de 20/1 (São Sebastião) conferido no calendário. Faixa de preço e classificação da listagem da Uhuu.
+- **Palco Âmbar: Gabi Blue** — A fonte não diz o gênero.
+- **Iron Maiden Symphonic – The Beast Experience** — O site do teatro não dá a hora; as 20h vêm da página de venda oficial na Sympla (bileto). O site só dá o preço inicial.
+- **Nilze Carvalho: Nos Combates da Vida** — A listagem da Sympla não informa preço nem classificação.
+- **Viver é Melhor que Sonhar: Uma Celebração a Belchior** — Preço e intérpretes não informados.
+- **Ballet of Lights: A Bela Adormecida** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A página não traz texto; sinopse só pelo título.
+- **Theo Bial: da Bossa ao Samba** — A listagem da Sympla não informa preço nem classificação.
+- **Liz Rosa visita Jobim** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Candlelight: Os clássicos do rock** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
+- **Casarão do Firmino convida: Suel** — Das 18h às 3h, segundo a Sympla; a hora deve ser a abertura da casa.
+- **Paulo e Estêvão** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Dias e horários conferidos em 25/11/2026 (página de ingressos da Sympla (Bileto), lida em 25/11/2026).
+- **Candlelight: Compositores intemporais** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
+- **Batuquebato: bloco show** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Lançamento do livro "Tom Jobim e Newton Mendonça: uma viagem até a Bossa Nova"** — A listagem não dá preço nem o nome do autor.
+- **Alegria – Tribute to Sade** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: Teatro Rival. É tributo, sem ligação com a artista.
+- **Lara Estelita: Coisas da Cabeça** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Andru Donalds** — Abertura da casa uma hora antes; não é permitida a entrada depois do início.
+- **Diego Besou em Upa que Pariu** — A listagem da Sympla não informa preço nem classificação. Organizador: órgão público (Município do Rio).
+- **The Wailers e Pato Banton** — O release não dá a hora do show; 21h é a abertura da casa. Só o menor preço, de meia-entrada solidária. O release dá dois nomes para a turnê ('Exódus 2027 World Tour' e '50 Years of Positive Vibrations'); deixei fora do título.
+- **Orochi, DJ Xande e Bernini** — Hora = abertura da casa (22h); primeiro show previsto para 0h. Faixa de preço inclui camarotes; o menor pode ser meia.
+- **Sábado Musical, com Papa Vento – Como Nasceu a Noite** — Preço não informado na ronda. O site da EcoVilla diz 'Casa EcoVilla Ri Happy'; usamos o endereço das outras fichas da casa.
+- **PagoDjafãs: 1 ano** — A listagem não dá preço; gênero (pagode) deduzido do nome.
+- **Tom Menor** — Preço não informado.
+- **Trilhas Épicas de Game of Thrones e Senhor dos Anéis** — Preço não informado.
+- **A Menina que Não Falava** — Temporada: a Sympla só dá a primeira e a última data; nenhuma outra fonte da ronda traz os dias. Dias presumidos de quinta a domingo, no horário da primeira sessão (regra das temporadas sem os dias). A listagem da Sympla não informa preço nem classificação. Não está claro se é para crianças.
+- **Candlelight: Coldplay & Ed Sheeran** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de fevereiro fora da janela.
+- **Ensaio técnico do Grupo Especial: União de Maricá, Beija-Flor e Paraíso do Tuiuti** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
+- **Orquestra Petrobras Sinfônica com Seu Jorge e Daniel Jobim na praia de Ipanema** — A revista pede para confirmar o horário no site da orquestra (não lido nesta rodada). Ponto exato da praia não informado.
+- **Mais do Mesmo: tributo à Legião Urbana** — A listagem da Sympla não informa preço nem classificação.
+- **Candlelight: Tributo a Phil Collins** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas.
+- **Ricky Vallen – A Voz Mutante** — Preço não informado na listagem.
+- **Baco Exu do Blues** — O release só dá o menor preço, que é de meia-entrada solidária; a inteira não é informada. Venda pela Shotgun.
+- **Baile dos Campeões da Febarj** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem. A fonte não diz o ritmo nem quem toca.
+- **Oswaldo Montenegro – A Dança dos Signos** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; a inteira não é informada na listagem. Acessibilidade não informada. A casa abre às 20h; o show está previsto para 22h. Preço máximo é de camarote.
+- **Vila Anime – Edição Verão 2027** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Organizador: órgão público (Município do Rio).
+- **Lavagem do Rio ao Bonfim** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição.
+- **Dilsinho: Velho Testamento** — A listagem da Sympla não informa preço nem classificação. A fonte não dá o número do endereço nem se há outras atrações no horário.
+- **Ensaios da Anitta 2027** — Só a Riotur traz o evento, sem preço; a data saiu do texto da página por programa (24/1).
+- **CarnaJoe com Bloco Exagerado** — A listagem não dá preço.
+- **10 anos do Projeto Teatro Nômade** — Só a Sympla tem o evento; a listagem não informa preço, classificação nem acessibilidade e não traz descrição. Programação da comemoração não informada; número da rua não informado.
+- **Brincando com Bento e Totó: Especial de Carnaval** — A inteira não aparece separada na fonte. Acesso ao balcão só por escadas, segundo a página.
+- **Candlelight: Vivaldi, As Quatro Estações** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos; 'quarteto de cordas' é o formato da série. Sessão de 24/1 fora da janela.
+- **Ensaio técnico do Grupo Especial: Vila Isabel, Mocidade e Unidos da Tijuca** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
+- **Candlelight: O Melhor da MPB** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Sessão de 24/1 fora da janela.
+- **Diego Besou em Upa que Pariu** — Mesmo espetáculo da ficha 'Diego Besou em Upa que Pariu' da Areninha Jacob do Bandolim (22/1); a listagem desta data não traz o nome do humorista nem o preço. Organizador: órgão público.
+- **Felipe Ferreira: Desfazendo Ideias** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
+- **Bluchanga: um tributo a João Donato** — Intérpretes e preço não informados na listagem.
+- **Diogo Almeida: Volta às Aulas** — A inteira não aparece separada na fonte. Acessibilidade não informada.
+- **Tom Jobim: uma biografia orquestrada** — A listagem só dá o título; intérpretes e preço não informados.
+- **Flávio Andrade: Sobrevivendo à Própria Família** — Preço e gênero não informados na listagem.
+- **Gongada Drag – Gongada de Honra a Natty Hills** — Preço não informado na ronda. Acessibilidade como nas outras fichas do teatro.
+- **Almoço de Domingo** — Inteira não conferida (o menor preço pode ser meia).
+- **Alda Leonor, piano** — Série Música no Museu (30 anos), concertos de verão.
+- **Diogo Almeida: Volta às Aulas** — A listagem da Sympla não informa preço nem classificação.
+- **U2 One Love & Orquestra** — Preço não informado. Classificação 'General Audiences' lida como livre.
+- **Carol Delgado: Energia Feminina** — A Uhuu dá só a faixa de preço; o menor valor pode ser meia, por isso sem preço mínimo.
+- **Jhordan Matheus: Passando de Fase (Realengo)** — Equipamento municipal. A fonte não diz o gênero; o mesmo título já passou por outras areninhas.
+- **Camila Cardoso – Antes e Depois do Plantão (Campo Grande)** — Ronda de 25/12/2026. Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = "a partir de" da listagem. Classificação não informada na listagem. Mesmo espetáculo das fichas da Ilha do Governador e de Jacarepaguá.
+- **Brasil Adentro – Viola na mão e pé na estrada** — Preço não informado na listagem. 'Rock rural' vem do nome de um dos grupos.
+- **Flávio Andrade: Como Sobreviver à Própria Família?** — Preço e gênero não informados na listagem.
+- **Creedence Forever** — O menor preço pode ser meia-entrada; a Uhuu não separa a inteira.
+- **Maurício Meirelles – Surto Coletivo (Teatro Clara Nunes)** — A página fala em 'temporada 2027', mas só dá a data de 28/1. Faixa de preço mistura meia e inteira. 'Stand-up' pela ficha anterior do mesmo espetáculo (Teatro Multiplan).
+- **Laila Garin canta Elis e Piaf** — Preço não informado. A página não tem texto; a sinopse fica só no título.
+- **Camila Cardoso – Antes e Depois do Plantão (Ilha do Governador)** — 'Pantão' na fonte é erro de digitação de 'Plantão' (nome do espetáculo em outra ficha da base). 'Humorista' vem da ficha anterior do mesmo espetáculo no Teatro Multiplan. Preço não informado.
+- **Candlelight: Tributo a Michael Jackson** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira (subiu de R$ 48 para R$ 59,85 na ronda de 30/11). Classificação e acessibilidade não informadas. Sessões de 29/1 entram com a janela; as de fevereiro ficam fora.
+- **Candlelight: Peaky Blinders** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação e acessibilidade não informadas.
+- **Canto de Rainha – Homenagem à Dona Ivone Lara** — A fonte só dá o título; não informa os artistas, preço nem classificação. Organizador: órgão público (Município do Rio).
+- **Fátima Guedes: Mulheres que Amam Demais** — Fonte: listagem da Sympla e página do Bileto; sem descrição nem classificação. A faixa de preço mistura meia e inteira.
+- **Pearl Jam by Black Circle** — A listagem da Sympla não informa preço nem classificação. 'Repertório do Pearl Jam' sai do título (show tributo).
+- **Flávio Andradde: Como Sobreviver à Própria Família?** — Página da Uhuu lida no site do Teatro Bangu Shopping. O nome aparece como Flavio Andrade no título e Flávio Andradde no texto; usamos o do texto. 'A partir de' pode ser meia.
+- **Flávio Andrade: Como Sobreviver à Própria Família? (Bangu)** — Uhuu e o site do teatro confirmam 29/1, 20h. O menor preço pode ser meia-entrada; a inteira não é informada. Não é permitida a entrada após o início.
+- **Virada Djavânica: 7ª edição** — Fonte: listagem da Sympla; sem descrição, artistas ou classificação. Equipamento municipal (órgão público).
+- **Candlelight: Tributo a Linkin Park** — Só a Fever tem o evento. O preço é 'a partir de' e pode não ser a inteira. Classificação e acessibilidade não informadas.
+- **Camila Cardoso – Antes e Depois do Plantão (Jacarepaguá)** — 'Antes de depois' na fonte é erro de digitação de 'Antes e Depois' (nome do espetáculo nas outras fichas da base). Preço e classificação não informados.
+- **Fervo da Lud** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada; o maior é de camarote. Hora da ficha é a abertura da casa (22h); o show está previsto para 1h do dia 30.
+- **Teatro para Bebês: Ninho Musical** — A listagem da Sympla não informa preço nem classificação.
+- **Evy Baddie: Evy, Baddie, Vai! Tour** — Só a Uhuu tem o evento. O menor preço pode ser meia-entrada.
+- **Rush no Estádio Nilton Santos** — Só a Riotur na ronda; hora 'a partir das 16h' (provável abertura dos portões). Sem preço e sem classificação. Confirmar na venda oficial.
+- **Candlelight: O Melhor de Hans Zimmer** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. A fonte não diz a formação dos músicos. Sessões de 30/1 incluídas com o avanço da janela.
+- **Ópera do Sertão** — Venda pelo Bileto (a listagem só traz a sessão das 16h); a segunda sessão, às 19h30, e o programa vêm da Revista CONCERTO. A faixa de preço mistura meia e inteira; sala não definida (a revista cita Grande Sala e Teatro de Câmara).
+- **Ensaio técnico do Grupo Especial: Salgueiro, Imperatriz e Portela** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
+- **Candlelight: Queen & ABBA** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação etária e acessibilidade não informadas. Nova sessão em 30/1/2027.
+- **Tiãozinho da Mocidade convida** — A listagem da Sympla não diz quem são os convidados, o preço nem a classificação. Música presumida. Organizador: órgão público (Município do Rio).
+- **Candlelight: Disney Canções de Amor** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação não informada. Sessões de 28/2 e 28/3 fora da janela de 60 dias.
+- **Candlelight: Tributo a System of a Down** — Concerto-tributo, sem participação da banda. A Fever dá só o preço 'a partir de'.
+- **Noites de Verão: Vanessa da Mata** — Só a Riotur tem o evento na ronda; preço da Riotur ("a partir de R$ 180") não publicado, por falta de confirmação na venda oficial. Classificação não informada. Local escrito como nas outras fichas da série.
+- **Ana Carolina: 25 Anas** — Só a Uhuu tem o evento. Hora do show prevista (23h); a casa abre às 20h. O menor preço pode ser meia-entrada; o maior é de setor especial.
+- **Top 10 da Galinha Pintadinha** — A inteira não aparece separada na fonte.
+- **Candlelight: O Senhor dos Anéis** — Só a Fever tem o evento. O preço é "a partir de" e pode não ser a inteira. Classificação e acessibilidade não informadas. Sessões de 26/2 fora da janela.
+- **Ensaio técnico do Grupo Especial: Lavagem da Sapucaí, Viradouro, Grande Rio e Mangueira** — Horário da ficha é o da abertura da noite (escolas mirins ou Lavagem); o Grupo Especial entra depois, no horário citado na sinopse.
+- **Thais Fraga e Trio Ricardo Mac Cord: os clássicos do carnaval** — Série Música no Museu (30 anos), concertos de verão.
+- **Do outro lado do carnaval: quatro pianos** — Série Música no Museu (30 anos), concertos de verão.
+- **Mulheres de Chico no baile "Noite dos Mascarados"** — A listagem da Sympla não informa preço nem classificação.
+- **O Grande Bailinho: Bloco Maria Clara & JP** — Preço "a partir de"; a inteira não está na página.
+- **Ficções, com Vera Holtz** — Temporada de 11 a 28/2; a Uhuu dá só a primeira e a última sessão. Dias presumidos de quinta a domingo, às 20h30, dentro da janela de 60 dias (11 e 12/2); nenhuma outra fonte da ronda dá os dias. O menor preço pode ser meia.
+- **Baile sinfônico de carnaval: Orquestra Petrobras Sinfônica e Monobloco** — Dia confirmado no site da Fundição (que não dá a hora); hora e programa da Revista CONCERTO. Preço não informado; a página de venda não foi lida.
+- **Bruno Procopio no Fima** — A revista pede para confirmar o horário; preço não informado (venda pela Fever do Theatro Municipal, não lida para esta data). Programa não informado.
+- **Jack Johnson: SURFILMUSIC Tour** — Data pelo site do Qualistage; hora pela Riotur (portões 18h30, abertura 19h45). Preço não informado nas fontes da ronda (venda pela Livepass). Classificação não informada.
+- **Leandro Turano, piano** — Série Música no Museu (30 anos), concertos de verão.
+- **Serial Funkers: Clássicos** — Inteira não conferida.
+- **Prática de Tango** — Equipamento municipal. A fonte não descreve a atividade além do título; faixa de preço mistura meia e inteira.
+- **Escafandristas** — Preço não informado no site; link para a página inicial do teatro (a ronda não trouxe a página própria do show).
+- **Legião Urbana tributo: MF Rock Brothers** — A faixa do Bileto mistura meia e inteira.
+- **Cecilia Guimarães e Ezequiel Peres, pianos** — Série Música no Museu (30 anos), concertos de verão.
+- **Banca do Blues Sessions: Mokambo** — A faixa do Bileto mistura meia e inteira.
+- **Loulu Gilberto** — A faixa do Bileto mistura meia, inteira e setores.
+- **Marcos Gruender: Rocket Man, uma noite para celebrar Elton John** — A Sympla dá só o endereço (Rua Mariz e Barros, 685), o mesmo do La Vinícola em outra listagem.
+- **The Burning Love Band: An Elvis Tribute** — Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada.
+- **Victor Somma: Minimal Dreams** — Fatos do roteiro da Revista CONCERTO; não achamos a página do concerto no site do Centro da Música Carioca. Classificação não informada.
+- **Jovem Guarda 60 anos: o show** — Venda no Bileto (Sympla); a página não traz texto sobre o show. Hora da listagem. Preço = faixa da página do Bileto, que mistura meia e inteira. Classificação não informada. A fonte não diz quem se apresenta.
+- **A Bola Preta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Josephine - Fragmentos De Um Crime** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Victor, Como Hugo** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Bola Preta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cinco Julias** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Pânico Do Expresso Do Oriente - Escape Route** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Quarto 66 E Os Segredos Templários - Escape Route** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Toquinho - Encontros E Um Violão** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Irmãos Segreto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Margem Do Rio** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Última Praia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **As Provadoras De Hitler** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Uivo De Inverno** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Ilha Nua** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Terra Do Meu Pai** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Dias Selvagens** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Hannah E Suas Irmãs** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Fantasma Da Liberdade** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Boas Vidas (1953)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Rei Lear** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Victor, Como Hugo** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Cura** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Ilha Nua** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Mansão Do Inferno** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Margem Do Rio** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Sombra De Uma Dúvida** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Terra Do Meu Pai** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Antes Do Pôr Do Sol** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Ascensor Para O Cadafalso** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Behemoth! Uma Vida Composta Em Peças** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **De Férias De Pijama** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Dias Selvagens** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Ginger Snaps** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Hannah E Suas Irmãs** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Hausu** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jurado Nº 2** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **La Haine** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Lúcio Flávio, O Passageiro Da Agonia** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Metrópolis** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Minotauro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Deserto Vermelho** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Fantasma Da Liberdade** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Homem De Palha** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **O Ser Querido** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Boas Vidas (1953)** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Demônios** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Possessão** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Rei Lear** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Sanjuro** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Southland Tales** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Sobre Lily Chou-Chou** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Victor, Como Hugo** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Videodrome: A Síndrome Do Vídeo** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Bola Preta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Camisas Negras** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Bola Preta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Entrando Numa Grande Fria** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Bola Preta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Cavalo Selvagem Nove** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Feito Pipa** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Bola Preta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Bola Preta** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Covarde** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Eu Sou O Rocky** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Tudo Pode Ser Visto** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Verão Da Lata** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Os Farofeiros 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **A Casa dos Espíritos** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Dama de Ferro** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Difícil Arte de Amar** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Escolha de Sofia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Morte Lhe Cai Bem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A Vida Íntima de um Político** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Adaptação** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Adoráveis Mulheres** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **As Filhas de Marvin** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **As Pontes de Madison** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Caminhos da Floresta** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Deixe-os Falar** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Desventuras em Série** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Entre Dois Amores** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Florence: Quem é Essa Mulher?** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Ironweed** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Julia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Julie & Julia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Kramer vs. Kramer** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Lembranças de Hollywood** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Mamma Mia!** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O Diabo Veste Prada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O Diabo Veste Prada 2** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O Franco Atirador** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O Rio Selvagem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Plenty – O Mundo de uma Mulher** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Ricki and the Flash: De Volta pra Casa** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Sob o Domínio do Mal** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **The Post: A Guerra Secreta** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **2 ou 3 coisas que eu sei dela** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A morte de Maria Malibran** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A princesa de Clèves** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A sua imagem na minha caixa de correio + Lança-Foguete** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **A trilha da lâmina quebrada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Anatomia de uma relação** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Avanti! Amantes à italiana** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Azougue Nazaré + Maracatu, maracatus** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Bandidos em Orgosolo** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Como conquistar as mulheres** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Contos da lua vaga** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Cruzada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Eles vivem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Esconde-esconde + Picumã + Procuro teu auxílio para enterrar um homem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Fogo contra fogo** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Golpe de misericórdia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Inferno no deserto** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Jamary + Cilene e o mar + Procuro teu auxílio para enterrar um homem** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Jurado nº2** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Juventude em marcha** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Maria Vitoria** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Mestras + O mundo de Arlindo** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Moacyr Luz, o embaixador dessa cidade** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Morte em Veneza** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Noli me tangere** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Não amarás** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O ano em que o frevo não foi pra rua** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O carnaval é de Pelé + Memória das águas** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **O mensageiro do diabo** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Os portugueses do Soho – uma história que mudou a geografia** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Os pássaros** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Parintins – Jungle Magic** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Playtime – Tempo de diversão** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Quando a mulher sobe a escada** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Sou carnaval de São Salvador** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Sétimo Céu** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Terra** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Uma mulher livre** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Vida e nada mais (E a vida continua)** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Vive l’amour** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Vozes em mutirão – Uma história do Balanço Ético Global** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.
+- **Wanda** — Ficha montada automaticamente da grade publicada pela própria casa, sem redação de IA (ferramentas/coleta/cinematecas.py). Conferência: o dia da semana escrito pela casa bate com a data.

@@ -1,51 +1,9 @@
 {
- "atualizado_em": "2026-12-30T11:00-03:00",
+ "atualizado_em": "2026-12-31T10:34-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-30",
-   "hora": "17:00",
-   "titulo": "Samba do Velho Preto",
-   "local": "Casa Savana",
-   "bairro": "Centro",
-   "porque": "A samba circle two days before New Year's Eve, at Casa Savana.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-595593c774&dia=2026-12-30"
-  },
-  {
-   "data": "2026-12-30",
-   "hora": "19:30",
-   "titulo": "O Xaxadinho no Severyna",
-   "local": "Severyna",
-   "bairro": "Laranjeiras",
-   "porque": "Forró with free admission in Laranjeiras.",
-   "gratis": true,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-a57e2fbc16&dia=2026-12-30"
-  },
-  {
-   "data": "2026-12-30",
-   "hora": "21:00",
-   "titulo": "Festival de Verão do Rio: Alok – Rave the World",
-   "local": "Museu do Amanhã",
-   "bairro": "Centro",
-   "porque": "Alok opens the Festival de Verão do Rio at Museu do Amanhã.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-f0e8bb5026&dia=2026-12-30"
-  },
   {
    "data": "2026-12-31",
    "hora": "19:00",
@@ -603,6 +561,48 @@
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-d3cd20fe6a&dia=2027-01-12"
+  },
+  {
+   "data": "2027-01-13",
+   "hora": "17:30",
+   "titulo": "O Rio Selvagem",
+   "local": "Centro Cultural Banco do Brasil (CCBB)",
+   "bairro": "Centro",
+   "porque": "Free, in Centro.",
+   "gratis": true,
+   "na_rua": false,
+   "areas": [
+    "Cinema"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=grade-2748d0fc48&dia=2027-01-13"
+  },
+  {
+   "data": "2027-01-13",
+   "hora": "19:00",
+   "titulo": "Revelação no Bar da Lapa",
+   "local": "Bar da Lapa",
+   "bairro": "Lapa",
+   "porque": "In Lapa.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-0b9491a0cf&dia=2027-01-13"
+  },
+  {
+   "data": "2027-01-13",
+   "hora": "20:00",
+   "titulo": "Suzy Brasil em Massagem Tântrica",
+   "local": "Teatro Claro MAIS RJ",
+   "bairro": "Copacabana",
+   "porque": "In Copacabana.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Teatro"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-10fb0dcf98&dia=2027-01-13"
   }
  ]
 }
