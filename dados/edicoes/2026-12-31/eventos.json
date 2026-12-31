@@ -7874,6 +7874,39 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Preço não informado.",
+   "aviso": "",
+   "titulo": "Estação Verão: Cavaco e Voz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alto Vidigal Brasil",
+   "endereco": "Rua Armando Almeida Lima, 2",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Pagode com Cavaco e Voz na Estação Verão do Alto Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/estacao-verao-cavaco-e-voz",
+   "trecho_fonte": "2027-01-09 12:00 | Estação Verão Cavaco e Voz | Alto Vidigal Brasil · Vidigal | Pagode | preço não informado | https://tasendo.com.br/rio-de-janeiro/festas/estacao-verao-cavaco-e-voz | endereço: Rua Armando Almeida Lima, 2 | organizador: ? | atrações: Cavaco e Voz",
+   "id": "f-a59f18a0e6",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "14:00"
     }
    ],
@@ -8054,6 +8087,92 @@
    "trecho_fonte": "2027-01-09 15:00 até 2027-01-09 23:30 | Canela de Velho -  O PRIMEIRO SAMBA DO ANO! | QUINTAL DE BENFICA, Rua Doutor Rodrigues de Santana, 76 Benfica | organizador: CM Produções e Eventos | https://www.sympla.com.br/evento/canela-de-velho-o-primeiro-samba-do-ano/3674964 | a partir de R$ 8,99",
    "id": "f-2c8c93bc83",
    "entrou_em": "2026-12-17"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Temporada de 9 a 31/1 às 15h; a página não diz os dias: sessões presumidas de quinta a domingo (regra de 22/11), conferir no link. Preço não informado; classificação livre pela página. Nada sobre a temporada na Riotur, Uhuu, Bilheteria Digital ou AllEvents desta ronda.",
+   "aviso": "dias",
+   "titulo": "Os 3 Porquinhos",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro das Artes",
+   "endereco": "Rua Marquês de São Vicente, 52 (Shopping da Gávea)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Versão do conto dos três porquinhos em que o lobo, de tanto soprar as casinhas, fica com soluço e encontra a solução com a ajuda de Tata.",
+   "fonte": "Teatro das Artes (site oficial)",
+   "link": "https://teatrodasartes.com.br/eventos/os-3-porquinhos-janeiro-2027/",
+   "trecho_fonte": "Os 3 Porquinhos | início 2027-01-09 [...] | fim 2027-01-31 [...] | Teatro das Artes [...] Sinopse Era uma vez 3 porquinhos, cada um tinha uma casinha diferente. [...] Eles não imaginavam que perto dali vivia um lobo, que vivia assoprando e derrubando as casinhas — até que um dia assoprou tão forte que ficou com soluço. Com a ajuda de Tata, ele encontrou uma solução para o seu problema. || 09 - 31 jan 2027 · Horário · 15h || Teatro das Artes, Shopping da Gávea, 2º Piso - Lj 264 - RJ",
+   "id": "f-3f0348f568",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -11312,6 +11431,43 @@
     {
      "data": "2027-01-15",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 60",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. O Tá Sendo não dá o nome da casa, só o endereço.",
+   "aviso": "",
+   "titulo": "Baile Sintonia Fina",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Baile Sintonia Fina (Rua do Catete, 248)",
+   "endereco": "Rua do Catete, 248",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró Sintonia Fina, do Forró do Cantinho, no Catete, em duas noites seguidas.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-sintonia-fina",
+   "trecho_fonte": "2027-01-15 19:00 | Baile Sintonia Fina | Rua do Catete, 248 · Catete | Forró | a partir de R$ 60 | https://tasendo.com.br/rio-de-janeiro/festas/baile-sintonia-fina | endereço: Rua do Catete, 248 | organizador: Forró do Cantinho || 2027-01-16 19:00 | Baile Sintonia Fina | Rua do Catete, 248 · Catete |  | a partir de R$ 60 | https://tasendo.com.br/rio-de-janeiro/festas/baile-sintonia-fina-2027-01-16 | endereço: Rua do Catete, 248 | organizador: Forró do Cantinho",
+   "id": "f-2413336e21",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 22,50 (na Sympla)",
@@ -12794,6 +12950,39 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Arruda no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Arruda no Terraço da Vila, em Vila Isabel, num domingo à tarde, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/arruda-no-terraco-da-vila-2027-01-17",
+   "trecho_fonte": "2027-01-17 16:00 | Arruda no Terraço da Vila | Terraço da Vila · Vila Isabel |  | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/arruda-no-terraco-da-vila-2027-01-17 | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila",
+   "id": "f-aa528ae621",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "R$ 40 (inteira) e R$ 20 (meia)",
    "preco_min": 20,
    "preco_max": 40,
@@ -12987,6 +13176,39 @@
    "sinopse": "Samba com o grupo Três a Varejo no Carioca da Gema, na Lapa; antes, abertura com Paulo Ney.",
    "trecho_fonte": "- Três a Varejo 18/01/2027 | início 2027-01-18T18:30:00.000-03:00 | BAR CARIOCA DA GEMA | preços: Pista [Individual] Individual sem mesa R$ 35 || Três a Varejo seg., 18 de jan. || * A casa abre as 18:30 .- || * 1o show Paulo Ney 19:00/20:30 - inicio do show principal 21:00 || Classificação etária: 18 anos. Menores entram acompanhados dos pais ou",
    "id": "f-0dedf09800",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Carnotturnia no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Carnotturnia no Terraço da Vila, em Vila Isabel, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/carnotturnia-no-terraco-da-vila",
+   "trecho_fonte": "2027-01-19 17:00 | Carnotturnia no Terraço da Vila | Terraço da Vila · Vila Isabel |  | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/carnotturnia-no-terraco-da-vila | endereço: Rua Barão de São Francisco, 236 | organizador: Terraço da Vila",
+   "id": "f-997d93d981",
    "entrou_em": "2026-12-31"
   },
   {
@@ -13228,6 +13450,72 @@
      "hora": "13:00"
     }
    ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. 20/1 é feriado de São Sebastião no Rio. Preço e link da Sympla (venda oficial), que prevalece sobre o Tá Sendo.",
+   "aviso": "",
+   "titulo": "Samba do Mestre: Feijoada Nota 10, com Samba do Xoxó e Grupo Arruda",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra da Unidos da Tijuca",
+   "endereco": "Av. Francisco Bicalho, 47",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Feijoada com samba e pagode na quadra da Unidos da Tijuca, com Samba do Xoxó e Grupo Arruda.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/samba-do-mestre-feijoada-nota-10/3686824",
+   "trecho_fonte": "2027-01-20 13:00 até 2027-01-20 13:00 | Samba do Mestre - Feijoada Nota 10 | Quadra da Unidos da Tijuca, Avenida Francisco Bicalho, 47 Santo Cristo | organizador: Diogo | https://www.sympla.com.br/evento/samba-do-mestre-feijoada-nota-10/3686824 | a partir de R$ 23,99 || 2027-01-20 13:00 | Samba do Mestre - Feijoada Nota 10 | GRES Unidos da Tijuca · Santo Cristo | Samba, Pagode | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/samba-do-mestre-feijoada-nota-10-2027-01-20 | endereço: Avenida Francisco Bicalho, 47 | organizador: Diogo | atrações: Samba do Xoxó, Grupo Arruda",
+   "id": "f-2ee05c66ca",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 120",
+   "preco_min": 120.0,
+   "preco_max": 120.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Feijoada do Golfe com Belo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Campo Olímpico de Golfe",
+   "endereco": "Avenida General Moisés Castelo Branco Filho, 700",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Feijoada com show de pagode de Belo no Campo Olímpico de Golfe, na Barra.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijoada-do-golfe-belo",
+   "trecho_fonte": "2027-01-20 13:00 | Feijoada do Golfe - Belo | Campo Olímpico de Golfe · Barra da Tijuca | Pagode | a partir de R$ 120 | https://tasendo.com.br/rio-de-janeiro/festas/feijoada-do-golfe-belo | endereço: Avenida General Moisés Castelo Branco Filho, 700 | organizador: ? | atrações: Belo",
+   "id": "f-99cb0dce73",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "13:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -13261,6 +13549,39 @@
      "hora": "14:00"
     }
    ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Subúrbio 360º Madureira, com Tiee",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Viaduto de Madureira",
+   "endereco": "Rua Carvalho de Souza, 211",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode no Viaduto de Madureira, com Tiee entre as atrações.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/suburbio-360-madureira",
+   "trecho_fonte": "2027-01-20 14:00 | Subúrbio 360º Madureira | Viaduto de Madureira · Madureira | Samba, Pagode | a partir de R$ 30 | https://tasendo.com.br/rio-de-janeiro/festas/suburbio-360-madureira | endereço: Rua Carvalho de Souza, 211 | organizador: ? | atrações: Tiee",
+   "id": "f-7e4f001438",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "14:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 23,99 (na Sympla)",
    "preco_min": 23.99,
    "preco_max": 23.99,
@@ -13285,6 +13606,138 @@
    "trecho_fonte": "2027-01-20 14:00 até 2027-01-20 14:00 | Festa de 88 anos da Ala dos Compositores da Mangueira | Vila Olímpica da Mangueira - Espaço Alcione, Rua Santos Mello, 73, Espaço Alcione | organizador: Ala dos Compositores da Mangueira | https://www.sympla.com.br/evento/festa-de-88-anos-da-ala-dos-compositores-da-mangueira/3687679 | a partir de R$ 23,99",
    "id": "f-bc8ee4d1f0",
    "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. O Tá Sendo não dá o número do endereço.",
+   "aviso": "",
+   "titulo": "Mumuzinho: Simples Assim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Clube dos Aliados",
+   "endereco": "Rua Perusia",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Show de samba e pagode de Mumuzinho no Clube dos Aliados, em Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mumuzinho-simples-assim",
+   "trecho_fonte": "2027-01-20 14:00 | Mumuzinho - Simples Assim | Clube dos Aliados · Campo Grande | Samba, Pagode | a partir de R$ 35 | https://tasendo.com.br/rio-de-janeiro/festas/mumuzinho-simples-assim | endereço: Rua Perusia | organizador: ? | atrações: Mumuzinho",
+   "id": "f-e249c0b599",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. 20/1 é feriado de São Sebastião no Rio.",
+   "aviso": "",
+   "titulo": "Imperatriz Leopoldinense: Pagode do Padroeiro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra da Imperatriz Leopoldinense (Luiz Pacheco Drumond)",
+   "endereco": "Rua Professor Lacé, 235",
+   "bairro": "Ramos",
+   "regiao": "Zona Norte",
+   "sinopse": "Pagode do Padroeiro na quadra de ensaios da Imperatriz Leopoldinense, em Ramos.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/imperatriz-leopoldinense-pagode-do-padroeiro",
+   "trecho_fonte": "2027-01-20 15:00 | Imperatriz Leopoldinense - Pagode do Padroeiro | Quadra de Ensaios Luiz Pacheco Drumond · Ramos | Samba, Pagode | a partir de R$ 55 | https://tasendo.com.br/rio-de-janeiro/festas/imperatriz-leopoldinense-pagode-do-padroeiro | endereço: Rua Professor Lacé, 235 | organizador: JFC PRODUTORA LTDA",
+   "id": "f-6a10b84038",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Preço e link da Sympla (venda oficial), que prevalece sobre o Tá Sendo. O Tá Sendo dizia grátis.",
+   "aviso": "",
+   "titulo": "Roda do Convida recebe Vou pro Sereno",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Essência do Samba",
+   "endereco": "Rua Honório, 1258",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "A Roda do Convida recebe o grupo Vou pro Sereno no Essência do Samba, no Cachambi.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/roda-do-convida-essencia-do-samba/3680967",
+   "trecho_fonte": "2027-01-20 15:00 até 2027-01-21 02:00 | Roda do Convida - Essência do Samba | ESSENCIA DO SAMBA, Rua Honório, 1258 Cachambi | organizador: Rafael caus Azevedo | https://www.sympla.com.br/evento/roda-do-convida-essencia-do-samba/3680967 | a partir de R$ 23,99 || 2027-01-20 15:00 | Roda do Convida - Essência do Samba | Essência do Samba · Cachambi | Samba, Pagode | GRÁTIS | https://tasendo.com.br/rio-de-janeiro/festas/roda-do-convida-essencia-do-samba | endereço: Rua Honório, 1258 | organizador: Rafael caus Azevedo | atrações: Vou Pro Sereno",
+   "id": "f-97c61c30a8",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Preço e link da Sympla (venda oficial), que prevalece sobre o Tá Sendo.",
+   "aviso": "",
+   "titulo": "Fruta do Pé no Cacique de Ramos: Pra Oxóssi Dançar",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Cacique de Ramos",
+   "endereco": "Rua Uranos, 1326",
+   "bairro": "Olaria",
+   "regiao": "Zona Norte",
+   "sinopse": "O projeto Fruta do Pé leva seu samba ao Cacique de Ramos, em Olaria, na edição Pra Oxóssi Dançar.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/fruta-do-pe-no-cacique-de-ramos-pra-oxossi-dancar/3691085",
+   "trecho_fonte": "2027-01-20 16:00 até 2027-01-20 16:00 | Fruta do pé no Cacique de Ramos - Pra Oxóssi dançar | R. Uranos, 1326, Rua Uranos, 1326, Cacique de Ramos | organizador: Projeto Fruta do Pé | https://www.sympla.com.br/evento/fruta-do-pe-no-cacique-de-ramos-pra-oxossi-dancar/3691085 | a partir de R$ 23,99 || 2027-01-20 16:00 | Fruta do pé no Cacique de Ramos - Pra Oxóssi dançar | Cacique de Ramos · Olaria | Samba | a partir de R$ 24 | https://tasendo.com.br/rio-de-janeiro/festas/fruta-do-pe-no-cacique-de-ramos-pra-oxossi-dancar | endereço: Rua Uranos, 1326 | organizador: Projeto Fruta do Pé | atrações: Fruta do Pé",
+   "id": "f-075f499a50",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -13384,6 +13837,72 @@
    "trecho_fonte": "2027-01-20 17:00 até 2027-01-20 17:00 | Palco Âmbar Gabi Blue | Beise Arte Bar, Praia de Botafogo, 454 Botafogo | organizador: Beise Arte Bar | https://www.sympla.com.br/evento/palco-ambar-gabi-blue/3689297 | a partir de R$ 23,99",
    "id": "f-09d4444bd6",
    "entrou_em": "2026-12-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada. Preço e link da Sympla (venda oficial), que prevalece sobre o Tá Sendo.",
+   "aviso": "",
+   "titulo": "Suel: De Volta para 2002",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Arena Bangu (Bangu Shopping)",
+   "endereco": "Rua Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Show de pagode de Suel, De Volta para 2002, na Arena Bangu.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/suel-de-volta-para-2002-20jan-qua-feriado-arena-bangu-bangu-shopping/3657258",
+   "trecho_fonte": "2027-01-20 17:00 até 2027-01-20 17:00 | Suel - De volta para 2002 | 20JAN (QUA - Feriado) | Arena Bangu (Bangu Shopping) | Arena Bangu - Estacionamento do Bangu Shopping, Rua Fonseca, 240 Bangu | organizador: Beto Ventura Produções Artísticas | https://www.sympla.com.br/evento/suel-de-volta-para-2002-20jan-qua-feriado-arena-bangu-bangu-shopping/3657258 | a partir de R$ 33,99 || 2027-01-20 17:00 | Suel - De volta para 2002 | 20JAN (QUA - Feriado) | Arena Bangu (Bangu Shopping) | Arena Bangu · Bangu | Pagode | a partir de R$ 32 | https://tasendo.com.br/rio-de-janeiro/festas/suel-de-volta-para-2002-20jan-qua-feriado-arena-bangu-bangu-shopping | endereço: Rua Fonseca, 240 | organizador: Beto Ventura Produções Artísticas | atrações: Suel",
+   "id": "f-3c01673336",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 60",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Fatos do Tá Sendo, radar da noite e das rodas (decisão da coordenação de 16/12). Endereço e organizador da página do evento lá; estilos pelas etiquetas do site. Em bar, a hora pode ser a abertura da casa. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Baile do Farofa Carioca e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Baile do Farofa Carioca e convidados no Circo Voador, na Lapa, com samba, funk, MPB e hip-hop.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-farofa-carioca-e-convidados-no-circo-voador",
+   "trecho_fonte": "2027-01-20 19:00 | Baile do farofa carioca e convidados no circo voador | Circo Voador · Lapa | Samba, Funk, MPB, Hip-hop | a partir de R$ 60 | https://tasendo.com.br/rio-de-janeiro/festas/baile-do-farofa-carioca-e-convidados-no-circo-voador | endereço: Rua dos Arcos, s/n | organizador: ?",
+   "id": "f-4aa335bb3a",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,

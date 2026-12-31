@@ -5,7 +5,7 @@
   "fim": "2027-03-01",
   "titulo": "Programação de hoje até 1 de março de 2027"
  },
- "atualizado_em": "2026-12-31T10:57-03:00",
+ "atualizado_em": "2026-12-31T10:59-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -8292,6 +8292,41 @@
    "sessoes": [
     {
      "data": "2027-01-09",
+     "hora": "12:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Estação Verão: Cavaco e Voz",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Alto Vidigal Brasil",
+   "endereco": "Rua Armando Almeida Lima, 2",
+   "bairro": "Vidigal",
+   "regiao": "Zona Sul",
+   "sinopse": "Pagode com Cavaco e Voz na Estação Verão do Alto Vidigal.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/estacao-verao-cavaco-e-voz",
+   "id": "f-a59f18a0e6",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Pagode with Cavaco e Voz at Alto Vidigal's Estação Verão.",
+   "sinopse_es": "Pagode con Cavaco e Voz en la Estação Verão del Alto Vidigal.",
+   "faixa": "nao_informado",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
      "hora": "14:00"
     }
    ],
@@ -8481,6 +8516,94 @@
    "sinopse_en": "Canela de Velho opens the year with samba at Quintal de Benfica.",
    "sinopse_es": "Canela de Velho abre el año con samba en Quintal de Benfica.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-09",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-28",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-29",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "15:00"
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "",
+   "preco_min": null,
+   "preco_max": null,
+   "gratis": false,
+   "classificacao": "Livre",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "dias",
+   "titulo": "Os 3 Porquinhos",
+   "areas": [
+    "Infantil",
+    "Teatro"
+   ],
+   "tipo": "evento",
+   "local": "Teatro das Artes",
+   "endereco": "Rua Marquês de São Vicente, 52 (Shopping da Gávea)",
+   "bairro": "Gávea",
+   "regiao": "Zona Sul",
+   "sinopse": "Versão do conto dos três porquinhos em que o lobo, de tanto soprar as casinhas, fica com soluço e encontra a solução com a ajuda de Tata.",
+   "fonte": "Teatro das Artes (site oficial)",
+   "link": "https://teatrodasartes.com.br/eventos/os-3-porquinhos-janeiro-2027/",
+   "id": "f-3f0348f568",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "A take on the three little pigs in which the wolf, after blowing down so many houses, gets the hiccups and finds a cure with Tata's help.",
+   "sinopse_es": "Versión del cuento de los tres cerditos en la que el lobo, de tanto soplar las casitas, se queda con hipo y encuentra la solución con la ayuda de Tata.",
+   "faixa": "nao_informado",
    "status": "conferido"
   },
   {
@@ -11900,6 +12023,45 @@
     {
      "data": "2027-01-15",
      "hora": "19:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 60",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile Sintonia Fina",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Baile Sintonia Fina (Rua do Catete, 248)",
+   "endereco": "Rua do Catete, 248",
+   "bairro": "Catete",
+   "regiao": "Zona Sul",
+   "sinopse": "Baile de forró Sintonia Fina, do Forró do Cantinho, no Catete, em duas noites seguidas.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-sintonia-fina",
+   "id": "f-2413336e21",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Sintonia Fina forró dance, by Forró do Cantinho, in Catete, on two nights in a row.",
+   "sinopse_es": "Baile de forró Sintonia Fina, del Forró do Cantinho, en Catete, dos noches seguidas.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-15",
+     "hora": "19:00"
     }
    ],
    "preco_texto": "A partir de R$ 22,50 (na Sympla)",
@@ -13470,6 +13632,41 @@
      "hora": "16:00"
     }
    ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Arruda no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Arruda no Terraço da Vila, em Vila Isabel, num domingo à tarde, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/arruda-no-terraco-da-vila-2027-01-17",
+   "id": "f-aa528ae621",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Arruda at Terraço da Vila, in Vila Isabel, on a Sunday afternoon, free admission.",
+   "sinopse_es": "Arruda en el Terraço da Vila, en Vila Isabel, un domingo por la tarde, con entrada gratuita.",
+   "faixa": "gratis",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "16:00"
+    }
+   ],
    "preco_texto": "R$ 40 (inteira) e R$ 20 (meia)",
    "preco_min": 20,
    "preco_max": 40,
@@ -13675,6 +13872,41 @@
    "sinopse_en": "Samba with the group Três a Varejo at Carioca da Gema, in Lapa; opening set by Paulo Ney.",
    "sinopse_es": "Samba con el grupo Três a Varejo en el Carioca da Gema, en Lapa; antes, apertura con Paulo Ney.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-19",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "Grátis",
+   "preco_min": 0,
+   "preco_max": 0,
+   "gratis": true,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Carnotturnia no Terraço da Vila",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Terraço da Vila",
+   "endereco": "Rua Barão de São Francisco, 236",
+   "bairro": "Vila Isabel",
+   "regiao": "Zona Norte",
+   "sinopse": "Carnotturnia no Terraço da Vila, em Vila Isabel, com entrada grátis.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/carnotturnia-no-terraco-da-vila",
+   "id": "f-997d93d981",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Carnotturnia at Terraço da Vila, in Vila Isabel, free admission.",
+   "sinopse_es": "Carnotturnia en el Terraço da Vila, en Vila Isabel, con entrada gratuita.",
+   "faixa": "gratis",
    "status": "conferido"
   },
   {
@@ -13930,6 +14162,76 @@
      "hora": "13:00"
     }
    ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Samba do Mestre: Feijoada Nota 10, com Samba do Xoxó e Grupo Arruda",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra da Unidos da Tijuca",
+   "endereco": "Av. Francisco Bicalho, 47",
+   "bairro": "Santo Cristo",
+   "regiao": "Centro",
+   "sinopse": "Feijoada com samba e pagode na quadra da Unidos da Tijuca, com Samba do Xoxó e Grupo Arruda.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/samba-do-mestre-feijoada-nota-10/3686824",
+   "id": "f-2ee05c66ca",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Feijoada with samba and pagode at the Unidos da Tijuca samba school hall, with Samba do Xoxó and Grupo Arruda.",
+   "sinopse_es": "Feijoada con samba y pagode en la cancha de la Unidos da Tijuca, con Samba do Xoxó y Grupo Arruda.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "13:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 120",
+   "preco_min": 120.0,
+   "preco_max": 120.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Feijoada do Golfe com Belo",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Campo Olímpico de Golfe",
+   "endereco": "Avenida General Moisés Castelo Branco Filho, 700",
+   "bairro": "Barra da Tijuca",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Feijoada com show de pagode de Belo no Campo Olímpico de Golfe, na Barra.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/feijoada-do-golfe-belo",
+   "id": "f-99cb0dce73",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Feijoada with a pagode show by Belo at the Olympic Golf Course, in Barra.",
+   "sinopse_es": "Feijoada con show de pagode de Belo en el Campo Olímpico de Golf, en Barra.",
+   "faixa": "acima80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "13:00"
+    }
+   ],
    "preco_texto": "",
    "preco_min": null,
    "preco_max": null,
@@ -13965,6 +14267,41 @@
      "hora": "14:00"
     }
    ],
+   "preco_texto": "A partir de R$ 30",
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Subúrbio 360º Madureira, com Tiee",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Viaduto de Madureira",
+   "endereco": "Rua Carvalho de Souza, 211",
+   "bairro": "Madureira",
+   "regiao": "Zona Norte",
+   "sinopse": "Samba e pagode no Viaduto de Madureira, com Tiee entre as atrações.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/suburbio-360-madureira",
+   "id": "f-7e4f001438",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba and pagode under the Madureira overpass, with Tiee among the acts.",
+   "sinopse_es": "Samba y pagode en el Viaduto de Madureira, con Tiee entre las atracciones.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "14:00"
+    }
+   ],
    "preco_texto": "A partir de R$ 23,99 (na Sympla)",
    "preco_min": 23.99,
    "preco_max": 23.99,
@@ -13989,6 +14326,146 @@
    "entrou_em": "2026-12-24",
    "sinopse_en": "Mangueira's Composers' Wing celebrates its 88th anniversary at Espaço Alcione, in the Vila Olímpica da Mangueira, on the São Sebastião holiday.",
    "sinopse_es": "El Ala de Compositores de Mangueira celebra 88 años en el Espaço Alcione, en la Vila Olímpica da Mangueira, en el feriado de San Sebastián.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 35",
+   "preco_min": 35.0,
+   "preco_max": 35.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Mumuzinho: Simples Assim",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Clube dos Aliados",
+   "endereco": "Rua Perusia",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Show de samba e pagode de Mumuzinho no Clube dos Aliados, em Campo Grande.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/mumuzinho-simples-assim",
+   "id": "f-e249c0b599",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Samba and pagode show by Mumuzinho at Clube dos Aliados, in Campo Grande.",
+   "sinopse_es": "Show de samba y pagode de Mumuzinho en el Clube dos Aliados, en Campo Grande.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 55",
+   "preco_min": 55.0,
+   "preco_max": 55.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Imperatriz Leopoldinense: Pagode do Padroeiro",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Quadra da Imperatriz Leopoldinense (Luiz Pacheco Drumond)",
+   "endereco": "Rua Professor Lacé, 235",
+   "bairro": "Ramos",
+   "regiao": "Zona Norte",
+   "sinopse": "Pagode do Padroeiro na quadra de ensaios da Imperatriz Leopoldinense, em Ramos.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/imperatriz-leopoldinense-pagode-do-padroeiro",
+   "id": "f-6a10b84038",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Pagode do Padroeiro at the Imperatriz Leopoldinense rehearsal hall, in Ramos.",
+   "sinopse_es": "Pagode do Padroeiro en la cancha de ensayos de la Imperatriz Leopoldinense, en Ramos.",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "15:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Roda do Convida recebe Vou pro Sereno",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Essência do Samba",
+   "endereco": "Rua Honório, 1258",
+   "bairro": "Cachambi",
+   "regiao": "Zona Norte",
+   "sinopse": "A Roda do Convida recebe o grupo Vou pro Sereno no Essência do Samba, no Cachambi.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/roda-do-convida-essencia-do-samba/3680967",
+   "id": "f-97c61c30a8",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Roda do Convida welcomes the group Vou pro Sereno at Essência do Samba, in Cachambi.",
+   "sinopse_es": "La Roda do Convida recibe al grupo Vou pro Sereno en el Essência do Samba, en Cachambi.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Fruta do Pé no Cacique de Ramos: Pra Oxóssi Dançar",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Cacique de Ramos",
+   "endereco": "Rua Uranos, 1326",
+   "bairro": "Olaria",
+   "regiao": "Zona Norte",
+   "sinopse": "O projeto Fruta do Pé leva seu samba ao Cacique de Ramos, em Olaria, na edição Pra Oxóssi Dançar.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/fruta-do-pe-no-cacique-de-ramos-pra-oxossi-dancar/3691085",
+   "id": "f-075f499a50",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "The Fruta do Pé project takes its samba to Cacique de Ramos, in Olaria, in the Pra Oxóssi Dançar edition.",
+   "sinopse_es": "El proyecto Fruta do Pé lleva su samba al Cacique de Ramos, en Olaria, en la edición Pra Oxóssi Dançar.",
    "faixa": "popular",
    "status": "conferido"
   },
@@ -14095,6 +14572,76 @@
    "sinopse_en": "Gabi Blue performs on the Palco Âmbar at Beise Arte Bar, in Botafogo.",
    "sinopse_es": "Gabi Blue se presenta en el Palco Âmbar del Beise Arte Bar, en Botafogo.",
    "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "17:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Suel: De Volta para 2002",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Arena Bangu (Bangu Shopping)",
+   "endereco": "Rua Fonseca, 240",
+   "bairro": "Bangu",
+   "regiao": "Zona Oeste",
+   "sinopse": "Show de pagode de Suel, De Volta para 2002, na Arena Bangu.",
+   "fonte": "Sympla (extração do Todos os Rios) e Tá Sendo (agenda)",
+   "link": "https://www.sympla.com.br/evento/suel-de-volta-para-2002-20jan-qua-feriado-arena-bangu-bangu-shopping/3657258",
+   "id": "f-3c01673336",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Suel's pagode show De Volta para 2002, at Arena Bangu.",
+   "sinopse_es": "Show de pagode de Suel, De Volta para 2002, en la Arena Bangu.",
+   "faixa": "popular",
+   "status": "conferido"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-20",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 60",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "aviso": "",
+   "titulo": "Baile do Farofa Carioca e convidados",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Circo Voador",
+   "endereco": "Rua dos Arcos, s/nº",
+   "bairro": "Lapa",
+   "regiao": "Centro",
+   "sinopse": "Baile do Farofa Carioca e convidados no Circo Voador, na Lapa, com samba, funk, MPB e hip-hop.",
+   "fonte": "Tá Sendo (agenda)",
+   "link": "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-farofa-carioca-e-convidados-no-circo-voador",
+   "id": "f-4aa335bb3a",
+   "entrou_em": "2026-12-31",
+   "sinopse_en": "Farofa Carioca and guests' party at Circo Voador, in Lapa, with samba, funk, MPB and hip-hop.",
+   "sinopse_es": "Baile de Farofa Carioca e invitados en el Circo Voador, en Lapa, con samba, funk, MPB y hip-hop.",
+   "faixa": "ate80",
    "status": "conferido"
   },
   {
