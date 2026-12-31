@@ -23787,6 +23787,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "16:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 38,50 (na Sympla)",
+   "preco_min": 38.5,
+   "preco_max": 38.5,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Samba da Quinzena: primeiro do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Shopping Metropolitano",
+   "endereco": "Av. Embaixador Abelardo Bueno, 1.300",
+   "bairro": "Barra Olímpica",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Primeira edição do ano do Samba da Quinzena, no Shopping Metropolitano, na Barra Olímpica.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/samba-da-quinzena-09-01-primeiro-sdq-do-ano/3691418",
+   "trecho_fonte": "2027-01-09 16:00 até 2027-01-09 23:30 | SAMBA DA QUINZENA - 09/01 “PRIMEIRO SDQ DO ANO” | Shopping Metropolitano Barra, Avenida Embaixador Abelardo Bueno, 1300 Barra Olímpica | organizador: Vibe Carioca Eventos | https://www.sympla.com.br/evento/samba-da-quinzena-09-01-primeiro-sdq-do-ano/3691418 | a partir de R$ 38,50",
+   "id": "f-60503d8ecf",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-22",
      "hora": "19:00"
     },
@@ -27213,6 +27246,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-09",
+     "hora": "19:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
+   "preco_min": 18.99,
+   "preco_max": 18.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Gigi de Verão: primeiro pagode do ano",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Mocamba Livre",
+   "endereco": "Rua do Livramento, 98",
+   "bairro": "Gamboa",
+   "regiao": "Centro",
+   "sinopse": "Gigi de Verão, primeiro pagode do ano na Mocamba Livre, na Gamboa.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/gigi-de-verao-primeiro-pagode-do-ano/3691885",
+   "trecho_fonte": "2027-01-09 19:00 até 2027-01-10 02:00 | GIGI DE VERÃO - PRIMEIRO PAGODE DO ANO | MOCAMBA LIVRE, Rua do Livramento, 98 | organizador: Giselle Ferreira da Silva | https://www.sympla.com.br/evento/gigi-de-verao-primeiro-pagode-do-ano/3691885 | a partir de R$ 18,99",
+   "id": "f-749463befc",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2026-12-29",
      "hora": "21:00"
     }
@@ -29910,6 +29976,10 @@
     {
      "data": "2027-01-07",
      "hora": "20:00"
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20:00"
     }
    ],
    "preco_texto": "A partir de R$ 28,99 (na Sympla)",
@@ -29919,7 +29989,7 @@
    "classificacao": "",
    "acessibilidade": "",
    "na_rua": false,
-   "nota_redacao": "O repertório de Elton John foi deduzido do título do show.",
+   "nota_redacao": "O repertório de Elton John foi deduzido do título do show. Segunda data (14/1) em outra página da Sympla, mesmo preço.",
    "aviso": "",
    "titulo": "Theresa da Costa: Elton por mim",
    "areas": [
@@ -29930,13 +30000,13 @@
    "endereco": "Rua Mariz e Barros, 685",
    "bairro": "Tijuca",
    "regiao": "Zona Norte",
-   "sinopse": "A cantora Theresa da Costa apresenta o show \"Elton por mim\" no La Vinícola, na Tijuca.",
+   "sinopse": "Theresa da Costa apresenta o show \"Elton por mim\" no La Vinícola, na Tijuca.",
    "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula-copia/3680091",
-   "trecho_fonte": "2027-01-07 20:00 até 2027-01-07 20:00 | Theresa da Costa apresenta o show Elton por mim no Lá Vinícula (Cópia) | La Vinicola, Rua Mariz e Barros, 685 Tijuca / Maracanã | organizador: Butterfly Produções | [...] | a partir de R$ 28,99",
+   "link": "https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula/3680033",
+   "trecho_fonte": "2027-01-07 20:00 até 2027-01-07 20:00 | Theresa da Costa apresenta o show Elton por mim no Lá Vinícula (Cópia) | La Vinicola, Rua Mariz e Barros, 685 Tijuca / Maracanã | organizador: Butterfly Produções | [...] | a partir de R$ 28,99 || 2027-01-14 20:00 até 2027-01-14 20:00 | Theresa da Costa apresenta o show Elton por mim no Lá Vinícula | La Vinicola, Rua Mariz e Barros, 685 Tijuca / Maracanã | organizador: Butterfly Produções | https://www.sympla.com.br/evento/theresa-da-costa-apresenta-o-show-elton-por-mim-no-la-vinicula/3680033 | a partir de R$ 28,99",
    "id": "f-821dbde4db",
    "entrou_em": "2026-12-28",
-   "atualizado_em": "2026-12-28"
+   "atualizado_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -33984,6 +34054,39 @@
    "trecho_fonte": "2026-12-02 12:00 | Duo Entre Papéis | Museu da República (74 lugares) — Rua do Catete, 153 – Catete – Tel. (21) 3470-7692 – https:// museudarepublica.museus.gov.br/ | ingressos: não informado [...] programa segundo a revista: Beatriz Satie - soprano e Bernardo Calvão - piano. Programa: Ernest Chausson – Sèrenade Italienne; Reynaldo Hahn – Fêtes Galantes e L’Heure Exquise; Rentarō Taki – Kōjō no Tsuki (A Lua sobre o Castelo em Ruínas); Haseo Sugiyama – Defune (Partida de um barco); Tomezō Narit",
    "id": "f-950b841600",
    "entrou_em": "2026-11-25"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 33,99 (na Sympla)",
+   "preco_min": 33.99,
+   "preco_max": 33.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Tamborzão Nights: samba, forró e funk",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Tamborzão Nights",
+   "endereco": "Rua da Conceição, 168",
+   "bairro": "Saúde",
+   "regiao": "Centro",
+   "sinopse": "Noite de samba, forró e funk do Tamborzão Nights, organizada pelo Forró de Pife, na Saúde.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/tamborzao-nights-samba-forro-e-funk/3690569",
+   "trecho_fonte": "2027-01-16 20:00 até 2027-01-17 01:00 | Tamborzão NIGHTs - Samba , Forró e Funk | Tamborzão NIGHT’s, Rua da Conceição, 168 Saúde | organizador: Forró de Pife | https://www.sympla.com.br/evento/tamborzao-nights-samba-forro-e-funk/3690569 | a partir de R$ 33,99",
+   "id": "f-9516960664",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
@@ -45827,6 +45930,39 @@
    "cartaz": null,
    "sessoes": [
     {
+     "data": "2027-01-19",
+     "hora": "20:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 23,99 (na Sympla)",
+   "preco_min": 23.99,
+   "preco_max": 23.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada.",
+   "aviso": "",
+   "titulo": "Fruta do Pé no Soulbrado",
+   "areas": [
+    "Música"
+   ],
+   "tipo": "evento",
+   "local": "Soulbrado",
+   "endereco": "Estrada de Jacarepaguá, 6860",
+   "bairro": "Anil",
+   "regiao": "Zona Sudoeste",
+   "sinopse": "Fruta do Pé no Soulbrado, no Anil.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/fruta-do-pe-no-soulbrado/3674043",
+   "trecho_fonte": "2027-01-19 20:00 até 2027-01-20 04:00 | FRUTA DO PÉ no Soulbrado | SOULBRADO, Estrada de Jacarepaguá, 6860, AO LADO DA CAIXA ECONÔMICA FEDERAL, Anil | organizador: MULTIFUN | https://www.sympla.com.br/evento/fruta-do-pe-no-soulbrado/3674043 | a partir de R$ 23,99",
+   "id": "f-d0a03fdf90",
+   "entrou_em": "2026-12-31"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
      "data": "2027-01-27",
      "hora": "12:30"
     }
@@ -52768,6 +52904,40 @@
    "trecho_fonte": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis [...] Classificação Livre Duração 60 minutos [...] sáb, 23 de janeiro de 2027 16h00 O Multiply Strings apresenta um tributo especial às trilhas de Game of Thrones e O Senhor dos Anéis , em versões especialmente arranjadas para quarteto de cordas. Com dois violinos, viola e violoncelo",
    "id": "f-f38b8f0baa",
    "entrou_em": "2026-11-24"
+  },
+  {
+   "cartaz": null,
+   "sessoes": [
+    {
+     "data": "2027-01-17",
+     "hora": "14:00"
+    }
+   ],
+   "preco_texto": "A partir de R$ 13,99 (na Sympla)",
+   "preco_min": 13.99,
+   "preco_max": 13.99,
+   "gratis": false,
+   "classificacao": "",
+   "acessibilidade": "",
+   "na_rua": false,
+   "nota_redacao": "Hora = início informado pela Sympla (em bares, costuma ser a abertura da casa). Preço = \"a partir de\" da listagem; a inteira está na página do evento. Classificação não informada. A listagem não diz quais blocos participam.",
+   "aviso": "",
+   "titulo": "2º Encontro dos Blocos em Campo Grande",
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "tipo": "evento",
+   "local": "Espaço Cultural Laurindo Rosa",
+   "endereco": "Rua Mario Mendes, 437 (cruzamento do Rochinha)",
+   "bairro": "Campo Grande",
+   "regiao": "Zona Oeste",
+   "sinopse": "Segundo Encontro dos Blocos no Espaço Cultural Laurindo Rosa, em Campo Grande.",
+   "fonte": "Sympla (extração do Todos os Rios)",
+   "link": "https://www.sympla.com.br/evento/2o-encontro-dos-blocos/3688731",
+   "trecho_fonte": "2027-01-17 14:00 até 2027-01-17 14:00 | 2º Encontro dos Blocos | Espaço Cultural Laurindo Rosa, Rua Mario Mendes, 437, Cruzamento do Rochinha, Campo Grande | organizador: Helison Carvalho de Oliveira | https://www.sympla.com.br/evento/2o-encontro-dos-blocos/3688731 | a partir de R$ 13,99",
+   "id": "f-f3952f5914",
+   "entrou_em": "2026-12-31"
   },
   {
    "cartaz": null,
