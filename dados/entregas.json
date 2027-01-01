@@ -2,14 +2,6 @@
  "entregas": [
   {
    "data": "2026-11-22",
-   "novas": 3,
-   "corrigidas": 0,
-   "recusadas": [],
-   "removidas": 0,
-   "nota": "22/11 (noite, em conversa): 3 grandes shows para A boa do mês (Paulinho da Viola, Ferrugem, Leo Gandelman)."
-  },
-  {
-   "data": "2026-11-22",
    "novas": 0,
    "corrigidas": 0,
    "recusadas": [],
@@ -966,6 +958,14 @@
    "recusadas": [],
    "removidas": 0,
    "nota": "Revisão dos destaques de 31/12: 7/1 escolhido; 1 a 6/1 e boas do mês mantidos"
+  },
+  {
+   "data": "2027-01-01",
+   "novas": 0,
+   "corrigidas": 0,
+   "recusadas": [],
+   "removidas": 0,
+   "nota": "Redação de 1/1 (nada de novo: a ronda de 31/12 já tinha sido redigida; Shotgun e CidadeCULT sem leitura). Revisão dos destaques: 8/1 escolhido; 2 a 7/1 e boas do mês mantidos"
   }
  ]
 }
