@@ -1,11 +1,11 @@
 {
  "edicao": {
   "id": "2026-12-31",
-  "inicio": "2026-12-31",
-  "fim": "2027-03-01",
-  "titulo": "Programação de hoje até 1 de março de 2027"
+  "inicio": "2027-01-01",
+  "fim": "2027-03-02",
+  "titulo": "Programação de hoje até 2 de março de 2027"
  },
- "atualizado_em": "2026-12-31T11:02-03:00",
+ "atualizado_em": "2027-01-01T11:02-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "documentacao": "https://todososrios.com.br/dados/",
@@ -2188,148 +2188,6 @@
    "entrou_em": "2026-11-26",
    "sinopse_en": "Exhibition by Fernanda Gomes at Carpintaria, the Fortes D'Aloia & Gabriel gallery space in Rio, in Jardim Botânico.",
    "sinopse_es": "Exposición de Fernanda Gomes en Carpintaria, el espacio de la galería Fortes D'Aloia & Gabriel en Río, en Jardim Botânico.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
-   "preco_min": 18.99,
-   "preco_max": 18.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Réveillon com Samba da Constituição",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Mocamba Livre",
-   "endereco": "Rua do Livramento, 98",
-   "bairro": "Gamboa",
-   "regiao": "Centro",
-   "sinopse": "A virada do ano na Mocamba Livre, na Gamboa, com a roda do Samba da Constituição.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/reveillon-com-samba-da-constituicao-mocamba-livre-2027/3676824",
-   "id": "f-f9ce995f28",
-   "entrou_em": "2026-12-24",
-   "sinopse_en": "New Year's Eve at Mocamba Livre, in Gamboa, with the Samba da Constituição circle.",
-   "sinopse_es": "La Nochevieja en Mocamba Livre, en Gamboa, con la rueda del Samba da Constituição.",
-   "faixa": "popular",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "João Gomes",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Brava Arena Jockey",
-   "endereco": "Praça Santos Dumont, 31 (Jockey Club Brasileiro)",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sinopse": "Show de João Gomes na noite de 31 de dezembro na Brava Arena, no Jockey Club.",
-   "fonte": "Riotur (Calendário Oficial)",
-   "link": "https://riotur.rio/evento-calendario/joao-gomes-na-brava-arena-jockey/",
-   "id": "f-7d1099f28a",
-   "entrou_em": "2026-11-26",
-   "sinopse_en": "João Gomes in concert on the night of December 31 at Brava Arena, at the Jockey Club.",
-   "sinopse_es": "Show de João Gomes la noche del 31 de diciembre en la Brava Arena, en el Jockey Club.",
-   "faixa": "nao_informado",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "tipo": "evento",
-   "titulo": "Réveillon com o Baile Charme do Guto DJ",
-   "local": "Elandre Casa de Festas",
-   "endereco": "Rua Alcina, 107",
-   "bairro": "Madureira",
-   "regiao": "Zona Norte",
-   "sinopse": "Baile charme de Réveillon do Guto DJ, em Madureira, com entrada gratuita.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/31-dez-20h-reveillon-baile-charme-do-guto-dj-entrada-gratuita/3686132",
-   "id": "f-af2c20d966",
-   "entrou_em": "2026-12-21",
-   "sinopse_en": "New Year's Eve charm dance party by Guto DJ, in Madureira, with free admission.",
-   "sinopse_es": "Baile charme de Año Nuevo de Guto DJ, en Madureira, con entrada gratuita.",
-   "faixa": "gratis",
-   "status": "conferido"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "aviso": "",
-   "titulo": "Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove",
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "tipo": "evento",
-   "local": "Museu do Amanhã",
-   "endereco": "Praça Mauá, 1",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Festa de Réveillon do Festival de Verão do Rio no Museu do Amanhã, com shows de Pabllo Vittar e Gloria Groove.",
-   "fonte": "Riotur (Calendário Oficial)",
-   "link": "https://riotur.rio/evento-calendario/festival-de-verao-do-rio-apresenta-reveillon-cheers-com-pablo-vittar-e-gloria-groove/",
-   "id": "f-2e3d620019",
-   "entrou_em": "2026-11-26",
-   "sinopse_en": "New Year's Eve party of the Festival de Verão do Rio at Museu do Amanhã, with shows by Pabllo Vittar and Gloria Groove.",
-   "sinopse_es": "Fiesta de Año Nuevo del Festival de Verão do Rio en el Museu do Amanhã, con shows de Pabllo Vittar y Gloria Groove.",
    "faixa": "nao_informado",
    "status": "conferido"
   },
@@ -20342,6 +20200,93 @@
    "status": "conferido"
   },
   {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cineflix Center Shopping Rio de Janeiro (RIO)",
+   "endereco": "Avenida Geremario Dantas 404",
+   "bairro": "Tanque",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090337"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090351"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090364"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090350"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090369"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090344"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090336"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090349"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090327"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090371"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090343"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 45,60 a R$ 57 (preço da plataforma)",
+   "preco_min": 45.6,
+   "preco_max": 57.0,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-31-cine-1664-30652",
+   "faixa": "ate80",
+   "status": "conferido"
+  },
+  {
    "titulo": "Duna - Parte 3",
    "areas": [
     "Cinema"
@@ -20353,15 +20298,30 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88087764"
+     "data": "2027-01-01",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090366"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090330"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090342"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090355"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 (preço da plataforma)",
+   "preco_texto": "R$ 45,60 a R$ 57 (preço da plataforma)",
    "preco_min": 45.6,
-   "preco_max": 45.6,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -20390,25 +20350,175 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
+     "data": "2027-01-01",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090321"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090322"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090329"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090346"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090340"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "21:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090348"
+    },
+    {
+     "data": "2027-01-02",
      "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88087746"
+     "compra": "https://checkout.ingresso.com/?sessionId=88090338"
     },
     {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88087776"
+     "data": "2027-01-02",
+     "hora": "14:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090326"
     },
     {
-     "data": "2026-12-31",
+     "data": "2027-01-02",
      "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88087730"
+     "compra": "https://checkout.ingresso.com/?sessionId=88090334"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090357"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090341"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090354"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090353"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090358"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "21:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090335"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090339"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "14:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090363"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090367"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090361"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090325"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090360"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090368"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090365"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "21:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090356"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090328"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "14:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090359"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090323"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090362"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090324"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090345"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090352"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090370"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "21:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090347"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 a R$ 66,11 (preço da plataforma)",
+   "preco_texto": "R$ 45,60 a R$ 72,95 (preço da plataforma)",
    "preco_min": 45.6,
-   "preco_max": 66.11,
+   "preco_max": 72.95,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -20554,11 +20664,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88088605"
-    },
-    {
      "data": "2027-01-01",
      "hora": "21:20",
      "compra": "https://checkout.ingresso.com/?sessionId=88088558"
@@ -20620,16 +20725,6 @@
    "bairro": "Taquara",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88088527"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88088606"
-    },
     {
      "data": "2027-01-01",
      "hora": "17:00",
@@ -20918,21 +21013,6 @@
    "regiao": "Zona Sul",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064538"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064421"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064723"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:20",
      "compra": "https://checkout.ingresso.com/?sessionId=88064525"
@@ -21084,21 +21164,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064455"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064672"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064694"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:40",
@@ -21435,36 +21500,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064530"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064434"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064558"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064541"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064442"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064753"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:10",
@@ -21832,26 +21867,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084907"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084801"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084804"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084821"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:30",
@@ -22223,26 +22238,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084806"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "12:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084908"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084816"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084817"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:00",
@@ -22686,31 +22681,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "10:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061468"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061402"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "12:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061381"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061523"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061528"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88061517"
@@ -23033,11 +23003,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061437"
-    },
-    {
      "data": "2027-01-01",
      "hora": "17:00",
      "compra": "https://checkout.ingresso.com/?sessionId=88061383"
@@ -23129,21 +23094,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "11:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061480"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061382"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:55",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061388"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:40",
@@ -23489,11 +23439,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "15:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061385"
-    },
-    {
      "data": "2027-01-01",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=88061474"
@@ -23555,71 +23500,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061406"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061380"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061665"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061472"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061414"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061384"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061428"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061422"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061478"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061421"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061476"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061522"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061408"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:00",
@@ -24292,9 +24172,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 100,31 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 98,03 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 100.31,
+   "preco_max": 98.03,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -24323,39 +24203,9 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073781"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073719"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073654"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073747"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073332"
-    },
-    {
      "data": "2027-01-01",
      "hora": "17:10",
      "compra": "https://checkout.ingresso.com/?sessionId=88073805"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "18:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073373"
     },
     {
      "data": "2027-01-02",
@@ -24514,143 +24364,6 @@
    "status": "conferido"
   },
   {
-   "titulo": "Duna - Parte 3",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Metropolitano Barra",
-   "endereco": "Av. Abelardo Bueno 1300",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073826"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073536"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073270"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073567"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "11:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073368"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073773"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073836"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073793"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "11:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073783"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073366"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073390"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073873"
-    },
-    {
-     "data": "2027-01-04",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073576"
-    },
-    {
-     "data": "2027-01-04",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073387"
-    },
-    {
-     "data": "2027-01-04",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073580"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073905"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073539"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073809"
-    },
-    {
-     "data": "2027-01-06",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073598"
-    },
-    {
-     "data": "2027-01-06",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073589"
-    },
-    {
-     "data": "2027-01-06",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073798"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 47,88 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 47.88,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Dune: Part Three. Direção de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
-   "sinopse_en": "Original title: Dune: Part Three. Directed by Denis Villeneuve. United States, 2026, 167 min.",
-   "sinopse_es": "Título original: Dune: Part Three. Dirección de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
-   "link_espaco": "",
-   "automatica": true,
-   "origem": "grade de multiplex",
-   "id": "2026-12-31-cine-1210-31537",
-   "faixa": "ate80",
-   "status": "conferido"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
    "areas": [
     "Cinema"
@@ -24661,11 +24374,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2027-01-01",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073358"
-    },
     {
      "data": "2027-01-02",
      "hora": "21:00",
@@ -24796,26 +24504,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073278"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073811"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073800"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073754"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=88073264"
@@ -24824,11 +24512,6 @@
      "data": "2027-01-01",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88073543"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "16:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073552"
     },
     {
      "data": "2027-01-01",
@@ -24847,11 +24530,6 @@
     },
     {
      "data": "2027-01-01",
-     "hora": "19:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073835"
-    },
-    {
-     "data": "2027-01-01",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88073328"
     },
@@ -24864,11 +24542,6 @@
      "data": "2027-01-01",
      "hora": "22:50",
      "compra": "https://checkout.ingresso.com/?sessionId=88073815"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "23:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073807"
     },
     {
      "data": "2027-01-02",
@@ -25238,16 +24911,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069096"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069048"
-    },
-    {
      "data": "2027-01-01",
      "hora": "16:10",
      "compra": "https://checkout.ingresso.com/?sessionId=88069112"
@@ -25374,16 +25037,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069029"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069028"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:30",
@@ -25578,21 +25231,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069024"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069118"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069061"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:10",
@@ -31692,16 +31330,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041377"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88039692"
-    },
-    {
      "data": "2027-01-01",
      "hora": "16:00",
      "compra": "https://checkout.ingresso.com/?sessionId=88042890"
@@ -31803,11 +31431,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88039550"
-    },
     {
      "data": "2027-01-01",
      "hora": "16:30",
@@ -31967,16 +31590,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041428"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88039701"
-    },
     {
      "data": "2027-01-01",
      "hora": "17:30",
@@ -44866,29 +44479,9 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044677"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044773"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044621"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044627"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044906"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089950"
     },
     {
      "data": "2027-01-01",
@@ -44898,7 +44491,7 @@
     {
      "data": "2027-01-01",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044655"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089966"
     },
     {
      "data": "2027-01-01",
@@ -44908,12 +44501,12 @@
     {
      "data": "2027-01-01",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044764"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089946"
     },
     {
      "data": "2027-01-02",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044809"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089952"
     },
     {
      "data": "2027-01-02",
@@ -44928,7 +44521,7 @@
     {
      "data": "2027-01-02",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044708"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089953"
     },
     {
      "data": "2027-01-02",
@@ -44938,7 +44531,7 @@
     {
      "data": "2027-01-02",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044804"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089968"
     },
     {
      "data": "2027-01-02",
@@ -44948,12 +44541,12 @@
     {
      "data": "2027-01-02",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044659"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089963"
     },
     {
      "data": "2027-01-03",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88045008"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089958"
     },
     {
      "data": "2027-01-03",
@@ -44968,7 +44561,7 @@
     {
      "data": "2027-01-03",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88045001"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089967"
     },
     {
      "data": "2027-01-03",
@@ -44978,7 +44571,7 @@
     {
      "data": "2027-01-03",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88045023"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089947"
     },
     {
      "data": "2027-01-03",
@@ -44988,12 +44581,12 @@
     {
      "data": "2027-01-03",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044880"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089961"
     },
     {
      "data": "2027-01-04",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044719"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089948"
     },
     {
      "data": "2027-01-04",
@@ -45008,7 +44601,7 @@
     {
      "data": "2027-01-04",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044821"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089962"
     },
     {
      "data": "2027-01-04",
@@ -45018,7 +44611,7 @@
     {
      "data": "2027-01-04",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044629"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089957"
     },
     {
      "data": "2027-01-04",
@@ -45028,12 +44621,12 @@
     {
      "data": "2027-01-04",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044896"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089949"
     },
     {
      "data": "2027-01-05",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044697"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089954"
     },
     {
      "data": "2027-01-05",
@@ -45048,7 +44641,7 @@
     {
      "data": "2027-01-05",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044706"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089960"
     },
     {
      "data": "2027-01-05",
@@ -45058,7 +44651,7 @@
     {
      "data": "2027-01-05",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044624"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089956"
     },
     {
      "data": "2027-01-05",
@@ -45068,12 +44661,12 @@
     {
      "data": "2027-01-05",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044822"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089943"
     },
     {
      "data": "2027-01-06",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044894"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089955"
     },
     {
      "data": "2027-01-06",
@@ -45088,7 +44681,7 @@
     {
      "data": "2027-01-06",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044901"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089944"
     },
     {
      "data": "2027-01-06",
@@ -45098,7 +44691,7 @@
     {
      "data": "2027-01-06",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88045032"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089964"
     },
     {
      "data": "2027-01-06",
@@ -45108,13 +44701,13 @@
     {
      "data": "2027-01-06",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044837"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089965"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 54,72 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 50.16,
+   "preco_max": 54.72,
    "gratis": false,
    "classificacao": "6 anos",
    "acessibilidade": "",
@@ -45439,11 +45032,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044816"
-    },
-    {
      "data": "2027-01-01",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=88044682"
@@ -45592,31 +45180,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044610"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044612"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044924"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044633"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044799"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:00",
@@ -46200,21 +45763,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041646"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041658"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041680"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:40",
      "compra": "https://checkout.ingresso.com/?sessionId=88041720"
@@ -46684,16 +46232,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88040398"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041706"
-    },
-    {
      "data": "2027-01-01",
      "hora": "15:40",
      "compra": "https://checkout.ingresso.com/?sessionId=88040110"
@@ -46955,11 +46493,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041736"
-    },
     {
      "data": "2027-01-01",
      "hora": "19:00",
@@ -47344,11 +46877,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88040131"
-    },
-    {
      "data": "2027-01-02",
      "hora": "13:40",
      "compra": "https://checkout.ingresso.com/?sessionId=88040191"
@@ -47405,11 +46933,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041742"
-    },
     {
      "data": "2027-01-01",
      "hora": "19:00",
@@ -47591,36 +47114,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041644"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "12:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88042655"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041622"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88040112"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041989"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041789"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:30",
@@ -48524,16 +48017,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043639"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043781"
-    },
-    {
      "data": "2027-01-01",
      "hora": "16:05",
      "compra": "https://checkout.ingresso.com/?sessionId=88043717"
@@ -49059,26 +48542,6 @@
    "regiao": "Zona Oeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044038"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043715"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043775"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043867"
-    },
-    {
      "data": "2027-01-01",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88043713"
@@ -49596,16 +49059,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043581"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043541"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:00",
      "compra": "https://checkout.ingresso.com/?sessionId=88043625"
@@ -49783,11 +49236,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "13:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043546"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:20",
      "compra": "https://checkout.ingresso.com/?sessionId=88043622"
@@ -49951,26 +49399,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043602"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043606"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043530"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043840"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:00",

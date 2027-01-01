@@ -1,15 +1,15 @@
-# Relatório da edição — Programação de hoje até 1 de março de 2027
+# Relatório da edição — Programação de hoje até 2 de março de 2027
 
-- Eventos e exposições: **831** (767 eventos com 5522 sessões; 64 em cartaz)
-- Grátis: **114** · preço popular (até R$ 40): **183**
-- Conferidos sem ressalva: **829** · a confirmar: **2**
+- Eventos e exposições: **827** (763 eventos com 5432 sessões; 64 em cartaz)
+- Grátis: **113** · preço popular (até R$ 40): **182**
+- Conferidos sem ressalva: **825** · a confirmar: **2**
 
 ## Distribuição por região
 
-- Centro: 267
-- Zona Sul: 281
+- Centro: 265
+- Zona Sul: 280
 - Zona Sudoeste: 98
-- Zona Norte: 125
+- Zona Norte: 124
 - Zona Oeste: 60
 
 ## Conferente independente (IA)
@@ -73,7 +73,6 @@
 - **Mapa canta Arlindo Cruz** (f-c4e0c13772) · bairro · *diverge* — Ficha dizia Vila da Penha; Sympla e Tá Sendo dizem Vista Alegre. → **Corrigido: Vista Alegre; sinopse sem 'roda de samba', que a fonte não diz.**
 - **Maykon no Bar da Lapa** (f-649d9ea0b4) · preco · *diverge* — Datas novas de 3 e 10/1 aparecem grátis no Tá Sendo. → **Corrigido: preço mínimo 0 e aviso no preço.**
 - **Fabinho Carioca no Bar da Lapa** (f-62135ee059) · preco · *diverge* — Datas novas de 5 e 12/1 aparecem grátis no Tá Sendo. → **Corrigido: preço mínimo 0 e aviso no preço.**
-- **Réveillon com Samba da Constituição** (f-f9ce995f28) · preco · *duvida* — Tá Sendo lista 'Réveillon da Mocamba Livre 2027' na mesma casa e hora a partir de R$ 34. → **Mantido: preço da Sympla, com a divergência na nota.**
 - **Samba do Trabalhador com Moacyr Luz** (f-1c303ddcaa) · sinopse · *diverge* — Sinopse dizia que a roda 'volta' ao Renascença, o que a fonte não diz. → **Corrigido: sinopse reescrita.**
 - **Casarão do Firmino convida: Mr Dan** (f-204eeb0ff2) · sinopse · *diverge* — Sinopses chamavam artistas de 'cantor' sem a fonte dizer (também Batuq, Walace, Robinho, Davi). → **Corrigido: palavra retirada nas cinco fichas.**
 - **Berlin Kabarett, da Companhia Ensaio Aberto** (f-b954da38f8) · sessoes/preço/endereço · *diverge* — Faltava 30/1; Sympla dá número do endereço e 'a partir de R$ 33,99'. → **Corrigido: 30/1 incluído, endereço completo, preço com as duas fontes.**
@@ -101,8 +100,6 @@
 - [baixa] **Romain Dumesnil: EXORAMA** (f-dbb5dba5a3) — Preço não informado na fonte
 - [baixa] **Andréa Hygino: Projeto parquinho** (f-f3b05f223f) — Preço não informado na fonte
 - [baixa] **Fernanda Gomes** (f-f54e6935b5) — Preço não informado na fonte
-- [baixa] **João Gomes** (f-7d1099f28a) — Preço não informado na fonte
-- [baixa] **Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove** (f-2e3d620019) — Preço não informado na fonte
 - [baixa] **Fruta do Pé pra Oxalá na Batuq** (f-6233780e60) — Preço não informado na fonte
 - [baixa] **Festival de Verão do Rio: Festa RARO** (f-b72825cc62) — Preço não informado na fonte
 - [baixa] **Bendita Sexta com Gutto Jr** (f-c4ae653527) — Preço não informado na fonte
@@ -261,7 +258,6 @@
 
 ## Destaques (A boa)
 
-- **31/12**: João Gomes; Réveillon com Samba da Constituição; Réveillon com o Baile Charme do Guto DJ
 - **01/01**: Abrindo Caminhos: Terreiro de Crioulo no Renascença; Forró da Praça; Festival de Verão do Rio: Festa RARO
 - **02/01**: Festival de Verão do Rio: Rio Folia, com Ivete Sangalo e Babado Novo; Baile do Branco: primeiro Baile Charme do ano no Viaduto de Madureira; Feijoada da Família Portelense
 - **03/01**: Arlindinho canta Arlindo; Então Tah! – Roda de Samba LGBTQIAPN+; Festival de Verão do Rio: Sound of Sunset, com Mochakk
@@ -269,7 +265,7 @@
 - **05/01**: Marcos Ariel: Centenário de Antônio Carlos Jobim; Mar de Choro; Resenha Délcio Luiz
 - **06/01**: Dominic Miller in Concert, com participação de Ritchie; Revelação no Bar da Lapa; Aurora – O Despertar da Mulher Exausta
 - **07/01**: Fundo de Quintal no Bar da Lapa; Quintas Autorais: Diogo Mirandela apresenta Animal Político; Unidos da Tijuca: festa de 95 anos
-- **08/01**: Elymar Santos: Estrela Luminosa; Forró da Praça; Ensaio geral do Bangalafumenga
+- **08/01**: Bailão da Mart'nália; Pagode da Beta no Terraço da Vila; Ensaio geral do Bangalafumenga
 - **09/01**: Moyseis Marques canta Luiz Carlos da Vila; Baile Charme do Viaduto de Madureira; Baile Charme de Madureira no Parque Madureira
 - **10/01**: Céu na Terra: ensaio aberto na Fundição Progresso; O Incrível Mago das Megabolhas; Ateliês de arte de férias: aquarela, cor, nanquim e desenho
 - **11/01**: Cordão do Boitatá: primeiro ensaio do Carnaval 2027, com Teresa Cristina, Spok e convidados; O Formigueiro; Samba do Trabalhador com Moacyr Luz
@@ -323,7 +319,7 @@
 Regras de curadoria:
 - ⚠️ 06/01 — Falta a seção da vez: Cinema
 - ⚠️ 07/01 — Falta a seção da vez: Cinema
-- ⚠️ 08/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
+- ⚠️ 08/01 — Falta um destaque na rua (o dia oferecia)
 - ⚠️ 23/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 - ⚠️ 31/01 — Nenhum destaque fora do eixo Centro–Zona Sul (o dia oferecia)
 
@@ -395,10 +391,6 @@ Regras de curadoria:
 - **Romain Dumesnil: EXORAMA** — Preço não informado. Achada pelo radar do Arte que Acontece; fatos do site da galeria.
 - **Andréa Hygino: Projeto parquinho** — Nenhuma fonte oficial do MAM na ronda; fatos do Arte que Acontece. Horário é o geral do museu, dado pela ArtRio. Preço não informado. Em 24/12: recesso informado no site do MAM.
 - **Fernanda Gomes** — Candidata indicada (12 Nov–30 Jan) era de duas mostras na FDAG Barra Funda, em São Paulo (Sarah Morris e João Maria Gusmão): ficaram de fora. A única mostra listada na Carpintaria é esta, em "Próximas", sem título nem página própria: link para a página de próximas exposições; título = nome da artista. Primeira ficha da Carpintaria na base: endereço e bairro do site da galeria. Preço e classificação não informados. A fonte não traz título nem texto da mostra.
-- **Réveillon com Samba da Constituição** — Das 19h às 3h, segundo a Sympla. Preço da listagem. O Tá Sendo lista 'Réveillon da Mocamba Livre 2027' na mesma casa e hora a partir de R$ 34: deve ser o mesmo evento, com outro lote.
-- **João Gomes** — Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.
-- **Réveillon com o Baile Charme do Guto DJ** — Gratuidade dita no título da página da Sympla; nome da casa pelo Tá Sendo.
-- **Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove** — Hora e lugar da Riotur; datas confirmadas pela matéria do Visit Rio sobre a Festa RARO. Sem preço (a Riotur manda ao link de venda). Classificação não informada.
 - **Abrindo Caminhos: Terreiro de Crioulo no Renascença** — Organizador na Sympla: Renascença Clube. Estilos pelo Tá Sendo. Classificação não informada.
 - **Mapa canta Arlindo Cruz** — Organizador Pc Macabu, o mesmo de outras rodas na Galeria M3 (Av. Brás de Pina, 1772). A fonte não diz quem é o Mapa.
 - **Fruta do Pé pra Oxalá na Batuq** — A listagem da Sympla não informa preço nem classificação. Organizador: a própria casa. Fim às 23h59, que parece horário padrão da Sympla.
@@ -835,6 +827,7 @@ Regras de curadoria:
 - **Enfeitiçadas: Bem-Vindos A Hexe** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
+- **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
@@ -856,7 +849,6 @@ Regras de curadoria:
 - **Tigre De Papel** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Angry Birds 3 - O Filme** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
-- **Duna - Parte 3** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Jogos Vorazes: Amanhecer Na Colheita** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Nosso Lar 3 - Vida Eterna** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.
 - **Vingadores: Doutor Destino** — Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.

@@ -1,22 +1,22 @@
-# Extração das plataformas — 2026-12-31
+# Extração das plataformas — 2027-01-01
 
 Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataformas.json`).
 
-## Ingresso.com (cinema): 4575 sessões, 58 filmes
+## Ingresso.com (cinema): 4488 sessões, 58 filmes
 
 - Cine Araújo Jardim Guadalupe: 0 sessões
 - Cine Odeon: 18 sessões
 - Cine Santa Teresa: 15 sessões
 - CineCarioca José Wilker: 40 sessões
 - CineCarioca Méier: 97 sessões
-- Cineflix Center Shopping Rio de Janeiro (RIO): 4 sessões
-- Cineflix Taquara Plaza (TAQ): 77 sessões
-- Cinemark Botafogo: 151 sessões
-- Cinemark Carioca Shopping: 145 sessões
-- Cinemark Downtown: 289 sessões
-- Cinemark Metropolitano Barra: 151 sessões
-- Cinemark Village Mall: 100 sessões
-- Cinépolis Rio Design Barra: 61 sessões
+- Cineflix Center Shopping Rio de Janeiro (RIO): 48 sessões
+- Cineflix Taquara Plaza (TAQ): 74 sessões
+- Cinemark Botafogo: 139 sessões
+- Cinemark Carioca Shopping: 137 sessões
+- Cinemark Downtown: 266 sessões
+- Cinemark Metropolitano Barra: 116 sessões
+- Cinemark Village Mall: 93 sessões
+- Cinépolis Rio Design Barra: 56 sessões
 - Cinesystem Américas: 199 sessões
 - Cinesystem Bangu - Rio de Janeiro: 121 sessões
 - Cinesystem Belas Artes Botafogo: 115 sessões
@@ -39,15 +39,15 @@ Números da última ronda. Os dados brutos ficam no ramo `coleta-bruta` (`plataf
 - Kinoplex Tijuca: 160 sessões
 - Kinoplex Via Parque: 160 sessões
 - Kinoplex West Shopping: 116 sessões
-- UCI Kinoplex Norte Shopping: 222 sessões
-- UCI New York City Center: 394 sessões
-- UCI Park Campo Grande: 176 sessões
-- UCI Park Jacarepagua: 144 sessões
+- UCI Kinoplex Norte Shopping: 212 sessões
+- UCI New York City Center: 379 sessões
+- UCI Park Campo Grande: 170 sessões
+- UCI Park Jacarepagua: 137 sessões
 - Falhou: Cine Araújo Jardim Guadalupe (código 404)
 - Falhou: Festival do Rio (código 404)
 - Falhou: Instituto Moreira Salles RJ (código 404)
 
-## Sympla: 1000 eventos no Rio (43 páginas lidas; 0 na categoria infantil; 50 páginas de evento lidas hoje)
+## Sympla: 1000 eventos no Rio (43 páginas lidas; 0 na categoria infantil; 76 páginas de evento lidas hoje)
 
 - Falhou: https://www.sympla.com.br/eventos?city=rio-de-janeiro-rj: página 43 (código 400)
 - Falhou: a categoria infantil da Sympla não foi encontrada no site novo; etiqueta INFANTIL desligada

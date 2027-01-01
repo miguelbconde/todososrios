@@ -1,52 +1,9 @@
 {
- "atualizado_em": "2026-12-31T11:02-03:00",
+ "atualizado_em": "2027-01-01T11:02-03:00",
  "licenca": "ODbL 1.0 (dados) · CC BY-SA 4.0 (textos)",
  "credito": "Todos os Rios (todososrios.com.br)",
  "site": "https://todososrios.com.br/en/",
  "destaques": [
-  {
-   "data": "2026-12-31",
-   "hora": "19:00",
-   "titulo": "Réveillon com Samba da Constituição",
-   "local": "Mocamba Livre",
-   "bairro": "Gamboa",
-   "porque": "New Year's Eve with a samba circle in Gamboa, in Little Africa, at a popular price.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-f9ce995f28&dia=2026-12-31"
-  },
-  {
-   "data": "2026-12-31",
-   "hora": "20:00",
-   "titulo": "João Gomes",
-   "local": "Brava Arena Jockey",
-   "bairro": "Gávea",
-   "porque": "João Gomes at Brava Arena Jockey, one of the most sought-after New Year's Eve shows in Rio.",
-   "gratis": false,
-   "na_rua": false,
-   "areas": [
-    "Música"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-7d1099f28a&dia=2026-12-31"
-  },
-  {
-   "data": "2026-12-31",
-   "hora": "20:00",
-   "titulo": "Réveillon com o Baile Charme do Guto DJ",
-   "local": "Elandre Casa de Festas",
-   "bairro": "Madureira",
-   "porque": "Free New Year's Eve with a charme dance party in the North Zone.",
-   "gratis": true,
-   "na_rua": false,
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-af2c20d966&dia=2026-12-31"
-  },
   {
    "data": "2027-01-01",
    "hora": "15:00",
@@ -348,31 +305,31 @@
   },
   {
    "data": "2027-01-08",
-   "hora": "18:00",
-   "titulo": "Forró da Praça",
-   "local": "Praça São Salvador",
-   "bairro": "Laranjeiras",
-   "porque": "Free, in Laranjeiras.",
+   "hora": "17:00",
+   "titulo": "Pagode da Beta no Terraço da Vila",
+   "local": "Terraço da Vila",
+   "bairro": "Vila Isabel",
+   "porque": "Free pagode on a Friday in Vila Isabel, Noel's neighborhood.",
    "gratis": true,
-   "na_rua": true,
+   "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-75a18cd8c7&dia=2027-01-08"
+   "pagina": "https://todososrios.com.br/en/#evento=f-68fc7f0022&dia=2027-01-08"
   },
   {
    "data": "2027-01-08",
-   "hora": "19:30",
-   "titulo": "Elymar Santos: Estrela Luminosa",
-   "local": "Teatro Rival Petrobras",
-   "bairro": "Cinelândia",
-   "porque": "In Cinelândia.",
+   "hora": "20:00",
+   "titulo": "Bailão da Mart'nália",
+   "local": "Circo Voador",
+   "bairro": "Lapa",
+   "porque": "Mart'nália opens the year with her big samba dance party under the Circo Voador tent.",
    "gratis": false,
    "na_rua": false,
    "areas": [
     "Música"
    ],
-   "pagina": "https://todososrios.com.br/en/#evento=f-619ec2e94c&dia=2027-01-08"
+   "pagina": "https://todososrios.com.br/en/#evento=f-b4ffe9e4f4&dia=2027-01-08"
   },
   {
    "data": "2027-01-08",
@@ -380,7 +337,7 @@
    "titulo": "Ensaio geral do Bangalafumenga",
    "local": "Fundição Progresso",
    "bairro": "Lapa",
-   "porque": "Low-priced, in Lapa.",
+   "porque": "Bangalafumenga holds its dress rehearsal for Carnival 2027 at Fundição, a month before the party.",
    "gratis": false,
    "na_rua": false,
    "areas": [
@@ -603,6 +560,49 @@
     "Teatro"
    ],
    "pagina": "https://todososrios.com.br/en/#evento=f-10fb0dcf98&dia=2027-01-13"
+  },
+  {
+   "data": "2027-01-14",
+   "hora": "19:00",
+   "titulo": "Arrasta-pé Latino com Banda Tocaia",
+   "local": "Casa da Glória",
+   "bairro": "Glória",
+   "porque": "Low-priced, in Glória.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música",
+    "Festas & Feiras"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-408b406f2f&dia=2027-01-14"
+  },
+  {
+   "data": "2027-01-14",
+   "hora": "19:00",
+   "titulo": "Quintas Autorais: Luxuosa Decoração Opcional ao vivo",
+   "local": "Centro da Música Carioca Artur da Távola",
+   "bairro": "Tijuca",
+   "porque": "Low-priced, in Tijuca.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-07662001e6&dia=2027-01-14"
+  },
+  {
+   "data": "2027-01-14",
+   "hora": "19:30",
+   "titulo": "Tributo a Tim Maia, com André Marçal",
+   "local": "Teatro Rival Petrobras",
+   "bairro": "Cinelândia",
+   "porque": "In Cinelândia.",
+   "gratis": false,
+   "na_rua": false,
+   "areas": [
+    "Música"
+   ],
+   "pagina": "https://todososrios.com.br/en/#evento=f-75cdb431e3&dia=2027-01-14"
   }
  ]
 }

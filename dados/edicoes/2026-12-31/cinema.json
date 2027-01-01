@@ -1,5 +1,5 @@
 {
- "feito_em": "2026-12-31T13:03:26Z",
+ "feito_em": "2027-01-01T13:34:10Z",
  "fichas": [
   {
    "titulo": "A Bola Preta",
@@ -1492,6 +1492,93 @@
    "id": "2026-12-31-cine-1046-25347"
   },
   {
+   "titulo": "Angry Birds 3 - O Filme",
+   "areas": [
+    "Cinema"
+   ],
+   "tipo": "evento",
+   "local": "Cineflix Center Shopping Rio de Janeiro (RIO)",
+   "endereco": "Avenida Geremario Dantas 404",
+   "bairro": "Tanque",
+   "regiao": "Zona Sudoeste",
+   "sessoes": [
+    {
+     "data": "2027-01-01",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090337"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090351"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090364"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090350"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090369"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090344"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090336"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090349"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "14:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090327"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "16:20",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090371"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "18:40",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090343"
+    }
+   ],
+   "cartaz": null,
+   "preco_texto": "R$ 45,60 a R$ 57 (preço da plataforma)",
+   "preco_min": 45.6,
+   "preco_max": 57.0,
+   "gratis": false,
+   "classificacao": "6 anos",
+   "acessibilidade": "",
+   "na_rua": false,
+   "sinopse": "Título original: The Angry Birds Movie 3. Direção de John Rice. 2026, 98 min.",
+   "sinopse_en": "Original title: The Angry Birds Movie 3. Directed by John Rice. 2026, 98 min.",
+   "sinopse_es": "Título original: The Angry Birds Movie 3. Dirección de John Rice. 2026, 98 min.",
+   "fonte": "Ingresso.com (extração do Todos os Rios)",
+   "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
+   "link_espaco": "",
+   "trecho_fonte": "Ingresso.com · Cineflix Center Shopping Rio de Janeiro (RIO) · Angry Birds 3 - O Filme · 2027-01-01 16:20 Sala 3 R$ 57; 2027-01-01 18:40 Sala 3 R$ 57; 2027-01-02 14:00 Sala 3 R$ 57; 2027-01-02 16:20 Sala 3 R$ 57; 2027-01-02 18:40 Sala 3 R$ 57; 2027-01-03 14:00 Sala 3 R$ 57; 2027-01-03 16:20 Sala 3 R$ 57; 2027-01-03 18:40 Sala 3 R$ 57; 2027-01-04 14:00 Sala 3 R$ 45,60; 2027-01-04 16:20 Sala 3 R$ 45,60; 2027-01-04 18:40 Sala 3 R$ 45,60",
+   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
+   "automatica": true,
+   "origem": "grade de multiplex",
+   "id": "2026-12-31-cine-1664-30652"
+  },
+  {
    "titulo": "Duna - Parte 3",
    "areas": [
     "Cinema"
@@ -1503,15 +1590,30 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88087764"
+     "data": "2027-01-01",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090366"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090330"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090342"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "21:00",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090355"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 (preço da plataforma)",
+   "preco_texto": "R$ 45,60 a R$ 57 (preço da plataforma)",
    "preco_min": 45.6,
-   "preco_max": 45.6,
+   "preco_max": 57.0,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -1522,7 +1624,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cineflix Center Shopping Rio de Janeiro (RIO) · Duna - Parte 3 · 2026-12-31 14:10 Sala 3 R$ 45,60",
+   "trecho_fonte": "Ingresso.com · Cineflix Center Shopping Rio de Janeiro (RIO) · Duna - Parte 3 · 2027-01-01 21:00 Sala 3 R$ 57; 2027-01-02 21:00 Sala 3 R$ 57; 2027-01-03 21:00 Sala 3 R$ 57; 2027-01-04 21:00 Sala 3 R$ 45,60",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -1540,25 +1642,175 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
+     "data": "2027-01-01",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090321"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090322"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090329"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090346"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090340"
+    },
+    {
+     "data": "2027-01-01",
+     "hora": "21:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090348"
+    },
+    {
+     "data": "2027-01-02",
      "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88087746"
+     "compra": "https://checkout.ingresso.com/?sessionId=88090338"
     },
     {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88087776"
+     "data": "2027-01-02",
+     "hora": "14:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090326"
     },
     {
-     "data": "2026-12-31",
+     "data": "2027-01-02",
      "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88087730"
+     "compra": "https://checkout.ingresso.com/?sessionId=88090334"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090357"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090341"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090354"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090353"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090358"
+    },
+    {
+     "data": "2027-01-02",
+     "hora": "21:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090335"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090339"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "14:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090363"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090367"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090361"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090325"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090360"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090368"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090365"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "21:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090356"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "13:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090328"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "14:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090359"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "14:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090323"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "16:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090362"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "17:30",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090324"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "17:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090345"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "20:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090352"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "20:50",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090370"
+    },
+    {
+     "data": "2027-01-04",
+     "hora": "21:10",
+     "compra": "https://checkout.ingresso.com/?sessionId=88090347"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 45,60 a R$ 66,11 (preço da plataforma)",
+   "preco_texto": "R$ 45,60 a R$ 72,95 (preço da plataforma)",
    "preco_min": 45.6,
-   "preco_max": 66.11,
+   "preco_max": 72.95,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -1569,7 +1821,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cineflix Center Shopping Rio de Janeiro (RIO) · Vingadores: Doutor Destino · 2026-12-31 13:30 Sala 2 R$ 45,60; 2026-12-31 14:00 Sala 4 R$ 66,11; 2026-12-31 14:30 Sala 1 R$ 45,60",
+   "trecho_fonte": "Ingresso.com · Cineflix Center Shopping Rio de Janeiro (RIO) · Vingadores: Doutor Destino · 2027-01-01 16:50 Sala 2 R$ 57; 2027-01-01 17:30 Sala 4 R$ 72,95; 2027-01-01 17:50 Sala 1 R$ 57; 2027-01-01 20:10 Sala 2 R$ 57; 2027-01-01 20:50 Sala 4 R$ 63,83; 2027-01-01 21:10 Sala 1 R$ 57; 2027-01-02 13:30 Sala 2 R$ 57; 2027-01-02 14:10 Sala 4 R$ 72,95; 2027-01-02 14:30 Sala 1 R$ 57; 2027-01-02 16:50 Sala 2 R$ 57; 2027-01-02 17:30 Sala 4 R$ 63,83; 2027-01-02 17:50 Sala 1 R$ 57; 2027-01-02 20:10 Sala 2 R$ 57; 2027-01-02 20:50 Sala 4 R$ 63,83; 2027-01-02 21:10 Sala 1 R$ 57; 2027-01-03 13:30 Sala 2 R$ 5",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -1704,11 +1956,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88088605"
-    },
-    {
      "data": "2027-01-01",
      "hora": "21:20",
      "compra": "https://checkout.ingresso.com/?sessionId=88088558"
@@ -1753,7 +2000,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cineflix Taquara Plaza (TAQ) · Duna - Parte 3 · 2026-12-31 14:10 SALA 04 R$ 50,16; 2027-01-01 21:20 SALA 04 R$ 50,16; 2027-01-02 21:20 SALA 04 R$ 50,16; 2027-01-03 21:20 SALA 04 R$ 50,16; 2027-01-04 21:20 SALA 04 R$ 50,16; 2027-01-05 21:20 SALA 04 R$ 50,16; 2027-01-06 21:20 SALA 04 R$ 50,16",
+   "trecho_fonte": "Ingresso.com · Cineflix Taquara Plaza (TAQ) · Duna - Parte 3 · 2027-01-01 21:20 SALA 04 R$ 50,16; 2027-01-02 21:20 SALA 04 R$ 50,16; 2027-01-03 21:20 SALA 04 R$ 50,16; 2027-01-04 21:20 SALA 04 R$ 50,16; 2027-01-05 21:20 SALA 04 R$ 50,16; 2027-01-06 21:20 SALA 04 R$ 50,16",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -1770,16 +2017,6 @@
    "bairro": "Taquara",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88088527"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88088606"
-    },
     {
      "data": "2027-01-01",
      "hora": "17:00",
@@ -2050,7 +2287,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cineflix Taquara Plaza (TAQ) · Vingadores: Doutor Destino · 2026-12-31 14:00 SALA 05 R$ 50,16; 2026-12-31 14:30 SALA 03 R$ 41,04; 2027-01-01 17:00 SALA 03 R$ 41,04; 2027-01-01 17:50 SALA 05 R$ 50,16; 2027-01-01 18:10 SALA 01 R$ 41,04; 2027-01-01 20:20 SALA 03 R$ 41,04; 2027-01-01 21:10 SALA 05 R$ 50,16; 2027-01-01 21:30 SALA 01 R$ 41,04; 2027-01-02 13:40 SALA 03 R$ 41,04; 2027-01-02 14:30 SALA 05 R$ 50,16; 2027-01-02 14:50 SALA 01 R$ 41,04; 2027-01-02 17:00 SALA 03 R$ 41,04; 2027-01-02 17:50 SALA 05 R$ 50,16; 2027-01-02 18:10 SALA 01 R$ 41,04; 2027-01-02 20:20 SALA 03 R$ 41,04; ",
+   "trecho_fonte": "Ingresso.com · Cineflix Taquara Plaza (TAQ) · Vingadores: Doutor Destino · 2027-01-01 17:00 SALA 03 R$ 41,04; 2027-01-01 17:50 SALA 05 R$ 50,16; 2027-01-01 18:10 SALA 01 R$ 41,04; 2027-01-01 20:20 SALA 03 R$ 41,04; 2027-01-01 21:10 SALA 05 R$ 50,16; 2027-01-01 21:30 SALA 01 R$ 41,04; 2027-01-02 13:40 SALA 03 R$ 41,04; 2027-01-02 14:30 SALA 05 R$ 50,16; 2027-01-02 14:50 SALA 01 R$ 41,04; 2027-01-02 17:00 SALA 03 R$ 41,04; 2027-01-02 17:50 SALA 05 R$ 50,16; 2027-01-02 18:10 SALA 01 R$ 41,04; 2027-01-02 20:20 SALA 03 R$ 41,04; 2027-01-02 21:10 SALA 05 R$ 50,16; 2027-01-02 21:30 SALA 01 R$ 41,04; ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -2067,21 +2304,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064538"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064421"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064723"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:20",
@@ -2217,7 +2439,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Angry Birds 3 - O Filme · 2026-12-31 12:10 Sala 4 R$ 62,69; 2026-12-31 13:00 Sala 2 R$ 52,44; 2026-12-31 15:30 Sala 2 R$ 52,44; 2027-01-01 14:20 Sala 4 R$ 68,39; 2027-01-01 16:00 Sala 2 R$ 57; 2027-01-01 18:40 Sala 2 R$ 57; 2027-01-02 11:00 Sala 2 R$ 57; 2027-01-02 13:30 Sala 2 R$ 57; 2027-01-02 14:20 Sala 4 R$ 68,39; 2027-01-02 16:00 Sala 2 R$ 57; 2027-01-02 18:40 Sala 2 R$ 57; 2027-01-03 11:00 Sala 2 R$ 57; 2027-01-03 13:30 Sala 2 R$ 57; 2027-01-03 14:20 Sala 4 R$ 68,39; 2027-01-03 16:00 Sala 2 R$ 57; 2027-01-03 18:40 Sala 2 R$ 57; 2027-01-04 13:30 Sala 2 R",
+   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Angry Birds 3 - O Filme · 2027-01-01 14:20 Sala 4 R$ 68,39; 2027-01-01 16:00 Sala 2 R$ 57; 2027-01-01 18:40 Sala 2 R$ 57; 2027-01-02 11:00 Sala 2 R$ 57; 2027-01-02 13:30 Sala 2 R$ 57; 2027-01-02 14:20 Sala 4 R$ 68,39; 2027-01-02 16:00 Sala 2 R$ 57; 2027-01-02 18:40 Sala 2 R$ 57; 2027-01-03 11:00 Sala 2 R$ 57; 2027-01-03 13:30 Sala 2 R$ 57; 2027-01-03 14:20 Sala 4 R$ 68,39; 2027-01-03 16:00 Sala 2 R$ 57; 2027-01-03 18:40 Sala 2 R$ 57; 2027-01-04 13:30 Sala 2 R$ 41,04; 2027-01-04 14:20 Sala 4 R$ 50,16; 2027-01-04 16:00 Sala 2 R$ 41,04; 2027-01-04 18:40 Sala 2 R",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -2234,21 +2456,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064455"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064672"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064694"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:40",
@@ -2459,7 +2666,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Duna - Parte 3 · 2026-12-31 10:45 Sala 3 R$ 52,44; 2026-12-31 14:20 Sala 3 R$ 52,44; 2026-12-31 14:40 Sala 4 R$ 52,44; 2027-01-01 15:40 Sala 3 R$ 57; 2027-01-01 17:00 Sala 4 R$ 57; 2027-01-01 19:20 Sala 3 R$ 57; 2027-01-01 20:30 Sala 4 R$ 57; 2027-01-01 21:10 Sala 2 R$ 57; 2027-01-02 12:10 Sala 3 R$ 57; 2027-01-02 15:40 Sala 3 R$ 57; 2027-01-02 17:00 Sala 4 R$ 57; 2027-01-02 19:20 Sala 3 R$ 57; 2027-01-02 20:30 Sala 4 R$ 57; 2027-01-02 21:10 Sala 2 R$ 57; 2027-01-02 23:00 Sala 3 R$ 57; 2027-01-03 12:10 Sala 3 R$ 57; 2027-01-03 15:40 Sala 3 R$ 57; 2027-01-03 1",
+   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Duna - Parte 3 · 2027-01-01 15:40 Sala 3 R$ 57; 2027-01-01 17:00 Sala 4 R$ 57; 2027-01-01 19:20 Sala 3 R$ 57; 2027-01-01 20:30 Sala 4 R$ 57; 2027-01-01 21:10 Sala 2 R$ 57; 2027-01-02 12:10 Sala 3 R$ 57; 2027-01-02 15:40 Sala 3 R$ 57; 2027-01-02 17:00 Sala 4 R$ 57; 2027-01-02 19:20 Sala 3 R$ 57; 2027-01-02 20:30 Sala 4 R$ 57; 2027-01-02 21:10 Sala 2 R$ 57; 2027-01-02 23:00 Sala 3 R$ 57; 2027-01-03 12:10 Sala 3 R$ 57; 2027-01-03 15:40 Sala 3 R$ 57; 2027-01-03 17:00 Sala 4 R$ 57; 2027-01-03 19:20 Sala 3 R$ 57; 2027-01-03 20:30 Sala 4 R$ 57; 2027-01-03 21:10 Sala",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -2585,36 +2792,6 @@
    "bairro": "Botafogo",
    "regiao": "Zona Sul",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064530"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064434"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064558"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064541"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064442"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88064753"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:10",
@@ -2965,7 +3142,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Vingadores: Doutor Destino · 2026-12-31 10:50 Sala 1 R$ 53,58; 2026-12-31 11:30 Sala 5 R$ 95,75; 2026-12-31 11:45 Sala 6 R$ 93,47; 2026-12-31 14:10 Sala 1 R$ 53,58; 2026-12-31 14:45 Sala 5 R$ 95,75; 2026-12-31 15:00 Sala 6 R$ 93,47; 2027-01-01 15:10 Sala 1 R$ 57; 2027-01-01 15:50 Sala 6 R$ 98,03; 2027-01-01 16:30 Sala 5 R$ 101,45; 2027-01-01 18:30 Sala 1 R$ 57; 2027-01-01 19:10 Sala 6 R$ 98,03; 2027-01-01 19:50 Sala 5 R$ 101,45; 2027-01-01 21:50 Sala 1 R$ 57; 2027-01-02 11:10 Sala 4 R$ 57; 2027-01-02 12:00 Sala 1 R$ 57; 2027-01-02 12:30 Sala 6 R$ 98,03; 2027-",
+   "trecho_fonte": "Ingresso.com · Cinemark Botafogo · Vingadores: Doutor Destino · 2027-01-01 15:10 Sala 1 R$ 57; 2027-01-01 15:50 Sala 6 R$ 98,03; 2027-01-01 16:30 Sala 5 R$ 101,45; 2027-01-01 18:30 Sala 1 R$ 57; 2027-01-01 19:10 Sala 6 R$ 98,03; 2027-01-01 19:50 Sala 5 R$ 101,45; 2027-01-01 21:50 Sala 1 R$ 57; 2027-01-02 11:10 Sala 4 R$ 57; 2027-01-02 12:00 Sala 1 R$ 57; 2027-01-02 12:30 Sala 6 R$ 98,03; 2027-01-02 13:10 Sala 5 R$ 101,45; 2027-01-02 15:10 Sala 1 R$ 57; 2027-01-02 15:50 Sala 6 R$ 98,03; 2027-01-02 16:30 Sala 5 R$ 101,45; 2027-01-02 18:30 Sala 1 R$ 57; 2027-01-02 19:10 Sala 6 R$ 98,03; 2027-01-0",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -2982,26 +3159,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084907"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084801"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084804"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084821"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:30",
@@ -3167,7 +3324,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Carioca Shopping · Angry Birds 3 - O Filme · 2026-12-31 13:30 Sala 5 R$ 58,13; 2026-12-31 14:30 Sala 2 R$ 47,88; 2026-12-31 15:30 Sala 4 R$ 47,88; 2026-12-31 16:00 Sala 5 R$ 58,13; 2027-01-01 14:30 Sala 2 R$ 47,88; 2027-01-01 15:30 Sala 4 R$ 47,88; 2027-01-01 16:00 Sala 5 R$ 58,13; 2027-01-01 17:00 Sala 2 R$ 47,88; 2027-01-01 18:00 Sala 4 R$ 47,88; 2027-01-02 14:30 Sala 2 R$ 47,88; 2027-01-02 15:30 Sala 4 R$ 47,88; 2027-01-02 16:00 Sala 5 R$ 58,13; 2027-01-02 17:00 Sala 2 R$ 47,88; 2027-01-02 18:00 Sala 4 R$ 47,88; 2027-01-03 14:30 Sala 2 R$ 47,88; 2027-01-03 15:30 Sala",
+   "trecho_fonte": "Ingresso.com · Cinemark Carioca Shopping · Angry Birds 3 - O Filme · 2027-01-01 14:30 Sala 2 R$ 47,88; 2027-01-01 15:30 Sala 4 R$ 47,88; 2027-01-01 16:00 Sala 5 R$ 58,13; 2027-01-01 17:00 Sala 2 R$ 47,88; 2027-01-01 18:00 Sala 4 R$ 47,88; 2027-01-02 14:30 Sala 2 R$ 47,88; 2027-01-02 15:30 Sala 4 R$ 47,88; 2027-01-02 16:00 Sala 5 R$ 58,13; 2027-01-02 17:00 Sala 2 R$ 47,88; 2027-01-02 18:00 Sala 4 R$ 47,88; 2027-01-03 14:30 Sala 2 R$ 47,88; 2027-01-03 15:30 Sala 4 R$ 47,88; 2027-01-03 16:00 Sala 5 R$ 58,13; 2027-01-03 17:00 Sala 2 R$ 47,88; 2027-01-03 18:00 Sala 4 R$ 47,88; 2027-01-04 14:30 Sala",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -3373,26 +3530,6 @@
    "bairro": "Vila Kosmos",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084806"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "12:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084908"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084816"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88084817"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:00",
@@ -3818,7 +3955,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Carioca Shopping · Vingadores: Doutor Destino · 2026-12-31 12:00 Sala 4 R$ 44,46; 2026-12-31 12:20 Sala 6 R$ 51,30; 2026-12-31 13:10 Sala 1 R$ 61,55; 2026-12-31 15:00 Sala 3 R$ 51,30; 2027-01-01 15:00 Sala 3 R$ 54,72; 2027-01-01 15:40 Sala 6 R$ 54,72; 2027-01-01 16:30 Sala 1 R$ 67,25; 2027-01-01 18:20 Sala 3 R$ 54,72; 2027-01-01 19:00 Sala 6 R$ 54,72; 2027-01-01 19:50 Sala 1 R$ 67,25; 2027-01-01 20:40 Sala 4 R$ 47,88; 2027-01-01 21:40 Sala 3 R$ 54,72; 2027-01-01 22:00 Sala 5 R$ 47,88; 2027-01-01 22:15 Sala 6 R$ 54,72; 2027-01-02 11:40 Sala 3 R$ 54,72; 2027-01-02 12:00 S",
+   "trecho_fonte": "Ingresso.com · Cinemark Carioca Shopping · Vingadores: Doutor Destino · 2027-01-01 15:00 Sala 3 R$ 54,72; 2027-01-01 15:40 Sala 6 R$ 54,72; 2027-01-01 16:30 Sala 1 R$ 67,25; 2027-01-01 18:20 Sala 3 R$ 54,72; 2027-01-01 19:00 Sala 6 R$ 54,72; 2027-01-01 19:50 Sala 1 R$ 67,25; 2027-01-01 20:40 Sala 4 R$ 47,88; 2027-01-01 21:40 Sala 3 R$ 54,72; 2027-01-01 22:00 Sala 5 R$ 47,88; 2027-01-01 22:15 Sala 6 R$ 54,72; 2027-01-02 11:40 Sala 3 R$ 54,72; 2027-01-02 12:00 Sala 4 R$ 47,88; 2027-01-02 12:20 Sala 6 R$ 54,72; 2027-01-02 13:10 Sala 1 R$ 67,25; 2027-01-02 15:00 Sala 3 R$ 54,72; 2027-01-02 15:40 S",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -3835,31 +3972,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:35",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061468"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061402"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "12:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061381"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061523"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061528"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:30",
@@ -4165,7 +4277,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Angry Birds 3 - O Filme · 2026-12-31 10:35 Sala 6 R$ 55,86; 2026-12-31 11:20 Sala 1 R$ 45,60; 2026-12-31 12:40 Sala 2 R$ 45,60; 2026-12-31 13:00 Sala 6 R$ 55,86; 2026-12-31 15:40 Sala 6 R$ 55,86; 2027-01-01 14:30 Sala 1 R$ 45,60; 2027-01-01 15:30 Sala 6 R$ 55,86; 2027-01-01 15:45 Sala 2 R$ 45,60; 2027-01-01 18:00 Sala 6 R$ 55,86; 2027-01-01 18:30 Sala 2 R$ 45,60; 2027-01-01 20:30 Sala 6 R$ 55,86; 2027-01-02 11:05 Sala 2 R$ 45,60; 2027-01-02 12:10 Sala 1 R$ 45,60; 2027-01-02 13:10 Sala 6 R$ 55,86; 2027-01-02 13:30 Sala 2 R$ 45,60; 2027-01-02 14:30 Sala 1 R$ 45",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Angry Birds 3 - O Filme · 2027-01-01 14:30 Sala 1 R$ 45,60; 2027-01-01 15:30 Sala 6 R$ 55,86; 2027-01-01 15:45 Sala 2 R$ 45,60; 2027-01-01 18:00 Sala 6 R$ 55,86; 2027-01-01 18:30 Sala 2 R$ 45,60; 2027-01-01 20:30 Sala 6 R$ 55,86; 2027-01-02 11:05 Sala 2 R$ 45,60; 2027-01-02 12:10 Sala 1 R$ 45,60; 2027-01-02 13:10 Sala 6 R$ 55,86; 2027-01-02 13:30 Sala 2 R$ 45,60; 2027-01-02 14:30 Sala 1 R$ 45,60; 2027-01-02 15:30 Sala 6 R$ 55,86; 2027-01-02 16:00 Sala 2 R$ 45,60; 2027-01-02 17:00 Sala 1 R$ 45,60; 2027-01-02 18:00 Sala 6 R$ 55,86; 2027-01-02 18:30 Sala 2 R$ 45",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -4182,11 +4294,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061437"
-    },
     {
      "data": "2027-01-01",
      "hora": "17:00",
@@ -4262,7 +4369,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/covarde?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Covarde · 2026-12-31 15:30 Sala 2 R$ 45,60; 2027-01-01 17:00 Sala 1 R$ 45,60; 2027-01-01 21:00 Sala 2 R$ 45,60; 2027-01-02 21:00 Sala 2 R$ 45,60; 2027-01-02 22:40 Sala 1 R$ 45,60; 2027-01-03 21:00 Sala 2 R$ 45,60; 2027-01-03 22:40 Sala 1 R$ 45,60; 2027-01-04 21:00 Sala 2 R$ 36,48; 2027-01-04 22:40 Sala 1 R$ 36,48; 2027-01-05 21:00 Sala 2 R$ 36,48; 2027-01-05 22:40 Sala 1 R$ 36,48; 2027-01-06 21:00 Sala 2 R$ 36,48; 2027-01-06 22:40 Sala 1 R$ 36,48",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Covarde · 2027-01-01 17:00 Sala 1 R$ 45,60; 2027-01-01 21:00 Sala 2 R$ 45,60; 2027-01-02 21:00 Sala 2 R$ 45,60; 2027-01-02 22:40 Sala 1 R$ 45,60; 2027-01-03 21:00 Sala 2 R$ 45,60; 2027-01-03 22:40 Sala 1 R$ 45,60; 2027-01-04 21:00 Sala 2 R$ 36,48; 2027-01-04 22:40 Sala 1 R$ 36,48; 2027-01-05 21:00 Sala 2 R$ 36,48; 2027-01-05 22:40 Sala 1 R$ 36,48; 2027-01-06 21:00 Sala 2 R$ 36,48; 2027-01-06 22:40 Sala 1 R$ 36,48",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -4279,21 +4386,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "11:25",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061480"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061382"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:55",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061388"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:40",
@@ -4549,7 +4641,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Duna - Parte 3 · 2026-12-31 11:25 Sala 12 R$ 45,60; 2026-12-31 13:40 Sala 11 R$ 45,60; 2026-12-31 14:55 Sala 12 R$ 45,60; 2027-01-01 14:40 Sala 12 R$ 45,60; 2027-01-01 17:10 Sala 11 R$ 45,60; 2027-01-01 18:10 Sala 12 R$ 45,60; 2027-01-01 19:20 Sala 7 R$ 45,60; 2027-01-01 20:40 Sala 11 R$ 45,60; 2027-01-01 21:50 Sala 12 R$ 45,60; 2027-01-02 11:10 Sala 12 R$ 45,60; 2027-01-02 13:25 Sala 11 R$ 45,60; 2027-01-02 14:45 Sala 12 R$ 45,60; 2027-01-02 17:10 Sala 11 R$ 45,60; 2027-01-02 18:20 Sala 12 R$ 45,60; 2027-01-02 19:20 Sala 7 R$ 45,60; 2027-01-02 20:40 Sala 11 ",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Duna - Parte 3 · 2027-01-01 14:40 Sala 12 R$ 45,60; 2027-01-01 17:10 Sala 11 R$ 45,60; 2027-01-01 18:10 Sala 12 R$ 45,60; 2027-01-01 19:20 Sala 7 R$ 45,60; 2027-01-01 20:40 Sala 11 R$ 45,60; 2027-01-01 21:50 Sala 12 R$ 45,60; 2027-01-02 11:10 Sala 12 R$ 45,60; 2027-01-02 13:25 Sala 11 R$ 45,60; 2027-01-02 14:45 Sala 12 R$ 45,60; 2027-01-02 17:10 Sala 11 R$ 45,60; 2027-01-02 18:20 Sala 12 R$ 45,60; 2027-01-02 19:20 Sala 7 R$ 45,60; 2027-01-02 20:40 Sala 11 R$ 45,60; 2027-01-02 21:50 Sala 12 R$ 45,60; 2027-01-02 22:50 Sala 7 R$ 45,60; 2027-01-03 11:10 Sala 12 R",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -4639,11 +4731,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "15:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061385"
-    },
-    {
      "data": "2027-01-01",
      "hora": "20:00",
      "compra": "https://checkout.ingresso.com/?sessionId=88061474"
@@ -4688,7 +4775,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/tigre-de-papel?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Tigre De Papel · 2026-12-31 15:50 Sala 1 R$ 45,60; 2027-01-01 20:00 Sala 1 R$ 45,60; 2027-01-02 20:00 Sala 1 R$ 45,60; 2027-01-03 20:00 Sala 1 R$ 45,60; 2027-01-04 20:00 Sala 1 R$ 36,48; 2027-01-05 20:00 Sala 1 R$ 36,48; 2027-01-06 20:00 Sala 1 R$ 36,48",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Tigre De Papel · 2027-01-01 20:00 Sala 1 R$ 45,60; 2027-01-02 20:00 Sala 1 R$ 45,60; 2027-01-03 20:00 Sala 1 R$ 45,60; 2027-01-04 20:00 Sala 1 R$ 36,48; 2027-01-05 20:00 Sala 1 R$ 36,48; 2027-01-06 20:00 Sala 1 R$ 36,48",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -4705,71 +4792,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061406"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061380"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061665"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061472"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "11:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061414"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061384"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061428"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061422"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061478"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061421"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061476"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061522"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88061408"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:00",
@@ -5442,9 +5464,9 @@
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 100,31 (preço da plataforma)",
+   "preco_texto": "R$ 36,48 a R$ 98,03 (preço da plataforma)",
    "preco_min": 36.48,
-   "preco_max": 100.31,
+   "preco_max": 98.03,
    "gratis": false,
    "classificacao": "14 anos",
    "acessibilidade": "",
@@ -5455,7 +5477,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Vingadores: Doutor Destino · 2026-12-31 10:40 Sala 9 R$ 46,74; 2026-12-31 11:00 Sala 8 R$ 100,31; 2026-12-31 11:15 Sala 5 R$ 46,74; 2026-12-31 11:30 Sala 10 R$ 46,74; 2026-12-31 11:45 Sala 7 R$ 46,74; 2026-12-31 12:00 Sala 4 R$ 80,93; 2026-12-31 13:20 Sala 3 R$ 57; 2026-12-31 14:00 Sala 9 R$ 46,74; 2026-12-31 14:15 Sala 8 R$ 92,33; 2026-12-31 14:30 Sala 5 R$ 46,74; 2026-12-31 14:45 Sala 10 R$ 46,74; 2026-12-31 15:00 Sala 7 R$ 46,74; 2026-12-31 15:15 Sala 4 R$ 80,93; 2027-01-01 14:00 Sala 9 R$ 45,60; 2027-01-01 14:15 Sala 8 R$ 90,05; 2027-01-01 14:45 Sala 5 R$",
+   "trecho_fonte": "Ingresso.com · Cinemark Downtown · Vingadores: Doutor Destino · 2027-01-01 14:00 Sala 9 R$ 45,60; 2027-01-01 14:15 Sala 8 R$ 90,05; 2027-01-01 14:45 Sala 5 R$ 45,60; 2027-01-01 15:00 Sala 10 R$ 45,60; 2027-01-01 15:30 Sala 4 R$ 78,65; 2027-01-01 15:50 Sala 7 R$ 45,60; 2027-01-01 16:40 Sala 3 R$ 55,86; 2027-01-01 17:35 Sala 9 R$ 45,60; 2027-01-01 18:15 Sala 10 R$ 45,60; 2027-01-01 18:40 Sala 4 R$ 78,65; 2027-01-01 19:10 Sala 8 R$ 98,03; 2027-01-01 19:30 Sala 5 R$ 45,60; 2027-01-01 20:05 Sala 3 R$ 55,86; 2027-01-01 20:50 Sala 9 R$ 45,60; 2027-01-01 21:30 Sala 10 R$ 45,60; 2027-01-01 22:00 Sala 4",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -5473,39 +5495,9 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073781"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073719"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "16:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073654"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "13:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073747"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "16:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073332"
-    },
-    {
      "data": "2027-01-01",
      "hora": "17:10",
      "compra": "https://checkout.ingresso.com/?sessionId=88073805"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "18:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073373"
     },
     {
      "data": "2027-01-02",
@@ -5657,148 +5649,11 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Angry Birds 3 - O Filme · 2026-12-31 12:50 Sala 6 R$ 43,32; 2026-12-31 13:30 Sala 4 R$ 52,44; 2026-12-31 16:00 Sala 4 R$ 52,44; 2027-01-01 13:50 Sala 4 R$ 58,13; 2027-01-01 16:20 Sala 4 R$ 58,13; 2027-01-01 17:10 Sala 2 R$ 47,88; 2027-01-01 18:40 Sala 4 R$ 47,88; 2027-01-02 11:20 Sala 4 R$ 47,88; 2027-01-02 12:50 Sala 6 R$ 47,88; 2027-01-02 13:50 Sala 4 R$ 58,13; 2027-01-02 16:20 Sala 4 R$ 58,13; 2027-01-02 17:10 Sala 2 R$ 47,88; 2027-01-02 18:40 Sala 4 R$ 47,88; 2027-01-03 11:20 Sala 4 R$ 47,88; 2027-01-03 12:50 Sala 6 R$ 47,88; 2027-01-03 13:50 S",
+   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Angry Birds 3 - O Filme · 2027-01-01 17:10 Sala 2 R$ 47,88; 2027-01-02 11:20 Sala 4 R$ 47,88; 2027-01-02 12:50 Sala 6 R$ 47,88; 2027-01-02 13:50 Sala 4 R$ 58,13; 2027-01-02 16:20 Sala 4 R$ 58,13; 2027-01-02 17:10 Sala 2 R$ 47,88; 2027-01-02 18:40 Sala 4 R$ 47,88; 2027-01-03 11:20 Sala 4 R$ 47,88; 2027-01-03 12:50 Sala 6 R$ 47,88; 2027-01-03 13:50 Sala 4 R$ 58,13; 2027-01-03 16:20 Sala 4 R$ 58,13; 2027-01-03 17:10 Sala 2 R$ 47,88; 2027-01-03 18:40 Sala 4 R$ 47,88; 2027-01-04 12:50 Sala 6 R$ 36,48; 2027-01-04 13:50 Sala 4 R$ 44,46; 2027-01-04 16:20 S",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
    "id": "2026-12-31-cine-1210-30652"
-  },
-  {
-   "titulo": "Duna - Parte 3",
-   "areas": [
-    "Cinema"
-   ],
-   "tipo": "evento",
-   "local": "Cinemark Metropolitano Barra",
-   "endereco": "Av. Abelardo Bueno 1300",
-   "bairro": "Barra da Tijuca",
-   "regiao": "Zona Sudoeste",
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073826"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073536"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073270"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073567"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "11:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073368"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073773"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073836"
-    },
-    {
-     "data": "2027-01-02",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073793"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "11:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073783"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073366"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073390"
-    },
-    {
-     "data": "2027-01-03",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073873"
-    },
-    {
-     "data": "2027-01-04",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073576"
-    },
-    {
-     "data": "2027-01-04",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073387"
-    },
-    {
-     "data": "2027-01-04",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073580"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073905"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073539"
-    },
-    {
-     "data": "2027-01-05",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073809"
-    },
-    {
-     "data": "2027-01-06",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073598"
-    },
-    {
-     "data": "2027-01-06",
-     "hora": "18:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073589"
-    },
-    {
-     "data": "2027-01-06",
-     "hora": "21:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073798"
-    }
-   ],
-   "cartaz": null,
-   "preco_texto": "R$ 36,48 a R$ 47,88 (preço da plataforma)",
-   "preco_min": 36.48,
-   "preco_max": 47.88,
-   "gratis": false,
-   "classificacao": "14 anos",
-   "acessibilidade": "",
-   "na_rua": false,
-   "sinopse": "Título original: Dune: Part Three. Direção de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
-   "sinopse_en": "Original title: Dune: Part Three. Directed by Denis Villeneuve. United States, 2026, 167 min.",
-   "sinopse_es": "Título original: Dune: Part Three. Dirección de Denis Villeneuve. Estados Unidos, 2026, 167 min.",
-   "fonte": "Ingresso.com (extração do Todos os Rios)",
-   "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
-   "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Duna - Parte 3 · 2026-12-31 14:40 Sala 3 R$ 43,32; 2027-01-01 14:40 Sala 3 R$ 47,88; 2027-01-01 18:20 Sala 3 R$ 47,88; 2027-01-01 21:50 Sala 3 R$ 47,88; 2027-01-02 11:10 Sala 3 R$ 47,88; 2027-01-02 14:40 Sala 3 R$ 47,88; 2027-01-02 18:20 Sala 3 R$ 47,88; 2027-01-02 21:50 Sala 3 R$ 47,88; 2027-01-03 11:10 Sala 3 R$ 47,88; 2027-01-03 14:40 Sala 3 R$ 47,88; 2027-01-03 18:20 Sala 3 R$ 47,88; 2027-01-03 21:50 Sala 3 R$ 47,88; 2027-01-04 14:40 Sala 3 R$ 36,48; 2027-01-04 18:20 Sala 3 R$ 36,48; 2027-01-04 21:50 Sala 3 R$ 36,48; 2027-01-05 14:40 Sala 3 R$ ",
-   "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
-   "automatica": true,
-   "origem": "grade de multiplex",
-   "id": "2026-12-31-cine-1210-31537"
   },
   {
    "titulo": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -5811,11 +5666,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2027-01-01",
-     "hora": "21:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073358"
-    },
     {
      "data": "2027-01-02",
      "hora": "21:00",
@@ -5856,7 +5706,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Jogos Vorazes: Amanhecer Na Colheita · 2027-01-01 21:00 Sala 4 R$ 47,88; 2027-01-02 21:00 Sala 4 R$ 47,88; 2027-01-03 21:00 Sala 4 R$ 47,88; 2027-01-04 21:00 Sala 4 R$ 36,48; 2027-01-05 21:00 Sala 4 R$ 36,48; 2027-01-06 21:00 Sala 4 R$ 36,48",
+   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Jogos Vorazes: Amanhecer Na Colheita · 2027-01-02 21:00 Sala 4 R$ 47,88; 2027-01-03 21:00 Sala 4 R$ 47,88; 2027-01-04 21:00 Sala 4 R$ 36,48; 2027-01-05 21:00 Sala 4 R$ 36,48; 2027-01-06 21:00 Sala 4 R$ 36,48",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -5946,26 +5796,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073278"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073811"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073800"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073754"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:50",
      "compra": "https://checkout.ingresso.com/?sessionId=88073264"
@@ -5974,11 +5804,6 @@
      "data": "2027-01-01",
      "hora": "15:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88073543"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "16:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073552"
     },
     {
      "data": "2027-01-01",
@@ -5997,11 +5822,6 @@
     },
     {
      "data": "2027-01-01",
-     "hora": "19:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073835"
-    },
-    {
-     "data": "2027-01-01",
      "hora": "21:30",
      "compra": "https://checkout.ingresso.com/?sessionId=88073328"
     },
@@ -6014,11 +5834,6 @@
      "data": "2027-01-01",
      "hora": "22:50",
      "compra": "https://checkout.ingresso.com/?sessionId=88073815"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "23:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88073807"
     },
     {
      "data": "2027-01-02",
@@ -6370,7 +6185,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Vingadores: Doutor Destino · 2026-12-31 13:10 Sala 7 R$ 67,25; 2026-12-31 13:40 Sala 2 R$ 53,58; 2026-12-31 14:50 Sala 1 R$ 44,46; 2026-12-31 15:30 Sala 6 R$ 44,46; 2027-01-01 14:50 Sala 1 R$ 47,88; 2027-01-01 15:30 Sala 6 R$ 47,88; 2027-01-01 16:30 Sala 7 R$ 71,81; 2027-01-01 18:10 Sala 1 R$ 47,88; 2027-01-01 18:50 Sala 6 R$ 47,88; 2027-01-01 19:30 Sala 2 R$ 58,13; 2027-01-01 19:50 Sala 7 R$ 71,81; 2027-01-01 21:30 Sala 1 R$ 47,88; 2027-01-01 22:10 Sala 6 R$ 47,88; 2027-01-01 22:50 Sala 2 R$ 58,13; 2027-01-01 23:10 Sala 7 R$ 71,81; 2027-01-02 11:3",
+   "trecho_fonte": "Ingresso.com · Cinemark Metropolitano Barra · Vingadores: Doutor Destino · 2027-01-01 14:50 Sala 1 R$ 47,88; 2027-01-01 15:30 Sala 6 R$ 47,88; 2027-01-01 18:10 Sala 1 R$ 47,88; 2027-01-01 18:50 Sala 6 R$ 47,88; 2027-01-01 19:30 Sala 2 R$ 58,13; 2027-01-01 21:30 Sala 1 R$ 47,88; 2027-01-01 22:10 Sala 6 R$ 47,88; 2027-01-01 22:50 Sala 2 R$ 58,13; 2027-01-02 11:30 Sala 1 R$ 47,88; 2027-01-02 13:10 Sala 7 R$ 71,81; 2027-01-02 13:40 Sala 2 R$ 58,13; 2027-01-02 14:50 Sala 1 R$ 47,88; 2027-01-02 15:30 Sala 6 R$ 47,88; 2027-01-02 16:30 Sala 7 R$ 71,81; 2027-01-02 18:10 Sala 1 R$ 47,88; 2027-01-02 18:5",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -6387,16 +6202,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "11:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069096"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069048"
-    },
     {
      "data": "2027-01-01",
      "hora": "16:10",
@@ -6507,7 +6312,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Angry Birds 3 - O Filme · 2026-12-31 11:00 Prime 4 R$ 94,61; 2026-12-31 13:30 Prime 4 R$ 106,01; 2027-01-01 16:10 Prime 4 R$ 98,03; 2027-01-01 18:40 Prime 4 R$ 98,03; 2027-01-02 11:20 Prime 4 R$ 98,03; 2027-01-02 13:50 Prime 4 R$ 109,43; 2027-01-02 16:10 Prime 4 R$ 98,03; 2027-01-02 18:40 Prime 4 R$ 98,03; 2027-01-03 11:20 Prime 4 R$ 98,03; 2027-01-03 13:50 Prime 4 R$ 109,43; 2027-01-03 16:10 Prime 4 R$ 98,03; 2027-01-03 18:40 Prime 4 R$ 98,03; 2027-01-04 13:50 Prime 4 R$ 94,61; 2027-01-04 16:10 Prime 4 R$ 86,63; 2027-01-04 18:40 Prime 4 R$ 86,63; 2027-01",
+   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Angry Birds 3 - O Filme · 2027-01-01 16:10 Prime 4 R$ 98,03; 2027-01-01 18:40 Prime 4 R$ 98,03; 2027-01-02 11:20 Prime 4 R$ 98,03; 2027-01-02 13:50 Prime 4 R$ 109,43; 2027-01-02 16:10 Prime 4 R$ 98,03; 2027-01-02 18:40 Prime 4 R$ 98,03; 2027-01-03 11:20 Prime 4 R$ 98,03; 2027-01-03 13:50 Prime 4 R$ 109,43; 2027-01-03 16:10 Prime 4 R$ 98,03; 2027-01-03 18:40 Prime 4 R$ 98,03; 2027-01-04 13:50 Prime 4 R$ 94,61; 2027-01-04 16:10 Prime 4 R$ 86,63; 2027-01-04 18:40 Prime 4 R$ 86,63; 2027-01-05 13:50 Prime 4 R$ 94,61; 2027-01-05 16:10 Prime 4 R$ 86,63; 2027-01-",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -6524,16 +6329,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "11:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069029"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069028"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:30",
@@ -6639,7 +6434,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Duna - Parte 3 · 2026-12-31 11:20 Prime 3 R$ 94,61; 2026-12-31 14:40 Prime 3 R$ 94,61; 2027-01-01 14:30 Prime 3 R$ 98,03; 2027-01-01 18:00 Prime 3 R$ 98,03; 2027-01-01 21:20 Prime 4 R$ 98,03; 2027-01-02 14:30 Prime 3 R$ 98,03; 2027-01-02 18:00 Prime 3 R$ 98,03; 2027-01-02 21:20 Prime 4 R$ 98,03; 2027-01-03 14:30 Prime 3 R$ 98,03; 2027-01-03 18:00 Prime 3 R$ 98,03; 2027-01-03 21:20 Prime 4 R$ 98,03; 2027-01-04 14:30 Prime 3 R$ 86,63; 2027-01-04 18:00 Prime 3 R$ 86,63; 2027-01-04 21:20 Prime 4 R$ 86,63; 2027-01-05 14:30 Prime 3 R$ 86,63; 2027-01-05 18:00 Pr",
+   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Duna - Parte 3 · 2027-01-01 14:30 Prime 3 R$ 98,03; 2027-01-01 18:00 Prime 3 R$ 98,03; 2027-01-01 21:20 Prime 4 R$ 98,03; 2027-01-02 14:30 Prime 3 R$ 98,03; 2027-01-02 18:00 Prime 3 R$ 98,03; 2027-01-02 21:20 Prime 4 R$ 98,03; 2027-01-03 14:30 Prime 3 R$ 98,03; 2027-01-03 18:00 Prime 3 R$ 98,03; 2027-01-03 21:20 Prime 4 R$ 98,03; 2027-01-04 14:30 Prime 3 R$ 86,63; 2027-01-04 18:00 Prime 3 R$ 86,63; 2027-01-04 21:20 Prime 4 R$ 86,63; 2027-01-05 14:30 Prime 3 R$ 86,63; 2027-01-05 18:00 Prime 3 R$ 86,63; 2027-01-05 21:20 Prime 4 R$ 86,63; 2027-01-06 14:30 Pr",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -6728,21 +6523,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "10:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069024"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069118"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88069061"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:10",
@@ -6998,7 +6778,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Vingadores: Doutor Destino · 2026-12-31 10:40 Prime 1 R$ 107,15; 2026-12-31 13:10 Prime 2 R$ 95,75; 2026-12-31 14:10 Prime 1 R$ 107,15; 2027-01-01 14:10 Prime 1 R$ 109,43; 2027-01-01 16:30 Prime 2 R$ 98,03; 2027-01-01 17:30 Prime 1 R$ 109,43; 2027-01-01 19:50 Prime 2 R$ 98,03; 2027-01-01 20:50 Prime 1 R$ 109,43; 2027-01-01 21:40 Prime 3 R$ 98,03; 2027-01-02 11:00 Prime 1 R$ 109,43; 2027-01-02 13:10 Prime 2 R$ 98,03; 2027-01-02 14:10 Prime 1 R$ 109,43; 2027-01-02 16:30 Prime 2 R$ 98,03; 2027-01-02 17:30 Prime 1 R$ 109,43; 2027-01-02 19:50 Prime 2 R$ 98,03;",
+   "trecho_fonte": "Ingresso.com · Cinemark Village Mall · Vingadores: Doutor Destino · 2027-01-01 14:10 Prime 1 R$ 109,43; 2027-01-01 16:30 Prime 2 R$ 98,03; 2027-01-01 17:30 Prime 1 R$ 109,43; 2027-01-01 19:50 Prime 2 R$ 98,03; 2027-01-01 20:50 Prime 1 R$ 109,43; 2027-01-01 21:40 Prime 3 R$ 98,03; 2027-01-02 11:00 Prime 1 R$ 109,43; 2027-01-02 13:10 Prime 2 R$ 98,03; 2027-01-02 14:10 Prime 1 R$ 109,43; 2027-01-02 16:30 Prime 2 R$ 98,03; 2027-01-02 17:30 Prime 1 R$ 109,43; 2027-01-02 19:50 Prime 2 R$ 98,03; 2027-01-02 20:50 Prime 1 R$ 109,43; 2027-01-02 21:40 Prime 3 R$ 98,03; 2027-01-02 23:10 Prime 2 R$ 98,03; ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -12842,16 +12622,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041377"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88039692"
-    },
-    {
      "data": "2027-01-01",
      "hora": "16:00",
      "compra": "https://checkout.ingresso.com/?sessionId=88042890"
@@ -12936,7 +12706,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinépolis Rio Design Barra · Angry Birds 3 - O Filme · 2026-12-31 12:00 Sala 1 R$ 100,31; 2026-12-31 14:30 Sala 1 R$ 100,31; 2027-01-01 16:00 Sala 1 R$ 100,31; 2027-01-02 13:00 Sala 1 R$ 100,31; 2027-01-02 14:30 Sala 3 R$ 100,31; 2027-01-02 15:20 Sala 1 R$ 100,31; 2027-01-02 17:00 Sala 3 R$ 109,43; 2027-01-03 13:00 Sala 1 R$ 100,31; 2027-01-03 15:20 Sala 1 R$ 100,31; 2027-01-03 17:00 Sala 3 R$ 109,43; 2027-01-04 13:15 Sala 1 R$ 84,35; 2027-01-04 16:00 Sala 1 R$ 84,35; 2027-01-05 12:00 Sala 1 R$ 84,35; 2027-01-05 14:20 Sala 1 R$ 84,35; 2027-01-06 13:15 Sala 1 R$ 84,35; 2027-01-06",
+   "trecho_fonte": "Ingresso.com · Cinépolis Rio Design Barra · Angry Birds 3 - O Filme · 2027-01-01 16:00 Sala 1 R$ 100,31; 2027-01-02 13:00 Sala 1 R$ 100,31; 2027-01-02 14:30 Sala 3 R$ 100,31; 2027-01-02 15:20 Sala 1 R$ 100,31; 2027-01-02 17:00 Sala 3 R$ 109,43; 2027-01-03 13:00 Sala 1 R$ 100,31; 2027-01-03 15:20 Sala 1 R$ 100,31; 2027-01-03 17:00 Sala 3 R$ 109,43; 2027-01-04 13:15 Sala 1 R$ 84,35; 2027-01-04 16:00 Sala 1 R$ 84,35; 2027-01-05 12:00 Sala 1 R$ 84,35; 2027-01-05 14:20 Sala 1 R$ 84,35; 2027-01-06 13:15 Sala 1 R$ 84,35; 2027-01-06 16:00 Sala 1 R$ 84,35",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -12953,11 +12723,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88039550"
-    },
     {
      "data": "2027-01-01",
      "hora": "16:30",
@@ -13028,7 +12793,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinépolis Rio Design Barra · Duna - Parte 3 · 2026-12-31 13:00 Sala 3 R$ 100,31; 2027-01-01 16:30 Sala 3 R$ 100,31; 2027-01-01 20:00 Sala 3 R$ 109,43; 2027-01-02 20:00 Sala 3 R$ 109,43; 2027-01-03 13:20 Sala 3 R$ 100,31; 2027-01-03 20:00 Sala 3 R$ 109,43; 2027-01-04 14:35 Sala 3 R$ 84,35; 2027-01-04 18:45 Sala 3 R$ 88,91; 2027-01-05 15:00 Sala 3 R$ 84,35; 2027-01-05 19:15 Sala 3 R$ 88,91; 2027-01-06 14:30 Sala 3 R$ 84,35; 2027-01-06 18:45 Sala 3 R$ 88,91",
+   "trecho_fonte": "Ingresso.com · Cinépolis Rio Design Barra · Duna - Parte 3 · 2027-01-01 16:30 Sala 3 R$ 100,31; 2027-01-01 20:00 Sala 3 R$ 109,43; 2027-01-02 20:00 Sala 3 R$ 109,43; 2027-01-03 13:20 Sala 3 R$ 100,31; 2027-01-03 20:00 Sala 3 R$ 109,43; 2027-01-04 14:35 Sala 3 R$ 84,35; 2027-01-04 18:45 Sala 3 R$ 88,91; 2027-01-05 15:00 Sala 3 R$ 84,35; 2027-01-05 19:15 Sala 3 R$ 88,91; 2027-01-06 14:30 Sala 3 R$ 84,35; 2027-01-06 18:45 Sala 3 R$ 88,91",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -13117,16 +12882,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041428"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88039701"
-    },
     {
      "data": "2027-01-01",
      "hora": "17:30",
@@ -13257,7 +13012,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · Cinépolis Rio Design Barra · Vingadores: Doutor Destino · 2026-12-31 12:30 Sala 2 R$ 100,31; 2026-12-31 15:40 Sala 2 R$ 100,31; 2027-01-01 17:30 Sala 2 R$ 109,43; 2027-01-01 18:40 Sala 1 R$ 109,43; 2027-01-01 21:00 Sala 2 R$ 109,43; 2027-01-02 14:00 Sala 2 R$ 100,31; 2027-01-02 17:40 Sala 1 R$ 109,43; 2027-01-02 18:00 Sala 2 R$ 109,43; 2027-01-02 21:20 Sala 2 R$ 109,43; 2027-01-03 14:00 Sala 2 R$ 100,31; 2027-01-03 17:40 Sala 1 R$ 109,43; 2027-01-03 18:00 Sala 2 R$ 109,43; 2027-01-03 21:20 Sala 2 R$ 109,43; 2027-01-04 14:00 Sala 2 R$ 84,35; 2027-01-04 17:30 Sala 2 R$ 88,91; 2027",
+   "trecho_fonte": "Ingresso.com · Cinépolis Rio Design Barra · Vingadores: Doutor Destino · 2027-01-01 17:30 Sala 2 R$ 109,43; 2027-01-01 18:40 Sala 1 R$ 109,43; 2027-01-01 21:00 Sala 2 R$ 109,43; 2027-01-02 14:00 Sala 2 R$ 100,31; 2027-01-02 17:40 Sala 1 R$ 109,43; 2027-01-02 18:00 Sala 2 R$ 109,43; 2027-01-02 21:20 Sala 2 R$ 109,43; 2027-01-03 14:00 Sala 2 R$ 100,31; 2027-01-03 17:40 Sala 1 R$ 109,43; 2027-01-03 18:00 Sala 2 R$ 109,43; 2027-01-03 21:20 Sala 2 R$ 109,43; 2027-01-04 14:00 Sala 2 R$ 84,35; 2027-01-04 17:30 Sala 2 R$ 88,91; 2027-01-04 19:30 Sala 1 R$ 88,91; 2027-01-04 21:00 Sala 2 R$ 88,91; 2027-0",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -26016,29 +25771,9 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044677"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044773"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044621"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044627"
-    },
-    {
      "data": "2027-01-01",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044906"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089950"
     },
     {
      "data": "2027-01-01",
@@ -26048,7 +25783,7 @@
     {
      "data": "2027-01-01",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044655"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089966"
     },
     {
      "data": "2027-01-01",
@@ -26058,12 +25793,12 @@
     {
      "data": "2027-01-01",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044764"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089946"
     },
     {
      "data": "2027-01-02",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044809"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089952"
     },
     {
      "data": "2027-01-02",
@@ -26078,7 +25813,7 @@
     {
      "data": "2027-01-02",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044708"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089953"
     },
     {
      "data": "2027-01-02",
@@ -26088,7 +25823,7 @@
     {
      "data": "2027-01-02",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044804"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089968"
     },
     {
      "data": "2027-01-02",
@@ -26098,12 +25833,12 @@
     {
      "data": "2027-01-02",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044659"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089963"
     },
     {
      "data": "2027-01-03",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88045008"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089958"
     },
     {
      "data": "2027-01-03",
@@ -26118,7 +25853,7 @@
     {
      "data": "2027-01-03",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88045001"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089967"
     },
     {
      "data": "2027-01-03",
@@ -26128,7 +25863,7 @@
     {
      "data": "2027-01-03",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88045023"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089947"
     },
     {
      "data": "2027-01-03",
@@ -26138,12 +25873,12 @@
     {
      "data": "2027-01-03",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044880"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089961"
     },
     {
      "data": "2027-01-04",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044719"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089948"
     },
     {
      "data": "2027-01-04",
@@ -26158,7 +25893,7 @@
     {
      "data": "2027-01-04",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044821"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089962"
     },
     {
      "data": "2027-01-04",
@@ -26168,7 +25903,7 @@
     {
      "data": "2027-01-04",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044629"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089957"
     },
     {
      "data": "2027-01-04",
@@ -26178,12 +25913,12 @@
     {
      "data": "2027-01-04",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044896"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089949"
     },
     {
      "data": "2027-01-05",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044697"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089954"
     },
     {
      "data": "2027-01-05",
@@ -26198,7 +25933,7 @@
     {
      "data": "2027-01-05",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044706"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089960"
     },
     {
      "data": "2027-01-05",
@@ -26208,7 +25943,7 @@
     {
      "data": "2027-01-05",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044624"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089956"
     },
     {
      "data": "2027-01-05",
@@ -26218,12 +25953,12 @@
     {
      "data": "2027-01-05",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044822"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089943"
     },
     {
      "data": "2027-01-06",
      "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044894"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089955"
     },
     {
      "data": "2027-01-06",
@@ -26238,7 +25973,7 @@
     {
      "data": "2027-01-06",
      "hora": "14:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044901"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089944"
     },
     {
      "data": "2027-01-06",
@@ -26248,7 +25983,7 @@
     {
      "data": "2027-01-06",
      "hora": "16:50",
-     "compra": "https://checkout.ingresso.com/?sessionId=88045032"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089964"
     },
     {
      "data": "2027-01-06",
@@ -26258,13 +25993,13 @@
     {
      "data": "2027-01-06",
      "hora": "19:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044837"
+     "compra": "https://checkout.ingresso.com/?sessionId=88089965"
     }
    ],
    "cartaz": null,
-   "preco_texto": "R$ 29,64 a R$ 50,16 (preço da plataforma)",
+   "preco_texto": "R$ 29,64 a R$ 54,72 (preço da plataforma)",
    "preco_min": 29.64,
-   "preco_max": 50.16,
+   "preco_max": 54.72,
    "gratis": false,
    "classificacao": "6 anos",
    "acessibilidade": "",
@@ -26275,7 +26010,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Angry Birds 3 - O Filme · 2026-12-31 12:30 Sala 10 R$ 50,16; 2026-12-31 13:15 Sala 8 R$ 50,16; 2026-12-31 13:30 Sala 3 R$ 50,16; 2026-12-31 14:40 Sala 10 R$ 50,16; 2027-01-01 14:40 Sala 10 R$ 50,16; 2027-01-01 15:35 Sala 3 R$ 50,16; 2027-01-01 16:50 Sala 10 R$ 50,16; 2027-01-01 18:25 Sala 8 R$ 50,16; 2027-01-01 19:00 Sala 10 R$ 50,16; 2027-01-02 12:30 Sala 10 R$ 50,16; 2027-01-02 13:15 Sala 8 R$ 50,16; 2027-01-02 13:30 Sala 3 R$ 50,16; 2027-01-02 14:40 Sala 10 R$ 50,16; 2027-01-02 15:35 Sala 3 R$ 50,16; 2027-01-02 16:50 Sala 10 R$ 50,16; 2027-01-02 ",
+   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Angry Birds 3 - O Filme · 2027-01-01 14:40 Sala 10 R$ 54,72; 2027-01-01 15:35 Sala 3 R$ 50,16; 2027-01-01 16:50 Sala 10 R$ 54,72; 2027-01-01 18:25 Sala 8 R$ 50,16; 2027-01-01 19:00 Sala 10 R$ 54,72; 2027-01-02 12:30 Sala 10 R$ 54,72; 2027-01-02 13:15 Sala 8 R$ 50,16; 2027-01-02 13:30 Sala 3 R$ 50,16; 2027-01-02 14:40 Sala 10 R$ 54,72; 2027-01-02 15:35 Sala 3 R$ 50,16; 2027-01-02 16:50 Sala 10 R$ 54,72; 2027-01-02 18:25 Sala 8 R$ 50,16; 2027-01-02 19:00 Sala 10 R$ 54,72; 2027-01-03 12:30 Sala 10 R$ 54,72; 2027-01-03 13:15 Sala 8 R$ 50,16; 2027-01-03 ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -26589,11 +26324,6 @@
    "regiao": "Zona Norte",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "14:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044816"
-    },
-    {
      "data": "2027-01-01",
      "hora": "19:10",
      "compra": "https://checkout.ingresso.com/?sessionId=88044682"
@@ -26663,7 +26393,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Os Farofeiros 3 · 2026-12-31 14:30 Sala 9 R$ 50,16; 2027-01-01 19:10 Sala 9 R$ 50,16; 2027-01-02 14:00 Sala 9 R$ 50,16; 2027-01-02 19:10 Sala 9 R$ 50,16; 2027-01-03 14:00 Sala 9 R$ 50,16; 2027-01-03 19:10 Sala 9 R$ 50,16; 2027-01-04 14:00 Sala 9 R$ 29,64; 2027-01-04 19:10 Sala 9 R$ 29,64; 2027-01-05 14:00 Sala 9 R$ 41,04; 2027-01-05 19:10 Sala 9 R$ 41,04; 2027-01-06 14:00 Sala 9 R$ 41,04; 2027-01-06 19:10 Sala 9 R$ 41,04",
+   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Os Farofeiros 3 · 2027-01-01 19:10 Sala 9 R$ 50,16; 2027-01-02 14:00 Sala 9 R$ 50,16; 2027-01-02 19:10 Sala 9 R$ 50,16; 2027-01-03 14:00 Sala 9 R$ 50,16; 2027-01-03 19:10 Sala 9 R$ 50,16; 2027-01-04 14:00 Sala 9 R$ 29,64; 2027-01-04 19:10 Sala 9 R$ 29,64; 2027-01-05 14:00 Sala 9 R$ 41,04; 2027-01-05 19:10 Sala 9 R$ 41,04; 2027-01-06 14:00 Sala 9 R$ 41,04; 2027-01-06 19:10 Sala 9 R$ 41,04",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -26742,31 +26472,6 @@
    "bairro": "Cachambi",
    "regiao": "Zona Norte",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044610"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044612"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044924"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044633"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044799"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:00",
@@ -27332,7 +27037,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Vingadores: Doutor Destino · 2026-12-31 12:45 Sala 5 R$ 50,16; 2026-12-31 13:00 Sala 7 R$ 50,16; 2026-12-31 13:45 Sala 6 R$ 50,16; 2026-12-31 14:15 Sala 1 R$ 50,16; 2026-12-31 14:20 Sala 4 R$ 50,16; 2027-01-01 15:00 Sala 4 R$ 50,16; 2027-01-01 15:45 Sala 5 R$ 50,16; 2027-01-01 16:00 Sala 7 R$ 50,16; 2027-01-01 16:10 Sala 9 R$ 50,16; 2027-01-01 16:45 Sala 6 R$ 50,16; 2027-01-01 17:15 Sala 1 R$ 50,16; 2027-01-01 18:00 Sala 4 R$ 50,16; 2027-01-01 18:45 Sala 5 R$ 50,16; 2027-01-01 19:00 Sala 7 R$ 50,16; 2027-01-01 19:45 Sala 6 R$ 50,16; 2027-01-01 20:15",
+   "trecho_fonte": "Ingresso.com · UCI Kinoplex Norte Shopping · Vingadores: Doutor Destino · 2027-01-01 15:00 Sala 4 R$ 50,16; 2027-01-01 15:45 Sala 5 R$ 50,16; 2027-01-01 16:00 Sala 7 R$ 50,16; 2027-01-01 16:10 Sala 9 R$ 50,16; 2027-01-01 16:45 Sala 6 R$ 50,16; 2027-01-01 17:15 Sala 1 R$ 50,16; 2027-01-01 18:00 Sala 4 R$ 50,16; 2027-01-01 18:45 Sala 5 R$ 50,16; 2027-01-01 19:00 Sala 7 R$ 50,16; 2027-01-01 19:45 Sala 6 R$ 50,16; 2027-01-01 20:15 Sala 1 R$ 50,16; 2027-01-01 21:00 Sala 4 R$ 50,16; 2027-01-01 21:10 Sala 10 R$ 54,72; 2027-01-01 21:20 Sala 9 R$ 50,16; 2027-01-01 21:45 Sala 5 R$ 50,16; 2027-01-02 12:4",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -27349,21 +27054,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041646"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041658"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041680"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:40",
@@ -27724,7 +27414,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Angry Birds 3 - O Filme · 2026-12-31 12:30 Sala 14 R$ 59,27; 2026-12-31 13:00 Sala 6 R$ 59,27; 2026-12-31 14:00 Sala 5 R$ 59,27; 2027-01-01 14:40 Sala 14 R$ 59,27; 2027-01-01 15:10 Sala 6 R$ 59,27; 2027-01-01 16:10 Sala 5 R$ 59,27; 2027-01-01 16:50 Sala 14 R$ 59,27; 2027-01-01 17:20 Sala 6 R$ 59,27; 2027-01-01 18:20 Sala 5 R$ 59,27; 2027-01-01 19:00 Sala 14 R$ 59,27; 2027-01-01 19:30 Sala 6 R$ 59,27; 2027-01-01 20:30 Sala 5 R$ 59,27; 2027-01-02 12:30 Sala 14 R$ 59,27; 2027-01-02 13:00 Sala 6 R$ 59,27; 2027-01-02 14:00 Sala 5 R$ 59,27; 2027-01-02 14:40 ",
+   "trecho_fonte": "Ingresso.com · UCI New York City Center · Angry Birds 3 - O Filme · 2027-01-01 14:40 Sala 14 R$ 59,27; 2027-01-01 15:10 Sala 6 R$ 59,27; 2027-01-01 16:10 Sala 5 R$ 59,27; 2027-01-01 16:50 Sala 14 R$ 59,27; 2027-01-01 17:20 Sala 6 R$ 59,27; 2027-01-01 18:20 Sala 5 R$ 59,27; 2027-01-01 19:00 Sala 14 R$ 59,27; 2027-01-01 19:30 Sala 6 R$ 59,27; 2027-01-01 20:30 Sala 5 R$ 59,27; 2027-01-02 12:30 Sala 14 R$ 59,27; 2027-01-02 13:00 Sala 6 R$ 59,27; 2027-01-02 14:00 Sala 5 R$ 59,27; 2027-01-02 14:40 Sala 14 R$ 59,27; 2027-01-02 15:10 Sala 6 R$ 59,27; 2027-01-02 16:10 Sala 5 R$ 59,27; 2027-01-02 16:50 ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -27833,16 +27523,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88040398"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041706"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:40",
@@ -28088,7 +27768,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Duna - Parte 3 · 2026-12-31 12:30 Sala 4 R$ 61,55; 2026-12-31 13:40 Sala 7 R$ 59,27; 2027-01-01 15:40 Sala 4 R$ 61,55; 2027-01-01 17:00 Sala 7 R$ 59,27; 2027-01-01 18:50 Sala 4 R$ 61,55; 2027-01-01 20:20 Sala 7 R$ 59,27; 2027-01-01 21:25 Sala 10 R$ 59,27; 2027-01-01 22:00 Sala 4 R$ 61,55; 2027-01-02 12:30 Sala 4 R$ 61,55; 2027-01-02 13:40 Sala 7 R$ 59,27; 2027-01-02 15:40 Sala 4 R$ 61,55; 2027-01-02 17:00 Sala 7 R$ 59,27; 2027-01-02 18:50 Sala 4 R$ 61,55; 2027-01-02 20:20 Sala 7 R$ 59,27; 2027-01-02 21:25 Sala 10 R$ 59,27; 2027-01-02 22:00 Sala 4 R$ 61",
+   "trecho_fonte": "Ingresso.com · UCI New York City Center · Duna - Parte 3 · 2027-01-01 15:40 Sala 4 R$ 61,55; 2027-01-01 17:00 Sala 7 R$ 59,27; 2027-01-01 18:50 Sala 4 R$ 61,55; 2027-01-01 20:20 Sala 7 R$ 59,27; 2027-01-01 21:25 Sala 10 R$ 59,27; 2027-01-01 22:00 Sala 4 R$ 61,55; 2027-01-02 12:30 Sala 4 R$ 61,55; 2027-01-02 13:40 Sala 7 R$ 59,27; 2027-01-02 15:40 Sala 4 R$ 61,55; 2027-01-02 17:00 Sala 7 R$ 59,27; 2027-01-02 18:50 Sala 4 R$ 61,55; 2027-01-02 20:20 Sala 7 R$ 59,27; 2027-01-02 21:25 Sala 10 R$ 59,27; 2027-01-02 22:00 Sala 4 R$ 61,55; 2027-01-03 12:30 Sala 4 R$ 61,55; 2027-01-03 13:40 Sala 7 R$ 59",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -28105,11 +27785,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041736"
-    },
     {
      "data": "2027-01-01",
      "hora": "19:00",
@@ -28180,7 +27855,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Enfeitiçadas: Bem-Vindos A Hexe · 2026-12-31 14:00 Sala 10 R$ 59,27; 2027-01-01 19:00 Sala 10 R$ 59,27; 2027-01-02 14:00 Sala 10 R$ 59,27; 2027-01-02 19:00 Sala 10 R$ 59,27; 2027-01-03 14:00 Sala 10 R$ 59,27; 2027-01-03 19:00 Sala 10 R$ 59,27; 2027-01-04 14:00 Sala 10 R$ 34,20; 2027-01-04 19:00 Sala 10 R$ 34,20; 2027-01-05 14:00 Sala 10 R$ 45,60; 2027-01-05 19:00 Sala 10 R$ 45,60; 2027-01-06 14:00 Sala 10 R$ 45,60; 2027-01-06 19:00 Sala 10 R$ 45,60",
+   "trecho_fonte": "Ingresso.com · UCI New York City Center · Enfeitiçadas: Bem-Vindos A Hexe · 2027-01-01 19:00 Sala 10 R$ 59,27; 2027-01-02 14:00 Sala 10 R$ 59,27; 2027-01-02 19:00 Sala 10 R$ 59,27; 2027-01-03 14:00 Sala 10 R$ 59,27; 2027-01-03 19:00 Sala 10 R$ 59,27; 2027-01-04 14:00 Sala 10 R$ 34,20; 2027-01-04 19:00 Sala 10 R$ 34,20; 2027-01-05 14:00 Sala 10 R$ 45,60; 2027-01-05 19:00 Sala 10 R$ 45,60; 2027-01-06 14:00 Sala 10 R$ 45,60; 2027-01-06 19:00 Sala 10 R$ 45,60",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -28494,11 +28169,6 @@
    "regiao": "Zona Sudoeste",
    "sessoes": [
     {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88040131"
-    },
-    {
      "data": "2027-01-02",
      "hora": "13:40",
      "compra": "https://checkout.ingresso.com/?sessionId=88040191"
@@ -28538,7 +28208,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/os-farofeiros-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Os Farofeiros 3 · 2026-12-31 13:40 Sala 1 R$ 59,27; 2027-01-02 13:40 Sala 1 R$ 59,27; 2027-01-03 13:40 Sala 1 R$ 59,27; 2027-01-04 13:40 Sala 1 R$ 34,20; 2027-01-05 13:40 Sala 1 R$ 45,60; 2027-01-06 13:40 Sala 1 R$ 45,60",
+   "trecho_fonte": "Ingresso.com · UCI New York City Center · Os Farofeiros 3 · 2027-01-02 13:40 Sala 1 R$ 59,27; 2027-01-03 13:40 Sala 1 R$ 59,27; 2027-01-04 13:40 Sala 1 R$ 34,20; 2027-01-05 13:40 Sala 1 R$ 45,60; 2027-01-06 13:40 Sala 1 R$ 45,60",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -28555,11 +28225,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:40",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041742"
-    },
     {
      "data": "2027-01-01",
      "hora": "19:00",
@@ -28600,7 +28265,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/tigre-de-papel?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Tigre De Papel · 2026-12-31 13:40 Sala 8 R$ 91,19; 2027-01-01 19:00 Sala 8 R$ 91,19; 2027-01-02 13:40 Sala 8 R$ 91,19; 2027-01-02 19:00 Sala 8 R$ 91,19; 2027-01-03 13:40 Sala 8 R$ 91,19; 2027-01-03 19:00 Sala 8 R$ 91,19",
+   "trecho_fonte": "Ingresso.com · UCI New York City Center · Tigre De Papel · 2027-01-01 19:00 Sala 8 R$ 91,19; 2027-01-02 13:40 Sala 8 R$ 91,19; 2027-01-02 19:00 Sala 8 R$ 91,19; 2027-01-03 13:40 Sala 8 R$ 91,19; 2027-01-03 19:00 Sala 8 R$ 91,19",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -28741,36 +28406,6 @@
    "bairro": "Barra da Tijuca",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041644"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "12:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88042655"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041622"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88040112"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041989"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88041789"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:30",
@@ -29656,7 +29291,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI New York City Center · Vingadores: Doutor Destino · 2026-12-31 12:30 Sala 11 R$ 100,31; 2026-12-31 12:45 Sala 17 R$ 59,27; 2026-12-31 13:00 Sala 18 R$ 59,27; 2026-12-31 13:00 Sala 3 R$ 59,27; 2026-12-31 13:30 Sala 2 R$ 59,27; 2026-12-31 14:00 Sala 13 R$ 66,11; 2026-12-31 14:15 Sala 9 R$ 91,19; 2027-01-01 14:30 Sala 15 R$ 59,27; 2027-01-01 15:00 Sala 12 R$ 59,27; 2027-01-01 15:40 Sala 11 R$ 100,31; 2027-01-01 15:55 Sala 17 R$ 59,27; 2027-01-01 16:10 Sala 3 R$ 59,27; 2027-01-01 16:20 Sala 18 R$ 59,27; 2027-01-01 16:50 Sala 2 R$ 59,27; 2027-01-01 17:20 Sala 13 R$ 66,11; 2027-01",
+   "trecho_fonte": "Ingresso.com · UCI New York City Center · Vingadores: Doutor Destino · 2027-01-01 14:30 Sala 15 R$ 59,27; 2027-01-01 15:00 Sala 12 R$ 59,27; 2027-01-01 15:40 Sala 11 R$ 100,31; 2027-01-01 15:55 Sala 17 R$ 59,27; 2027-01-01 16:10 Sala 3 R$ 59,27; 2027-01-01 16:20 Sala 18 R$ 59,27; 2027-01-01 16:50 Sala 2 R$ 59,27; 2027-01-01 17:20 Sala 13 R$ 66,11; 2027-01-01 17:35 Sala 9 R$ 91,19; 2027-01-01 17:50 Sala 15 R$ 59,27; 2027-01-01 18:20 Sala 12 R$ 59,27; 2027-01-01 18:50 Sala 11 R$ 100,31; 2027-01-01 19:05 Sala 17 R$ 59,27; 2027-01-01 19:20 Sala 3 R$ 59,27; 2027-01-01 19:40 Sala 18 R$ 59,27; 2027-0",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -29673,16 +29308,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043639"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043781"
-    },
     {
      "data": "2027-01-01",
      "hora": "16:05",
@@ -29863,7 +29488,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Park Campo Grande · Angry Birds 3 - O Filme · 2026-12-31 12:30 Sala 6 R$ 47,88; 2026-12-31 14:00 Sala 3 R$ 47,88; 2027-01-01 16:05 Sala 3 R$ 47,88; 2027-01-01 16:50 Sala 6 R$ 47,88; 2027-01-01 18:55 Sala 6 R$ 47,88; 2027-01-02 12:30 Sala 6 R$ 47,88; 2027-01-02 14:00 Sala 3 R$ 47,88; 2027-01-02 14:40 Sala 6 R$ 47,88; 2027-01-02 16:05 Sala 3 R$ 47,88; 2027-01-02 16:50 Sala 6 R$ 47,88; 2027-01-02 18:55 Sala 6 R$ 47,88; 2027-01-03 12:30 Sala 6 R$ 47,88; 2027-01-03 14:00 Sala 3 R$ 47,88; 2027-01-03 14:40 Sala 6 R$ 47,88; 2027-01-03 16:05 Sala 3 R$ 47,88; 2027-01-03 16:50 Sala 6 R",
+   "trecho_fonte": "Ingresso.com · UCI Park Campo Grande · Angry Birds 3 - O Filme · 2027-01-01 16:05 Sala 3 R$ 47,88; 2027-01-01 16:50 Sala 6 R$ 47,88; 2027-01-01 18:55 Sala 6 R$ 47,88; 2027-01-02 12:30 Sala 6 R$ 47,88; 2027-01-02 14:00 Sala 3 R$ 47,88; 2027-01-02 14:40 Sala 6 R$ 47,88; 2027-01-02 16:05 Sala 3 R$ 47,88; 2027-01-02 16:50 Sala 6 R$ 47,88; 2027-01-02 18:55 Sala 6 R$ 47,88; 2027-01-03 12:30 Sala 6 R$ 47,88; 2027-01-03 14:00 Sala 3 R$ 47,88; 2027-01-03 14:40 Sala 6 R$ 47,88; 2027-01-03 16:05 Sala 3 R$ 47,88; 2027-01-03 16:50 Sala 6 R$ 47,88; 2027-01-03 18:55 Sala 6 R$ 47,88; 2027-01-04 12:30 Sala 6 R",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -30208,26 +29833,6 @@
    "bairro": "Campo Grande",
    "regiao": "Zona Oeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "12:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88044038"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:20",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043715"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043775"
-    },
-    {
-     "data": "2027-01-01",
-     "hora": "15:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043867"
-    },
     {
      "data": "2027-01-01",
      "hora": "15:30",
@@ -30728,7 +30333,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Park Campo Grande · Vingadores: Doutor Destino · 2026-12-31 12:30 Sala 1 R$ 60,41; 2026-12-31 13:20 Sala 2 R$ 47,88; 2026-12-31 14:00 Sala 5 R$ 47,88; 2027-01-01 15:00 Sala 4 R$ 47,88; 2027-01-01 15:30 Sala 1 R$ 60,41; 2027-01-01 16:00 Sala 7 R$ 47,88; 2027-01-01 16:20 Sala 2 R$ 47,88; 2027-01-01 17:00 Sala 5 R$ 47,88; 2027-01-01 18:00 Sala 4 R$ 47,88; 2027-01-01 18:30 Sala 1 R$ 60,41; 2027-01-01 19:00 Sala 7 R$ 47,88; 2027-01-01 19:20 Sala 2 R$ 47,88; 2027-01-01 20:00 Sala 5 R$ 47,88; 2027-01-01 21:00 Sala 4 R$ 47,88; 2027-01-01 21:30 Sala 1 R$ 60,41; 2027-01-01 22:00 Sala ",
+   "trecho_fonte": "Ingresso.com · UCI Park Campo Grande · Vingadores: Doutor Destino · 2027-01-01 15:30 Sala 1 R$ 60,41; 2027-01-01 16:00 Sala 7 R$ 47,88; 2027-01-01 16:20 Sala 2 R$ 47,88; 2027-01-01 17:00 Sala 5 R$ 47,88; 2027-01-01 18:00 Sala 4 R$ 47,88; 2027-01-01 18:30 Sala 1 R$ 60,41; 2027-01-01 19:00 Sala 7 R$ 47,88; 2027-01-01 19:20 Sala 2 R$ 47,88; 2027-01-01 20:00 Sala 5 R$ 47,88; 2027-01-01 21:00 Sala 4 R$ 47,88; 2027-01-01 21:30 Sala 1 R$ 60,41; 2027-01-01 22:00 Sala 7 R$ 47,88; 2027-01-02 12:30 Sala 1 R$ 60,41; 2027-01-02 13:00 Sala 7 R$ 47,88; 2027-01-02 13:20 Sala 2 R$ 47,88; 2027-01-02 14:00 Sala ",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -30745,16 +30350,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043581"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "15:10",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043541"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:00",
@@ -30915,7 +30510,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/angry-birds-3-o-filme?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Angry Birds 3 - O Filme · 2026-12-31 13:00 Sala 2 R$ 66,11; 2026-12-31 15:10 Sala 2 R$ 66,11; 2027-01-01 14:00 Sala 2 R$ 66,11; 2027-01-01 16:15 Sala 2 R$ 66,11; 2027-01-01 18:30 Sala 2 R$ 66,11; 2027-01-01 20:45 Sala 2 R$ 66,11; 2027-01-02 12:50 Sala 2 R$ 66,11; 2027-01-02 15:00 Sala 2 R$ 66,11; 2027-01-02 17:10 Sala 2 R$ 66,11; 2027-01-02 19:20 Sala 2 R$ 66,11; 2027-01-02 21:30 Sala 2 R$ 66,11; 2027-01-03 12:50 Sala 2 R$ 66,11; 2027-01-03 15:00 Sala 2 R$ 66,11; 2027-01-03 17:10 Sala 2 R$ 66,11; 2027-01-03 19:20 Sala 2 R$ 66,11; 2027-01-03 21:30 Sala 2 R$",
+   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Angry Birds 3 - O Filme · 2027-01-01 14:00 Sala 2 R$ 66,11; 2027-01-01 16:15 Sala 2 R$ 66,11; 2027-01-01 18:30 Sala 2 R$ 66,11; 2027-01-01 20:45 Sala 2 R$ 66,11; 2027-01-02 12:50 Sala 2 R$ 66,11; 2027-01-02 15:00 Sala 2 R$ 66,11; 2027-01-02 17:10 Sala 2 R$ 66,11; 2027-01-02 19:20 Sala 2 R$ 66,11; 2027-01-02 21:30 Sala 2 R$ 66,11; 2027-01-03 12:50 Sala 2 R$ 66,11; 2027-01-03 15:00 Sala 2 R$ 66,11; 2027-01-03 17:10 Sala 2 R$ 66,11; 2027-01-03 19:20 Sala 2 R$ 66,11; 2027-01-03 21:30 Sala 2 R$ 66,11; 2027-01-04 12:50 Sala 2 R$ 57; 2027-01-04 15:00 Sala 2 R$ 57",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -30932,11 +30527,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:15",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043546"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:20",
@@ -31012,7 +30602,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/duna-parte-3?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Duna - Parte 3 · 2026-12-31 13:15 Sala 3 R$ 66,11; 2027-01-01 14:20 Sala 3 R$ 66,11; 2027-01-01 17:30 Sala 3 R$ 66,11; 2027-01-02 13:35 Sala 3 R$ 66,11; 2027-01-02 16:45 Sala 3 R$ 66,11; 2027-01-03 13:35 Sala 3 R$ 66,11; 2027-01-03 16:45 Sala 3 R$ 66,11; 2027-01-04 13:35 Sala 3 R$ 57; 2027-01-04 16:45 Sala 3 R$ 57; 2027-01-05 13:35 Sala 3 R$ 57; 2027-01-05 16:45 Sala 3 R$ 57; 2027-01-06 13:35 Sala 3 R$ 57; 2027-01-06 16:45 Sala 3 R$ 57",
+   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Duna - Parte 3 · 2027-01-01 14:20 Sala 3 R$ 66,11; 2027-01-01 17:30 Sala 3 R$ 66,11; 2027-01-02 13:35 Sala 3 R$ 66,11; 2027-01-02 16:45 Sala 3 R$ 66,11; 2027-01-03 13:35 Sala 3 R$ 66,11; 2027-01-03 16:45 Sala 3 R$ 66,11; 2027-01-04 13:35 Sala 3 R$ 57; 2027-01-04 16:45 Sala 3 R$ 57; 2027-01-05 13:35 Sala 3 R$ 57; 2027-01-05 16:45 Sala 3 R$ 57; 2027-01-06 13:35 Sala 3 R$ 57; 2027-01-06 16:45 Sala 3 R$ 57",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",
@@ -31101,26 +30691,6 @@
    "bairro": "Jacarepaguá",
    "regiao": "Zona Sudoeste",
    "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "13:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043602"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:30",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043606"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "13:45",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043530"
-    },
-    {
-     "data": "2026-12-31",
-     "hora": "14:00",
-     "compra": "https://checkout.ingresso.com/?sessionId=88043840"
-    },
     {
      "data": "2027-01-01",
      "hora": "14:00",
@@ -31576,7 +31146,7 @@
    "fonte": "Ingresso.com (extração do Todos os Rios)",
    "link": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro",
    "link_espaco": "",
-   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Vingadores: Doutor Destino · 2026-12-31 13:00 Sala 6 R$ 66,11; 2026-12-31 13:30 Sala 4 R$ 66,11; 2026-12-31 13:45 Sala 5 R$ 71,81; 2026-12-31 14:00 Sala 1 R$ 66,11; 2027-01-01 14:00 Sala 1 R$ 66,11; 2027-01-01 14:35 Sala 5 R$ 71,81; 2027-01-01 14:50 Sala 6 R$ 66,11; 2027-01-01 15:10 Sala 4 R$ 66,11; 2027-01-01 17:10 Sala 1 R$ 66,11; 2027-01-01 17:45 Sala 5 R$ 71,81; 2027-01-01 18:00 Sala 6 R$ 66,11; 2027-01-01 18:20 Sala 4 R$ 66,11; 2027-01-01 20:20 Sala 1 R$ 66,11; 2027-01-01 20:40 Sala 3 R$ 66,11; 2027-01-01 21:00 Sala 5 R$ 71,81; 2027-01-01 21:10 Sala 6",
+   "trecho_fonte": "Ingresso.com · UCI Park Jacarepagua · Vingadores: Doutor Destino · 2027-01-01 14:00 Sala 1 R$ 66,11; 2027-01-01 14:35 Sala 5 R$ 71,81; 2027-01-01 14:50 Sala 6 R$ 66,11; 2027-01-01 15:10 Sala 4 R$ 66,11; 2027-01-01 17:10 Sala 1 R$ 66,11; 2027-01-01 17:45 Sala 5 R$ 71,81; 2027-01-01 18:00 Sala 6 R$ 66,11; 2027-01-01 18:20 Sala 4 R$ 66,11; 2027-01-01 20:20 Sala 1 R$ 66,11; 2027-01-01 20:40 Sala 3 R$ 66,11; 2027-01-01 21:00 Sala 5 R$ 71,81; 2027-01-01 21:10 Sala 6 R$ 66,11; 2027-01-01 21:30 Sala 4 R$ 66,11; 2027-01-02 12:20 Sala 5 R$ 71,81; 2027-01-02 12:40 Sala 4 R$ 66,11; 2027-01-02 14:00 Sala 1",
    "nota_redacao": "Ficha montada automaticamente a partir dos dados da Ingresso.com, sem redação de IA.",
    "automatica": true,
    "origem": "grade de multiplex",

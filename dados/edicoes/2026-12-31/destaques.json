@@ -1,20 +1,6 @@
 {
  "criterios_versao": "2026-11-15",
  "dias": {
-  "2026-12-31": [
-   {
-    "id": "f-7d1099f28a",
-    "porque": "João Gomes na Brava Arena Jockey, num dos shows de maior procura da virada no Rio."
-   },
-   {
-    "id": "f-f9ce995f28",
-    "porque": "Virada com roda de samba na Gamboa, na Pequena África, a preço popular."
-   },
-   {
-    "id": "f-af2c20d966",
-    "porque": "Réveillon de graça com baile charme na Zona Norte."
-   }
-  ],
   "2027-01-01": [
    {
     "id": "f-2e7d7d7aa9",
@@ -115,19 +101,16 @@
   ],
   "2027-01-08": [
    {
-    "id": "f-619ec2e94c",
-    "porque": "Em Cinelândia.",
-    "automatico": true
+    "id": "f-b4ffe9e4f4",
+    "porque": "Mart'nália abre o ano com o seu bailão de samba debaixo da lona do Circo Voador."
    },
    {
-    "id": "f-75a18cd8c7",
-    "porque": "De graça, em Laranjeiras.",
-    "automatico": true
+    "id": "f-68fc7f0022",
+    "porque": "Pagode de graça numa sexta-feira em Vila Isabel, terra de Noel."
    },
    {
     "id": "f-c7bdc6243a",
-    "porque": "A preço popular, em Lapa.",
-    "automatico": true
+    "porque": "O Bangalafumenga faz o ensaio geral para o Carnaval de 2027 na Fundição, a um mês da folia."
    }
   ],
   "2027-01-09": [
@@ -839,7 +822,6 @@
   }
  ],
  "automaticos": [
-  "2027-01-08",
   "2027-01-09",
   "2027-01-10",
   "2027-01-11",

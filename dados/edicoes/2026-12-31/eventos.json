@@ -1,9 +1,9 @@
 {
  "edicao": {
   "id": "2026-12-31",
-  "inicio": "2026-12-31",
-  "fim": "2027-03-01",
-  "titulo": "Programação de hoje até 1 de março de 2027"
+  "inicio": "2027-01-01",
+  "fim": "2027-03-02",
+  "titulo": "Programação de hoje até 2 de março de 2027"
  },
  "eventos": [
   {
@@ -2057,140 +2057,6 @@
    "link": "https://fdag.com.br/exposicoes/proximas/",
    "trecho_fonte": "Próximas [...] Fernanda Gomes 5 Dec 2026 – 13 Feb 2027 Carpintaria || Rio de Janeiro Carpintaria Rua Jardim Botânico 971 22470-051 Rio de Janeiro, Brasil [...] Horário de visitação Ter – Sex : 10h às 19h Sáb: 10h às 18h",
    "id": "f-f54e6935b5",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "19:00"
-    }
-   ],
-   "preco_texto": "A partir de R$ 18,99 (na Sympla)",
-   "preco_min": 18.99,
-   "preco_max": 18.99,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Das 19h às 3h, segundo a Sympla. Preço da listagem. O Tá Sendo lista 'Réveillon da Mocamba Livre 2027' na mesma casa e hora a partir de R$ 34: deve ser o mesmo evento, com outro lote.",
-   "aviso": "",
-   "titulo": "Réveillon com Samba da Constituição",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Mocamba Livre",
-   "endereco": "Rua do Livramento, 98",
-   "bairro": "Gamboa",
-   "regiao": "Centro",
-   "sinopse": "A virada do ano na Mocamba Livre, na Gamboa, com a roda do Samba da Constituição.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/reveillon-com-samba-da-constituicao-mocamba-livre-2027/3676824",
-   "trecho_fonte": "2026-12-31 19:00 até 2027-01-01 03:00 | RÉVEILLON com SAMBA DA CONSTITUIÇÃO - MOCAMBA LIVRE 2027 | Mocamba Livre, Rua do Livramento, 98 | organizador: jonathan machado | https://www.sympla.com.br/evento/reveillon-com-samba-da-constituicao-mocamba-livre-2027/3676824 | a partir de R$ 18,99",
-   "id": "f-f9ce995f28",
-   "entrou_em": "2026-12-24"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Só a Riotur traz o evento na ronda; pela regra, sem preço (a Riotur manda ao link de venda). Classificação não informada.",
-   "aviso": "",
-   "titulo": "João Gomes",
-   "areas": [
-    "Música"
-   ],
-   "tipo": "evento",
-   "local": "Brava Arena Jockey",
-   "endereco": "Praça Santos Dumont, 31 (Jockey Club Brasileiro)",
-   "bairro": "Gávea",
-   "regiao": "Zona Sul",
-   "sinopse": "Show de João Gomes na noite de 31 de dezembro na Brava Arena, no Jockey Club.",
-   "fonte": "Riotur (Calendário Oficial)",
-   "link": "https://riotur.rio/evento-calendario/joao-gomes-na-brava-arena-jockey/",
-   "trecho_fonte": "Horário: a partir de 20h Local: Brava Arena Jockey Endereço: Praça Santos Dumont, 31 – Lagoa",
-   "id": "f-7d1099f28a",
-   "entrou_em": "2026-11-26"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "20:00"
-    }
-   ],
-   "preco_texto": "Grátis",
-   "preco_min": 0,
-   "preco_max": 0,
-   "gratis": true,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Gratuidade dita no título da página da Sympla; nome da casa pelo Tá Sendo.",
-   "aviso": "",
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "tipo": "evento",
-   "titulo": "Réveillon com o Baile Charme do Guto DJ",
-   "local": "Elandre Casa de Festas",
-   "endereco": "Rua Alcina, 107",
-   "bairro": "Madureira",
-   "regiao": "Zona Norte",
-   "sinopse": "Baile charme de Réveillon do Guto DJ, em Madureira, com entrada gratuita.",
-   "fonte": "Sympla (extração do Todos os Rios)",
-   "link": "https://www.sympla.com.br/evento/31-dez-20h-reveillon-baile-charme-do-guto-dj-entrada-gratuita/3686132",
-   "trecho_fonte": "2026-12-31 20:00 até 2027-01-01 04:45 | 31.Dez. 20h Réveillon - Baile Charme do Guto DJ - Entrada Gratuita | Baile Charme Do Guto DJ, Rua Alcina, 107 Madureira | organizador: GUTO DJ | https://www.sympla.com.br/evento/31-dez-20h-reveillon-baile-charme-do-guto-dj-entrada-gratuita/3686132",
-   "id": "f-af2c20d966",
-   "entrou_em": "2026-12-21"
-  },
-  {
-   "cartaz": null,
-   "sessoes": [
-    {
-     "data": "2026-12-31",
-     "hora": "21:00"
-    }
-   ],
-   "preco_texto": "",
-   "preco_min": null,
-   "preco_max": null,
-   "gratis": false,
-   "classificacao": "",
-   "acessibilidade": "",
-   "na_rua": false,
-   "nota_redacao": "Hora e lugar da Riotur; datas confirmadas pela matéria do Visit Rio sobre a Festa RARO. Sem preço (a Riotur manda ao link de venda). Classificação não informada.",
-   "aviso": "",
-   "titulo": "Festival de Verão do Rio: Réveillon Cheers, com Pabllo Vittar e Gloria Groove",
-   "areas": [
-    "Música",
-    "Festas & Feiras"
-   ],
-   "tipo": "evento",
-   "local": "Museu do Amanhã",
-   "endereco": "Praça Mauá, 1",
-   "bairro": "Centro",
-   "regiao": "Centro",
-   "sinopse": "Festa de Réveillon do Festival de Verão do Rio no Museu do Amanhã, com shows de Pabllo Vittar e Gloria Groove.",
-   "fonte": "Riotur (Calendário Oficial)",
-   "link": "https://riotur.rio/evento-calendario/festival-de-verao-do-rio-apresenta-reveillon-cheers-com-pablo-vittar-e-gloria-groove/",
-   "trecho_fonte": "Horário: A partir das 21h Local : Museu do Amanhã Endereço : Praça Mauá, 1 – Centro || Visit Rio: A Festa RARO integra a programação do Festival de Verão do Rio, que vai de 30/12 até 03/01 no Museu do Amanhã e conta com os seguintes eventos: 30/12- Alok presents Rave the World 31/12 – Réveillon Cheers com Gloria Groove e Pabllo Vittar 01/01 – Festa RARO 02/01 – Rio Folia com Ivete Sangalo e Babado Novo 03/01 – Sound of Sunset com Mochakk",
-   "id": "f-2e3d620019",
    "entrou_em": "2026-11-26"
   },
   {
